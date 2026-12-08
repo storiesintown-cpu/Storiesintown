@@ -75,9 +75,19 @@
       "discarded": false
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "vid": "S0002_p1",
+      "story": "S0002",
+      "part": 1,
+      "seed": 0,
+      "message_id": 29,
+      "title": "In this town, every lie puts a cloud over your head",
+      "created": "2026-12-08T23:58:04+00:00"
+    }
+  ],
   "produced": {
-    "2026-12-08": 1
+    "2026-12-08": 2
   },
   "telegram_offset": 444747954,
   "log": [
@@ -105,6 +115,11 @@
     },
     {
       "t": "2026-12-08T17:20:17+00:00",
+      "event": "produced",
+      "vid": "S0002_p1"
+    },
+    {
+      "t": "2026-12-08T23:58:04+00:00",
       "event": "produced",
       "vid": "S0002_p1"
     }
