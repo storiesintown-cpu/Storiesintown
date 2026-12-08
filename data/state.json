@@ -1,7 +1,30 @@
 {
-  "stories": {},
-  "pending": [],
-  "produced": {},
+  "stories": {
+    "S0001": {
+      "published": [],
+      "discarded": false
+    }
+  },
+  "pending": [
+    {
+      "vid": "S0001_p1",
+      "story": "S0001",
+      "part": 1,
+      "seed": 0,
+      "message_id": 4,
+      "title": "In this town, everybody runs everywhere",
+      "created": "2026-12-08T11:21:49+00:00"
+    }
+  ],
+  "produced": {
+    "2026-12-08": 1
+  },
   "telegram_offset": 0,
-  "log": []
+  "log": [
+    {
+      "t": "2026-12-08T11:21:49+00:00",
+      "event": "produced",
+      "vid": "S0001_p1"
+    }
+  ]
 }
