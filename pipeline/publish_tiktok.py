@@ -1,40 +1,70 @@
-"""Post a video with TikTok's Content Posting API (Direct Post).
+"""TikTok via the Content Posting API.
 
-Until your TikTok developer app passes TikTok's audit, posts can only be private
-(and the account must be private). Keep "tiktok": false in config.json until then:
-the Telegram bot will remind you to upload by hand instead.
-Secrets: TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, TIKTOK_REFRESH_TOKEN.
+mode "inbox" (default): the video is sent to your TikTok inbox as a draft (scope video.upload).
+  Open TikTok, tap the inbox notification, paste the caption the bot sends you, publish.
+mode "direct": posts directly (scope video.publish). Without TikTok's audit, posts are private only.
+
+Secrets: TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, TIKTOK_REFRESH_TOKEN
+(+ GH_PAT so the bot can store the refresh token TikTok rotates).
 """
-import os, subprocess
+import os, subprocess, time
 import requests
 
 API = "https://open.tiktokapis.com/v2"
 
-def tokens():
+def _store_secret(name, value):
+    if os.environ.get("GH_PAT"):
+        subprocess.run(["gh", "secret", "set", name, "--body", value],
+                       env={**os.environ, "GH_TOKEN": os.environ["GH_PAT"]}, check=False, capture_output=True)
+
+def exchange(params):
     r = requests.post(f"{API}/oauth/token/", timeout=60, headers={"Content-Type": "application/x-www-form-urlencoded"},
-                      data={"client_key": os.environ["TIKTOK_CLIENT_KEY"], "client_secret": os.environ["TIKTOK_CLIENT_SECRET"],
-                            "grant_type": "refresh_token", "refresh_token": os.environ["TIKTOK_REFRESH_TOKEN"]})
-    r.raise_for_status(); j = r.json()
-    new_rt = j.get("refresh_token")
-    if new_rt and new_rt != os.environ["TIKTOK_REFRESH_TOKEN"] and os.environ.get("GH_PAT"):
-        subprocess.run(["gh", "secret", "set", "TIKTOK_REFRESH_TOKEN", "--body", new_rt],
-                       env={**os.environ, "GH_TOKEN": os.environ["GH_PAT"]}, check=False)
+                      data={"client_key": os.environ["TIKTOK_CLIENT_KEY"],
+                            "client_secret": os.environ["TIKTOK_CLIENT_SECRET"], **params})
+    j = r.json()
+    if r.status_code >= 400 or "access_token" not in j:
+        raise RuntimeError(f"tiktok token: {j}")
+    return j
+
+def tokens():
+    j = exchange({"grant_type": "refresh_token", "refresh_token": os.environ["TIKTOK_REFRESH_TOKEN"]})
+    if j.get("refresh_token") and j["refresh_token"] != os.environ["TIKTOK_REFRESH_TOKEN"]:
+        _store_secret("TIKTOK_REFRESH_TOKEN", j["refresh_token"])
     return j["access_token"]
 
-def upload(path, title, cfg):
-    tok = tokens(); h = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8"}
-    info = requests.post(f"{API}/post/publish/creator_info/query/", headers=h, timeout=60).json().get("data", {})
-    want = cfg.get("tiktok", {}).get("privacy_level", "PUBLIC_TO_EVERYONE")
-    opts = info.get("privacy_level_options", [want])
-    privacy = want if want in opts else opts[0]
-    size = os.path.getsize(path)
-    r = requests.post(f"{API}/post/publish/video/init/", headers=h, timeout=60, json={
-        "post_info": {"title": title[:2200], "privacy_level": privacy, "disable_duet": False,
-                      "disable_comment": False, "disable_stitch": False},
-        "source_info": {"source": "FILE_UPLOAD", "video_size": size, "chunk_size": size, "total_chunk_count": 1}})
-    r.raise_for_status(); d = r.json()["data"]
+def _send_file(url, path, size):
     with open(path, "rb") as f:
-        u = requests.put(d["upload_url"], data=f, timeout=900, headers={
+        u = requests.put(url, data=f, timeout=900, headers={
             "Content-Type": "video/mp4", "Content-Length": str(size), "Content-Range": f"bytes 0-{size - 1}/{size}"})
-    u.raise_for_status()
-    return {"id": d["publish_id"], "url": "", "privacy": privacy}
+    if u.status_code >= 400: raise RuntimeError(f"tiktok upload: {u.status_code} {u.text[:200]}")
+
+def _status(h, publish_id):
+    for _ in range(30):
+        s = requests.post(f"{API}/post/publish/status/fetch/", headers=h, json={"publish_id": publish_id}, timeout=60).json()
+        st = s.get("data", {}).get("status", "")
+        if st in ("SEND_TO_USER_INBOX", "PUBLISH_COMPLETE"): return st
+        if st == "FAILED": raise RuntimeError(f"tiktok: {s.get('data', {}).get('fail_reason')}")
+        time.sleep(6)
+    return "PROCESSING"
+
+def upload(path, caption, cfg):
+    tc = cfg.get("tiktok", {}); mode = tc.get("mode", "inbox")
+    tok = tokens(); h = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8"}
+    size = os.path.getsize(path)
+    src = {"source": "FILE_UPLOAD", "video_size": size, "chunk_size": size, "total_chunk_count": 1}
+    if mode == "inbox":
+        r = requests.post(f"{API}/post/publish/inbox/video/init/", headers=h, timeout=60, json={"source_info": src})
+    else:
+        info = requests.post(f"{API}/post/publish/creator_info/query/", headers=h, timeout=60).json().get("data", {})
+        want = tc.get("privacy_level", "PUBLIC_TO_EVERYONE"); opts = info.get("privacy_level_options", [want])
+        r = requests.post(f"{API}/post/publish/video/init/", headers=h, timeout=60, json={
+            "post_info": {"title": caption[:2200], "privacy_level": want if want in opts else opts[0],
+                          "disable_duet": False, "disable_comment": False, "disable_stitch": False},
+            "source_info": src})
+    j = r.json()
+    if r.status_code >= 400 or j.get("error", {}).get("code", "ok") != "ok":
+        raise RuntimeError(f"tiktok init: {j.get('error', j)}")
+    d = j["data"]
+    _send_file(d["upload_url"], path, size)
+    status = _status(h, d["publish_id"])
+    return {"id": d["publish_id"], "url": "", "mode": mode, "status": status}

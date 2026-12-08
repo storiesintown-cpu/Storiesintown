@@ -11,8 +11,8 @@ Return ONE JSON object and nothing else, in this shape:
   "id": "S0012",
   "rule": "In this town, ...",
   "title": "short catchy title, max 60 chars, no hashtags",
-  "description": "1–2 sentences + 3–5 hashtags",
-  "hashtags": ["#inthistown", "#shorts", "#animation", "..."],
+  "description": "1–2 punchy sentences that retell the title as a hook, no hashtags",
+  "hashtags": ["4-6 tags about THIS story's topic, e.g. #sleep #insomnia #nightowl"],
   "parts": [ PART, ... ]
 }
 ```
@@ -58,4 +58,5 @@ Common beat fields: `line` (max 14 words), `voice` ("narrator" or a cast key who
 5. Parts 2 and 3 open with `recap`; do not repeat the recap inside the beats.
 6. Vary settings, moods and characters across stories and across parts. Never reuse a rule from the list of used rules.
 7. Humour for teens and adults: absurd, clever, family-friendly. No real people, brands, games, songs or current events, no violence, no mean jokes about groups of people.
-8. Every story must feel new: a different rule, a different twist, different characters in the spotlight. Avoid template sameness: YouTube does not monetize mass-produced, repetitive videos.
+8. `hashtags` hold only tags about the story's own topic: the bot adds channel, series and platform tags itself.
+9. Every story must feel new: a different rule, a different twist, different characters in the spotlight. Avoid template sameness: YouTube does not monetize mass-produced, repetitive videos.

@@ -15,6 +15,9 @@ def check(story):
     if not re.fullmatch(r"S\d{4}", story.get("id", "")): err.append("id must look like S0012")
     for k in ("rule", "title", "description", "parts"):
         if not story.get(k): err.append(f"missing {k}")
+    tags = story.get("hashtags", [])
+    if not (3 <= len(tags) <= 8 and all(isinstance(t, str) and t.startswith("#") for t in tags)):
+        err.append("hashtags: 3-8 topic tags starting with #")
     parts = story.get("parts", [])
     if len(parts) not in (1, 2, 3): err.append("a story has 1, 2 or 3 parts")
     if not story.get("rule", "").lower().startswith("in this town"): err.append("rule must start with 'In this town'")

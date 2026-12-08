@@ -1,0 +1,36 @@
+name: tiktok-login
+# One-time (or whenever TikTok asks again): turns the code from the login page into a refresh token
+# and stores it in the TIKTOK_REFRESH_TOKEN secret. Run it from Actions -> tiktok-login -> Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: "Codice mostrato dalla pagina storiesintown-cpu.github.io/tiktok/ dopo il login"
+        required: true
+jobs:
+  login:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - name: Exchange the code and save the token
+        env:
+          CODE: ${{ inputs.code }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          echo "::add-mask::$CODE"
+          RT=$(python - <<'EOF'
+          import os
+          from pipeline.publish_tiktok import exchange
+          j = exchange({"grant_type": "authorization_code", "code": os.environ["CODE"],
+                        "redirect_uri": "https://storiesintown-cpu.github.io/tiktok/"})
+          print(j["refresh_token"])
+          EOF
+          )
+          echo "::add-mask::$RT"
+          gh secret set TIKTOK_REFRESH_TOKEN --body "$RT"
+          echo "TikTok collegato: segreto TIKTOK_REFRESH_TOKEN salvato."

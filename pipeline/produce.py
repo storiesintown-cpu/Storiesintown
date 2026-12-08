@@ -5,13 +5,14 @@ Runs a few times a day (GitHub Actions). Respects videos_per_day and max_pending
 """
 import argparse, os, sys
 from engine.render import render_part
-from . import common as C, planner, writer
+from . import common as C, planner, writer, captions
 
 def caption(job, seed):
     m, p = job["meta"], job["data"]
     part = f"Parte {job['part']}/{p['parts']}" if p["parts"] > 1 else "Storia singola"
-    return (f"🎬 {m['id']} · {part}\n{m['title']}\n\n“{m['rule']}”\n\n"
-            f"Titolo: {title_for(job)}\nVariante: {seed}")
+    c = captions.build(m, job["part"], "instagram")
+    return (f"🎬 {m['id']} · {part} · variante {seed}\n\n{c['title']}\n\n{c['description']}\n\n"
+            f"{' '.join(c['hashtags'])}")
 
 def title_for(job):
     m, p = job["meta"], job["data"]

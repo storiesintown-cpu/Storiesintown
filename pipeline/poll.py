@@ -4,52 +4,45 @@ Runs every 30 minutes (GitHub Actions). Text commands in the chat:
 /stato  – queue and pending videos      /nuovo – make the next video now (ignores the daily limit)
 """
 import os, traceback
-from . import common as C, planner, telegram, produce
-
-def description(meta, part):
-    tags = " ".join(meta.get("hashtags", ["#inthistown", "#shorts"]))
-    extra = ""
-    if part["parts"] > 1:
-        nxt = part["part"] + 1
-        extra = f"\n\nPart {part['part']} of {part['parts']}." + (
-            f" 💬 Comment \"PART {nxt}\" and follow so you don't miss it!" if part["part"] < part["parts"] else "")
-    return f"{meta['description']}{extra}\n\n{tags}"
+from . import common as C, planner, telegram, produce, captions
 
 def publish(item, st):
     cfg = C.config(); plats = cfg.get("platforms", {})
-    sts = C.stories(); meta = sts[item["story"]]; part = meta["parts"][item["part"] - 1]
+    sts = C.stories(); meta = sts[item["story"]]; pn = item["part"]
     path = C.fetch_video(item["vid"])
-    desc = description(meta, part); title = item["title"]
+    yt, ig, tt = (captions.build(meta, pn, p) for p in ("youtube", "instagram", "tiktok"))
     res, notes = {}, []
     if plats.get("youtube"):
         try:
             from .publish_youtube import upload
-            tags = [t.lstrip("#") for t in meta.get("hashtags", [])] + cfg.get("youtube", {}).get("extra_tags", [])
-            r = upload(path, f"{title} #shorts", desc, tags, cfg); res["youtube"] = r
+            r = upload(path, yt["title"], yt["description"], yt["tags"], cfg); res["youtube"] = r
             notes.append(f"▶️ YouTube: {r['url']}" + (" (PRIVATO: progetto Google da verificare)" if r.get("privacy") == "private" and cfg['youtube'].get('privacy') != "private" else ""))
         except Exception as e:
             notes.append(f"⚠️ YouTube non riuscito: {e}"); traceback.print_exc()
     if plats.get("instagram"):
         try:
             from .publish_instagram import upload
-            r = upload(path, f"{title}\n\n{desc}", cfg); res["instagram"] = r
+            r = upload(path, ig["caption"], cfg); res["instagram"] = r
             notes.append(f"📸 Instagram: {r['url']}")
         except Exception as e:
             notes.append(f"⚠️ Instagram non riuscito: {e}"); traceback.print_exc()
     if plats.get("tiktok"):
         try:
             from .publish_tiktok import upload
-            r = upload(path, f"{title} {' '.join(meta.get('hashtags', []))}", cfg); res["tiktok"] = r
-            notes.append(f"🎵 TikTok: inviato ({r['privacy']})")
+            r = upload(path, tt["caption"], cfg); res["tiktok"] = r
+            if r.get("mode") == "inbox":
+                notes.append("📥 TikTok: bozza inviata. Apri TikTok → tocca la notifica nella posta in arrivo → incolla il testo qui sotto → Pubblica.")
+            else:
+                notes.append(f"🎵 TikTok: pubblicato ({r.get('privacy', '')})")
         except Exception as e:
-            notes.append(f"⚠️ TikTok non riuscito: {e}"); traceback.print_exc()
+            notes.append(f"⚠️ TikTok non riuscito: {e}. Caricalo a mano con il testo qui sotto."); traceback.print_exc()
     else:
-        notes.append("🎵 TikTok: salva il video qui sopra e caricalo a mano (titolo e descrizione qui sotto).")
+        notes.append("🎵 TikTok: salva il video qui sopra e caricalo a mano con il testo qui sotto.")
     ss = planner.story_status(st, item["story"])
     if res or not any(plats.values()):
         ss["published"].append(item["part"])
         st.setdefault("log", []).append({"t": C.now(), "event": "published", "vid": item["vid"], "res": res})
-    return res, notes, f"{title} #shorts\n\n{desc}"
+    return res, notes, tt["caption"]
 
 def handle_callback(cb, st):
     data = cb.get("data", ""); action, _, vid = data.partition(":")
@@ -61,7 +54,8 @@ def handle_callback(cb, st):
         res, notes, text = publish(item, st)
         st["pending"].remove(item)
         telegram.edit_caption(item["message_id"], f"✅ PUBBLICATO\n{item['title']}")
-        telegram.send("\n".join(notes) + "\n\n— Testo per TikTok/Instagram —\n" + text)
+        telegram.send("\n".join(notes))
+        telegram.send(text)  # TikTok text alone, easy to copy
         C.drop_video(vid)
     elif action == "redo":
         telegram.answer(cb["id"], "Rifaccio con un'altra variante…")

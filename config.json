@@ -1,13 +1,34 @@
 {
-  "pattern": [1, 1, 3, 1, 1, 2],
+  "pattern": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    2
+  ],
   "videos_per_day": 1,
   "max_pending": 2,
   "min_queued_videos": 4,
   "write_batch": 3,
   "writer_model": "claude-sonnet-5-5",
-  "platforms": {"youtube": true, "instagram": true, "tiktok": false},
-  "youtube": {"privacy": "public", "category_id": "23", "made_for_kids": false, "notify_subscribers": true,
-              "extra_tags": ["in this town", "animation", "story", "funny"]},
-  "instagram": {"graph_version": "v25.0", "share_to_feed": true},
-  "tiktok": {"privacy_level": "PUBLIC_TO_EVERYONE"}
+  "platforms": {
+    "youtube": true,
+    "instagram": true,
+    "tiktok": false
+  },
+  "youtube": {
+    "privacy": "public",
+    "category_id": "23",
+    "made_for_kids": false,
+    "notify_subscribers": true
+  },
+  "instagram": {
+    "graph_version": "v25.0",
+    "share_to_feed": true
+  },
+  "tiktok": {
+    "mode": "inbox",
+    "privacy_level": "PUBLIC_TO_EVERYONE"
+  }
 }
