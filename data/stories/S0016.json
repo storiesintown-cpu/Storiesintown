@@ -88,6 +88,10 @@
     ],
     "tail": 0.9,
     "music": "fun",
+    "voices": {
+     "kip": "en-US-AnaNeural",
+     "thief": "en-US-EricNeural"
+    },
     "paragraphs": [
      {
       "text": "In this town, every time you sneeze, something nearby vanishes.",
@@ -110,12 +114,7 @@
       "pause": 0.1
      },
      {
-      "text": "So flowers are banned. Pepper is illegal. And the jewel shop keeps its gold in sneeze-proof boxes.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "When the baker gets a cold, the whole bakery closes. Mostly because the bread is gone.",
+      "text": "So flowers are banned. Pepper is illegal. And the jewel shop keeps its gold in sneeze-proof boxes. When the baker gets a cold, the whole bakery closes. Mostly because the bread is gone.",
       "mood": "playful",
       "pause": 0.1
      },
@@ -125,9 +124,17 @@
       "pause": 0.1
      },
      {
-      "text": "My best friend Kip always has whatever you lost. He says he's just lucky.",
+      "text": "My best friend Kip always has whatever you lost.",
       "mood": "light",
       "pause": 0.1
+     },
+     {
+      "text": "I'm just lucky.",
+      "mood": "light",
+      "pause": 0.1,
+      "speaker": "kip",
+      "pitch": 2,
+      "emotion": "proud"
      },
      {
       "text": "Lost your ball? Kip has it. Lost your homework? Kip has it, and it's done.",
@@ -145,17 +152,32 @@
       "pause": 0.1
      },
      {
-      "text": "Then he ran right past me. And he smelled like flowers.",
+      "text": "Then he ran right past me.",
       "mood": "hush",
       "pause": 0.1
      },
      {
-      "text": "My nose twitched. My eyes watered. I sneezed the biggest sneeze of my life.",
-      "mood": "wonder",
+      "text": "Out of my way, kid.",
+      "mood": "hush",
+      "pause": 0.1,
+      "speaker": "thief",
+      "pitch": -4,
+      "emotion": "angry"
+     },
+     {
+      "text": "And he smelled like flowers. My nose twitched. My eyes watered.",
+      "mood": "hush",
       "pause": 0.1
      },
      {
-      "text": "The gold vanished right out of his hands. So did his shoes.",
+      "text": "Ah... ah... achoo.",
+      "mood": "wonder",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "shout"
+     },
+     {
+      "text": "The biggest sneeze of my life. The gold vanished right out of his hands. So did his shoes.",
       "mood": "wonder",
       "pause": 0.1
      },
@@ -169,7 +191,8 @@
       "mood": "light",
       "pause": 0.1,
       "speaker": "kip",
-      "pitch": 2
+      "pitch": 2,
+      "emotion": "deadpan"
      },
      {
       "text": "Turns out, everything this town ever sneezed lands in Kip's bedroom. Including the mayor's car.",
@@ -888,7 +911,7 @@
      }
     },
     {
-     "at": "He says he's just lucky",
+     "at": "I'm just lucky",
      "place": "plaza",
      "cast": [
       {
@@ -1194,6 +1217,37 @@
      }
     },
     {
+     "at": "Out of my way",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "thief",
+       "face": "angry",
+       "do": "point",
+       "look": "me"
+      }
+     ],
+     "props": [
+      {
+       "kind": "bag",
+       "id": "gold",
+       "hold": "thief",
+       "text": [
+        "GOLD"
+       ],
+       "dy": 0.3
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "thief"
+      ],
+      "angle": -20
+     }
+    },
+    {
      "at": "smelled like flowers",
      "place": "street",
      "sky": "night",
@@ -1252,7 +1306,32 @@
      }
     },
     {
-     "at": "I sneezed the biggest",
+     "at": "Ah",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "worried",
+       "do": "idle",
+       "then": [
+        {
+         "at": "achoo",
+         "face": "shout",
+         "do": "shock"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -25,
+      "move": "push",
+      "speed": 1.6
+     }
+    },
+    {
+     "at": "The biggest sneeze",
      "place": "street",
      "sky": "night",
      "whoosh": true,
@@ -1266,7 +1345,7 @@
      "fx": [
       {
        "type": "puff",
-       "at": "sneezed",
+       "at": "biggest",
        "on": "me",
        "part": "face",
        "size": 3
