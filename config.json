@@ -15,7 +15,7 @@
   "platforms": {
     "youtube": true,
     "instagram": true,
-    "tiktok": false
+    "tiktok": true
   },
   "youtube": {
     "privacy": "public",
