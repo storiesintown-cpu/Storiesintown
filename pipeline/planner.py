@@ -20,6 +20,13 @@ def advance(pl, cfg=None):
 def story_status(st, sid):
     return st.setdefault("stories", {}).setdefault(sid, {"published": [], "discarded": False})
 
+def ready(story):
+    """Only stories that pass today's rules get rendered (kit engine, length for the fast pace)."""
+    if C.config().get("kit_only", True) and story.get("engine") != "kit":
+        return False
+    from .validate import check
+    return not check(story)
+
 def next_job(st=None, sts=None, only=None):
     """First story (by id) that is not finished: its next part. None if the queue is empty."""
     st = st if st is not None else C.state(); sts = sts or C.stories()
@@ -33,6 +40,8 @@ def next_job(st=None, sts=None, only=None):
         if nxt > n: continue
         if C.video_id(sid, nxt) in busy:
             continue  # this part is already awaiting approval; try the next story
+        if not ss["published"] and not ready(story):
+            continue  # old format or not up to the current rules: waits for the writer to redo it
         prev = [story["parts"][i] for i in range(nxt - 1)]
         return {"story": sid, "part": nxt, "data": story["parts"][nxt - 1], "prev": prev, "meta": story}
     return None
