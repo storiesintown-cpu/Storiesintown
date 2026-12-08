@@ -1,30 +1,70 @@
 {
   "stories": {
     "S0001": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0002": {
+      "published": [],
+      "discarded": false
+    },
+    "S0003": {
+      "published": [],
+      "discarded": false
+    },
+    "S0004": {
+      "published": [],
+      "discarded": false
+    },
+    "S0005": {
+      "published": [],
+      "discarded": false
+    },
+    "S0006": {
+      "published": [],
+      "discarded": false
+    },
+    "S0007": {
+      "published": [],
+      "discarded": false
+    },
+    "S0008": {
+      "published": [],
+      "discarded": false
+    },
+    "S0009": {
+      "published": [],
+      "discarded": false
+    },
+    "S0010": {
       "published": [],
       "discarded": false
     }
   },
-  "pending": [
-    {
-      "vid": "S0001_p1",
-      "story": "S0001",
-      "part": 1,
-      "seed": 0,
-      "message_id": 4,
-      "title": "In this town, everybody runs everywhere",
-      "created": "2026-12-08T11:21:49+00:00"
-    }
-  ],
+  "pending": [],
   "produced": {
     "2026-12-08": 1
   },
-  "telegram_offset": 444747941,
+  "telegram_offset": 444747948,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
       "event": "produced",
       "vid": "S0001_p1"
+    },
+    {
+      "t": "2026-12-08T13:17:54+00:00",
+      "event": "published",
+      "vid": "S0001_p1",
+      "res": {
+        "youtube": {
+          "id": "unIEQDSpQfo",
+          "url": "https://youtube.com/shorts/unIEQDSpQfo",
+          "privacy": "public"
+        }
+      }
     }
   ]
 }
