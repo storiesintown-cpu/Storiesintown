@@ -95,6 +95,10 @@
     ],
     "tail": 0.9,
     "music": "fun",
+    "voices": {
+     "mayor": "en-US-RogerNeural",
+     "ozzie": "en-US-AnaNeural"
+    },
     "paragraphs": [
      {
       "text": "In this town, every time you say thank you, a cake appears.",
@@ -132,7 +136,7 @@
       "pause": 0.1
      },
      {
-      "text": "My neighbour Ozzie has never said thank you in his life. Not to his mom. Not to the doctor. Not even to his grandma.",
+      "text": "My neighbour Ozzie has never said thank you in his life. Not to his mom. Not even to his grandma.",
       "mood": "light",
       "pause": 0.1
      },
@@ -142,9 +146,17 @@
       "pause": 0.1
      },
      {
-      "text": "The mayor thanked the baker. One cake. The teacher thanked her class. Four cakes. We needed five hundred.",
+      "text": "The mayor thanked the baker. One cake. The teacher thanked her class. Four cakes.",
       "mood": "sneaky",
       "pause": 0.1
+     },
+     {
+      "text": "We need five hundred.",
+      "mood": "sneaky",
+      "pause": 0.1,
+      "speaker": "mayor",
+      "pitch": -3,
+      "emotion": "nervous"
      },
      {
       "text": "The whole town thanked each other until their voices gave out. Sixty cakes. Not even close.",
@@ -152,14 +164,24 @@
       "pause": 0.1
      },
      {
-      "text": "Then I had an idea.",
+      "text": "Then I had an idea. So I gave Ozzie my bike, my ball, and my last apple.",
       "mood": "wonder",
       "pause": 0.1
      },
      {
-      "text": "So I gave Ozzie my bike, my ball, and my last apple.",
+      "text": "What's the catch?",
       "mood": "wonder",
-      "pause": 0.1
+      "pause": 0.1,
+      "speaker": "ozzie",
+      "pitch": 3,
+      "emotion": "nervous"
+     },
+     {
+      "text": "No catch.",
+      "mood": "wonder",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "happy"
      },
      {
       "text": "He went red. He shook. And then, for the first time ever,",
@@ -171,7 +193,8 @@
       "mood": "hush",
       "pause": 0.1,
       "speaker": "ozzie",
-      "pitch": 3
+      "pitch": 3,
+      "emotion": "whisper"
      },
      {
       "text": "Cakes fell from the sky. Years of saved-up thank-yous, all at once. Five hundred cakes.",
@@ -995,29 +1018,6 @@
      }
     },
     {
-     "at": "Not to the doctor",
-     "place": "street",
-     "cast": [
-      {
-       "who": "dentist",
-       "at": "left",
-       "face": "smile",
-       "do": "present"
-      },
-      {
-       "who": "ozzie",
-       "at": "right",
-       "face": "smug",
-       "do": "hips",
-       "look": "cam"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
      "at": "Not even to his",
      "place": "living",
      "cast": [
@@ -1276,7 +1276,7 @@
      }
     },
     {
-     "at": "We needed five hundred",
+     "at": "We need five hundred",
      "place": "townhall",
      "cast": [
       {
@@ -1557,6 +1557,47 @@
        "ozzie"
       ],
       "angle": 10
+     }
+    },
+    {
+     "at": "What's the catch?",
+     "place": "neighbor",
+     "cast": [
+      {
+       "who": "ozzie",
+       "face": "meh",
+       "do": "hold"
+      }
+     ],
+     "props": [
+      {
+       "kind": "apple",
+       "hold": "ozzie"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "ozzie"
+      ],
+      "angle": -20
+     }
+    },
+    {
+     "at": "No catch.",
+     "place": "neighbor",
+     "cast": [
+      {
+       "who": "me",
+       "face": "happy",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 15,
+      "move": "push",
+      "speed": 1.6
      }
     },
     {
