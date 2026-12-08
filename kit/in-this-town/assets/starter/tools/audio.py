@@ -190,6 +190,28 @@ def mood(buf, name, t0, t1, END):
         mood(buf, "playful", t0, t1, END)
 
 
+def build_music_theme(TL, N, END, story):
+    """The channel's library (themes.py): one track under the whole film, quieter on hush/flashback paragraphs."""
+    import themes
+    name = themes.pick(story, story.get("id", ""))
+    m = np.zeros((N, 2), np.float32)
+    t_out = END - 0.85
+    themes.TRACKS[name](m, 0.0, t_out + 0.4)
+    env = np.ones(N, np.float32)
+    for tk in TL["takes"]:
+        g = {"hush": 0.45, "flashback": 0.65}.get(tk.get("mood"), 1.0)
+        if g != 1.0:
+            a = int(max(0, tk["first"] - 0.1) * SR); b = int((tk["start"] + tk["keep"]) * SR)
+            env[a:b] = g
+    k = int(0.15 * SR); env = np.convolve(env, np.ones(k) / k, mode="same").astype(np.float32)
+    m *= env[:, None]
+    for n in (48, 60, 64, 67, 72):
+        S.put(m, S.mallet(n + 12, 1.0) * 0.12, t_out - 0.05)
+    S.put(m, S.tom(52, 0.25) * 0.5, END - 0.78); S.put(m, S.tom(45, 0.3) * 0.55, END - 0.6); S.put(m, S.cymbal(1.0) * 0.35, END - 0.42)
+    fade = np.clip((END - np.arange(N) / SR) / 0.25, 0, 1)
+    return m * fade[:, None], [(name, 0.0, END)]
+
+
 def build_music(TL, N, END):
     m = np.zeros((N, 2), np.float32)
     takes = TL["takes"]
@@ -394,7 +416,12 @@ def main():
     for i, s in enumerate(shots):
         s["_end"] = shots[i + 1]["_start"] if i + 1 < len(shots) else END
     v = build_voice(TL, N); sf.write(os.path.join(OUT, "voice.wav"), v, SR, subtype="FLOAT")
-    m, secs = build_music(TL, N, END); sf.write(os.path.join(OUT, "music.wav"), m, SR, subtype="FLOAT")
+    story = json.load(open(os.path.join(ROOT, "story.json"), encoding="utf-8"))
+    if story.get("music") == "moods":  # the kit's original score that follows each paragraph's mood
+        m, secs = build_music(TL, N, END)
+    else:
+        m, secs = build_music_theme(TL, N, END, story)
+    sf.write(os.path.join(OUT, "music.wav"), m, SR, subtype="FLOAT")
     x, n = build_sfx(TL, N, shots, find, W, END); sf.write(os.path.join(OUT, "sfx.wav"), x, SR, subtype="FLOAT")
     print("music:", ", ".join(f"{a:.1f}-{b:.1f} {name}" for name, a, b in secs))
     print(f"effects: {n} sounds")

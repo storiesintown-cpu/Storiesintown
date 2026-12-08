@@ -80,6 +80,12 @@ Always cast the narrator as `me` with exactly this look:
 6. Every story must feel new: a new rule (never one from the used list), a different twist, different places and people.
    YouTube does not monetize mass-produced, repetitive videos.
 
+## Music
+
+Set `"music"` in each part's story to the family that fits the whole story: `"tense"` (scary, anxious, the viewer
+wants it to end), `"calm"` (serene, happy ending), `"fun"` (comedy, silly chaos). The engine picks the track; the same
+family in every part of a series.
+
 ## Skills to use (if your session has them)
 
 Load `stories-in-town` (channel rules), `short-drama-hook-engineering` (hooks and cliffhangers between parts) and
