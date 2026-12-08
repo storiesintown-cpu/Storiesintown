@@ -69,6 +69,19 @@
     ],
     "tail": 0.9,
     "music": "fun",
+    "voices": {
+     "folk13": {
+      "name": "en-US-JennyNeural",
+      "pitch": "-10Hz",
+      "rate": "-8%"
+     },
+     "baker": {
+      "name": "en-US-GuyNeural",
+      "pitch": "-10Hz"
+     },
+     "mayor": "en-US-RogerNeural",
+     "mia": "en-US-AnaNeural"
+    },
     "paragraphs": [
      {
       "text": "In this town, every compliment makes you float.",
@@ -86,7 +99,7 @@
       "pause": 0.1
      },
      {
-      "text": "Big compliments, big flights. In nineteen ninety, someone called the mayor handsome. He landed two days later, in the field.",
+      "text": "Big compliments, big flights. In nineteen ninety, someone called the mayor handsome. He landed two days later.",
       "mood": "flashback",
       "pause": 0.1
      },
@@ -101,12 +114,19 @@
       "pause": 0.1
      },
      {
-      "text": "My grandma tried. She said, you have very... ears. I stayed on the floor.",
+      "text": "My grandma tried.",
       "mood": "light",
       "pause": 0.1
      },
      {
-      "text": "My best friend Mia gets compliments all day. She basically lives in the air. She eats lunch on the school roof.",
+      "text": "You have very... ears.",
+      "mood": "light",
+      "pause": 0.1,
+      "speaker": "folk13",
+      "emotion": "nervous"
+     },
+     {
+      "text": "I stayed on the floor. My best friend Mia gets compliments all day. She basically lives in the air. She eats lunch on the school roof.",
       "mood": "light",
       "pause": 0.1
      },
@@ -116,18 +136,34 @@
       "pause": 0.1
      },
      {
-      "text": "The baker shouted, great dog! He rose a little. The teacher said, lovely ears! Not high enough.",
+      "text": "The baker shouted,",
       "mood": "chaos",
       "pause": 0.1
      },
      {
-      "text": "The mayor said, what a handsome boy! He went straight up and got stuck in his own net.",
+      "text": "Great dog.",
+      "mood": "chaos",
+      "pause": 0.1,
+      "speaker": "baker",
+      "pitch": -2,
+      "emotion": "excited"
+     },
+     {
+      "text": "He rose a little. The teacher said, lovely ears! Not high enough. The mayor tried too.",
       "mood": "chaos",
       "pause": 0.1
      },
      {
-      "text": "Then Mia looked at me and said the nicest thing anyone has ever told me.",
-      "mood": "wonder",
+      "text": "What a handsome boy.",
+      "mood": "chaos",
+      "pause": 0.1,
+      "speaker": "mayor",
+      "pitch": -3,
+      "emotion": "proud"
+     },
+     {
+      "text": "He went straight up and got stuck in his own net. Then Mia looked at me and said the nicest thing anyone has ever told me.",
+      "mood": "chaos",
       "pause": 0.1
      },
      {
@@ -135,7 +171,15 @@
       "mood": "hush",
       "pause": 0.1,
       "speaker": "mia",
-      "pitch": 2
+      "pitch": 2,
+      "emotion": "whisper"
+     },
+     {
+      "text": "Wait. Me?",
+      "mood": "hush",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "surprised"
      },
      {
       "text": "I shot up like a rocket. Past the clock tower. Past the mayor. I grabbed Pickle and floated back down.",
@@ -585,7 +629,7 @@
      }
     },
     {
-     "at": "She said",
+     "at": "You have very",
      "place": "living",
      "cast": [
       {
@@ -871,7 +915,7 @@
      }
     },
     {
-     "at": "The mayor said",
+     "at": "The mayor tried",
      "place": "plazaEast",
      "sky": "afternoon",
      "cast": [
@@ -884,6 +928,26 @@
      "cam": {
       "size": "medium",
       "angle": 10
+     }
+    },
+    {
+     "at": "What a handsome",
+     "place": "plazaEast",
+     "sky": "afternoon",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "proud",
+       "do": "talk"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "mayor"
+      ],
+      "angle": -20,
+      "move": "zoom"
      }
     },
     {
@@ -1002,6 +1066,23 @@
        "mia"
       ],
       "move": "zoom"
+     }
+    },
+    {
+     "at": "Wait. Me?",
+     "place": "plaza",
+     "sky": "afternoon",
+     "cast": [
+      {
+       "who": "me",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "move": "push",
+      "speed": 1.6
      }
     },
     {
