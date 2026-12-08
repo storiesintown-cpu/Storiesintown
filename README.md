@@ -25,7 +25,7 @@ Ogni giorno GitHub Actions crea un video di 62–70 secondi in inglese (stile a 
 | --- | --- |
 | Canale YouTube, Google Cloud (API), TikTok, Instagram | La **nuova email per i social** |
 | AdSense (pagamenti YouTube) | È uno solo per persona: se ne hai già uno, collega quello; altrimenti crealo con l'email social |
-| Repository GitHub | Il tuo account **Yundial** (repository privato) |
+| Repository GitHub | Account `storiesintown-cpu`, repository privato `Storiesintown` |
 | Bot Telegram | Il tuo Telegram personale |
 | Claude | Resta sull'account attuale. I collegamenti si fanno con login separati, quindi l'email di Claude non conta |
 
@@ -33,8 +33,8 @@ Ogni giorno GitHub Actions crea un video di 62–70 secondi in inglese (stile a 
 
 ### 1. Repository
 
-- [ ] Crea su GitHub (account Yundial) un repository **privato** vuoto chiamato `in-this-town`.
-- [ ] Il modo più facile: dimmelo in chat e lo riempio io con questi file. In alternativa, caricali tu con "Add file → Upload files".
+- [x] Repository privato `storiesintown-cpu/Storiesintown` (fatto).
+- [x] File caricati da Claude.
 
 ### 2. Bot Telegram
 
