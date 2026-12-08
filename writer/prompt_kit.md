@@ -75,6 +75,13 @@ Always cast the narrator as `me` with exactly this look:
 6. Every story must feel new: a new rule (never one from the used list), a different twist, different places and people.
    YouTube does not monetize mass-produced, repetitive videos.
 
+## Skills to use (if your session has them)
+
+Load `stories-in-town` (channel rules), `short-drama-hook-engineering` (hooks and cliffhangers between parts) and
+`storyboard-shot-design` / `shot-size-and-angle-language` (shot variety) before writing. Where they disagree with this
+brief on length or file format, this brief wins: the engine needs these exact formats, and every video must pass one minute.
+Series parts get a "PART x/y" label on screen automatically: don't add it yourself.
+
 ## Check before saving
 
 `python -m pipeline.validate --deep data/stories/<id>.json` builds each part with fake timing and runs the engine's audit.

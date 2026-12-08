@@ -1,33 +1,960 @@
 {
-  "id": "S0002",
-  "rule": "In this town, it rains only on people who lie.",
-  "title": "In this town, it only rains on liars",
-  "description": "One tiny lie and the clouds find you. #inthistown #shorts #animation #funny",
-  "hashtags": ["#inthistown", "#shorts", "#animation", "#funny", "#story"],
-  "parts": [
+ "id": "S0002",
+ "engine": "kit",
+ "rule": "In this town, every lie puts a grey cloud over your head.",
+ "title": "In this town, every lie puts a cloud over your head",
+ "description": "Lie once and a grey cloud follows you around. So why do I carry an umbrella every day?",
+ "hashtags": [
+  "#lies",
+  "#honesty",
+  "#umbrella",
+  "#cloud",
+  "#bestfriend"
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "parts": 1,
+   "story": {
+    "title": "In This Town, Every Lie Puts A Cloud Over Your Head",
+    "rule": "In this town, every lie puts a grey cloud over your head.",
+    "cast": {
+     "me": {
+      "build": "kid",
+      "shirt": "#f77f00",
+      "front": "hoodie",
+      "frontAcc": "#ffffff",
+      "pants": "#343a40",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "messy",
+      "hairColor": "#3b2414",
+      "faceStyle": {
+       "glasses": "#111111",
+       "freckles": 1
+      }
+     },
+     "theo": {
+      "preset": "theo"
+     },
+     "baker": {
+      "preset": "baker"
+     },
+     "mayor": {
+      "preset": "mayor"
+     }
+    },
+    "captionMerge": [
+     [
+      "nineteen eighty",
+      "1980"
+     ]
+    ],
+    "tail": 1.5,
+    "paragraphs": [
+     {
+      "text": "In this town, every lie puts a grey cloud over your head.",
+      "mood": "playful"
+     },
+     {
+      "text": "Tell your friend her haircut looks amazing? Little cloud. Say you're five minutes away? Big cloud.",
+      "mood": "playful"
+     },
+     {
+      "text": "So everybody here is painfully, brutally honest.",
+      "mood": "playful",
+      "pause": 0.5
+     },
+     {
+      "text": "The baker gave me a slice of his new cake.",
+      "mood": "light"
+     },
+     {
+      "text": "Be honest. Do you love it?",
+      "mood": "light",
+      "speaker": "baker",
+      "pitch": -2,
+      "pause": 0.4
+     },
+     {
+      "text": "I said it tasted like a wet sock. He cried a little. But no cloud.",
+      "mood": "light",
+      "pause": 0.5
+     },
+     {
+      "text": "In nineteen eighty, the mayor promised free cake forever. His cloud is still up there.",
+      "mood": "flashback",
+      "pause": 0.5
+     },
+     {
+      "text": "And me? I carry an umbrella. Every single day.",
+      "mood": "light",
+      "pause": 0.6
+     },
+     {
+      "text": "Nobody knew why. Then my best friend Theo asked me the big question.",
+      "mood": "trouble"
+     },
+     {
+      "text": "Did you eat my birthday cake?",
+      "mood": "trouble",
+      "speaker": "theo",
+      "pitch": 3,
+      "pause": 0.4
+     },
+     {
+      "text": "I said, no. Never. Not me.",
+      "mood": "chaos"
+     },
+     {
+      "text": "The sky went dark. The whole plaza stopped and looked up.",
+      "mood": "chaos"
+     },
+     {
+      "text": "It was the biggest cloud this town has ever seen.",
+      "mood": "wonder",
+      "pause": 0.5
+     },
+     {
+      "text": "So I opened my umbrella and said, okay. It was me. Just like that, the cloud was gone.",
+      "mood": "light",
+      "pause": 0.5
+     },
+     {
+      "text": "Now Theo says I'm the most honest guy in town. Follow for more towns. That part is true.",
+      "mood": "ending",
+      "pause": 0.4
+     }
+    ]
+   },
+   "shots": [
     {
-      "part": 1, "parts": 1,
-      "cast": {"hero": "me", "a": "biz", "b": "chef", "c": "girl", "d": "mayor"},
-      "setting": {"time": "day", "weather": "rain", "location": "street"},
-      "mood": "chill",
-      "beats": [
-        {"shot": "establishing", "crowd": "walk", "line": "In this town, it only rains on people who lie."},
-        {"shot": "wide", "crowd": "walk", "line": "So everybody here is very, very honest.", "key": true},
-        {"shot": "two", "who": ["a", "b"], "speaker": "b", "voice": "b", "line": "Do you like my new soup?"},
-        {"shot": "two", "who": ["a", "b"], "speaker": "a", "voice": "a", "emotion": "sad", "line": "Honestly? It tastes like a wet sock."},
-        {"shot": "closeup", "who": "b", "emotion": "sad", "line": "Painful. But dry."},
-        {"shot": "track", "who": "c", "action": "walk", "line": "Kids never say the dog ate their homework."},
-        {"shot": "closeup", "who": "c", "emotion": "smug", "voice": "c", "line": "I just did not do it."},
-        {"shot": "hero_vs_crowd", "who": "hero", "crowd": "walk", "line": "And then there's me.", "key": true},
-        {"shot": "closeup", "who": "hero", "emotion": "neutral", "line": "I carry an umbrella. Every day."},
-        {"shot": "two", "who": ["hero", "c"], "speaker": "c", "voice": "c", "line": "Why do you need an umbrella?"},
-        {"shot": "two", "who": ["hero", "c"], "speaker": "hero", "voice": "hero", "emotion": "smug", "line": "No reason. I love you all."},
-        {"shot": "wide", "crowd": "idle", "who": "hero", "hero_action": "idle", "emotion": "shock", "line": "That one cost me a whole week of thunder."},
-        {"shot": "closeup", "who": "d", "emotion": "smug", "voice": "d", "line": "Vote for me. I will lower your taxes."},
-        {"shot": "wide", "crowd": "panic", "line": "That day, the whole town flooded.", "key": true},
-        {"shot": "track", "who": "d", "action": "panic", "line": "The mayor still hasn't found his car."},
-        {"shot": "closeup", "who": "hero", "emotion": "smug", "line": "Good thing I brought the umbrella."}
+     "place": "plaza",
+     "sky": "day",
+     "cam": {
+      "size": "xwide",
+      "move": "push"
+     },
+     "extras": 4
+    },
+    {
+     "at": "every lie",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk1",
+       "at": "left",
+       "face": "talk",
+       "do": "talk",
+       "look": "folk4",
+       "then": [
+        {
+         "at": "cloud",
+         "face": "sheepish",
+         "do": "shrug"
+        }
+       ]
+      },
+      {
+       "who": "folk4",
+       "at": "right",
+       "face": "smile"
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "cloud",
+       "on": "folk1",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 1.0
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     }
+    },
+    {
+     "at": "Tell your friend",
+     "place": "street",
+     "cast": [
+      {
+       "who": "folk2",
+       "at": "left",
+       "face": "grin",
+       "do": "talk",
+       "look": "folk7"
+      },
+      {
+       "who": "folk7",
+       "at": "right",
+       "face": "happy"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "Little cloud.",
+     "place": "street",
+     "cast": [
+      {
+       "who": "folk2",
+       "face": "sheepish",
+       "do": "shrug"
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "Little",
+       "on": "folk2",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 0.8
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 10
+     }
+    },
+    {
+     "at": "Say you're five",
+     "place": "plazaSouth",
+     "cast": [
+      {
+       "who": "folk5",
+       "face": "smile",
+       "do": "hold"
+      }
+     ],
+     "props": [
+      {
+       "kind": "phone",
+       "hold": "folk5"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "Big cloud.",
+     "place": "plazaSouth",
+     "cast": [
+      {
+       "who": "folk5",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "Big",
+       "on": "folk5",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 1.8
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "height": "low",
+      "angle": -10
+     }
+    },
+    {
+     "at": "So everybody",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk3",
+       "at": "left",
+       "face": "meh",
+       "do": "nod"
+      },
+      {
+       "who": "folk9",
+       "at": "right",
+       "face": "meh",
+       "do": "nod"
+      }
+     ],
+     "crowd": {
+      "n": 5,
+      "where": "behind",
+      "face": "meh"
+     },
+     "cam": {
+      "size": "wide",
+      "angle": -20
+     }
+    },
+    {
+     "at": "brutally honest",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk3",
+       "at": "left",
+       "face": "talk",
+       "do": "point",
+       "look": "folk9"
+      },
+      {
+       "who": "folk9",
+       "at": "right",
+       "face": "sad",
+       "then": [
+        {
+         "at": "honest",
+         "face": "cry",
+         "do": "cry"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 25
+     }
+    },
+    {
+     "at": "The baker gave",
+     "place": "bakeryIn",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "smile",
+       "look": "cam"
+      },
+      {
+       "who": "baker",
+       "at": "counter",
+       "face": "proud",
+       "do": "present"
+      }
+     ],
+     "props": [
+      {
+       "kind": "cake",
+       "hold": "baker",
+       "dy": 0.1
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 10
+     }
+    },
+    {
+     "at": "Be honest.",
+     "place": "bakeryIn",
+     "cast": [
+      {
+       "who": "baker",
+       "at": "counter",
+       "face": "talk",
+       "do": "present"
+      }
+     ],
+     "props": [
+      {
+       "kind": "cake",
+       "hold": "baker",
+       "dy": 0.1
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "baker"
+      ],
+      "angle": -15,
+      "move": "push"
+     }
+    },
+    {
+     "at": "I said it tasted",
+     "place": "bakeryIn",
+     "cast": [
+      {
+       "who": "me",
+       "face": "meh",
+       "do": "talk",
+       "look": "cam"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 20
+     }
+    },
+    {
+     "at": "He cried",
+     "place": "bakeryIn",
+     "cast": [
+      {
+       "who": "baker",
+       "at": "counter",
+       "face": "cry",
+       "do": "cry"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "But no cloud.",
+     "place": "bakeryIn",
+     "cast": [
+      {
+       "who": "me",
+       "face": "proud",
+       "do": "pointUp"
+      }
+     ],
+     "fx": [
+      {
+       "type": "sparkle",
+       "at": "no",
+       "on": "me",
+       "part": "above"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "height": "low",
+      "angle": 15
+     }
+    },
+    {
+     "at": "In nineteen eighty",
+     "place": "townhall",
+     "look": "flashback",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "grin",
+       "do": "talk"
+      }
+     ],
+     "crowd": {
+      "n": 6,
+      "where": "front",
+      "face": "happy",
+      "do": "cheer"
+     },
+     "cam": {
+      "size": "wide",
+      "on": [
+       "mayor"
       ]
+     }
+    },
+    {
+     "at": "free cake",
+     "place": "townhall",
+     "look": "flashback",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "proud",
+       "do": "present"
+      }
+     ],
+     "props": [
+      {
+       "kind": "cake",
+       "hold": "mayor",
+       "dy": 0.1
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "His cloud",
+     "place": "plazaEast",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "sad",
+       "do": "idle"
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "cloud",
+       "on": "mayor",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 1.5
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "height": "low",
+      "angle": -15
+     }
+    },
+    {
+     "at": "And me?",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "meh",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "move": "push"
+     }
+    },
+    {
+     "at": "I carry an umbrella",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "proud",
+       "do": "present"
+      }
+     ],
+     "props": [
+      {
+       "id": "umb",
+       "kind": "umbrella",
+       "hold": "me",
+       "hand": "L",
+       "dy": 0.4
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -25
+     }
+    },
+    {
+     "at": "Every single day.",
+     "place": "street",
+     "sky": "day",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "to": "center",
+       "move": "walk",
+       "face": "smug",
+       "do": "hold"
+      }
+     ],
+     "props": [
+      {
+       "id": "umb",
+       "kind": "umbrella",
+       "hold": "me",
+       "hand": "L",
+       "dy": 0.4
+      }
+     ],
+     "extras": 3,
+     "cam": {
+      "size": "wide",
+      "move": "follow"
+     }
+    },
+    {
+     "at": "Nobody knew why.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk6",
+       "at": "left",
+       "face": "worried",
+       "do": "think"
+      },
+      {
+       "who": "folk10",
+       "at": "right",
+       "face": "meh",
+       "do": "shrug"
+      }
+     ],
+     "fx": [
+      {
+       "type": "question",
+       "at": "why",
+       "on": "folk6",
+       "part": "above",
+       "until": "Then"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -25
+     }
+    },
+    {
+     "at": "my best friend Theo",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "smile",
+       "look": "theo"
+      },
+      {
+       "who": "theo",
+       "at": "right",
+       "face": "happy",
+       "do": "wave",
+       "then": [
+        {
+         "at": "question",
+         "face": "determined",
+         "do": "point",
+         "look": "me"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "Did you eat",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "theo",
+       "face": "angry",
+       "do": "hips",
+       "look": "me"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "theo"
+      ],
+      "angle": 20,
+      "move": "push"
+     }
+    },
+    {
+     "at": "I said, no.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sheepish",
+       "do": "no",
+       "then": [
+        {
+         "at": "Never",
+         "face": "smile"
+        },
+        {
+         "at": "Not me",
+         "face": "grin",
+         "do": "shrug"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "Not",
+       "on": "me",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 1.2
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -20
+     }
+    },
+    {
+     "at": "The sky went dark.",
+     "place": "plaza",
+     "sky": "dusk",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "gasp",
+       "do": "shock"
+      },
+      {
+       "who": "theo",
+       "at": "right",
+       "face": "gasp"
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "dark",
+       "on": "me",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 2.5
+      },
+      {
+       "type": "shake",
+       "at": "dark",
+       "amount": 0.6
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -10
+     }
+    },
+    {
+     "at": "The whole plaza",
+     "place": "plaza",
+     "sky": "dusk",
+     "cast": [
+      {
+       "who": "me",
+       "face": "scared",
+       "do": "scared"
+      }
+     ],
+     "crowd": {
+      "n": 10,
+      "where": "around",
+      "face": "wow",
+      "do": "pointUp"
+     },
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "whole",
+       "on": "me",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 3
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "on": "crowd",
+      "height": "low"
+     }
+    },
+    {
+     "at": "biggest cloud",
+     "place": "plaza",
+     "sky": "dusk",
+     "whoosh": true,
+     "cast": [
+      {
+       "who": "me",
+       "face": "scared",
+       "do": "scared"
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "biggest",
+       "on": "me",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 4.5
+      },
+      {
+       "type": "shake",
+       "at": "biggest",
+       "amount": 0.8
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "height": "low",
+      "move": "pull"
+     }
+    },
+    {
+     "at": "So I opened",
+     "place": "plaza",
+     "sky": "dusk",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sheepish",
+       "do": "present"
+      }
+     ],
+     "props": [
+      {
+       "id": "umb",
+       "kind": "umbrella",
+       "hold": "me",
+       "hand": "L",
+       "dy": 0.4
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "So",
+       "on": "me",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 4
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -25
+     }
+    },
+    {
+     "at": "It was me.",
+     "place": "plaza",
+     "sky": "dusk",
+     "cast": [
+      {
+       "who": "theo",
+       "at": "left",
+       "face": "angry",
+       "do": "hips",
+       "look": "me"
+      },
+      {
+       "who": "me",
+       "at": "right",
+       "face": "sheepish",
+       "do": "hold",
+       "look": "theo"
+      }
+     ],
+     "props": [
+      {
+       "id": "umb",
+       "kind": "umbrella",
+       "hold": "me",
+       "hand": "L",
+       "dy": 0.4
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "It",
+       "on": "me",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 4,
+       "until": "gone"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "the cloud was gone",
+     "place": "plaza",
+     "sky": "day",
+     "cast": [
+      {
+       "who": "me",
+       "face": "happy",
+       "do": "cheer"
+      }
+     ],
+     "fx": [
+      {
+       "type": "sparkle",
+       "at": "gone",
+       "on": "me",
+       "part": "above"
+      },
+      {
+       "type": "flash",
+       "at": "gone",
+       "amount": 0.5
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "height": "low",
+      "angle": 10
+     }
+    },
+    {
+     "at": "Now Theo says",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "theo",
+       "at": "left",
+       "face": "laugh",
+       "do": "clap",
+       "look": "me"
+      },
+      {
+       "who": "me",
+       "at": "right",
+       "face": "proud",
+       "do": "hips"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "Follow for more towns.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "face": "grin",
+       "do": "point",
+       "then": [
+        {
+         "at": "true",
+         "face": "smug",
+         "do": "nod"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "move": "push"
+     }
     }
-  ]
+   ]
+  }
+ ]
 }

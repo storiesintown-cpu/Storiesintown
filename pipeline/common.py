@@ -39,12 +39,29 @@ def in_actions(): return os.environ.get("GITHUB_ACTIONS") == "true"
 def gh(*args, check=True):
     return subprocess.run(["gh", *args], check=check, capture_output=True, text=True)
 
-def store_video(path):
-    """Keep the rendered file as a GitHub release asset (Actions) or locally."""
+RENDERS = os.path.join(ROOT, "data", "renders.json")
+
+def _renders():
+    try: return json.load(open(RENDERS))
+    except Exception: return {}
+
+def store_video(path, h=None):
+    """Keep the rendered file as a GitHub release asset (Actions) or locally.
+    With a hash, data/renders.json remembers it (saved even when the run fails) so a later run can reuse this render."""
     if not in_actions(): return
     if gh("release", "view", RELEASE_TAG, check=False).returncode != 0:
         gh("release", "create", RELEASE_TAG, "-t", "Rendered videos", "-n", "Storage for rendered videos (auto).")
     gh("release", "upload", RELEASE_TAG, path, "--clobber")
+    if h:
+        r = _renders(); r[os.path.splitext(os.path.basename(path))[0]] = h
+        json.dump(r, open(RENDERS, "w"), indent=1, sort_keys=True)
+
+def reuse_video(vid, h):
+    """True (and the file in out/) if the release already holds a render of exactly this part."""
+    if not in_actions() or _renders().get(vid) != h: return False
+    os.makedirs(OUT, exist_ok=True)
+    gh("release", "download", RELEASE_TAG, "-p", vid + ".mp4", "-D", OUT, "--clobber", check=False)
+    return os.path.exists(os.path.join(OUT, vid + ".mp4"))
 
 def fetch_video(vid):
     path = os.path.join(OUT, vid + ".mp4")
@@ -55,4 +72,7 @@ def fetch_video(vid):
     return path
 
 def drop_video(vid):
-    if in_actions(): gh("release", "delete-asset", RELEASE_TAG, vid + ".mp4", "-y", check=False)
+    if in_actions():
+        gh("release", "delete-asset", RELEASE_TAG, vid + ".mp4", "-y", check=False)
+        r = _renders()
+        if r.pop(vid, None): json.dump(r, open(RENDERS, "w"), indent=1, sort_keys=True)

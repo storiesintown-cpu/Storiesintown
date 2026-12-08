@@ -24,8 +24,16 @@ def render_job(job, seed=0):
     vid = C.video_id(job["story"], job["part"])
     out = os.path.join(C.OUT, vid + ".mp4")
     if "story" in job["data"]:  # kit engine (Three.js + HyperFrames)
-        from .kit_render import render
-        dur = render(job["data"], out)
+        from .kit_render import render, part_hash, deliver
+        h = part_hash(job["data"])
+        if C.reuse_video(vid, h):  # same story already rendered by an earlier (failed) run
+            print(f"reusing the stored render of {vid}")
+            deliver(out, job["data"], label=False)  # older renders may still be too big for Telegram
+            dur = float(__import__("subprocess").run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                        "-of", "csv=p=0", out], capture_output=True, text=True).stdout.strip() or 0)
+        else:
+            dur = render(job["data"], out)
+        job["hash"] = h
     else:
         dur = render_part(job["data"], out, job["prev"], seed=seed)
     return vid, out, dur
@@ -52,7 +60,7 @@ def run(local=False, force=False, story=None):
     print(f"rendered {vid} {dur:.1f}s")
     if local: return path
     from . import telegram
-    C.store_video(path)
+    C.store_video(path, job.get("hash"))
     msg = telegram.send_video(path, caption(job, 0), vid)
     st["pending"].append({"vid": vid, "story": job["story"], "part": job["part"], "seed": 0,
                           "message_id": msg["message_id"], "title": title_for(job), "created": C.now()})
