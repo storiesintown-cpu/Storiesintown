@@ -177,18 +177,42 @@ def align(found, text):
     return out
 
 
-def make_edge(i, paras, voice, rate, pitch):
+# emotion -> (rate %, pitch Hz, volume %) added to the base settings: natural, never cartoonish
+EMOTION = {"surprised": (10, 12, 0), "excited": (10, 9, 5), "happy": (5, 6, 0), "scared": (12, 14, -5),
+           "angry": (4, -2, 10), "shout": (6, 2, 15), "sad": (-12, -6, -5), "whisper": (-6, -2, -30),
+           "nervous": (14, 8, -5), "proud": (-2, 3, 5), "deadpan": (-4, -3, 0), "creepy": (-18, -14, -5)}
+
+def _num(v, unit):
+    m = re.match(r"\s*([+-]?\d+(?:\.\d+)?)", str(v or "0"))
+    return float(m.group(1)) if m else 0.0
+
+def para_voice(story, p, voice, rate, pitch):
+    """Voice, rate, pitch and volume for one paragraph: the speaker's own Edge voice (story "voices") plus its emotion."""
+    v = (story.get("voices") or {}).get(p.get("speaker")) if p.get("speaker") else None
+    r, ph, vol = _num(rate, "%"), _num(pitch, "Hz"), 0.0
+    if isinstance(v, str):
+        voice, r, ph = v, r - 10, 0.0          # characters talk a little calmer than the hyped narrator
+    elif isinstance(v, dict):
+        voice = v.get("name", voice); r = _num(v.get("rate", f"{r - 10}%"), "%"); ph = _num(v.get("pitch", "0Hz"), "Hz")
+    e = EMOTION.get(p.get("emotion"), (0, 0, 0))
+    r, ph, vol = r + e[0], ph + e[1], vol + e[2]
+    f = lambda x, u: f"{'+' if x >= 0 else '-'}{abs(int(round(x)))}{u}"
+    return voice, f(r, "%"), f(ph, "Hz"), f(vol, "%")
+
+
+def make_edge(i, paras, voice, rate, pitch, story=None):
     import asyncio
     import edge_tts
     text = paras[i]["text"]
+    voice, rate, pitch, volume = para_voice(story or {}, paras[i], voice, rate, pitch)
     mp3 = os.path.join(VO, "p%02d.mp3" % (i + 1))
     found = []
 
     async def go():
         try:
-            c = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, boundary="WordBoundary")
+            c = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, volume=volume, boundary="WordBoundary")
         except TypeError:  # older edge-tts: word boundaries are the default
-            c = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch)
+            c = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, volume=volume)
         with open(mp3, "wb") as f:
             async for ch in c.stream():
                 if ch["type"] == "audio":
@@ -240,7 +264,7 @@ def main():
         pid = "p%02d" % (i + 1)
         meta = os.path.join(VO, pid + ".json")
         old = json.load(open(meta, encoding="utf-8")) if os.path.exists(meta) else None
-        redo = a.force or pid in only or not old or old.get("text") != p["text"]
+        redo = a.force or pid in only or not old or old.get("text") != p["text"] or old.get("v") != repr(para_voice(story, p, a.edge_voice, a.rate, a.pitch))
         if only and pid not in only:
             redo = False if old else redo
         if redo:
@@ -248,7 +272,7 @@ def main():
                 f, words = make_eleven(i, paras, story); chars += len(p["text"])
             elif a.engine == "edge":
                 try:
-                    f, words = make_edge(i, paras, a.edge_voice, a.rate, a.pitch)
+                    f, words = make_edge(i, paras, a.edge_voice, a.rate, a.pitch, story)
                 except Exception as e:
                     print(f"  {pid}: Edge voice unavailable ({str(e)[:100]}), using Kokoro instead")
                     f, words = speed_up(*make_local(i, paras, a.voice), a.speed)
@@ -262,7 +286,7 @@ def main():
             if not words:
                 raise SystemExit(f"{pid}: no words came back")
             keep = speech_end(f, words[-1][0])
-            json.dump({"file": os.path.basename(f), "text": p["text"], "words": words, "keep": keep}, open(meta, "w", encoding="utf-8"), indent=1)
+            json.dump({"file": os.path.basename(f), "text": p["text"], "words": words, "keep": keep, "v": repr(para_voice(story, p, a.edge_voice, a.rate, a.pitch))}, open(meta, "w", encoding="utf-8"), indent=1)
             made += 1
         m = json.load(open(meta, encoding="utf-8"))
         w = m["words"]

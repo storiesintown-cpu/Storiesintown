@@ -80,6 +80,45 @@ Always cast the narrator as `me` with exactly this look:
 6. Every story must feel new: a new rule (never one from the used list), a different twist, different places and people.
    YouTube does not monetize mass-produced, repetitive videos.
 
+## Dialogue and emotion (every part)
+
+The hero narrates, but the town TALKS. Each part has **3–6 direct lines** (own paragraph with `speaker`, under ten words),
+with at least one real exchange between the hero and someone else. Natural, never overacted:
+
+- `"emotion"` on a paragraph changes how it is spoken: `surprised`, `excited`, `happy`, `scared`, `angry`, `shout`, `sad`,
+  `whisper`, `nervous`, `proud`, `deadpan`, `creepy`. Use it on about half of the direct lines and on one or two narrator
+  moments, not everywhere.
+- The hero speaks out loud too: `"speaker": "me"` (same narrator voice) with an emotion, e.g. "Wait. What?" (surprised).
+- **Reaction beat**, once or twice per part: after something surprising, cut to a close shot of the hero (or the listener)
+  with `"cam": {"size": "close", "move": "push", "speed": 1.6}`, `face` `gasp`/`wow`/`scared`, `do` `shock`, and
+  optionally a tiny line ("Oh." / "No way.") with an emotion.
+- Every speaking character gets an own voice in the story's `"voices"` (never one for `me`): kids `"en-US-AnaNeural"`;
+  women `"en-US-JennyNeural"`, `"en-US-AriaNeural"`, `"en-US-MichelleNeural"`, `"en-GB-SoniaNeural"`; men
+  `"en-US-GuyNeural"`, `"en-US-ChristopherNeural"`, `"en-US-EricNeural"`, `"en-US-RogerNeural"`, `"en-GB-RyanNeural"`.
+  A dict sets more: elders `{"name": "en-US-JennyNeural", "pitch": "-10Hz", "rate": "-8%"}`, monsters
+  `{"name": "en-US-GuyNeural", "pitch": "-30Hz", "rate": "-15%"}` (+ emotion `creepy`). Same voice for a character in every part.
+
+## Stories: go wide
+
+Don't stay on everyday rules (sleep, honesty, compliments). Mix genres, never the same kind twice in a row, and use the
+big ones above all for the 2- and 3-part series:
+
+- **Superpowers and power classes**: everyone gets a power at twelve; power ranks over heads (`label` "CLASS S"); the hero's
+  power looks useless until it isn't.
+- **Fantasy**: dragons, magic eggs that hatch something different for each person, wizards, cursed objects, wishes.
+- **The visitor**: a monster that comes every night / every week / once a year, does its thing, and nobody has ever beaten
+  it. The hero tries. The hero may win, may lose, may make it worse.
+- **Surreal / sci-fi**: gravity, time, clones, swapped bodies, a town that moves, a door to somewhere else.
+- **Spooky**: things in the dark, rules you must never break.
+- **Everyday absurd**: the classic "In this town" rules, still welcome.
+
+Endings vary: happy, bittersweet, a twist, a dark joke, the hero losing. Not every story needs the good guys winning.
+How the kit shows the big stuff: a monster or giant is a custom cast member (`build` tall/round, `s` 2.5–4 in its shots,
+dark colours, `evil`/`angry` face, red `glow` on the face, `smoke`/`fire`, `sky` night, `dark`/`shake` effects); powers are
+`glow`, `fire`, `float`, `speed`, `grow`, `shrink`, `spin`, `vanish`/`appear`; a magic egg is a white `ball` prop with
+`twinkle`/`glow`; dragons and other creatures need `assets/lib/custom.js` (`references/custom.md`), use them in series where
+the payoff is worth it.
+
 ## Music
 
 Set `"music"` in each part's story to the family that fits the whole story: `"tense"` (scary, anxious, the viewer

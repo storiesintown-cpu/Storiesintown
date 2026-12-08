@@ -60,6 +60,15 @@
      ]
     ],
     "tail": 0.9,
+    "music": "fun_main",
+    "voices": {
+     "baker": {
+      "name": "en-US-GuyNeural",
+      "pitch": "-10Hz",
+      "rate": "+0%"
+     },
+     "theo": "en-US-AnaNeural"
+    },
     "paragraphs": [
      {
       "text": "In this town, every lie puts a grey cloud over your head.",
@@ -91,7 +100,8 @@
       "mood": "light",
       "pause": 0.1,
       "speaker": "baker",
-      "pitch": -2
+      "pitch": -2,
+      "emotion": "happy"
      },
      {
       "text": "I said it tasted like a wet sock. He cried a little. But no cloud.",
@@ -123,12 +133,20 @@
       "mood": "trouble",
       "pause": 0.1,
       "speaker": "theo",
-      "pitch": 3
+      "pitch": 3,
+      "emotion": "angry"
      },
      {
-      "text": "Now, I could have said yes. I could have said sorry. Instead, I said, no. Never. Not me. I was home all day.",
+      "text": "Now, I could have said yes. I could have said sorry. Instead, I said...",
       "mood": "chaos",
       "pause": 0.1
+     },
+     {
+      "text": "No. Never. Not me. I was home all day.",
+      "mood": "chaos",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "nervous"
      },
      {
       "text": "The sky went dark. Dogs started barking. The whole plaza stopped and looked up.",
@@ -141,9 +159,24 @@
       "pause": 0.1
      },
      {
+      "text": "Oh no.",
+      "mood": "wonder",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "scared"
+     },
+     {
       "text": "So I opened my umbrella and said, okay. It was me. I ate the cake. All of it.",
       "mood": "light",
       "pause": 0.1
+     },
+     {
+      "text": "All of it?",
+      "mood": "light",
+      "pause": 0.1,
+      "speaker": "theo",
+      "pitch": 3,
+      "emotion": "surprised"
      },
      {
       "text": "And just like that, the cloud was gone.",
@@ -988,8 +1021,13 @@
       {
        "who": "me",
        "face": "grin",
-       "do": "no",
+       "do": "talk",
        "then": [
+        {
+         "at": "No.",
+         "face": "sheepish",
+         "do": "no"
+        },
         {
          "at": "Never",
          "face": "smile",
@@ -1206,6 +1244,34 @@
      }
     },
     {
+     "at": "Oh no.",
+     "place": "plaza",
+     "sky": "dusk",
+     "cast": [
+      {
+       "who": "me",
+       "face": "gasp",
+       "do": "scared",
+       "look": "cam"
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "Oh",
+       "on": "me",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 4.5
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "move": "push",
+      "speed": 1.6
+     }
+    },
+    {
      "at": "So I opened",
      "place": "plaza",
      "sky": "dusk",
@@ -1291,18 +1357,56 @@
      "sky": "dusk",
      "cast": [
       {
+       "who": "me",
+       "face": "sheepish",
+       "do": "shrug",
+       "look": "cam"
+      }
+     ],
+     "props": [
+      {
+       "id": "umb",
+       "kind": "umbrella",
+       "hold": "me",
+       "hand": "L",
+       "dy": 0.4
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "All",
+       "on": "me",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 4
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 15
+     }
+    },
+    {
+     "at": "All of it?",
+     "nth": 1,
+     "place": "plaza",
+     "sky": "dusk",
+     "cast": [
+      {
        "who": "theo",
-       "face": "shout",
-       "do": "angry",
+       "face": "wow",
+       "do": "shock",
        "look": "cam"
       }
      ],
      "cam": {
-      "size": "xclose",
+      "size": "close",
       "on": [
        "theo"
       ],
-      "move": "shake"
+      "move": "push",
+      "speed": 1.6
      }
     },
     {
