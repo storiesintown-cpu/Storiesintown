@@ -96,6 +96,10 @@
     ],
     "tail": 0.9,
     "music": "fun",
+    "voices": {
+     "mayor": "en-US-RogerNeural",
+     "nora": "en-US-AnaNeural"
+    },
     "paragraphs": [
      {
       "text": "In this town, whatever you say out loud floats over your head for the rest of the day.",
@@ -113,7 +117,20 @@
       "pause": 0.1
      },
      {
-      "text": "In nineteen ninety-nine, the mayor said oops in the middle of his big speech. We still call him Mayor Oops.",
+      "text": "In nineteen ninety-nine, in the middle of his big speech, the mayor said,",
+      "mood": "flashback",
+      "pause": 0.1
+     },
+     {
+      "text": "Oops.",
+      "mood": "flashback",
+      "pause": 0.1,
+      "speaker": "mayor",
+      "pitch": -3,
+      "emotion": "nervous"
+     },
+     {
+      "text": "We still call him Mayor Oops.",
       "mood": "flashback",
       "pause": 0.1
      },
@@ -158,6 +175,13 @@
       "pause": 0.1
      },
      {
+      "text": "Wait. What?",
+      "mood": "hush",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "surprised"
+     },
+     {
       "text": "I didn't remember any cake. But I did have frosting on my pillow.",
       "mood": "trouble",
       "pause": 0.1
@@ -166,6 +190,21 @@
       "text": "Then someone knocked on our door.",
       "mood": "trouble",
       "pause": 0.1
+     },
+     {
+      "text": "Open up.",
+      "mood": "trouble",
+      "pause": 0.1,
+      "speaker": "mayor",
+      "pitch": -3,
+      "emotion": "angry"
+     },
+     {
+      "text": "Nobody's home.",
+      "mood": "trouble",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "whisper"
      },
      {
       "text": "Want part two? Comment part two!",
@@ -442,7 +481,7 @@
      }
     },
     {
-     "at": "said oops",
+     "at": "the mayor said",
      "place": "townhall",
      "look": "flashback",
      "cast": [
@@ -455,7 +494,7 @@
      "fx": [
       {
        "type": "bubble",
-       "at": "oops",
+       "at": "Oops",
        "on": "mayor",
        "text": "OOPS"
       }
@@ -1097,6 +1136,30 @@
      }
     },
     {
+     "at": "Wait. What?",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "me",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "me",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -25,
+      "move": "push",
+      "speed": 1.6
+     }
+    },
+    {
      "at": "I didn't remember",
      "place": "bedroom",
      "cast": [
@@ -1182,6 +1245,52 @@
      }
     },
     {
+     "at": "Open up.",
+     "place": "living",
+     "cast": [
+      {
+       "who": "me",
+       "face": "scared",
+       "do": "scared"
+      }
+     ],
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "me",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "move": "push",
+      "speed": 1.6
+     }
+    },
+    {
+     "at": "Nobody's home.",
+     "place": "living",
+     "cast": [
+      {
+       "who": "me",
+       "face": "worried",
+       "do": "sneak"
+      }
+     ],
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "Nobody's",
+       "on": "me",
+       "text": "NOBODY'S HOME"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
      "at": "Want part two?",
      "place": "living",
      "cast": [
@@ -1195,7 +1304,7 @@
       {
        "type": "bubble",
        "on": "me",
-       "text": "I ATE THE MAYOR'S CAKE"
+       "text": "NOBODY'S HOME"
       }
      ],
      "cam": {
@@ -1280,6 +1389,10 @@
     "captionMerge": [],
     "tail": 0.9,
     "music": "fun",
+    "voices": {
+     "mayor": "en-US-RogerNeural",
+     "nora": "en-US-AnaNeural"
+    },
     "paragraphs": [
      {
       "text": "Previously, in this town, every word floats over your head, and my sleep-talking confessed to eating the mayor's cake.",
@@ -1287,9 +1400,17 @@
       "pause": 0.1
      },
      {
-      "text": "It was the mayor. I didn't open. Through the door he said, I'll be back at noon.",
+      "text": "It was the mayor. I didn't open. Through the door he said,",
       "mood": "trouble",
       "pause": 0.1
+     },
+     {
+      "text": "I'll be back at noon.",
+      "mood": "trouble",
+      "pause": 0.1,
+      "speaker": "mayor",
+      "pitch": -3,
+      "emotion": "angry"
      },
      {
       "text": "I had four hours to hide a bubble.",
@@ -1341,7 +1462,8 @@
       "mood": "hush",
       "pause": 0.1,
       "speaker": "nora",
-      "pitch": 2
+      "pitch": 2,
+      "emotion": "proud"
      },
      {
       "text": "The mayor walked into a plaza full of bubbles that all said the same thing. He opened his mouth, and his own bubble popped out.",
@@ -1353,7 +1475,15 @@
       "mood": "light",
       "pause": 0.1,
       "speaker": "mayor",
-      "pitch": -3
+      "pitch": -3,
+      "emotion": "deadpan"
+     },
+     {
+      "text": "You what?",
+      "mood": "light",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "surprised"
      },
      {
       "text": "Turns out, we both sleepwalk. We split it at the bakery at midnight. Neither of us remembers.",
@@ -2354,6 +2484,29 @@
      "cam": {
       "size": "full",
       "angle": -15
+     }
+    },
+    {
+     "at": "You what?",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "me",
+       "text": "YOU WHAT?"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "move": "push",
+      "speed": 1.6
      }
     },
     {
