@@ -1,0 +1,178 @@
+[
+ {
+  "place": "plaza",
+  "sky": "day",
+  "cast": [
+   {
+    "who": "me",
+    "face": "happy",
+    "do": "wave",
+    "look": "cam"
+   }
+  ],
+  "cam": {
+   "size": "close",
+   "angle": 15
+  }
+ },
+ {
+  "place": "plaza",
+  "sky": "day",
+  "cast": [
+   {
+    "who": "me",
+    "face": "laugh",
+    "do": "cheer",
+    "look": "cam"
+   }
+  ],
+  "cam": {
+   "size": "full",
+   "angle": 10
+  },
+  "at": "Two"
+ },
+ {
+  "place": "plaza",
+  "sky": "day",
+  "cast": [
+   {
+    "who": "me",
+    "face": "grin",
+    "do": "point",
+    "look": "cam"
+   }
+  ],
+  "cam": {
+   "size": "full",
+   "angle": -15
+  },
+  "at": "Three"
+ },
+ {
+  "place": "plaza",
+  "sky": "day",
+  "cast": [
+   {
+    "who": "theo",
+    "face": "happy",
+    "do": "wave",
+    "look": "cam"
+   }
+  ],
+  "cam": {
+   "size": "full",
+   "angle": -15
+  },
+  "at": "Four"
+ },
+ {
+  "place": "plaza",
+  "sky": "day",
+  "cast": [
+   {
+    "who": "baker",
+    "face": "smile",
+    "do": "present",
+    "look": "cam"
+   }
+  ],
+  "cam": {
+   "size": "full",
+   "angle": 15
+  },
+  "at": "Five"
+ },
+ {
+  "place": "plaza",
+  "sky": "day",
+  "cast": [
+   {
+    "who": "mayor",
+    "face": "proud",
+    "do": "hips",
+    "look": "cam"
+   }
+  ],
+  "cam": {
+   "size": "full",
+   "angle": -15
+  },
+  "at": "Six"
+ },
+ {
+  "place": "plaza",
+  "sky": "day",
+  "cast": [
+   {
+    "who": "girl",
+    "face": "laugh",
+    "do": "cheer",
+    "look": "cam"
+   }
+  ],
+  "cam": {
+   "size": "full",
+   "angle": 15
+  },
+  "at": "Seven"
+ },
+ {
+  "place": "plaza",
+  "sky": "day",
+  "cast": [
+   {
+    "who": "pickle",
+    "face": "happy",
+    "do": "idle",
+    "look": "cam"
+   }
+  ],
+  "cam": {
+   "size": "full",
+   "angle": 20
+  },
+  "at": "Eight"
+ },
+ {
+  "at": "Nine",
+  "place": "street",
+  "sky": "day",
+  "cam": {
+   "size": "xwide"
+  }
+ },
+ {
+  "at": "Ten",
+  "place": "field",
+  "sky": "day",
+  "cam": {
+   "size": "xwide"
+  }
+ },
+ {
+  "at": "Eleven",
+  "place": "plazaEast",
+  "sky": "dusk",
+  "cam": {
+   "size": "xwide"
+  }
+ },
+ {
+  "place": "plaza",
+  "sky": "day",
+  "cast": [
+   {
+    "who": "me",
+    "face": "smug",
+    "do": "hips",
+    "look": "cam"
+   }
+  ],
+  "cam": {
+   "size": "close",
+   "angle": -15
+  },
+  "at": "Twelve"
+ }
+]

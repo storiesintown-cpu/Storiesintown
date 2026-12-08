@@ -1,0 +1,5 @@
+<!doctype html><html><head><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body><canvas id="gl"></canvas><script src="assets/lib/three.min.js"></script><script src="assets/lib/cues.js"></script><script src="assets/lib/story_data.js"></script><script src="assets/lib/t_core.js"></script><script src="assets/lib/t_people.js"></script><script src="assets/lib/t_world.js"></script><script src="assets/lib/t_doodle.js"></script><script src="assets/lib/t_fx.js"></script><script src="assets/lib/t_auto.js"></script><script>
+const q=new URLSearchParams(location.search);const W=+q.get("w")||1080,H=+q.get("h")||1920;
+const c=document.getElementById("gl");c.width=W;c.height=H;c.style.width=W+"px";c.style.height=H+"px";
+window.ready=(async()=>{await TOWN.boot(c);window.END=TOWN.END;})().catch(e=>{window.err=String(e.stack||e)});
+</script></body></html>

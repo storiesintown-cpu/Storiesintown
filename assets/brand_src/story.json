@@ -1,0 +1,89 @@
+{
+ "title": "brand",
+ "cast": {
+  "me": {
+   "build": "kid",
+   "shirt": "#f77f00",
+   "front": "hoodie",
+   "frontAcc": "#ffffff",
+   "pants": "#343a40",
+   "shoes": "#ffffff",
+   "skin": "#f1c27d",
+   "hair": "messy",
+   "hairColor": "#3b2414",
+   "faceStyle": {
+    "glasses": "#111111",
+    "freckles": 1
+   }
+  },
+  "theo": {
+   "preset": "theo"
+  },
+  "baker": {
+   "preset": "baker"
+  },
+  "mayor": {
+   "preset": "mayor"
+  },
+  "pickle": {
+   "preset": "pickle"
+  },
+  "girl": {
+   "preset": "girl"
+  },
+  "teacher": {
+   "preset": "teacher"
+  }
+ },
+ "tail": 1,
+ "paragraphs": [
+  {
+   "text": "In this town, One one one.",
+   "mood": "playful"
+  },
+  {
+   "text": "Two two two.",
+   "mood": "playful"
+  },
+  {
+   "text": "Three three three.",
+   "mood": "playful"
+  },
+  {
+   "text": "Four four four.",
+   "mood": "playful"
+  },
+  {
+   "text": "Five five five.",
+   "mood": "playful"
+  },
+  {
+   "text": "Six six six.",
+   "mood": "playful"
+  },
+  {
+   "text": "Seven seven seven.",
+   "mood": "playful"
+  },
+  {
+   "text": "Eight eight eight.",
+   "mood": "playful"
+  },
+  {
+   "text": "Nine nine nine.",
+   "mood": "playful"
+  },
+  {
+   "text": "Ten ten ten.",
+   "mood": "playful"
+  },
+  {
+   "text": "Eleven eleven eleven.",
+   "mood": "playful"
+  },
+  {
+   "text": "Twelve twelve twelve.",
+   "mood": "playful"
+  }
+ ]
+}
