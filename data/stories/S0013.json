@@ -77,6 +77,13 @@
     ],
     "tail": 0.9,
     "music": "fun",
+    "voices": {
+     "walt": {
+      "name": "en-US-GuyNeural",
+      "pitch": "-10Hz",
+      "rate": "-8%"
+     }
+    },
     "paragraphs": [
      {
       "text": "In this town, you shrink a little every time you complain.",
@@ -114,7 +121,20 @@
       "pause": 0.1
      },
      {
-      "text": "Then one morning, Grandpa said the bread was too hard. He shrank right into the loaf.",
+      "text": "Then one morning, Grandpa took one bite.",
+      "mood": "trouble",
+      "pause": 0.1
+     },
+     {
+      "text": "This bread is too hard.",
+      "mood": "trouble",
+      "pause": 0.1,
+      "speaker": "walt",
+      "pitch": -2,
+      "emotion": "angry"
+     },
+     {
+      "text": "He shrank right into the loaf.",
       "mood": "trouble",
       "pause": 0.1
      },
@@ -134,7 +154,7 @@
       "pause": 0.1
      },
      {
-      "text": "About homework. About broccoli. About socks that slide down. About my glasses, my hair, my name. Twelve years, all at once.",
+      "text": "About homework. About broccoli. About socks that slide down. About my glasses. My hair. Twelve years, all at once.",
       "mood": "chaos",
       "pause": 0.1
      },
@@ -153,7 +173,15 @@
       "mood": "hush",
       "pause": 0.1,
       "speaker": "walt",
-      "pitch": -2
+      "pitch": -2,
+      "emotion": "angry"
+     },
+     {
+      "text": "You're welcome.",
+      "mood": "hush",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "deadpan"
      },
      {
       "text": "Now we both live in the crate. Grandpa says it's too small.",
@@ -1131,7 +1159,7 @@
       },
       {
        "type": "shrink",
-       "at": "name",
+       "at": "hair",
        "on": "me",
        "amount": 0.8,
        "dur": 0.6
@@ -1399,6 +1427,32 @@
       ],
       "angle": 20,
       "move": "zoom"
+     }
+    },
+    {
+     "at": "You're welcome.",
+     "place": "bakeryIn",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "me",
+       "at": [
+        -0.6,
+        1.5
+       ],
+       "face": "meh",
+       "do": "shrug",
+       "s": 0.25
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "me"
+      ],
+      "angle": 10,
+      "move": "push",
+      "speed": 1.6
      }
     },
     {
