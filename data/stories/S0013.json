@@ -1,0 +1,1174 @@
+{
+ "id": "S0013",
+ "engine": "kit",
+ "rule": "In this town, you shrink a little every time you complain.",
+ "title": "In this town, complaining makes you shrink",
+ "description": "Every complaint makes you smaller. I never complained once, until Grandpa got lost inside a loaf of bread.",
+ "hashtags": [
+  "#complaining",
+  "#shrinking",
+  "#grandpa",
+  "#bread",
+  "#funny"
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "parts": 1,
+   "story": {
+    "title": "In This Town, Complaining Makes You Shrink",
+    "rule": "In this town, you shrink a little every time you complain.",
+    "cast": {
+     "me": {
+      "build": "kid",
+      "shirt": "#f77f00",
+      "front": "hoodie",
+      "frontAcc": "#ffffff",
+      "pants": "#343a40",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "messy",
+      "hairColor": "#3b2414",
+      "faceStyle": {
+       "glasses": "#111111",
+       "freckles": 1
+      }
+     },
+     "walt": {
+      "build": "round",
+      "shirt": "#6a994e",
+      "front": "buttons",
+      "frontAcc": "#f2e8cf",
+      "pants": "#7f5539",
+      "shoes": "#3a2a1a",
+      "skin": "#e0ac69",
+      "hair": "bald",
+      "hairColor": "#dddddd",
+      "faceStyle": {
+       "mustache": "#eeeeee",
+       "brow": "#eeeeee",
+       "glasses": "#5a3a1a"
+      }
+     },
+     "baker": {
+      "preset": "baker"
+     },
+     "mayor": {
+      "preset": "mayor"
+     },
+     "chief": {
+      "preset": "chief"
+     }
+    },
+    "captionMerge": [
+     [
+      "nineteen seventy",
+      "1970"
+     ]
+    ],
+    "tail": 1.5,
+    "paragraphs": [
+     {
+      "text": "In this town, you shrink a little every time you complain.",
+      "mood": "playful"
+     },
+     {
+      "text": "Too hot? Shrink. Monday again? Shrink, shrink, shrink.",
+      "mood": "playful"
+     },
+     {
+      "text": "In nineteen seventy, a man complained about his soup for an hour. They found him in the cup.",
+      "mood": "flashback",
+      "pause": 0.5
+     },
+     {
+      "text": "So nobody writes reviews. And the shop sells ladders, just in case.",
+      "mood": "playful",
+      "pause": 0.5
+     },
+     {
+      "text": "And me? I never complain. I'm the tallest kid in town.",
+      "mood": "light",
+      "pause": 0.6
+     },
+     {
+      "text": "My grandpa Walt complains so much, he lives in a crate.",
+      "mood": "light"
+     },
+     {
+      "text": "Then Grandpa said the bread was too hard. He shrank right into the loaf.",
+      "mood": "trouble",
+      "pause": 0.6
+     },
+     {
+      "text": "And the baker sold it.",
+      "mood": "trouble"
+     },
+     {
+      "text": "The baker checked every loaf. The mayor shook every bag. The fire chief searched with a flashlight. Nothing.",
+      "mood": "sneaky",
+      "pause": 0.5
+     },
+     {
+      "text": "So I did something new. I complained.",
+      "mood": "wonder",
+      "pause": 0.6
+     },
+     {
+      "text": "About homework. About broccoli. About socks that slide down. Twelve years, all at once.",
+      "mood": "chaos"
+     },
+     {
+      "text": "I shrank to a crumb and crawled through every loaf in town. In the last one, there he was.",
+      "mood": "wonder",
+      "pause": 0.4
+     },
+     {
+      "text": "Finally. What took you so long?",
+      "mood": "hush",
+      "pause": 0.4,
+      "speaker": "walt",
+      "pitch": 6
+     },
+     {
+      "text": "Now we both live in the crate. Grandpa says it's too small.",
+      "mood": "love",
+      "pause": 0.5
+     },
+     {
+      "text": "Follow for more towns. Or don't. I'm not complaining.",
+      "mood": "ending",
+      "pause": 0.5
+     }
+    ]
+   },
+   "shots": [
+    {
+     "place": "plaza",
+     "cam": {
+      "size": "xwide",
+      "move": "push"
+     },
+     "extras": 4
+    },
+    {
+     "at": "you shrink",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk0",
+       "at": "left",
+       "face": "angry",
+       "do": "talk",
+       "look": "folk3",
+       "then": [
+        {
+         "at": "shrink",
+         "face": "gasp"
+        }
+       ]
+      },
+      {
+       "who": "folk3",
+       "at": "right",
+       "face": "meh",
+       "look": "folk0"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     },
+     "fx": [
+      {
+       "type": "shrink",
+       "at": "shrink",
+       "on": "folk0",
+       "amount": 0.8,
+       "dur": 0.8
+      }
+     ]
+    },
+    {
+     "at": "complain.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk0",
+       "face": "worried",
+       "do": "shrug",
+       "s": 0.8
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -20
+     },
+     "fx": [
+      {
+       "type": "question",
+       "at": "complain.",
+       "on": "folk0"
+      }
+     ]
+    },
+    {
+     "at": "Too hot?",
+     "place": "street",
+     "cast": [
+      {
+       "who": "folk5",
+       "face": "angry",
+       "do": "fist"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     },
+     "fx": [
+      {
+       "type": "shrink",
+       "at": "Shrink.",
+       "on": "folk5",
+       "amount": 0.85,
+       "dur": 0.6
+      }
+     ]
+    },
+    {
+     "at": "Monday again?",
+     "place": "school",
+     "cast": [
+      {
+       "who": "folk9",
+       "face": "cry",
+       "do": "cry",
+       "then": [
+        {
+         "at": "shrink,",
+         "face": "gasp",
+         "do": "shock"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 20
+     },
+     "fx": [
+      {
+       "type": "shrink",
+       "at": "shrink,",
+       "on": "folk9",
+       "amount": 0.8,
+       "dur": 0.4
+      },
+      {
+       "type": "shrink",
+       "at": "shrink.",
+       "on": "folk9",
+       "amount": 0.6,
+       "dur": 0.6
+      }
+     ]
+    },
+    {
+     "at": "In nineteen seventy",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "folk6",
+       "at": "table",
+       "face": "angry",
+       "do": "talk"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 10
+     },
+     "look": "flashback",
+     "props": [
+      {
+       "kind": "cup",
+       "at": [
+        0.8,
+        0.6
+       ],
+       "y": 1.1
+      }
+     ]
+    },
+    {
+     "at": "for an hour.",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "folk6",
+       "at": "center",
+       "face": "shout",
+       "do": "angry",
+       "s": 0.6
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     },
+     "look": "flashback",
+     "fx": [
+      {
+       "type": "shrink",
+       "at": "hour.",
+       "on": "folk6",
+       "amount": 0.5,
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "at": "They found him",
+     "place": "kitchen",
+     "cast": [],
+     "cam": {
+      "size": "insert",
+      "on": "prop:cup"
+     },
+     "look": "flashback",
+     "props": [
+      {
+       "kind": "cup",
+       "id": "cup",
+       "at": "center",
+       "s": 2,
+       "key": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "exclaim",
+       "at": "cup.",
+       "on": "prop:cup"
+      }
+     ]
+    },
+    {
+     "at": "So nobody writes",
+     "place": "paperShop",
+     "cast": [
+      {
+       "who": "folk7",
+       "face": "sheepish",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     },
+     "props": [
+      {
+       "kind": "sign",
+       "id": "s1",
+       "at": [
+        2.5,
+        1
+       ],
+       "text": [
+        "NO",
+        "REVIEWS"
+       ],
+       "key": true
+      }
+     ]
+    },
+    {
+     "at": "the shop sells ladders",
+     "place": "shopIn",
+     "cast": [
+      {
+       "who": "shop",
+       "at": "counter",
+       "face": "grin",
+       "do": "present"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -10
+     },
+     "props": [
+      {
+       "kind": "ladder",
+       "at": [
+        2.2,
+        0.5
+       ],
+       "key": true
+      },
+      {
+       "kind": "priceTag",
+       "at": [
+        2.2,
+        1.4
+       ],
+       "y": 1.2,
+       "text": [
+        "JUST IN",
+        "CASE"
+       ]
+      }
+     ]
+    },
+    {
+     "at": "And me?",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "smile",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 10
+     }
+    },
+    {
+     "at": "I never complain.",
+     "place": "street",
+     "cast": [
+      {
+       "who": "me",
+       "face": "proud",
+       "do": "hips",
+       "s": 1.4
+      },
+      {
+       "who": "folk1",
+       "at": "farLeft",
+       "face": "wow",
+       "look": "me"
+      },
+      {
+       "who": "folk11",
+       "at": "farRight",
+       "face": "gasp",
+       "look": "me"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 0,
+      "height": "low"
+     }
+    },
+    {
+     "at": "the tallest kid",
+     "place": "school",
+     "cast": [
+      {
+       "who": "me",
+       "face": "grin",
+       "do": "wave",
+       "s": 1.5
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 20,
+      "height": "low"
+     },
+     "fx": [
+      {
+       "type": "sparkle",
+       "at": "tallest",
+       "on": "me",
+       "part": "above"
+      }
+     ]
+    },
+    {
+     "at": "My grandpa Walt",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "walt",
+       "at": "table",
+       "face": "angry",
+       "do": "talk",
+       "s": 0.35
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     },
+     "fx": [
+      {
+       "type": "label",
+       "at": "Walt",
+       "on": "walt",
+       "text": "GRANDPA"
+      }
+     ]
+    },
+    {
+     "at": "he lives in a crate.",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "walt",
+       "at": [
+        0.6,
+        1.2
+       ],
+       "face": "meh",
+       "do": "hips",
+       "s": 0.3
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -20
+     },
+     "props": [
+      {
+       "kind": "crate",
+       "id": "cr",
+       "at": [
+        -0.6,
+        1.2
+       ],
+       "key": true
+      }
+     ]
+    },
+    {
+     "at": "Then Grandpa said",
+     "place": "bakeryIn",
+     "cast": [
+      {
+       "who": "walt",
+       "at": [
+        0,
+        1.5
+       ],
+       "face": "angry",
+       "do": "fist",
+       "s": 0.3
+      },
+      {
+       "who": "baker",
+       "at": "counter",
+       "face": "smile",
+       "do": "hold"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 10
+     },
+     "props": [
+      {
+       "kind": "loaf",
+       "hold": "baker",
+       "dy": 0.2
+      }
+     ],
+     "sky": "room"
+    },
+    {
+     "at": "too hard.",
+     "place": "bakeryIn",
+     "cast": [
+      {
+       "who": "walt",
+       "face": "shout",
+       "do": "angry",
+       "s": 0.3
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15,
+      "height": "high"
+     },
+     "fx": [
+      {
+       "type": "shrink",
+       "at": "shrank",
+       "on": "walt",
+       "amount": 0.3,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "at": "right into the loaf.",
+     "place": "bakeryIn",
+     "cast": [],
+     "cam": {
+      "size": "insert",
+      "on": "prop:lf"
+     },
+     "props": [
+      {
+       "kind": "loaf",
+       "id": "lf",
+       "at": "center",
+       "s": 2,
+       "key": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "puff",
+       "at": "loaf.",
+       "on": "prop:lf"
+      }
+     ]
+    },
+    {
+     "at": "And the baker sold it.",
+     "place": "bakery",
+     "cast": [
+      {
+       "who": "baker",
+       "at": "left",
+       "face": "happy",
+       "do": "present"
+      },
+      {
+       "who": "folk3",
+       "at": "right",
+       "face": "smile",
+       "do": "hold"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     },
+     "props": [
+      {
+       "kind": "loaf",
+       "hold": "folk3",
+       "dy": 0.2
+      }
+     ],
+     "sfx": [
+      {
+       "at": "sold",
+       "s": "kaching"
+      }
+     ]
+    },
+    {
+     "at": "The baker checked",
+     "place": "bakeryIn",
+     "cast": [
+      {
+       "who": "baker",
+       "at": "counter",
+       "face": "worried",
+       "do": "think"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "The mayor shook",
+     "place": "townhall",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "left",
+       "face": "determined",
+       "do": "angry"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 20
+     },
+     "props": [
+      {
+       "kind": "bag",
+       "at": [
+        1.6,
+        1
+       ],
+       "text": [
+        "$"
+       ]
+      },
+      {
+       "kind": "bag",
+       "at": [
+        2.4,
+        0.4
+       ],
+       "text": [
+        "$"
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "shake",
+       "at": "shook",
+       "amount": 0.4
+      }
+     ]
+    },
+    {
+     "at": "The fire chief",
+     "place": "street",
+     "cast": [
+      {
+       "who": "chief",
+       "face": "worried",
+       "do": "hold"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -20
+     },
+     "props": [
+      {
+       "kind": "flashlight",
+       "hold": "chief"
+      }
+     ],
+     "sky": "dusk"
+    },
+    {
+     "at": "Nothing.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "baker",
+       "at": "farLeft",
+       "face": "sad",
+       "do": "shrug"
+      },
+      {
+       "who": "mayor",
+       "at": "center",
+       "face": "cry",
+       "do": "cry"
+      },
+      {
+       "who": "chief",
+       "at": "farRight",
+       "face": "meh",
+       "do": "facepalm"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 10
+     },
+     "sky": "dusk"
+    },
+    {
+     "at": "So I did something",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "determined",
+       "do": "fist",
+       "s": 1.4
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     },
+     "sky": "dusk"
+    },
+    {
+     "at": "I complained.",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "shout",
+       "do": "fist",
+       "s": 1.4
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -20
+     },
+     "whoosh": true,
+     "sky": "dusk"
+    },
+    {
+     "at": "About homework.",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "shout",
+       "do": "angry",
+       "s": 1.2
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     },
+     "fx": [
+      {
+       "type": "shrink",
+       "at": "homework.",
+       "on": "me",
+       "amount": 0.7,
+       "dur": 0.5
+      }
+     ],
+     "sky": "dusk"
+    },
+    {
+     "at": "About broccoli.",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "angry",
+       "do": "fist",
+       "s": 0.7
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     },
+     "fx": [
+      {
+       "type": "shrink",
+       "at": "broccoli.",
+       "on": "me",
+       "amount": 0.6,
+       "dur": 0.5
+      }
+     ],
+     "sky": "dusk"
+    },
+    {
+     "at": "About socks",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "cry",
+       "do": "cry",
+       "s": 0.4
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 20
+     },
+     "fx": [
+      {
+       "type": "shrink",
+       "at": "socks",
+       "on": "me",
+       "amount": 0.6,
+       "dur": 0.5
+      }
+     ],
+     "sky": "dusk"
+    },
+    {
+     "at": "Twelve years",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "shout",
+       "do": "shock",
+       "s": 0.25
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 0
+     },
+     "fx": [
+      {
+       "type": "shrink",
+       "at": "once.",
+       "on": "me",
+       "amount": 0.4,
+       "dur": 0.8
+      },
+      {
+       "type": "puff",
+       "at": "once.",
+       "on": "me"
+      }
+     ],
+     "sky": "dusk"
+    },
+    {
+     "at": "I shrank to a crumb",
+     "place": "bakeryIn",
+     "cast": [
+      {
+       "who": "me",
+       "at": [
+        0,
+        1
+       ],
+       "face": "determined",
+       "do": "sneak",
+       "s": 0.3
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 10,
+      "height": "high"
+     },
+     "props": [
+      {
+       "kind": "loaf",
+       "at": [
+        2.2,
+        -0.5
+       ],
+       "s": 1.5
+      }
+     ]
+    },
+    {
+     "at": "crawled through every loaf",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "at": [
+        -1.5,
+        1
+       ],
+       "face": "determined",
+       "to": [
+        1.5,
+        1
+       ],
+       "move": "run",
+       "s": 0.3
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -10,
+      "move": "follow"
+     },
+     "props": [
+      {
+       "kind": "loaf",
+       "at": [
+        -1,
+        -1.5
+       ],
+       "s": 1.3
+      },
+      {
+       "kind": "loaf",
+       "at": [
+        1,
+        -1.5
+       ],
+       "s": 1.3
+      }
+     ],
+     "sky": "dusk"
+    },
+    {
+     "at": "In the last one",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "wow",
+       "do": "look",
+       "s": 0.3
+      },
+      {
+       "who": "walt",
+       "at": "right",
+       "face": "meh",
+       "do": "hips",
+       "s": 0.3
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 15,
+      "height": "high"
+     },
+     "fx": [
+      {
+       "type": "sparkle",
+       "at": "there",
+       "on": "walt",
+       "part": "above"
+      }
+     ],
+     "sky": "roomNight"
+    },
+    {
+     "at": "Finally.",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "walt",
+       "face": "angry",
+       "do": "hips",
+       "s": 0.3
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15,
+      "height": "high"
+     },
+     "sky": "roomNight"
+    },
+    {
+     "at": "What took you",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sheepish",
+       "do": "shrug",
+       "s": 0.3
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 20,
+      "height": "high"
+     },
+     "sky": "roomNight"
+    },
+    {
+     "at": "Now we both live",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "me",
+       "at": [
+        0.2,
+        1.2
+       ],
+       "face": "happy",
+       "do": "sit",
+       "s": 0.3
+      },
+      {
+       "who": "walt",
+       "at": [
+        1.7,
+        1.2
+       ],
+       "face": "meh",
+       "do": "talk",
+       "s": 0.3
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 10
+     },
+     "props": [
+      {
+       "kind": "crate",
+       "id": "cr2",
+       "at": [
+        -1.6,
+        -0.6
+       ],
+       "key": true
+      }
+     ]
+    },
+    {
+     "at": "too small.",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "walt",
+       "face": "angry",
+       "do": "angry",
+       "s": 0.3
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -20,
+      "height": "high"
+     }
+    },
+    {
+     "at": "Follow for more towns.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "face": "grin",
+       "do": "point",
+       "s": 0.3
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 10,
+      "height": "high"
+     }
+    },
+    {
+     "at": "I'm not complaining.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "face": "smug",
+       "do": "hips",
+       "s": 0.3
+      }
+     ],
+     "cam": {
+      "size": "xclose",
+      "angle": -15,
+      "height": "high"
+     },
+     "fx": [
+      {
+       "type": "sparkle",
+       "at": "complaining.",
+       "on": "me",
+       "part": "above"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

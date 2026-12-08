@@ -1,0 +1,1844 @@
+{
+ "id": "S0012",
+ "engine": "kit",
+ "rule": "In this town, whatever you say out loud floats over your head for the rest of the day.",
+ "title": "In this town, your words float over your head",
+ "description": "Everything you say hangs over your head all day. Then I talked in my sleep, right after the mayor's cake went missing.",
+ "hashtags": [
+  "#speechbubble",
+  "#sleeptalking",
+  "#cake",
+  "#mystery",
+  "#bestfriend"
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "parts": 2,
+   "story": {
+    "title": "In This Town, Your Words Float Over Your Head",
+    "rule": "In this town, whatever you say out loud floats over your head for the rest of the day.",
+    "cast": {
+     "me": {
+      "build": "kid",
+      "shirt": "#f77f00",
+      "front": "hoodie",
+      "frontAcc": "#ffffff",
+      "pants": "#343a40",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "messy",
+      "hairColor": "#3b2414",
+      "faceStyle": {
+       "glasses": "#111111",
+       "freckles": 1
+      }
+     },
+     "mehat": {
+      "build": "kid",
+      "shirt": "#f77f00",
+      "front": "hoodie",
+      "frontAcc": "#ffffff",
+      "pants": "#343a40",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "messy",
+      "hairColor": "#3b2414",
+      "faceStyle": {
+       "glasses": "#111111",
+       "freckles": 1
+      },
+      "hat": "top",
+      "hatColor": "#2b2d42"
+     },
+     "nora": {
+      "build": "kid",
+      "shirt": "#2a9d8f",
+      "front": "stripes",
+      "frontAcc": "#e9f5db",
+      "pants": "#264653",
+      "shoes": "#e9c46a",
+      "skin": "#8d5a3b",
+      "hair": "curly",
+      "hairColor": "#1f130c",
+      "faceStyle": {
+       "blush": 1
+      }
+     },
+     "mayor": {
+      "preset": "mayor"
+     },
+     "baker": {
+      "preset": "baker"
+     },
+     "teacher": {
+      "preset": "teacher"
+     },
+     "chief": {
+      "preset": "chief"
+     }
+    },
+    "captionMerge": [
+     [
+      "nineteen ninety-nine",
+      "1999"
+     ],
+     [
+      "part two",
+      "PART 2"
+     ]
+    ],
+    "tail": 1.5,
+    "paragraphs": [
+     {
+      "text": "In this town, whatever you say out loud floats over your head for the rest of the day.",
+      "mood": "playful"
+     },
+     {
+      "text": "Say good morning? It hangs there till bedtime. Sneeze? Everyone can read achoo.",
+      "mood": "playful"
+     },
+     {
+      "text": "In nineteen ninety-nine, the mayor said oops in the middle of his big speech. We still call him Mayor Oops.",
+      "mood": "flashback",
+      "pause": 0.5
+     },
+     {
+      "text": "So people here talk very carefully. The baker only ever says bread. And nobody comments on your haircut.",
+      "mood": "playful",
+      "pause": 0.5
+     },
+     {
+      "text": "And me? I talk to myself all day. By noon, I'm basically a comic book.",
+      "mood": "light",
+      "pause": 0.6
+     },
+     {
+      "text": "My best friend Nora hasn't said a word in years. She writes everything on a little chalkboard.",
+      "mood": "light"
+     },
+     {
+      "text": "Then, last night, the mayor's giant birthday cake vanished from the bakery window.",
+      "mood": "trouble",
+      "pause": 0.6
+     },
+     {
+      "text": "The whole town was looking for the thief.",
+      "mood": "trouble"
+     },
+     {
+      "text": "This morning, I woke up with a bubble over my head. Turns out, I talk in my sleep.",
+      "mood": "sneaky",
+      "pause": 0.5
+     },
+     {
+      "text": "And the bubble said: I ate the mayor's cake.",
+      "mood": "hush",
+      "pause": 0.4
+     },
+     {
+      "text": "Then someone knocked on our door.",
+      "mood": "trouble",
+      "pause": 0.5
+     },
+     {
+      "text": "Want part two? Comment part two!",
+      "mood": "ending",
+      "pause": 0.5
+     }
+    ]
+   },
+   "shots": [
+    {
+     "place": "plaza",
+     "cam": {
+      "size": "xwide",
+      "move": "push"
+     },
+     "extras": 4
+    },
+    {
+     "at": "whatever you say",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk0",
+       "at": "left",
+       "face": "happy",
+       "do": "talk",
+       "look": "folk3"
+      },
+      {
+       "who": "folk3",
+       "at": "right",
+       "face": "smile",
+       "look": "folk0"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     }
+    },
+    {
+     "at": "floats over your head",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk0",
+       "face": "wow",
+       "do": "pointUp"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "floats",
+       "on": "folk0",
+       "text": "NICE SHOES"
+      }
+     ]
+    },
+    {
+     "at": "for the rest",
+     "place": "street",
+     "cast": [
+      {
+       "who": "folk0",
+       "face": "meh",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 20
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "folk0",
+       "text": "NICE SHOES"
+      }
+     ],
+     "sky": "dusk"
+    },
+    {
+     "at": "Say good morning?",
+     "place": "bakery",
+     "cast": [
+      {
+       "who": "folk5",
+       "at": "left",
+       "face": "happy",
+       "do": "wave"
+      },
+      {
+       "who": "baker",
+       "at": "right",
+       "face": "smile",
+       "do": "waveL"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -10
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "morning?",
+       "on": "folk5",
+       "text": "GOOD MORNING"
+      }
+     ],
+     "sky": "morning"
+    },
+    {
+     "at": "till bedtime.",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "folk5",
+       "at": "bed",
+       "face": "sleepy",
+       "do": "sleep"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "folk5",
+       "text": "GOOD MORNING"
+      },
+      {
+       "type": "zzz",
+       "at": "bedtime.",
+       "on": "folk5",
+       "until": "Everyone"
+      }
+     ],
+     "sky": "roomNight"
+    },
+    {
+     "at": "Sneeze?",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk8",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 10
+     },
+     "fx": [
+      {
+       "type": "puff",
+       "at": "Sneeze?",
+       "on": "folk8",
+       "part": "face"
+      }
+     ]
+    },
+    {
+     "at": "Everyone can read",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk8",
+       "at": "center",
+       "face": "sheepish",
+       "do": "shrug"
+      },
+      {
+       "who": "folk2",
+       "at": "farLeft",
+       "face": "laugh",
+       "do": "point",
+       "look": "folk8"
+      },
+      {
+       "who": "folk4",
+       "at": "farRight",
+       "face": "laugh",
+       "do": "laugh"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "read",
+       "on": "folk8",
+       "text": "ACHOO"
+      }
+     ]
+    },
+    {
+     "at": "In nineteen ninety-nine",
+     "place": "townhall",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "center",
+       "face": "proud",
+       "do": "talk"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     },
+     "look": "flashback",
+     "crowd": {
+      "n": 5,
+      "where": "sides",
+      "face": "smile"
+     }
+    },
+    {
+     "at": "said oops",
+     "place": "townhall",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15
+     },
+     "look": "flashback",
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "oops",
+       "on": "mayor",
+       "text": "OOPS"
+      }
+     ]
+    },
+    {
+     "at": "We still call him",
+     "place": "townhall",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "right",
+       "face": "meh",
+       "do": "hips"
+      },
+      {
+       "who": "folk6",
+       "at": "left",
+       "face": "grin",
+       "do": "point",
+       "look": "mayor"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     },
+     "fx": [
+      {
+       "type": "label",
+       "at": "Mayor",
+       "on": "mayor",
+       "text": "MAYOR OOPS"
+      }
+     ]
+    },
+    {
+     "at": "So people here talk",
+     "place": "street",
+     "cast": [
+      {
+       "who": "folk1",
+       "at": "left",
+       "face": "worried",
+       "do": "sneak",
+       "look": "folk7"
+      },
+      {
+       "who": "folk7",
+       "at": "right",
+       "face": "worried",
+       "do": "sneak",
+       "look": "folk1"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "The baker only",
+     "place": "bakery",
+     "cast": [
+      {
+       "who": "baker",
+       "face": "smile",
+       "do": "present"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     },
+     "props": [
+      {
+       "kind": "loaf",
+       "hold": "baker",
+       "dy": 0.2
+      }
+     ],
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "bread.",
+       "on": "baker",
+       "text": "BREAD"
+      }
+     ]
+    },
+    {
+     "at": "And nobody comments",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk10",
+       "at": "left",
+       "face": "proud",
+       "do": "hips"
+      },
+      {
+       "who": "folk11",
+       "at": "right",
+       "face": "worried",
+       "do": "facepalm",
+       "look": "folk10"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "And me?",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "smile",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 10
+     }
+    },
+    {
+     "at": "I talk to myself",
+     "place": "street",
+     "cast": [
+      {
+       "who": "me",
+       "face": "talk",
+       "do": "talk"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "talk",
+       "on": "me",
+       "text": "WHERE ARE MY SOCKS"
+      }
+     ]
+    },
+    {
+     "at": "By noon",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "face": "meh",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 20
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "noon,",
+       "on": "me",
+       "text": "IS IT LUNCH YET"
+      },
+      {
+       "type": "question",
+       "at": "comic",
+       "on": "me",
+       "part": "above"
+      }
+     ]
+    },
+    {
+     "at": "My best friend Nora",
+     "place": "school",
+     "cast": [
+      {
+       "who": "nora",
+       "at": "right",
+       "face": "smile",
+       "do": "wave"
+      },
+      {
+       "who": "me",
+       "at": "left",
+       "face": "happy",
+       "look": "nora"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "hasn't said a word",
+     "place": "school",
+     "cast": [
+      {
+       "who": "nora",
+       "face": "meh",
+       "do": "no"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15
+     }
+    },
+    {
+     "at": "She writes everything",
+     "place": "school",
+     "cast": [
+      {
+       "who": "nora",
+       "at": "left",
+       "face": "grin",
+       "do": "present"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     },
+     "props": [
+      {
+       "kind": "chalkboard",
+       "id": "cb",
+       "at": [
+        2.2,
+        0.8
+       ],
+       "s": 0.5,
+       "text": [
+        "HI :)"
+       ],
+       "key": true
+      }
+     ]
+    },
+    {
+     "at": "Then, last night",
+     "place": "bakery",
+     "cast": [],
+     "cam": {
+      "size": "insert",
+      "on": "prop:cake"
+     },
+     "props": [
+      {
+       "kind": "cake",
+       "id": "cake",
+       "at": "center",
+       "s": 2.2,
+       "key": true
+      }
+     ],
+     "sky": "night"
+    },
+    {
+     "at": "vanished",
+     "place": "bakery",
+     "cast": [
+      {
+       "who": "folk3",
+       "at": "left",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     },
+     "props": [
+      {
+       "kind": "cake",
+       "id": "cake2",
+       "at": [
+        2,
+        1
+       ],
+       "s": 2,
+       "vanish": "vanished",
+       "key": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "vanish",
+       "at": "vanished",
+       "on": "prop:cake2"
+      }
+     ],
+     "sky": "night"
+    },
+    {
+     "at": "The whole town",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "chief",
+       "at": "farLeft",
+       "face": "determined",
+       "do": "hold"
+      },
+      {
+       "who": "mayor",
+       "at": "center",
+       "face": "angry",
+       "do": "angry"
+      },
+      {
+       "who": "folk2",
+       "at": "farRight",
+       "face": "worried",
+       "do": "think"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -10
+     },
+     "props": [
+      {
+       "kind": "flashlight",
+       "hold": "chief"
+      }
+     ],
+     "sky": "night"
+    },
+    {
+     "at": "for the thief.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "shout",
+       "do": "fist"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 15
+     },
+     "fx": [
+      {
+       "type": "exclaim",
+       "at": "thief.",
+       "on": "mayor"
+      }
+     ],
+     "sky": "night"
+    },
+    {
+     "at": "This morning",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "me",
+       "at": "bed",
+       "face": "sleepy",
+       "do": "sleep",
+       "then": [
+        {
+         "at": "woke",
+         "face": "gasp",
+         "do": "sit"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     },
+     "fx": [
+      {
+       "type": "question",
+       "at": "bubble",
+       "on": "me",
+       "part": "above"
+      }
+     ],
+     "sky": "room"
+    },
+    {
+     "at": "Turns out",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "me",
+       "at": "bed",
+       "face": "smile",
+       "do": "sleep"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 20
+     },
+     "fx": [
+      {
+       "type": "zzz",
+       "at": "Turns",
+       "on": "me",
+       "until": "And"
+      },
+      {
+       "type": "bubble",
+       "at": "sleep.",
+       "on": "me",
+       "text": "MMM CAKE"
+      }
+     ],
+     "sky": "roomNight"
+    },
+    {
+     "at": "And the bubble said",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "me",
+       "face": "worried",
+       "do": "pointUp"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -10
+     },
+     "sky": "room"
+    },
+    {
+     "at": "I ate the mayor's cake.",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "me",
+       "face": "scared",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 15
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "ate",
+       "on": "me",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ],
+     "whoosh": true,
+     "sky": "room"
+    },
+    {
+     "at": "Then someone knocked",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "me",
+       "face": "gasp",
+       "do": "scared"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 10
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "me",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ],
+     "sfx": [
+      {
+       "at": "knocked",
+       "s": "knock"
+      }
+     ]
+    },
+    {
+     "at": "on our door.",
+     "place": "home",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "door",
+       "face": "angry",
+       "do": "fist"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     },
+     "sfx": [
+      {
+       "at": "door.",
+       "s": "knock"
+      }
+     ]
+    },
+    {
+     "at": "Want part two?",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "grin",
+       "do": "point"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -10
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "me",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "parts": 2,
+   "story": {
+    "title": "In This Town, Your Words Float Over Your Head",
+    "rule": "In this town, whatever you say out loud floats over your head for the rest of the day.",
+    "cast": {
+     "me": {
+      "build": "kid",
+      "shirt": "#f77f00",
+      "front": "hoodie",
+      "frontAcc": "#ffffff",
+      "pants": "#343a40",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "messy",
+      "hairColor": "#3b2414",
+      "faceStyle": {
+       "glasses": "#111111",
+       "freckles": 1
+      }
+     },
+     "mehat": {
+      "build": "kid",
+      "shirt": "#f77f00",
+      "front": "hoodie",
+      "frontAcc": "#ffffff",
+      "pants": "#343a40",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "messy",
+      "hairColor": "#3b2414",
+      "faceStyle": {
+       "glasses": "#111111",
+       "freckles": 1
+      },
+      "hat": "top",
+      "hatColor": "#2b2d42"
+     },
+     "nora": {
+      "build": "kid",
+      "shirt": "#2a9d8f",
+      "front": "stripes",
+      "frontAcc": "#e9f5db",
+      "pants": "#264653",
+      "shoes": "#e9c46a",
+      "skin": "#8d5a3b",
+      "hair": "curly",
+      "hairColor": "#1f130c",
+      "faceStyle": {
+       "blush": 1
+      }
+     },
+     "mayor": {
+      "preset": "mayor"
+     },
+     "baker": {
+      "preset": "baker"
+     },
+     "teacher": {
+      "preset": "teacher"
+     },
+     "chief": {
+      "preset": "chief"
+     }
+    },
+    "captionMerge": [],
+    "tail": 1.5,
+    "paragraphs": [
+     {
+      "text": "Previously, in this town, every word floats over your head, and my sleep-talking confessed to eating the mayor's cake.",
+      "mood": "flashback"
+     },
+     {
+      "text": "It was the mayor. I didn't open. He said he'd be back at noon.",
+      "mood": "trouble",
+      "pause": 0.5
+     },
+     {
+      "text": "First, I tried a tall hat. The bubble sat right on top of it.",
+      "mood": "sneaky",
+      "pause": 0.5
+     },
+     {
+      "text": "Then I hid under my bed. The bubble stuck out.",
+      "mood": "sneaky"
+     },
+     {
+      "text": "Nora wrote, run. But a bubble runs exactly as fast as you do.",
+      "mood": "chaos"
+     },
+     {
+      "text": "Then Nora wrote one more word on her chalkboard. Everyone.",
+      "mood": "wonder",
+      "pause": 0.6
+     },
+     {
+      "text": "By noon, the whole plaza was saying it. The baker. The teacher. Even the fire chief.",
+      "mood": "chaos",
+      "pause": 0.5
+     },
+     {
+      "text": "And Nora said her first words in years.",
+      "mood": "hush",
+      "pause": 0.5
+     },
+     {
+      "text": "I ate the mayor's cake.",
+      "mood": "hush",
+      "pause": 0.3,
+      "speaker": "nora",
+      "pitch": 3
+     },
+     {
+      "text": "The mayor walked into a plaza full of bubbles that all said the same thing. He opened his mouth, and his own bubble popped out.",
+      "mood": "trouble",
+      "pause": 0.6
+     },
+     {
+      "text": "Fine. I ate the other half.",
+      "mood": "light",
+      "pause": 0.4,
+      "speaker": "mayor",
+      "pitch": -3
+     },
+     {
+      "text": "Turns out, we both sleepwalk. Now we share a cake every Friday. Silently.",
+      "mood": "love",
+      "pause": 0.5
+     },
+     {
+      "text": "Follow for more towns. And don't say this one out loud.",
+      "mood": "ending",
+      "pause": 0.5
+     }
+    ]
+   },
+   "shots": [
+    {
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk0",
+       "face": "wow",
+       "do": "pointUp"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     },
+     "look": "flashback",
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "folk0",
+       "text": "NICE SHOES"
+      }
+     ]
+    },
+    {
+     "at": "my sleep-talking",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "me",
+       "at": "bed",
+       "face": "smile",
+       "do": "sleep"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     },
+     "look": "flashback",
+     "fx": [
+      {
+       "type": "zzz",
+       "on": "me"
+      },
+      {
+       "type": "bubble",
+       "on": "me",
+       "text": "MMM CAKE"
+      }
+     ],
+     "sky": "roomNight"
+    },
+    {
+     "at": "eating the mayor's cake.",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "me",
+       "face": "scared",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 15
+     },
+     "look": "flashback",
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "me",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ]
+    },
+    {
+     "at": "It was the mayor.",
+     "place": "home",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "door",
+       "face": "angry",
+       "do": "fist"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     },
+     "sfx": [
+      {
+       "at": "mayor.",
+       "s": "knock"
+      }
+     ]
+    },
+    {
+     "at": "I didn't open.",
+     "place": "living",
+     "cast": [
+      {
+       "who": "me",
+       "at": "sofa",
+       "face": "scared",
+       "do": "sneak"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "me",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ]
+    },
+    {
+     "at": "He said he'd be back",
+     "place": "townhall",
+     "cast": [],
+     "cam": {
+      "size": "wide",
+      "angle": 0
+     },
+     "clock": [
+      11,
+      40
+     ]
+    },
+    {
+     "at": "First, I tried",
+     "place": "home",
+     "cast": [
+      {
+       "who": "mehat",
+       "face": "determined",
+       "do": "hips"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 20
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "mehat",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ]
+    },
+    {
+     "at": "The bubble sat",
+     "place": "home",
+     "cast": [
+      {
+       "who": "mehat",
+       "face": "meh",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "mehat",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ]
+    },
+    {
+     "at": "Then I hid under my bed.",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "me",
+       "at": [
+        1.5,
+        1
+       ],
+       "face": "scared",
+       "do": "sneak"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -20
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "me",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ]
+    },
+    {
+     "at": "The bubble stuck out.",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "me",
+       "at": [
+        1.5,
+        1
+       ],
+       "face": "sheepish",
+       "do": "sneak"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15,
+      "height": "high"
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "me",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ]
+    },
+    {
+     "at": "Nora wrote, run.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "nora",
+       "at": "left",
+       "face": "determined",
+       "do": "present"
+      },
+      {
+       "who": "me",
+       "at": "right",
+       "face": "worried",
+       "look": "nora"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 10
+     },
+     "props": [
+      {
+       "kind": "chalkboard",
+       "id": "cb",
+       "at": [
+        -3.6,
+        0.4
+       ],
+       "s": 0.5,
+       "text": [
+        "RUN"
+       ],
+       "key": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "me",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ]
+    },
+    {
+     "at": "But a bubble runs",
+     "place": "plazaSouth",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "scared",
+       "to": "right",
+       "move": "run"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 30,
+      "move": "follow"
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "me",
+       "text": "I ATE THE MAYOR'S CAKE"
+      },
+      {
+       "type": "speed",
+       "at": "runs",
+       "on": "me"
+      }
+     ]
+    },
+    {
+     "at": "exactly as fast",
+     "place": "street",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sad",
+       "do": "facepalm"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 20
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "me",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ]
+    },
+    {
+     "at": "Then Nora wrote one more",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "nora",
+       "at": "left",
+       "face": "determined",
+       "do": "think"
+      },
+      {
+       "who": "me",
+       "at": "right",
+       "face": "worried",
+       "look": "nora"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "me",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ]
+    },
+    {
+     "at": "Everyone.",
+     "place": "plaza",
+     "cast": [],
+     "cam": {
+      "size": "insert",
+      "on": "prop:cb"
+     },
+     "props": [
+      {
+       "kind": "chalkboard",
+       "id": "cb",
+       "at": "center",
+       "text": [
+        "EVERYONE"
+       ],
+       "key": true
+      }
+     ],
+     "whoosh": true
+    },
+    {
+     "at": "By noon",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk0",
+       "at": "farLeft",
+       "face": "grin",
+       "do": "cheer"
+      },
+      {
+       "who": "folk2",
+       "at": "center",
+       "face": "laugh",
+       "do": "talk"
+      },
+      {
+       "who": "folk4",
+       "at": "farRight",
+       "face": "happy",
+       "do": "cheer"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 10
+     },
+     "crowd": {
+      "n": 6,
+      "where": "behind",
+      "face": "laugh",
+      "do": "cheer"
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "folk0",
+       "text": "I ATE THE MAYOR'S CAKE"
+      },
+      {
+       "type": "bubble",
+       "on": "folk2",
+       "text": "I ATE THE MAYOR'S CAKE"
+      },
+      {
+       "type": "bubble",
+       "on": "folk4",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ]
+    },
+    {
+     "at": "The baker.",
+     "place": "bakery",
+     "cast": [
+      {
+       "who": "baker",
+       "face": "proud",
+       "do": "hips"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "baker",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ]
+    },
+    {
+     "at": "The teacher.",
+     "place": "school",
+     "cast": [
+      {
+       "who": "teacher",
+       "face": "smug",
+       "do": "talk"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "teacher",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ]
+    },
+    {
+     "at": "Even the fire chief.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "chief",
+       "face": "grin",
+       "do": "cheer"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -10
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "chief",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ]
+    },
+    {
+     "at": "And Nora said",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "nora",
+       "face": "determined",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 15
+     }
+    },
+    {
+     "at": "I ate the mayor's cake.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "nora",
+       "face": "proud",
+       "do": "hips"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "cake.",
+       "on": "nora",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ]
+    },
+    {
+     "at": "The mayor walked",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "offRight",
+       "face": "angry",
+       "to": "center",
+       "move": "walk"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 0
+     },
+     "crowd": {
+      "n": 8,
+      "where": "sides",
+      "face": "smug"
+     }
+    },
+    {
+     "at": "all said the same thing.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 20
+     },
+     "fx": [
+      {
+       "type": "exclaim",
+       "at": "same",
+       "on": "mayor"
+      }
+     ]
+    },
+    {
+     "at": "He opened his mouth",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "sheepish",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -20
+     }
+    },
+    {
+     "at": "popped out.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "sheepish",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "popped",
+       "on": "mayor",
+       "text": "I ATE THE OTHER HALF"
+      }
+     ]
+    },
+    {
+     "at": "Fine.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "right",
+       "face": "sheepish",
+       "do": "shrug"
+      },
+      {
+       "who": "me",
+       "at": "left",
+       "face": "gasp",
+       "look": "mayor"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -10
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "on": "mayor",
+       "text": "I ATE THE OTHER HALF"
+      },
+      {
+       "type": "bubble",
+       "on": "me",
+       "text": "I ATE THE MAYOR'S CAKE"
+      }
+     ]
+    },
+    {
+     "at": "Turns out",
+     "place": "bakery",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "sleepy",
+       "do": "sneak"
+      },
+      {
+       "who": "mayor",
+       "at": "right",
+       "face": "sleepy",
+       "do": "sneak"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     },
+     "props": [
+      {
+       "kind": "cake",
+       "at": [
+        0,
+        1.5
+       ],
+       "s": 1.6
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "at": "Turns",
+       "on": "mayor",
+       "until": "Now"
+      }
+     ],
+     "sky": "night"
+    },
+    {
+     "at": "Now we share a cake",
+     "place": "office",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "happy",
+       "do": "eat"
+      },
+      {
+       "who": "mayor",
+       "at": "desk",
+       "face": "happy",
+       "do": "eat"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -10
+     },
+     "props": [
+      {
+       "kind": "cake",
+       "at": [
+        0.2,
+        0.6
+       ],
+       "y": 1.2
+      }
+     ]
+    },
+    {
+     "at": "Silently.",
+     "place": "office",
+     "cast": [
+      {
+       "who": "me",
+       "face": "smug",
+       "do": "nod"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 15
+     }
+    },
+    {
+     "at": "Follow for more towns.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "face": "grin",
+       "do": "point"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 10
+     }
+    },
+    {
+     "at": "don't say this one",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "face": "evil",
+       "do": "wave"
+      }
+     ],
+     "cam": {
+      "size": "xclose",
+      "angle": -15
+     },
+     "fx": [
+      {
+       "type": "sparkle",
+       "at": "loud.",
+       "on": "me",
+       "part": "above"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

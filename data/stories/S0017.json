@@ -1,0 +1,1105 @@
+{
+ "id": "S0017",
+ "engine": "kit",
+ "rule": "In this town, you grow a little taller every time someone says your name.",
+ "title": "In this town, your name makes you taller",
+ "description": "Every time someone says your name, you grow. Nobody remembers mine, until the clock got stuck at a minute to midnight.",
+ "hashtags": [
+  "#names",
+  "#growing",
+  "#newyear",
+  "#giant",
+  "#bestfriend"
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "parts": 1,
+   "story": {
+    "title": "In This Town, Your Name Makes You Taller",
+    "rule": "In this town, you grow a little taller every time someone says your name.",
+    "cast": {
+     "me": {
+      "build": "kid",
+      "shirt": "#f77f00",
+      "front": "hoodie",
+      "frontAcc": "#ffffff",
+      "pants": "#343a40",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "messy",
+      "hairColor": "#3b2414",
+      "faceStyle": {
+       "glasses": "#111111",
+       "freckles": 1
+      }
+     },
+     "dot": {
+      "build": "small",
+      "shirt": "#ff477e",
+      "front": "dress",
+      "frontAcc": "#ffffff",
+      "pants": "#ff477e",
+      "shoes": "#ffffff",
+      "skin": "#8d5a3b",
+      "hair": "pony",
+      "hairColor": "#1f130c",
+      "faceStyle": {
+       "blush": 1
+      }
+     },
+     "bob": {
+      "build": "tall",
+      "shirt": "#80b918",
+      "front": "buttons",
+      "frontAcc": "#2b9348",
+      "pants": "#7f5539",
+      "shoes": "#3a2a1a",
+      "skin": "#f1c27d",
+      "hair": "curly",
+      "hairColor": "#a0522d",
+      "faceStyle": {
+       "mustache": "#a0522d"
+      }
+     },
+     "mayor": {
+      "preset": "mayor"
+     },
+     "baker": {
+      "preset": "baker"
+     },
+     "chief": {
+      "preset": "chief"
+     },
+     "teacher": {
+      "preset": "teacher"
+     }
+    },
+    "captionMerge": [
+     [
+      "nineteen fifty",
+      "1950"
+     ]
+    ],
+    "tail": 1.5,
+    "paragraphs": [
+     {
+      "text": "In this town, you grow a little taller every time someone says your name.",
+      "mood": "playful"
+     },
+     {
+      "text": "Teacher calls the register? Everybody grows.",
+      "mood": "playful"
+     },
+     {
+      "text": "In nineteen fifty, a man called Bob moved in. Everyone knows a Bob. He lives in the field now.",
+      "mood": "flashback",
+      "pause": 0.5
+     },
+     {
+      "text": "So people here use nicknames. And nobody, ever, names a baby Bob.",
+      "mood": "playful",
+      "pause": 0.5
+     },
+     {
+      "text": "And me? Nobody ever remembers my name. I'm the shortest kid in town.",
+      "mood": "light",
+      "pause": 0.6
+     },
+     {
+      "text": "Even my best friend Dot calls me, hey you.",
+      "mood": "light"
+     },
+     {
+      "text": "Then, on New Year's Eve, the town hall clock got stuck at a minute to midnight.",
+      "mood": "trouble",
+      "pause": 0.6
+     },
+     {
+      "text": "No midnight, no new year.",
+      "mood": "trouble"
+     },
+     {
+      "text": "The fire chief's ladder was too short. The baker stood on the mayor. Bob was asleep.",
+      "mood": "chaos",
+      "pause": 0.4
+     },
+     {
+      "text": "Then Dot ran up the town hall steps and shouted my name. The whole plaza joined in.",
+      "mood": "wonder",
+      "pause": 0.5
+     },
+     {
+      "text": "Lou. Lou. Lou.",
+      "mood": "wonder",
+      "pause": 0.3,
+      "speaker": "crowd",
+      "pitch": -2
+     },
+     {
+      "text": "I grew past the doors, past the windows, right up to the clock, and gave it a push.",
+      "mood": "chaos",
+      "pause": 0.3
+     },
+     {
+      "text": "Happy New Year. Now everyone knows my name. I live in the field, next to Bob.",
+      "mood": "love",
+      "pause": 0.5
+     },
+     {
+      "text": "Follow for more towns. Just don't say my name.",
+      "mood": "ending",
+      "pause": 0.5
+     }
+    ]
+   },
+   "shots": [
+    {
+     "place": "plaza",
+     "cam": {
+      "size": "xwide",
+      "move": "push"
+     },
+     "extras": 4
+    },
+    {
+     "at": "you grow a little taller",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk0",
+       "at": "center",
+       "face": "smile",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     },
+     "fx": [
+      {
+       "type": "grow",
+       "at": "taller",
+       "on": "folk0",
+       "amount": 1.2,
+       "dur": 0.6
+      }
+     ]
+    },
+    {
+     "at": "says your name.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk3",
+       "at": "left",
+       "face": "happy",
+       "do": "wave",
+       "look": "folk0"
+      },
+      {
+       "who": "folk0",
+       "at": "right",
+       "face": "wow",
+       "look": "folk3",
+       "s": 1.2
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -20
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "says",
+       "on": "folk3",
+       "text": "HEY, SAM"
+      },
+      {
+       "type": "grow",
+       "at": "name.",
+       "on": "folk0",
+       "amount": 1.3,
+       "dur": 0.6
+      }
+     ]
+    },
+    {
+     "at": "Teacher calls the register?",
+     "place": "classroom",
+     "cast": [
+      {
+       "who": "teacher",
+       "at": "board",
+       "face": "talk",
+       "do": "talk"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "Everybody grows.",
+     "place": "classroom",
+     "cast": [
+      {
+       "who": "folk9",
+       "at": "left",
+       "face": "wow",
+       "do": "cheer"
+      },
+      {
+       "who": "folk10",
+       "at": "right",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     },
+     "fx": [
+      {
+       "type": "grow",
+       "at": "grows.",
+       "on": "folk9",
+       "amount": 1.3,
+       "dur": 0.6
+      },
+      {
+       "type": "grow",
+       "at": "grows.",
+       "on": "folk10",
+       "amount": 1.3,
+       "dur": 0.6
+      }
+     ]
+    },
+    {
+     "at": "In nineteen fifty",
+     "place": "street",
+     "cast": [
+      {
+       "who": "bob",
+       "at": "left",
+       "face": "smile",
+       "do": "wave"
+      },
+      {
+       "who": "folk5",
+       "at": "right",
+       "face": "happy",
+       "do": "wave",
+       "look": "bob"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     },
+     "look": "flashback"
+    },
+    {
+     "at": "Everyone knows a Bob.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "bob",
+       "at": "center",
+       "face": "wow",
+       "do": "shock"
+      },
+      {
+       "who": "folk2",
+       "at": "farLeft",
+       "face": "happy",
+       "do": "talk",
+       "look": "bob"
+      },
+      {
+       "who": "folk4",
+       "at": "farRight",
+       "face": "happy",
+       "do": "talk",
+       "look": "bob"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": -10
+     },
+     "look": "flashback",
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "knows",
+       "on": "folk2",
+       "text": "HI BOB"
+      },
+      {
+       "type": "bubble",
+       "at": "Bob.",
+       "on": "folk4",
+       "text": "BOB"
+      },
+      {
+       "type": "grow",
+       "at": "Bob.",
+       "on": "bob",
+       "amount": 1.8,
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "at": "He lives in the field now.",
+     "place": "field",
+     "cast": [
+      {
+       "who": "bob",
+       "at": "center",
+       "face": "happy",
+       "do": "wave",
+       "s": 4
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 15,
+      "height": "low"
+     }
+    },
+    {
+     "at": "So people here use nicknames.",
+     "place": "school",
+     "cast": [
+      {
+       "who": "folk1",
+       "at": "left",
+       "face": "smile",
+       "do": "talk",
+       "look": "folk7"
+      },
+      {
+       "who": "folk7",
+       "at": "right",
+       "face": "grin",
+       "look": "folk1"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     },
+     "fx": [
+      {
+       "type": "label",
+       "at": "nicknames.",
+       "on": "folk1",
+       "text": "BUDDY"
+      },
+      {
+       "type": "label",
+       "at": "nicknames.",
+       "on": "folk7",
+       "text": "CHAMP"
+      }
+     ]
+    },
+    {
+     "at": "names a baby Bob.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk6",
+       "at": "left",
+       "face": "determined",
+       "do": "no"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     },
+     "props": [
+      {
+       "kind": "sign",
+       "id": "sg",
+       "at": [
+        2.4,
+        0.6
+       ],
+       "text": [
+        "NO",
+        "BOBS"
+       ],
+       "key": true
+      }
+     ]
+    },
+    {
+     "at": "And me?",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "smile",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 10
+     }
+    },
+    {
+     "at": "Nobody ever remembers",
+     "place": "street",
+     "cast": [
+      {
+       "who": "folk2",
+       "at": "left",
+       "face": "meh",
+       "do": "think",
+       "look": "me"
+      },
+      {
+       "who": "me",
+       "at": "right",
+       "face": "sad",
+       "look": "folk2",
+       "s": 0.7
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "remembers",
+       "on": "folk2",
+       "text": "UM... YOU?"
+      }
+     ]
+    },
+    {
+     "at": "the shortest kid in town.",
+     "place": "school",
+     "cast": [
+      {
+       "who": "folk9",
+       "at": "farLeft",
+       "face": "smile"
+      },
+      {
+       "who": "me",
+       "at": "center",
+       "face": "meh",
+       "do": "shrug",
+       "s": 0.6
+      },
+      {
+       "who": "folk10",
+       "at": "farRight",
+       "face": "smile"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     }
+    },
+    {
+     "at": "Even my best friend Dot",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "dot",
+       "at": "left",
+       "face": "happy",
+       "do": "wave",
+       "look": "me"
+      },
+      {
+       "who": "me",
+       "at": "right",
+       "face": "meh",
+       "look": "dot",
+       "s": 0.6
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "hey",
+       "on": "dot",
+       "text": "HEY YOU"
+      }
+     ]
+    },
+    {
+     "at": "Then, on New Year's Eve",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk0",
+       "at": "farLeft",
+       "face": "happy",
+       "do": "cheer"
+      },
+      {
+       "who": "folk4",
+       "at": "farRight",
+       "face": "laugh",
+       "do": "dance"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 10
+     },
+     "crowd": {
+      "n": 6,
+      "where": "behind",
+      "face": "happy",
+      "do": "cheer"
+     },
+     "sky": "night"
+    },
+    {
+     "at": "a minute to midnight.",
+     "place": "townhall",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "center",
+       "face": "worried",
+       "do": "pointUp"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 0,
+      "height": "low"
+     },
+     "clock": [
+      11,
+      59
+     ],
+     "sky": "night"
+    },
+    {
+     "at": "No midnight",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "cry",
+       "do": "cry"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15
+     },
+     "sky": "night"
+    },
+    {
+     "at": "The fire chief's ladder",
+     "place": "townhall",
+     "cast": [
+      {
+       "who": "chief",
+       "at": "left",
+       "face": "determined",
+       "do": "hold"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     },
+     "props": [
+      {
+       "kind": "ladder",
+       "at": [
+        1.6,
+        0.4
+       ],
+       "key": true
+      }
+     ],
+     "clock": [
+      11,
+      59
+     ],
+     "sky": "night"
+    },
+    {
+     "at": "was too short.",
+     "place": "townhall",
+     "cast": [
+      {
+       "who": "chief",
+       "face": "sad",
+       "do": "facepalm"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -20
+     },
+     "sky": "night"
+    },
+    {
+     "at": "The baker stood on the mayor.",
+     "place": "townhall",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": [
+        0,
+        0
+       ],
+       "face": "worried",
+       "do": "hold"
+      },
+      {
+       "who": "baker",
+       "at": [
+        0,
+        0.1
+       ],
+       "face": "determined",
+       "do": "pointUp",
+       "y": 3.4
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 20
+     },
+     "clock": [
+      11,
+      59
+     ],
+     "sky": "night"
+    },
+    {
+     "at": "Bob was asleep.",
+     "place": "field",
+     "cast": [
+      {
+       "who": "bob",
+       "at": "center",
+       "face": "sleepy",
+       "do": "sleep",
+       "s": 4
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": -10
+     },
+     "fx": [
+      {
+       "type": "zzz",
+       "at": "asleep.",
+       "on": "bob",
+       "size": 3
+      }
+     ],
+     "sky": "night"
+    },
+    {
+     "at": "Then Dot ran up",
+     "place": "townhall",
+     "cast": [
+      {
+       "who": "dot",
+       "at": "left",
+       "face": "determined",
+       "to": "center",
+       "move": "run"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     },
+     "sky": "night"
+    },
+    {
+     "at": "shouted my name.",
+     "place": "townhall",
+     "cast": [
+      {
+       "who": "dot",
+       "face": "shout",
+       "do": "cheer"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 15
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "shouted",
+       "on": "dot",
+       "text": "LOU"
+      }
+     ],
+     "sky": "night"
+    },
+    {
+     "at": "The whole plaza joined in.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk0",
+       "at": "farLeft",
+       "face": "shout",
+       "do": "cheer"
+      },
+      {
+       "who": "folk2",
+       "at": "center",
+       "face": "shout",
+       "do": "cheer"
+      },
+      {
+       "who": "folk4",
+       "at": "farRight",
+       "face": "shout",
+       "do": "cheer"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -10
+     },
+     "crowd": {
+      "n": 6,
+      "where": "behind",
+      "face": "shout",
+      "do": "cheer"
+     },
+     "sky": "night"
+    },
+    {
+     "at": "Lou. Lou. Lou.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "wow",
+       "do": "idle",
+       "s": 0.6
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     },
+     "fx": [
+      {
+       "type": "grow",
+       "at": "Lou.",
+       "on": "me",
+       "amount": 2.4,
+       "dur": 1.6
+      },
+      {
+       "type": "sparkle",
+       "at": "Lou.",
+       "on": "me",
+       "part": "above"
+      }
+     ],
+     "sky": "night"
+    },
+    {
+     "at": "I grew past the doors",
+     "place": "townhall",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "wow",
+       "do": "idle",
+       "s": 1.5
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 10,
+      "height": "low"
+     },
+     "fx": [
+      {
+       "type": "grow",
+       "at": "doors,",
+       "on": "me",
+       "amount": 1.6,
+       "dur": 0.8
+      }
+     ],
+     "clock": [
+      11,
+      59
+     ],
+     "sky": "night"
+    },
+    {
+     "at": "past the windows",
+     "place": "townhall",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "determined",
+       "do": "idle",
+       "s": 2.6
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": -15,
+      "height": "low"
+     },
+     "fx": [
+      {
+       "type": "grow",
+       "at": "windows,",
+       "on": "me",
+       "amount": 1.5,
+       "dur": 0.8
+      }
+     ],
+     "clock": [
+      11,
+      59
+     ],
+     "sky": "night"
+    },
+    {
+     "at": "right up to the clock",
+     "place": "townhall",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "determined",
+       "do": "pointUp",
+       "s": 4
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 15,
+      "height": "low"
+     },
+     "clock": [
+      11,
+      59
+     ],
+     "sky": "night"
+    },
+    {
+     "at": "gave it a push.",
+     "place": "townhall",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "grin",
+       "do": "present",
+       "s": 4
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 0,
+      "height": "low"
+     },
+     "clock": [
+      12,
+      0
+     ],
+     "fx": [
+      {
+       "type": "flash",
+       "at": "push."
+      },
+      {
+       "type": "ring",
+       "at": "push.",
+       "on": "me",
+       "part": "hand"
+      }
+     ],
+     "sfx": [
+      {
+       "at": "push.",
+       "s": "bell"
+      }
+     ],
+     "sky": "night"
+    },
+    {
+     "at": "Happy New Year.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "at": "back",
+       "face": "laugh",
+       "do": "cheer",
+       "s": 4
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 10
+     },
+     "crowd": {
+      "n": 8,
+      "where": "front",
+      "face": "laugh",
+      "do": "cheer"
+     },
+     "fx": [
+      {
+       "type": "confetti",
+       "at": "Happy"
+      }
+     ],
+     "sky": "night"
+    },
+    {
+     "at": "Now everyone knows my name.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk2",
+       "at": "left",
+       "face": "happy",
+       "do": "wave"
+      },
+      {
+       "who": "folk4",
+       "at": "right",
+       "face": "grin",
+       "do": "wave"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     },
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "knows",
+       "on": "folk2",
+       "text": "MORNING, LOU"
+      },
+      {
+       "type": "bubble",
+       "at": "name.",
+       "on": "folk4",
+       "text": "HI LOU"
+      }
+     ],
+     "sky": "morning"
+    },
+    {
+     "at": "I live in the field",
+     "place": "field",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "happy",
+       "do": "sit",
+       "s": 4
+      },
+      {
+       "who": "bob",
+       "at": "right",
+       "face": "happy",
+       "do": "wave",
+       "s": 4
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 15
+     }
+    },
+    {
+     "at": "Follow for more towns.",
+     "place": "field",
+     "cast": [
+      {
+       "who": "me",
+       "face": "grin",
+       "do": "point",
+       "s": 4
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -10
+     }
+    },
+    {
+     "at": "Just don't say my name.",
+     "place": "field",
+     "cast": [
+      {
+       "who": "me",
+       "face": "smug",
+       "do": "hips",
+       "then": [
+        {
+         "at": "name.",
+         "face": "gasp",
+         "do": "shock"
+        }
+       ],
+       "s": 4
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 20
+     },
+     "fx": [
+      {
+       "type": "grow",
+       "at": "name.",
+       "on": "me",
+       "amount": 1.15,
+       "dur": 0.5
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

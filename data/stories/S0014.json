@@ -1,0 +1,1479 @@
+{
+ "id": "S0014",
+ "engine": "kit",
+ "rule": "In this town, every time you say thank you, a cake appears.",
+ "title": "In this town, saying thank you makes a cake appear",
+ "description": "Every thank you drops a cake. The bakery broke before the party, and only the rudest kid in town could save it.",
+ "hashtags": [
+  "#thankyou",
+  "#cake",
+  "#manners",
+  "#party",
+  "#neighbor"
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "parts": 1,
+   "story": {
+    "title": "In This Town, Every Thank You Makes a Cake",
+    "rule": "In this town, every time you say thank you, a cake appears.",
+    "cast": {
+     "me": {
+      "build": "kid",
+      "shirt": "#f77f00",
+      "front": "hoodie",
+      "frontAcc": "#ffffff",
+      "pants": "#343a40",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "messy",
+      "hairColor": "#3b2414",
+      "faceStyle": {
+       "glasses": "#111111",
+       "freckles": 1
+      }
+     },
+     "ozzie": {
+      "build": "kid",
+      "shirt": "#6c757d",
+      "front": "buttons",
+      "frontAcc": "#212529",
+      "pants": "#1d3557",
+      "shoes": "#e63946",
+      "skin": "#c68642",
+      "hair": "spiky",
+      "hairColor": "#111111",
+      "hat": "cap",
+      "hatColor": "#e63946"
+     },
+     "dentist": {
+      "build": "tall",
+      "shirt": "#e8f6f3",
+      "front": "coat",
+      "frontAcc": "#48cae4",
+      "sleeves": "#e8f6f3",
+      "pants": "#48cae4",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "short",
+      "hairColor": "#b08d57",
+      "faceStyle": {
+       "glasses": "#48cae4"
+      }
+     },
+     "mayor": {
+      "preset": "mayor"
+     },
+     "baker": {
+      "preset": "baker"
+     },
+     "teacher": {
+      "preset": "teacher"
+     }
+    },
+    "captionMerge": [
+     [
+      "nineteen eighty",
+      "1980"
+     ],
+     [
+      "five hundred",
+      "500"
+     ]
+    ],
+    "tail": 1.5,
+    "paragraphs": [
+     {
+      "text": "In this town, every time you say thank you, a cake appears.",
+      "mood": "playful"
+     },
+     {
+      "text": "Thank the baker? Cake. Thank you very much? Two cakes.",
+      "mood": "playful"
+     },
+     {
+      "text": "In nineteen eighty, a teacher thanked her class, one kid at a time. They're still eating.",
+      "mood": "flashback",
+      "pause": 0.5
+     },
+     {
+      "text": "So people here just nod. And the dentist drives the only car in town.",
+      "mood": "playful",
+      "pause": 0.5
+     },
+     {
+      "text": "And me? I'm very polite. Our kitchen is full to the ceiling.",
+      "mood": "light",
+      "pause": 0.6
+     },
+     {
+      "text": "My neighbour Ozzie has never said thank you in his life.",
+      "mood": "light"
+     },
+     {
+      "text": "Then the bakery oven broke, right before the town's birthday party. No cake.",
+      "mood": "trouble",
+      "pause": 0.6
+     },
+     {
+      "text": "The mayor thanked the baker. One cake. The teacher thanked her class. Four cakes. We needed five hundred.",
+      "mood": "sneaky",
+      "pause": 0.5
+     },
+     {
+      "text": "Then I had an idea.",
+      "mood": "wonder",
+      "pause": 0.6
+     },
+     {
+      "text": "So I gave Ozzie my bike, my ball, and my last apple.",
+      "mood": "wonder"
+     },
+     {
+      "text": "He went red. He shook. And then, for the first time ever,",
+      "mood": "hush",
+      "pause": 0.4
+     },
+     {
+      "text": "Thank you.",
+      "mood": "hush",
+      "pause": 0.4,
+      "speaker": "ozzie",
+      "pitch": 2
+     },
+     {
+      "text": "Cakes fell from the sky. Years of saved-up thank-yous, all at once. Five hundred cakes.",
+      "mood": "chaos",
+      "pause": 0.4
+     },
+     {
+      "text": "Now Ozzie is the town hero. He still won't say please.",
+      "mood": "love",
+      "pause": 0.5
+     },
+     {
+      "text": "Follow for more towns. Thank you. Oh no.",
+      "mood": "ending",
+      "pause": 0.5
+     }
+    ]
+   },
+   "shots": [
+    {
+     "place": "plaza",
+     "cam": {
+      "size": "xwide",
+      "move": "push"
+     },
+     "extras": 4
+    },
+    {
+     "at": "every time you say",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk3",
+       "at": "left",
+       "face": "smile",
+       "do": "present",
+       "look": "folk0"
+      },
+      {
+       "who": "folk0",
+       "at": "right",
+       "face": "happy",
+       "do": "talk",
+       "look": "folk3"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     },
+     "props": [
+      {
+       "kind": "gift",
+       "hold": "folk3",
+       "dy": -0.4
+      }
+     ]
+    },
+    {
+     "at": "a cake appears.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk0",
+       "at": "left",
+       "face": "wow",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     },
+     "props": [
+      {
+       "kind": "cake",
+       "id": "c0",
+       "at": [
+        1.6,
+        1
+       ],
+       "y": 0,
+       "s": 1.3,
+       "appear": "cake"
+      }
+     ],
+     "fx": [
+      {
+       "type": "appear",
+       "at": "cake",
+       "on": "prop:c0"
+      }
+     ]
+    },
+    {
+     "at": "Thank the baker?",
+     "place": "bakery",
+     "cast": [
+      {
+       "who": "folk5",
+       "at": "left",
+       "face": "happy",
+       "do": "talk",
+       "look": "baker"
+      },
+      {
+       "who": "baker",
+       "at": "right",
+       "face": "smile",
+       "do": "present"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     },
+     "props": [
+      {
+       "kind": "cake",
+       "id": "c0",
+       "at": [
+        0,
+        1.6
+       ],
+       "y": 0,
+       "s": 1.2,
+       "appear": "Cake."
+      }
+     ],
+     "fx": [
+      {
+       "type": "appear",
+       "at": "Cake.",
+       "on": "prop:c0"
+      }
+     ]
+    },
+    {
+     "at": "Thank you very much?",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk8",
+       "at": "center",
+       "face": "happy",
+       "do": "bow",
+       "then": [
+        {
+         "at": "Two",
+         "face": "wow",
+         "do": "shock"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     },
+     "props": [
+      {
+       "kind": "cake",
+       "id": "c0",
+       "at": [
+        -2,
+        1
+       ],
+       "y": 0,
+       "s": 1.2,
+       "appear": "Two"
+      },
+      {
+       "kind": "cake",
+       "id": "c1",
+       "at": [
+        2,
+        1
+       ],
+       "y": 0,
+       "s": 1.2,
+       "appear": "Two"
+      }
+     ],
+     "fx": [
+      {
+       "type": "appear",
+       "at": "Two",
+       "on": "prop:c0"
+      },
+      {
+       "type": "appear",
+       "at": "Two",
+       "on": "prop:c1"
+      }
+     ]
+    },
+    {
+     "at": "In nineteen eighty",
+     "place": "classroom",
+     "cast": [
+      {
+       "who": "teacher",
+       "at": "board",
+       "face": "happy",
+       "do": "talk"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 10
+     },
+     "look": "flashback"
+    },
+    {
+     "at": "one kid at a time.",
+     "place": "classroom",
+     "cast": [
+      {
+       "who": "folk9",
+       "at": "left",
+       "face": "happy",
+       "do": "nod"
+      },
+      {
+       "who": "folk10",
+       "at": "right",
+       "face": "wow",
+       "look": "folk9"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     },
+     "look": "flashback",
+     "props": [
+      {
+       "kind": "cake",
+       "id": "c0",
+       "at": [
+        0,
+        1.4
+       ],
+       "y": 0,
+       "s": 1.0,
+       "appear": "time."
+      }
+     ],
+     "fx": [
+      {
+       "type": "appear",
+       "at": "time.",
+       "on": "prop:c0"
+      }
+     ]
+    },
+    {
+     "at": "They're still eating.",
+     "place": "classroom",
+     "cast": [
+      {
+       "who": "folk9",
+       "at": "left",
+       "face": "sleepy",
+       "do": "eat"
+      },
+      {
+       "who": "folk10",
+       "at": "right",
+       "face": "meh",
+       "do": "eat"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     },
+     "props": [
+      {
+       "kind": "cake",
+       "id": "c0",
+       "at": [
+        -1.8,
+        1.5
+       ],
+       "y": 0,
+       "s": 1.0
+      },
+      {
+       "kind": "cake",
+       "id": "c1",
+       "at": [
+        0,
+        1.8
+       ],
+       "y": 0,
+       "s": 1.0
+      },
+      {
+       "kind": "cake",
+       "id": "c2",
+       "at": [
+        1.8,
+        1.5
+       ],
+       "y": 0,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "at": "So people here",
+     "place": "street",
+     "cast": [
+      {
+       "who": "folk1",
+       "at": "left",
+       "face": "smile",
+       "do": "nod",
+       "look": "folk7"
+      },
+      {
+       "who": "folk7",
+       "at": "right",
+       "face": "smile",
+       "do": "nod",
+       "look": "folk1"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "And the dentist",
+     "place": "street",
+     "cast": [
+      {
+       "who": "dentist",
+       "at": "left",
+       "face": "proud",
+       "do": "hips"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 20
+     },
+     "props": [
+      {
+       "kind": "car",
+       "id": "car",
+       "at": [
+        2.6,
+        0
+       ],
+       "ry": -20,
+       "key": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "dentist",
+       "on": "dentist",
+       "text": "DENTIST"
+      },
+      {
+       "type": "sparkle",
+       "at": "car",
+       "on": "prop:car"
+      }
+     ]
+    },
+    {
+     "at": "And me?",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "smile",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 10
+     }
+    },
+    {
+     "at": "I'm very polite.",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "happy",
+       "do": "bow"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -10
+     },
+     "props": [
+      {
+       "kind": "cake",
+       "id": "c0",
+       "at": [
+        -2,
+        0.6
+       ],
+       "y": 0,
+       "s": 1.0
+      },
+      {
+       "kind": "cake",
+       "id": "c1",
+       "at": [
+        2.2,
+        0.4
+       ],
+       "y": 0,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "at": "full to the ceiling.",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "sheepish",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     },
+     "props": [
+      {
+       "kind": "cake",
+       "id": "c0",
+       "at": [
+        -2.4,
+        0
+       ],
+       "y": 0,
+       "s": 1.0
+      },
+      {
+       "kind": "cake",
+       "id": "c1",
+       "at": [
+        -2.4,
+        0
+       ],
+       "y": 1.2,
+       "s": 1.0
+      },
+      {
+       "kind": "cake",
+       "id": "c2",
+       "at": [
+        -2.4,
+        0
+       ],
+       "y": 2.4,
+       "s": 1.0
+      },
+      {
+       "kind": "cake",
+       "id": "c3",
+       "at": [
+        2.4,
+        0
+       ],
+       "y": 0,
+       "s": 1.0
+      },
+      {
+       "kind": "cake",
+       "id": "c4",
+       "at": [
+        2.4,
+        0
+       ],
+       "y": 1.2,
+       "s": 1.0
+      },
+      {
+       "kind": "cake",
+       "id": "c5",
+       "at": [
+        2.4,
+        0
+       ],
+       "y": 2.4,
+       "s": 1.0
+      },
+      {
+       "kind": "cake",
+       "id": "c6",
+       "at": [
+        2.4,
+        0
+       ],
+       "y": 3.6,
+       "s": 1.0
+      }
+     ]
+    },
+    {
+     "at": "My neighbour Ozzie",
+     "place": "neighbor",
+     "cast": [
+      {
+       "who": "ozzie",
+       "at": "right",
+       "face": "meh",
+       "do": "hips"
+      },
+      {
+       "who": "me",
+       "at": "left",
+       "face": "smile",
+       "do": "wave",
+       "look": "ozzie"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "never said thank you",
+     "place": "neighbor",
+     "cast": [
+      {
+       "who": "ozzie",
+       "face": "tongue",
+       "do": "no"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15
+     }
+    },
+    {
+     "at": "Then the bakery oven broke",
+     "place": "bakeryIn",
+     "cast": [
+      {
+       "who": "baker",
+       "at": "counter",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 10
+     },
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "broke,",
+       "on": "baker",
+       "part": "above",
+       "until": "birthday"
+      }
+     ]
+    },
+    {
+     "at": "right before the town's",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk2",
+       "at": "left",
+       "face": "sad"
+      },
+      {
+       "who": "folk4",
+       "at": "right",
+       "face": "worried",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     },
+     "props": [
+      {
+       "kind": "sign",
+       "id": "sg",
+       "at": [
+        0,
+        -1.5
+       ],
+       "text": [
+        "TOWN",
+        "BIRTHDAY",
+        "PARTY"
+       ],
+       "key": true
+      }
+     ]
+    },
+    {
+     "at": "No cake.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "cry",
+       "do": "cry"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 20
+     }
+    },
+    {
+     "at": "The mayor thanked",
+     "place": "bakery",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "left",
+       "face": "happy",
+       "do": "talk",
+       "look": "baker"
+      },
+      {
+       "who": "baker",
+       "at": "right",
+       "face": "sad"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -10
+     },
+     "props": [
+      {
+       "kind": "cake",
+       "id": "c0",
+       "at": [
+        0,
+        1.6
+       ],
+       "y": 0,
+       "s": 0.9,
+       "appear": "One"
+      }
+     ],
+     "fx": [
+      {
+       "type": "appear",
+       "at": "One",
+       "on": "prop:c0"
+      }
+     ]
+    },
+    {
+     "at": "The teacher thanked",
+     "place": "classroom",
+     "cast": [
+      {
+       "who": "teacher",
+       "at": "board",
+       "face": "happy",
+       "do": "talk"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     },
+     "props": [
+      {
+       "kind": "cake",
+       "id": "c0",
+       "at": [
+        -2.4,
+        1.2
+       ],
+       "y": 0,
+       "s": 0.9,
+       "appear": "Four"
+      },
+      {
+       "kind": "cake",
+       "id": "c1",
+       "at": [
+        -0.8,
+        1.6
+       ],
+       "y": 0,
+       "s": 0.9,
+       "appear": "Four"
+      },
+      {
+       "kind": "cake",
+       "id": "c2",
+       "at": [
+        0.8,
+        1.6
+       ],
+       "y": 0,
+       "s": 0.9,
+       "appear": "Four"
+      },
+      {
+       "kind": "cake",
+       "id": "c3",
+       "at": [
+        2.4,
+        1.2
+       ],
+       "y": 0,
+       "s": 0.9,
+       "appear": "Four"
+      }
+     ],
+     "fx": [
+      {
+       "type": "appear",
+       "at": "Four",
+       "on": "prop:c0"
+      },
+      {
+       "type": "appear",
+       "at": "Four",
+       "on": "prop:c1"
+      },
+      {
+       "type": "appear",
+       "at": "Four",
+       "on": "prop:c2"
+      },
+      {
+       "type": "appear",
+       "at": "Four",
+       "on": "prop:c3"
+      }
+     ]
+    },
+    {
+     "at": "We needed five hundred.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "left",
+       "face": "worried",
+       "do": "facepalm"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 10
+     },
+     "crowd": {
+      "n": 9,
+      "where": "behind",
+      "face": "sad"
+     },
+     "props": [
+      {
+       "kind": "sign",
+       "id": "sg2",
+       "at": [
+        2.6,
+        0.8
+       ],
+       "text": [
+        "WE NEED",
+        "500 CAKES"
+       ],
+       "key": true
+      }
+     ]
+    },
+    {
+     "at": "Then I had an idea.",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "determined",
+       "do": "think",
+       "then": [
+        {
+         "at": "idea.",
+         "face": "grin",
+         "do": "pointUp"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -10
+     },
+     "fx": [
+      {
+       "type": "sparkle",
+       "at": "idea.",
+       "on": "me",
+       "part": "above"
+      }
+     ]
+    },
+    {
+     "at": "So I gave Ozzie",
+     "place": "neighbor",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "smile",
+       "do": "present",
+       "look": "ozzie"
+      },
+      {
+       "who": "ozzie",
+       "at": "right",
+       "face": "wow",
+       "look": "me"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     },
+     "props": [
+      {
+       "kind": "bike",
+       "at": [
+        0,
+        1.8
+       ],
+       "ry": 90
+      }
+     ]
+    },
+    {
+     "at": "my ball",
+     "place": "neighbor",
+     "cast": [
+      {
+       "who": "ozzie",
+       "face": "gasp",
+       "do": "hold"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     },
+     "props": [
+      {
+       "kind": "apple",
+       "hold": "ozzie"
+      },
+      {
+       "kind": "ball",
+       "at": [
+        1.2,
+        1.2
+       ]
+      }
+     ]
+    },
+    {
+     "at": "He went red.",
+     "place": "neighbor",
+     "cast": [
+      {
+       "who": "ozzie",
+       "face": "angry",
+       "do": "fist"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 10
+     },
+     "fx": [
+      {
+       "type": "glow",
+       "at": "red.",
+       "on": "ozzie",
+       "part": "face",
+       "color": "#ff3b30",
+       "until": "shook."
+      }
+     ]
+    },
+    {
+     "at": "He shook.",
+     "place": "neighbor",
+     "cast": [
+      {
+       "who": "ozzie",
+       "face": "scared",
+       "do": "scared"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -20
+     },
+     "fx": [
+      {
+       "type": "shake",
+       "at": "shook.",
+       "amount": 0.5
+      }
+     ]
+    },
+    {
+     "at": "And then, for the first",
+     "place": "neighbor",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "wow",
+       "look": "ozzie"
+      },
+      {
+       "who": "ozzie",
+       "at": "right",
+       "face": "worried",
+       "look": "me"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "Thank you.",
+     "place": "neighbor",
+     "cast": [
+      {
+       "who": "ozzie",
+       "face": "sheepish",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "xclose",
+      "angle": 0
+     }
+    },
+    {
+     "at": "Cakes fell from the sky.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "wow",
+       "do": "pointUp"
+      },
+      {
+       "who": "ozzie",
+       "at": "right",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": -10,
+      "height": "low"
+     },
+     "props": [
+      {
+       "kind": "cake",
+       "id": "c0",
+       "at": [
+        -3,
+        -1
+       ],
+       "y": 6,
+       "s": 1.2,
+       "appear": "Cakes"
+      },
+      {
+       "kind": "cake",
+       "id": "c1",
+       "at": [
+        0,
+        -2
+       ],
+       "y": 8,
+       "s": 1.2,
+       "appear": "Cakes"
+      },
+      {
+       "kind": "cake",
+       "id": "c2",
+       "at": [
+        3,
+        -1
+       ],
+       "y": 5,
+       "s": 1.2,
+       "appear": "Cakes"
+      },
+      {
+       "kind": "cake",
+       "id": "c3",
+       "at": [
+        -1.5,
+        -3
+       ],
+       "y": 4,
+       "s": 1.2,
+       "appear": "Cakes"
+      }
+     ],
+     "fx": [
+      {
+       "type": "appear",
+       "at": "Cakes",
+       "on": "prop:c0"
+      },
+      {
+       "type": "appear",
+       "at": "Cakes",
+       "on": "prop:c1"
+      },
+      {
+       "type": "appear",
+       "at": "Cakes",
+       "on": "prop:c2"
+      },
+      {
+       "type": "appear",
+       "at": "Cakes",
+       "on": "prop:c3"
+      },
+      {
+       "type": "float",
+       "at": "fell",
+       "on": "prop:c0",
+       "amount": -4,
+       "dur": 1.5
+      },
+      {
+       "type": "float",
+       "at": "fell",
+       "on": "prop:c1",
+       "amount": -4,
+       "dur": 1.5
+      },
+      {
+       "type": "float",
+       "at": "fell",
+       "on": "prop:c2",
+       "amount": -4,
+       "dur": 1.5
+      },
+      {
+       "type": "float",
+       "at": "fell",
+       "on": "prop:c3",
+       "amount": -4,
+       "dur": 1.5
+      }
+     ]
+    },
+    {
+     "at": "Years of saved-up",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk0",
+       "at": "farLeft",
+       "face": "laugh",
+       "do": "cheer"
+      },
+      {
+       "who": "folk2",
+       "at": "center",
+       "face": "wow",
+       "do": "jump"
+      },
+      {
+       "who": "folk4",
+       "at": "farRight",
+       "face": "happy",
+       "do": "cheer"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 15
+     },
+     "props": [
+      {
+       "kind": "cake",
+       "id": "c0",
+       "at": [
+        -2,
+        1.5
+       ],
+       "y": 0,
+       "s": 1.2
+      },
+      {
+       "kind": "cake",
+       "id": "c1",
+       "at": [
+        2,
+        1.5
+       ],
+       "y": 0,
+       "s": 1.2
+      },
+      {
+       "kind": "cake",
+       "id": "c2",
+       "at": [
+        -4,
+        -1
+       ],
+       "y": 0,
+       "s": 1.2
+      },
+      {
+       "kind": "cake",
+       "id": "c3",
+       "at": [
+        4,
+        -1
+       ],
+       "y": 0,
+       "s": 1.2
+      },
+      {
+       "kind": "cake",
+       "id": "c4",
+       "at": [
+        0,
+        -2
+       ],
+       "y": 0,
+       "s": 1.2
+      }
+     ],
+     "fx": [
+      {
+       "type": "confetti",
+       "at": "once."
+      }
+     ]
+    },
+    {
+     "at": "Five hundred cakes.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "laugh",
+       "do": "cheer"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     },
+     "fx": [
+      {
+       "type": "label",
+       "at": "hundred",
+       "on": "mayor",
+       "count": [
+        4,
+        500
+       ],
+       "dur": 1.2
+      }
+     ],
+     "props": [
+      {
+       "kind": "cake",
+       "id": "c0",
+       "at": [
+        -2,
+        1
+       ],
+       "y": 0,
+       "s": 1.1
+      },
+      {
+       "kind": "cake",
+       "id": "c1",
+       "at": [
+        2,
+        1
+       ],
+       "y": 0,
+       "s": 1.1
+      }
+     ]
+    },
+    {
+     "at": "Now Ozzie is the town hero.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "ozzie",
+       "at": "center",
+       "face": "proud",
+       "do": "cheer"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     },
+     "props": [
+      {
+       "kind": "trophy",
+       "at": [
+        1.6,
+        1
+       ]
+      }
+     ],
+     "crowd": {
+      "n": 8,
+      "where": "behind",
+      "face": "happy",
+      "do": "cheer"
+     }
+    },
+    {
+     "at": "He still won't say please.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "ozzie",
+       "face": "smug",
+       "do": "hips",
+       "then": [
+        {
+         "at": "please.",
+         "face": "tongue"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15
+     }
+    },
+    {
+     "at": "Follow for more towns.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "face": "grin",
+       "do": "point"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 10
+     }
+    },
+    {
+     "at": "Thank you.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "smile",
+       "do": "wave",
+       "then": [
+        {
+         "at": "Oh",
+         "face": "gasp",
+         "do": "shock"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     },
+     "props": [
+      {
+       "kind": "cake",
+       "id": "z0",
+       "at": [
+        1.6,
+        1
+       ],
+       "y": 0,
+       "s": 1.2,
+       "appear": "you."
+      }
+     ],
+     "fx": [
+      {
+       "type": "appear",
+       "at": "you.",
+       "on": "prop:z0"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
