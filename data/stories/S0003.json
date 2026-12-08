@@ -1,74 +1,3934 @@
 {
-  "id": "S0003",
-  "rule": "In this town, nobody is allowed to sleep.",
-  "title": "In this town, sleeping is illegal",
-  "description": "No beds. No naps. No yawning. One guy is very, very tired. #inthistown #shorts #animation #story",
-  "hashtags": ["#inthistown", "#shorts", "#animation", "#story", "#series"],
-  "parts": [
+ "id": "S0003",
+ "engine": "kit",
+ "rule": "In this town, nobody is allowed to sleep.",
+ "title": "In this town, sleeping is illegal",
+ "description": "No beds. No naps. No yawning. One very tired kid finds out who's been sleeping all along.",
+ "hashtags": [
+  "#inthistown",
+  "#shorts",
+  "#animation",
+  "#story",
+  "#series",
+  "#sleep",
+  "#insomnia"
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "parts": 3,
+   "story": {
+    "title": "In This Town, Sleeping Is Illegal",
+    "rule": "In this town, nobody is allowed to sleep.",
+    "cast": {
+     "me": {
+      "build": "kid",
+      "shirt": "#f77f00",
+      "front": "hoodie",
+      "frontAcc": "#ffffff",
+      "pants": "#343a40",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "messy",
+      "hairColor": "#3b2414",
+      "faceStyle": {
+       "glasses": "#111111",
+       "freckles": 1
+      }
+     },
+     "cop": {
+      "build": "tall",
+      "shirt": "#1d3557",
+      "front": "suit",
+      "frontAcc": "#f1faee",
+      "pants": "#14213d",
+      "shoes": "#111111",
+      "skin": "#c68642",
+      "hair": "short",
+      "hairColor": "#111111",
+      "hat": "cap",
+      "hatColor": "#1d3557",
+      "extras": [
+       "belt"
+      ],
+      "faceStyle": {
+       "mustache": "#111111"
+      }
+     },
+     "dot": {
+      "build": "round",
+      "shirt": "#ff8fab",
+      "front": "buttons",
+      "frontAcc": "#ffe5ec",
+      "pants": "#6d597a",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "bun",
+      "hairColor": "#e0e0e0",
+      "faceStyle": {
+       "glasses": "#6d597a",
+       "blush": 1
+      }
+     },
+     "mayor": {
+      "preset": "mayor"
+     },
+     "theo": {
+      "preset": "theo"
+     },
+     "girl": {
+      "preset": "girl"
+     },
+     "baker": {
+      "preset": "baker"
+     },
+     "teacher": {
+      "preset": "teacher"
+     },
+     "chief": {
+      "preset": "chief"
+     }
+    },
+    "captionMerge": [
+     [
+      "eighty",
+      "80"
+     ],
+     [
+      "a third",
+      "1/3"
+     ],
+     [
+      "part two",
+      "PART 2"
+     ]
+    ],
+    "tail": 0.9,
+    "music": "fun",
+    "voices": {
+     "mayor": "en-US-RogerNeural",
+     "cop": "en-US-GuyNeural",
+     "theo": "en-US-AnaNeural",
+     "dot": {
+      "name": "en-US-JennyNeural",
+      "pitch": "-10Hz",
+      "rate": "-8%"
+     }
+    },
+    "paragraphs": [
+     {
+      "text": "In this town, nobody is allowed to sleep.",
+      "mood": "night",
+      "pause": 0.1
+     },
+     {
+      "text": "Ten years ago, the mayor read that people spend a third of their lives asleep. He did the math and got very angry.",
+      "mood": "night",
+      "pause": 0.1
+     },
+     {
+      "text": "Sleeping is a waste of time. Banned.",
+      "mood": "night",
+      "pause": 0.1,
+      "speaker": "mayor",
+      "pitch": -3,
+      "emotion": "angry"
+     },
+     {
+      "text": "So beds became coffee tables. Pillows became hats. And bedtime stories became just stories.",
+      "mood": "night",
+      "pause": 0.1
+     },
+     {
+      "text": "At three in the morning, the whole town is still dancing in the plaza. The baker is baking bread for breakfast, lunch, and second breakfast.",
+      "mood": "chaos",
+      "pause": 0.1
+     },
+     {
+      "text": "Grandma Dot does jumping jacks until sunrise. She's eighty. She has never been less tired.",
+      "mood": "chaos",
+      "pause": 0.1
+     },
+     {
+      "text": "The kids haven't been to bed since they were born. Ask them.",
+      "mood": "chaos",
+      "pause": 0.1
+     },
+     {
+      "text": "What's a bed?",
+      "mood": "chaos",
+      "pause": 0.1,
+      "speaker": "theo",
+      "pitch": 3,
+      "emotion": "surprised"
+     },
+     {
+      "text": "And then there's me. I am so tired. My eyes close by themselves, like tiny garage doors.",
+      "mood": "light",
+      "pause": 0.1
+     },
+     {
+      "text": "I've fallen asleep standing up. Sitting down. Once, halfway through a sneeze.",
+      "mood": "light",
+      "pause": 0.1
+     },
+     {
+      "text": "So every night, I look for a quiet place. Behind the bakery. Under a bench. Inside the fridge, which was cold, but cozy.",
+      "mood": "sneaky",
+      "pause": 0.1
+     },
+     {
+      "text": "Last night, I found the perfect spot on the main street. Then a flashlight hit my face.",
+      "mood": "sneaky",
+      "pause": 0.1
+     },
+     {
+      "text": "Sir. Was that a yawn?",
+      "mood": "trouble",
+      "pause": 0.1,
+      "speaker": "cop",
+      "pitch": -2,
+      "emotion": "deadpan"
+     },
+     {
+      "text": "No. I was singing. Very quietly.",
+      "mood": "trouble",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "nervous"
+     },
+     {
+      "text": "I'm watching you.",
+      "mood": "trouble",
+      "pause": 0.1,
+      "speaker": "cop",
+      "pitch": -2
+     },
+     {
+      "text": "He watched me for one whole hour. He didn't blink. I didn't blink. Then, slowly, my head hit the street, and I started snoring.",
+      "mood": "hush",
+      "pause": 0.1
+     },
+     {
+      "text": "Hey. Stop right there.",
+      "mood": "hush",
+      "pause": 0.1,
+      "speaker": "cop",
+      "pitch": -2,
+      "emotion": "shout"
+     },
+     {
+      "text": "Want part two? Comment part two!",
+      "mood": "ending",
+      "pause": 0.1
+     }
+    ]
+   },
+   "shots": [
     {
-      "part": 1, "parts": 3,
-      "cast": {"hero": "me", "a": "mayor", "b": "cop", "c": "grandma", "d": "kid"},
-      "setting": {"time": "night", "weather": "clear", "location": "street"},
-      "mood": "mystery",
-      "beats": [
-        {"shot": "establishing", "crowd": "dance", "line": "In this town, nobody is allowed to sleep."},
-        {"shot": "closeup", "who": "a", "emotion": "angry", "voice": "a", "line": "Sleeping is a waste of time. It is now illegal."},
-        {"shot": "wide", "crowd": "dance", "line": "So at three in the morning, everybody is still dancing.", "key": true},
-        {"shot": "track", "who": "c", "action": "skate", "line": "Grandma is skateboarding."},
-        {"shot": "track", "who": "d", "action": "run", "line": "The kids have not been to bed since twenty nineteen."},
-        {"shot": "two", "who": ["c", "d"], "speaker": "d", "voice": "d", "emotion": "shock", "line": "What is a bed?"},
-        {"shot": "hero_vs_crowd", "who": "hero", "crowd": "dance", "hero_action": "idle", "line": "And then there's me. I am so tired."},
-        {"shot": "closeup", "who": "hero", "emotion": "sad", "line": "My eyes close by themselves. I can't stop them."},
-        {"shot": "track", "who": "hero", "action": "sneak", "line": "So every night, I look for a quiet place."},
-        {"shot": "closeup", "who": "b", "emotion": "angry", "voice": "b", "line": "Sir. Was that a yawn?"},
-        {"shot": "closeup", "who": "hero", "emotion": "shock", "voice": "hero", "line": "No. I was singing. Very quietly."},
-        {"shot": "two", "who": ["hero", "b"], "speaker": "b", "voice": "b", "line": "I am watching you."},
-        {"shot": "wide", "crowd": "dance", "who": "hero", "hero_action": "sleep", "line": "Five minutes later, I fell asleep in the middle of the street.", "key": true},
-        {"shot": "closeup", "who": "b", "emotion": "shock", "crowd": "none", "voice": "b", "line": "Hey! HEY! Stop right there!"}
-      ]
+     "place": "plaza",
+     "sky": "night",
+     "extras": 4,
+     "cam": {
+      "size": "xwide",
+      "move": "push",
+      "speed": 1.6
+     }
     },
     {
-      "part": 2, "parts": 3,
-      "cast": {"hero": "me", "a": "mayor", "b": "cop", "c": "grandma", "d": "kid"},
-      "setting": {"time": "night", "weather": "rain", "location": "street"},
-      "mood": "tense",
-      "recap": ["Previously, in this town... sleeping is illegal.", "I fell asleep. The police saw everything."],
-      "beats": [
-        {"shot": "track", "who": "hero", "action": "run", "line": "So I did the only thing I could do. I ran."},
-        {"shot": "track", "who": "b", "action": "run", "voice": "b", "line": "Come back here, sleepy man!", "key": true},
-        {"shot": "wide", "crowd": "dance", "line": "Nobody helped me. They were all too busy dancing."},
-        {"shot": "track", "who": "hero", "action": "sneak", "line": "I hid behind the bakery and held my breath."},
-        {"shot": "two", "who": ["hero", "c"], "speaker": "c", "voice": "c", "line": "Psst. Over here, sweetie."},
-        {"shot": "closeup", "who": "c", "emotion": "smug", "voice": "c", "line": "I sleep too. Every Tuesday. Don't tell anyone."},
-        {"shot": "closeup", "who": "hero", "emotion": "shock", "line": "Grandma was a sleeper. Like me."},
-        {"shot": "two", "who": ["hero", "c"], "speaker": "c", "voice": "c", "line": "There is a secret place where we all go."},
-        {"shot": "track", "who": "c", "action": "skate", "line": "She took me through the park, the alleys, and the rain."},
-        {"shot": "vehicle", "vehicle": "bus", "mode": "arrive", "who": "hero", "line": "The night bus. Lights off. Totally silent."},
-        {"shot": "closeup", "who": "hero", "emotion": "neutral", "line": "Inside, fifty people were sleeping like babies.", "key": true},
-        {"shot": "closeup", "who": "hero", "emotion": "shock", "line": "And in the very first seat..."},
-        {"shot": "closeup", "who": "a", "emotion": "neutral", "crowd": "none", "line": "...snoring louder than everyone, was the mayor.", "key": true}
-      ]
+     "at": "Ten years ago",
+     "place": "office",
+     "look": "flashback",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "left",
+       "face": "meh",
+       "do": "hold"
+      }
+     ],
+     "props": [
+      {
+       "kind": "book",
+       "hold": "mayor"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
     },
     {
-      "part": 3, "parts": 3,
-      "cast": {"hero": "me", "a": "mayor", "b": "cop", "c": "grandma", "d": "kid"},
-      "setting": {"time": "sunset", "weather": "clear", "location": "street"},
-      "mood": "upbeat",
-      "recap": ["Previously... the police chased me.", "Grandma showed me the secret sleep bus. And the mayor was on it."],
-      "beats": [
-        {"shot": "closeup", "who": "a", "emotion": "shock", "voice": "a", "line": "This is not what it looks like!"},
-        {"shot": "two", "who": ["hero", "a"], "speaker": "hero", "voice": "hero", "emotion": "smug", "line": "It looks like a nap, sir."},
-        {"shot": "closeup", "who": "b", "emotion": "shock", "voice": "b", "line": "Mister mayor? You were sleeping?", "key": true},
-        {"shot": "wide", "crowd": "idle", "line": "By morning, the whole town knew."},
-        {"shot": "wide", "crowd": "panic", "line": "People were furious. Years without a single nap!"},
-        {"shot": "closeup", "who": "a", "emotion": "sad", "voice": "a", "line": "Fine! Fine! Everybody can sleep!"},
-        {"shot": "wide", "crowd": "sleep", "line": "And just like that, the whole town went to bed.", "key": true},
-        {"shot": "track", "who": "c", "action": "skate", "line": "Except grandma. She liked the skateboard too much."},
-        {"shot": "closeup", "who": "d", "emotion": "smug", "voice": "d", "line": "So this is a bed. I love it."},
-        {"shot": "hero_vs_crowd", "who": "hero", "crowd": "sleep", "hero_action": "idle", "line": "And me? Finally, I could sleep."},
-        {"shot": "closeup", "who": "hero", "emotion": "shock", "line": "But I had just drunk eleven coffees."},
-        {"shot": "closeup", "who": "hero", "emotion": "sad", "line": "Now I am the only one awake in this town."}
-      ]
+     "at": "a third of their lives",
+     "place": "office",
+     "look": "flashback",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "wow",
+       "do": "hold"
+      }
+     ],
+     "props": [
+      {
+       "kind": "book",
+       "hold": "mayor"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "third",
+       "on": "mayor",
+       "text": "1/3 ASLEEP"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "mayor"
+      ],
+      "angle": -20
+     }
+    },
+    {
+     "at": "He did the math",
+     "place": "office",
+     "look": "flashback",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "left",
+       "face": "meh",
+       "do": "think"
+      }
+     ],
+     "props": [
+      {
+       "kind": "chalkboard",
+       "id": "cb",
+       "at": [
+        2.8,
+        -0.6
+       ],
+       "text": [
+        "8 HOURS A DAY",
+        "= TOO MUCH"
+       ],
+       "key": true
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "got very angry",
+     "place": "office",
+     "look": "flashback",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "angry",
+       "do": "angry"
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "angry",
+       "on": "mayor",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 1.0
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "mayor"
+      ],
+      "angle": -15,
+      "move": "push"
+     }
+    },
+    {
+     "at": "Sleeping is a waste",
+     "place": "townhall",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "left",
+       "face": "shout",
+       "do": "fist",
+       "then": [
+        {
+         "at": "Banned",
+         "face": "angry",
+         "do": "no"
+        }
+       ]
+      }
+     ],
+     "props": [
+      {
+       "kind": "sign",
+       "id": "ns",
+       "at": [
+        2.8,
+        -0.6
+       ],
+       "text": [
+        "NO",
+        "SLEEPING"
+       ],
+       "key": true
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "height": "low",
+      "angle": -10
+     }
+    },
+    {
+     "at": "So beds became",
+     "place": "living",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "folk1",
+       "at": "left",
+       "face": "meh",
+       "do": "present"
+      }
+     ],
+     "props": [
+      {
+       "kind": "bed",
+       "at": [
+        1.6,
+        0.6
+       ],
+       "key": true
+      },
+      {
+       "kind": "cup",
+       "at": [
+        1.6,
+        0.6
+       ],
+       "y": 0.7
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "Pillows became hats",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "folk2",
+       "face": "proud",
+       "do": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "hats",
+       "on": "folk2",
+       "text": "PILLOW HAT"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "bedtime stories",
+     "place": "bedroom",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "folk3",
+       "at": "left",
+       "face": "happy",
+       "do": "talk",
+       "look": "girl"
+      },
+      {
+       "who": "girl",
+       "at": "right",
+       "face": "wow",
+       "do": "idle"
+      }
+     ],
+     "props": [
+      {
+       "kind": "book",
+       "hold": "folk3"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "At three in the morning",
+     "place": "plazaEast",
+     "sky": "night",
+     "clock": [
+      3,
+      0
+     ],
+     "cam": {
+      "size": "wide",
+      "height": "low"
+     }
+    },
+    {
+     "at": "still dancing",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "folk4",
+       "face": "laugh",
+       "do": "dance"
+      }
+     ],
+     "crowd": {
+      "n": 10,
+      "where": "around",
+      "face": "laugh",
+      "do": "dance"
+     },
+     "fx": [
+      {
+       "type": "notes",
+       "at": "dancing",
+       "on": "folk4"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "on": "crowd"
+     }
+    },
+    {
+     "at": "The baker is baking",
+     "place": "bakeryIn",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "baker",
+       "at": "counter",
+       "face": "happy",
+       "do": "present"
+      }
+     ],
+     "props": [
+      {
+       "kind": "loaf",
+       "at": [
+        1.4,
+        0.8
+       ],
+       "key": true
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "second breakfast",
+     "place": "bakeryIn",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "baker",
+       "at": "counter",
+       "face": "grin",
+       "do": "nod"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "baker"
+      ],
+      "angle": 20,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "Grandma Dot does",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "dot",
+       "face": "laugh",
+       "do": "jump"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 20
+     }
+    },
+    {
+     "at": "She's eighty",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "dot",
+       "face": "proud",
+       "do": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "eighty",
+       "on": "dot",
+       "text": "80"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "dot"
+      ],
+      "angle": -15
+     }
+    },
+    {
+     "at": "never been less tired",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "dot",
+       "face": "laugh",
+       "do": "cheer"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "The kids haven't been",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "theo",
+       "at": "left",
+       "face": "laugh",
+       "do": "jump"
+      },
+      {
+       "who": "girl",
+       "at": "right",
+       "face": "laugh",
+       "do": "dance"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "Ask them.",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "theo",
+       "face": "grin",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "theo"
+      ],
+      "angle": 20
+     }
+    },
+    {
+     "at": "What's a bed?",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "theo",
+       "face": "wow",
+       "do": "shrug"
+      }
+     ],
+     "fx": [
+      {
+       "type": "question",
+       "at": "bed",
+       "on": "theo"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "theo"
+      ],
+      "angle": -15,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "And then there's me",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sleepy",
+       "do": "idle"
+      }
+     ],
+     "crowd": {
+      "n": 6,
+      "where": "behind",
+      "face": "laugh",
+      "do": "dance"
+     },
+     "cam": {
+      "size": "medium",
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "I am so tired",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sleepy",
+       "do": "idle"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "at": "tired",
+       "on": "me",
+       "size": 0.6
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -20
+     }
+    },
+    {
+     "at": "My eyes close",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "blink",
+       "do": "idle",
+       "then": [
+        {
+         "at": "themselves",
+         "face": "sleepy"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "xclose",
+      "angle": 15
+     }
+    },
+    {
+     "at": "like tiny garage doors",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sleepy",
+       "do": "idle",
+       "then": [
+        {
+         "at": "doors",
+         "face": "blink"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15,
+      "move": "push"
+     }
+    },
+    {
+     "at": "I've fallen asleep",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sleepy",
+       "do": "idle"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "at": "asleep",
+       "on": "me"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 20
+     }
+    },
+    {
+     "at": "Sitting down",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "at": "bench",
+       "face": "sleepy",
+       "do": "sit"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "at": "Sitting",
+       "on": "me"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "halfway through a sneeze",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sleepy",
+       "do": "idle",
+       "then": [
+        {
+         "at": "sneeze",
+         "face": "gasp",
+         "do": "shock"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "puff",
+       "at": "sneeze",
+       "on": "me",
+       "part": "face"
+      },
+      {
+       "type": "zzz",
+       "at": "halfway",
+       "on": "me"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 15
+     }
+    },
+    {
+     "at": "So every night",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "worried",
+       "do": "sneak",
+       "to": "right",
+       "move": "sneak"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -20,
+      "move": "follow"
+     }
+    },
+    {
+     "at": "Behind the bakery",
+     "place": "bakery",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "at": "right",
+       "face": "sleepy",
+       "do": "sneak"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "at": "bakery",
+       "on": "me",
+       "size": 0.6
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "Under a bench",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sleepy",
+       "do": "sleep"
+      }
+     ],
+     "props": [
+      {
+       "kind": "bench",
+       "at": [
+        0,
+        -1
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "at": "bench",
+       "on": "me"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     }
+    },
+    {
+     "at": "Inside the fridge",
+     "place": "kitchen",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "me",
+       "at": "fridge",
+       "face": "sleepy",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "but cozy",
+     "place": "kitchen",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "me",
+       "at": "fridge",
+       "face": "happy",
+       "do": "idle"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "at": "cozy",
+       "on": "me",
+       "size": 0.6
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15
+     }
+    },
+    {
+     "at": "Last night",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sleepy",
+       "do": "sleep"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "at": "spot",
+       "on": "me"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     }
+    },
+    {
+     "at": "Then a flashlight",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "fx": [
+      {
+       "type": "flash",
+       "at": "flashlight",
+       "amount": 0.6
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -20,
+      "move": "push",
+      "speed": 1.6
+     }
+    },
+    {
+     "at": "Was that a yawn",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "worried",
+       "do": "idle"
+      },
+      {
+       "who": "cop",
+       "at": "right",
+       "face": "meh",
+       "do": "hold",
+       "look": "me"
+      }
+     ],
+     "props": [
+      {
+       "kind": "flashlight",
+       "hold": "cop"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "No. I was singing",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sheepish",
+       "do": "shrug"
+      }
+     ],
+     "fx": [
+      {
+       "type": "notes",
+       "at": "singing",
+       "on": "me"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15
+     }
+    },
+    {
+     "at": "Very quietly",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sheepish",
+       "do": "idle"
+      }
+     ],
+     "fx": [
+      {
+       "type": "notes",
+       "at": "quietly",
+       "on": "me",
+       "size": 0.5
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 20,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "I'm watching you",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "cop",
+       "face": "meh",
+       "do": "point",
+       "look": "me"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "cop"
+      ],
+      "angle": -15,
+      "move": "push"
+     }
+    },
+    {
+     "at": "He watched me",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "worried",
+       "do": "idle"
+      },
+      {
+       "who": "cop",
+       "at": "right",
+       "face": "meh",
+       "do": "idle",
+       "look": "me"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "He didn't blink",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "cop",
+       "face": "meh",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "xclose",
+      "on": [
+       "cop"
+      ],
+      "angle": -20
+     }
+    },
+    {
+     "at": "I didn't blink",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "worried",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "xclose",
+      "angle": 20
+     }
+    },
+    {
+     "at": "Then, slowly",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sleepy",
+       "do": "idle",
+       "then": [
+        {
+         "at": "head",
+         "face": "blink"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15
+     }
+    },
+    {
+     "at": "hit the street",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sleepy",
+       "do": "sleep"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "at": "snoring",
+       "on": "me",
+       "size": 1.6
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "height": "high",
+      "angle": 20
+     }
+    },
+    {
+     "at": "Hey. Stop",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "cop",
+       "face": "shout",
+       "do": "point"
+      }
+     ],
+     "props": [
+      {
+       "kind": "flashlight",
+       "hold": "cop"
+      }
+     ],
+     "fx": [
+      {
+       "type": "exclaim",
+       "at": "Stop",
+       "on": "cop"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "cop"
+      ],
+      "angle": 15,
+      "move": "shake"
+     }
+    },
+    {
+     "at": "Want part two?",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "grin",
+       "do": "point"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "move": "zoom"
+     }
     }
-  ]
+   ]
+  },
+  {
+   "part": 2,
+   "parts": 3,
+   "story": {
+    "title": "In This Town, Sleeping Is Illegal",
+    "rule": "In this town, nobody is allowed to sleep.",
+    "cast": {
+     "me": {
+      "build": "kid",
+      "shirt": "#f77f00",
+      "front": "hoodie",
+      "frontAcc": "#ffffff",
+      "pants": "#343a40",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "messy",
+      "hairColor": "#3b2414",
+      "faceStyle": {
+       "glasses": "#111111",
+       "freckles": 1
+      }
+     },
+     "cop": {
+      "build": "tall",
+      "shirt": "#1d3557",
+      "front": "suit",
+      "frontAcc": "#f1faee",
+      "pants": "#14213d",
+      "shoes": "#111111",
+      "skin": "#c68642",
+      "hair": "short",
+      "hairColor": "#111111",
+      "hat": "cap",
+      "hatColor": "#1d3557",
+      "extras": [
+       "belt"
+      ],
+      "faceStyle": {
+       "mustache": "#111111"
+      }
+     },
+     "dot": {
+      "build": "round",
+      "shirt": "#ff8fab",
+      "front": "buttons",
+      "frontAcc": "#ffe5ec",
+      "pants": "#6d597a",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "bun",
+      "hairColor": "#e0e0e0",
+      "faceStyle": {
+       "glasses": "#6d597a",
+       "blush": 1
+      }
+     },
+     "mayor": {
+      "preset": "mayor"
+     },
+     "theo": {
+      "preset": "theo"
+     },
+     "girl": {
+      "preset": "girl"
+     },
+     "baker": {
+      "preset": "baker"
+     },
+     "teacher": {
+      "preset": "teacher"
+     },
+     "chief": {
+      "preset": "chief"
+     }
+    },
+    "captionMerge": [
+     [
+      "eighty",
+      "80"
+     ],
+     [
+      "part three",
+      "PART 3"
+     ]
+    ],
+    "tail": 0.9,
+    "music": "fun",
+    "voices": {
+     "mayor": "en-US-RogerNeural",
+     "cop": "en-US-GuyNeural",
+     "theo": "en-US-AnaNeural",
+     "dot": {
+      "name": "en-US-JennyNeural",
+      "pitch": "-10Hz",
+      "rate": "-8%"
+     }
+    },
+    "paragraphs": [
+     {
+      "text": "Previously, in this town, sleeping is illegal, and a cop caught me snoring in the street.",
+      "mood": "flashback",
+      "pause": 0.1
+     },
+     {
+      "text": "So I did the only thing I could do. I woke up and ran. In my socks.",
+      "mood": "chaos",
+      "pause": 0.1
+     },
+     {
+      "text": "Come back here, sleepy man.",
+      "mood": "chaos",
+      "pause": 0.1,
+      "speaker": "cop",
+      "pitch": -2,
+      "emotion": "shout"
+     },
+     {
+      "text": "Nobody helped me. They were all too busy dancing. One guy high-fived me as I ran past. Another one asked me to dance.",
+      "mood": "chaos",
+      "pause": 0.1
+     },
+     {
+      "text": "I hid behind the bakery and held my breath. Footsteps. A flashlight. Then a tiny voice.",
+      "mood": "sneaky",
+      "pause": 0.1
+     },
+     {
+      "text": "Psst. Over here, sweetie.",
+      "mood": "sneaky",
+      "pause": 0.1,
+      "speaker": "dot",
+      "pitch": -2,
+      "emotion": "whisper"
+     },
+     {
+      "text": "It was Grandma Dot. The jumping jacks lady. She looked left, looked right, and leaned in.",
+      "mood": "sneaky",
+      "pause": 0.1
+     },
+     {
+      "text": "I sleep too. Every Tuesday.",
+      "mood": "sneaky",
+      "pause": 0.1,
+      "speaker": "dot",
+      "pitch": -2,
+      "emotion": "whisper"
+     },
+     {
+      "text": "Grandma was a sleeper. Like me. Eighty years old and a criminal. A cute one.",
+      "mood": "wonder",
+      "pause": 0.1
+     },
+     {
+      "text": "Wait. Today is Tuesday.",
+      "mood": "wonder",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "surprised"
+     },
+     {
+      "text": "Exactly. Follow me.",
+      "mood": "wonder",
+      "pause": 0.1,
+      "speaker": "dot",
+      "pitch": -2,
+      "emotion": "happy"
+     },
+     {
+      "text": "She led me through the alleys, past the dancers, past the cop, who was busy interrogating a lamp post. The lamp post wasn't talking.",
+      "mood": "sneaky",
+      "pause": 0.1
+     },
+     {
+      "text": "We stopped at the old shop that's been closed forever. Nobody remembers what it sold. Three knocks. A pause. Two more knocks.",
+      "mood": "sneaky",
+      "pause": 0.1
+     },
+     {
+      "text": "Inside, the lights were off. On the floor, ten people were sleeping like babies. The teacher, standing up, like a horse. The baker, with a cake for a pillow. Even the fire chief, hugging a loaf of bread.",
+      "mood": "hush",
+      "pause": 0.1
+     },
+     {
+      "text": "And in the back room, on the only real bed, snoring louder than everyone, was the mayor.",
+      "mood": "hush",
+      "pause": 0.1
+     },
+     {
+      "text": "Want part three? Comment part three!",
+      "mood": "ending",
+      "pause": 0.1
+     }
+    ]
+   },
+   "shots": [
+    {
+     "place": "townhall",
+     "sky": "night",
+     "look": "flashback",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "left",
+       "face": "angry",
+       "do": "fist"
+      }
+     ],
+     "props": [
+      {
+       "kind": "sign",
+       "id": "ns",
+       "at": [
+        2.8,
+        -0.6
+       ],
+       "text": [
+        "NO",
+        "SLEEPING"
+       ],
+       "key": true
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "height": "low",
+      "angle": -10
+     }
+    },
+    {
+     "at": "a cop caught me",
+     "place": "street",
+     "sky": "night",
+     "look": "flashback",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "sleepy",
+       "do": "sleep"
+      },
+      {
+       "who": "cop",
+       "at": "right",
+       "face": "shout",
+       "do": "point"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "So I did the only",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sleepy",
+       "do": "sleep",
+       "then": [
+        {
+         "at": "woke",
+         "face": "gasp",
+         "do": "shock"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15
+     }
+    },
+    {
+     "at": "and ran",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "scared",
+       "to": "offRight",
+       "move": "run"
+      }
+     ],
+     "fx": [
+      {
+       "type": "speed",
+       "at": "ran",
+       "on": "me"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 20,
+      "move": "follow"
+     }
+    },
+    {
+     "at": "Come back here",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "cop",
+       "at": "left",
+       "face": "shout",
+       "to": "right",
+       "move": "run"
+      }
+     ],
+     "props": [
+      {
+       "kind": "flashlight",
+       "hold": "cop"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -20,
+      "move": "follow"
+     }
+    },
+    {
+     "at": "sleepy man",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "cop",
+       "face": "angry",
+       "do": "point"
+      }
+     ],
+     "props": [
+      {
+       "kind": "flashlight",
+       "hold": "cop"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "cop"
+      ],
+      "angle": 15
+     }
+    },
+    {
+     "at": "Nobody helped me",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "folk4",
+       "face": "laugh",
+       "do": "dance"
+      }
+     ],
+     "crowd": {
+      "n": 9,
+      "where": "around",
+      "face": "laugh",
+      "do": "dance"
+     },
+     "cam": {
+      "size": "wide",
+      "on": "crowd"
+     }
+    },
+    {
+     "at": "too busy dancing",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "folk4",
+       "at": "left",
+       "face": "laugh",
+       "do": "dance"
+      },
+      {
+       "who": "folk5",
+       "at": "right",
+       "face": "grin",
+       "do": "dance"
+      }
+     ],
+     "fx": [
+      {
+       "type": "notes",
+       "at": "dancing",
+       "on": "folk5"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "One guy high-fived",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "folk6",
+       "at": "left",
+       "face": "grin",
+       "do": "wave",
+       "look": "me"
+      },
+      {
+       "who": "me",
+       "at": "right",
+       "face": "scared",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "Another one asked",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "folk5",
+       "face": "grin",
+       "do": "dance",
+       "look": "me"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "folk5"
+      ],
+      "angle": -15
+     }
+    },
+    {
+     "at": "I hid behind the bakery",
+     "place": "bakery",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "at": "right",
+       "face": "scared",
+       "do": "sneak"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     }
+    },
+    {
+     "at": "held my breath",
+     "place": "bakery",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "worried",
+       "do": "idle"
+      }
+     ],
+     "fx": [
+      {
+       "type": "glow",
+       "at": "breath",
+       "on": "me",
+       "part": "face",
+       "color": "#4cc9f0"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 20
+     }
+    },
+    {
+     "at": "Footsteps.",
+     "place": "bakery",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "cop",
+       "at": "offLeft",
+       "face": "meh",
+       "do": "hold",
+       "to": "left",
+       "move": "walk"
+      }
+     ],
+     "props": [
+      {
+       "kind": "flashlight",
+       "hold": "cop"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "height": "low",
+      "angle": -10
+     }
+    },
+    {
+     "at": "A flashlight",
+     "place": "bakery",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "cop",
+       "face": "meh",
+       "do": "hold"
+      }
+     ],
+     "props": [
+      {
+       "kind": "flashlight",
+       "hold": "cop"
+      }
+     ],
+     "fx": [
+      {
+       "type": "flash",
+       "at": "flashlight",
+       "amount": 0.5
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "cop"
+      ],
+      "angle": 15
+     }
+    },
+    {
+     "at": "Then a tiny voice",
+     "place": "bakery",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -20,
+      "move": "push",
+      "speed": 1.6
+     }
+    },
+    {
+     "at": "Psst. Over here",
+     "place": "bakery",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "dot",
+       "at": "left",
+       "face": "grin",
+       "do": "wave",
+       "look": "me"
+      },
+      {
+       "who": "me",
+       "at": "right",
+       "face": "wow",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "It was Grandma Dot",
+     "place": "bakery",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "dot",
+       "face": "happy",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "dot"
+      ],
+      "angle": 20
+     }
+    },
+    {
+     "at": "The jumping jacks lady",
+     "place": "street",
+     "sky": "night",
+     "look": "flashback",
+     "cast": [
+      {
+       "who": "dot",
+       "face": "laugh",
+       "do": "jump"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     }
+    },
+    {
+     "at": "She looked left",
+     "place": "bakery",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "dot",
+       "face": "meh",
+       "do": "look",
+       "look": "left",
+       "then": [
+        {
+         "at": "right",
+         "look": "right"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "dot"
+      ],
+      "angle": 15
+     }
+    },
+    {
+     "at": "leaned in",
+     "place": "bakery",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "dot",
+       "face": "smug",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "dot"
+      ],
+      "angle": -20,
+      "move": "push"
+     }
+    },
+    {
+     "at": "I sleep too",
+     "place": "bakery",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "dot",
+       "face": "smug",
+       "do": "talk"
+      }
+     ],
+     "cam": {
+      "size": "xclose",
+      "on": [
+       "dot"
+      ],
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "Every Tuesday",
+     "place": "bakery",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "dot",
+       "face": "proud",
+       "do": "nod"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "Tuesday",
+       "on": "dot",
+       "text": "TUESDAY"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "dot"
+      ],
+      "angle": 20
+     }
+    },
+    {
+     "at": "Grandma was a sleeper",
+     "place": "bakery",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "wow",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15,
+      "move": "push",
+      "speed": 1.6
+     }
+    },
+    {
+     "at": "Eighty years old",
+     "place": "bakery",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "dot",
+       "face": "proud",
+       "do": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "criminal",
+       "on": "dot",
+       "text": "CRIMINAL"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "A cute one",
+     "place": "bakery",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "dot",
+       "face": "love",
+       "do": "idle"
+      }
+     ],
+     "fx": [
+      {
+       "type": "hearts",
+       "at": "cute",
+       "on": "dot",
+       "part": "head"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "dot"
+      ],
+      "angle": -20,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "Wait. Today",
+     "place": "bakery",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "gasp",
+       "do": "talk"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 20
+     }
+    },
+    {
+     "at": "Exactly. Follow me",
+     "place": "bakery",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "dot",
+       "at": "left",
+       "face": "grin",
+       "do": "point",
+       "look": "me"
+      },
+      {
+       "who": "me",
+       "at": "right",
+       "face": "wow",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "She led me",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "dot",
+       "at": "left",
+       "face": "happy",
+       "do": "sneak",
+       "to": "right",
+       "move": "sneak"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 20,
+      "move": "follow"
+     }
+    },
+    {
+     "at": "past the dancers",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "worried",
+       "do": "sneak",
+       "to": "right",
+       "move": "sneak"
+      }
+     ],
+     "crowd": {
+      "n": 6,
+      "where": "behind",
+      "face": "laugh",
+      "do": "dance"
+     },
+     "cam": {
+      "size": "wide",
+      "angle": -15
+     }
+    },
+    {
+     "at": "past the cop",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "cop",
+       "at": "right",
+       "face": "meh",
+       "do": "talk",
+       "look": "left"
+      }
+     ],
+     "props": [
+      {
+       "kind": "lamp",
+       "id": "lp",
+       "at": [
+        -1.6,
+        0
+       ],
+       "key": true
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "interrogating a lamp post",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "cop",
+       "face": "angry",
+       "do": "point",
+       "look": "left"
+      }
+     ],
+     "fx": [
+      {
+       "type": "question",
+       "at": "lamp",
+       "on": "cop"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "cop"
+      ],
+      "angle": -20,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "wasn't talking",
+     "place": "street",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "cop",
+       "at": "right",
+       "face": "meh",
+       "do": "shrug",
+       "look": "left"
+      }
+     ],
+     "props": [
+      {
+       "kind": "lamp",
+       "id": "lp",
+       "at": [
+        -1.6,
+        0
+       ],
+       "key": true
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "We stopped at",
+     "place": "paperShop",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "wow",
+       "do": "idle"
+      },
+      {
+       "who": "dot",
+       "at": "right",
+       "face": "smile",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     }
+    },
+    {
+     "at": "closed forever",
+     "place": "paperShop",
+     "sky": "night",
+     "props": [
+      {
+       "kind": "sign",
+       "id": "cl",
+       "at": [
+        0,
+        0.8
+       ],
+       "text": [
+        "CLOSED",
+        "FOREVER"
+       ],
+       "key": true
+      }
+     ],
+     "cam": {
+      "size": "insert",
+      "on": [
+       "prop:cl"
+      ],
+      "angle": -15
+     }
+    },
+    {
+     "at": "Nobody remembers",
+     "place": "paperShop",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "meh",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -20
+     }
+    },
+    {
+     "at": "Three knocks",
+     "place": "paperShop",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "dot",
+       "face": "determined",
+       "do": "fist"
+      }
+     ],
+     "sfx": [
+      {
+       "at": "knocks",
+       "s": "knock"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "dot"
+      ],
+      "angle": 20
+     }
+    },
+    {
+     "at": "A pause.",
+     "place": "paperShop",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "worried",
+       "do": "idle"
+      }
+     ],
+     "sfx": [
+      {
+       "at": "pause",
+       "s": "crickets"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15
+     }
+    },
+    {
+     "at": "Two more knocks",
+     "place": "paperShop",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "dot",
+       "face": "smug",
+       "do": "fist"
+      }
+     ],
+     "sfx": [
+      {
+       "at": "knocks",
+       "s": "knock"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "dot"
+      ],
+      "angle": 15,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "Inside, the lights",
+     "place": "shopIn",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "wow",
+       "do": "idle"
+      },
+      {
+       "who": "dot",
+       "at": "right",
+       "face": "smile",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -10
+     }
+    },
+    {
+     "at": "ten people were sleeping",
+     "place": "shopIn",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "folk7",
+       "face": "sleepy",
+       "do": "sleep"
+      }
+     ],
+     "crowd": {
+      "n": 8,
+      "where": "around",
+      "face": "sleepy",
+      "do": "sleep"
+     },
+     "fx": [
+      {
+       "type": "zzz",
+       "at": "sleeping",
+       "on": "folk7"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15,
+      "on": "crowd"
+     }
+    },
+    {
+     "at": "The teacher, standing",
+     "place": "shopIn",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "teacher",
+       "face": "sleepy",
+       "do": "idle"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "on": "teacher"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "like a horse",
+     "place": "shopIn",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "teacher",
+       "face": "sleepy",
+       "do": "idle"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "on": "teacher",
+       "size": 0.6
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "teacher"
+      ],
+      "angle": 15,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "The baker, with a cake",
+     "place": "shopIn",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "baker",
+       "at": "left",
+       "face": "sleepy",
+       "do": "sit"
+      }
+     ],
+     "props": [
+      {
+       "kind": "cake",
+       "at": [
+        1.6,
+        0.6
+       ],
+       "key": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "on": "baker"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "Even the fire chief",
+     "place": "shopIn",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "chief",
+       "face": "sleepy",
+       "do": "hold"
+      }
+     ],
+     "props": [
+      {
+       "kind": "loaf",
+       "hold": "chief"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "at": "loaf",
+       "on": "chief"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "And in the back room",
+     "place": "bedroom",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "wow",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20,
+      "move": "push"
+     }
+    },
+    {
+     "at": "on the only real bed",
+     "place": "bedroom",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "bed",
+       "face": "sleepy",
+       "do": "sleep"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "on": "mayor"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     }
+    },
+    {
+     "at": "snoring louder",
+     "place": "bedroom",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "bed",
+       "face": "sleepy",
+       "do": "sleep"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "at": "snoring",
+       "on": "mayor",
+       "size": 2
+      },
+      {
+       "type": "shake",
+       "at": "louder",
+       "amount": 0.4
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "was the mayor",
+     "place": "bedroom",
+     "sky": "roomNight",
+     "whoosh": true,
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "bed",
+       "face": "sleepy",
+       "do": "sleep"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "on": "mayor",
+       "size": 2
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "mayor"
+      ],
+      "angle": -20,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "Want part three?",
+     "place": "shopIn",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "me",
+       "face": "grin",
+       "do": "point"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "move": "zoom"
+     }
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "parts": 3,
+   "story": {
+    "title": "In This Town, Sleeping Is Illegal",
+    "rule": "In this town, nobody is allowed to sleep.",
+    "cast": {
+     "me": {
+      "build": "kid",
+      "shirt": "#f77f00",
+      "front": "hoodie",
+      "frontAcc": "#ffffff",
+      "pants": "#343a40",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "messy",
+      "hairColor": "#3b2414",
+      "faceStyle": {
+       "glasses": "#111111",
+       "freckles": 1
+      }
+     },
+     "cop": {
+      "build": "tall",
+      "shirt": "#1d3557",
+      "front": "suit",
+      "frontAcc": "#f1faee",
+      "pants": "#14213d",
+      "shoes": "#111111",
+      "skin": "#c68642",
+      "hair": "short",
+      "hairColor": "#111111",
+      "hat": "cap",
+      "hatColor": "#1d3557",
+      "extras": [
+       "belt"
+      ],
+      "faceStyle": {
+       "mustache": "#111111"
+      }
+     },
+     "dot": {
+      "build": "round",
+      "shirt": "#ff8fab",
+      "front": "buttons",
+      "frontAcc": "#ffe5ec",
+      "pants": "#6d597a",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "bun",
+      "hairColor": "#e0e0e0",
+      "faceStyle": {
+       "glasses": "#6d597a",
+       "blush": 1
+      }
+     },
+     "mayor": {
+      "preset": "mayor"
+     },
+     "theo": {
+      "preset": "theo"
+     },
+     "girl": {
+      "preset": "girl"
+     },
+     "baker": {
+      "preset": "baker"
+     },
+     "teacher": {
+      "preset": "teacher"
+     },
+     "chief": {
+      "preset": "chief"
+     }
+    },
+    "captionMerge": [
+     [
+      "eighty",
+      "80"
+     ],
+     [
+      "eleven",
+      "11"
+     ],
+     [
+      "Ten years",
+      "10 years"
+     ]
+    ],
+    "tail": 0.9,
+    "music": "fun",
+    "voices": {
+     "mayor": "en-US-RogerNeural",
+     "cop": "en-US-GuyNeural",
+     "theo": "en-US-AnaNeural",
+     "dot": {
+      "name": "en-US-JennyNeural",
+      "pitch": "-10Hz",
+      "rate": "-8%"
+     }
+    },
+    "paragraphs": [
+     {
+      "text": "Previously, in this town, Grandma showed me the secret sleeping shop, and the mayor was in it.",
+      "mood": "flashback",
+      "pause": 0.1
+     },
+     {
+      "text": "Then the door slammed open. The cop's flashlight hit the bed. The mayor sat up, drooling a little.",
+      "mood": "trouble",
+      "pause": 0.1
+     },
+     {
+      "text": "Mister Mayor? You were sleeping?",
+      "mood": "trouble",
+      "pause": 0.1,
+      "speaker": "cop",
+      "pitch": -2,
+      "emotion": "surprised"
+     },
+     {
+      "text": "This is not what it looks like.",
+      "mood": "trouble",
+      "pause": 0.1,
+      "speaker": "mayor",
+      "pitch": -3,
+      "emotion": "nervous"
+     },
+     {
+      "text": "It looks like a nap, sir.",
+      "mood": "trouble",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "deadpan"
+     },
+     {
+      "text": "By sunrise, the whole town knew. The baker told one customer. The customer told everybody. Twice.",
+      "mood": "chaos",
+      "pause": 0.1
+     },
+     {
+      "text": "People were furious. Ten years without a single nap. The kids didn't know what a nap was, but they were furious too.",
+      "mood": "chaos",
+      "pause": 0.1
+     },
+     {
+      "text": "They marched to the town hall, waving pillows. A very soft protest. Nobody got hurt.",
+      "mood": "chaos",
+      "pause": 0.1
+     },
+     {
+      "text": "Fine. Fine. Everybody can sleep.",
+      "mood": "chaos",
+      "pause": 0.1,
+      "speaker": "mayor",
+      "pitch": -3,
+      "emotion": "sad"
+     },
+     {
+      "text": "He signed the new law and yawned for the first time in ten years.",
+      "mood": "love",
+      "pause": 0.1
+     },
+     {
+      "text": "And just like that, the whole town went to bed. In the middle of the day. Right there in the plaza.",
+      "mood": "love",
+      "pause": 0.1
+     },
+     {
+      "text": "The cop slept with one eye open. Out of habit. The other eye was dreaming.",
+      "mood": "love",
+      "pause": 0.1
+     },
+     {
+      "text": "So this is a bed. I love it.",
+      "mood": "love",
+      "pause": 0.1,
+      "speaker": "theo",
+      "pitch": 3,
+      "emotion": "happy"
+     },
+     {
+      "text": "Grandma Dot kept doing jumping jacks. She says Tuesdays were more fun when they were illegal.",
+      "mood": "playful",
+      "pause": 0.1
+     },
+     {
+      "text": "And me? Finally, after ten years, I could sleep. I lay down. I closed my eyes.",
+      "mood": "light",
+      "pause": 0.1
+     },
+     {
+      "text": "Oh no.",
+      "mood": "light",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "surprised"
+     },
+     {
+      "text": "I had just drunk eleven coffees to stay awake for this video.",
+      "mood": "light",
+      "pause": 0.1
+     },
+     {
+      "text": "Now I'm the only one awake in this town. Follow for more towns.",
+      "mood": "ending",
+      "pause": 0.1
+     }
+    ]
+   },
+   "shots": [
+    {
+     "place": "shopIn",
+     "sky": "roomNight",
+     "look": "flashback",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "wow",
+       "do": "idle"
+      },
+      {
+       "who": "dot",
+       "at": "right",
+       "face": "smile",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "secret sleeping shop",
+     "place": "shopIn",
+     "sky": "roomNight",
+     "look": "flashback",
+     "cast": [
+      {
+       "who": "folk7",
+       "face": "sleepy",
+       "do": "idle"
+      }
+     ],
+     "crowd": {
+      "n": 6,
+      "where": "around",
+      "face": "sleepy",
+      "do": "idle"
+     },
+     "cam": {
+      "size": "medium",
+      "angle": -20,
+      "on": "crowd"
+     }
+    },
+    {
+     "at": "the mayor was in it",
+     "place": "bedroom",
+     "sky": "roomNight",
+     "look": "flashback",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "bed",
+       "face": "sleepy",
+       "do": "sleep"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "on": "mayor"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     }
+    },
+    {
+     "at": "Then the door slammed",
+     "place": "shopIn",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "cop",
+       "at": "right",
+       "face": "shout",
+       "do": "hold"
+      }
+     ],
+     "props": [
+      {
+       "kind": "flashlight",
+       "hold": "cop"
+      }
+     ],
+     "sfx": [
+      {
+       "at": "slammed",
+       "s": "slam"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "flashlight hit the bed",
+     "place": "bedroom",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "bed",
+       "face": "sleepy",
+       "do": "sleep"
+      }
+     ],
+     "fx": [
+      {
+       "type": "flash",
+       "at": "hit",
+       "amount": 0.6
+      },
+      {
+       "type": "zzz",
+       "on": "mayor"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     }
+    },
+    {
+     "at": "The mayor sat up",
+     "place": "bedroom",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "left",
+       "face": "sleepy",
+       "do": "idle",
+       "then": [
+        {
+         "at": "drooling",
+         "face": "sheepish"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "mayor"
+      ],
+      "angle": -20
+     }
+    },
+    {
+     "at": "Mister Mayor?",
+     "place": "shopIn",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "cop",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "props": [
+      {
+       "kind": "flashlight",
+       "hold": "cop"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "cop"
+      ],
+      "angle": -15
+     }
+    },
+    {
+     "at": "You were sleeping?",
+     "place": "shopIn",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "cop",
+       "face": "wow",
+       "do": "point"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "cop"
+      ],
+      "angle": 20,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "This is not what",
+     "place": "bedroom",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "left",
+       "face": "scared",
+       "do": "scared"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "It looks like a nap",
+     "place": "shopIn",
+     "sky": "roomNight",
+     "cast": [
+      {
+       "who": "me",
+       "face": "smug",
+       "do": "talk",
+       "then": [
+        {
+         "at": "sir",
+         "face": "smug",
+         "do": "shrug"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 15
+     }
+    },
+    {
+     "at": "By sunrise",
+     "place": "plazaEast",
+     "sky": "dawn",
+     "clock": [
+      6,
+      0
+     ],
+     "cam": {
+      "size": "wide",
+      "height": "low"
+     }
+    },
+    {
+     "at": "The baker told",
+     "place": "bakery",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "baker",
+       "at": "left",
+       "face": "grin",
+       "do": "talk",
+       "look": "folk7"
+      },
+      {
+       "who": "folk7",
+       "at": "right",
+       "face": "wow",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "The customer told",
+     "place": "plaza",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "folk7",
+       "face": "shout",
+       "do": "talk"
+      }
+     ],
+     "crowd": {
+      "n": 8,
+      "where": "around",
+      "face": "gasp",
+      "do": "shock"
+     },
+     "cam": {
+      "size": "wide",
+      "on": "crowd"
+     }
+    },
+    {
+     "at": "People were furious",
+     "place": "plaza",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "folk8",
+       "face": "angry",
+       "do": "fist"
+      }
+     ],
+     "crowd": {
+      "n": 8,
+      "where": "behind",
+      "face": "angry",
+      "do": "angry"
+     },
+     "cam": {
+      "size": "full",
+      "angle": -15
+     }
+    },
+    {
+     "at": "Ten years without",
+     "place": "plaza",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "folk8",
+       "face": "shout",
+       "do": "angry"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "nap",
+       "on": "folk8",
+       "text": "0 NAPS"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "folk8"
+      ],
+      "angle": 20
+     }
+    },
+    {
+     "at": "The kids didn't know",
+     "place": "plaza",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "theo",
+       "at": "left",
+       "face": "meh",
+       "do": "shrug"
+      },
+      {
+       "who": "girl",
+       "at": "right",
+       "face": "meh",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "furious too",
+     "place": "plaza",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "theo",
+       "face": "angry",
+       "do": "fist"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "theo"
+      ],
+      "angle": 15,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "They marched",
+     "place": "townhall",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "folk9",
+       "face": "angry",
+       "do": "fist"
+      }
+     ],
+     "crowd": {
+      "n": 10,
+      "where": "around",
+      "face": "angry",
+      "do": "fist"
+     },
+     "cam": {
+      "size": "wide",
+      "on": "crowd"
+     }
+    },
+    {
+     "at": "waving pillows",
+     "place": "townhall",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "folk9",
+       "at": "left",
+       "face": "angry",
+       "do": "wave"
+      },
+      {
+       "who": "folk10",
+       "at": "right",
+       "face": "angry",
+       "do": "cheer"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "A very soft protest",
+     "place": "townhall",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "folk10",
+       "at": "left",
+       "face": "shout",
+       "do": "fist"
+      }
+     ],
+     "props": [
+      {
+       "kind": "sign",
+       "id": "mn",
+       "at": [
+        2.8,
+        -0.6
+       ],
+       "text": [
+        "MORE",
+        "NAPS"
+       ],
+       "key": true
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -20
+     }
+    },
+    {
+     "at": "Nobody got hurt",
+     "place": "townhall",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "folk10",
+       "face": "meh",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "folk10"
+      ],
+      "angle": 15
+     }
+    },
+    {
+     "at": "Fine. Fine.",
+     "place": "townhall",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "sad",
+       "do": "talk"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "mayor"
+      ],
+      "angle": -15
+     }
+    },
+    {
+     "at": "Everybody can sleep",
+     "place": "townhall",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "cry",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "height": "low",
+      "angle": 15
+     }
+    },
+    {
+     "at": "He signed the new law",
+     "place": "office",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "desk",
+       "face": "meh",
+       "do": "drawDesk"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "and yawned",
+     "place": "office",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "desk",
+       "face": "sleepy",
+       "do": "stretch",
+       "then": [
+        {
+         "at": "ten",
+         "face": "blink"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "mayor"
+      ],
+      "angle": -20,
+      "move": "push"
+     }
+    },
+    {
+     "at": "And just like that",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk1",
+       "face": "sleepy",
+       "do": "sleep"
+      }
+     ],
+     "crowd": {
+      "n": 10,
+      "where": "around",
+      "face": "sleepy",
+      "do": "sleep"
+     },
+     "fx": [
+      {
+       "type": "zzz",
+       "at": "bed",
+       "on": "folk1"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "on": "crowd"
+     }
+    },
+    {
+     "at": "In the middle of the day",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk1",
+       "at": "left",
+       "face": "sleepy",
+       "do": "sleep"
+      },
+      {
+       "who": "folk2",
+       "at": "right",
+       "face": "sleepy",
+       "do": "sleep"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "on": "folk1"
+      },
+      {
+       "type": "zzz",
+       "on": "folk2"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -20
+     }
+    },
+    {
+     "at": "Right there in the plaza",
+     "place": "plazaWest",
+     "cast": [
+      {
+       "who": "folk3",
+       "face": "sleepy",
+       "do": "sleep"
+      }
+     ],
+     "crowd": {
+      "n": 8,
+      "where": "around",
+      "face": "sleepy",
+      "do": "sleep"
+     },
+     "cam": {
+      "size": "wide",
+      "height": "high",
+      "angle": 20
+     }
+    },
+    {
+     "at": "The cop slept",
+     "place": "street",
+     "cast": [
+      {
+       "who": "cop",
+       "face": "sleepy",
+       "do": "sleep"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "on": "cop"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     }
+    },
+    {
+     "at": "with one eye open",
+     "place": "street",
+     "cast": [
+      {
+       "who": "cop",
+       "face": "meh",
+       "do": "sleep"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "on": "cop",
+       "size": 0.6
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "cop"
+      ],
+      "angle": -20
+     }
+    },
+    {
+     "at": "Out of habit",
+     "place": "street",
+     "cast": [
+      {
+       "who": "cop",
+       "face": "smug",
+       "do": "sleep"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "The other eye",
+     "place": "street",
+     "cast": [
+      {
+       "who": "cop",
+       "face": "sleepy",
+       "do": "sleep"
+      }
+     ],
+     "fx": [
+      {
+       "type": "hearts",
+       "at": "dreaming",
+       "on": "cop",
+       "part": "head"
+      }
+     ],
+     "cam": {
+      "size": "xclose",
+      "on": [
+       "cop"
+      ],
+      "angle": 15
+     }
+    },
+    {
+     "at": "So this is a bed",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "theo",
+       "at": "bed",
+       "face": "happy",
+       "do": "sleep"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     }
+    },
+    {
+     "at": "I love it",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "theo",
+       "at": "bed",
+       "face": "love",
+       "do": "sleep"
+      }
+     ],
+     "fx": [
+      {
+       "type": "hearts",
+       "at": "love",
+       "on": "theo",
+       "part": "head"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "theo"
+      ],
+      "angle": 15
+     }
+    },
+    {
+     "at": "Grandma Dot kept",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "dot",
+       "face": "laugh",
+       "do": "jump"
+      }
+     ],
+     "crowd": {
+      "n": 6,
+      "where": "behind",
+      "face": "sleepy",
+      "do": "sleep"
+     },
+     "cam": {
+      "size": "full",
+      "angle": -20
+     }
+    },
+    {
+     "at": "She says Tuesdays",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "dot",
+       "face": "smug",
+       "do": "talk"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "dot"
+      ],
+      "angle": 15
+     }
+    },
+    {
+     "at": "more fun when",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "dot",
+       "face": "tongue",
+       "do": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "illegal",
+       "on": "dot",
+       "text": "ILLEGAL"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "And me?",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "happy",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "after ten years",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "love",
+       "do": "stretch"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -20
+     }
+    },
+    {
+     "at": "I lay down",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "me",
+       "at": "bed",
+       "face": "happy",
+       "do": "sleep"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     }
+    },
+    {
+     "at": "I closed my eyes",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "me",
+       "at": "bed",
+       "face": "sleepy",
+       "do": "sleep"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "Oh no.",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "me",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 15,
+      "move": "push",
+      "speed": 1.6
+     }
+    },
+    {
+     "at": "I had just drunk",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "me",
+       "at": "table",
+       "face": "wow",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "eleven coffees",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "me",
+       "face": "scared",
+       "do": "scared"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "eleven",
+       "on": "me",
+       "text": "COFFEE x11"
+      },
+      {
+       "type": "shake",
+       "at": "coffees",
+       "amount": 0.5
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 20,
+      "move": "shake"
+     }
+    },
+    {
+     "at": "to stay awake",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sheepish",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15
+     }
+    },
+    {
+     "at": "Now I'm the only one",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "wow",
+       "do": "idle"
+      }
+     ],
+     "crowd": {
+      "n": 10,
+      "where": "around",
+      "face": "sleepy",
+      "do": "sleep"
+     },
+     "cam": {
+      "size": "wide",
+      "height": "high"
+     }
+    },
+    {
+     "at": "in this town",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "worried",
+       "do": "idle"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "on": "me",
+       "size": 0.4
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 20
+     }
+    },
+    {
+     "at": "Follow for more towns",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "grin",
+       "do": "point"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "move": "zoom"
+     }
+    }
+   ]
+  }
+ ]
 }
