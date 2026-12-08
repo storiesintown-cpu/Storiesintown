@@ -21,18 +21,29 @@ def _check(r, what):
         raise RuntimeError(f"instagram {what}: {r.status_code} {r.text[:300]}")
     return r.json()
 
-def upload(path, caption, cfg):
-    tok, uid = os.environ["IG_ACCESS_TOKEN"], os.environ["IG_USER_ID"]
-    ic = cfg.get("instagram", {}); B = base(cfg, tok)
-    j = _check(requests.post(f"{B}/{uid}/media", timeout=60, data={
+def _container(B, uid, tok, caption, ic):
+    return _check(requests.post(f"{B}/{uid}/media", timeout=60, data={
         "media_type": "REELS", "upload_type": "resumable", "caption": caption[:2200],
         "share_to_feed": str(ic.get("share_to_feed", True)).lower(), "access_token": tok}), "create container")
-    cid = j["id"]
-    uri = j.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{_ver(cfg)}/{cid}"
-    size = os.path.getsize(path)
+
+def upload(path, caption, cfg):
+    tok, uid = os.environ["IG_ACCESS_TOKEN"].strip(), os.environ["IG_USER_ID"].strip()
+    ic = cfg.get("instagram", {}); B = base(cfg, tok)
     with open(path, "rb") as f:
-        _check(requests.post(uri, data=f, timeout=900, headers={
-            "Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(size)}), "upload")
+        body = f.read()
+    last = None
+    for attempt in range(3):  # Meta's upload host fails randomly now and then: new container, try again
+        j = _container(B, uid, tok, caption, ic); cid = j["id"]
+        uri = j.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{_ver(cfg)}/{cid}"
+        r = requests.post(uri, data=body, timeout=900, headers={
+            "Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(body)),
+            "Content-Type": "application/octet-stream"})
+        if r.status_code < 400:
+            break
+        last = f"{r.status_code} {r.text[:300]}"; print(f"instagram upload attempt {attempt + 1} failed: {last}")
+        time.sleep(15)
+    else:
+        raise RuntimeError(f"instagram upload: {last}")
     for _ in range(60):  # wait for processing (max ~10 min)
         s = requests.get(f"{B}/{cid}", params={"fields": "status_code,status", "access_token": tok}, timeout=60).json()
         if s.get("status_code") == "FINISHED": break

@@ -659,7 +659,7 @@ def render_part(part, out_path, prev_parts=(), seed=0):
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
            "-r", str(FPS), "-i", "-", "-i", apath, "-vf", f"scale=1080:1920:flags=lanczos,subtitles={spath}",
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-maxrate", "2400k", "-bufsize", "4800k",
-           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", out_path]
+           "-pix_fmt", "yuv420p", "-profile:v", "high", "-level", "4.1", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", "-shortest", out_path]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     end_beat = {"shot": "establishing", "crowd": "walk"}
     for s in segs:
