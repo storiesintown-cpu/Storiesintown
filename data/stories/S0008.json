@@ -1,155 +1,1348 @@
 {
-  "id": "S0008",
-  "rule": "In this town, the doctor cures everything with jokes.",
-  "title": "In this town, jokes are medicine",
-  "description": "One good joke and you're healed. Except me. Four hundred jokes later, something finally works. #inthistown #shorts #animation #comedy",
-  "hashtags": [
-    "#inthistown",
-    "#shorts",
-    "#animation",
-    "#comedy",
-    "#story"
-  ],
-  "parts": [
+ "id": "S0008",
+ "engine": "kit",
+ "rule": "In this town, the doctor cures everything with jokes.",
+ "title": "In this town, jokes are medicine",
+ "description": "One good joke and you're healed. Except me. Four hundred jokes later, something finally works.",
+ "hashtags": [
+  "#inthistown",
+  "#comedy",
+  "#doctor",
+  "#jokes",
+  "#laughter"
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "parts": 1,
+   "story": {
+    "title": "In This Town, Jokes Are Medicine",
+    "rule": "In this town, the doctor cures everything with jokes.",
+    "cast": {
+     "me": {
+      "build": "kid",
+      "shirt": "#f77f00",
+      "front": "hoodie",
+      "frontAcc": "#ffffff",
+      "pants": "#343a40",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "messy",
+      "hairColor": "#3b2414",
+      "faceStyle": {
+       "glasses": "#111111",
+       "freckles": 1
+      }
+     },
+     "doctor": {
+      "build": "tall",
+      "shirt": "#ffffff",
+      "front": "coat",
+      "frontAcc": "#4cc9f0",
+      "sleeves": "#ffffff",
+      "pants": "#4361ee",
+      "shoes": "#ffffff",
+      "skin": "#8d5a3b",
+      "hair": "curly",
+      "hairColor": "#1f130c",
+      "faceStyle": {
+       "glasses": "#e63946",
+       "blush": 1
+      }
+     },
+     "jogger": {
+      "build": "adult",
+      "shirt": "#ff9f1c",
+      "front": "stripes",
+      "frontAcc": "#ffffff",
+      "pants": "#264653",
+      "shoes": "#2ec4b6",
+      "skin": "#f1c27d",
+      "hair": "spiky",
+      "hairColor": "#b5651d",
+      "shortSleeves": true
+     },
+     "grandpa": {
+      "build": "round",
+      "shirt": "#6a994e",
+      "front": "buttons",
+      "frontAcc": "#f2e8cf",
+      "pants": "#5e503f",
+      "shoes": "#3a2e22",
+      "skin": "#e0ac69",
+      "hair": "bald",
+      "hairColor": "#cccccc",
+      "faceStyle": {
+       "glasses": "#333333",
+       "mustache": "#dddddd"
+      }
+     },
+     "boy": {
+      "preset": "boy"
+     },
+     "teacher": {
+      "preset": "teacher"
+     },
+     "mayor": {
+      "preset": "mayor"
+     },
+     "baker": {
+      "preset": "baker"
+     },
+     "theoPj": {
+      "preset": "theoPj"
+     },
+     "girlPj": {
+      "preset": "girlPj"
+     },
+     "pickle": {
+      "preset": "pickle"
+     }
+    },
+    "captionMerge": [
+     [
+      "four hundred",
+      "400"
+     ],
+     [
+      "Twenty thousand",
+      "20,000"
+     ]
+    ],
+    "tail": 0.9,
+    "music": "fun",
+    "voices": {
+     "doctor": "en-US-JennyNeural",
+     "mayor": "en-US-RogerNeural"
+    },
+    "paragraphs": [
+     {
+      "text": "In this town, the doctor cures everything with jokes.",
+      "mood": "playful",
+      "pause": 0.1
+     },
+     {
+      "text": "No pills. No shots. No waiting room. One good joke, and you walk out healed.",
+      "mood": "playful",
+      "pause": 0.1
+     },
+     {
+      "text": "Why do skeletons skip parties? No body.",
+      "mood": "playful",
+      "pause": 0.1,
+      "speaker": "doctor",
+      "emotion": "happy"
+     },
+     {
+      "text": "The jogger laughed once. His broken knee clicked back into place.",
+      "mood": "playful",
+      "pause": 0.1
+     },
+     {
+      "text": "The teacher had hiccups for a month. One knock-knock joke. Gone.",
+      "mood": "playful",
+      "pause": 0.1
+     },
+     {
+      "text": "A kid had a cold. Now he has a favourite joke.",
+      "mood": "playful",
+      "pause": 0.1
+     },
+     {
+      "text": "Grandpa laughed so hard his glasses fixed themselves. Now he can see his jokes coming.",
+      "mood": "light",
+      "pause": 0.1
+     },
+     {
+      "text": "And then there's me. I have a cold, and nothing is funny.",
+      "mood": "trouble",
+      "pause": 0.1
+     },
+     {
+      "text": "What do you call a sleeping dinosaur? A dino-snore.",
+      "mood": "trouble",
+      "pause": 0.1,
+      "speaker": "doctor"
+     },
+     {
+      "text": "Nothing. Not a smile. Not even a nose breath. I sneezed on her clipboard.",
+      "mood": "trouble",
+      "pause": 0.1
+     },
+     {
+      "text": "This has never happened. Call the mayor.",
+      "mood": "trouble",
+      "pause": 0.1,
+      "speaker": "doctor",
+      "emotion": "surprised"
+     },
+     {
+      "text": "By midnight, the whole town was in the square, in pyjamas, telling me jokes.",
+      "mood": "chaos",
+      "pause": 0.1
+     },
+     {
+      "text": "I'd tell a tax joke. You'd pay for it.",
+      "mood": "chaos",
+      "pause": 0.1,
+      "speaker": "mayor",
+      "pitch": -3,
+      "emotion": "proud"
+     },
+     {
+      "text": "The baker did bread puns. The teacher did riddles. A man fell over twice, on purpose. The dog told one. It was ruff.",
+      "mood": "chaos",
+      "pause": 0.1
+     },
+     {
+      "text": "Four hundred jokes. Nothing. The doctor gave up and handed me the bill.",
+      "mood": "trouble",
+      "pause": 0.1
+     },
+     {
+      "text": "Fifty coins per joke?",
+      "mood": "trouble",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "surprised"
+     },
+     {
+      "text": "Twenty thousand coins. Pay at the front desk.",
+      "mood": "hush",
+      "pause": 0.1,
+      "speaker": "doctor",
+      "emotion": "deadpan"
+     },
+     {
+      "text": "Twenty thousand coins. For a cold. I laughed so hard my sneeze fell out. Cured on the spot.",
+      "mood": "wonder",
+      "pause": 0.1
+     },
+     {
+      "text": "Turns out the funniest joke in town is the price.",
+      "mood": "love",
+      "pause": 0.1
+     },
+     {
+      "text": "She charged me for that laugh too. Follow for more towns.",
+      "mood": "ending",
+      "pause": 0.1
+     }
+    ]
+   },
+   "shots": [
     {
-      "part": 1,
-      "parts": 1,
-      "cast": {
-        "hero": "me",
-        "a": "doctor",
-        "b": "jogger",
-        "c": "kid",
-        "d": "mayor",
-        "e": "teacher"
+     "place": "plaza",
+     "extras": 4,
+     "cam": {
+      "size": "xwide",
+      "move": "push",
+      "speed": 1.6
+     }
+    },
+    {
+     "at": "the doctor cures",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "doctor",
+       "at": "left",
+       "face": "happy",
+       "do": "talk"
+      }
+     ],
+     "props": [
+      {
+       "kind": "sign",
+       "id": "dr",
+       "at": [
+        2.8,
+        -0.6
+       ],
+       "text": [
+        "DOCTOR",
+        "JOKES ONLY"
+       ],
+       "key": true
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "No pills",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "doctor",
+       "face": "smug",
+       "do": "no"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "doctor"
+      ],
+      "angle": 15
+     }
+    },
+    {
+     "at": "No waiting room",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk1",
+       "at": "left",
+       "face": "gasp",
+       "do": "shock"
       },
-      "setting": {
-        "time": "night",
-        "weather": "clear",
-        "location": "park"
-      },
-      "mood": "chill",
-      "beats": [
+      {
+       "who": "doctor",
+       "at": "right",
+       "face": "smug",
+       "do": "no"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "One good joke",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk2",
+       "at": "left",
+       "face": "sad",
+       "do": "idle",
+       "then": [
         {
-          "shot": "establishing",
-          "crowd": "walk",
-          "line": "In this town, the doctor cures everything with jokes."
-        },
-        {
-          "shot": "wide",
-          "crowd": "jump",
-          "key": true,
-          "line": "No pills. No shots. Just one good joke, and you're healed."
-        },
-        {
-          "shot": "two",
-          "who": [
-            "a",
-            "b"
-          ],
-          "speaker": "a",
-          "voice": "a",
-          "line": "Why did the skeleton skip the party? No body to go with."
-        },
-        {
-          "shot": "track",
-          "who": "b",
-          "action": "run",
-          "line": "The jogger laughed once. His broken knee fixed itself instantly."
-        },
-        {
-          "shot": "closeup",
-          "who": "c",
-          "emotion": "smug",
-          "voice": "c",
-          "line": "I had a cold. Now I have a favourite joke."
-        },
-        {
-          "shot": "track",
-          "who": "e",
-          "action": "walk",
-          "line": "The teacher had hiccups for a month. One knock-knock joke. Gone."
-        },
-        {
-          "shot": "hero_vs_crowd",
-          "who": "hero",
-          "crowd": "jump",
-          "hero_action": "idle",
-          "emotion": "sad",
-          "key": true,
-          "line": "And then there's me. I have a cold, and nothing is funny."
-        },
-        {
-          "shot": "closeup",
-          "who": "a",
-          "emotion": "neutral",
-          "action": "talk",
-          "voice": "a",
-          "line": "What do you call a sleeping dinosaur? A dino-snore."
-        },
-        {
-          "shot": "closeup",
-          "who": "hero",
-          "emotion": "neutral",
-          "line": "Nothing. Not a smile. Not even a nose breath."
-        },
-        {
-          "shot": "two",
-          "who": [
-            "hero",
-            "a"
-          ],
-          "speaker": "a",
-          "voice": "a",
-          "emotion": "shock",
-          "line": "This has never happened. Call the mayor!"
-        },
-        {
-          "shot": "wide",
-          "crowd": "talk",
-          "line": "By midnight, the whole town was in the park telling me jokes."
-        },
-        {
-          "shot": "closeup",
-          "who": "d",
-          "emotion": "smug",
-          "voice": "d",
-          "line": "I'd tell you a joke about taxes, but you'd pay for it."
-        },
-        {
-          "shot": "closeup",
-          "who": "hero",
-          "emotion": "neutral",
-          "line": "Four hundred jokes. Puns. Riddles. A man fell over twice. Nothing."
-        },
-        {
-          "shot": "closeup",
-          "who": "a",
-          "emotion": "sad",
-          "key": true,
-          "line": "The doctor gave up. She handed me the bill."
-        },
-        {
-          "shot": "closeup",
-          "who": "hero",
-          "emotion": "shock",
-          "line": "Four hundred jokes, at fifty coins each. Twenty thousand coins."
-        },
-        {
-          "shot": "wide",
-          "crowd": "none",
-          "who": "hero",
-          "hero_action": "jump",
-          "key": true,
-          "line": "I laughed so hard I was cured on the spot."
-        },
-        {
-          "shot": "closeup",
-          "who": "hero",
-          "emotion": "smug",
-          "crowd": "none",
-          "line": "Best medicine in town. Shame it's also the most expensive joke."
+         "at": "healed",
+         "face": "happy",
+         "do": "cheer"
         }
-      ]
+       ]
+      },
+      {
+       "who": "doctor",
+       "at": "right",
+       "face": "happy",
+       "do": "talk",
+       "look": "folk2"
+      }
+     ],
+     "fx": [
+      {
+       "type": "sparkle",
+       "at": "healed",
+       "on": "folk2",
+       "part": "body"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -10
+     }
+    },
+    {
+     "at": "Why do skeletons",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "doctor",
+       "face": "grin",
+       "do": "talk"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "doctor"
+      ],
+      "angle": -20
+     }
+    },
+    {
+     "at": "No body.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "doctor",
+       "face": "grin",
+       "do": "point"
+      }
+     ],
+     "cam": {
+      "size": "xclose",
+      "on": [
+       "doctor"
+      ],
+      "angle": 10,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "The jogger laughed",
+     "place": "field",
+     "cast": [
+      {
+       "who": "jogger",
+       "at": "center",
+       "face": "laugh",
+       "do": "laugh"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     }
+    },
+    {
+     "at": "His broken knee",
+     "place": "field",
+     "cast": [
+      {
+       "who": "jogger",
+       "at": "center",
+       "face": "worried",
+       "do": "idle",
+       "then": [
+        {
+         "at": "clicked",
+         "face": "wow",
+         "do": "jump"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "ring",
+       "at": "clicked",
+       "on": "jogger",
+       "part": "feet"
+      }
+     ],
+     "sfx": [
+      {
+       "s": "click",
+       "at": "clicked"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "The teacher had hiccups",
+     "place": "classroom",
+     "cast": [
+      {
+       "who": "teacher",
+       "at": "board",
+       "face": "worried",
+       "do": "shock"
+      }
+     ],
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "hiccups",
+       "on": "teacher",
+       "text": "HIC"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "One knock-knock",
+     "place": "classroom",
+     "cast": [
+      {
+       "who": "doctor",
+       "at": "left",
+       "face": "grin",
+       "do": "talk",
+       "look": "teacher"
+      },
+      {
+       "who": "teacher",
+       "at": "right",
+       "face": "meh",
+       "do": "idle",
+       "then": [
+        {
+         "at": "Gone",
+         "face": "happy",
+         "do": "cheer"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "sparkle",
+       "at": "Gone",
+       "on": "teacher",
+       "part": "head"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "A kid had a cold",
+     "place": "street",
+     "cast": [
+      {
+       "who": "boy",
+       "at": "center",
+       "face": "sad",
+       "do": "idle"
+      }
+     ],
+     "fx": [
+      {
+       "type": "puff",
+       "at": "cold",
+       "on": "boy",
+       "part": "face"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "favourite joke",
+     "place": "street",
+     "cast": [
+      {
+       "who": "boy",
+       "face": "grin",
+       "do": "talk"
+      }
+     ],
+     "fx": [
+      {
+       "type": "bubble",
+       "at": "favourite",
+       "on": "boy",
+       "text": "KNOCK KNOCK"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "boy"
+      ],
+      "angle": -15
+     }
+    },
+    {
+     "at": "Grandpa laughed",
+     "place": "home",
+     "cast": [
+      {
+       "who": "grandpa",
+       "at": "center",
+       "face": "laugh",
+       "do": "laugh"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     }
+    },
+    {
+     "at": "his glasses fixed",
+     "place": "home",
+     "cast": [
+      {
+       "who": "grandpa",
+       "face": "wow",
+       "do": "idle"
+      }
+     ],
+     "fx": [
+      {
+       "type": "sparkle",
+       "at": "fixed",
+       "on": "grandpa",
+       "part": "face"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "grandpa"
+      ],
+      "angle": -20,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "see his jokes coming",
+     "place": "home",
+     "cast": [
+      {
+       "who": "grandpa",
+       "at": "center",
+       "face": "smug",
+       "do": "hips"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "And then there's me",
+     "place": "street",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "meh",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "nothing is funny",
+     "place": "street",
+     "cast": [
+      {
+       "who": "me",
+       "face": "meh",
+       "do": "no"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 15,
+      "move": "push"
+     }
+    },
+    {
+     "at": "What do you call",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "doctor",
+       "at": "left",
+       "face": "grin",
+       "do": "talk",
+       "look": "me"
+      },
+      {
+       "who": "me",
+       "at": "right",
+       "face": "meh",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "A dino-snore",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "doctor",
+       "face": "laugh",
+       "do": "laugh"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "at": "dino-snore",
+       "on": "doctor"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "doctor"
+      ],
+      "angle": 15,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "Nothing. Not a smile",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "face": "meh",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15
+     }
+    },
+    {
+     "at": "Not even a nose",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "face": "blink",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "xclose",
+      "on": [
+       "me"
+      ],
+      "angle": 20
+     }
+    },
+    {
+     "at": "I sneezed",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "gasp",
+       "do": "shock"
+      },
+      {
+       "who": "doctor",
+       "at": "right",
+       "face": "meh",
+       "look": "me",
+       "then": [
+        {
+         "at": "clipboard",
+         "face": "gasp",
+         "do": "shock"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "puff",
+       "at": "sneezed",
+       "on": "me",
+       "part": "face"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -10
+     }
+    },
+    {
+     "at": "This has never happened",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "doctor",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "doctor"
+      ],
+      "angle": 15,
+      "move": "push",
+      "speed": 1.6
+     }
+    },
+    {
+     "at": "Call the mayor",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "doctor",
+       "at": "center",
+       "face": "shout",
+       "do": "pointUp"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "By midnight",
+     "place": "townhall",
+     "sky": "night",
+     "clock": [
+      0,
+      0
+     ],
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "center",
+       "face": "proud",
+       "do": "hips"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "height": "low",
+      "angle": 10
+     }
+    },
+    {
+     "at": "the whole town",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "meh",
+       "do": "sit"
+      }
+     ],
+     "crowd": {
+      "n": 10,
+      "where": "around",
+      "face": "laugh",
+      "do": "talk"
+     },
+     "cam": {
+      "size": "wide",
+      "on": "crowd"
+     }
+    },
+    {
+     "at": "in pyjamas",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "theoPj",
+       "at": "left",
+       "face": "grin",
+       "do": "talk"
+      },
+      {
+       "who": "girlPj",
+       "at": "right",
+       "face": "laugh",
+       "do": "laugh"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "I'd tell a tax joke",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "left",
+       "face": "proud",
+       "do": "talk",
+       "look": "me"
+      },
+      {
+       "who": "me",
+       "at": "right",
+       "face": "meh",
+       "do": "sit"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "You'd pay for it",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "laugh",
+       "do": "laugh"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "mayor"
+      ],
+      "angle": 20
+     }
+    },
+    {
+     "at": "The baker did",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "baker",
+       "at": "center",
+       "face": "grin",
+       "do": "talk"
+      }
+     ],
+     "props": [
+      {
+       "kind": "loaf",
+       "at": [
+        2.4,
+        0.8
+       ]
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "The teacher did riddles",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "teacher",
+       "at": "center",
+       "face": "smug",
+       "do": "think"
+      }
+     ],
+     "fx": [
+      {
+       "type": "question",
+       "at": "riddles",
+       "on": "teacher"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "A man fell over",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "folk3",
+       "at": "center",
+       "face": "grin",
+       "do": "fall"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 10
+     }
+    },
+    {
+     "at": "on purpose",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "folk3",
+       "face": "smug",
+       "do": "hips"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "folk3"
+      ],
+      "angle": -20
+     }
+    },
+    {
+     "at": "The dog told one",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "pickle",
+       "at": "center",
+       "face": "happy"
+      }
+     ],
+     "sfx": [
+      {
+       "s": "bark",
+       "at": "one"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "It was ruff",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "meh",
+       "do": "sit"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "me"
+      ],
+      "angle": -15
+     }
+    },
+    {
+     "at": "Four hundred jokes",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "meh",
+       "do": "sit"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "Four",
+       "on": "me",
+       "count": [
+        0,
+        400
+       ],
+       "dur": 1.5
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 20
+     }
+    },
+    {
+     "at": "The doctor gave up",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "doctor",
+       "at": "left",
+       "face": "sad",
+       "do": "present",
+       "look": "me"
+      },
+      {
+       "who": "me",
+       "at": "right",
+       "face": "meh",
+       "do": "idle"
+      }
+     ],
+     "props": [
+      {
+       "kind": "priceTag",
+       "at": [
+        0,
+        1.4
+       ],
+       "text": [
+        "BILL"
+       ]
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "Fifty coins",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 15,
+      "move": "push"
+     }
+    },
+    {
+     "at": "Twenty thousand coins.",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "doctor",
+       "at": "left",
+       "face": "meh",
+       "do": "talk"
+      }
+     ],
+     "props": [
+      {
+       "kind": "chalkboard",
+       "id": "cb",
+       "at": [
+        2.8,
+        -0.6
+       ],
+       "text": [
+        "400 x 50",
+        "= 20,000"
+       ],
+       "key": true
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "front desk",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "doctor",
+       "face": "smug",
+       "do": "nod"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "doctor"
+      ],
+      "angle": 10
+     }
+    },
+    {
+     "at": "Twenty thousand coins.",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "wow",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -25,
+      "move": "push",
+      "speed": 1.6
+     }
+    },
+    {
+     "at": "I laughed so hard",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "laugh",
+       "do": "laugh"
+      }
+     ],
+     "fx": [
+      {
+       "type": "puff",
+       "at": "sneeze",
+       "on": "me",
+       "part": "face"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     }
+    },
+    {
+     "at": "Cured on the spot",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "happy",
+       "do": "cheer"
+      }
+     ],
+     "fx": [
+      {
+       "type": "sparkle",
+       "at": "Cured",
+       "on": "me",
+       "part": "body"
+      },
+      {
+       "type": "confetti",
+       "at": "spot",
+       "on": [
+        0,
+        4,
+        0
+       ]
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "Turns out",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "doctor",
+       "at": "left",
+       "face": "proud",
+       "do": "hips"
+      },
+      {
+       "who": "me",
+       "at": "right",
+       "face": "grin",
+       "do": "laugh"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "is the price",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "doctor",
+       "face": "smug",
+       "do": "talk"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "price",
+       "on": "doctor",
+       "text": "20,000"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "doctor"
+      ],
+      "angle": 15
+     }
+    },
+    {
+     "at": "She charged me",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "laugh",
+       "on": "me",
+       "count": [
+        20000,
+        20050
+       ],
+       "dur": 1
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "me"
+      ],
+      "angle": -15
+     }
+    },
+    {
+     "at": "Follow for more towns",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "grin",
+       "do": "point"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "move": "zoom"
+     }
     }
-  ]
+   ]
+  }
+ ]
 }
