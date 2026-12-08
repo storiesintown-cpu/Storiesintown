@@ -1,9 +1,10 @@
 """Read the Telegram buttons and act: ✅ publish, 🔁 re-render, ❌ discard.
 
-Runs every 30 minutes (GitHub Actions). Text commands in the chat:
+`python -m pipeline.poll --listen 340` keeps listening (Telegram long polling) for that many minutes and answers each
+press within seconds; the approvals workflow runs it back to back. Text commands in the chat:
 /stato  – queue and pending videos      /nuovo – make the next video now (ignores the daily limit)
 """
-import os, traceback
+import os, sys, time, traceback
 from . import common as C, planner, telegram, produce, captions
 
 def publish(item, st):
@@ -58,16 +59,12 @@ def handle_callback(cb, st):
         telegram.send(text)  # TikTok text alone, easy to copy
         C.drop_video(vid)
     elif action == "redo":
-        telegram.answer(cb["id"], "Rifaccio con un'altra variante…")
-        sts = C.stories(); story = sts[item["story"]]; p = item["part"]
-        job = {"story": item["story"], "part": p, "data": story["parts"][p - 1],
-               "prev": story["parts"][: p - 1], "meta": story}
-        seed = item.get("seed", 0) + 1
-        v, path, _ = produce.render_job(job, seed=seed)
-        C.store_video(path)
-        telegram.edit_caption(item["message_id"], f"🔁 Sostituito da una nuova variante\n{item['title']}")
-        msg = telegram.send_video(path, produce.caption(job, seed), v)
-        item.update({"seed": seed, "message_id": msg["message_id"], "created": C.now()})
+        telegram.answer(cb["id"], "Rifaccio il video (circa un'ora)…")
+        st["pending"].remove(item)
+        C.drop_video(vid)
+        telegram.edit_caption(item["message_id"], f"🔁 In rifacimento (arriva tra circa un'ora)\n{item['title']}")
+        if not C.dispatch("produce.yml", story=item["story"], force="true"):
+            telegram.send("⚠️ Non riesco ad avviare il nuovo rendering: premi /nuovo")
     elif action == "no":
         telegram.answer(cb["id"], "Scartato.")
         st["pending"].remove(item)
@@ -85,7 +82,8 @@ def handle_text(msg, st):
                       f"➡️ Prossimo: {nxt['story'] + ' parte ' + str(nxt['part']) if nxt else 'nessuno (servono storie)'}\n"
                       f"🧩 Prossimi formati: {planner.slot_sizes(6)}")
     elif text.startswith("/nuovo"):
-        C.save_state(st); produce.run(force=True); st.clear(); st.update(C.state())
+        ok = C.dispatch("produce.yml", force="true")
+        telegram.send("🎬 Preparo il prossimo video: arriva tra circa un'ora." if ok else "⚠️ Non riesco ad avviare il video.")
 
 def run():
     st = C.state(); me = str(os.environ["TELEGRAM_CHAT_ID"]).strip()
@@ -103,5 +101,38 @@ def run():
         C.save_state(st)
     C.save_state(st)
 
+def handle(u, st, me):
+    st["telegram_offset"] = u["update_id"] + 1
+    try:
+        if "callback_query" in u and str(u["callback_query"]["message"]["chat"]["id"]) == me:
+            handle_callback(u["callback_query"], st)
+        elif "message" in u and str(u["message"]["chat"]["id"]) == me:
+            handle_text(u["message"], st)
+    except Exception as e:
+        traceback.print_exc(); telegram.send(f"⚠️ Errore: {e}")
+
+def listen(minutes):
+    """Answers every press within a few seconds for `minutes`, saving the state after each one."""
+    me = str(os.environ["TELEGRAM_CHAT_ID"]).strip()
+    end = time.time() + minutes * 60
+    off = C.fresh_state().get("telegram_offset", 0)
+    print(f"listening for {minutes} min from offset {off}", flush=True)
+    while time.time() < end:
+        try:
+            ups = telegram.updates(off, wait=50)
+        except Exception as e:
+            print("getUpdates failed:", e, flush=True); time.sleep(10); continue
+        if not ups:
+            continue
+        print(time.strftime("%H:%M:%S"), f"{len(ups)} updates:", [[k for k in u if k != "update_id"] for u in ups], flush=True)
+        st = C.fresh_state()
+        for u in ups:
+            handle(u, st, me)
+            off = st["telegram_offset"]
+        C.save_state(st); C.commit_state()
+
 if __name__ == "__main__":
-    run()
+    if "--listen" in sys.argv:
+        listen(float(sys.argv[sys.argv.index("--listen") + 1]))
+    else:
+        run()

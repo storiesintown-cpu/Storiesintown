@@ -1,80 +1,51 @@
 name: approvals
-# Reads your Telegram buttons every 15 minutes and publishes what you approved.
+# Listens to your Telegram buttons almost non-stop: each run listens for about 5 h 40 min (answers within seconds),
+# then starts the next one. The hourly schedule only restarts it if the chain ever breaks.
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
+  actions: write
 concurrency:
-  group: pipeline
+  group: listener
   cancel-in-progress: false
 jobs:
-  poll:
+  listen:
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Quick check for new button presses
-        id: check
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-        run: |
-          python - <<'EOF' >> "$GITHUB_OUTPUT"
-          import json, os, sys, urllib.request
-          off = json.load(open("data/state.json")).get("telegram_offset", 0)
-          url = f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN'].strip()}/getUpdates?offset={off}&timeout=0"
-          try:
-              j = json.load(urllib.request.urlopen(url, timeout=30))
-          except Exception as e:
-              j = {"ok": False, "description": str(e)[:200]}
-          res = j.get("result", [])
-          kinds = [[k for k in u if k != "update_id"] for u in res]
-          print(f"telegram ok={j.get('ok')} desc={j.get('description')} offset={off} updates={len(res)} kinds={kinds}", file=sys.stderr)
-          if not j.get("ok"):
-              wh = json.load(urllib.request.urlopen(url.split("/getUpdates")[0] + "/getWebhookInfo", timeout=30))
-              print(f"webhook={wh.get('result', {}).get('url')!r}", file=sys.stderr)
-          print(f"updates={len(res) if j.get('ok') else 1}")
-          EOF
-      - uses: actions/setup-node@v4
-        if: steps.check.outputs.updates != '0'
-        with: { node-version: "22" }
-      - uses: actions/cache@v4
-        if: steps.check.outputs.updates != '0'
-        with: { path: ~/piper, key: piper-v1 }
-      - uses: actions/cache@v4
-        if: steps.check.outputs.updates != '0'
-        with:
-          path: |
-            ~/.npm
-            ~/.cache
-          key: kit-cache-v1
       - name: Install tools
-        if: steps.check.outputs.updates != '0'
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig > /dev/null
-          pip install -q -r requirements.txt
-          mkdir -p ~/.fonts && curl -sL -o ~/.fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf && fc-cache -f > /dev/null
-          bash scripts/install_piper.sh
-      - name: Handle buttons
-        if: steps.check.outputs.updates != '0'
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q numpy pillow scipy requests
+          git config user.name "in-this-town-bot" && git config user.email "bot@users.noreply.github.com"
+      - name: Listen to the buttons
         env:
           GH_TOKEN: ${{ github.token }}
           GH_PAT: ${{ secrets.GH_PAT }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
-        run: python -m pipeline.poll
+        run: python -m pipeline.poll --listen 340
       - name: Save state
-        if: always() && steps.check.outputs.updates != '0'
+        if: always()
         run: bash scripts/commit_state.sh
+      - name: Start the next listener
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST repos/${{ github.repository }}/actions/workflows/approvals.yml/dispatches -f ref=main

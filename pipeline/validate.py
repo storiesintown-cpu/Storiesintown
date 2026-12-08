@@ -35,8 +35,8 @@ def check_kit(story, deep=False):
         if not 215 <= wc <= 260: err.append(f"{tag}: {wc} spoken words, need 220-250 (fast voice, about 62-70 s)")
         speak = [q for q in st.get("paragraphs", []) if q.get("speaker")]
         if len(speak) < 3: err.append(f"{tag}: only {len(speak)} direct lines, need 3-6 (dialogue with emotion)")
-        bad = [q.get("emotion") for q in st.get("paragraphs", []) if q.get("emotion") and q.get("emotion") not in EMOTIONS]
-        if bad: err.append(f"{tag}: unknown emotion {bad}; use {sorted(EMOTIONS)}")
+        bad = [q.get("emotion") for q in st.get("paragraphs", []) if q.get("emotion") and q.get("emotion") not in KIT_EMOTIONS]
+        if bad: err.append(f"{tag}: unknown emotion {bad}; use {sorted(KIT_EMOTIONS)}")
         for who, v in (st.get("voices") or {}).items():
             name = v.get("name") if isinstance(v, dict) else v
             if who == "me" or not re.fullmatch(r"[a-z]{2}-[A-Z]{2}-\w+Neural", str(name)):
@@ -56,7 +56,7 @@ def check_kit(story, deep=False):
             if not ok: err.append(f"{tag}: engine audit failed:\n" + report[-1500:])
     return err
 
-EMOTIONS = {"surprised", "excited", "happy", "scared", "angry", "shout", "sad", "whisper", "nervous", "proud", "deadpan", "creepy"}
+KIT_EMOTIONS = {"surprised", "excited", "happy", "scared", "angry", "shout", "sad", "whisper", "nervous", "proud", "deadpan", "creepy"}
 
 def check(story, deep=False):
     if story.get("engine") == "kit":

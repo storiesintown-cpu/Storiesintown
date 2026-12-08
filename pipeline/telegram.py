@@ -31,4 +31,4 @@ def edit_caption(msg_id, text):
 def answer(cb_id, text=""):
     try: _call("answerCallbackQuery", callback_query_id=cb_id, text=text[:190])
     except RuntimeError: pass
-def updates(offset): return _call("getUpdates", offset=offset, timeout=0, allowed_updates=["callback_query", "message"])
+def updates(offset, wait=0): return _call("getUpdates", offset=offset, timeout=wait, allowed_updates=["callback_query", "message"])

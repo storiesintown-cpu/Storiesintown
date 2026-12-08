@@ -62,6 +62,9 @@ def run(local=False, force=False, story=None):
     from . import telegram
     C.store_video(path, job.get("hash"))
     msg = telegram.send_video(path, caption(job, 0), vid)
+    st = C.fresh_state()  # the listener may have published or discarded things during the render
+    made_today = st.setdefault("produced", {}).get(C.today(), 0)
+    st.setdefault("pending", [])
     st["pending"].append({"vid": vid, "story": job["story"], "part": job["part"], "seed": 0,
                           "message_id": msg["message_id"], "title": title_for(job), "created": C.now()})
     st["produced"][C.today()] = made_today + 1

@@ -23,6 +23,25 @@ def save(path, obj):
 def config(): return load(os.path.join(ROOT, "config.json"), {})
 def state(): return load(os.path.join(DATA, "state.json"), {})
 def save_state(s): save(os.path.join(DATA, "state.json"), s)
+
+def fresh_state():
+    """State as it is on GitHub right now (another job may have changed it while this one worked)."""
+    if in_actions():
+        subprocess.run(["git", "fetch", "-q", "origin", "main"], cwd=ROOT)
+        r = subprocess.run(["git", "show", "origin/main:data/state.json"], cwd=ROOT, capture_output=True, text=True)
+        if r.returncode == 0 and r.stdout.strip():
+            open(os.path.join(DATA, "state.json"), "w").write(r.stdout)
+    return state()
+
+def commit_state():
+    if in_actions():
+        subprocess.run(["bash", os.path.join(ROOT, "scripts", "commit_state.sh")], cwd=ROOT)
+
+def dispatch(workflow, **inputs):
+    """Start another workflow of this repository (needs GH_TOKEN with actions: write)."""
+    args = ["api", "-X", "POST", f"repos/{os.environ.get('GITHUB_REPOSITORY', 'storiesintown-cpu/Storiesintown')}/actions/workflows/{workflow}/dispatches", "-f", "ref=main"]
+    for k, v in inputs.items(): args += ["-f", f"inputs[{k}]={v}"]
+    return gh(*args, check=False).returncode == 0
 def plan(): return load(os.path.join(DATA, "plan.json"), {"pattern_pos": 0, "next_story_num": 1})
 def save_plan(p): save(os.path.join(DATA, "plan.json"), p)
 
