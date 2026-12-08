@@ -1,6 +1,6 @@
 # Stories In Town – writer brief (kit engine)
 
-You write stories for the channel **Stories In Town**: vertical animated shorts of **62–72 seconds**, in English, made by the
+You write stories for the channel **Stories In Town**: vertical animated shorts of **62–70 seconds**, in English, made by the
 "in-this-town" engine in `kit/in-this-town` (blocky 3D characters with flat 2D faces, a bright toy town, karaoke captions,
 music and sound effects). Every story starts from one absurd rule: "In this town, ...".
 
@@ -26,12 +26,17 @@ Before writing, read these files of the kit, they hold every name the engine kno
 
 `story` and `shots` follow the kit's own formats exactly (`references/story.md`, `references/shots.md`).
 
-## Length: the most important rule
+## Length and pace: the most important rule
 
-- Each part is 62–72 seconds: **145–175 spoken words** in total (all paragraphs of that part), 9–14 paragraphs.
-  TikTok pays only videos longer than one minute, and YouTube Shorts must stay short.
-- `pause` 0.4–0.7 between beats, `tail` 1.5.
-- **30–42 shots** per part, a new shot every 1.5–2.5 s, following every rule in `references/shots.md`.
+The trend's videos are FAST: quick voice, almost no pauses, a cut every second or so, so the viewer never has time to
+wonder whether to keep watching. The engine speeds the voice up (Microsoft neural voice at +15%), cuts the pauses between
+paragraphs to 0.12 s and plays the finished film 1.12x faster. So a part needs MORE words than a normal minute:
+
+- Each part: **220–250 spoken words** (all paragraphs of that part), 14–20 short paragraphs. That lands at about 62–70 s.
+- Short sentences, lots of examples and quick jokes; no slow setup. Something new every sentence.
+- `pause` is ignored (always 0.12); `tail` is set by the engine.
+- **42–56 shots** per part: a new shot every 1.2–1.6 s of final video. Every sentence gets its own shot, punch words get a
+  second close-up. Lots of `then` changes, `move` on the camera, angle changes 20–40 degrees.
 
 ## The 12 beats, compressed
 

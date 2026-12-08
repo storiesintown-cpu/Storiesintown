@@ -42,6 +42,15 @@
      },
      "mayor": {
       "preset": "mayor"
+     },
+     "pickle": {
+      "preset": "pickle"
+     },
+     "boy": {
+      "preset": "boy"
+     },
+     "girl": {
+      "preset": "girl"
      }
     },
     "captionMerge": [
@@ -50,80 +59,101 @@
       "1980"
      ]
     ],
-    "tail": 1.5,
+    "tail": 0.9,
     "paragraphs": [
      {
       "text": "In this town, every lie puts a grey cloud over your head.",
-      "mood": "playful"
+      "mood": "playful",
+      "pause": 0.1
      },
      {
       "text": "Tell your friend her haircut looks amazing? Little cloud. Say you're five minutes away? Big cloud.",
-      "mood": "playful"
+      "mood": "playful",
+      "pause": 0.1
+     },
+     {
+      "text": "Tell your mom you already brushed your teeth? Thunder.",
+      "mood": "playful",
+      "pause": 0.1
      },
      {
       "text": "So everybody here is painfully, brutally honest.",
       "mood": "playful",
-      "pause": 0.5
+      "pause": 0.1
      },
      {
       "text": "The baker gave me a slice of his new cake.",
-      "mood": "light"
+      "mood": "light",
+      "pause": 0.1
      },
      {
       "text": "Be honest. Do you love it?",
       "mood": "light",
+      "pause": 0.1,
       "speaker": "baker",
-      "pitch": -2,
-      "pause": 0.4
+      "pitch": -2
      },
      {
       "text": "I said it tasted like a wet sock. He cried a little. But no cloud.",
       "mood": "light",
-      "pause": 0.5
+      "pause": 0.1
      },
      {
-      "text": "In nineteen eighty, the mayor promised free cake forever. His cloud is still up there.",
+      "text": "In nineteen eighty, the mayor promised free cake forever. His cloud is still up there. It has a name now.",
       "mood": "flashback",
-      "pause": 0.5
+      "pause": 0.1
      },
      {
-      "text": "And me? I carry an umbrella. Every single day.",
+      "text": "And me? I carry an umbrella. Every single day. Sunshine or not.",
       "mood": "light",
-      "pause": 0.6
+      "pause": 0.1
+     },
+     {
+      "text": "People stare. Kids point. My grandma says I look like a tiny businessman.",
+      "mood": "light",
+      "pause": 0.1
      },
      {
       "text": "Nobody knew why. Then my best friend Theo asked me the big question.",
-      "mood": "trouble"
+      "mood": "trouble",
+      "pause": 0.1
      },
      {
       "text": "Did you eat my birthday cake?",
       "mood": "trouble",
+      "pause": 0.1,
       "speaker": "theo",
-      "pitch": 3,
-      "pause": 0.4
+      "pitch": 3
      },
      {
-      "text": "I said, no. Never. Not me.",
-      "mood": "chaos"
+      "text": "Now, I could have said yes. I could have said sorry. Instead, I said, no. Never. Not me. I was home all day.",
+      "mood": "chaos",
+      "pause": 0.1
      },
      {
-      "text": "The sky went dark. The whole plaza stopped and looked up.",
-      "mood": "chaos"
+      "text": "The sky went dark. Dogs started barking. The whole plaza stopped and looked up.",
+      "mood": "chaos",
+      "pause": 0.1
      },
      {
-      "text": "It was the biggest cloud this town has ever seen.",
+      "text": "It was the biggest cloud this town has ever seen. It even blocked the clock tower.",
       "mood": "wonder",
-      "pause": 0.5
+      "pause": 0.1
      },
      {
-      "text": "So I opened my umbrella and said, okay. It was me. Just like that, the cloud was gone.",
+      "text": "So I opened my umbrella and said, okay. It was me. I ate the cake. All of it.",
       "mood": "light",
-      "pause": 0.5
+      "pause": 0.1
+     },
+     {
+      "text": "And just like that, the cloud was gone.",
+      "mood": "light",
+      "pause": 0.1
      },
      {
       "text": "Now Theo says I'm the most honest guy in town. Follow for more towns. That part is true.",
       "mood": "ending",
-      "pause": 0.4
+      "pause": 0.1
      }
     ]
    },
@@ -133,7 +163,8 @@
      "sky": "day",
      "cam": {
       "size": "xwide",
-      "move": "push"
+      "move": "push",
+      "speed": 1.6
      },
      "extras": 4
     },
@@ -173,7 +204,8 @@
      ],
      "cam": {
       "size": "full",
-      "angle": 15
+      "angle": 15,
+      "move": "zoom"
      }
     },
     {
@@ -190,7 +222,8 @@
       {
        "who": "folk7",
        "at": "right",
-       "face": "happy"
+       "face": "happy",
+       "do": "hips"
       }
      ],
      "cam": {
@@ -220,7 +253,8 @@
      ],
      "cam": {
       "size": "close",
-      "angle": 10
+      "angle": 10,
+      "move": "zoom"
      }
     },
     {
@@ -267,7 +301,73 @@
      "cam": {
       "size": "full",
       "height": "low",
-      "angle": -10
+      "angle": -10,
+      "move": "shake"
+     }
+    },
+    {
+     "at": "Tell your mom",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "folk11",
+       "at": "left",
+       "face": "grin",
+       "do": "talk",
+       "look": "cam"
+      },
+      {
+       "who": "folk12",
+       "at": "right",
+       "face": "meh",
+       "do": "hips"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "brushed your teeth",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "folk11",
+       "face": "grin",
+       "do": "talk",
+       "then": [
+        {
+         "at": "Thunder",
+         "face": "scared",
+         "do": "scared"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "Thunder",
+       "on": "folk11",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 1.6
+      },
+      {
+       "type": "flash",
+       "at": "Thunder",
+       "amount": 0.7
+      },
+      {
+       "type": "shake",
+       "at": "Thunder",
+       "amount": 0.7
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -20
      }
     },
     {
@@ -290,11 +390,13 @@
      "crowd": {
       "n": 5,
       "where": "behind",
-      "face": "meh"
+      "face": "meh",
+      "do": "nod"
      },
      "cam": {
       "size": "wide",
-      "angle": -20
+      "angle": -20,
+      "move": "right"
      }
     },
     {
@@ -323,7 +425,8 @@
      ],
      "cam": {
       "size": "medium",
-      "angle": 25
+      "angle": 25,
+      "move": "zoom"
      }
     },
     {
@@ -379,7 +482,7 @@
        "baker"
       ],
       "angle": -15,
-      "move": "push"
+      "move": "zoom"
      }
     },
     {
@@ -396,6 +499,23 @@
      "cam": {
       "size": "close",
       "angle": 20
+     }
+    },
+    {
+     "at": "wet sock",
+     "place": "bakeryIn",
+     "cast": [
+      {
+       "who": "me",
+       "face": "tongue",
+       "do": "shrug",
+       "look": "cam"
+      }
+     ],
+     "cam": {
+      "size": "xclose",
+      "angle": 10,
+      "move": "zoom"
      }
     },
     {
@@ -459,7 +579,9 @@
       "size": "wide",
       "on": [
        "mayor"
-      ]
+      ],
+      "move": "push",
+      "speed": 1.5
      }
     },
     {
@@ -502,13 +624,48 @@
        "on": "mayor",
        "part": "above",
        "color": "#7d828c",
-       "size": 1.5
+       "size": 1.6
       }
      ],
      "cam": {
       "size": "full",
       "height": "low",
       "angle": -15
+     }
+    },
+    {
+     "at": "It has a name",
+     "place": "plazaEast",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "meh",
+       "do": "facepalm"
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "It",
+       "on": "mayor",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 1.6
+      },
+      {
+       "type": "label",
+       "at": "name",
+       "on": "mayor",
+       "text": "STEVE"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "mayor"
+      ],
+      "angle": 20,
+      "move": "zoom"
      }
     },
     {
@@ -523,7 +680,7 @@
      ],
      "cam": {
       "size": "medium",
-      "move": "push"
+      "move": "zoom"
      }
     },
     {
@@ -561,7 +718,7 @@
        "to": "center",
        "move": "walk",
        "face": "smug",
-       "do": "hold"
+       "do": "present"
       }
      ],
      "props": [
@@ -577,6 +734,138 @@
      "cam": {
       "size": "wide",
       "move": "follow"
+     }
+    },
+    {
+     "at": "Sunshine or not.",
+     "place": "field",
+     "sky": "day",
+     "cast": [
+      {
+       "who": "me",
+       "face": "smug",
+       "do": "present"
+      }
+     ],
+     "props": [
+      {
+       "id": "umb",
+       "kind": "umbrella",
+       "hold": "me",
+       "hand": "L",
+       "dy": 0.4
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "height": "low",
+      "angle": 20
+     }
+    },
+    {
+     "at": "People stare.",
+     "place": "plazaWest",
+     "cast": [
+      {
+       "who": "folk6",
+       "at": "left",
+       "face": "meh",
+       "look": "me"
+      },
+      {
+       "who": "me",
+       "at": "right",
+       "face": "meh",
+       "do": "present",
+       "look": "cam"
+      }
+     ],
+     "props": [
+      {
+       "id": "umb",
+       "kind": "umbrella",
+       "hold": "me",
+       "hand": "L",
+       "dy": 0.4
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "Kids point.",
+     "place": "plazaWest",
+     "cast": [
+      {
+       "who": "boy",
+       "at": "left",
+       "face": "laugh",
+       "do": "point",
+       "look": "right"
+      },
+      {
+       "who": "girl",
+       "at": "right",
+       "face": "laugh",
+       "do": "laugh"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 25,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "My grandma says",
+     "place": "living",
+     "cast": [
+      {
+       "who": "folk13",
+       "at": "sofa",
+       "do": "sit",
+       "face": "happy",
+       "look": "cam"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "tiny businessman",
+     "place": "living",
+     "cast": [
+      {
+       "who": "me",
+       "face": "meh",
+       "do": "present",
+       "look": "cam"
+      }
+     ],
+     "props": [
+      {
+       "id": "umb",
+       "kind": "umbrella",
+       "hold": "me",
+       "hand": "L",
+       "dy": 0.4
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "tiny",
+       "on": "me",
+       "text": "CEO"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -20
      }
     },
     {
@@ -657,21 +946,54 @@
        "theo"
       ],
       "angle": 20,
-      "move": "push"
+      "move": "zoom"
      }
     },
     {
-     "at": "I said, no.",
+     "at": "Now, I could",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "face": "worried",
+       "do": "think",
+       "look": "cam"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15
+     }
+    },
+    {
+     "at": "said sorry",
      "place": "plaza",
      "cast": [
       {
        "who": "me",
        "face": "sheepish",
+       "do": "shrug",
+       "look": "cam"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "Instead, I said",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "face": "grin",
        "do": "no",
        "then": [
         {
          "at": "Never",
-         "face": "smile"
+         "face": "smile",
+         "do": "no"
         },
         {
          "at": "Not me",
@@ -688,12 +1010,38 @@
        "on": "me",
        "part": "above",
        "color": "#7d828c",
-       "size": 1.2
+       "size": 1.0
       }
      ],
      "cam": {
       "size": "close",
-      "angle": -20
+      "angle": -20,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "I was home",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "face": "smug",
+       "do": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "I",
+       "on": "me",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 1.6
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 25
      }
     },
     {
@@ -710,7 +1058,8 @@
       {
        "who": "theo",
        "at": "right",
-       "face": "gasp"
+       "face": "gasp",
+       "do": "shock"
       }
      ],
      "fx": [
@@ -731,6 +1080,31 @@
      "cam": {
       "size": "full",
       "angle": -10
+     }
+    },
+    {
+     "at": "Dogs started barking.",
+     "place": "plaza",
+     "sky": "dusk",
+     "cast": [
+      {
+       "who": "pickle",
+       "face": "angry"
+      }
+     ],
+     "sfx": [
+      {
+       "at": "barking",
+       "s": "bark"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "pickle"
+      ],
+      "height": "low",
+      "move": "shake"
      }
     },
     {
@@ -763,7 +1137,8 @@
      "cam": {
       "size": "wide",
       "on": "crowd",
-      "height": "low"
+      "height": "low",
+      "move": "orbit"
      }
     },
     {
@@ -800,6 +1175,37 @@
      }
     },
     {
+     "at": "blocked the clock",
+     "place": "plazaEast",
+     "sky": "dusk",
+     "clock": [
+      12,
+      0
+     ],
+     "cast": [
+      {
+       "who": "folk7",
+       "face": "gasp",
+       "do": "pointUp"
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "blocked",
+       "on": "folk7",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 4.5
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "height": "low",
+      "angle": 15
+     }
+    },
+    {
      "at": "So I opened",
      "place": "plaza",
      "sky": "dusk",
@@ -831,7 +1237,8 @@
      ],
      "cam": {
       "size": "full",
-      "angle": -25
+      "angle": -25,
+      "move": "zoom"
      }
     },
     {
@@ -850,8 +1257,8 @@
        "who": "me",
        "at": "right",
        "face": "sheepish",
-       "do": "hold",
-       "look": "theo"
+       "do": "present",
+       "look": "cam"
       }
      ],
      "props": [
@@ -870,13 +1277,32 @@
        "on": "me",
        "part": "above",
        "color": "#7d828c",
-       "size": 4,
-       "until": "gone"
+       "size": 4
       }
      ],
      "cam": {
       "size": "medium",
       "angle": -20
+     }
+    },
+    {
+     "at": "All of it.",
+     "place": "plaza",
+     "sky": "dusk",
+     "cast": [
+      {
+       "who": "theo",
+       "face": "shout",
+       "do": "angry",
+       "look": "cam"
+      }
+     ],
+     "cam": {
+      "size": "xclose",
+      "on": [
+       "theo"
+      ],
+      "move": "shake"
      }
     },
     {
@@ -951,7 +1377,7 @@
      ],
      "cam": {
       "size": "close",
-      "move": "push"
+      "move": "zoom"
      }
     }
    ]

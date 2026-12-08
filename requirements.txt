@@ -4,3 +4,4 @@ requests
 scipy
 soundfile
 kokoro-onnx
+edge-tts

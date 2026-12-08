@@ -1,0 +1,49 @@
+name: voice-test
+on:
+  workflow_dispatch:
+    inputs:
+      story: {description: "story id", default: "S0002"}
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q numpy requests edge-tts
+      - name: Voice
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import json, os, subprocess, sys, glob
+          from pipeline import kit_render as K, common as C
+          sid = "${{ inputs.story }}"
+          d = json.load(open(f"data/stories/{sid}.json")); part = d["parts"][0]
+          proj = os.path.join(C.OUT, "voicetest")
+          os.makedirs(C.OUT, exist_ok=True)
+          K.prepare(part, proj)
+          cfg = C.config()["kit"]
+          subprocess.run([sys.executable, "tools/voice.py", "--engine", "edge", "--edge-voice", cfg["edge_voice"],
+                          f"--rate={cfg['voice_rate']}", f"--pitch={cfg['voice_pitch']}"], cwd=proj, check=True)
+          subprocess.run([sys.executable, "tools/timeline.py"], cwd=proj, check=True)
+          wavs = sorted(glob.glob(os.path.join(proj, "vo", "p*.wav")))
+          lst = os.path.join(proj, "l.txt"); open(lst, "w").write("".join(f"file '{w}'\n" for w in wavs))
+          sp = cfg.get("final_speed", 1)
+          out = os.path.join(C.OUT, f"{sid}_voice.mp3")
+          subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lst, "-af", f"atempo={sp}", "-b:a", "128k", out], check=True)
+          dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out], capture_output=True, text=True).stdout)
+          print("voice only, after speed-up:", round(dur, 1), "s")
+          from pipeline import telegram
+          import requests
+          tok = os.environ["TELEGRAM_BOT_TOKEN"].strip()
+          r = requests.post(f"https://api.telegram.org/bot{tok}/sendAudio", data={"chat_id": os.environ["TELEGRAM_CHAT_ID"].strip(),
+                            "caption": f"🎙 Prova voce nuova ({cfg['edge_voice']}, {cfg['voice_rate']}, {cfg['voice_pitch']}, x{sp}) – {dur:.0f} s di sola voce, senza pause"},
+                            files={"audio": open(out, "rb")}, timeout=120)
+          print(r.status_code, r.text[:200])
+          PY

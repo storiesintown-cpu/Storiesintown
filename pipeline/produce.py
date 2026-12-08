@@ -28,7 +28,7 @@ def render_job(job, seed=0):
         h = part_hash(job["data"])
         if C.reuse_video(vid, h):  # same story already rendered by an earlier (failed) run
             print(f"reusing the stored render of {vid}")
-            deliver(out, job["data"], label=False)  # older renders may still be too big for Telegram
+            deliver(out, job["data"], label=False, speed=False)  # older renders may still be too big for Telegram
             dur = float(__import__("subprocess").run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                         "-of", "csv=p=0", out], capture_output=True, text=True).stdout.strip() or 0)
         else:

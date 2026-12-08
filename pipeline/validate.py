@@ -32,8 +32,8 @@ def check_kit(story, deep=False):
         me = st.get("cast", {}).get("me", {})
         if me.get("shirt", "").lower() != "#f77f00": err.append(f"{tag}: the hero 'me' must use the channel look (orange hoodie)")
         wc = sum(len(x.get("text", "").split()) for x in paras)
-        if not 140 <= wc <= 185: err.append(f"{tag}: {wc} spoken words, need 145-175 (62-72 s)")
-        if not 26 <= len(sh) <= 48: err.append(f"{tag}: {len(sh)} shots, need 30-42")
+        if not 215 <= wc <= 260: err.append(f"{tag}: {wc} spoken words, need 220-250 (fast voice, about 62-70 s)")
+        if not 40 <= len(sh) <= 64: err.append(f"{tag}: {len(sh)} shots, need 42-56 (a cut every 1.2-1.6 s)")
         if i == 1 and not paras[0].get("text", "").lower().startswith("in this town"):
             err.append("part 1 must open with 'In this town, ...'")
         if i > 1 and not paras[0].get("text", "").lower().startswith("previously"):

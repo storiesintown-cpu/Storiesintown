@@ -34,6 +34,14 @@
   "kit": {
     "voice": "am_michael",
     "fps": 30,
-    "quality": "looks"
+    "quality": "looks",
+    "voice_engine": "edge",
+    "edge_voice": "en-US-BrianMultilingualNeural",
+    "voice_rate": "+15%",
+    "voice_pitch": "+8Hz",
+    "kokoro_speed": 1.2,
+    "max_pause": 0.12,
+    "tail": 0.9,
+    "final_speed": 1.12
   }
 }

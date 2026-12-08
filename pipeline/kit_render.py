@@ -20,7 +20,13 @@ def prepare(part, proj, fake=False):
     """Creates the project folder and writes story.json / shots.json; with fake=True also builds with fake timing."""
     if os.path.exists(proj): shutil.rmtree(proj)
     run([sys.executable, os.path.join(KIT, "scripts", "new_project.py"), proj], C.ROOT, "new project")
-    json.dump(part["story"], open(os.path.join(proj, "story.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    story = json.loads(json.dumps(part["story"]))
+    cfg = C.config().get("kit", {})
+    if "max_pause" in cfg:  # fast pacing: almost no gap between paragraphs
+        for p in story["paragraphs"]:
+            p["pause"] = min(p.get("pause", 0.3), cfg["max_pause"])
+        story["tail"] = cfg.get("tail", story.get("tail", 1.5))
+    json.dump(story, open(os.path.join(proj, "story.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     json.dump(part["shots"], open(os.path.join(proj, "shots.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     if fake:
         run([sys.executable, "tools/timeline.py", "--fake"], proj, "timeline (fake)")
@@ -31,7 +37,9 @@ def render(part, out_path, voice="am_michael", fps=None):
     fps = fps or cfg.get("fps", 30)
     proj = os.path.join(C.OUT, "proj_" + os.path.splitext(os.path.basename(out_path))[0])
     prepare(part, proj)
-    run([sys.executable, "tools/voice.py", "--engine", "local", "--voice", cfg.get("voice", voice)], proj, "voice")
+    run([sys.executable, "tools/voice.py", "--engine", cfg.get("voice_engine", "local"), "--voice", cfg.get("voice", voice),
+         "--edge-voice", cfg.get("edge_voice", "en-US-BrianMultilingualNeural"), f"--rate={cfg.get('voice_rate', '+15%')}",
+         f"--pitch={cfg.get('voice_pitch', '+8Hz')}", "--speed", str(cfg.get("kokoro_speed", 1.0))], proj, "voice")
     run([sys.executable, "tools/timeline.py"], proj, "timeline")
     run([sys.executable, "tools/build.py"], proj, "build")
     subprocess.run(["node", "tools/audit.mjs"], cwd=proj)  # report only: the writer already fixed errors
@@ -66,23 +74,27 @@ def part_hash(part):
     blob = json.dumps({"p": part, "kit": C.config().get("kit", {})}, sort_keys=True).encode()
     return hashlib.sha1(blob).hexdigest()[:12]
 
-def deliver(path, part, label=True):
+def deliver(path, part, label=True, speed=True):
     """Final pass: "PART x/y" label on top for series, and a size that Telegram accepts (< 45 MB)."""
     n, k = (part.get("parts", 1) if label else 1), part.get("part", 1)
     mb = os.path.getsize(path) / 1e6
-    if n <= 1 and mb <= MAX_MB:
+    sp = float(C.config().get("kit", {}).get("final_speed", 1.0)) if speed else 1.0
+    if n <= 1 and mb <= MAX_MB and abs(sp - 1) < 0.01:
         return
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
                                capture_output=True, text=True).stdout.strip() or 60)
+    dur /= sp
     kbps = int(min(6000, (MAX_MB - 2) * 8000 / dur - 192))  # video bitrate that keeps the file under MAX_MB
-    vf = "null"
+    vf, af = "null", "anull"
+    if abs(sp - 1) >= 0.01:  # the whole film a little faster: livelier moves, quicker voice (pitch kept)
+        vf, af = f"setpts=PTS/{sp:.4f}", f"atempo={sp:.4f}"
     if n > 1:
-        vf = (f"drawtext=fontfile='{FONT}':text='PART {k}/{n}':fontsize=64:fontcolor=white:borderw=6:bordercolor=black@0.85"
+        vf += (f",drawtext=fontfile='{FONT}':text='PART {k}/{n}':fontsize=64:fontcolor=white:borderw=6:bordercolor=black@0.85"
               ":x=(w-text_w)/2:y=150")
     tmp = path + ".tmp.mp4"
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", path, "-vf", vf, "-c:v", "libx264", "-preset", "veryfast",
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", path, "-vf", vf, "-af", af, "-r", "30", "-c:v", "libx264", "-preset", "veryfast",
                     "-profile:v", "high", "-level", "4.1", "-pix_fmt", "yuv420p", "-b:v", f"{kbps}k",
                     "-maxrate", f"{int(kbps*1.3)}k", "-bufsize", f"{kbps*2}k", "-c:a", "aac", "-b:a", "192k",
                     "-ar", "48000", "-ac", "2", "-movflags", "+faststart", tmp], check=True)
     os.replace(tmp, path)
-    print(f"deliver: {mb:.0f} MB -> {os.path.getsize(path)/1e6:.0f} MB" + (f", label PART {k}/{n}" if n > 1 else ""))
+    print(f"deliver: {mb:.0f} MB -> {os.path.getsize(path)/1e6:.0f} MB, speed x{sp:g}, {dur:.1f} s" + (f", label PART {k}/{n}" if n > 1 else ""))

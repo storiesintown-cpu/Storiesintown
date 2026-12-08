@@ -6,6 +6,8 @@
   --force          make every take again (otherwise only new or changed paragraphs are made)
   --only p03,p07   make just these takes again
   --voice NAME     Kokoro voice for --engine local (default am_michael)
+  python tools/voice.py --engine edge     free Microsoft neural voice (pip install edge-tts, needs internet); falls back to Kokoro
+  --edge-voice NAME / --rate +15% / --pitch +8Hz   Edge voice settings; --speed 1.2 speeds up Kokoro takes
 
 Writes vo/pNN.mp3 (or .wav) and vo/pNN.json = {"file", "text", "words": [[start, end, word]], "keep"}.
 "keep" is where the take's sound ends: the film plays every take whole, never cut inside.
@@ -155,9 +157,76 @@ def make_local(i, paras, voice):
     return wav, transcribe_words(wav, paras[i]["text"])
 
 
+def _norm(w):
+    return re.sub(r"[^a-z0-9']", "", w.lower().replace("’", "'"))
+
+
+def align(found, text):
+    """Edge's word times -> the script's words (keeps the script's spelling); None if they can't be matched."""
+    mine = text.split()
+    if len(found) == len(mine):
+        return [[a, b, w] for (a, b, _), w in zip(found, mine)]
+    out, j = [], 0
+    for w in mine:
+        k = _norm(w)
+        while j < len(found) and _norm(found[j][2]) != k and not k.startswith(_norm(found[j][2]) or "#"):
+            j += 1
+        if j >= len(found):
+            return None
+        out.append([found[j][0], found[j][1], w]); j += 1
+    return out
+
+
+def make_edge(i, paras, voice, rate, pitch):
+    import asyncio
+    import edge_tts
+    text = paras[i]["text"]
+    mp3 = os.path.join(VO, "p%02d.mp3" % (i + 1))
+    found = []
+
+    async def go():
+        try:
+            c = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, boundary="WordBoundary")
+        except TypeError:  # older edge-tts: word boundaries are the default
+            c = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch)
+        with open(mp3, "wb") as f:
+            async for ch in c.stream():
+                if ch["type"] == "audio":
+                    f.write(ch["data"])
+                elif ch["type"] == "WordBoundary":
+                    found.append([ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]])
+    for attempt in range(3):
+        try:
+            found.clear(); asyncio.run(go())
+            if os.path.getsize(mp3) > 1000: break
+        except Exception as e:
+            print(f"  edge attempt {attempt + 1} failed: {str(e)[:120]}")
+    else:
+        raise RuntimeError("edge-tts failed")
+    wav = os.path.join(VO, "p%02d.wav" % (i + 1))
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", mp3, "-ar", "44100", "-ac", "1", wav], check=True)
+    os.remove(mp3)
+    words = align(found, text) if found else None
+    return wav, (words or spread_words(wav, text))
+
+
+def speed_up(wav, words, speed):
+    """Faster Kokoro take (pitch kept) with its word times scaled to match."""
+    if not speed or abs(speed - 1) < 0.01:
+        return wav, words
+    tmp = wav + ".fast.wav"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", wav, "-af", f"atempo={speed:.3f}", tmp], check=True)
+    os.replace(tmp, wav)
+    return wav, [[round(a / speed, 3), round(b / speed, 3), w] for a, b, w in words]
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--engine", default="eleven", choices=["eleven", "local", "files"])
+    ap.add_argument("--engine", default="eleven", choices=["eleven", "local", "files", "edge"])
+    ap.add_argument("--edge-voice", default="en-US-BrianMultilingualNeural")
+    ap.add_argument("--rate", default="+15%")
+    ap.add_argument("--pitch", default="+8Hz")
+    ap.add_argument("--speed", type=float, default=1.0)
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--only", default="")
     ap.add_argument("--voice", default="am_michael")
@@ -177,8 +246,14 @@ def main():
         if redo:
             if a.engine == "eleven":
                 f, words = make_eleven(i, paras, story); chars += len(p["text"])
+            elif a.engine == "edge":
+                try:
+                    f, words = make_edge(i, paras, a.edge_voice, a.rate, a.pitch)
+                except Exception as e:
+                    print(f"  {pid}: Edge voice unavailable ({str(e)[:100]}), using Kokoro instead")
+                    f, words = speed_up(*make_local(i, paras, a.voice), a.speed)
             elif a.engine == "local":
-                f, words = make_local(i, paras, a.voice)
+                f, words = speed_up(*make_local(i, paras, a.voice), a.speed)
             else:
                 f = next((os.path.join(VO, pid + ext) for ext in (".wav", ".mp3", ".m4a") if os.path.exists(os.path.join(VO, pid + ext))), None)
                 if not f:
