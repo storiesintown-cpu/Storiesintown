@@ -1,0 +1,304 @@
+{
+  "id": "S0006",
+  "rule": "In this town, you can only say one word per day.",
+  "title": "In this town, you get one word a day",
+  "description": "One word per day, no refunds. I saved mine for forty days to say one perfect sentence. #inthistown #shorts #animation #series",
+  "hashtags": [
+    "#inthistown",
+    "#shorts",
+    "#animation",
+    "#series",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 2,
+      "cast": {
+        "hero": "me",
+        "a": "girl",
+        "b": "cop",
+        "c": "grandma",
+        "d": "kid",
+        "e": "chef",
+        "f": "mayor"
+      },
+      "setting": {
+        "time": "day",
+        "weather": "snow",
+        "location": "street"
+      },
+      "mood": "upbeat",
+      "beats": [
+        {
+          "shot": "establishing",
+          "crowd": "walk",
+          "line": "In this town, you can only say one word per day."
+        },
+        {
+          "shot": "wide",
+          "crowd": "walk",
+          "key": true,
+          "line": "One word. Choose carefully. There are no refunds and no do-overs."
+        },
+        {
+          "shot": "closeup",
+          "who": "e",
+          "emotion": "neutral",
+          "action": "talk",
+          "voice": "e",
+          "line": "Soup."
+        },
+        {
+          "shot": "track",
+          "who": "e",
+          "action": "walk",
+          "line": "The chef has said 'soup' every single day since nineteen ninety-eight."
+        },
+        {
+          "shot": "closeup",
+          "who": "d",
+          "emotion": "shock",
+          "voice": "d",
+          "line": "Huh?"
+        },
+        {
+          "shot": "track",
+          "who": "d",
+          "action": "run",
+          "line": "The kid wastes his word every morning at seven-oh-one. Every morning."
+        },
+        {
+          "shot": "two",
+          "who": [
+            "c",
+            "b"
+          ],
+          "speaker": "c",
+          "voice": "c",
+          "action_a": "wave",
+          "line": "Morning."
+        },
+        {
+          "shot": "wide",
+          "crowd": "walk",
+          "who": "c",
+          "hero_action": "wave",
+          "line": "Grandma says 'morning' at night, just to confuse the police."
+        },
+        {
+          "shot": "hero_vs_crowd",
+          "who": "hero",
+          "crowd": "walk",
+          "hero_action": "idle",
+          "key": true,
+          "line": "And then there's me. I haven't said a word in forty days."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "smug",
+          "line": "I've been saving. Forty days. Forty words. One perfect sentence."
+        },
+        {
+          "shot": "track",
+          "who": "hero",
+          "action": "walk",
+          "crowd": "idle",
+          "line": "Because every day, I see her at the bakery."
+        },
+        {
+          "shot": "closeup",
+          "who": "a",
+          "emotion": "neutral",
+          "line": "She once said 'nice.' To a cloud. I still think about it."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "neutral",
+          "line": "Today was the day. I walked up to her and opened my mouth."
+        },
+        {
+          "shot": "two",
+          "who": [
+            "hero",
+            "a"
+          ],
+          "speaker": "hero",
+          "voice": "hero",
+          "emotion": "neutral",
+          "key": true,
+          "line": "Would you like to have coffee with me on Saturday, at the bakery?"
+        },
+        {
+          "shot": "wide",
+          "crowd": "idle",
+          "who": "hero",
+          "hero_action": "idle",
+          "line": "Thirteen words. I had twenty-seven left. The whole street stopped breathing."
+        },
+        {
+          "shot": "closeup",
+          "who": "a",
+          "emotion": "shock",
+          "line": "She smiled. She opened her mouth to answer..."
+        },
+        {
+          "shot": "closeup",
+          "who": "b",
+          "emotion": "angry",
+          "voice": "b",
+          "crowd": "none",
+          "key": true,
+          "line": "ARRESTED."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 2,
+      "cast": {
+        "hero": "me",
+        "a": "girl",
+        "b": "cop",
+        "c": "grandma",
+        "d": "kid",
+        "e": "chef",
+        "f": "mayor"
+      },
+      "setting": {
+        "time": "sunset",
+        "weather": "clear",
+        "location": "park"
+      },
+      "mood": "tense",
+      "recap": [
+        "Previously: one word per day. I saved forty, then used thirteen at once.",
+        "On her. The police said one word: arrested."
+      ],
+      "beats": [
+        {
+          "shot": "two",
+          "who": [
+            "hero",
+            "b"
+          ],
+          "speaker": "b",
+          "voice": "b",
+          "emotion": "angry",
+          "line": "Hoarding."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "shock",
+          "line": "Turns out saving words is illegal. Nobody tells you that. Literally, nobody can."
+        },
+        {
+          "shot": "wide",
+          "crowd": "idle",
+          "who": "f",
+          "hero_action": "idle",
+          "line": "The trial was in the park. The mayor spent his word on 'guilty?'"
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "sad",
+          "line": "I had twenty-seven words left. Every one would be another crime."
+        },
+        {
+          "shot": "track",
+          "who": "c",
+          "action": "walk",
+          "line": "Then grandma stood up, walked to the front, and cleared her throat."
+        },
+        {
+          "shot": "closeup",
+          "who": "c",
+          "emotion": "smug",
+          "voice": "c",
+          "line": "He"
+        },
+        {
+          "shot": "closeup",
+          "who": "d",
+          "emotion": "neutral",
+          "voice": "d",
+          "line": "was"
+        },
+        {
+          "shot": "closeup",
+          "who": "e",
+          "emotion": "neutral",
+          "voice": "e",
+          "line": "just"
+        },
+        {
+          "shot": "closeup",
+          "who": "b",
+          "emotion": "sad",
+          "voice": "b",
+          "line": "being"
+        },
+        {
+          "shot": "closeup",
+          "who": "a",
+          "emotion": "smug",
+          "voice": "a",
+          "key": true,
+          "line": "Nice."
+        },
+        {
+          "shot": "wide",
+          "crowd": "jump",
+          "key": true,
+          "line": "Five people. One word each. The longest sentence in the history of town."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "shock",
+          "line": "I'd been arrested for talking. And saved by people barely talking."
+        },
+        {
+          "shot": "closeup",
+          "who": "f",
+          "emotion": "neutral",
+          "line": "The mayor had no words left, so he just gave a thumbs up."
+        },
+        {
+          "shot": "two",
+          "who": [
+            "hero",
+            "a"
+          ],
+          "speaker": "hero",
+          "voice": "hero",
+          "line": "So... about Saturday?"
+        },
+        {
+          "shot": "closeup",
+          "who": "a",
+          "emotion": "smug",
+          "crowd": "none",
+          "line": "She had already used her word on me. So she just smiled."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "smug",
+          "line": "On Saturday, at the bakery, she finally said it: 'Yes.' Worth every day."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "neutral",
+          "crowd": "none",
+          "line": "So now I'm saving again. Wedding vows are long. See you in two years."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,404 @@
+{
+  "id": "S0009",
+  "rule": "In this town, nobody knows who the mayor is.",
+  "title": "In this town, nobody knows who the mayor is",
+  "description": "Laws, speeches, a mysterious golden envelope every midnight, and no face. I just wanted my hammock back. #inthistown #shorts #animation #mystery",
+  "hashtags": [
+    "#inthistown",
+    "#shorts",
+    "#animation",
+    "#mystery",
+    "#series"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 3,
+      "cast": {
+        "hero": "me",
+        "a": "teacher",
+        "b": "mailman",
+        "c": "biz",
+        "d": "chef",
+        "e": "cop"
+      },
+      "setting": {
+        "time": "night",
+        "weather": "clear",
+        "location": "street"
+      },
+      "mood": "mystery",
+      "beats": [
+        {
+          "shot": "establishing",
+          "crowd": "walk",
+          "line": "In this town, nobody knows who the mayor is."
+        },
+        {
+          "shot": "wide",
+          "crowd": "idle",
+          "key": true,
+          "line": "There are laws. There are speeches on the radio. There's no face."
+        },
+        {
+          "shot": "closeup",
+          "who": "c",
+          "emotion": "smug",
+          "voice": "c",
+          "line": "Obviously it's me. Look at this suit."
+        },
+        {
+          "shot": "track",
+          "who": "c",
+          "action": "walk",
+          "line": "The businessman says that every day. He's never been invited to anything."
+        },
+        {
+          "shot": "closeup",
+          "who": "d",
+          "emotion": "smug",
+          "voice": "d",
+          "line": "I'm not saying it's me. But the soup tax was my idea."
+        },
+        {
+          "shot": "wide",
+          "crowd": "sneak",
+          "line": "People follow each other at night, hoping to catch the mayor in action."
+        },
+        {
+          "shot": "hero_vs_crowd",
+          "who": "hero",
+          "crowd": "sneak",
+          "hero_action": "idle",
+          "line": "And then there's me. I don't care who the mayor is."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "angry",
+          "key": true,
+          "line": "I care because a new law says I can't own a hammock."
+        },
+        {
+          "shot": "track",
+          "who": "hero",
+          "action": "sneak",
+          "line": "So I decided to find the mayor. And complain. Politely."
+        },
+        {
+          "shot": "track",
+          "who": "b",
+          "action": "walk",
+          "line": "Every night at midnight, the mailman delivers one golden envelope."
+        },
+        {
+          "shot": "closeup",
+          "who": "b",
+          "emotion": "neutral",
+          "voice": "b",
+          "line": "Official mayor mail. Don't ask me. I just deliver it."
+        },
+        {
+          "shot": "track",
+          "who": "hero",
+          "action": "sneak",
+          "crowd": "none",
+          "line": "I followed him through six streets and one very confused garden."
+        },
+        {
+          "shot": "two",
+          "who": [
+            "hero",
+            "a"
+          ],
+          "speaker": "a",
+          "voice": "a",
+          "emotion": "angry",
+          "line": "You're following him too? Get your own mystery."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "shock",
+          "line": "The teacher. In a black coat. She'd been investigating for years."
+        },
+        {
+          "shot": "closeup",
+          "who": "b",
+          "emotion": "shock",
+          "crowd": "none",
+          "key": true,
+          "line": "Then the mailman stopped, turned around, and looked right at us."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 3,
+      "cast": {
+        "hero": "me",
+        "a": "teacher",
+        "b": "mailman",
+        "c": "biz",
+        "d": "chef",
+        "e": "cop"
+      },
+      "setting": {
+        "time": "night",
+        "weather": "snow",
+        "location": "park"
+      },
+      "mood": "tense",
+      "recap": [
+        "Previously: nobody knows who the mayor is.",
+        "The teacher and I followed the mailman. He saw us."
+      ],
+      "beats": [
+        {
+          "shot": "closeup",
+          "who": "b",
+          "emotion": "angry",
+          "voice": "b",
+          "line": "Are you two following me? I'm a mailman, not a parade."
+        },
+        {
+          "shot": "two",
+          "who": [
+            "hero",
+            "a"
+          ],
+          "speaker": "hero",
+          "voice": "hero",
+          "line": "We were just... jogging. Slowly. Behind you."
+        },
+        {
+          "shot": "track",
+          "who": "b",
+          "action": "walk",
+          "line": "He walked off into the snow. We waited ten seconds. Then followed again."
+        },
+        {
+          "shot": "closeup",
+          "who": "a",
+          "emotion": "smug",
+          "voice": "a",
+          "line": "I've tracked him for three years. He always loses me here."
+        },
+        {
+          "shot": "wide",
+          "crowd": "none",
+          "line": "The park at midnight. Snow everywhere. Footprints going in every direction."
+        },
+        {
+          "shot": "track",
+          "who": "hero",
+          "action": "sneak",
+          "line": "We followed the deepest footprints past the frozen pond."
+        },
+        {
+          "shot": "closeup",
+          "who": "e",
+          "emotion": "angry",
+          "voice": "e",
+          "line": "Halt. Park's closed. Unless you're the mayor."
+        },
+        {
+          "shot": "two",
+          "who": [
+            "hero",
+            "e"
+          ],
+          "speaker": "hero",
+          "voice": "hero",
+          "emotion": "smug",
+          "line": "Do we look like the mayor?"
+        },
+        {
+          "shot": "closeup",
+          "who": "e",
+          "emotion": "neutral",
+          "voice": "e",
+          "line": "Honestly? Nobody knows what the mayor looks like. Go ahead."
+        },
+        {
+          "shot": "closeup",
+          "who": "a",
+          "emotion": "shock",
+          "line": "The teacher grabbed my arm. The footprints went straight out of the park."
+        },
+        {
+          "shot": "track",
+          "who": "b",
+          "action": "walk",
+          "crowd": "none",
+          "key": true,
+          "line": "Down my street. Past the bakery. Up to my gate."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "shock",
+          "key": true,
+          "line": "The mailman put the golden envelope into my mailbox."
+        },
+        {
+          "shot": "closeup",
+          "who": "a",
+          "emotion": "angry",
+          "voice": "a",
+          "line": "You?! You're the mayor?!"
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "shock",
+          "voice": "hero",
+          "line": "I don't even open my mail!"
+        },
+        {
+          "shot": "wide",
+          "crowd": "none",
+          "who": "hero",
+          "hero_action": "panic",
+          "key": true,
+          "line": "Then I looked at the mailbox. Three years of golden envelopes. Unopened."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "parts": 3,
+      "cast": {
+        "hero": "me",
+        "a": "teacher",
+        "b": "mailman",
+        "c": "biz",
+        "d": "chef",
+        "e": "cop"
+      },
+      "setting": {
+        "time": "sunset",
+        "weather": "clear",
+        "location": "street"
+      },
+      "mood": "upbeat",
+      "recap": [
+        "Previously: the mailman led us to the mayor's mailbox.",
+        "It was mine. Full of golden envelopes. Unopened."
+      ],
+      "beats": [
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "neutral",
+          "line": "I opened the first envelope. It was three years old."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "shock",
+          "key": true,
+          "line": "'Congratulations. Nobody else ran. You are the mayor.'"
+        },
+        {
+          "shot": "two",
+          "who": [
+            "hero",
+            "a"
+          ],
+          "speaker": "a",
+          "voice": "a",
+          "emotion": "angry",
+          "line": "So who has been running the town?"
+        },
+        {
+          "shot": "closeup",
+          "who": "b",
+          "emotion": "smug",
+          "voice": "b",
+          "key": true,
+          "line": "You never answered. So I started writing the laws myself."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "shock",
+          "line": "The mailman. The hammock law was the mailman."
+        },
+        {
+          "shot": "closeup",
+          "who": "b",
+          "emotion": "neutral",
+          "voice": "b",
+          "line": "Hammocks block my route. Very dangerous for mailmen."
+        },
+        {
+          "shot": "wide",
+          "crowd": "idle",
+          "line": "By sunset, the whole town had gathered on my street."
+        },
+        {
+          "shot": "closeup",
+          "who": "c",
+          "emotion": "angry",
+          "voice": "c",
+          "line": "I can't believe it's not me!"
+        },
+        {
+          "shot": "closeup",
+          "who": "d",
+          "emotion": "sad",
+          "voice": "d",
+          "line": "Does this mean no more soup tax?"
+        },
+        {
+          "shot": "hero_vs_crowd",
+          "who": "hero",
+          "crowd": "idle",
+          "hero_action": "talk",
+          "line": "So I gave my first and last speech as mayor."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "smug",
+          "action": "talk",
+          "voice": "hero",
+          "key": true,
+          "line": "New law: everybody opens their mail. Also, I resign."
+        },
+        {
+          "shot": "wide",
+          "crowd": "jump",
+          "line": "The town cheered. Then they all went home and opened their mail."
+        },
+        {
+          "shot": "closeup",
+          "who": "a",
+          "emotion": "shock",
+          "line": "The teacher found a letter too. She'd won the new election."
+        },
+        {
+          "shot": "closeup",
+          "who": "a",
+          "emotion": "smug",
+          "voice": "a",
+          "line": "Hammocks are allowed. Detention for anyone who follows me."
+        },
+        {
+          "shot": "track",
+          "who": "hero",
+          "action": "walk",
+          "line": "And me? I finally hung up my hammock."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "shock",
+          "crowd": "none",
+          "line": "In my mailbox, a new golden envelope. Nobody else ran for hammock inspector."
+        }
+      ]
+    }
+  ]
+}

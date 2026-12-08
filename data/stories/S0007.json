@@ -1,0 +1,151 @@
+{
+  "id": "S0007",
+  "rule": "In this town, the bus never stops.",
+  "title": "In this town, the bus never stops",
+  "description": "You jump on. You jump off. Nobody has ever looked up at the little red cord. #inthistown #shorts #animation #story",
+  "hashtags": [
+    "#inthistown",
+    "#shorts",
+    "#animation",
+    "#story",
+    "#bus"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "cast": {
+        "hero": "me",
+        "a": "jogger",
+        "b": "biz",
+        "c": "grandma",
+        "d": "chef"
+      },
+      "setting": {
+        "time": "day",
+        "weather": "rain",
+        "location": "street"
+      },
+      "mood": "tense",
+      "beats": [
+        {
+          "shot": "establishing",
+          "crowd": "run",
+          "line": "In this town, the bus never stops."
+        },
+        {
+          "shot": "vehicle",
+          "vehicle": "bus",
+          "mode": "pass",
+          "crowd": "run",
+          "key": true,
+          "line": "Never. Not for red lights. Not for birthdays. Not for anybody."
+        },
+        {
+          "shot": "track",
+          "who": "a",
+          "action": "run",
+          "line": "To get on, you run next to it and jump. The jogger loves it."
+        },
+        {
+          "shot": "closeup",
+          "who": "a",
+          "emotion": "smug",
+          "voice": "a",
+          "line": "Morning commute and cardio. Two birds, one bus."
+        },
+        {
+          "shot": "track",
+          "who": "b",
+          "action": "run",
+          "line": "The businessman throws his briefcase in first. Then hopes."
+        },
+        {
+          "shot": "track",
+          "who": "c",
+          "action": "skate",
+          "line": "Grandma took up skateboarding at ninety just to catch the six-fifteen."
+        },
+        {
+          "shot": "wide",
+          "crowd": "jump",
+          "line": "Getting off is worse. Everybody just jumps and rolls into the bushes."
+        },
+        {
+          "shot": "hero_vs_crowd",
+          "who": "hero",
+          "crowd": "run",
+          "hero_action": "idle",
+          "key": true,
+          "line": "And then there's me. I have been on that bus for three weeks."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "sad",
+          "line": "I'm too scared to jump. So I just keep going around."
+        },
+        {
+          "shot": "two",
+          "who": [
+            "hero",
+            "b"
+          ],
+          "speaker": "b",
+          "voice": "b",
+          "emotion": "smug",
+          "line": "Same seat again? You live here now."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "neutral",
+          "line": "Then, above my head, I noticed a little red cord. It said 'stop.'"
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "shock",
+          "action": "talk",
+          "voice": "hero",
+          "line": "Has anyone ever pulled this?"
+        },
+        {
+          "shot": "wide",
+          "crowd": "panic",
+          "line": "Nobody had. In nine years, nobody had even looked up."
+        },
+        {
+          "shot": "vehicle",
+          "vehicle": "bus",
+          "mode": "arrive",
+          "who": "hero",
+          "crowd": "idle",
+          "key": true,
+          "line": "I pulled it. And for the first time in history, the bus stopped."
+        },
+        {
+          "shot": "closeup",
+          "who": "d",
+          "emotion": "neutral",
+          "line": "The driver stepped out. It was the chef. Holding a very old pizza."
+        },
+        {
+          "shot": "closeup",
+          "who": "d",
+          "emotion": "angry",
+          "voice": "d",
+          "line": "Nine years! I was waiting for someone to ring!"
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "smug",
+          "crowd": "none",
+          "key": true,
+          "line": "The pizza was for me. I ordered it nine years ago. Still cold."
+        }
+      ]
+    }
+  ]
+}

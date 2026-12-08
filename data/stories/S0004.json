@@ -1,0 +1,154 @@
+{
+  "id": "S0004",
+  "rule": "In this town, you have to wave at everyone you see.",
+  "title": "In this town, everyone has to wave. All the time.",
+  "description": "Wave at everyone. Every time. One guy decides to try something nobody has done in forty years. #inthistown #shorts #animation #story",
+  "hashtags": [
+    "#inthistown",
+    "#shorts",
+    "#animation",
+    "#story",
+    "#funny"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "cast": {
+        "hero": "me",
+        "a": "mailman",
+        "b": "jogger",
+        "c": "biz",
+        "d": "grandma",
+        "e": "cop"
+      },
+      "setting": {
+        "time": "day",
+        "weather": "clear",
+        "location": "street"
+      },
+      "mood": "upbeat",
+      "beats": [
+        {
+          "shot": "establishing",
+          "crowd": "wave",
+          "line": "In this town, you have to wave at everyone you see."
+        },
+        {
+          "shot": "wide",
+          "crowd": "wave",
+          "key": true,
+          "line": "Everyone. Every time. Even if you saw them five seconds ago."
+        },
+        {
+          "shot": "track",
+          "who": "a",
+          "action": "walk",
+          "crowd": "wave",
+          "line": "The mailman waves four thousand times a day."
+        },
+        {
+          "shot": "closeup",
+          "who": "a",
+          "emotion": "smug",
+          "action": "wave",
+          "voice": "a",
+          "line": "My right arm is bigger than my whole body."
+        },
+        {
+          "shot": "track",
+          "who": "b",
+          "action": "run",
+          "line": "The jogger waves at people while running past them. Twice."
+        },
+        {
+          "shot": "two",
+          "who": [
+            "c",
+            "d"
+          ],
+          "speaker": "c",
+          "voice": "c",
+          "action_a": "wave",
+          "action_b": "wave",
+          "line": "Hi. Hi. Hi again. Still hi."
+        },
+        {
+          "shot": "hero_vs_crowd",
+          "who": "hero",
+          "crowd": "wave",
+          "hero_action": "idle",
+          "emotion": "neutral",
+          "key": true,
+          "line": "And then there's me. I'm not a waver."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "sad",
+          "line": "I tried once. I accidentally waved at a lamp post for ten minutes."
+        },
+        {
+          "shot": "track",
+          "who": "hero",
+          "action": "walk",
+          "crowd": "wave",
+          "line": "So one morning, I did something nobody had done in forty years."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "neutral",
+          "action": "talk",
+          "voice": "hero",
+          "key": true,
+          "line": "Good morning. How are you today?"
+        },
+        {
+          "shot": "wide",
+          "crowd": "panic",
+          "line": "The whole street froze. Then everybody panicked."
+        },
+        {
+          "shot": "closeup",
+          "who": "e",
+          "emotion": "shock",
+          "voice": "e",
+          "line": "Sir. Did you just use your mouth? On purpose?"
+        },
+        {
+          "shot": "two",
+          "who": [
+            "hero",
+            "d"
+          ],
+          "speaker": "d",
+          "voice": "d",
+          "emotion": "smug",
+          "line": "Sweetie, we wave so nobody has to talk."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "shock",
+          "key": true,
+          "line": "That was it. The whole town was just shy."
+        },
+        {
+          "shot": "wide",
+          "crowd": "wave",
+          "who": "hero",
+          "hero_action": "wave",
+          "line": "So now I wave too. I haven't said one word since."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "smug",
+          "crowd": "none",
+          "line": "Well. Except for this entire video."
+        }
+      ]
+    }
+  ]
+}

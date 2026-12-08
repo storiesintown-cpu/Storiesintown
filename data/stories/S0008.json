@@ -1,0 +1,155 @@
+{
+  "id": "S0008",
+  "rule": "In this town, the doctor cures everything with jokes.",
+  "title": "In this town, jokes are medicine",
+  "description": "One good joke and you're healed. Except me. Four hundred jokes later, something finally works. #inthistown #shorts #animation #comedy",
+  "hashtags": [
+    "#inthistown",
+    "#shorts",
+    "#animation",
+    "#comedy",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "cast": {
+        "hero": "me",
+        "a": "doctor",
+        "b": "jogger",
+        "c": "kid",
+        "d": "mayor",
+        "e": "teacher"
+      },
+      "setting": {
+        "time": "night",
+        "weather": "clear",
+        "location": "park"
+      },
+      "mood": "chill",
+      "beats": [
+        {
+          "shot": "establishing",
+          "crowd": "walk",
+          "line": "In this town, the doctor cures everything with jokes."
+        },
+        {
+          "shot": "wide",
+          "crowd": "jump",
+          "key": true,
+          "line": "No pills. No shots. Just one good joke, and you're healed."
+        },
+        {
+          "shot": "two",
+          "who": [
+            "a",
+            "b"
+          ],
+          "speaker": "a",
+          "voice": "a",
+          "line": "Why did the skeleton skip the party? No body to go with."
+        },
+        {
+          "shot": "track",
+          "who": "b",
+          "action": "run",
+          "line": "The jogger laughed once. His broken knee fixed itself instantly."
+        },
+        {
+          "shot": "closeup",
+          "who": "c",
+          "emotion": "smug",
+          "voice": "c",
+          "line": "I had a cold. Now I have a favourite joke."
+        },
+        {
+          "shot": "track",
+          "who": "e",
+          "action": "walk",
+          "line": "The teacher had hiccups for a month. One knock-knock joke. Gone."
+        },
+        {
+          "shot": "hero_vs_crowd",
+          "who": "hero",
+          "crowd": "jump",
+          "hero_action": "idle",
+          "emotion": "sad",
+          "key": true,
+          "line": "And then there's me. I have a cold, and nothing is funny."
+        },
+        {
+          "shot": "closeup",
+          "who": "a",
+          "emotion": "neutral",
+          "action": "talk",
+          "voice": "a",
+          "line": "What do you call a sleeping dinosaur? A dino-snore."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "neutral",
+          "line": "Nothing. Not a smile. Not even a nose breath."
+        },
+        {
+          "shot": "two",
+          "who": [
+            "hero",
+            "a"
+          ],
+          "speaker": "a",
+          "voice": "a",
+          "emotion": "shock",
+          "line": "This has never happened. Call the mayor!"
+        },
+        {
+          "shot": "wide",
+          "crowd": "talk",
+          "line": "By midnight, the whole town was in the park telling me jokes."
+        },
+        {
+          "shot": "closeup",
+          "who": "d",
+          "emotion": "smug",
+          "voice": "d",
+          "line": "I'd tell you a joke about taxes, but you'd pay for it."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "neutral",
+          "line": "Four hundred jokes. Puns. Riddles. A man fell over twice. Nothing."
+        },
+        {
+          "shot": "closeup",
+          "who": "a",
+          "emotion": "sad",
+          "key": true,
+          "line": "The doctor gave up. She handed me the bill."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "shock",
+          "line": "Four hundred jokes, at fifty coins each. Twenty thousand coins."
+        },
+        {
+          "shot": "wide",
+          "crowd": "none",
+          "who": "hero",
+          "hero_action": "jump",
+          "key": true,
+          "line": "I laughed so hard I was cured on the spot."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "smug",
+          "crowd": "none",
+          "line": "Best medicine in town. Shame it's also the most expensive joke."
+        }
+      ]
+    }
+  ]
+}

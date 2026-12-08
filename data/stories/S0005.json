@@ -1,0 +1,156 @@
+{
+  "id": "S0005",
+  "rule": "In this town, every dog has a job.",
+  "title": "In this town, every dog has a job. Except mine.",
+  "description": "Police dogs, dentist dogs, banker dogs. And then there's Biscuit, who has never worked a day in his life. #inthistown #shorts #animation #dogs",
+  "hashtags": [
+    "#inthistown",
+    "#shorts",
+    "#animation",
+    "#dogs",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "cast": {
+        "hero": "me",
+        "a": "dog",
+        "b": "dog",
+        "c": "cop",
+        "d": "doctor",
+        "e": "biz"
+      },
+      "setting": {
+        "time": "sunset",
+        "weather": "clear",
+        "location": "park"
+      },
+      "mood": "chill",
+      "beats": [
+        {
+          "shot": "establishing",
+          "crowd": "walk",
+          "line": "In this town, every dog has a job."
+        },
+        {
+          "shot": "wide",
+          "crowd": "walk",
+          "key": true,
+          "line": "Not a hobby. A real job. With a tiny tie."
+        },
+        {
+          "shot": "two",
+          "who": [
+            "c",
+            "b"
+          ],
+          "speaker": "c",
+          "voice": "c",
+          "line": "Good work, detective. Another sausage thief caught."
+        },
+        {
+          "shot": "track",
+          "who": "b",
+          "action": "run",
+          "line": "The police dog has solved two hundred crimes. All sausage-related."
+        },
+        {
+          "shot": "closeup",
+          "who": "d",
+          "emotion": "smug",
+          "voice": "d",
+          "line": "My dog is a dentist. Very gentle. Lots of licking."
+        },
+        {
+          "shot": "wide",
+          "crowd": "run",
+          "line": "Dogs run the bank, the bakery and the fire station."
+        },
+        {
+          "shot": "hero_vs_crowd",
+          "who": "hero",
+          "crowd": "walk",
+          "hero_action": "idle",
+          "key": true,
+          "line": "And then there's me. And my dog, Biscuit."
+        },
+        {
+          "shot": "track",
+          "who": "a",
+          "action": "sleep",
+          "line": "Biscuit has never worked a single day in his life."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "sad",
+          "line": "Every morning he applies for jobs. Every morning he falls asleep."
+        },
+        {
+          "shot": "two",
+          "who": [
+            "hero",
+            "e"
+          ],
+          "speaker": "e",
+          "voice": "e",
+          "emotion": "smug",
+          "line": "Sorry. We only hire dogs with experience."
+        },
+        {
+          "shot": "track",
+          "who": "hero",
+          "action": "walk",
+          "line": "So I took Biscuit to every office in town."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "neutral",
+          "line": "He failed fetch school. He failed guard school. He slept through interviews."
+        },
+        {
+          "shot": "closeup",
+          "who": "d",
+          "emotion": "shock",
+          "voice": "d",
+          "line": "That's the laziest dog I've ever seen."
+        },
+        {
+          "shot": "wide",
+          "crowd": "none",
+          "who": "a",
+          "hero_action": "idle",
+          "key": true,
+          "line": "Then one day, Biscuit came home with a contract."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "shock",
+          "line": "He'd been hired. By a big company. As a boss."
+        },
+        {
+          "shot": "two",
+          "who": [
+            "hero",
+            "a"
+          ],
+          "speaker": "hero",
+          "voice": "hero",
+          "emotion": "sad",
+          "line": "Biscuit, who's your employee?"
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "sad",
+          "crowd": "none",
+          "line": "Me. He pays me in tennis balls. And I have to fetch them."
+        }
+      ]
+    }
+  ]
+}

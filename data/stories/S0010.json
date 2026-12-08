@@ -1,0 +1,159 @@
+{
+  "id": "S0010",
+  "rule": "In this town, grown-ups go to school and kids go to work.",
+  "title": "In this town, kids have jobs and adults have homework",
+  "description": "The kids run the bank. The grown-ups get detention. And my homework was a disaster. #inthistown #shorts #animation #story",
+  "hashtags": [
+    "#inthistown",
+    "#shorts",
+    "#animation",
+    "#story",
+    "#funny"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "cast": {
+        "hero": "me",
+        "a": "kid",
+        "b": "teacher",
+        "c": "biz",
+        "d": "jogger"
+      },
+      "setting": {
+        "time": "day",
+        "weather": "clear",
+        "location": "park"
+      },
+      "mood": "upbeat",
+      "beats": [
+        {
+          "shot": "establishing",
+          "crowd": "run",
+          "line": "In this town, grown-ups go to school and kids go to work."
+        },
+        {
+          "shot": "wide",
+          "crowd": "walk",
+          "key": true,
+          "line": "The kids run the bank, the hospital and the ice cream budget."
+        },
+        {
+          "shot": "track",
+          "who": "a",
+          "action": "walk",
+          "line": "This kid owns three companies. He's seven. He can't tie his shoes."
+        },
+        {
+          "shot": "closeup",
+          "who": "a",
+          "emotion": "smug",
+          "voice": "a",
+          "line": "Meetings are at snack time. No exceptions."
+        },
+        {
+          "shot": "track",
+          "who": "c",
+          "action": "walk",
+          "line": "Meanwhile, the businessman is in second grade. Again."
+        },
+        {
+          "shot": "two",
+          "who": [
+            "c",
+            "b"
+          ],
+          "speaker": "b",
+          "voice": "b",
+          "emotion": "angry",
+          "line": "Phone away. Nobody needs to check emails during recess."
+        },
+        {
+          "shot": "track",
+          "who": "d",
+          "action": "run",
+          "line": "The jogger got detention for running. He considers it training."
+        },
+        {
+          "shot": "hero_vs_crowd",
+          "who": "hero",
+          "crowd": "walk",
+          "hero_action": "idle",
+          "key": true,
+          "line": "And then there's me. I failed my homework. Again."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "sad",
+          "line": "The assignment was simple: draw what you want to be when you grow up."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "neutral",
+          "line": "I'm thirty-four. I am grown up. This is it."
+        },
+        {
+          "shot": "two",
+          "who": [
+            "hero",
+            "b"
+          ],
+          "speaker": "b",
+          "voice": "b",
+          "emotion": "shock",
+          "line": "You drew... a nap?"
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "smug",
+          "voice": "hero",
+          "line": "A very ambitious nap."
+        },
+        {
+          "shot": "wide",
+          "crowd": "none",
+          "who": "hero",
+          "hero_action": "walk",
+          "line": "So they sent me to the principal's office."
+        },
+        {
+          "shot": "closeup",
+          "who": "a",
+          "emotion": "smug",
+          "voice": "a",
+          "crowd": "none",
+          "key": true,
+          "line": "Hello again. I'm also the principal."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "shock",
+          "line": "The kid. Also my boss. Also, technically, my landlord."
+        },
+        {
+          "shot": "two",
+          "who": [
+            "hero",
+            "a"
+          ],
+          "speaker": "hero",
+          "voice": "hero",
+          "line": "Why do kids run everything here?"
+        },
+        {
+          "shot": "closeup",
+          "who": "a",
+          "emotion": "neutral",
+          "voice": "a",
+          "key": true,
+          "line": "You said we'd understand when we're older. We got tired of waiting."
+        }
+      ]
+    }
+  ]
+}
