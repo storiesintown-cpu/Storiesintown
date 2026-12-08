@@ -63,7 +63,7 @@ def handle_callback(cb, st):
         st["pending"].remove(item)
         C.drop_video(vid)
         telegram.edit_caption(item["message_id"], f"🔁 In rifacimento (arriva tra circa un'ora)\n{item['title']}")
-        if not C.dispatch("produce.yml", story=item["story"], force="true"):
+        if not C.dispatch("produce.yml", story=item["story"]):
             telegram.send("⚠️ Non riesco ad avviare il nuovo rendering: premi /nuovo")
     elif action == "no":
         telegram.answer(cb["id"], "Scartato.")
@@ -82,7 +82,7 @@ def handle_text(msg, st):
                       f"➡️ Prossimo: {nxt['story'] + ' parte ' + str(nxt['part']) if nxt else 'nessuno (servono storie)'}\n"
                       f"🧩 Prossimi formati: {planner.slot_sizes(6)}")
     elif text.startswith("/nuovo"):
-        ok = C.dispatch("produce.yml", force="true")
+        ok = C.dispatch("produce.yml")
         telegram.send("🎬 Preparo il prossimo video: arriva tra circa un'ora." if ok else "⚠️ Non riesco ad avviare il video.")
 
 def run():
