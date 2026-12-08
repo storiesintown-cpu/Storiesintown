@@ -10,7 +10,47 @@ CROWD = set(ACTIONS) | {"none"}
 def words(part):
     return sum(len(b.get("line", "").split()) for b in part["beats"])
 
-def check(story):
+NUM = {2: "two", 3: "three"}
+
+def check_kit(story, deep=False):
+    err = []
+    if not re.fullmatch(r"S\d{4}", story.get("id", "")): err.append("id must look like S0012")
+    for k in ("rule", "title", "description", "parts"):
+        if not story.get(k): err.append(f"missing {k}")
+    tags = story.get("hashtags", [])
+    if not (3 <= len(tags) <= 8 and all(isinstance(t, str) and t.startswith("#") for t in tags)):
+        err.append("hashtags: 3-8 topic tags starting with #")
+    if not story.get("rule", "").lower().startswith("in this town"): err.append("rule must start with 'In this town'")
+    parts = story.get("parts", [])
+    if len(parts) not in (1, 2, 3): err.append("a story has 1, 2 or 3 parts")
+    for i, p in enumerate(parts, 1):
+        tag = f"part {i}"
+        if p.get("part") != i or p.get("parts") != len(parts): err.append(f"{tag}: part/parts numbering")
+        st, sh = p.get("story") or {}, p.get("shots") or []
+        paras = st.get("paragraphs", [])
+        if not paras or not sh: err.append(f"{tag}: needs story.paragraphs and shots"); continue
+        me = st.get("cast", {}).get("me", {})
+        if me.get("shirt", "").lower() != "#f77f00": err.append(f"{tag}: the hero 'me' must use the channel look (orange hoodie)")
+        wc = sum(len(x.get("text", "").split()) for x in paras)
+        if not 140 <= wc <= 185: err.append(f"{tag}: {wc} spoken words, need 145-175 (62-72 s)")
+        if not 26 <= len(sh) <= 48: err.append(f"{tag}: {len(sh)} shots, need 30-42")
+        if i == 1 and not paras[0].get("text", "").lower().startswith("in this town"):
+            err.append("part 1 must open with 'In this town, ...'")
+        if i > 1 and not paras[0].get("text", "").lower().startswith("previously"):
+            err.append(f"{tag}: must open with the recap 'Previously, in this town, ...'")
+        if i < len(parts):
+            last = paras[-1].get("text", "").lower()
+            if "comment" not in last or f"part {NUM.get(i + 1, i + 1)}" not in last:
+                err.append(f"{tag}: must end with 'Want part {NUM.get(i + 1)}? Comment part {NUM.get(i + 1)}!'")
+        if deep and not err:
+            from .kit_render import audit
+            ok, report = audit(p)
+            if not ok: err.append(f"{tag}: engine audit failed:\n" + report[-1500:])
+    return err
+
+def check(story, deep=False):
+    if story.get("engine") == "kit":
+        return check_kit(story, deep)
     err = []
     if not re.fullmatch(r"S\d{4}", story.get("id", "")): err.append("id must look like S0012")
     for k in ("rule", "title", "description", "parts"):
@@ -60,10 +100,11 @@ def check(story):
     return err
 
 def main(files):
+    deep = "--deep" in files; files = [f for f in files if f != "--deep"]
     files = files or sorted(glob.glob(os.path.join(C.STORIES, "S*.json")))
     bad = 0
     for f in files:
-        e = check(C.load(f))
+        e = check(C.load(f), deep)
         print(("OK   " if not e else "FAIL ") + os.path.basename(f))
         for x in e: print("   -", x)
         bad += bool(e)

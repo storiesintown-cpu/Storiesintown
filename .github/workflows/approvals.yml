@@ -1,9 +1,8 @@
 name: approvals
-# Reads your Telegram buttons every 30 minutes and publishes what you approved
-# (every 30 min fits the 2,000 free Actions minutes of a private repo).
+# Reads your Telegram buttons every 15 minutes and publishes what you approved.
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -13,7 +12,7 @@ concurrency:
 jobs:
   poll:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -39,9 +38,19 @@ jobs:
               print(f"webhook={wh.get('result', {}).get('url')!r}", file=sys.stderr)
           print(f"updates={len(res) if j.get('ok') else 1}")
           EOF
+      - uses: actions/setup-node@v4
+        if: steps.check.outputs.updates != '0'
+        with: { node-version: "22" }
       - uses: actions/cache@v4
         if: steps.check.outputs.updates != '0'
         with: { path: ~/piper, key: piper-v1 }
+      - uses: actions/cache@v4
+        if: steps.check.outputs.updates != '0'
+        with:
+          path: |
+            ~/.npm
+            ~/.cache
+          key: kit-cache-v1
       - name: Install tools
         if: steps.check.outputs.updates != '0'
         run: |

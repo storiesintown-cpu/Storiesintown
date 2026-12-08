@@ -20,11 +20,12 @@ def advance(pl, cfg=None):
 def story_status(st, sid):
     return st.setdefault("stories", {}).setdefault(sid, {"published": [], "discarded": False})
 
-def next_job(st=None, sts=None):
+def next_job(st=None, sts=None, only=None):
     """First story (by id) that is not finished: its next part. None if the queue is empty."""
     st = st if st is not None else C.state(); sts = sts or C.stories()
     busy = {p["vid"] for p in st.get("pending", [])}
     for sid, story in sts.items():
+        if only and sid != only: continue
         ss = story_status(st, sid)
         if ss["discarded"]: continue
         n = len(story["parts"])

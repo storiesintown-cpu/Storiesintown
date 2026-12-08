@@ -3,7 +3,12 @@ name: produce
 on:
   schedule:
     - cron: "17 9,14,18 * * *"     # UTC (10:17, 15:17, 19:17 in Italy in winter)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      story:
+        description: "Facoltativo: id della storia da produrre subito (es. S0011)"
+        required: false
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -12,7 +17,7 @@ concurrency:
 jobs:
   produce:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,9 +32,19 @@ jobs:
           busy = s.get("produced", {}).get(today, 0) >= c.get("videos_per_day", 1) or len(s.get("pending", [])) >= c.get("max_pending", 2)
           print("go=" + ("no" if busy else "yes"))
           EOF
+      - uses: actions/setup-node@v4
+        if: steps.check.outputs.go == 'yes' || github.event_name == 'workflow_dispatch'
+        with: { node-version: "22" }
       - uses: actions/cache@v4
         if: steps.check.outputs.go == 'yes' || github.event_name == 'workflow_dispatch'
         with: { path: ~/piper, key: piper-v1 }
+      - uses: actions/cache@v4
+        if: steps.check.outputs.go == 'yes' || github.event_name == 'workflow_dispatch'
+        with:
+          path: |
+            ~/.npm
+            ~/.cache
+          key: kit-cache-v1
       - name: Install tools
         if: steps.check.outputs.go == 'yes' || github.event_name == 'workflow_dispatch'
         run: |
@@ -44,7 +59,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python -m pipeline.produce ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
+        run: python -m pipeline.produce ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }} ${{ inputs.story && format('--story {0}', inputs.story) || '' }}
       - name: Save state
         if: always() && (steps.check.outputs.go == 'yes' || github.event_name == 'workflow_dispatch')
         run: bash scripts/commit_state.sh

@@ -1,0 +1,1024 @@
+{
+ "id": "S0011",
+ "engine": "kit",
+ "rule": "In this town, every compliment makes you float.",
+ "title": "In this town, every compliment makes you float",
+ "description": "Say something nice and up they go. Everyone floats in this town. Except me.",
+ "hashtags": [
+  "#compliments",
+  "#floating",
+  "#bestfriend",
+  "#dog",
+  "#wholesome"
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "parts": 1,
+   "story": {
+    "title": "In This Town, Every Compliment Makes You Float",
+    "rule": "In this town, every compliment makes you float.",
+    "cast": {
+     "me": {
+      "build": "kid",
+      "shirt": "#f77f00",
+      "front": "hoodie",
+      "frontAcc": "#ffffff",
+      "pants": "#343a40",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "messy",
+      "hairColor": "#3b2414",
+      "faceStyle": {
+       "glasses": "#111111",
+       "freckles": 1
+      }
+     },
+     "mia": {
+      "build": "kid",
+      "shirt": "#7b61ff",
+      "front": "star",
+      "frontAcc": "#ffd166",
+      "pants": "#3d6fd6",
+      "shoes": "#ffd166",
+      "skin": "#8d5a3b",
+      "hair": "pony",
+      "hairColor": "#1f130c",
+      "faceStyle": {
+       "blush": 1
+      }
+     },
+     "mayor": {
+      "preset": "mayor"
+     },
+     "baker": {
+      "preset": "baker"
+     },
+     "teacher": {
+      "preset": "teacher"
+     },
+     "pickle": {
+      "preset": "pickle"
+     }
+    },
+    "captionMerge": [
+     [
+      "nineteen ninety",
+      "1990"
+     ]
+    ],
+    "tail": 1.5,
+    "paragraphs": [
+     {
+      "text": "In this town, every compliment makes you float.",
+      "mood": "playful"
+     },
+     {
+      "text": "Tell the baker his bread is perfect? Up he goes. Tell the teacher her hat is cute? She floats all day.",
+      "mood": "playful"
+     },
+     {
+      "text": "Big compliments, big flights. In nineteen ninety, someone called the mayor handsome. He landed two days later.",
+      "mood": "flashback",
+      "pause": 0.5
+     },
+     {
+      "text": "So the town hall has a net on the ceiling. And school has one rule. No compliments before lunch.",
+      "mood": "playful",
+      "pause": 0.5
+     },
+     {
+      "text": "And me? Nobody has ever said one nice thing to me. My feet never leave the ground.",
+      "mood": "light",
+      "pause": 0.6
+     },
+     {
+      "text": "My best friend Mia gets compliments all day. She basically lives in the air.",
+      "mood": "playful"
+     },
+     {
+      "text": "Then one windy day, her dog Pickle grabbed a balloon and floated away.",
+      "mood": "trouble",
+      "pause": 0.6
+     },
+     {
+      "text": "The baker said, great dog! He rose a little. The teacher said, lovely ears! Not enough.",
+      "mood": "chaos"
+     },
+     {
+      "text": "Then Mia looked at me and said the nicest thing anyone ever told me.",
+      "mood": "wonder",
+      "pause": 0.5
+     },
+     {
+      "text": "You are my hero.",
+      "speaker": "mia",
+      "pitch": 3,
+      "mood": "hush",
+      "pause": 0.4
+     },
+     {
+      "text": "I shot up like a rocket, grabbed Pickle, and floated back down.",
+      "mood": "wonder"
+     },
+     {
+      "text": "Now Mia gives me one compliment a day. For emergencies.",
+      "mood": "light",
+      "pause": 0.5
+     },
+     {
+      "text": "Follow for more towns. You look great, by the way.",
+      "mood": "ending",
+      "pause": 0.4
+     }
+    ]
+   },
+   "shots": [
+    {
+     "place": "plaza",
+     "sky": "day",
+     "cam": {
+      "size": "xwide",
+      "move": "push"
+     },
+     "extras": 4
+    },
+    {
+     "at": "every compliment",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "folk0",
+       "at": "left",
+       "face": "talk",
+       "do": "talk",
+       "look": "folk3"
+      },
+      {
+       "who": "folk3",
+       "at": "right",
+       "face": "smile",
+       "then": [
+        {
+         "at": "float.",
+         "face": "wow",
+         "do": "float"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "float",
+       "at": "float.",
+       "on": "folk3",
+       "amount": 2,
+       "dur": 1.0
+      },
+      {
+       "type": "sparkle",
+       "at": "float.",
+       "on": "folk3",
+       "part": "feet"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     }
+    },
+    {
+     "at": "Tell the baker",
+     "place": "bakery",
+     "cast": [
+      {
+       "who": "folk5",
+       "at": "left",
+       "face": "happy",
+       "do": "talk",
+       "look": "baker"
+      },
+      {
+       "who": "baker",
+       "at": "right",
+       "face": "smile",
+       "do": "hold"
+      }
+     ],
+     "props": [
+      {
+       "kind": "loaf",
+       "hold": "baker",
+       "dy": 0.2
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "Up he goes.",
+     "place": "bakery",
+     "cast": [
+      {
+       "who": "baker",
+       "face": "wow",
+       "do": "float"
+      }
+     ],
+     "fx": [
+      {
+       "type": "float",
+       "at": "Up",
+       "on": "baker",
+       "amount": 3,
+       "dur": 1.0
+      },
+      {
+       "type": "sparkle",
+       "at": "Up",
+       "on": "baker",
+       "part": "feet"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "height": "low",
+      "angle": 20
+     }
+    },
+    {
+     "at": "Tell the teacher",
+     "place": "school",
+     "cast": [
+      {
+       "who": "folk8",
+       "at": "left",
+       "face": "grin",
+       "do": "point",
+       "look": "teacher"
+      },
+      {
+       "who": "teacher",
+       "at": "right",
+       "face": "smile"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "She floats",
+     "place": "school",
+     "cast": [
+      {
+       "who": "teacher",
+       "face": "love",
+       "do": "float"
+      }
+     ],
+     "fx": [
+      {
+       "type": "float",
+       "at": "floats",
+       "on": "teacher",
+       "amount": 3,
+       "dur": 1.2
+      },
+      {
+       "type": "hearts",
+       "at": "floats",
+       "on": "teacher",
+       "part": "above",
+       "until": "Big"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "height": "low",
+      "angle": -20
+     }
+    },
+    {
+     "at": "Big compliments",
+     "place": "field",
+     "cast": [
+      {
+       "who": "folk2",
+       "face": "proud",
+       "do": "float",
+       "y": 4
+      }
+     ],
+     "fx": [
+      {
+       "type": "sparkle",
+       "at": "flights.",
+       "on": "folk2"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "height": "low"
+     }
+    },
+    {
+     "at": "In nineteen ninety",
+     "place": "townhall",
+     "look": "flashback",
+     "cast": [
+      {
+       "who": "folk6",
+       "at": "left",
+       "face": "talk",
+       "do": "point",
+       "look": "mayor"
+      },
+      {
+       "who": "mayor",
+       "at": "right",
+       "face": "smile"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "called the mayor handsome.",
+     "shift": 0.6,
+     "place": "townhall",
+     "look": "flashback",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "love",
+       "do": "float"
+      }
+     ],
+     "fx": [
+      {
+       "type": "float",
+       "at": "handsome.",
+       "on": "mayor",
+       "amount": 8,
+       "dur": 2.0
+      },
+      {
+       "type": "hearts",
+       "at": "handsome.",
+       "on": "mayor",
+       "part": "above"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "height": "low",
+      "move": "up"
+     }
+    },
+    {
+     "at": "He landed",
+     "place": "field",
+     "look": "flashback",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "sleepy",
+       "do": "fall"
+      }
+     ],
+     "fx": [
+      {
+       "type": "puff",
+       "at": "landed",
+       "on": "mayor",
+       "part": "feet"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -20
+     }
+    },
+    {
+     "at": "So the town hall",
+     "place": "townhall",
+     "cast": [
+      {
+       "who": "folk4",
+       "face": "smile",
+       "do": "point",
+       "look": "cam"
+      }
+     ],
+     "props": [
+      {
+       "id": "s1",
+       "kind": "sign",
+       "at": [
+        3,
+        1
+       ],
+       "text": [
+        "CEILING",
+        "NET",
+        "INSIDE"
+       ],
+       "key": true
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 20
+     }
+    },
+    {
+     "at": "And school",
+     "place": "classroom",
+     "cast": [
+      {
+       "who": "teacher",
+       "at": "board",
+       "face": "determined",
+       "do": "point",
+       "look": "cam"
+      }
+     ],
+     "props": [
+      {
+       "id": "cb",
+       "kind": "chalkboard",
+       "at": [
+        2.5,
+        -1
+       ],
+       "text": [
+        "NO COMPLIMENTS",
+        "BEFORE LUNCH"
+       ],
+       "key": true
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -10
+     }
+    },
+    {
+     "at": "No compliments",
+     "place": "classroom",
+     "cast": [
+      {
+       "who": "folk9",
+       "at": "left",
+       "face": "worried",
+       "do": "shrug"
+      },
+      {
+       "who": "folk10",
+       "at": "right",
+       "face": "meh",
+       "do": "think"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "And me?",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "meh",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 10
+     }
+    },
+    {
+     "at": "Nobody has ever",
+     "place": "street",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "sad",
+       "do": "idle"
+      },
+      {
+       "who": "folk1",
+       "at": "farLeft",
+       "face": "smile",
+       "look": "folk7"
+      },
+      {
+       "who": "folk7",
+       "at": "farRight",
+       "face": "happy",
+       "do": "talk",
+       "look": "folk1"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 0
+     }
+    },
+    {
+     "at": "My feet",
+     "place": "street",
+     "cast": [
+      {
+       "who": "me",
+       "face": "sad",
+       "do": "jump",
+       "then": [
+        {
+         "at": "ground.",
+         "face": "meh",
+         "do": "idle"
+        }
+       ]
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "height": "low",
+      "angle": 20
+     }
+    },
+    {
+     "at": "My best friend Mia",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "mia",
+       "face": "laugh",
+       "do": "float",
+       "y": 3
+      },
+      {
+       "who": "folk2",
+       "at": "left",
+       "face": "happy",
+       "do": "point",
+       "look": "mia"
+      },
+      {
+       "who": "folk11",
+       "at": "right",
+       "face": "grin",
+       "do": "clap",
+       "look": "mia"
+      }
+     ],
+     "fx": [
+      {
+       "type": "twinkle",
+       "on": "mia",
+       "until": "air."
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 10
+     }
+    },
+    {
+     "at": "lives in the air.",
+     "place": "field",
+     "cast": [
+      {
+       "who": "mia",
+       "face": "happy",
+       "do": "float",
+       "y": 5
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "height": "low",
+      "angle": -20
+     }
+    },
+    {
+     "at": "Then one windy day",
+     "place": "field",
+     "sky": "afternoon",
+     "cast": [
+      {
+       "who": "mia",
+       "at": "left",
+       "face": "smile"
+      },
+      {
+       "who": "pickle",
+       "at": "right",
+       "face": "happy"
+      }
+     ],
+     "props": [
+      {
+       "id": "bal",
+       "kind": "balloon",
+       "at": [
+        2.6,
+        1
+       ],
+       "y": 2,
+       "key": true
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     }
+    },
+    {
+     "at": "floated away.",
+     "place": "field",
+     "sky": "afternoon",
+     "cast": [
+      {
+       "who": "pickle",
+       "face": "scared",
+       "y": 5
+      }
+     ],
+     "props": [
+      {
+       "id": "bal2",
+       "kind": "balloon",
+       "at": "center",
+       "y": 7,
+       "key": true
+      }
+     ],
+     "fx": [
+      {
+       "type": "float",
+       "at": "floated",
+       "on": "pickle",
+       "amount": 3,
+       "dur": 1.5
+      },
+      {
+       "type": "exclaim",
+       "at": "away.",
+       "on": "pickle"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "height": "low",
+      "move": "up"
+     }
+    },
+    {
+     "at": "The baker said",
+     "place": "field",
+     "sky": "afternoon",
+     "cast": [
+      {
+       "who": "baker",
+       "face": "shout",
+       "do": "point",
+       "look": "cam"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "He rose a little.",
+     "place": "field",
+     "sky": "afternoon",
+     "cast": [
+      {
+       "who": "baker",
+       "face": "worried",
+       "do": "float"
+      }
+     ],
+     "fx": [
+      {
+       "type": "float",
+       "at": "rose",
+       "on": "baker",
+       "amount": 1,
+       "dur": 1.0
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     }
+    },
+    {
+     "at": "The teacher said",
+     "place": "field",
+     "sky": "afternoon",
+     "cast": [
+      {
+       "who": "teacher",
+       "face": "shout",
+       "do": "pointUp"
+      }
+     ],
+     "fx": [
+      {
+       "type": "float",
+       "at": "ears!",
+       "on": "teacher",
+       "amount": 1,
+       "dur": 1.0
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "Not enough.",
+     "place": "field",
+     "sky": "afternoon",
+     "cast": [
+      {
+       "who": "teacher",
+       "at": "left",
+       "face": "sad",
+       "do": "facepalm"
+      },
+      {
+       "who": "baker",
+       "at": "right",
+       "face": "cry",
+       "do": "cry"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -10
+     }
+    },
+    {
+     "at": "Then Mia looked at me",
+     "place": "field",
+     "sky": "afternoon",
+     "cast": [
+      {
+       "who": "mia",
+       "at": "left",
+       "face": "determined",
+       "look": "me"
+      },
+      {
+       "who": "me",
+       "at": "right",
+       "face": "worried",
+       "look": "mia"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "the nicest thing",
+     "place": "field",
+     "sky": "afternoon",
+     "cast": [
+      {
+       "who": "me",
+       "face": "gasp",
+       "do": "look"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15
+     }
+    },
+    {
+     "at": "You are my hero.",
+     "place": "field",
+     "sky": "afternoon",
+     "cast": [
+      {
+       "who": "mia",
+       "face": "love"
+      }
+     ],
+     "fx": [
+      {
+       "type": "hearts",
+       "at": "hero.",
+       "on": "mia",
+       "part": "above"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 15
+     }
+    },
+    {
+     "at": "I shot up",
+     "place": "field",
+     "sky": "afternoon",
+     "cast": [
+      {
+       "who": "me",
+       "face": "wow",
+       "do": "float"
+      }
+     ],
+     "fx": [
+      {
+       "type": "float",
+       "at": "shot",
+       "on": "me",
+       "amount": 7,
+       "dur": 1.0
+      },
+      {
+       "type": "speed",
+       "at": "rocket,",
+       "on": "me"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "height": "low",
+      "move": "up"
+     }
+    },
+    {
+     "at": "grabbed Pickle,",
+     "place": "field",
+     "sky": "afternoon",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "grin",
+       "do": "hug",
+       "y": 7
+      },
+      {
+       "who": "pickle",
+       "at": "right",
+       "face": "happy",
+       "y": 7
+      }
+     ],
+     "fx": [
+      {
+       "type": "sparkle",
+       "at": "grabbed",
+       "on": "pickle"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 15
+     }
+    },
+    {
+     "at": "floated back down.",
+     "place": "field",
+     "sky": "afternoon",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "proud",
+       "do": "cheer"
+      },
+      {
+       "who": "mia",
+       "at": "right",
+       "face": "laugh",
+       "do": "cheer"
+      }
+     ],
+     "crowd": {
+      "n": 6,
+      "where": "behind",
+      "face": "wow",
+      "do": "cheer"
+     },
+     "fx": [
+      {
+       "type": "confetti",
+       "at": "down."
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": -10
+     }
+    },
+    {
+     "at": "Now Mia gives me",
+     "place": "home",
+     "cast": [
+      {
+       "who": "mia",
+       "at": "left",
+       "face": "smile",
+       "do": "talk",
+       "look": "me"
+      },
+      {
+       "who": "me",
+       "at": "right",
+       "face": "happy",
+       "look": "mia"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "For emergencies.",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "face": "smug",
+       "do": "hips"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "emergencies.",
+       "on": "me",
+       "text": "1 / DAY"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15
+     }
+    },
+    {
+     "at": "Follow for more towns.",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "face": "grin",
+       "do": "point"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 10
+     }
+    },
+    {
+     "at": "You look great",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "face": "evil",
+       "do": "wave"
+      }
+     ],
+     "fx": [
+      {
+       "type": "sparkle",
+       "at": "great,",
+       "on": "me",
+       "part": "above"
+      }
+     ],
+     "cam": {
+      "size": "xclose",
+      "angle": -10
+     }
+    }
+   ]
+  }
+ ]
+}

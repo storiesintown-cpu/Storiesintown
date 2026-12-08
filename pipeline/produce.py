@@ -23,10 +23,14 @@ def title_for(job):
 def render_job(job, seed=0):
     vid = C.video_id(job["story"], job["part"])
     out = os.path.join(C.OUT, vid + ".mp4")
-    dur = render_part(job["data"], out, job["prev"], seed=seed)
+    if "story" in job["data"]:  # kit engine (Three.js + HyperFrames)
+        from .kit_render import render
+        dur = render(job["data"], out)
+    else:
+        dur = render_part(job["data"], out, job["prev"], seed=seed)
     return vid, out, dur
 
-def run(local=False, force=False):
+def run(local=False, force=False, story=None):
     cfg, st = C.config(), C.state()
     # 1) keep the story queue filled (only if an API key is configured)
     if os.environ.get("ANTHROPIC_API_KEY") and planner.queued_videos(st) < cfg.get("min_queued_videos", 4):
@@ -37,7 +41,7 @@ def run(local=False, force=False):
         print("daily limit reached"); return
     if not force and len(st.get("pending", [])) >= cfg.get("max_pending", 2):
         print("waiting for approvals"); return
-    job = planner.next_job(st)
+    job = planner.next_job(st, only=story)
     if not job:
         msg = "📭 Coda vuota: servono nuove storie (attività programmata di Claude o ANTHROPIC_API_KEY)."
         print(msg)
@@ -59,5 +63,6 @@ def run(local=False, force=False):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--local", action="store_true"); ap.add_argument("--force", action="store_true")
+    ap.add_argument("--story", default=None)
     a = ap.parse_args()
-    run(local=a.local, force=a.force)
+    run(local=a.local, force=a.force, story=a.story)

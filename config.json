@@ -30,5 +30,10 @@
   "tiktok": {
     "mode": "inbox",
     "privacy_level": "PUBLIC_TO_EVERYONE"
+  },
+  "kit": {
+    "voice": "am_michael",
+    "fps": 30,
+    "quality": "looks"
   }
 }
