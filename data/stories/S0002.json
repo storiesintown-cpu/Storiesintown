@@ -1,0 +1,33 @@
+{
+  "id": "S0002",
+  "rule": "In this town, it rains only on people who lie.",
+  "title": "In this town, it only rains on liars",
+  "description": "One tiny lie and the clouds find you. #inthistown #shorts #animation #funny",
+  "hashtags": ["#inthistown", "#shorts", "#animation", "#funny", "#story"],
+  "parts": [
+    {
+      "part": 1, "parts": 1,
+      "cast": {"hero": "me", "a": "biz", "b": "chef", "c": "girl", "d": "mayor"},
+      "setting": {"time": "day", "weather": "rain", "location": "street"},
+      "mood": "chill",
+      "beats": [
+        {"shot": "establishing", "crowd": "walk", "line": "In this town, it only rains on people who lie."},
+        {"shot": "wide", "crowd": "walk", "line": "So everybody here is very, very honest.", "key": true},
+        {"shot": "two", "who": ["a", "b"], "speaker": "b", "voice": "b", "line": "Do you like my new soup?"},
+        {"shot": "two", "who": ["a", "b"], "speaker": "a", "voice": "a", "emotion": "sad", "line": "Honestly? It tastes like a wet sock."},
+        {"shot": "closeup", "who": "b", "emotion": "sad", "line": "Painful. But dry."},
+        {"shot": "track", "who": "c", "action": "walk", "line": "Kids never say the dog ate their homework."},
+        {"shot": "closeup", "who": "c", "emotion": "smug", "voice": "c", "line": "I just did not do it."},
+        {"shot": "hero_vs_crowd", "who": "hero", "crowd": "walk", "line": "And then there's me.", "key": true},
+        {"shot": "closeup", "who": "hero", "emotion": "neutral", "line": "I carry an umbrella. Every day."},
+        {"shot": "two", "who": ["hero", "c"], "speaker": "c", "voice": "c", "line": "Why do you need an umbrella?"},
+        {"shot": "two", "who": ["hero", "c"], "speaker": "hero", "voice": "hero", "emotion": "smug", "line": "No reason. I love you all."},
+        {"shot": "wide", "crowd": "idle", "who": "hero", "hero_action": "idle", "emotion": "shock", "line": "That one cost me a whole week of thunder."},
+        {"shot": "closeup", "who": "d", "emotion": "smug", "voice": "d", "line": "Vote for me. I will lower your taxes."},
+        {"shot": "wide", "crowd": "panic", "line": "That day, the whole town flooded.", "key": true},
+        {"shot": "track", "who": "d", "action": "panic", "line": "The mayor still hasn't found his car."},
+        {"shot": "closeup", "who": "hero", "emotion": "smug", "line": "Good thing I brought the umbrella."}
+      ]
+    }
+  ]
+}

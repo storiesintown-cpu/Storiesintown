@@ -1,0 +1,58 @@
+name: approvals
+# Reads your Telegram buttons every 30 minutes and publishes what you approved
+# (every 30 min fits the 2,000 free Actions minutes of a private repo).
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Quick check for new button presses
+        id: check
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          OFF=$(python -c "import json;print(json.load(open('data/state.json')).get('telegram_offset',0))")
+          N=$(curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getUpdates?offset=${OFF}&timeout=0" | python -c "import json,sys;print(len(json.load(sys.stdin).get('result',[])))")
+          echo "updates=$N" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        if: steps.check.outputs.updates != '0'
+        with: { path: ~/piper, key: piper-v1 }
+      - name: Install tools
+        if: steps.check.outputs.updates != '0'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig > /dev/null
+          pip install -q -r requirements.txt
+          mkdir -p ~/.fonts && curl -sL -o ~/.fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf && fc-cache -f > /dev/null
+          bash scripts/install_piper.sh
+      - name: Handle buttons
+        if: steps.check.outputs.updates != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+        run: python -m pipeline.poll
+      - name: Save state
+        if: always() && steps.check.outputs.updates != '0'
+        run: bash scripts/commit_state.sh

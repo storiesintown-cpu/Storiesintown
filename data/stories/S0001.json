@@ -1,0 +1,149 @@
+{
+  "id": "S0001",
+  "rule": "In this town, everybody runs everywhere.",
+  "title": "In this town, everybody runs everywhere",
+  "description": "Everyone in this town runs. Everywhere. Except one guy. #inthistown #shorts #animation #funny",
+  "hashtags": [
+    "#inthistown",
+    "#shorts",
+    "#animation",
+    "#funny",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "cast": {
+        "hero": "me",
+        "a": "mailman",
+        "b": "grandma",
+        "c": "dog",
+        "d": "cop"
+      },
+      "setting": {
+        "time": "day",
+        "weather": "clear",
+        "location": "street"
+      },
+      "mood": "upbeat",
+      "beats": [
+        {
+          "shot": "establishing",
+          "crowd": "run",
+          "line": "In this town, everybody runs everywhere."
+        },
+        {
+          "shot": "track",
+          "who": "a",
+          "action": "run",
+          "line": "The mailman runs. He has never delivered a letter late in his life."
+        },
+        {
+          "shot": "track",
+          "who": "b",
+          "action": "run",
+          "line": "Grandma runs. She is ninety-four and she does it in slippers."
+        },
+        {
+          "shot": "track",
+          "who": "c",
+          "action": "run",
+          "line": "Even the dog runs. He does not know where. Nobody does."
+        },
+        {
+          "shot": "wide",
+          "crowd": "run",
+          "line": "Nobody knows why. Nobody asks. They just wake up and run.",
+          "key": true
+        },
+        {
+          "shot": "two",
+          "who": [
+            "a",
+            "b"
+          ],
+          "speaker": "a",
+          "voice": "a",
+          "line": "Morning! Can't stop! Gotta run!"
+        },
+        {
+          "shot": "two",
+          "who": [
+            "a",
+            "b"
+          ],
+          "speaker": "b",
+          "voice": "b",
+          "line": "Me neither, sweetie!"
+        },
+        {
+          "shot": "hero_vs_crowd",
+          "who": "hero",
+          "crowd": "run",
+          "line": "Except me.",
+          "min": 2.4,
+          "key": true
+        },
+        {
+          "shot": "track",
+          "who": "hero",
+          "action": "walk",
+          "line": "I walk. Slowly. Like a normal person. I even stop to look at birds."
+        },
+        {
+          "shot": "closeup",
+          "who": "d",
+          "emotion": "angry",
+          "crowd": "run",
+          "voice": "d",
+          "line": "Sir! Walking is very suspicious!"
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "smug",
+          "line": "Is it, officer?"
+        },
+        {
+          "shot": "wide",
+          "crowd": "panic",
+          "who": "hero",
+          "hero_action": "idle",
+          "line": "Then, at eight o'clock sharp, the whole town starts to panic."
+        },
+        {
+          "shot": "vehicle",
+          "vehicle": "bus",
+          "mode": "arrive",
+          "who": "hero",
+          "line": "Because I'm the only one who knows...",
+          "key": true
+        },
+        {
+          "shot": "vehicle",
+          "vehicle": "bus",
+          "mode": "leave",
+          "who": "hero",
+          "crowd": "run",
+          "line": "the bus is free."
+        },
+        {
+          "shot": "vehicle",
+          "vehicle": "bus",
+          "mode": "leave",
+          "who": "hero",
+          "crowd": "panic",
+          "voice": "a",
+          "line": "Huss. Huss. Huss."
+        },
+        {
+          "shot": "closeup",
+          "who": "hero",
+          "emotion": "smug",
+          "line": "Every single day. I have not run since nineteen ninety-nine."
+        }
+      ]
+    }
+  ]
+}

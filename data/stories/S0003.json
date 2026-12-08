@@ -1,0 +1,74 @@
+{
+  "id": "S0003",
+  "rule": "In this town, nobody is allowed to sleep.",
+  "title": "In this town, sleeping is illegal",
+  "description": "No beds. No naps. No yawning. One guy is very, very tired. #inthistown #shorts #animation #story",
+  "hashtags": ["#inthistown", "#shorts", "#animation", "#story", "#series"],
+  "parts": [
+    {
+      "part": 1, "parts": 3,
+      "cast": {"hero": "me", "a": "mayor", "b": "cop", "c": "grandma", "d": "kid"},
+      "setting": {"time": "night", "weather": "clear", "location": "street"},
+      "mood": "mystery",
+      "beats": [
+        {"shot": "establishing", "crowd": "dance", "line": "In this town, nobody is allowed to sleep."},
+        {"shot": "closeup", "who": "a", "emotion": "angry", "voice": "a", "line": "Sleeping is a waste of time. It is now illegal."},
+        {"shot": "wide", "crowd": "dance", "line": "So at three in the morning, everybody is still dancing.", "key": true},
+        {"shot": "track", "who": "c", "action": "skate", "line": "Grandma is skateboarding."},
+        {"shot": "track", "who": "d", "action": "run", "line": "The kids have not been to bed since twenty nineteen."},
+        {"shot": "two", "who": ["c", "d"], "speaker": "d", "voice": "d", "emotion": "shock", "line": "What is a bed?"},
+        {"shot": "hero_vs_crowd", "who": "hero", "crowd": "dance", "hero_action": "idle", "line": "And then there's me. I am so tired."},
+        {"shot": "closeup", "who": "hero", "emotion": "sad", "line": "My eyes close by themselves. I can't stop them."},
+        {"shot": "track", "who": "hero", "action": "sneak", "line": "So every night, I look for a quiet place."},
+        {"shot": "closeup", "who": "b", "emotion": "angry", "voice": "b", "line": "Sir. Was that a yawn?"},
+        {"shot": "closeup", "who": "hero", "emotion": "shock", "voice": "hero", "line": "No. I was singing. Very quietly."},
+        {"shot": "two", "who": ["hero", "b"], "speaker": "b", "voice": "b", "line": "I am watching you."},
+        {"shot": "wide", "crowd": "dance", "who": "hero", "hero_action": "sleep", "line": "Five minutes later, I fell asleep in the middle of the street.", "key": true},
+        {"shot": "closeup", "who": "b", "emotion": "shock", "crowd": "none", "voice": "b", "line": "Hey! HEY! Stop right there!"}
+      ]
+    },
+    {
+      "part": 2, "parts": 3,
+      "cast": {"hero": "me", "a": "mayor", "b": "cop", "c": "grandma", "d": "kid"},
+      "setting": {"time": "night", "weather": "rain", "location": "street"},
+      "mood": "tense",
+      "recap": ["Previously, in this town... sleeping is illegal.", "I fell asleep. The police saw everything."],
+      "beats": [
+        {"shot": "track", "who": "hero", "action": "run", "line": "So I did the only thing I could do. I ran."},
+        {"shot": "track", "who": "b", "action": "run", "voice": "b", "line": "Come back here, sleepy man!", "key": true},
+        {"shot": "wide", "crowd": "dance", "line": "Nobody helped me. They were all too busy dancing."},
+        {"shot": "track", "who": "hero", "action": "sneak", "line": "I hid behind the bakery and held my breath."},
+        {"shot": "two", "who": ["hero", "c"], "speaker": "c", "voice": "c", "line": "Psst. Over here, sweetie."},
+        {"shot": "closeup", "who": "c", "emotion": "smug", "voice": "c", "line": "I sleep too. Every Tuesday. Don't tell anyone."},
+        {"shot": "closeup", "who": "hero", "emotion": "shock", "line": "Grandma was a sleeper. Like me."},
+        {"shot": "two", "who": ["hero", "c"], "speaker": "c", "voice": "c", "line": "There is a secret place where we all go."},
+        {"shot": "track", "who": "c", "action": "skate", "line": "She took me through the park, the alleys, and the rain."},
+        {"shot": "vehicle", "vehicle": "bus", "mode": "arrive", "who": "hero", "line": "The night bus. Lights off. Totally silent."},
+        {"shot": "closeup", "who": "hero", "emotion": "neutral", "line": "Inside, fifty people were sleeping like babies.", "key": true},
+        {"shot": "closeup", "who": "hero", "emotion": "shock", "line": "And in the very first seat..."},
+        {"shot": "closeup", "who": "a", "emotion": "neutral", "crowd": "none", "line": "...snoring louder than everyone, was the mayor.", "key": true}
+      ]
+    },
+    {
+      "part": 3, "parts": 3,
+      "cast": {"hero": "me", "a": "mayor", "b": "cop", "c": "grandma", "d": "kid"},
+      "setting": {"time": "sunset", "weather": "clear", "location": "street"},
+      "mood": "upbeat",
+      "recap": ["Previously... the police chased me.", "Grandma showed me the secret sleep bus. And the mayor was on it."],
+      "beats": [
+        {"shot": "closeup", "who": "a", "emotion": "shock", "voice": "a", "line": "This is not what it looks like!"},
+        {"shot": "two", "who": ["hero", "a"], "speaker": "hero", "voice": "hero", "emotion": "smug", "line": "It looks like a nap, sir."},
+        {"shot": "closeup", "who": "b", "emotion": "shock", "voice": "b", "line": "Mister mayor? You were sleeping?", "key": true},
+        {"shot": "wide", "crowd": "idle", "line": "By morning, the whole town knew."},
+        {"shot": "wide", "crowd": "panic", "line": "People were furious. Years without a single nap!"},
+        {"shot": "closeup", "who": "a", "emotion": "sad", "voice": "a", "line": "Fine! Fine! Everybody can sleep!"},
+        {"shot": "wide", "crowd": "sleep", "line": "And just like that, the whole town went to bed.", "key": true},
+        {"shot": "track", "who": "c", "action": "skate", "line": "Except grandma. She liked the skateboard too much."},
+        {"shot": "closeup", "who": "d", "emotion": "smug", "voice": "d", "line": "So this is a bed. I love it."},
+        {"shot": "hero_vs_crowd", "who": "hero", "crowd": "sleep", "hero_action": "idle", "line": "And me? Finally, I could sleep."},
+        {"shot": "closeup", "who": "hero", "emotion": "shock", "line": "But I had just drunk eleven coffees."},
+        {"shot": "closeup", "who": "hero", "emotion": "sad", "line": "Now I am the only one awake in this town."}
+      ]
+    }
+  ]
+}

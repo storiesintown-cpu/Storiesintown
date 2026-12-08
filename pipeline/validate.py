@@ -1,0 +1,70 @@
+"""Check a story file against what the engine can render. Usage: python -m pipeline.validate [files...]"""
+import glob, os, re, sys
+from engine.render import STYLES, ACTIONS, EMOTIONS, MOODS
+from . import common as C
+
+SHOTS = {"establishing", "wide", "track", "closeup", "two", "hero_vs_crowd", "vehicle"}
+TIMES, WEATHERS, LOCATIONS = {"day", "sunset", "night"}, {"clear", "rain", "snow"}, {"street", "park"}
+CROWD = set(ACTIONS) | {"none"}
+
+def words(part):
+    return sum(len(b.get("line", "").split()) for b in part["beats"])
+
+def check(story):
+    err = []
+    if not re.fullmatch(r"S\d{4}", story.get("id", "")): err.append("id must look like S0012")
+    for k in ("rule", "title", "description", "parts"):
+        if not story.get(k): err.append(f"missing {k}")
+    parts = story.get("parts", [])
+    if len(parts) not in (1, 2, 3): err.append("a story has 1, 2 or 3 parts")
+    if not story.get("rule", "").lower().startswith("in this town"): err.append("rule must start with 'In this town'")
+    for i, p in enumerate(parts, 1):
+        tag = f"part {i}"
+        if p.get("part") != i or p.get("parts") != len(parts): err.append(f"{tag}: part/parts numbering")
+        cast = p.get("cast", {})
+        if "hero" not in cast: err.append(f"{tag}: cast needs a 'hero'")
+        for k, v in cast.items():
+            if v not in STYLES: err.append(f"{tag}: unknown character style '{v}'")
+        s = p.get("setting", {})
+        if s.get("time", "day") not in TIMES: err.append(f"{tag}: time")
+        if s.get("weather", "clear") not in WEATHERS: err.append(f"{tag}: weather")
+        if s.get("location", "street") not in LOCATIONS: err.append(f"{tag}: location")
+        if p.get("mood", "upbeat") not in MOODS: err.append(f"{tag}: mood")
+        if i > 1 and not p.get("recap"): err.append(f"{tag}: parts 2+ need recap lines")
+        beats = p.get("beats", [])
+        if not 11 <= len(beats) <= 20: err.append(f"{tag}: 11-20 beats (has {len(beats)})")
+        wc = words(p) + sum(len(x.split()) for x in p.get("recap", []))
+        if not 100 <= wc <= 210: err.append(f"{tag}: spoken words should be 100-210, aim for 140-180 (has {wc})")
+        if i == 1 and not beats[0].get("line", "").lower().startswith("in this town"):
+            err.append("part 1 must open with 'In this town...'")
+        for j, b in enumerate(beats, 1):
+            bt = f"{tag} beat {j}"
+            if b.get("shot") not in SHOTS: err.append(f"{bt}: unknown shot '{b.get('shot')}'"); continue
+            who = b.get("who")
+            for w in (who if isinstance(who, list) else [who] if who else []):
+                if w not in cast: err.append(f"{bt}: '{w}' not in cast")
+            if b["shot"] == "two" and not (isinstance(who, list) and len(who) == 2): err.append(f"{bt}: 'two' needs who:[a,b]")
+            if b["shot"] in ("track", "closeup", "hero_vs_crowd") and not who: err.append(f"{bt}: needs who")
+            for k in ("action", "hero_action", "action_a", "action_b"):
+                if k in b and b[k] not in ACTIONS: err.append(f"{bt}: bad {k} '{b[k]}'")
+            if "crowd" in b and b["crowd"] not in CROWD: err.append(f"{bt}: bad crowd '{b['crowd']}'")
+            for k in ("emotion", "emotion_other"):
+                if k in b and b[k] not in EMOTIONS: err.append(f"{bt}: bad {k}")
+            v = b.get("voice", "narrator")
+            if v != "narrator" and v not in cast: err.append(f"{bt}: voice '{v}' not in cast")
+            if len(b.get("line", "").split()) > 16: err.append(f"{bt}: line longer than 16 words")
+            if b["shot"] == "vehicle" and b.get("vehicle", "bus") not in ("bus", "car"): err.append(f"{bt}: vehicle bus|car")
+    return err
+
+def main(files):
+    files = files or sorted(glob.glob(os.path.join(C.STORIES, "S*.json")))
+    bad = 0
+    for f in files:
+        e = check(C.load(f))
+        print(("OK   " if not e else "FAIL ") + os.path.basename(f))
+        for x in e: print("   -", x)
+        bad += bool(e)
+    sys.exit(1 if bad else 0)
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

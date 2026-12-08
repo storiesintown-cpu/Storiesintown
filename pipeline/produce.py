@@ -1,0 +1,62 @@
+"""Make the next video and send it to Telegram for approval.
+
+Runs a few times a day (GitHub Actions). Respects videos_per_day and max_pending.
+`python -m pipeline.produce --local` renders without Telegram/GitHub (for testing).
+"""
+import argparse, os, sys
+from engine.render import render_part
+from . import common as C, planner, writer
+
+def caption(job, seed):
+    m, p = job["meta"], job["data"]
+    part = f"Parte {job['part']}/{p['parts']}" if p["parts"] > 1 else "Storia singola"
+    return (f"🎬 {m['id']} · {part}\n{m['title']}\n\n“{m['rule']}”\n\n"
+            f"Titolo: {title_for(job)}\nVariante: {seed}")
+
+def title_for(job):
+    m, p = job["meta"], job["data"]
+    t = m["title"]
+    if p["parts"] > 1: t += f" (Part {job['part']}/{p['parts']})"
+    return t[:90]
+
+def render_job(job, seed=0):
+    vid = C.video_id(job["story"], job["part"])
+    out = os.path.join(C.OUT, vid + ".mp4")
+    dur = render_part(job["data"], out, job["prev"], seed=seed)
+    return vid, out, dur
+
+def run(local=False, force=False):
+    cfg, st = C.config(), C.state()
+    # 1) keep the story queue filled (only if an API key is configured)
+    if os.environ.get("ANTHROPIC_API_KEY") and planner.queued_videos(st) < cfg.get("min_queued_videos", 4):
+        writer.write_api(cfg.get("write_batch", 3))
+    # 2) limits
+    made_today = st.setdefault("produced", {}).get(C.today(), 0)
+    if not force and made_today >= cfg.get("videos_per_day", 1):
+        print("daily limit reached"); return
+    if not force and len(st.get("pending", [])) >= cfg.get("max_pending", 2):
+        print("waiting for approvals"); return
+    job = planner.next_job(st)
+    if not job:
+        msg = "📭 Coda vuota: servono nuove storie (attività programmata di Claude o ANTHROPIC_API_KEY)."
+        print(msg)
+        if not local and os.environ.get("TELEGRAM_BOT_TOKEN"):
+            from . import telegram; telegram.send(msg)
+        return
+    vid, path, dur = render_job(job)
+    print(f"rendered {vid} {dur:.1f}s")
+    if local: return path
+    from . import telegram
+    C.store_video(path)
+    msg = telegram.send_video(path, caption(job, 0), vid)
+    st["pending"].append({"vid": vid, "story": job["story"], "part": job["part"], "seed": 0,
+                          "message_id": msg["message_id"], "title": title_for(job), "created": C.now()})
+    st["produced"][C.today()] = made_today + 1
+    st.setdefault("log", []).append({"t": C.now(), "event": "produced", "vid": vid})
+    C.save_state(st)
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--local", action="store_true"); ap.add_argument("--force", action="store_true")
+    a = ap.parse_args()
+    run(local=a.local, force=a.force)

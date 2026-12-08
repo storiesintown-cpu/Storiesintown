@@ -1,0 +1,34 @@
+"""Minimal Telegram Bot API client (approval chat)."""
+import json, os
+import requests
+
+API = "https://api.telegram.org/bot{token}/{method}"
+
+def _call(method, files=None, **params):
+    url = API.format(token=os.environ["TELEGRAM_BOT_TOKEN"], method=method)
+    data = {k: (json.dumps(v) if isinstance(v, (dict, list)) else v) for k, v in params.items() if v is not None}
+    r = requests.post(url, data=data, files=files, timeout=300)
+    j = r.json()
+    if not j.get("ok"): raise RuntimeError(f"telegram {method}: {j}")
+    return j["result"]
+
+def chat_id(): return os.environ["TELEGRAM_CHAT_ID"]
+
+def buttons(vid):
+    return {"inline_keyboard": [[{"text": "✅ Pubblica", "callback_data": f"ok:{vid}"},
+                                 {"text": "🔁 Rifai", "callback_data": f"redo:{vid}"},
+                                 {"text": "❌ Scarta", "callback_data": f"no:{vid}"}]]}
+
+def send_video(path, caption, vid):
+    with open(path, "rb") as f:
+        return _call("sendVideo", files={"video": f}, chat_id=chat_id(), caption=caption[:1024],
+                     supports_streaming=True, width=1080, height=1920, reply_markup=buttons(vid))
+
+def send(text): return _call("sendMessage", chat_id=chat_id(), text=text[:4000], disable_web_page_preview=True)
+def edit_caption(msg_id, text):
+    try: _call("editMessageCaption", chat_id=chat_id(), message_id=msg_id, caption=text[:1024])
+    except RuntimeError: pass
+def answer(cb_id, text=""):
+    try: _call("answerCallbackQuery", callback_query_id=cb_id, text=text[:190])
+    except RuntimeError: pass
+def updates(offset): return _call("getUpdates", offset=offset, timeout=0, allowed_updates=["callback_query", "message"])

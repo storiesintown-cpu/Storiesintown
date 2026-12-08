@@ -1,0 +1,50 @@
+name: produce
+# Makes the next video and sends it to Telegram. Runs 3 times a day; config.json decides how many per day.
+on:
+  schedule:
+    - cron: "17 9,14,18 * * *"     # UTC (10:17, 15:17, 19:17 in Italy in winter)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Anything to do?
+        id: check
+        run: |
+          python - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, datetime as dt
+          c = json.load(open("config.json")); s = json.load(open("data/state.json"))
+          today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+          busy = s.get("produced", {}).get(today, 0) >= c.get("videos_per_day", 1) or len(s.get("pending", [])) >= c.get("max_pending", 2)
+          print("go=" + ("no" if busy else "yes"))
+          EOF
+      - uses: actions/cache@v4
+        if: steps.check.outputs.go == 'yes' || github.event_name == 'workflow_dispatch'
+        with: { path: ~/piper, key: piper-v1 }
+      - name: Install tools
+        if: steps.check.outputs.go == 'yes' || github.event_name == 'workflow_dispatch'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig > /dev/null
+          pip install -q -r requirements.txt
+          mkdir -p ~/.fonts && curl -sL -o ~/.fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf && fc-cache -f > /dev/null
+          bash scripts/install_piper.sh
+      - name: Make video
+        if: steps.check.outputs.go == 'yes' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m pipeline.produce ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
+      - name: Save state
+        if: always() && (steps.check.outputs.go == 'yes' || github.event_name == 'workflow_dispatch')
+        run: bash scripts/commit_state.sh

@@ -1,0 +1,22 @@
+name: refresh-tokens
+# Instagram long-lived tokens expire after 60 days: refresh on the 1st of every month.
+on:
+  schedule:
+    - cron: "0 6 1 * *"
+  workflow_dispatch: {}
+jobs:
+  instagram:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - name: Refresh and store the new token
+        if: env.IG_ACCESS_TOKEN != ''
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          NEW=$(python -m pipeline.publish_instagram)
+          gh secret set IG_ACCESS_TOKEN --body "$NEW"
