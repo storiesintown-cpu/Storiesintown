@@ -76,6 +76,10 @@
     ],
     "tail": 0.9,
     "music": "fun",
+    "voices": {
+     "juno": "en-US-AnaNeural",
+     "mayor": "en-US-RogerNeural"
+    },
     "paragraphs": [
      {
       "text": "In this town, your hair catches fire when you get angry.",
@@ -123,6 +127,21 @@
       "pause": 0.1
      },
      {
+      "text": "Want toast?",
+      "mood": "light",
+      "pause": 0.1,
+      "speaker": "juno",
+      "pitch": 2,
+      "emotion": "deadpan"
+     },
+     {
+      "text": "Medium, please.",
+      "mood": "light",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "happy"
+     },
+     {
       "text": "Her hair has burned down two hats and one birthday party. Hers.",
       "mood": "light",
       "pause": 0.1
@@ -138,7 +157,15 @@
       "pause": 0.1
      },
      {
-      "text": "It was mine. The calmest kid in history. Juno laughed so hard her eyebrows caught fire.",
+      "text": "And the runner is...",
+      "mood": "sneaky",
+      "pause": 0.1,
+      "speaker": "mayor",
+      "pitch": -3,
+      "emotion": "excited"
+     },
+     {
+      "text": "Me. The calmest kid in history. Juno laughed so hard her eyebrows caught fire.",
       "mood": "trouble",
       "pause": 0.1
      },
@@ -864,6 +891,54 @@
      }
     },
     {
+     "at": "Want toast?",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "juno",
+       "face": "meh",
+       "do": "present"
+      }
+     ],
+     "props": [
+      {
+       "kind": "loaf",
+       "hold": "juno",
+       "dy": 0.3
+      }
+     ],
+     "fx": [
+      {
+       "type": "fire",
+       "on": "juno",
+       "part": "head",
+       "size": 1.0
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "juno"
+      ],
+      "angle": -20
+     }
+    },
+    {
+     "at": "Medium, please",
+     "place": "kitchen",
+     "cast": [
+      {
+       "who": "me",
+       "face": "happy",
+       "do": "nod"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 15
+     }
+    },
+    {
      "at": "burned down two hats",
      "place": "living",
      "cast": [
@@ -1077,29 +1152,45 @@
      }
     },
     {
-     "at": "It was mine",
+     "at": "And the runner is",
+     "place": "townhall",
+     "cast": [
+      {
+       "who": "mayor",
+       "face": "proud",
+       "do": "talk"
+      }
+     ],
+     "crowd": {
+      "n": 6,
+      "where": "front",
+      "face": "wow",
+      "do": "idle"
+     },
+     "cam": {
+      "size": "medium",
+      "on": [
+       "mayor"
+      ],
+      "angle": -15
+     }
+    },
+    {
+     "at": "Me. The",
      "place": "plaza",
      "whoosh": true,
      "cast": [
       {
        "who": "me",
        "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20
-     }
-    },
-    {
-     "at": "The calmest kid",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "face": "meh",
-       "do": "shrug"
+       "do": "shock",
+       "then": [
+        {
+         "at": "calmest",
+         "face": "meh",
+         "do": "shrug"
+        }
+       ]
       }
      ],
      "fx": [
@@ -1111,8 +1202,10 @@
       }
      ],
      "cam": {
-      "size": "medium",
-      "angle": 15
+      "size": "close",
+      "angle": -20,
+      "move": "push",
+      "speed": 1.6
      }
     },
     {
@@ -1305,6 +1398,10 @@
     ],
     "tail": 0.9,
     "music": "fun",
+    "voices": {
+     "juno": "en-US-AnaNeural",
+     "mayor": "en-US-RogerNeural"
+    },
     "paragraphs": [
      {
       "text": "Previously, in this town, anger sets your hair on fire, and I, the calmest kid alive, must carry the flame.",
@@ -1317,14 +1414,28 @@
       "pause": 0.1
      },
      {
-      "text": "Juno ate my birthday cake right in front of me. Slowly. With my fork. I said, enjoy your cake.",
+      "text": "Juno ate my birthday cake right in front of me. Slowly. With my fork.",
       "mood": "sneaky",
       "pause": 0.1
      },
      {
-      "text": "The teacher gave me triple homework on a Saturday. I said, thank you, I love learning.",
+      "text": "Enjoy your cake.",
+      "mood": "sneaky",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "happy"
+     },
+     {
+      "text": "The teacher gave me triple homework on a Saturday.",
       "mood": "sneaky",
       "pause": 0.1
+     },
+     {
+      "text": "Thank you. I love learning.",
+      "mood": "sneaky",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "happy"
      },
      {
       "text": "The baker stepped on my toe. On purpose. Twice. I said sorry. To him.",
@@ -1352,6 +1463,14 @@
       "pause": 0.1
      },
      {
+      "text": "Get angry. For once.",
+      "mood": "trouble",
+      "pause": 0.1,
+      "speaker": "juno",
+      "pitch": 2,
+      "emotion": "angry"
+     },
+     {
       "text": "The mayor sighed and held up a big red sign. It said, cancelled. Forever.",
       "mood": "trouble",
       "pause": 0.1
@@ -1366,7 +1485,8 @@
       "mood": "hush",
       "pause": 0.1,
       "speaker": "mayor",
-      "pitch": -3
+      "pitch": -3,
+      "emotion": "deadpan"
      },
      {
       "text": "The whole plaza went quiet. Juno looked down at her shoes. And for the first time ever, her hair went out.",
@@ -1596,7 +1716,7 @@
      }
     },
     {
-     "at": "I said, enjoy",
+     "at": "Enjoy your cake",
      "place": "kitchen",
      "cast": [
       {
@@ -1999,6 +2119,33 @@
        "juno"
       ],
       "angle": 15
+     }
+    },
+    {
+     "at": "Get angry.",
+     "place": "plaza",
+     "sky": "dusk",
+     "cast": [
+      {
+       "who": "juno",
+       "face": "shout",
+       "do": "fist"
+      }
+     ],
+     "fx": [
+      {
+       "type": "fire",
+       "on": "juno",
+       "part": "head",
+       "size": 2.0
+      }
+     ],
+     "cam": {
+      "size": "xclose",
+      "on": [
+       "juno"
+      ],
+      "angle": -10
      }
     },
     {
@@ -2443,6 +2590,10 @@
     "captionMerge": [],
     "tail": 0.9,
     "music": "fun",
+    "voices": {
+     "juno": "en-US-AnaNeural",
+     "mayor": "en-US-RogerNeural"
+    },
     "paragraphs": [
      {
       "text": "Previously, in this town, nobody could make me angry, until the mayor insulted my sister's toast.",
@@ -2460,7 +2611,19 @@
       "pause": 0.1
      },
      {
-      "text": "I grabbed Juno's hand, and we ran. Torch Night was back on.",
+      "text": "I grabbed Juno's hand.",
+      "mood": "wonder",
+      "pause": 0.1
+     },
+     {
+      "text": "Come on. Run.",
+      "mood": "wonder",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "excited"
+     },
+     {
+      "text": "Torch Night was back on.",
       "mood": "wonder",
       "pause": 0.1
      },
@@ -2480,17 +2643,25 @@
       "pause": 0.1
      },
      {
-      "text": "At midnight, Torch Night was officially the brightest in history.",
+      "text": "At midnight, Torch Night was officially the brightest in history. The mayor gave us a medal each. Mine melted.",
       "mood": "love",
       "pause": 0.1
      },
      {
-      "text": "The mayor gave us a medal each. Mine melted.",
+      "text": "Juno cried a little.",
       "mood": "love",
       "pause": 0.1
      },
      {
-      "text": "Juno cried a little. Then she pretended she hadn't. Then her hair caught fire because I saw.",
+      "text": "I'm not crying.",
+      "mood": "love",
+      "pause": 0.1,
+      "speaker": "juno",
+      "pitch": 2,
+      "emotion": "sad"
+     },
+     {
+      "text": "Then her hair caught fire because I saw.",
       "mood": "love",
       "pause": 0.1
      },
@@ -2504,10 +2675,18 @@
       "mood": "sneaky",
       "pause": 0.1,
       "speaker": "mayor",
-      "pitch": -3
+      "pitch": -3,
+      "emotion": "whisper"
      },
      {
-      "text": "Wait. Turns out, the whole thing was Juno's plan. She wrote that insult herself, and paid the mayor in toast.",
+      "text": "Wait. What?",
+      "mood": "light",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "surprised"
+     },
+     {
+      "text": "Turns out, the whole thing was Juno's plan. She wrote that insult herself, and paid the mayor in toast.",
       "mood": "light",
       "pause": 0.1
      },
@@ -2800,6 +2979,32 @@
      "cam": {
       "size": "medium",
       "angle": 15
+     }
+    },
+    {
+     "at": "Come on. Run.",
+     "place": "plaza",
+     "sky": "night",
+     "cast": [
+      {
+       "who": "me",
+       "face": "determined",
+       "do": "point"
+      }
+     ],
+     "fx": [
+      {
+       "type": "fire",
+       "on": "me",
+       "part": "head",
+       "size": 2.0
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -20,
+      "move": "push",
+      "speed": 1.6
      }
     },
     {
@@ -3250,13 +3455,13 @@
      }
     },
     {
-     "at": "Then she pretended",
+     "at": "I'm not crying",
      "place": "plaza",
      "sky": "night",
      "cast": [
       {
        "who": "juno",
-       "face": "meh",
+       "face": "sad",
        "do": "hips"
       }
      ],
@@ -3410,7 +3615,7 @@
      }
     },
     {
-     "at": "Wait.",
+     "at": "Wait. What?",
      "place": "plaza",
      "sky": "night",
      "whoosh": true,
@@ -3418,13 +3623,14 @@
       {
        "who": "me",
        "face": "gasp",
-       "do": "idle"
+       "do": "shock"
       }
      ],
      "cam": {
-      "size": "xclose",
+      "size": "close",
       "angle": -15,
-      "move": "zoom"
+      "move": "push",
+      "speed": 1.6
      }
     },
     {
