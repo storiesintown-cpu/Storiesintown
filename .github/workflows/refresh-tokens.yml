@@ -1,5 +1,5 @@
 name: refresh-tokens
-# Instagram long-lived tokens expire after 60 days: refresh on the 1st of every month.
+# Instagram long-lived tokens expire after about 60 days: renew on the 1st of every month.
 on:
   schedule:
     - cron: "0 6 1 * *"
@@ -13,10 +13,20 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -q requests
       - name: Refresh and store the new token
-        if: env.IG_ACCESS_TOKEN != ''
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
           GH_TOKEN: ${{ secrets.GH_PAT }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          NEW=$(python -m pipeline.publish_instagram)
-          gh secret set IG_ACCESS_TOKEN --body "$NEW"
+          if [ -z "$IG_ACCESS_TOKEN" ]; then echo "Instagram not configured"; exit 0; fi
+          NEW=$(python -m pipeline.publish_instagram || true)
+          if [ -n "$NEW" ] && [ -n "$GH_TOKEN" ]; then
+            gh secret set IG_ACCESS_TOKEN --body "$NEW" && echo "token renewed"
+          else
+            curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+              --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+              --data-urlencode "text=⚠️ Non ho potuto rinnovare da solo il token di Instagram. Rigeneralo dalla dashboard Meta (API setup with Unified login → Genera token) e aggiorna il segreto IG_ACCESS_TOKEN su GitHub." > /dev/null
+          fi
