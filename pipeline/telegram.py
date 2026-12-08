@@ -5,14 +5,14 @@ import requests
 API = "https://api.telegram.org/bot{token}/{method}"
 
 def _call(method, files=None, **params):
-    url = API.format(token=os.environ["TELEGRAM_BOT_TOKEN"], method=method)
+    url = API.format(token=os.environ["TELEGRAM_BOT_TOKEN"].strip(), method=method)
     data = {k: (json.dumps(v) if isinstance(v, (dict, list)) else v) for k, v in params.items() if v is not None}
     r = requests.post(url, data=data, files=files, timeout=300)
     j = r.json()
     if not j.get("ok"): raise RuntimeError(f"telegram {method}: {j}")
     return j["result"]
 
-def chat_id(): return os.environ["TELEGRAM_CHAT_ID"]
+def chat_id(): return os.environ["TELEGRAM_CHAT_ID"].strip()
 
 def buttons(vid):
     return {"inline_keyboard": [[{"text": "✅ Pubblica", "callback_data": f"ok:{vid}"},

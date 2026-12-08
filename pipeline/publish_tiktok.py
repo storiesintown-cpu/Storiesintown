@@ -19,8 +19,8 @@ def _store_secret(name, value):
 
 def exchange(params):
     r = requests.post(f"{API}/oauth/token/", timeout=60, headers={"Content-Type": "application/x-www-form-urlencoded"},
-                      data={"client_key": os.environ["TIKTOK_CLIENT_KEY"],
-                            "client_secret": os.environ["TIKTOK_CLIENT_SECRET"], **params})
+                      data={"client_key": os.environ["TIKTOK_CLIENT_KEY"].strip(),
+                            "client_secret": os.environ["TIKTOK_CLIENT_SECRET"].strip(), **params})
     j = r.json()
     if r.status_code >= 400 or "access_token" not in j:
         raise RuntimeError(f"tiktok token: {j}")

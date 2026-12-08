@@ -88,8 +88,9 @@ def handle_text(msg, st):
         C.save_state(st); produce.run(force=True); st.clear(); st.update(C.state())
 
 def run():
-    st = C.state(); me = str(os.environ["TELEGRAM_CHAT_ID"])
+    st = C.state(); me = str(os.environ["TELEGRAM_CHAT_ID"]).strip()
     ups = telegram.updates(st.get("telegram_offset", 0))
+    print(f"{len(ups)} updates:", [[k for k in u if k != "update_id"] for u in ups])
     for u in ups:
         st["telegram_offset"] = u["update_id"] + 1
         try:

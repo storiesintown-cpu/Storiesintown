@@ -23,9 +23,22 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
-          OFF=$(python -c "import json;print(json.load(open('data/state.json')).get('telegram_offset',0))")
-          N=$(curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getUpdates?offset=${OFF}&timeout=0" | python -c "import json,sys;print(len(json.load(sys.stdin).get('result',[])))")
-          echo "updates=$N" >> "$GITHUB_OUTPUT"
+          python - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, os, sys, urllib.request
+          off = json.load(open("data/state.json")).get("telegram_offset", 0)
+          url = f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN'].strip()}/getUpdates?offset={off}&timeout=0"
+          try:
+              j = json.load(urllib.request.urlopen(url, timeout=30))
+          except Exception as e:
+              j = {"ok": False, "description": str(e)[:200]}
+          res = j.get("result", [])
+          kinds = [[k for k in u if k != "update_id"] for u in res]
+          print(f"telegram ok={j.get('ok')} desc={j.get('description')} offset={off} updates={len(res)} kinds={kinds}", file=sys.stderr)
+          if not j.get("ok"):
+              wh = json.load(urllib.request.urlopen(url.split("/getUpdates")[0] + "/getWebhookInfo", timeout=30))
+              print(f"webhook={wh.get('result', {}).get('url')!r}", file=sys.stderr)
+          print(f"updates={len(res) if j.get('ok') else 1}")
+          EOF
       - uses: actions/cache@v4
         if: steps.check.outputs.updates != '0'
         with: { path: ~/piper, key: piper-v1 }
