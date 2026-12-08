@@ -1,156 +1,1577 @@
 {
-  "id": "S0005",
-  "rule": "In this town, every dog has a job.",
-  "title": "In this town, every dog has a job. Except mine.",
-  "description": "Police dogs, dentist dogs, banker dogs. And then there's Biscuit, who has never worked a day in his life. #inthistown #shorts #animation #dogs",
-  "hashtags": [
-    "#inthistown",
-    "#shorts",
-    "#animation",
-    "#dogs",
-    "#story"
-  ],
-  "parts": [
+ "id": "S0005",
+ "engine": "kit",
+ "rule": "In this town, every dog has a job.",
+ "title": "In this town, every dog has a job. Except mine.",
+ "description": "Police dogs, dentist dogs, banker dogs. And then there's Biscuit, who has never worked a day in his life.",
+ "hashtags": [
+  "#dogs",
+  "#jobs",
+  "#lazydog",
+  "#boss",
+  "#work"
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "parts": 1,
+   "story": {
+    "title": "In This Town, Every Dog Has A Job. Except Mine.",
+    "rule": "In this town, every dog has a job.",
+    "cast": {
+     "me": {
+      "build": "kid",
+      "shirt": "#f77f00",
+      "front": "hoodie",
+      "frontAcc": "#ffffff",
+      "pants": "#343a40",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "messy",
+      "hairColor": "#3b2414",
+      "faceStyle": {
+       "glasses": "#111111",
+       "freckles": 1
+      }
+     },
+     "biscuit": {
+      "kind": "dog",
+      "coat": "#e0b04a",
+      "ears": "#a86b2d",
+      "patch": "#fbf3e6"
+     },
+     "rex": {
+      "kind": "dog",
+      "coat": "#3a3a46",
+      "ears": "#1d1d24",
+      "patch": "#c9a27a"
+     },
+     "molly": {
+      "kind": "dog",
+      "coat": "#f4f1ea",
+      "ears": "#c9c2b5",
+      "patch": "#ffffff"
+     },
+     "bella": {
+      "kind": "dog",
+      "coat": "#9aa0a8",
+      "ears": "#5d636b",
+      "patch": "#eef0f2"
+     },
+     "baxter": {
+      "kind": "dog",
+      "coat": "#8a5a3c",
+      "ears": "#4e2f1d",
+      "patch": "#f6e7d2"
+     },
+     "sparky": {
+      "kind": "dog",
+      "coat": "#c8553d",
+      "ears": "#7a2e20",
+      "patch": "#fbf3e6"
+     },
+     "pickle": {
+      "preset": "pickle"
+     },
+     "cop": {
+      "build": "adult",
+      "shirt": "#1d3557",
+      "front": "buttons",
+      "frontAcc": "#f1c40f",
+      "pants": "#14213d",
+      "shoes": "#111111",
+      "skin": "#c68642",
+      "hair": "short",
+      "hairColor": "#111111",
+      "hat": "cap",
+      "hatColor": "#1d3557",
+      "faceStyle": {
+       "mustache": "#111111"
+      }
+     },
+     "dentist": {
+      "build": "tall",
+      "shirt": "#e8f6f3",
+      "front": "coat",
+      "frontAcc": "#48cae4",
+      "sleeves": "#e8f6f3",
+      "pants": "#48cae4",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "short",
+      "hairColor": "#b08d57",
+      "faceStyle": {
+       "glasses": "#48cae4"
+      }
+     },
+     "jeweler": {
+      "preset": "jeweler"
+     },
+     "teacher": {
+      "preset": "teacher"
+     },
+     "chief": {
+      "preset": "chief"
+     },
+     "baker": {
+      "preset": "baker"
+     },
+     "mayor": {
+      "preset": "mayor"
+     },
+     "shop": {
+      "preset": "shop"
+     }
+    },
+    "captionMerge": [
+     [
+      "two hundred",
+      "200"
+     ]
+    ],
+    "tail": 0.9,
+    "music": "fun",
+    "voices": {
+     "cop": "en-US-GuyNeural",
+     "jeweler": "en-GB-RyanNeural",
+     "teacher": "en-US-JennyNeural"
+    },
+    "paragraphs": [
+     {
+      "text": "In this town, every dog has a job.",
+      "mood": "playful",
+      "pause": 0.1
+     },
+     {
+      "text": "Not a hobby. A real job. With a name tag and a lunch break.",
+      "mood": "playful",
+      "pause": 0.1
+     },
+     {
+      "text": "The police dog has caught two hundred thieves. Every single one stole sausages.",
+      "mood": "playful",
+      "pause": 0.1
+     },
+     {
+      "text": "Good work, Detective. Case closed.",
+      "mood": "playful",
+      "pause": 0.1,
+      "speaker": "cop",
+      "pitch": -2,
+      "emotion": "proud"
+     },
+     {
+      "text": "The dentist has a dog assistant. Very gentle. Lots of licking.",
+      "mood": "playful",
+      "pause": 0.1
+     },
+     {
+      "text": "Dogs run the bank and the bakery. The fire dog barks at fires until they leave. And the mayor's dog is the mayor.",
+      "mood": "playful",
+      "pause": 0.1
+     },
+     {
+      "text": "And then there's me. And my dog, Biscuit.",
+      "mood": "light",
+      "pause": 0.1
+     },
+     {
+      "text": "Biscuit has never worked a single day in his life. He has a bed, a ball and a dream. The dream is the bed.",
+      "mood": "light",
+      "pause": 0.1
+     },
+     {
+      "text": "So I took him job hunting.",
+      "mood": "light",
+      "pause": 0.1
+     },
+     {
+      "text": "The bakery? He ate the bread. The bank? He buried a coin. The paper shop? He chewed the paper. Fetch school? He fetched a nap.",
+      "mood": "trouble",
+      "pause": 0.1
+     },
+     {
+      "text": "Sorry. We only hire dogs with experience.",
+      "mood": "trouble",
+      "pause": 0.1,
+      "speaker": "jeweler",
+      "pitch": -3,
+      "emotion": "deadpan"
+     },
+     {
+      "text": "He has experience. In sleeping.",
+      "mood": "trouble",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "nervous"
+     },
+     {
+      "text": "Guard school sent him home with a gold star for snoring.",
+      "mood": "trouble",
+      "pause": 0.1
+     },
+     {
+      "text": "That's the laziest dog I've ever seen.",
+      "mood": "trouble",
+      "pause": 0.1,
+      "speaker": "teacher",
+      "pitch": 2,
+      "emotion": "surprised"
+     },
+     {
+      "text": "Then one morning, Biscuit came home with a contract. Signed. With a paw.",
+      "mood": "hush",
+      "pause": 0.1
+     },
+     {
+      "text": "He'd been hired by the biggest office in town. Not as a guard. As the boss.",
+      "mood": "wonder",
+      "pause": 0.1
+     },
+     {
+      "text": "Biscuit, who's your employee?",
+      "mood": "wonder",
+      "pause": 0.1,
+      "speaker": "me",
+      "emotion": "surprised"
+     },
+     {
+      "text": "Me. He pays me in tennis balls. Then he throws them, and I fetch. I've never been so good at a job.",
+      "mood": "chaos",
+      "pause": 0.1
+     },
+     {
+      "text": "Follow for more towns. I have a meeting. Biscuit is late. Again.",
+      "mood": "ending",
+      "pause": 0.1
+     }
+    ]
+   },
+   "shots": [
     {
-      "part": 1,
-      "parts": 1,
-      "cast": {
-        "hero": "me",
-        "a": "dog",
-        "b": "dog",
-        "c": "cop",
-        "d": "doctor",
-        "e": "biz"
+     "place": "plaza",
+     "extras": 4,
+     "cam": {
+      "size": "xwide",
+      "move": "push",
+      "speed": 1.6
+     }
+    },
+    {
+     "at": "every dog has a job",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "baxter",
+       "at": "left",
+       "face": "happy"
       },
-      "setting": {
-        "time": "sunset",
-        "weather": "clear",
-        "location": "park"
+      {
+       "who": "folk2",
+       "at": "right",
+       "face": "smile",
+       "do": "wave",
+       "look": "baxter"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "job",
+       "on": "baxter",
+       "text": "BAKER"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     }
+    },
+    {
+     "at": "Not a hobby",
+     "place": "street",
+     "cast": [
+      {
+       "who": "rex",
+       "face": "happy"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "A real job",
+     "place": "street",
+     "cast": [
+      {
+       "who": "rex",
+       "face": "happy"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "real",
+       "on": "rex",
+       "text": "OFFICER REX"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "rex"
+      ],
+      "angle": 20,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "With a name tag",
+     "place": "bakery",
+     "cast": [
+      {
+       "who": "rex",
+       "at": "left",
+       "face": "happy"
       },
-      "mood": "chill",
-      "beats": [
-        {
-          "shot": "establishing",
-          "crowd": "walk",
-          "line": "In this town, every dog has a job."
-        },
-        {
-          "shot": "wide",
-          "crowd": "walk",
-          "key": true,
-          "line": "Not a hobby. A real job. With a tiny tie."
-        },
-        {
-          "shot": "two",
-          "who": [
-            "c",
-            "b"
-          ],
-          "speaker": "c",
-          "voice": "c",
-          "line": "Good work, detective. Another sausage thief caught."
-        },
-        {
-          "shot": "track",
-          "who": "b",
-          "action": "run",
-          "line": "The police dog has solved two hundred crimes. All sausage-related."
-        },
-        {
-          "shot": "closeup",
-          "who": "d",
-          "emotion": "smug",
-          "voice": "d",
-          "line": "My dog is a dentist. Very gentle. Lots of licking."
-        },
-        {
-          "shot": "wide",
-          "crowd": "run",
-          "line": "Dogs run the bank, the bakery and the fire station."
-        },
-        {
-          "shot": "hero_vs_crowd",
-          "who": "hero",
-          "crowd": "walk",
-          "hero_action": "idle",
-          "key": true,
-          "line": "And then there's me. And my dog, Biscuit."
-        },
-        {
-          "shot": "track",
-          "who": "a",
-          "action": "sleep",
-          "line": "Biscuit has never worked a single day in his life."
-        },
-        {
-          "shot": "closeup",
-          "who": "hero",
-          "emotion": "sad",
-          "line": "Every morning he applies for jobs. Every morning he falls asleep."
-        },
-        {
-          "shot": "two",
-          "who": [
-            "hero",
-            "e"
-          ],
-          "speaker": "e",
-          "voice": "e",
-          "emotion": "smug",
-          "line": "Sorry. We only hire dogs with experience."
-        },
-        {
-          "shot": "track",
-          "who": "hero",
-          "action": "walk",
-          "line": "So I took Biscuit to every office in town."
-        },
-        {
-          "shot": "closeup",
-          "who": "hero",
-          "emotion": "neutral",
-          "line": "He failed fetch school. He failed guard school. He slept through interviews."
-        },
-        {
-          "shot": "closeup",
-          "who": "d",
-          "emotion": "shock",
-          "voice": "d",
-          "line": "That's the laziest dog I've ever seen."
-        },
-        {
-          "shot": "wide",
-          "crowd": "none",
-          "who": "a",
-          "hero_action": "idle",
-          "key": true,
-          "line": "Then one day, Biscuit came home with a contract."
-        },
-        {
-          "shot": "closeup",
-          "who": "hero",
-          "emotion": "shock",
-          "line": "He'd been hired. By a big company. As a boss."
-        },
-        {
-          "shot": "two",
-          "who": [
-            "hero",
-            "a"
-          ],
-          "speaker": "hero",
-          "voice": "hero",
-          "emotion": "sad",
-          "line": "Biscuit, who's your employee?"
-        },
-        {
-          "shot": "closeup",
-          "who": "hero",
-          "emotion": "sad",
-          "crowd": "none",
-          "line": "Me. He pays me in tennis balls. And I have to fetch them."
-        }
-      ]
+      {
+       "who": "baker",
+       "at": "right",
+       "face": "smile",
+       "do": "present",
+       "look": "rex"
+      }
+     ],
+     "props": [
+      {
+       "kind": "loaf",
+       "at": [
+        0,
+        1.6
+       ],
+       "key": true
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "The police dog",
+     "place": "street",
+     "cast": [
+      {
+       "who": "cop",
+       "at": "left",
+       "face": "proud",
+       "do": "hips"
+      },
+      {
+       "who": "rex",
+       "at": "right",
+       "face": "happy"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "hundred",
+       "on": "rex",
+       "text": "200 CAUGHT"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     }
+    },
+    {
+     "at": "Every single one",
+     "place": "street",
+     "cast": [
+      {
+       "who": "folk3",
+       "at": "center",
+       "face": "scared",
+       "do": "sneak"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "sausages",
+       "on": "folk3",
+       "text": "SAUSAGE THIEF"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "Good work, Detective",
+     "place": "street",
+     "cast": [
+      {
+       "who": "cop",
+       "at": "left",
+       "face": "proud",
+       "do": "talk",
+       "look": "rex"
+      },
+      {
+       "who": "rex",
+       "at": "right",
+       "face": "happy"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "cop"
+      ],
+      "angle": -15
+     }
+    },
+    {
+     "at": "Case closed",
+     "place": "street",
+     "cast": [
+      {
+       "who": "rex",
+       "face": "happy",
+       "do": "jump"
+      }
+     ],
+     "sfx": [
+      {
+       "at": "closed",
+       "s": "bark"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "rex"
+      ],
+      "angle": 20,
+      "move": "push"
+     }
+    },
+    {
+     "at": "The dentist has",
+     "place": "street",
+     "cast": [
+      {
+       "who": "dentist",
+       "at": "left",
+       "face": "smile",
+       "do": "talk",
+       "look": "molly"
+      },
+      {
+       "who": "molly",
+       "at": "right",
+       "face": "happy"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "assistant",
+       "on": "molly",
+       "text": "ASSISTANT"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "Very gentle",
+     "place": "street",
+     "cast": [
+      {
+       "who": "molly",
+       "face": "happy"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "molly"
+      ],
+      "angle": -20
+     }
+    },
+    {
+     "at": "Lots of licking",
+     "place": "street",
+     "cast": [
+      {
+       "who": "folk5",
+       "at": "left",
+       "face": "laugh",
+       "do": "shock"
+      },
+      {
+       "who": "molly",
+       "at": "right",
+       "face": "happy"
+      }
+     ],
+     "fx": [
+      {
+       "type": "hearts",
+       "at": "licking",
+       "on": "molly",
+       "part": "head"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "Dogs run the bank",
+     "place": "jewelShop",
+     "cast": [
+      {
+       "who": "bella",
+       "at": "right",
+       "face": "happy"
+      },
+      {
+       "who": "jeweler",
+       "at": "left",
+       "face": "proud",
+       "do": "nod",
+       "look": "bella"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "bank",
+       "on": "bella",
+       "text": "BANKER"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "and the bakery",
+     "place": "bakery",
+     "cast": [
+      {
+       "who": "baxter",
+       "face": "happy"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "bakery",
+       "on": "baxter",
+       "text": "BAKER"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "The fire dog barks",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "chief",
+       "at": "left",
+       "face": "proud",
+       "do": "hips"
+      },
+      {
+       "who": "sparky",
+       "at": "right",
+       "face": "happy",
+       "look": "chief"
+      }
+     ],
+     "fx": [
+      {
+       "type": "fire",
+       "at": "barks",
+       "on": [
+        0.4,
+        1.2
+       ]
+      }
+     ],
+     "sfx": [
+      {
+       "at": "barks",
+       "s": "bark"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -20
+     }
+    },
+    {
+     "at": "until they leave",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "sparky",
+       "face": "happy",
+       "do": "jump"
+      }
+     ],
+     "fx": [
+      {
+       "type": "smoke",
+       "at": "leave",
+       "on": "sparky",
+       "part": "above",
+       "color": "#7d828c",
+       "size": 1.0
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "And the mayor's dog",
+     "place": "office",
+     "cast": [
+      {
+       "who": "mayor",
+       "at": "left",
+       "face": "sheepish",
+       "do": "shrug"
+      },
+      {
+       "who": "pickle",
+       "at": "right",
+       "face": "happy"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -10
+     }
+    },
+    {
+     "at": "is the mayor",
+     "place": "office",
+     "cast": [
+      {
+       "who": "pickle",
+       "face": "happy"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "is",
+       "on": "pickle",
+       "text": "MAYOR"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "pickle"
+      ],
+      "angle": 20,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "And then there's me",
+     "place": "home",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "smile",
+       "do": "wave"
+      },
+      {
+       "who": "biscuit",
+       "at": "right",
+       "face": "sleepy"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "my dog, Biscuit",
+     "place": "home",
+     "cast": [
+      {
+       "who": "biscuit",
+       "face": "sleepy"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "on": "biscuit"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "biscuit"
+      ],
+      "angle": -20,
+      "move": "push"
+     }
+    },
+    {
+     "at": "Biscuit has never worked",
+     "place": "living",
+     "cast": [
+      {
+       "who": "biscuit",
+       "face": "sleepy"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "on": "biscuit"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     }
+    },
+    {
+     "at": "in his life",
+     "place": "living",
+     "cast": [
+      {
+       "who": "biscuit",
+       "face": "sleepy"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "on": "biscuit"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "biscuit"
+      ],
+      "angle": -15
+     }
+    },
+    {
+     "at": "He has a bed",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "biscuit",
+       "at": "left",
+       "face": "happy"
+      }
+     ],
+     "props": [
+      {
+       "kind": "ball",
+       "at": [
+        2,
+        1
+       ],
+       "key": true
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "The dream is the bed",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "biscuit",
+       "at": "left",
+       "face": "sleepy"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "on": "biscuit"
+      },
+      {
+       "type": "bubble",
+       "at": "dream",
+       "on": "biscuit",
+       "text": "BED"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "biscuit"
+      ],
+      "angle": 20,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "So I took him",
+     "place": "street",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "determined",
+       "do": "pointUp"
+      },
+      {
+       "who": "biscuit",
+       "at": "right",
+       "face": "sleepy"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     }
+    },
+    {
+     "at": "The bakery?",
+     "place": "bakery",
+     "cast": [
+      {
+       "who": "baker",
+       "at": "left",
+       "face": "worried",
+       "look": "biscuit"
+      },
+      {
+       "who": "biscuit",
+       "at": "right",
+       "face": "happy"
+      }
+     ],
+     "props": [
+      {
+       "kind": "loaf",
+       "at": [
+        1.6,
+        1.4
+       ]
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "He ate the bread",
+     "place": "bakery",
+     "cast": [
+      {
+       "who": "biscuit",
+       "face": "happy"
+      },
+      {
+       "who": "baker",
+       "at": "left",
+       "face": "angry",
+       "do": "angry"
+      }
+     ],
+     "sfx": [
+      {
+       "at": "ate",
+       "s": "chomp"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "biscuit"
+      ],
+      "angle": 20
+     }
+    },
+    {
+     "at": "The bank?",
+     "place": "jewelShop",
+     "cast": [
+      {
+       "who": "jeweler",
+       "at": "left",
+       "face": "meh",
+       "look": "biscuit"
+      },
+      {
+       "who": "biscuit",
+       "at": "right",
+       "face": "happy"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "He buried a coin",
+     "place": "jewelShop",
+     "cast": [
+      {
+       "who": "biscuit",
+       "at": "right",
+       "face": "happy"
+      }
+     ],
+     "props": [
+      {
+       "kind": "coin",
+       "at": [
+        3.4,
+        1.4
+       ]
+      }
+     ],
+     "sfx": [
+      {
+       "at": "buried",
+       "s": "crunch"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "biscuit"
+      ],
+      "angle": -20
+     }
+    },
+    {
+     "at": "The paper shop?",
+     "place": "paperShop",
+     "cast": [
+      {
+       "who": "shop",
+       "at": "left",
+       "face": "gasp",
+       "do": "shock"
+      },
+      {
+       "who": "biscuit",
+       "at": "right",
+       "face": "happy"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "He chewed the paper",
+     "place": "paperShop",
+     "cast": [
+      {
+       "who": "biscuit",
+       "at": "right",
+       "face": "happy"
+      }
+     ],
+     "props": [
+      {
+       "kind": "paper",
+       "at": [
+        2.2,
+        1.6
+       ],
+       "design": "messy"
+      }
+     ],
+     "sfx": [
+      {
+       "at": "chewed",
+       "s": "tear"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "biscuit"
+      ],
+      "angle": -15,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "Fetch school?",
+     "place": "field",
+     "cast": [
+      {
+       "who": "teacher",
+       "at": "left",
+       "face": "proud",
+       "do": "throw",
+       "look": "biscuit"
+      },
+      {
+       "who": "biscuit",
+       "at": "right",
+       "face": "sleepy"
+      }
+     ],
+     "props": [
+      {
+       "kind": "ball",
+       "at": [
+        0,
+        2
+       ]
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": -15
+     }
+    },
+    {
+     "at": "He fetched a nap",
+     "place": "field",
+     "cast": [
+      {
+       "who": "biscuit",
+       "at": "right",
+       "face": "sleepy"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "at": "nap",
+       "on": "biscuit"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "biscuit"
+      ],
+      "angle": 20
+     }
+    },
+    {
+     "at": "Sorry. We only hire",
+     "place": "jewelShop",
+     "cast": [
+      {
+       "who": "jeweler",
+       "at": "right",
+       "face": "smug",
+       "do": "talk",
+       "look": "me"
+      },
+      {
+       "who": "me",
+       "at": "left",
+       "face": "worried"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "dogs with experience",
+     "place": "jewelShop",
+     "cast": [
+      {
+       "who": "jeweler",
+       "at": "right",
+       "face": "smug",
+       "do": "no"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "jeweler"
+      ],
+      "angle": 20
+     }
+    },
+    {
+     "at": "He has experience",
+     "place": "jewelShop",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "sheepish",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -20
+     }
+    },
+    {
+     "at": "In sleeping",
+     "place": "jewelShop",
+     "cast": [
+      {
+       "who": "biscuit",
+       "face": "sleepy"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "on": "biscuit"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "on": [
+       "biscuit"
+      ],
+      "angle": 15
+     }
+    },
+    {
+     "at": "Guard school sent him",
+     "place": "classroom",
+     "cast": [
+      {
+       "who": "teacher",
+       "at": "board",
+       "face": "meh",
+       "do": "talk",
+       "look": "biscuit"
+      },
+      {
+       "who": "biscuit",
+       "at": "right",
+       "face": "sleepy"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "a gold star",
+     "place": "classroom",
+     "cast": [
+      {
+       "who": "biscuit",
+       "at": "right",
+       "face": "sleepy"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "star",
+       "on": "biscuit",
+       "text": "GOLD STAR: SNORING"
+      },
+      {
+       "type": "zzz",
+       "on": "biscuit"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "biscuit"
+      ],
+      "angle": 20,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "That's the laziest dog",
+     "place": "classroom",
+     "cast": [
+      {
+       "who": "teacher",
+       "at": "board",
+       "face": "gasp",
+       "do": "talk"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "teacher"
+      ],
+      "angle": -20
+     }
+    },
+    {
+     "at": "Then one morning",
+     "place": "home",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "wow"
+      },
+      {
+       "who": "biscuit",
+       "at": "right",
+       "face": "happy"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 15
+     }
+    },
+    {
+     "at": "with a contract",
+     "place": "home",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "wow",
+       "look": "biscuit"
+      },
+      {
+       "who": "biscuit",
+       "at": "right",
+       "face": "happy"
+      }
+     ],
+     "props": [
+      {
+       "kind": "paper",
+       "id": "k",
+       "at": [
+        0.4,
+        1.4
+       ],
+       "design": "posterDog",
+       "key": true
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "Signed. With a paw.",
+     "place": "home",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "biscuit",
+       "at": "right",
+       "face": "happy"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "Signed",
+       "on": "biscuit",
+       "text": "SIGNED"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "biscuit"
+      ],
+      "angle": 20,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "He'd been hired",
+     "place": "home",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "me",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -15,
+      "move": "push",
+      "speed": 1.6
+     }
+    },
+    {
+     "at": "the biggest office",
+     "place": "townhall",
+     "sky": "morning",
+     "cast": [
+      {
+       "who": "biscuit",
+       "face": "happy"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "height": "low",
+      "angle": 15
+     }
+    },
+    {
+     "at": "Not as a guard",
+     "place": "office",
+     "cast": [
+      {
+       "who": "folk1",
+       "at": "farLeft",
+       "face": "scared",
+       "do": "bow"
+      },
+      {
+       "who": "biscuit",
+       "at": "center",
+       "face": "happy"
+      },
+      {
+       "who": "folk4",
+       "at": "farRight",
+       "face": "scared",
+       "do": "bow"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "As the boss.",
+     "place": "office",
+     "whoosh": true,
+     "cast": [
+      {
+       "who": "biscuit",
+       "face": "happy"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "at": "boss",
+       "on": "biscuit",
+       "text": "BOSS"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "on": [
+       "biscuit"
+      ],
+      "angle": 20,
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "Biscuit, who's your",
+     "place": "office",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "gasp",
+       "do": "talk",
+       "look": "biscuit"
+      },
+      {
+       "who": "biscuit",
+       "at": "right",
+       "face": "happy"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "on": "biscuit",
+       "text": "BOSS"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "Me. He pays",
+     "place": "office",
+     "cast": [
+      {
+       "who": "me",
+       "face": "gasp",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 15,
+      "move": "push",
+      "speed": 1.6
+     }
+    },
+    {
+     "at": "in tennis balls",
+     "place": "office",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "sheepish",
+       "do": "hold"
+      },
+      {
+       "who": "biscuit",
+       "at": "right",
+       "face": "happy"
+      }
+     ],
+     "props": [
+      {
+       "kind": "ball",
+       "hold": "me"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -20
+     }
+    },
+    {
+     "at": "Then he throws them",
+     "place": "field",
+     "cast": [
+      {
+       "who": "biscuit",
+       "at": "farLeft",
+       "face": "happy"
+      },
+      {
+       "who": "me",
+       "at": "center",
+       "face": "happy",
+       "to": "offRight",
+       "move": "run"
+      }
+     ],
+     "fx": [
+      {
+       "type": "speed",
+       "at": "fetch",
+       "on": "me"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 15
+     }
+    },
+    {
+     "at": "I've never been so good",
+     "place": "field",
+     "cast": [
+      {
+       "who": "me",
+       "face": "proud",
+       "do": "hold"
+      }
+     ],
+     "props": [
+      {
+       "kind": "ball",
+       "hold": "me"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -20
+     }
+    },
+    {
+     "at": "Follow for more towns",
+     "place": "office",
+     "cast": [
+      {
+       "who": "me",
+       "face": "grin",
+       "do": "point"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "move": "zoom"
+     }
+    },
+    {
+     "at": "Biscuit is late",
+     "place": "bedroom",
+     "cast": [
+      {
+       "who": "biscuit",
+       "face": "sleepy"
+      }
+     ],
+     "fx": [
+      {
+       "type": "zzz",
+       "on": "biscuit"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
     }
-  ]
+   ]
+  }
+ ]
 }
