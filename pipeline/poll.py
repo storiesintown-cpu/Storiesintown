@@ -20,6 +20,7 @@ def publish(item, st):
             notes.append(f"▶️ YouTube: {r['url']}" + (" (PRIVATO: progetto Google da verificare)" if r.get("privacy") == "private" and cfg['youtube'].get('privacy') != "private" else ""))
         except Exception as e:
             notes.append(f"⚠️ YouTube non riuscito: {e}"); traceback.print_exc()
+            res["youtube_error"] = str(e)[:900]
     if plats.get("instagram"):
         try:
             from .publish_instagram import upload
@@ -27,6 +28,7 @@ def publish(item, st):
             notes.append(f"📸 Instagram: {r['url']}")
         except Exception as e:
             notes.append(f"⚠️ Instagram non riuscito: {e}"); traceback.print_exc()
+            res["instagram_error"] = str(e)[:900]
     if plats.get("tiktok"):
         try:
             from .publish_tiktok import upload
@@ -37,10 +39,11 @@ def publish(item, st):
                 notes.append(f"🎵 TikTok: pubblicato ({r.get('privacy', '')})")
         except Exception as e:
             notes.append(f"⚠️ TikTok non riuscito: {e}. Caricalo a mano con il testo qui sotto."); traceback.print_exc()
+            res["tiktok_error"] = str(e)[:900]
     else:
         notes.append("🎵 TikTok: salva il video qui sopra e caricalo a mano con il testo qui sotto.")
     ss = planner.story_status(st, item["story"])
-    if res or not any(plats.values()):
+    if any(k in res for k in ("youtube", "instagram", "tiktok")) or not any(plats.values()):
         ss["published"].append(item["part"])
         st.setdefault("log", []).append({"t": C.now(), "event": "published", "vid": item["vid"], "res": res})
     return res, notes, tt["caption"]

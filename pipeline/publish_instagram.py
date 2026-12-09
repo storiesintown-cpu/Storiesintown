@@ -26,33 +26,55 @@ def _container(B, uid, tok, caption, ic):
         "media_type": "REELS", "upload_type": "resumable", "caption": caption[:2200],
         "share_to_feed": str(ic.get("share_to_feed", True)).lower(), "access_token": tok}), "create container")
 
+def _send(B, uid, tok, caption, ic, body, ver):
+    """New container + resumable upload of the whole file; returns the container id."""
+    j = _container(B, uid, tok, caption, ic); cid = j["id"]
+    uri = j.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{ver}/{cid}"
+    r = requests.post(uri, data=body, timeout=900, headers={
+        "Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(body)),
+        "Content-Type": "application/octet-stream"})
+    if r.status_code >= 400:
+        raise RuntimeError(f"upload {r.status_code} {r.text[:300]}")
+    return cid
+
+def _wait(B, cid, tok, minutes=20):
+    """Waits for Meta to finish processing the video. Returns '' when ready, otherwise the reason."""
+    last = {}
+    for _ in range(minutes * 6):
+        try:
+            last = requests.get(f"{B}/{cid}", params={"fields": "status_code,status", "access_token": tok}, timeout=60).json()
+        except Exception as e:
+            last = {"error": str(e)}
+        code = last.get("status_code")
+        if code in ("FINISHED", "PUBLISHED"): return ""
+        if code in ("ERROR", "EXPIRED"): return f"processing {code}: {last.get('status', '')}"
+        time.sleep(10)
+    return f"processing still not finished after {minutes} min: {last}"
+
 def upload(path, caption, cfg):
     tok, uid = os.environ["IG_ACCESS_TOKEN"].strip(), os.environ["IG_USER_ID"].strip()
     ic = cfg.get("instagram", {}); B = base(cfg, tok)
     with open(path, "rb") as f:
         body = f.read()
-    last = None
-    for attempt in range(3):  # Meta's upload host fails randomly now and then: new container, try again
-        j = _container(B, uid, tok, caption, ic); cid = j["id"]
-        uri = j.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{_ver(cfg)}/{cid}"
-        r = requests.post(uri, data=body, timeout=900, headers={
-            "Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(body)),
-            "Content-Type": "application/octet-stream"})
-        if r.status_code < 400:
-            break
-        last = f"{r.status_code} {r.text[:300]}"; print(f"instagram upload attempt {attempt + 1} failed: {last}")
-        time.sleep(15)
-    else:
-        raise RuntimeError(f"instagram upload: {last}")
-    for _ in range(60):  # wait for processing (max ~10 min)
-        s = requests.get(f"{B}/{cid}", params={"fields": "status_code,status", "access_token": tok}, timeout=60).json()
-        if s.get("status_code") == "FINISHED": break
-        if s.get("status_code") == "ERROR": raise RuntimeError(f"instagram processing error: {s}")
-        time.sleep(10)
-    mid = _check(requests.post(f"{B}/{uid}/media_publish", data={"creation_id": cid, "access_token": tok}, timeout=60),
-                 "publish")["id"]
-    link = requests.get(f"{B}/{mid}", params={"fields": "permalink", "access_token": tok}, timeout=60).json()
-    return {"id": mid, "url": link.get("permalink", "")}
+    errors = []
+    for attempt in range(3):  # Meta's upload/processing fails at random now and then: new container, try again
+        try:
+            cid = _send(B, uid, tok, caption, ic, body, _ver(cfg))
+            why = _wait(B, cid, tok)
+            if why: raise RuntimeError(why)
+            for k in range(6):  # "media not ready" right after FINISHED happens: give it a moment
+                r = requests.post(f"{B}/{uid}/media_publish", data={"creation_id": cid, "access_token": tok}, timeout=60)
+                if r.status_code < 400: break
+                time.sleep(20)
+            mid = _check(r, "publish")["id"]
+            link = requests.get(f"{B}/{mid}", params={"fields": "permalink", "access_token": tok}, timeout=60).json()
+            out = {"id": mid, "url": link.get("permalink", "")}
+            if errors: out["retried"] = errors
+            return out
+        except Exception as e:
+            errors.append(str(e)[:300]); print(f"instagram attempt {attempt + 1} failed: {e}", flush=True)
+            time.sleep(30)
+    raise RuntimeError(" | ".join(errors))
 
 def refresh_token():
     """Return a renewed long-lived token, or '' if it cannot be renewed automatically."""
