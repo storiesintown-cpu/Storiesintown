@@ -1,141 +1,142 @@
 {
-  "stories": {
-    "S0001": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0002": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0003": {
-      "published": [],
-      "discarded": false
-    },
-    "S0004": {
-      "published": [],
-      "discarded": false
-    },
-    "S0005": {
-      "published": [],
-      "discarded": false
-    },
-    "S0006": {
-      "published": [],
-      "discarded": false
-    },
-    "S0007": {
-      "published": [],
-      "discarded": false
-    },
-    "S0008": {
-      "published": [],
-      "discarded": false
-    },
-    "S0009": {
-      "published": [],
-      "discarded": false
-    },
-    "S0010": {
-      "published": [],
-      "discarded": false
-    },
-    "S0011": {
-      "published": [],
-      "discarded": false
-    },
-    "S0012": {
-      "published": [],
-      "discarded": false
-    },
-    "S0013": {
-      "published": [],
-      "discarded": false
-    },
-    "S0014": {
-      "published": [],
-      "discarded": false
-    },
-    "S0015": {
-      "published": [],
-      "discarded": false
-    },
-    "S0016": {
-      "published": [],
-      "discarded": false
-    },
-    "S0017": {
-      "published": [],
-      "discarded": false
-    },
-    "S0018": {
-      "published": [],
-      "discarded": false
-    }
+ "stories": {
+  "S0001": {
+   "published": [
+    1
+   ],
+   "discarded": false
   },
-  "pending": [],
-  "produced": {
-    "2026-12-08": 2
+  "S0002": {
+   "published": [
+    1
+   ],
+   "discarded": false
   },
-  "telegram_offset": 444747956,
-  "log": [
-    {
-      "t": "2026-12-08T11:21:49+00:00",
-      "event": "produced",
-      "vid": "S0001_p1"
-    },
-    {
-      "t": "2026-12-08T13:17:54+00:00",
-      "event": "published",
-      "vid": "S0001_p1",
-      "res": {
-        "youtube": {
-          "id": "unIEQDSpQfo",
-          "url": "https://youtube.com/shorts/unIEQDSpQfo",
-          "privacy": "public"
-        }
-      }
-    },
-    {
-      "t": "2026-12-08T14:41:35+00:00",
-      "event": "produced",
-      "vid": "S0002_p1"
-    },
-    {
-      "t": "2026-12-08T17:20:17+00:00",
-      "event": "produced",
-      "vid": "S0002_p1"
-    },
-    {
-      "t": "2026-12-08T23:58:04+00:00",
-      "event": "produced",
-      "vid": "S0002_p1"
-    },
-    {
-      "t": "2026-12-09T05:29:40+00:00",
-      "event": "published",
-      "vid": "S0002_p1",
-      "res": {
-        "youtube": {
-          "id": "nPqZsqIjfx4",
-          "url": "https://youtube.com/shorts/nPqZsqIjfx4",
-          "privacy": "public"
-        },
-        "instagram": {
-          "id": "18108278420357320",
-          "url": "https://www.instagram.com/reel/Dgt1APSS1ok/"
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7717171268784670742",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
+  "S0003": {
+   "published": [],
+   "discarded": false
+  },
+  "S0004": {
+   "published": [],
+   "discarded": false
+  },
+  "S0005": {
+   "published": [],
+   "discarded": false
+  },
+  "S0006": {
+   "published": [],
+   "discarded": false
+  },
+  "S0007": {
+   "published": [],
+   "discarded": false
+  },
+  "S0008": {
+   "published": [],
+   "discarded": false
+  },
+  "S0009": {
+   "published": [],
+   "discarded": false
+  },
+  "S0010": {
+   "published": [],
+   "discarded": false
+  },
+  "S0011": {
+   "published": [],
+   "discarded": false
+  },
+  "S0012": {
+   "published": [],
+   "discarded": false
+  },
+  "S0013": {
+   "published": [],
+   "discarded": false
+  },
+  "S0014": {
+   "published": [],
+   "discarded": false
+  },
+  "S0015": {
+   "published": [],
+   "discarded": false
+  },
+  "S0016": {
+   "published": [],
+   "discarded": false
+  },
+  "S0017": {
+   "published": [],
+   "discarded": false
+  },
+  "S0018": {
+   "published": [],
+   "discarded": false
+  }
+ },
+ "pending": [],
+ "produced": {
+  "2026-12-08": 2,
+  "2026-12-09": 2
+ },
+ "telegram_offset": 444747956,
+ "log": [
+  {
+   "t": "2026-12-08T11:21:49+00:00",
+   "event": "produced",
+   "vid": "S0001_p1"
+  },
+  {
+   "t": "2026-12-08T13:17:54+00:00",
+   "event": "published",
+   "vid": "S0001_p1",
+   "res": {
+    "youtube": {
+     "id": "unIEQDSpQfo",
+     "url": "https://youtube.com/shorts/unIEQDSpQfo",
+     "privacy": "public"
     }
-  ]
+   }
+  },
+  {
+   "t": "2026-12-08T14:41:35+00:00",
+   "event": "produced",
+   "vid": "S0002_p1"
+  },
+  {
+   "t": "2026-12-08T17:20:17+00:00",
+   "event": "produced",
+   "vid": "S0002_p1"
+  },
+  {
+   "t": "2026-12-08T23:58:04+00:00",
+   "event": "produced",
+   "vid": "S0002_p1"
+  },
+  {
+   "t": "2026-12-09T05:29:40+00:00",
+   "event": "published",
+   "vid": "S0002_p1",
+   "res": {
+    "youtube": {
+     "id": "nPqZsqIjfx4",
+     "url": "https://youtube.com/shorts/nPqZsqIjfx4",
+     "privacy": "public"
+    },
+    "instagram": {
+     "id": "18108278420357320",
+     "url": "https://www.instagram.com/reel/Dgt1APSS1ok/"
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7717171268784670742",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  }
+ ]
 }
