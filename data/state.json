@@ -7,7 +7,9 @@
       "discarded": false
     },
     "S0002": {
-      "published": [],
+      "published": [
+        1
+      ],
       "discarded": false
     },
     "S0003": {
@@ -75,21 +77,11 @@
       "discarded": false
     }
   },
-  "pending": [
-    {
-      "vid": "S0002_p1",
-      "story": "S0002",
-      "part": 1,
-      "seed": 0,
-      "message_id": 29,
-      "title": "In this town, every lie puts a cloud over your head",
-      "created": "2026-12-08T23:58:04+00:00"
-    }
-  ],
+  "pending": [],
   "produced": {
     "2026-12-08": 2
   },
-  "telegram_offset": 444747954,
+  "telegram_offset": 444747955,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -122,6 +114,28 @@
       "t": "2026-12-08T23:58:04+00:00",
       "event": "produced",
       "vid": "S0002_p1"
+    },
+    {
+      "t": "2026-12-09T05:29:40+00:00",
+      "event": "published",
+      "vid": "S0002_p1",
+      "res": {
+        "youtube": {
+          "id": "nPqZsqIjfx4",
+          "url": "https://youtube.com/shorts/nPqZsqIjfx4",
+          "privacy": "public"
+        },
+        "instagram": {
+          "id": "18108278420357320",
+          "url": "https://www.instagram.com/reel/Dgt1APSS1ok/"
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7717171268784670742",
+          "url": "",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX"
+        }
+      }
     }
   ]
 }
