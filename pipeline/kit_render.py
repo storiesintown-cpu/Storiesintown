@@ -40,7 +40,8 @@ SFX_LIB = os.path.join(C.ROOT, "assets", "sfx")
 def sfx_env(real=None):
     """Real recorded effects (assets/sfx) instead of the synth ones: config.json "sfx": {"real": true, ...}."""
     s = C.config().get("sfx", {})
-    real = s.get("real", False) if real is None else real
+    if real is None:  # production: on from "real_from" (UTC, ISO) if set
+        real = s.get("real", False) and C.now() >= s.get("real_from", "")
     for k in ("ITT_SFX_LIB", "ITT_SFX_GAIN_DB", "ITT_SFX_SYNTH"):
         os.environ.pop(k, None)
     if real and os.path.exists(os.path.join(SFX_LIB, "library.json")):
@@ -77,9 +78,26 @@ def sound(proj, part, out_path, real=None):
     if os.path.exists(out_path): os.remove(out_path)
     run([sys.executable, "tools/finish.py", "renders/film.mp4", os.path.abspath(out_path)], proj, "finish")
     deliver(out_path, part)
+    notes(out_path)
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out_path],
                                capture_output=True, text=True).stdout.strip() or 0)
     return dur
+
+def notes(out_path):
+    """earshot listens to the finished video; its notes go to <video>.notes.txt (sent to Telegram after the video)."""
+    p = out_path + ".notes.txt"
+    if os.path.exists(p): os.remove(p)
+    s = C.config().get("sfx", {})
+    if not s.get("critique") or C.now() < s.get("real_from", "") or not shutil.which("earshot"):
+        return
+    try:
+        r = subprocess.run(["earshot", "critique", out_path, "--video", out_path], capture_output=True, text=True, timeout=1800)
+        text = (r.stdout or "").strip()
+        if r.returncode == 0 and text:
+            open(p, "w", encoding="utf-8").write(text)
+        print("--- earshot:", text[:2000] or r.stderr[-500:], flush=True)
+    except Exception as e:
+        print("--- earshot skipped:", e)
 
 def audit(part):
     """Writer-side check without voice: fake timing + build + the engine's audit. Returns (ok, report text)."""

@@ -32,9 +32,11 @@
     "privacy_level": "PUBLIC_TO_EVERYONE"
   },
   "sfx": {
-    "real": false,
+    "real": true,
+    "real_from": "2026-12-09T23:00:00Z",
     "gain_db": -3,
-    "keep_synth": []
+    "keep_synth": [],
+    "critique": true
   },
   "kit": {
     "voice": "am_michael",

@@ -44,12 +44,13 @@ jobs:
           path: |
             ~/.npm
             ~/.cache
-          key: kit-cache-v1
+          key: kit-cache-v2
       - name: Install tools
         if: steps.check.outputs.go == 'yes' || github.event_name == 'workflow_dispatch'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig > /dev/null
           pip install -q -r requirements.txt
+          pip install -q "earshot @ git+https://github.com/Leonxlnx/earshot" || echo "earshot not installed: no listening notes"
           mkdir -p ~/.fonts && curl -sL -o ~/.fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf && fc-cache -f > /dev/null
           bash scripts/install_piper.sh
       - name: Make video

@@ -62,6 +62,9 @@ def run(local=False, force=False, story=None):
     from . import telegram
     C.store_video(path, job.get("hash"))
     msg = telegram.send_video(path, caption(job, 0), vid)
+    if os.path.exists(path + ".notes.txt"):  # earshot's listening notes on the sound
+        try: telegram.send("👂 Earshot ha ascoltato " + vid + ":\n" + open(path + ".notes.txt", encoding="utf-8").read())
+        except Exception as e: print("notes not sent:", e)
     st = C.fresh_state()  # the listener may have published or discarded things during the render
     made_today = st.setdefault("produced", {}).get(C.today(), 0)
     st.setdefault("pending", [])
