@@ -1,0 +1,29 @@
+name: ig-check
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the Instagram token and app
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.parse
+          tok, uid = os.environ["IG_ACCESS_TOKEN"].strip(), os.environ["IG_USER_ID"].strip()
+          host = "graph.facebook.com" if tok.startswith("EAA") else "graph.instagram.com"
+          def get(url, **p):
+              try:
+                  with urllib.request.urlopen(url + "?" + urllib.parse.urlencode(p), timeout=60) as r: return json.load(r)
+              except urllib.error.HTTPError as e: return json.loads(e.read() or b"{}")
+          print("account:", get(f"https://{host}/v25.0/{uid}", fields="username,account_type,media_count", access_token=tok))
+          print("publishing limit:", get(f"https://{host}/v25.0/{uid}/content_publishing_limit", fields="config,quota_usage", access_token=tok))
+          a, s = os.environ.get("META_APP_ID","").strip(), os.environ.get("META_APP_SECRET","").strip()
+          if a and s and tok.startswith("EAA"):
+              d = get("https://graph.facebook.com/v25.0/debug_token", input_token=tok, access_token=f"{a}|{s}").get("data", {})
+              print("token:", {k: d.get(k) for k in ("is_valid","type","application","expires_at","data_access_expires_at","scopes","error")})
+              print("app:", get(f"https://graph.facebook.com/v25.0/{a}", fields="name,restrictions,app_domains", access_token=f"{a}|{s}"))
+          PY
