@@ -2,45 +2,114 @@
 
 Openverse files are CC0 (no attribution needed); listed anyway.
 
-- `bark/01.wav`: one dog bark by earshot (made in code) (earshot) 
-- `beep/01.wav`: a short electronic beep by earshot (made in code) (earshot) 
-- `bell/01.wav`: one deep church bell strike by earshot (made in code) (earshot) 
-- `bikebell/01.wav`: a bicycle bell ring ring by earshot (made in code) (earshot) 
-- `boing/01.wav`: a cartoon spring boing by earshot (made in code) (earshot) 
-- `chomp/01.wav`: a cartoon chomp bite by earshot (made in code) (earshot) 
-- `clap/01.wav`: one hand clap by earshot (made in code) (earshot) 
-- `click/01.wav`: a small mechanical click by earshot (made in code) (earshot) 
-- `clink/01.wav`: two glasses clinking by earshot (made in code) (earshot) 
-- `crickets/01.wav`: crickets at night by earshot (made in code) (earshot) 
-- `crowd/01.wav`: a small crowd cheering by earshot (made in code) (earshot) 
-- `crunch/01.wav`: a crunchy bite of an apple by earshot (made in code) (earshot) 
-- `ding/01.wav`: a single clear ding of a small bell by earshot (made in code) (earshot) 
-- `fire/01.wav`: a crackling fire by earshot (made in code) (earshot) 
-- `flap/01.wav`: big wings flapping by earshot (made in code) (earshot) 
-- `hit/01.wav`: a punchy impact hit by earshot (made in code) (earshot) 
-- `honk/01.wav`: a short car horn honk by earshot (made in code) (earshot) 
-- `kaching/01.wav`: a cash register ka-ching by earshot (made in code) (earshot) 
-- `kick/01.wav`: a heavy thud by earshot (made in code) (earshot) 
-- `knock/01.wav`: two knocks on a wooden door by earshot (made in code) (earshot) 
+- `bark/01.wav`: Single Dog Bark by kwahmah_02 (openverse) https://freesound.org/people/kwahmah_02/sounds/277058
+- `bark/02.wav`: Dog Bark 3.wav by esperri (openverse) https://freesound.org/people/esperri/sounds/118963
+- `bark/03.wav`: Dog Bark 1.wav by esperri (openverse) https://freesound.org/people/esperri/sounds/118961
+- `beep/01.wav`: Outtake Beep-1k.wav by slappy13 (openverse) https://freesound.org/people/slappy13/sounds/151779
+- `beep/02.wav`: Computer Beep by phatcorns (openverse) https://freesound.org/people/phatcorns/sounds/250104
+- `beep/03.wav`: Short Censor Beep by prueslove (openverse) https://freesound.org/people/prueslove/sounds/586975
+- `bell/01.wav`: Church bell Katwijk.wav by Ohrwurm (openverse) https://freesound.org/people/Ohrwurm/sounds/87593
+- `bell/02.wav`: 44 church bells by jnvrbs (openverse) https://freesound.org/people/jnvrbs/sounds/441083
+- `bell/03.wav`: Church Bell 1 by nomiqbomi (openverse) https://freesound.org/people/nomiqbomi/sounds/578543
+- `bikebell/01.wav`: bike bell by Ian_G (openverse) https://freesound.org/people/Ian_G/sounds/547408
+- `bikebell/02.wav`: Bicycle Bell C6.wav by gis_sweden (openverse) https://freesound.org/people/gis_sweden/sounds/536554
+- `bikebell/03.wav`: Bikebell2.wav by RoofDog (openverse) https://freesound.org/people/RoofDog/sounds/78970
+- `boing/01.wav`: Boing Spring Mouth harp downward 1.wav by pan14 (openverse) https://freesound.org/people/pan14/sounds/334031
+- `boing/02.wav`: Funny Boing by se2001 (openverse) https://freesound.org/people/se2001/sounds/543641
+- `boing/03.wav`: boing 2.wav by AuDRoger (openverse) https://freesound.org/people/AuDRoger/sounds/471152
+- `chomp/01.wav`: carrotnom.wav by j1987 (openverse) https://freesound.org/people/j1987/sounds/106392
+- `chomp/02.wav`: Eat_Crunchy.mp3 by schoman3 (openverse) https://freesound.org/people/schoman3/sounds/507453
+- `chomp/03.wav`: Crispy bite by JoMungus (openverse) https://freesound.org/people/JoMungus/sounds/718593
+- `clap/01.wav`: Clap-12.wav by Sorinious_Genious (openverse) https://freesound.org/people/Sorinious_Genious/sounds/561106
+- `clap/02.wav`: Single Clap or Loud Slap to the Face.wav by NicholasJudy567 (openverse) https://freesound.org/people/NicholasJudy567/sounds/673904
+- `clap/03.wav`: so right_Clap.wav by letnothingdie (openverse) https://freesound.org/people/letnothingdie/sounds/105337
+- `click/01.wav`: UI Button Click by benzix2 (openverse) https://freesound.org/people/benzix2/sounds/467951
+- `click/02.wav`: game menu click by Leszek_Szary (openverse) https://freesound.org/people/Leszek_Szary/sounds/133278
+- `click/03.wav`: Click Tick.wav by malle99 (openverse) https://freesound.org/people/malle99/sounds/384187
+- `clink/01.wav`: glass; clink; cheers .wav by viwright2112 (openverse) https://freesound.org/people/viwright2112/sounds/630377
+- `clink/02.wav`: Empty Beer Bottles Clinking, Clanking.wav by Fugeni (openverse) https://freesound.org/people/Fugeni/sounds/416288
+- `clink/03.wav`: Glass Bottle Clink by twohoursago (openverse) https://freesound.org/people/twohoursago/sounds/135039
+- `crickets/01.wav`: Cricket by Ev-Dawg (openverse) https://freesound.org/people/Ev-Dawg/sounds/337435
+- `crickets/02.wav`: cricket.wav by ceich93 (openverse) https://freesound.org/people/ceich93/sounds/263865
+- `crickets/03.wav`: Owl in Arkansas Backyard 01 by gfrog (openverse) https://freesound.org/people/gfrog/sounds/157870
+- `crowd/01.wav`: Crowd Cheer 4 by Krizin (openverse) https://freesound.org/people/Krizin/sounds/651640
+- `crowd/02.wav`: Crowd cheering at parade by SoundsAreGr8 (openverse) https://freesound.org/people/SoundsAreGr8/sounds/340965
+- `crowd/03.wav`: Crowd cheering at parade by SoundsAreGr8 (openverse) https://freesound.org/people/SoundsAreGr8/sounds/340963
+- `crunch/01.wav`: Crunch 2.wav by deleted_user_3277771 (openverse) https://freesound.org/people/deleted_user_3277771/sounds/176543
+- `crunch/02.wav`: Crunch by steenish (openverse) https://freesound.org/people/steenish/sounds/528962
+- `crunch/03.wav`: Plastic Crunch by dslrguide (openverse) https://freesound.org/people/dslrguide/sounds/321486
+- `ding/01.wav`: correct by ertfelda (openverse) https://freesound.org/people/ertfelda/sounds/243701
+- `ding/02.wav`: sqeeeek_bell_ting1.wav by sqeeeek (openverse) https://freesound.org/people/sqeeeek/sounds/237106
+- `ding/03.wav`: ding2.wav by MashedTatoes2 (openverse) https://freesound.org/people/MashedTatoes2/sounds/515643
+- `fire/01.wav`: cig_extinguish.wav by the_semen_incident (openverse) https://freesound.org/people/the_semen_incident/sounds/155660
+- `fire/02.wav`: Match Sizzle 02 by squareal (openverse) https://freesound.org/people/squareal/sounds/237407
+- `fire/03.wav`: Fire Crackling by AntumDeluge (openverse) https://freesound.org/people/AntumDeluge/sounds/188038
+- `flap/01.wav`: short pigeon wing flap by zouzmusic (openverse) https://freesound.org/people/zouzmusic/sounds/414671
+- `flap/02.wav`: Bird Flap B 05.wav by deleted_user_2104797 (openverse) https://freesound.org/people/deleted_user_2104797/sounds/330967
+- `flap/03.wav`: Bird Flap B 03.wav by deleted_user_2104797 (openverse) https://freesound.org/people/deleted_user_2104797/sounds/330964
+- `hit/01.wav`: Slap 2 (clean) by peridactyloptrix (openverse) https://freesound.org/people/peridactyloptrix/sounds/209764
+- `hit/02.wav`: Blocking Arm With Hand by mmasonghi (openverse) https://freesound.org/people/mmasonghi/sounds/321810
+- `hit/03.wav`: Dull Decompression Punch Impact Explodes 96kHz by qubodup (openverse) https://freesound.org/people/qubodup/sounds/71274
+- `honk/01.wav`: Car horn short.wav by spurioustransients (openverse) https://freesound.org/people/spurioustransients/sounds/534926
+- `honk/02.wav`: Car Horn.wav by BeatsbyCasper (openverse) https://freesound.org/people/BeatsbyCasper/sounds/170243
+- `honk/03.wav`: Car horn long.wav by spurioustransients (openverse) https://freesound.org/people/spurioustransients/sounds/534927
+- `kaching/01.wav`: Computer Beep by phatcorns (openverse) https://freesound.org/people/phatcorns/sounds/250104
+- `kaching/02.wav`: Mechanical1.wav by BMacZero (openverse) https://freesound.org/people/BMacZero/sounds/94120
+- `kaching/03.wav`: Cash register by MaoDin204 (openverse) https://freesound.org/people/MaoDin204/sounds/721774
+- `kick/01.wav`: Light Body thud (on clothing) by JonasTisell (openverse) https://freesound.org/people/JonasTisell/sounds/496187
+- `kick/02.wav`: Thud3.wav by BMacZero (openverse) https://freesound.org/people/BMacZero/sounds/96138
+- `kick/03.wav`: Thud2.wav by BMacZero (openverse) https://freesound.org/people/BMacZero/sounds/96137
+- `knock/01.wav`: Door Knocking by rcproductions54 (openverse) https://freesound.org/people/rcproductions54/sounds/265044
+- `knock/02.wav`: Door knock (Slow) by Terry93D (openverse) https://freesound.org/people/Terry93D/sounds/342551
+- `knock/03.wav`: Door knock (Hurried) by Terry93D (openverse) https://freesound.org/people/Terry93D/sounds/342552
 - `pop/01.wav`: Pop 02.wav by MATRIXXX_ (openverse) https://freesound.org/people/MATRIXXX_/sounds/506545
 - `pop/02.wav`: Pop 01.wav by MATRIXXX_ (openverse) https://freesound.org/people/MATRIXXX_/sounds/506546
 - `pop/03.wav`: cartoon pop or drip by AlaskaRobotics (openverse) https://freesound.org/people/AlaskaRobotics/sounds/221091
-- `rise/01.wav`: a rising whoosh riser by earshot (made in code) (earshot) 
-- `roar/01.wav`: a big monster roar by earshot (made in code) (earshot) 
-- `scratch/01.wav`: a vinyl record scratch by earshot (made in code) (earshot) 
-- `slam/01.wav`: a door slamming shut by earshot (made in code) (earshot) 
-- `slideup/01.wav`: a slide whistle going up by earshot (made in code) (earshot) 
-- `slidewhistle/01.wav`: a slide whistle going down by earshot (made in code) (earshot) 
-- `sparkle/01.wav`: a magical twinkling sparkle chime by earshot (made in code) (earshot) 
-- `splash/01.wav`: a water splash by earshot (made in code) (earshot) 
-- `squeak/01.wav`: a rubber toy squeak by earshot (made in code) (earshot) 
-- `step/01.wav`: one footstep on pavement by earshot (made in code) (earshot) 
-- `swish/01.wav`: a quick light swish of cloth by earshot (made in code) (earshot) 
-- `tear/01.wav`: a sheet of paper tearing by earshot (made in code) (earshot) 
-- `tick/01.wav`: one clock tick by earshot (made in code) (earshot) 
+- `rise/01.wav`: Energy Riser by magnuswaker (openverse) https://freesound.org/people/magnuswaker/sounds/522095
+- `rise/02.wav`: Riser by Rizzard (openverse) https://freesound.org/people/Rizzard/sounds/561207
+- `rise/03.wav`: Metallic Horror Riser FX.wav by eldiariosonoro_ (openverse) https://freesound.org/people/eldiariosonoro_/sounds/545798
+- `roar/01.wav`: Robotic Monster Roar by ItsThatRoboGuy (openverse) https://freesound.org/people/ItsThatRoboGuy/sounds/528772
+- `roar/02.wav`: monster roar in distance.mp3 by Chobiboko (openverse) https://freesound.org/people/Chobiboko/sounds/261147
+- `roar/03.wav`: Monster roar by colorsCrimsonTears (openverse) https://freesound.org/people/colorsCrimsonTears/sounds/537883
+- `scratch/01.wav`: record_scratch.wav by ludvique (openverse) https://freesound.org/people/ludvique/sounds/71853
+- `scratch/02.wav`: Record Scratch #4 by musicvision31 (openverse) https://freesound.org/people/musicvision31/sounds/431777
+- `scratch/03.wav`: Record Scratch #2 by musicvision31 (openverse) https://freesound.org/people/musicvision31/sounds/431773
+- `slam/01.wav`: Car Door Slam by mandymatz (openverse) https://freesound.org/people/mandymatz/sounds/424031
+- `slam/02.wav`: oven door slam by thebraindrinker (openverse) https://freesound.org/people/thebraindrinker/sounds/268757
+- `slam/03.wav`: Door Slam 01 by chaosportal (openverse) https://freesound.org/people/chaosportal/sounds/137083
+- `slideup/01.wav`: Cartoon flute 012.wav by josefpres (openverse) https://freesound.org/people/josefpres/sounds/690012
+- `slideup/02.wav`: Cartoon flute 013.wav by josefpres (openverse) https://freesound.org/people/josefpres/sounds/690023
+- `slideup/03.wav`: Cartoon flute 007.wav by josefpres (openverse) https://freesound.org/people/josefpres/sounds/688830
+- `slidewhistle/01.wav`: Cartoon flute 012.wav by josefpres (openverse) https://freesound.org/people/josefpres/sounds/690012
+- `slidewhistle/02.wav`: Cartoon flute 013.wav by josefpres (openverse) https://freesound.org/people/josefpres/sounds/690023
+- `slidewhistle/03.wav`: Cartoon flute 007.wav by josefpres (openverse) https://freesound.org/people/josefpres/sounds/688830
+- `sparkle/01.wav`: Menu FX 03 (normal).wav by Nightflame (openverse) https://freesound.org/people/Nightflame/sounds/422514
+- `sparkle/02.wav`: Menu FX 03 (descending).wav by Nightflame (openverse) https://freesound.org/people/Nightflame/sounds/422515
+- `sparkle/03.wav`: Menu FX 01 by Nightflame (openverse) https://freesound.org/people/Nightflame/sounds/397604
+- `splash/01.wav`: water splash 2.wav by VacekH (openverse) https://freesound.org/people/VacekH/sounds/189499
+- `splash/02.wav`: Water splash (.wav) by zxin (openverse) https://freesound.org/people/zxin/sounds/381243
+- `splash/03.wav`: Water Splash by alegemaate (openverse) https://freesound.org/people/alegemaate/sounds/364700
+- `squeak/01.wav`: Rubber Shoe Squeak.wav by baidonovan (openverse) https://freesound.org/people/baidonovan/sounds/187343
+- `squeak/02.wav`: Rubber squeeze 1.wav by deleted_user_2104797 (openverse) https://freesound.org/people/deleted_user_2104797/sounds/330246
+- `squeak/03.wav`: Window Opening Squeaks Slide.wav by RutgerMuller (openverse) https://freesound.org/people/RutgerMuller/sounds/51047
+- `step/01.wav`: concrete footstep 4 by Yoyodaman234 (openverse) https://freesound.org/people/Yoyodaman234/sounds/166506
+- `step/02.wav`: Footstep on Stone by sgossner (openverse) https://freesound.org/people/sgossner/sounds/197778
+- `step/03.wav`: concrete footstep 3 by Yoyodaman234 (openverse) https://freesound.org/people/Yoyodaman234/sounds/166507
+- `swish/01.wav`: Quick Swish by deleted_user_6479820 (openverse) https://freesound.org/people/deleted_user_6479820/sounds/388004
+- `swish/02.wav`: Swish 5 by ihitokage (openverse) https://freesound.org/people/ihitokage/sounds/395368
+- `swish/03.wav`: swish Bamboo pole w insect net 11.wav by ra_gun (openverse) https://freesound.org/people/ra_gun/sounds/75543
+- `tear/01.wav`: Packaging Paper Tear Short.wav by afleetingspeck (openverse) https://freesound.org/people/afleetingspeck/sounds/140461
+- `tear/02.wav`: Duct Tape 2 by _natiKatz (openverse) https://freesound.org/people/_natiKatz/sounds/223374
+- `tear/03.wav`: rustle.paper_Tear_9.aif by batchku (openverse) https://freesound.org/people/batchku/sounds/10428
+- `tick/01.wav`: SFX Ambiance: Clock Tick by trullilulli (openverse) https://freesound.org/people/trullilulli/sounds/422642
+- `tick/02.wav`: clock-tick-01.flac by pbimal (openverse) https://freesound.org/people/pbimal/sounds/534094
+- `tick/03.wav`: Clock Tick (Tik Tak) by KaosMakinesi (openverse) https://freesound.org/people/KaosMakinesi/sounds/403001
 - `whoosh/01.wav`: Swipe Whoosh by qubodup (openverse) https://freesound.org/people/qubodup/sounds/60007
 - `whoosh/02.wav`: Swosh swoosh whoosh air sound, free, high quality by qubodup (openverse) https://freesound.org/people/qubodup/sounds/60026
 - `whoosh/03.wav`: 13th Whoosh Swing Sound by qubodup (openverse) https://freesound.org/people/qubodup/sounds/60000
-- `wind/01.wav`: a gust of wind by earshot (made in code) (earshot) 
-- `womp/01.wav`: a sad trombone womp womp by earshot (made in code) (earshot) 
-- `yip/01.wav`: a small dog yip by earshot (made in code) (earshot) 
+- `wind/01.wav`: blowing.wav by helhel (openverse) https://freesound.org/people/helhel/sounds/346237
+- `wind/02.wav`: whoosh_short_low.wav by DJT4NN3R (openverse) https://freesound.org/people/DJT4NN3R/sounds/449992
+- `wind/03.wav`: whoosh_med_high by DJT4NN3R (openverse) https://freesound.org/people/DJT4NN3R/sounds/449988
+- `womp/01.wav`: horn_fail_wahwah_1.wav by TaranP (openverse) https://freesound.org/people/TaranP/sounds/362206
+- `womp/02.wav`: wah wah sad trombone.wav by kirbydx (openverse) https://freesound.org/people/kirbydx/sounds/175409
+- `yip/01.wav`: Small dog bark by giddster (openverse) https://freesound.org/people/giddster/sounds/484297

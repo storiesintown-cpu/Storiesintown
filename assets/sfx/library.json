@@ -66,325 +66,1123 @@
   "swish": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a quick light swish of cloth",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "8a5c48e4-7d00-495d-ba62-a51fa844905c",
+      "title": "Quick Swish",
+      "creator": "deleted_user_6479820",
+      "license": "cc0",
+      "page": "https://freesound.org/people/deleted_user_6479820/sounds/388004",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "45227812-7d9d-46f2-8ac5-50a3b6737f52",
+      "title": "Swish 5",
+      "creator": "ihitokage",
+      "license": "cc0",
+      "page": "https://freesound.org/people/ihitokage/sounds/395368",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "807f96ed-cc31-4a1f-97cf-b5db57b13a3b",
+      "title": "swish Bamboo pole w insect net 11.wav",
+      "creator": "ra_gun",
+      "license": "cc0",
+      "page": "https://freesound.org/people/ra_gun/sounds/75543",
+      "provider": "freesound"
     }
   ],
   "sparkle": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a magical twinkling sparkle chime",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "6cadd7ed-f1ff-4b23-827c-6a7077cbd1e6",
+      "title": "Menu FX 03 (normal).wav",
+      "creator": "Nightflame",
+      "license": "cc0",
+      "page": "https://freesound.org/people/Nightflame/sounds/422514",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "2e1ea9cc-1869-4400-abee-35da0d829d27",
+      "title": "Menu FX 03 (descending).wav",
+      "creator": "Nightflame",
+      "license": "cc0",
+      "page": "https://freesound.org/people/Nightflame/sounds/422515",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "0aa006ed-7b29-405a-930a-5cc971914795",
+      "title": "Menu FX 01",
+      "creator": "Nightflame",
+      "license": "cc0",
+      "page": "https://freesound.org/people/Nightflame/sounds/397604",
+      "provider": "freesound"
     }
   ],
   "ding": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a single clear ding of a small bell",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "bc148168-b7db-476f-9a79-47c39d2ba30c",
+      "title": "correct",
+      "creator": "ertfelda",
+      "license": "cc0",
+      "page": "https://freesound.org/people/ertfelda/sounds/243701",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "741bb1d4-6ec1-428a-adaf-81091a53b568",
+      "title": "sqeeeek_bell_ting1.wav",
+      "creator": "sqeeeek",
+      "license": "cc0",
+      "page": "https://freesound.org/people/sqeeeek/sounds/237106",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "b30c8c3a-e3f7-48a6-99bd-fb1a243874ae",
+      "title": "ding2.wav",
+      "creator": "MashedTatoes2",
+      "license": "cc0",
+      "page": "https://freesound.org/people/MashedTatoes2/sounds/515643",
+      "provider": "freesound"
     }
   ],
   "bell": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "one deep church bell strike",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "821250b2-fb33-465c-a5bb-ecfc90dba1c1",
+      "title": "Church bell Katwijk.wav",
+      "creator": "Ohrwurm",
+      "license": "cc0",
+      "page": "https://freesound.org/people/Ohrwurm/sounds/87593",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "7de553fd-1a7d-4a9e-93d5-0609b77ec704",
+      "title": "44 church bells",
+      "creator": "jnvrbs",
+      "license": "cc0",
+      "page": "https://freesound.org/people/jnvrbs/sounds/441083",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "53b7e133-c844-4fac-b71e-c3346e8afc26",
+      "title": "Church Bell 1",
+      "creator": "nomiqbomi",
+      "license": "cc0",
+      "page": "https://freesound.org/people/nomiqbomi/sounds/578543",
+      "provider": "freesound"
     }
   ],
   "bikebell": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a bicycle bell ring ring",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "4fd43de4-1861-4738-a016-07e7a9dc3820",
+      "title": "bike bell",
+      "creator": "Ian_G",
+      "license": "cc0",
+      "page": "https://freesound.org/people/Ian_G/sounds/547408",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "c6e5438a-e933-46c8-9b4c-09d09d9dd851",
+      "title": "Bicycle Bell C6.wav",
+      "creator": "gis_sweden",
+      "license": "cc0",
+      "page": "https://freesound.org/people/gis_sweden/sounds/536554",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "65d515db-b34d-49db-9dc9-e750b299d053",
+      "title": "Bikebell2.wav",
+      "creator": "RoofDog",
+      "license": "cc0",
+      "page": "https://freesound.org/people/RoofDog/sounds/78970",
+      "provider": "freesound"
     }
   ],
   "boing": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a cartoon spring boing",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "52bfa506-9f51-4a6d-aa37-8425731d8351",
+      "title": "Boing Spring Mouth harp downward 1.wav",
+      "creator": "pan14",
+      "license": "cc0",
+      "page": "https://freesound.org/people/pan14/sounds/334031",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "8b3a5d49-0c95-4c64-9de5-14ca59027e9c",
+      "title": "Funny Boing",
+      "creator": "se2001",
+      "license": "cc0",
+      "page": "https://freesound.org/people/se2001/sounds/543641",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "b9188650-7c1c-48b4-9b30-62fcd5904929",
+      "title": "boing 2.wav",
+      "creator": "AuDRoger",
+      "license": "cc0",
+      "page": "https://freesound.org/people/AuDRoger/sounds/471152",
+      "provider": "freesound"
     }
   ],
   "womp": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a sad trombone womp womp",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "d5076774-f039-4d3d-9e1a-fb5b327ecb1f",
+      "title": "horn_fail_wahwah_1.wav",
+      "creator": "TaranP",
+      "license": "cc0",
+      "page": "https://freesound.org/people/TaranP/sounds/362206",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "8541b72b-f50e-496f-a2bb-5422fdb43258",
+      "title": "wah wah sad trombone.wav",
+      "creator": "kirbydx",
+      "license": "cc0",
+      "page": "https://freesound.org/people/kirbydx/sounds/175409",
+      "provider": "freesound"
     }
   ],
   "honk": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a short car horn honk",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "2fd9d807-4293-4069-ae1e-3e8986b1184b",
+      "title": "Car horn short.wav",
+      "creator": "spurioustransients",
+      "license": "cc0",
+      "page": "https://freesound.org/people/spurioustransients/sounds/534926",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "2c7c38ae-8c54-4210-9b8b-512bd13201ca",
+      "title": "Car Horn.wav",
+      "creator": "BeatsbyCasper",
+      "license": "cc0",
+      "page": "https://freesound.org/people/BeatsbyCasper/sounds/170243",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "d5c755d2-3afd-4c41-9a0f-323f241be33d",
+      "title": "Car horn long.wav",
+      "creator": "spurioustransients",
+      "license": "cc0",
+      "page": "https://freesound.org/people/spurioustransients/sounds/534927",
+      "provider": "freesound"
     }
   ],
   "beep": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a short electronic beep",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "ff071be3-b0d0-4f5c-96a4-fe8a5adb66ec",
+      "title": "Outtake Beep-1k.wav",
+      "creator": "slappy13",
+      "license": "cc0",
+      "page": "https://freesound.org/people/slappy13/sounds/151779",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "5aad1533-1fcb-45cd-899b-c7617dca133e",
+      "title": "Computer Beep",
+      "creator": "phatcorns",
+      "license": "cc0",
+      "page": "https://freesound.org/people/phatcorns/sounds/250104",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "13cc6d79-3cfc-4009-ae3e-f36dbd86b12f",
+      "title": "Short Censor Beep",
+      "creator": "prueslove",
+      "license": "cc0",
+      "page": "https://freesound.org/people/prueslove/sounds/586975",
+      "provider": "freesound"
     }
   ],
   "kaching": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a cash register ka-ching",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "5aad1533-1fcb-45cd-899b-c7617dca133e",
+      "title": "Computer Beep",
+      "creator": "phatcorns",
+      "license": "cc0",
+      "page": "https://freesound.org/people/phatcorns/sounds/250104",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "26256852-2af6-4c64-93d8-06a8af479718",
+      "title": "Mechanical1.wav",
+      "creator": "BMacZero",
+      "license": "cc0",
+      "page": "https://freesound.org/people/BMacZero/sounds/94120",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "deafdf72-1f73-4d0a-a849-356212e09e83",
+      "title": "Cash register",
+      "creator": "MaoDin204",
+      "license": "cc0",
+      "page": "https://freesound.org/people/MaoDin204/sounds/721774",
+      "provider": "freesound"
     }
   ],
   "scratch": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a vinyl record scratch",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "991b53d5-d94f-4bf2-942e-ed54257d3e0a",
+      "title": "record_scratch.wav",
+      "creator": "ludvique",
+      "license": "cc0",
+      "page": "https://freesound.org/people/ludvique/sounds/71853",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "4a313d5d-4a68-43a8-99fa-e185e9909460",
+      "title": "Record Scratch #4",
+      "creator": "musicvision31",
+      "license": "cc0",
+      "page": "https://freesound.org/people/musicvision31/sounds/431777",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "74af6cc9-7370-4104-901b-cbe3b3af1ac4",
+      "title": "Record Scratch #2",
+      "creator": "musicvision31",
+      "license": "cc0",
+      "page": "https://freesound.org/people/musicvision31/sounds/431773",
+      "provider": "freesound"
     }
   ],
   "squeak": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a rubber toy squeak",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "1d8adf7a-8287-48ce-ab06-7fd922f2a26e",
+      "title": "Rubber Shoe Squeak.wav",
+      "creator": "baidonovan",
+      "license": "cc0",
+      "page": "https://freesound.org/people/baidonovan/sounds/187343",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "4690b0a9-43dd-40f6-82e6-c9bf3bc05d8c",
+      "title": "Rubber squeeze 1.wav",
+      "creator": "deleted_user_2104797",
+      "license": "cc0",
+      "page": "https://freesound.org/people/deleted_user_2104797/sounds/330246",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "e579f738-41b6-417c-80da-5e6930b9c212",
+      "title": "Window Opening Squeaks Slide.wav",
+      "creator": "RutgerMuller",
+      "license": "cc0",
+      "page": "https://freesound.org/people/RutgerMuller/sounds/51047",
+      "provider": "freesound"
     }
   ],
   "knock": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "two knocks on a wooden door",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "8a90e63b-2210-4ef6-b13d-07cc6b8afea4",
+      "title": "Door Knocking",
+      "creator": "rcproductions54",
+      "license": "cc0",
+      "page": "https://freesound.org/people/rcproductions54/sounds/265044",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "0fd23577-0a83-43a3-93a3-23057e7731ff",
+      "title": "Door knock (Slow)",
+      "creator": "Terry93D",
+      "license": "cc0",
+      "page": "https://freesound.org/people/Terry93D/sounds/342551",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "7f0a04a7-0d69-4651-bd8c-e6f192439bb6",
+      "title": "Door knock (Hurried)",
+      "creator": "Terry93D",
+      "license": "cc0",
+      "page": "https://freesound.org/people/Terry93D/sounds/342552",
+      "provider": "freesound"
     }
   ],
   "slam": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a door slamming shut",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "db3d6adc-88d1-4021-8b78-17b5ad8026ce",
+      "title": "Car Door Slam",
+      "creator": "mandymatz",
+      "license": "cc0",
+      "page": "https://freesound.org/people/mandymatz/sounds/424031",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "7f163b1a-edcc-4a64-950d-a184f3c8e221",
+      "title": "oven door slam",
+      "creator": "thebraindrinker",
+      "license": "cc0",
+      "page": "https://freesound.org/people/thebraindrinker/sounds/268757",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "6a07b95a-4b21-415c-8911-49ec7cb2a39e",
+      "title": "Door Slam 01",
+      "creator": "chaosportal",
+      "license": "cc0",
+      "page": "https://freesound.org/people/chaosportal/sounds/137083",
+      "provider": "freesound"
     }
   ],
   "click": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a small mechanical click",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "d3ab488b-dee1-4c40-89ab-67837664b616",
+      "title": "UI Button Click",
+      "creator": "benzix2",
+      "license": "cc0",
+      "page": "https://freesound.org/people/benzix2/sounds/467951",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "bd5982c0-7186-484f-84c1-16635633f3c3",
+      "title": "game menu click",
+      "creator": "Leszek_Szary",
+      "license": "cc0",
+      "page": "https://freesound.org/people/Leszek_Szary/sounds/133278",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "a1e70c65-8528-4b76-98e0-f09f815f7207",
+      "title": "Click Tick.wav",
+      "creator": "malle99",
+      "license": "cc0",
+      "page": "https://freesound.org/people/malle99/sounds/384187",
+      "provider": "freesound"
     }
   ],
   "clink": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "two glasses clinking",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "8ffcd648-e819-421b-992f-4fc55eee3d8f",
+      "title": "glass; clink; cheers .wav",
+      "creator": "viwright2112",
+      "license": "cc0",
+      "page": "https://freesound.org/people/viwright2112/sounds/630377",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "ad7065d6-247a-4d3e-adbe-94c7b9119024",
+      "title": "Empty Beer Bottles Clinking, Clanking.wav",
+      "creator": "Fugeni",
+      "license": "cc0",
+      "page": "https://freesound.org/people/Fugeni/sounds/416288",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "6230e0eb-b633-46d4-800a-674c322c2b75",
+      "title": "Glass Bottle Clink",
+      "creator": "twohoursago",
+      "license": "cc0",
+      "page": "https://freesound.org/people/twohoursago/sounds/135039",
+      "provider": "freesound"
     }
   ],
   "crowd": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a small crowd cheering",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "95485baf-98a7-43ad-9315-c608fddd9492",
+      "title": "Crowd Cheer 4",
+      "creator": "Krizin",
+      "license": "cc0",
+      "page": "https://freesound.org/people/Krizin/sounds/651640",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "c3c29fab-5aac-4863-8b95-6fa3d63b29e3",
+      "title": "Crowd cheering at parade",
+      "creator": "SoundsAreGr8",
+      "license": "cc0",
+      "page": "https://freesound.org/people/SoundsAreGr8/sounds/340965",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "bba79274-8daa-45d3-afda-e04692c391ad",
+      "title": "Crowd cheering at parade",
+      "creator": "SoundsAreGr8",
+      "license": "cc0",
+      "page": "https://freesound.org/people/SoundsAreGr8/sounds/340963",
+      "provider": "freesound"
     }
   ],
   "roar": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a big monster roar",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "40cf9400-64c3-42ea-afcd-28d376ec58bc",
+      "title": "Robotic Monster Roar",
+      "creator": "ItsThatRoboGuy",
+      "license": "cc0",
+      "page": "https://freesound.org/people/ItsThatRoboGuy/sounds/528772",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "d50358b7-4138-4692-8fa5-3266c5026ac5",
+      "title": "monster roar in distance.mp3",
+      "creator": "Chobiboko",
+      "license": "cc0",
+      "page": "https://freesound.org/people/Chobiboko/sounds/261147",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "7adb54d4-56c3-48f6-8e67-f4a117e8c680",
+      "title": "Monster roar",
+      "creator": "colorsCrimsonTears",
+      "license": "cc0",
+      "page": "https://freesound.org/people/colorsCrimsonTears/sounds/537883",
+      "provider": "freesound"
     }
   ],
   "crunch": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a crunchy bite of an apple",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "6b2611c5-9620-4810-8b2e-3cd311e08241",
+      "title": "Crunch 2.wav",
+      "creator": "deleted_user_3277771",
+      "license": "cc0",
+      "page": "https://freesound.org/people/deleted_user_3277771/sounds/176543",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "f886eb6e-ad0b-4257-a17c-aff4afa3183d",
+      "title": "Crunch",
+      "creator": "steenish",
+      "license": "cc0",
+      "page": "https://freesound.org/people/steenish/sounds/528962",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "b784f178-6d46-4c9a-97bf-ee7e08def659",
+      "title": "Plastic Crunch",
+      "creator": "dslrguide",
+      "license": "cc0",
+      "page": "https://freesound.org/people/dslrguide/sounds/321486",
+      "provider": "freesound"
     }
   ],
   "chomp": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a cartoon chomp bite",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "9509eab5-a85f-4320-b1f2-ddc309e74ab1",
+      "title": "carrotnom.wav",
+      "creator": "j1987",
+      "license": "cc0",
+      "page": "https://freesound.org/people/j1987/sounds/106392",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "e7c6241e-00ef-4537-9429-40d8716f62b3",
+      "title": "Eat_Crunchy.mp3",
+      "creator": "schoman3",
+      "license": "cc0",
+      "page": "https://freesound.org/people/schoman3/sounds/507453",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "2fa393c6-c5c3-4583-97e3-d846319ac000",
+      "title": "Crispy bite",
+      "creator": "JoMungus",
+      "license": "cc0",
+      "page": "https://freesound.org/people/JoMungus/sounds/718593",
+      "provider": "freesound"
     }
   ],
   "tear": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a sheet of paper tearing",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "22441eb4-6264-4633-b814-fe958babc127",
+      "title": "Packaging Paper Tear Short.wav",
+      "creator": "afleetingspeck",
+      "license": "cc0",
+      "page": "https://freesound.org/people/afleetingspeck/sounds/140461",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "d4494950-fcc5-4584-9cc7-381922985e50",
+      "title": "Duct Tape 2",
+      "creator": "_natiKatz",
+      "license": "cc0",
+      "page": "https://freesound.org/people/_natiKatz/sounds/223374",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "72646164-3012-44d3-82e5-7a4eff094811",
+      "title": "rustle.paper_Tear_9.aif",
+      "creator": "batchku",
+      "license": "cc0",
+      "page": "https://freesound.org/people/batchku/sounds/10428",
+      "provider": "freesound"
     }
   ],
   "bark": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "one dog bark",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "e7f5374d-361a-4881-a662-bbeee8a2f029",
+      "title": "Single Dog Bark",
+      "creator": "kwahmah_02",
+      "license": "cc0",
+      "page": "https://freesound.org/people/kwahmah_02/sounds/277058",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "1016489b-3a82-4225-88ef-1936d93eae4e",
+      "title": "Dog Bark 3.wav",
+      "creator": "esperri",
+      "license": "cc0",
+      "page": "https://freesound.org/people/esperri/sounds/118963",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "83858de6-79ef-444f-a87a-485d773498ee",
+      "title": "Dog Bark 1.wav",
+      "creator": "esperri",
+      "license": "cc0",
+      "page": "https://freesound.org/people/esperri/sounds/118961",
+      "provider": "freesound"
     }
   ],
   "yip": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a small dog yip",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "13703b80-d1e9-4d61-ae37-fb5c833f0504",
+      "title": "Small dog bark",
+      "creator": "giddster",
+      "license": "cc0",
+      "page": "https://freesound.org/people/giddster/sounds/484297",
+      "provider": "freesound"
     }
   ],
   "flap": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "big wings flapping",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "cc46e8c4-cdd8-4927-9296-f5454a42b188",
+      "title": "short pigeon wing flap",
+      "creator": "zouzmusic",
+      "license": "cc0",
+      "page": "https://freesound.org/people/zouzmusic/sounds/414671",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "6c4fca4d-6bb6-47bf-97fb-c56c6fb97698",
+      "title": "Bird Flap B 05.wav",
+      "creator": "deleted_user_2104797",
+      "license": "cc0",
+      "page": "https://freesound.org/people/deleted_user_2104797/sounds/330967",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "4e8e9bf7-3d21-404e-91c4-16e9de60be7b",
+      "title": "Bird Flap B 03.wav",
+      "creator": "deleted_user_2104797",
+      "license": "cc0",
+      "page": "https://freesound.org/people/deleted_user_2104797/sounds/330964",
+      "provider": "freesound"
     }
   ],
   "fire": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a crackling fire",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "75e910b5-d87c-47c5-a680-85251e93c62e",
+      "title": "cig_extinguish.wav",
+      "creator": "the_semen_incident",
+      "license": "cc0",
+      "page": "https://freesound.org/people/the_semen_incident/sounds/155660",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "8df3561a-841b-4347-a734-905e22408737",
+      "title": "Match Sizzle 02",
+      "creator": "squareal",
+      "license": "cc0",
+      "page": "https://freesound.org/people/squareal/sounds/237407",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "3c5c59e2-5bc8-4431-be4a-800a3a5a872b",
+      "title": "Fire Crackling",
+      "creator": "AntumDeluge",
+      "license": "cc0",
+      "page": "https://freesound.org/people/AntumDeluge/sounds/188038",
+      "provider": "freesound"
     }
   ],
   "tick": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "one clock tick",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "5cf38d44-253b-4932-855f-80270d11ecb5",
+      "title": "SFX Ambiance: Clock Tick",
+      "creator": "trullilulli",
+      "license": "cc0",
+      "page": "https://freesound.org/people/trullilulli/sounds/422642",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "14b2945e-2907-4d9d-9ca6-347700d457e8",
+      "title": "clock-tick-01.flac",
+      "creator": "pbimal",
+      "license": "cc0",
+      "page": "https://freesound.org/people/pbimal/sounds/534094",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "815ccec4-47ad-432a-bde7-791709e2e5de",
+      "title": "Clock Tick (Tik Tak)",
+      "creator": "KaosMakinesi",
+      "license": "cc0",
+      "page": "https://freesound.org/people/KaosMakinesi/sounds/403001",
+      "provider": "freesound"
     }
   ],
   "crickets": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "crickets at night",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "2b98a048-b427-49fd-b102-61518f595ca3",
+      "title": "Cricket",
+      "creator": "Ev-Dawg",
+      "license": "cc0",
+      "page": "https://freesound.org/people/Ev-Dawg/sounds/337435",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "77cee0d5-7bcc-42af-b64b-78f899624191",
+      "title": "cricket.wav",
+      "creator": "ceich93",
+      "license": "cc0",
+      "page": "https://freesound.org/people/ceich93/sounds/263865",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "092ab214-3e04-4ae1-aca6-ba963a9028e5",
+      "title": "Owl in Arkansas Backyard 01",
+      "creator": "gfrog",
+      "license": "cc0",
+      "page": "https://freesound.org/people/gfrog/sounds/157870",
+      "provider": "freesound"
     }
   ],
   "wind": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a gust of wind",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "e088fd7a-7476-440e-b0cb-a8f01edf039c",
+      "title": "blowing.wav",
+      "creator": "helhel",
+      "license": "cc0",
+      "page": "https://freesound.org/people/helhel/sounds/346237",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "45c2cda9-3b0b-401b-a495-e0a6b3c58d33",
+      "title": "whoosh_short_low.wav",
+      "creator": "DJT4NN3R",
+      "license": "cc0",
+      "page": "https://freesound.org/people/DJT4NN3R/sounds/449992",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "bb9ad6e5-1f9d-412a-98a3-f618edf403b7",
+      "title": "whoosh_med_high",
+      "creator": "DJT4NN3R",
+      "license": "cc0",
+      "page": "https://freesound.org/people/DJT4NN3R/sounds/449988",
+      "provider": "freesound"
     }
   ],
   "rise": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a rising whoosh riser",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "dd07153a-ca3d-4693-a6c8-fbe1338bce06",
+      "title": "Energy Riser",
+      "creator": "magnuswaker",
+      "license": "cc0",
+      "page": "https://freesound.org/people/magnuswaker/sounds/522095",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "96a9062b-be8d-42ae-aacc-f64d3a34294a",
+      "title": "Riser",
+      "creator": "Rizzard",
+      "license": "cc0",
+      "page": "https://freesound.org/people/Rizzard/sounds/561207",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "7549f802-9b46-40c2-8960-3895e29b72bb",
+      "title": "Metallic Horror Riser FX.wav",
+      "creator": "eldiariosonoro_",
+      "license": "cc0",
+      "page": "https://freesound.org/people/eldiariosonoro_/sounds/545798",
+      "provider": "freesound"
     }
   ],
   "slidewhistle": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a slide whistle going down",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "8ea4c0e2-6ea0-4555-8adb-46390bdd3c89",
+      "title": "Cartoon flute 012.wav",
+      "creator": "josefpres",
+      "license": "cc0",
+      "page": "https://freesound.org/people/josefpres/sounds/690012",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "071daac2-ed1f-4e05-8076-ed67bc877d6b",
+      "title": "Cartoon flute 013.wav",
+      "creator": "josefpres",
+      "license": "cc0",
+      "page": "https://freesound.org/people/josefpres/sounds/690023",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "047232bd-e9a6-4541-a44d-7ea36b129881",
+      "title": "Cartoon flute 007.wav",
+      "creator": "josefpres",
+      "license": "cc0",
+      "page": "https://freesound.org/people/josefpres/sounds/688830",
+      "provider": "freesound"
     }
   ],
   "slideup": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a slide whistle going up",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "8ea4c0e2-6ea0-4555-8adb-46390bdd3c89",
+      "title": "Cartoon flute 012.wav",
+      "creator": "josefpres",
+      "license": "cc0",
+      "page": "https://freesound.org/people/josefpres/sounds/690012",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "071daac2-ed1f-4e05-8076-ed67bc877d6b",
+      "title": "Cartoon flute 013.wav",
+      "creator": "josefpres",
+      "license": "cc0",
+      "page": "https://freesound.org/people/josefpres/sounds/690023",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "047232bd-e9a6-4541-a44d-7ea36b129881",
+      "title": "Cartoon flute 007.wav",
+      "creator": "josefpres",
+      "license": "cc0",
+      "page": "https://freesound.org/people/josefpres/sounds/688830",
+      "provider": "freesound"
     }
   ],
   "hit": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a punchy impact hit",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "147bef16-88b4-49ec-b5ef-4f1595377a5d",
+      "title": "Slap 2 (clean)",
+      "creator": "peridactyloptrix",
+      "license": "cc0",
+      "page": "https://freesound.org/people/peridactyloptrix/sounds/209764",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "d07f5bb7-a1fe-4d3a-89ad-ee86c548955b",
+      "title": "Blocking Arm With Hand",
+      "creator": "mmasonghi",
+      "license": "cc0",
+      "page": "https://freesound.org/people/mmasonghi/sounds/321810",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "0d3d3638-3431-4b66-9bec-1b1500f1e2c7",
+      "title": "Dull Decompression Punch Impact Explodes 96kHz",
+      "creator": "qubodup",
+      "license": "cc0",
+      "page": "https://freesound.org/people/qubodup/sounds/71274",
+      "provider": "freesound"
     }
   ],
   "kick": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a heavy thud",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "b9bc72e9-0f8a-41c3-aa7d-f1b69577966b",
+      "title": "Light Body thud (on clothing)",
+      "creator": "JonasTisell",
+      "license": "cc0",
+      "page": "https://freesound.org/people/JonasTisell/sounds/496187",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "d19dc776-93e2-4244-b252-09e0e7497b4f",
+      "title": "Thud3.wav",
+      "creator": "BMacZero",
+      "license": "cc0",
+      "page": "https://freesound.org/people/BMacZero/sounds/96138",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "65a5a67e-e9bf-4bc0-8abd-9789cfc2dea1",
+      "title": "Thud2.wav",
+      "creator": "BMacZero",
+      "license": "cc0",
+      "page": "https://freesound.org/people/BMacZero/sounds/96137",
+      "provider": "freesound"
     }
   ],
   "clap": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "one hand clap",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "95bd39fd-eca9-4004-bb95-7d0b77cd8ff6",
+      "title": "Clap-12.wav",
+      "creator": "Sorinious_Genious",
+      "license": "cc0",
+      "page": "https://freesound.org/people/Sorinious_Genious/sounds/561106",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "ad544d8d-5c89-44c6-8803-862f92bef912",
+      "title": "Single Clap or Loud Slap to the Face.wav",
+      "creator": "NicholasJudy567",
+      "license": "cc0",
+      "page": "https://freesound.org/people/NicholasJudy567/sounds/673904",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "ace50790-e989-4876-808f-41cf2d3f8e40",
+      "title": "so right_Clap.wav",
+      "creator": "letnothingdie",
+      "license": "cc0",
+      "page": "https://freesound.org/people/letnothingdie/sounds/105337",
+      "provider": "freesound"
     }
   ],
   "splash": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a water splash",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "8fa84d2a-9834-4c79-931b-8afb795c4219",
+      "title": "water splash 2.wav",
+      "creator": "VacekH",
+      "license": "cc0",
+      "page": "https://freesound.org/people/VacekH/sounds/189499",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "e14268ae-2f99-4582-9958-c38032db2324",
+      "title": "Water splash (.wav)",
+      "creator": "zxin",
+      "license": "cc0",
+      "page": "https://freesound.org/people/zxin/sounds/381243",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "40fae45f-e322-459f-9646-0fe0a9951ed5",
+      "title": "Water Splash",
+      "creator": "alegemaate",
+      "license": "cc0",
+      "page": "https://freesound.org/people/alegemaate/sounds/364700",
+      "provider": "freesound"
     }
   ],
   "step": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "one footstep on pavement",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "b7758ff8-0a90-4058-ba71-3faa0764b0b0",
+      "title": "concrete footstep 4",
+      "creator": "Yoyodaman234",
+      "license": "cc0",
+      "page": "https://freesound.org/people/Yoyodaman234/sounds/166506",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "00d4d028-3933-4423-9b91-f110a5d512e1",
+      "title": "Footstep on Stone",
+      "creator": "sgossner",
+      "license": "cc0",
+      "page": "https://freesound.org/people/sgossner/sounds/197778",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "5aa539ef-19c9-4c5f-a420-eb61e11cb35b",
+      "title": "concrete footstep 3",
+      "creator": "Yoyodaman234",
+      "license": "cc0",
+      "page": "https://freesound.org/people/Yoyodaman234/sounds/166507",
+      "provider": "freesound"
     }
   ]
 }
