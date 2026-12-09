@@ -86,11 +86,20 @@
       "message_id": 36,
       "title": "In this town, sleeping is illegal (Part 1/3)",
       "created": "2026-12-09T12:14:28+00:00"
+    },
+    {
+      "vid": "S0005_p1",
+      "story": "S0005",
+      "part": 1,
+      "seed": 0,
+      "message_id": 39,
+      "title": "In this town, every dog has a job. Except mine.",
+      "created": "2026-12-09T12:53:54+00:00"
     }
   ],
   "produced": {
     "2026-12-08": 2,
-    "2026-12-09": 3
+    "2026-12-09": 4
   },
   "telegram_offset": 444747958,
   "log": [
@@ -152,6 +161,11 @@
       "t": "2026-12-09T12:14:28+00:00",
       "event": "produced",
       "vid": "S0003_p1"
+    },
+    {
+      "t": "2026-12-09T12:53:54+00:00",
+      "event": "produced",
+      "vid": "S0005_p1"
     }
   ]
 }
