@@ -7,8 +7,8 @@
     1,
     2
   ],
-  "videos_per_day": 1,
-  "max_pending": 2,
+  "videos_per_day": 3,
+  "max_pending": 3,
   "min_queued_videos": 4,
   "write_batch": 3,
   "writer_model": "claude-sonnet-5-5",

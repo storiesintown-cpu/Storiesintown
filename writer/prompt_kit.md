@@ -123,7 +123,9 @@ the payoff is worth it.
 
 Set `"music"` in each part's story to the family that fits the whole story: `"tense"` (scary, anxious, the viewer
 wants it to end), `"calm"` (serene, happy ending), `"fun"` (comedy, silly chaos). The engine picks the track; the same
-family in every part of a series.
+family in every part of a series. Choose by the story's real tone, not by habit: across a batch
+use all three families (roughly a third each); anxious or spooky stories and most monster/visitor series are `tense`,
+wholesome or touching ones are `calm`.
 
 ## Skills to use (if your session has them)
 

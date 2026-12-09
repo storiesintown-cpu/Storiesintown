@@ -104,7 +104,7 @@
      ]
     ],
     "tail": 0.9,
-    "music": "fun",
+    "music": "tense",
     "voices": {
      "mayor": "en-US-RogerNeural",
      "cop": "en-US-GuyNeural",
@@ -1383,7 +1383,7 @@
      ]
     ],
     "tail": 0.9,
-    "music": "fun",
+    "music": "tense",
     "voices": {
      "mayor": "en-US-RogerNeural",
      "cop": "en-US-GuyNeural",
@@ -2766,7 +2766,7 @@
      ]
     ],
     "tail": 0.9,
-    "music": "fun",
+    "music": "tense",
     "voices": {
      "mayor": "en-US-RogerNeural",
      "cop": "en-US-GuyNeural",

@@ -2,7 +2,7 @@ name: produce
 # Makes the next video and sends it to Telegram. Runs 3 times a day; config.json decides how many per day.
 on:
   schedule:
-    - cron: "17 9,14,18 * * *"     # UTC (10:17, 15:17, 19:17 in Italy in winter)
+    - cron: "17 9,14,18 * * *"     # UTC: 10:17, 15:17, 19:17 in Italy (winter); one video per run, up to videos_per_day
   workflow_dispatch:
     inputs:
       story:

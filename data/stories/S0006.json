@@ -96,7 +96,7 @@
      ]
     ],
     "tail": 0.9,
-    "music": "fun",
+    "music": "calm",
     "voices": {
      "baker": "en-US-RogerNeural",
      "theo": "en-US-AnaNeural",
@@ -1565,7 +1565,7 @@
      ]
     ],
     "tail": 0.9,
-    "music": "fun",
+    "music": "calm",
     "voices": {
      "baker": "en-US-RogerNeural",
      "theo": "en-US-AnaNeural",

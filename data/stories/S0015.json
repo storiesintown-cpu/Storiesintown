@@ -75,7 +75,7 @@
      ]
     ],
     "tail": 0.9,
-    "music": "fun",
+    "music": "tense",
     "voices": {
      "juno": "en-US-AnaNeural",
      "mayor": "en-US-RogerNeural"
@@ -1397,7 +1397,7 @@
      ]
     ],
     "tail": 0.9,
-    "music": "fun",
+    "music": "tense",
     "voices": {
      "juno": "en-US-AnaNeural",
      "mayor": "en-US-RogerNeural"
@@ -2589,7 +2589,7 @@
     },
     "captionMerge": [],
     "tail": 0.9,
-    "music": "fun",
+    "music": "tense",
     "voices": {
      "juno": "en-US-AnaNeural",
      "mayor": "en-US-RogerNeural"

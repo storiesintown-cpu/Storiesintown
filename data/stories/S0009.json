@@ -112,7 +112,7 @@
      ]
     ],
     "tail": 0.9,
-    "music": "fun",
+    "music": "tense",
     "voices": {
      "mailman": "en-US-GuyNeural",
      "teacher": "en-GB-SoniaNeural",
@@ -1451,7 +1451,7 @@
      ]
     ],
     "tail": 0.9,
-    "music": "fun",
+    "music": "tense",
     "voices": {
      "mailman": "en-US-GuyNeural",
      "teacher": "en-GB-SoniaNeural",
@@ -2938,7 +2938,7 @@
      ]
     ],
     "tail": 0.9,
-    "music": "fun",
+    "music": "tense",
     "voices": {
      "mailman": "en-US-GuyNeural",
      "teacher": "en-GB-SoniaNeural",
