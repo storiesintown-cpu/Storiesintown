@@ -12,6 +12,7 @@ def publish(item, st):
     sts = C.stories(); meta = sts[item["story"]]; pn = item["part"]
     path = C.fetch_video(item["vid"])
     yt, ig, tt = (captions.build(meta, pn, p) for p in ("youtube", "instagram", "tiktok"))
+    ig_manual = None
     res, notes = {}, []
     if plats.get("youtube"):
         try:
@@ -29,6 +30,7 @@ def publish(item, st):
         except Exception as e:
             notes.append(f"⚠️ Instagram non riuscito: {e}"); traceback.print_exc()
             res["instagram_error"] = str(e)[:900]
+            ig_manual = ig["caption"]
     if plats.get("tiktok"):
         try:
             from .publish_tiktok import upload
@@ -46,6 +48,8 @@ def publish(item, st):
     if any(k in res for k in ("youtube", "instagram", "tiktok")) or not any(plats.values()):
         ss["published"].append(item["part"])
         st.setdefault("log", []).append({"t": C.now(), "event": "published", "vid": item["vid"], "res": res})
+    if ig_manual:
+        notes.append("📸 Testo per caricare a mano su Instagram:\n\n" + ig_manual)
     return res, notes, tt["caption"]
 
 def handle_callback(cb, st):

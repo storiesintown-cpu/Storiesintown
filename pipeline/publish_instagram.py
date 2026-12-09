@@ -73,6 +73,8 @@ def upload(path, caption, cfg):
             return out
         except Exception as e:
             errors.append(str(e)[:300]); print(f"instagram attempt {attempt + 1} failed: {e}", flush=True)
+            if "5258005" in str(e) or "API access blocked" in str(e):
+                raise RuntimeError("Meta ha bloccato l'accesso API dell'app (API access blocked): serve un controllo nel pannello sviluppatori Meta")
             time.sleep(30)
     raise RuntimeError(" | ".join(errors))
 
