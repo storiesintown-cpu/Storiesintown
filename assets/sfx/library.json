@@ -2,19 +2,65 @@
   "pop": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a short bright cartoon pop, like a cork",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "d2d7debd-36cd-4a68-9ffa-51126aad9c99",
+      "title": "Pop 02.wav",
+      "creator": "MATRIXXX_",
+      "license": "cc0",
+      "page": "https://freesound.org/people/MATRIXXX_/sounds/506545",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "b71550f1-8928-4f56-b02b-cf6f611cabb7",
+      "title": "Pop 01.wav",
+      "creator": "MATRIXXX_",
+      "license": "cc0",
+      "page": "https://freesound.org/people/MATRIXXX_/sounds/506546",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "784e2334-bc3b-4a35-9c27-36906e632560",
+      "title": "cartoon pop or drip",
+      "creator": "AlaskaRobotics",
+      "license": "cc0",
+      "page": "https://freesound.org/people/AlaskaRobotics/sounds/221091",
+      "provider": "freesound"
     }
   ],
   "whoosh": [
     {
       "file": "01.wav",
-      "source": "earshot",
-      "title": "a fast airy whoosh passing by",
-      "creator": "earshot (made in code)",
-      "license": "own"
+      "source": "openverse",
+      "id": "b7ae7822-8ec5-4a82-b6f8-d539b51caa61",
+      "title": "Swipe Whoosh",
+      "creator": "qubodup",
+      "license": "cc0",
+      "page": "https://freesound.org/people/qubodup/sounds/60007",
+      "provider": "freesound"
+    },
+    {
+      "file": "02.wav",
+      "source": "openverse",
+      "id": "f1dc6045-7965-41de-87f8-4731d2583fd2",
+      "title": "Swosh swoosh whoosh air sound, free, high quality",
+      "creator": "qubodup",
+      "license": "cc0",
+      "page": "https://freesound.org/people/qubodup/sounds/60026",
+      "provider": "freesound"
+    },
+    {
+      "file": "03.wav",
+      "source": "openverse",
+      "id": "416a411f-c8e5-4279-a985-466c19f21794",
+      "title": "13th Whoosh Swing Sound",
+      "creator": "qubodup",
+      "license": "cc0",
+      "page": "https://freesound.org/people/qubodup/sounds/60000",
+      "provider": "freesound"
     }
   ],
   "swish": [

@@ -22,7 +22,9 @@ Openverse files are CC0 (no attribution needed); listed anyway.
 - `kaching/01.wav`: a cash register ka-ching by earshot (made in code) (earshot) 
 - `kick/01.wav`: a heavy thud by earshot (made in code) (earshot) 
 - `knock/01.wav`: two knocks on a wooden door by earshot (made in code) (earshot) 
-- `pop/01.wav`: a short bright cartoon pop, like a cork by earshot (made in code) (earshot) 
+- `pop/01.wav`: Pop 02.wav by MATRIXXX_ (openverse) https://freesound.org/people/MATRIXXX_/sounds/506545
+- `pop/02.wav`: Pop 01.wav by MATRIXXX_ (openverse) https://freesound.org/people/MATRIXXX_/sounds/506546
+- `pop/03.wav`: cartoon pop or drip by AlaskaRobotics (openverse) https://freesound.org/people/AlaskaRobotics/sounds/221091
 - `rise/01.wav`: a rising whoosh riser by earshot (made in code) (earshot) 
 - `roar/01.wav`: a big monster roar by earshot (made in code) (earshot) 
 - `scratch/01.wav`: a vinyl record scratch by earshot (made in code) (earshot) 
@@ -36,7 +38,9 @@ Openverse files are CC0 (no attribution needed); listed anyway.
 - `swish/01.wav`: a quick light swish of cloth by earshot (made in code) (earshot) 
 - `tear/01.wav`: a sheet of paper tearing by earshot (made in code) (earshot) 
 - `tick/01.wav`: one clock tick by earshot (made in code) (earshot) 
-- `whoosh/01.wav`: a fast airy whoosh passing by by earshot (made in code) (earshot) 
+- `whoosh/01.wav`: Swipe Whoosh by qubodup (openverse) https://freesound.org/people/qubodup/sounds/60007
+- `whoosh/02.wav`: Swosh swoosh whoosh air sound, free, high quality by qubodup (openverse) https://freesound.org/people/qubodup/sounds/60026
+- `whoosh/03.wav`: 13th Whoosh Swing Sound by qubodup (openverse) https://freesound.org/people/qubodup/sounds/60000
 - `wind/01.wav`: a gust of wind by earshot (made in code) (earshot) 
 - `womp/01.wav`: a sad trombone womp womp by earshot (made in code) (earshot) 
 - `yip/01.wav`: a small dog yip by earshot (made in code) (earshot) 
