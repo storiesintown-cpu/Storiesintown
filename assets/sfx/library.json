@@ -1,0 +1,344 @@
+{
+  "pop": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a short bright cartoon pop, like a cork",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "whoosh": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a fast airy whoosh passing by",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "swish": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a quick light swish of cloth",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "sparkle": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a magical twinkling sparkle chime",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "ding": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a single clear ding of a small bell",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "bell": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "one deep church bell strike",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "bikebell": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a bicycle bell ring ring",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "boing": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a cartoon spring boing",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "womp": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a sad trombone womp womp",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "honk": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a short car horn honk",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "beep": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a short electronic beep",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "kaching": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a cash register ka-ching",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "scratch": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a vinyl record scratch",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "squeak": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a rubber toy squeak",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "knock": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "two knocks on a wooden door",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "slam": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a door slamming shut",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "click": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a small mechanical click",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "clink": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "two glasses clinking",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "crowd": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a small crowd cheering",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "roar": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a big monster roar",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "crunch": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a crunchy bite of an apple",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "chomp": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a cartoon chomp bite",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "tear": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a sheet of paper tearing",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "bark": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "one dog bark",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "yip": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a small dog yip",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "flap": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "big wings flapping",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "fire": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a crackling fire",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "tick": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "one clock tick",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "crickets": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "crickets at night",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "wind": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a gust of wind",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "rise": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a rising whoosh riser",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "slidewhistle": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a slide whistle going down",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "slideup": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a slide whistle going up",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "hit": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a punchy impact hit",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "kick": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a heavy thud",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "clap": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "one hand clap",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "splash": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "a water splash",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ],
+  "step": [
+    {
+      "file": "01.wav",
+      "source": "earshot",
+      "title": "one footstep on pavement",
+      "creator": "earshot (made in code)",
+      "license": "own"
+    }
+  ]
+}
