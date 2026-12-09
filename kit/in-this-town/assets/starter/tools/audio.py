@@ -262,6 +262,35 @@ DO_SFX = {"shock": [("pop", -13, 0.0)], "cheer": [("pop", -14, 0.0)], "jump": [(
           "angry": [("knock", -15, 0.0)], "cry": [("womp", -15, 0.0)], "scared": [("hit", -14, 0.0)], "facepalm": [("knock", -13, 0.15)]}
 
 
+# Real recordings (assets/sfx/<name>/*.wav, see pipeline/sfx_library.py) replace the synthesized sound of the same name
+# when ITT_SFX_LIB points at the library. Variants rotate, so the same pop never plays twice in a row.
+# ITT_SFX_GAIN_DB trims all real sounds (recordings are denser than the synth ones); ITT_SFX_SYNTH="a,b" keeps those synth.
+_REAL = {"lib": None, "turn": {}, "cache": {}}
+
+
+def real(name):
+    lib = os.environ.get("ITT_SFX_LIB")
+    if not lib or name in os.environ.get("ITT_SFX_SYNTH", "").split(","):
+        return None
+    if _REAL["lib"] is None:
+        try:
+            _REAL["lib"] = json.load(open(os.path.join(lib, "library.json"), encoding="utf-8"))
+        except Exception:
+            _REAL["lib"] = {}
+    files = [e["file"] for e in _REAL["lib"].get(name, [])]
+    if not files:
+        return None
+    k = _REAL["turn"].get(name, 0); _REAL["turn"][name] = k + 1
+    p = os.path.join(lib, name, files[k % len(files)])
+    if p not in _REAL["cache"]:
+        x, sr = sf.read(p, dtype="float32", always_2d=True)
+        x = x.mean(1)
+        if sr != SR:
+            x = np.interp(np.arange(int(len(x) * SR / sr)) * sr / SR, np.arange(len(x)), x).astype(np.float32)
+        _REAL["cache"][p] = x * 10 ** (float(os.environ.get("ITT_SFX_GAIN_DB", "-3")) / 20)
+    return _REAL["cache"][p]
+
+
 def build_sfx(TL, N, shots, find, W, END):
     x = np.zeros((N, 2), np.float32)
     events = []
@@ -331,7 +360,9 @@ def build_sfx(TL, N, shots, find, W, END):
     for t, name, g, pan in kept:
         if t < 0 or t > END:
             continue
-        sig = S.steps([0.0], 240, 100) if name == "_step" else SFX[name]()
+        sig = real("step" if name == "_step" else name)
+        if sig is None:
+            sig = S.steps([0.0], 240, 100) if name == "_step" else SFX[name]()
         S.put(x, sig * 10 ** (g / 20), t, pan=pan)
     return x, len(kept)
 

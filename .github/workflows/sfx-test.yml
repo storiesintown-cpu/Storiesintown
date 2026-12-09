@@ -1,0 +1,40 @@
+name: sfx-test
+# A/B on one story: same film, synth effects (A) vs real recordings (B), plus earshot's notes. Sends all to Telegram.
+on:
+  workflow_dispatch:
+    inputs:
+      story: { description: "id della storia", default: "S0012" }
+      part: { description: "parte", default: "1" }
+concurrency:
+  group: sfx-test
+jobs:
+  ab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/cache@v4
+        with: { path: ~/piper, key: piper-v1 }
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.npm
+            ~/.cache
+          key: sfx-test-cache-v1
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig > /dev/null
+          pip install -q -r requirements.txt
+          pip install -q "earshot @ git+https://github.com/Leonxlnx/earshot" || echo "earshot not installed"
+          mkdir -p ~/.fonts && curl -sL -o ~/.fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf && fc-cache -f > /dev/null
+          bash scripts/install_piper.sh
+      - name: A/B
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          EARSHOT_THREADS: "4"
+        run: python -m pipeline.sfx_ab ${{ inputs.story }} --part ${{ inputs.part }}

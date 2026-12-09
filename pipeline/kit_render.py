@@ -35,7 +35,27 @@ def prepare(part, proj, fake=False):
         run([sys.executable, "tools/timeline.py", "--fake"], proj, "timeline (fake)")
         run([sys.executable, "tools/build.py"], proj, "build")
 
+SFX_LIB = os.path.join(C.ROOT, "assets", "sfx")
+
+def sfx_env(real=None):
+    """Real recorded effects (assets/sfx) instead of the synth ones: config.json "sfx": {"real": true, ...}."""
+    s = C.config().get("sfx", {})
+    real = s.get("real", False) if real is None else real
+    for k in ("ITT_SFX_LIB", "ITT_SFX_GAIN_DB", "ITT_SFX_SYNTH"):
+        os.environ.pop(k, None)
+    if real and os.path.exists(os.path.join(SFX_LIB, "library.json")):
+        os.environ["ITT_SFX_LIB"] = SFX_LIB
+        os.environ["ITT_SFX_GAIN_DB"] = str(s.get("gain_db", -3))
+        os.environ["ITT_SFX_SYNTH"] = ",".join(s.get("keep_synth", []))
+        return True
+    return False
+
 def render(part, out_path, voice="am_michael", fps=None):
+    proj = film(part, out_path, voice, fps)
+    return sound(proj, part, out_path)
+
+def film(part, out_path, voice="am_michael", fps=None):
+    """Everything up to the silent rendered film; returns the project folder."""
     cfg = C.config().get("kit", {})
     fps = fps or cfg.get("fps", 30)
     proj = os.path.join(C.OUT, "proj_" + os.path.splitext(os.path.basename(out_path))[0])
@@ -48,6 +68,11 @@ def render(part, out_path, voice="am_michael", fps=None):
     subprocess.run(["node", "tools/audit.mjs"], cwd=proj)  # report only: the writer already fixed errors
     run(HF + ["render", "--quality", cfg.get("quality", "looks"), "--fps", str(fps), "--output", "renders/film.mp4"],
         proj, "render", timeout=4 * 3600)
+    return proj
+
+def sound(proj, part, out_path, real=None):
+    """Voice + music + effects on the rendered film, final pass; returns the duration."""
+    print("--- sound effects:", "real recordings" if sfx_env(real) else "synth", flush=True)
     run([sys.executable, "tools/audio.py"], proj, "sound")
     if os.path.exists(out_path): os.remove(out_path)
     run([sys.executable, "tools/finish.py", "renders/film.mp4", os.path.abspath(out_path)], proj, "finish")
