@@ -83,8 +83,17 @@ def ffmpeg_mono(src, max_s):
     return (x / np.abs(x).max() * 0.89).astype(np.float32)
 
 
-def search(q, page=1):
-    p = {"q": q, "license": "cc0", "category": "sound_effect", "length": "shortest", "page_size": 20, "page": page}
+def search(q):
+    """CC0 results for q: short sound effects first, then without filters if those give nothing."""
+    for extra in ({"category": "sound_effect", "length": "shortest"}, {"length": "shortest"}, {}):
+        res = _search(dict({"q": q, "license": "cc0", "page_size": 20}, **extra))
+        print(f"   openverse {extra or 'no filter'}: {len(res)} results", flush=True)
+        if res:
+            return res
+    return []
+
+
+def _search(p):
     for i in range(4):
         r = requests.get(API, params=p, headers=UA, timeout=30)
         if r.status_code == 429:
@@ -119,6 +128,7 @@ def from_openverse(name, q, max_s, out_dir, n):
             try: os.remove(tmp.name)
             except Exception: pass
         if x is None:
+            print("   unusable:", (r.get("title") or "")[:40], r.get("filetype"), dur, "s")
             continue
         f = f"{len(found) + 1:02d}.wav"
         sf.write(os.path.join(out_dir, f), x, SR, subtype="PCM_16")
