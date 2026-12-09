@@ -1,0 +1,83 @@
+{
+ "title": "posts",
+ "cast": {
+  "me": {
+   "build": "kid",
+   "shirt": "#f77f00",
+   "front": "hoodie",
+   "frontAcc": "#ffffff",
+   "pants": "#343a40",
+   "shoes": "#ffffff",
+   "skin": "#f1c27d",
+   "hair": "messy",
+   "hairColor": "#3b2414",
+   "faceStyle": {
+    "glasses": "#111111",
+    "freckles": 1
+   }
+  },
+  "theo": {
+   "preset": "theo"
+  },
+  "girl": {
+   "preset": "girl"
+  },
+  "pickle": {
+   "preset": "pickle"
+  },
+  "shade": {
+   "build": "tall",
+   "shirt": "#1b1b24",
+   "front": "hoodie",
+   "frontAcc": "#22222c",
+   "pants": "#141418",
+   "shoes": "#0d0d10",
+   "skin": "#2a2a33",
+   "hair": "bald",
+   "hairColor": "#000000",
+   "extras": [
+    "hood",
+    "cape"
+   ]
+  }
+ },
+ "tail": 1,
+ "paragraphs": [
+  {
+   "text": "In this town, One one one one.",
+   "mood": "playful"
+  },
+  {
+   "text": "Two two two two.",
+   "mood": "playful"
+  },
+  {
+   "text": "Three three three three.",
+   "mood": "playful"
+  },
+  {
+   "text": "Four four four four.",
+   "mood": "playful"
+  },
+  {
+   "text": "Five five five five.",
+   "mood": "playful"
+  },
+  {
+   "text": "Six six six six.",
+   "mood": "playful"
+  },
+  {
+   "text": "Seven seven seven seven.",
+   "mood": "playful"
+  },
+  {
+   "text": "Eight eight eight eight.",
+   "mood": "playful"
+  },
+  {
+   "text": "Nine nine nine nine.",
+   "mood": "playful"
+  }
+ ]
+}

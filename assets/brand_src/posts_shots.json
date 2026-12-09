@@ -1,0 +1,281 @@
+[
+ {
+  "place": "plaza",
+  "sky": "day",
+  "cast": [
+   {
+    "who": "me",
+    "face": "happy",
+    "do": "wave",
+    "look": "cam"
+   }
+  ],
+  "cam": {
+   "size": "close",
+   "angle": 15
+  }
+ },
+ {
+  "at": "Two",
+  "place": "plaza",
+  "sky": "day",
+  "cast": [
+   {
+    "who": "theo",
+    "at": "left",
+    "face": "laugh",
+    "do": "laugh",
+    "look": "cam"
+   },
+   {
+    "who": "me",
+    "at": "center",
+    "face": "happy",
+    "do": "cheer",
+    "look": "cam"
+   },
+   {
+    "who": "girl",
+    "at": "right",
+    "face": "happy",
+    "do": "wave",
+    "look": "cam"
+   },
+   {
+    "who": "pickle",
+    "at": "farRight",
+    "face": "happy"
+   }
+  ],
+  "cam": {
+   "size": "medium",
+   "angle": 10
+  }
+ },
+ {
+  "at": "Three",
+  "place": "townhall",
+  "sky": "day",
+  "cast": [
+   {
+    "who": "me",
+    "face": "proud",
+    "do": "hips",
+    "look": "cam"
+   }
+  ],
+  "fx": [
+   {
+    "type": "confetti",
+    "at": "Three",
+    "n": 120,
+    "size": 1.5
+   }
+  ],
+  "cam": {
+   "size": "full",
+   "height": "low",
+   "angle": -20
+  }
+ },
+ {
+  "at": "Four",
+  "place": "street",
+  "sky": "day",
+  "cast": [
+   {
+    "who": "me",
+    "face": "sheepish",
+    "do": "present",
+    "look": "cam"
+   }
+  ],
+  "props": [
+   {
+    "kind": "umbrella",
+    "hold": "me",
+    "hand": "L",
+    "dy": 0.4
+   }
+  ],
+  "fx": [
+   {
+    "type": "smoke",
+    "at": "Four",
+    "on": "me",
+    "part": "above",
+    "color": "#7d828c",
+    "size": 3
+   }
+  ],
+  "cam": {
+   "size": "full",
+   "angle": 30
+  }
+ },
+ {
+  "at": "Five",
+  "place": "plaza",
+  "sky": "day",
+  "cast": [
+   {
+    "who": "me",
+    "face": "love",
+    "do": "cheer",
+    "look": "cam",
+    "y": 1.6
+   },
+   {
+    "who": "girl",
+    "at": "left",
+    "face": "wow",
+    "do": "pointUp",
+    "look": "me"
+   }
+  ],
+  "fx": [
+   {
+    "type": "hearts",
+    "at": "Five",
+    "on": "me",
+    "part": "above"
+   },
+   {
+    "type": "sparkle",
+    "at": "Five",
+    "on": "me"
+   }
+  ],
+  "cam": {
+   "size": "full",
+   "height": "low",
+   "angle": 15,
+   "on": [
+    "me",
+    "girl"
+   ]
+  }
+ },
+ {
+  "at": "Six",
+  "place": "home",
+  "sky": "night",
+  "cast": [
+   {
+    "who": "me",
+    "face": "sleepy",
+    "do": "idle",
+    "look": "cam"
+   }
+  ],
+  "props": [
+   {
+    "kind": "bed"
+   }
+  ],
+  "fx": [
+   {
+    "type": "zzz",
+    "at": "Six",
+    "on": "me",
+    "part": "above"
+   }
+  ],
+  "cam": {
+   "size": "medium",
+   "angle": 20
+  }
+ },
+ {
+  "at": "Seven",
+  "place": "street",
+  "sky": "night",
+  "cast": [
+   {
+    "who": "me",
+    "face": "scared",
+    "do": "hold",
+    "look": "cam"
+   }
+  ],
+  "props": [
+   {
+    "kind": "flashlight",
+    "hold": "me"
+   }
+  ],
+  "cam": {
+   "size": "medium",
+   "angle": -20
+  }
+ },
+ {
+  "at": "Eight",
+  "place": "plaza",
+  "sky": "night",
+  "cast": [
+   {
+    "who": "shade",
+    "at": "center",
+    "face": "evil",
+    "s": 2.6,
+    "look": "cam"
+   },
+   {
+    "who": "me",
+    "at": "farLeft",
+    "face": "gasp",
+    "do": "shock",
+    "look": "shade"
+   }
+  ],
+  "fx": [
+   {
+    "type": "glow",
+    "at": "Eight",
+    "on": "shade",
+    "part": "face",
+    "color": "#ff2a2a"
+   },
+   {
+    "type": "smoke",
+    "at": "Eight",
+    "on": "shade",
+    "color": "#30303a",
+    "size": 3
+   }
+  ],
+  "cam": {
+   "size": "full",
+   "height": "low",
+   "on": [
+    "shade",
+    "me"
+   ]
+  }
+ },
+ {
+  "at": "Nine",
+  "place": "plaza",
+  "sky": "night",
+  "cast": [
+   {
+    "who": "me",
+    "face": "determined",
+    "do": "fist",
+    "look": "cam"
+   }
+  ],
+  "props": [
+   {
+    "kind": "flashlight",
+    "hold": "me"
+   }
+  ],
+  "cam": {
+   "size": "close",
+   "angle": 15,
+   "move": "push"
+  }
+ }
+]
