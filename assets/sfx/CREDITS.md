@@ -41,9 +41,9 @@ Openverse files are CC0 (no attribution needed); listed anyway.
 - `ding/01.wav`: correct by ertfelda (openverse) https://freesound.org/people/ertfelda/sounds/243701
 - `ding/02.wav`: sqeeeek_bell_ting1.wav by sqeeeek (openverse) https://freesound.org/people/sqeeeek/sounds/237106
 - `ding/03.wav`: ding2.wav by MashedTatoes2 (openverse) https://freesound.org/people/MashedTatoes2/sounds/515643
-- `fire/01.wav`: cig_extinguish.wav by the_semen_incident (openverse) https://freesound.org/people/the_semen_incident/sounds/155660
-- `fire/02.wav`: Match Sizzle 02 by squareal (openverse) https://freesound.org/people/squareal/sounds/237407
-- `fire/03.wav`: Fire Crackling by AntumDeluge (openverse) https://freesound.org/people/AntumDeluge/sounds/188038
+- `fire/01.wav`: R09-73-Campfire Crackle.wav by craigsmith (openverse) https://freesound.org/people/craigsmith/sounds/483315
+- `fire/02.wav`: Fire Crackling by StevenMyat_ (openverse) https://freesound.org/people/StevenMyat_/sounds/676385
+- `fire/03.wav`: Fire crackle by MaoDin204 (openverse) https://freesound.org/people/MaoDin204/sounds/717527
 - `flap/01.wav`: short pigeon wing flap by zouzmusic (openverse) https://freesound.org/people/zouzmusic/sounds/414671
 - `flap/02.wav`: Bird Flap B 05.wav by deleted_user_2104797 (openverse) https://freesound.org/people/deleted_user_2104797/sounds/330967
 - `flap/03.wav`: Bird Flap B 03.wav by deleted_user_2104797 (openverse) https://freesound.org/people/deleted_user_2104797/sounds/330964
@@ -53,9 +53,7 @@ Openverse files are CC0 (no attribution needed); listed anyway.
 - `honk/01.wav`: Car horn short.wav by spurioustransients (openverse) https://freesound.org/people/spurioustransients/sounds/534926
 - `honk/02.wav`: Car Horn.wav by BeatsbyCasper (openverse) https://freesound.org/people/BeatsbyCasper/sounds/170243
 - `honk/03.wav`: Car horn long.wav by spurioustransients (openverse) https://freesound.org/people/spurioustransients/sounds/534927
-- `kaching/01.wav`: Computer Beep by phatcorns (openverse) https://freesound.org/people/phatcorns/sounds/250104
-- `kaching/02.wav`: Mechanical1.wav by BMacZero (openverse) https://freesound.org/people/BMacZero/sounds/94120
-- `kaching/03.wav`: Cash register by MaoDin204 (openverse) https://freesound.org/people/MaoDin204/sounds/721774
+- `kaching/01.wav`: a cash register ka-ching by earshot (made in code) (earshot) 
 - `kick/01.wav`: Light Body thud (on clothing) by JonasTisell (openverse) https://freesound.org/people/JonasTisell/sounds/496187
 - `kick/02.wav`: Thud3.wav by BMacZero (openverse) https://freesound.org/people/BMacZero/sounds/96138
 - `kick/03.wav`: Thud2.wav by BMacZero (openverse) https://freesound.org/people/BMacZero/sounds/96137
@@ -77,12 +75,10 @@ Openverse files are CC0 (no attribution needed); listed anyway.
 - `slam/01.wav`: Car Door Slam by mandymatz (openverse) https://freesound.org/people/mandymatz/sounds/424031
 - `slam/02.wav`: oven door slam by thebraindrinker (openverse) https://freesound.org/people/thebraindrinker/sounds/268757
 - `slam/03.wav`: Door Slam 01 by chaosportal (openverse) https://freesound.org/people/chaosportal/sounds/137083
-- `slideup/01.wav`: Cartoon flute 012.wav by josefpres (openverse) https://freesound.org/people/josefpres/sounds/690012
-- `slideup/02.wav`: Cartoon flute 013.wav by josefpres (openverse) https://freesound.org/people/josefpres/sounds/690023
-- `slideup/03.wav`: Cartoon flute 007.wav by josefpres (openverse) https://freesound.org/people/josefpres/sounds/688830
-- `slidewhistle/01.wav`: Cartoon flute 012.wav by josefpres (openverse) https://freesound.org/people/josefpres/sounds/690012
-- `slidewhistle/02.wav`: Cartoon flute 013.wav by josefpres (openverse) https://freesound.org/people/josefpres/sounds/690023
-- `slidewhistle/03.wav`: Cartoon flute 007.wav by josefpres (openverse) https://freesound.org/people/josefpres/sounds/688830
+- `slideup/01.wav`: a slide whistle going up by earshot (made in code) (earshot) 
+- `slidewhistle/01.wav`: classic dizzy take slide whistle.wav by martian (openverse) https://freesound.org/people/martian/sounds/403002
+- `slidewhistle/02.wav`: Brewer Harp.mp3 by Streetpoptunez (openverse) https://freesound.org/people/Streetpoptunez/sounds/653739
+- `slidewhistle/03.wav`: Cartoon flute 009.wav by josefpres (openverse) https://freesound.org/people/josefpres/sounds/688946
 - `sparkle/01.wav`: Menu FX 03 (normal).wav by Nightflame (openverse) https://freesound.org/people/Nightflame/sounds/422514
 - `sparkle/02.wav`: Menu FX 03 (descending).wav by Nightflame (openverse) https://freesound.org/people/Nightflame/sounds/422515
 - `sparkle/03.wav`: Menu FX 01 by Nightflame (openverse) https://freesound.org/people/Nightflame/sounds/397604

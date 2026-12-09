@@ -344,33 +344,10 @@
   "kaching": [
     {
       "file": "01.wav",
-      "source": "openverse",
-      "id": "5aad1533-1fcb-45cd-899b-c7617dca133e",
-      "title": "Computer Beep",
-      "creator": "phatcorns",
-      "license": "cc0",
-      "page": "https://freesound.org/people/phatcorns/sounds/250104",
-      "provider": "freesound"
-    },
-    {
-      "file": "02.wav",
-      "source": "openverse",
-      "id": "26256852-2af6-4c64-93d8-06a8af479718",
-      "title": "Mechanical1.wav",
-      "creator": "BMacZero",
-      "license": "cc0",
-      "page": "https://freesound.org/people/BMacZero/sounds/94120",
-      "provider": "freesound"
-    },
-    {
-      "file": "03.wav",
-      "source": "openverse",
-      "id": "deafdf72-1f73-4d0a-a849-356212e09e83",
-      "title": "Cash register",
-      "creator": "MaoDin204",
-      "license": "cc0",
-      "page": "https://freesound.org/people/MaoDin204/sounds/721774",
-      "provider": "freesound"
+      "source": "earshot",
+      "title": "a cash register ka-ching",
+      "creator": "earshot (made in code)",
+      "license": "own"
     }
   ],
   "scratch": [
@@ -805,31 +782,31 @@
     {
       "file": "01.wav",
       "source": "openverse",
-      "id": "75e910b5-d87c-47c5-a680-85251e93c62e",
-      "title": "cig_extinguish.wav",
-      "creator": "the_semen_incident",
+      "id": "89acb452-988e-44ea-b956-185e2a0cfec4",
+      "title": "R09-73-Campfire Crackle.wav",
+      "creator": "craigsmith",
       "license": "cc0",
-      "page": "https://freesound.org/people/the_semen_incident/sounds/155660",
+      "page": "https://freesound.org/people/craigsmith/sounds/483315",
       "provider": "freesound"
     },
     {
       "file": "02.wav",
       "source": "openverse",
-      "id": "8df3561a-841b-4347-a734-905e22408737",
-      "title": "Match Sizzle 02",
-      "creator": "squareal",
+      "id": "be065cf7-4d28-4860-abbb-405d1343ef38",
+      "title": "Fire Crackling",
+      "creator": "StevenMyat_",
       "license": "cc0",
-      "page": "https://freesound.org/people/squareal/sounds/237407",
+      "page": "https://freesound.org/people/StevenMyat_/sounds/676385",
       "provider": "freesound"
     },
     {
       "file": "03.wav",
       "source": "openverse",
-      "id": "3c5c59e2-5bc8-4431-be4a-800a3a5a872b",
-      "title": "Fire Crackling",
-      "creator": "AntumDeluge",
+      "id": "434f7fb2-13b6-41d9-bc0f-e16909dcf09a",
+      "title": "Fire crackle",
+      "creator": "MaoDin204",
       "license": "cc0",
-      "page": "https://freesound.org/people/AntumDeluge/sounds/188038",
+      "page": "https://freesound.org/people/MaoDin204/sounds/717527",
       "provider": "freesound"
     }
   ],
@@ -965,64 +942,41 @@
     {
       "file": "01.wav",
       "source": "openverse",
-      "id": "8ea4c0e2-6ea0-4555-8adb-46390bdd3c89",
-      "title": "Cartoon flute 012.wav",
-      "creator": "josefpres",
+      "id": "496efff7-9d9e-44ed-b602-e970546290c8",
+      "title": "classic dizzy take slide whistle.wav",
+      "creator": "martian",
       "license": "cc0",
-      "page": "https://freesound.org/people/josefpres/sounds/690012",
+      "page": "https://freesound.org/people/martian/sounds/403002",
       "provider": "freesound"
     },
     {
       "file": "02.wav",
       "source": "openverse",
-      "id": "071daac2-ed1f-4e05-8076-ed67bc877d6b",
-      "title": "Cartoon flute 013.wav",
-      "creator": "josefpres",
+      "id": "65299bfd-101c-4455-8d51-2420942a842c",
+      "title": "Brewer Harp.mp3",
+      "creator": "Streetpoptunez",
       "license": "cc0",
-      "page": "https://freesound.org/people/josefpres/sounds/690023",
+      "page": "https://freesound.org/people/Streetpoptunez/sounds/653739",
       "provider": "freesound"
     },
     {
       "file": "03.wav",
       "source": "openverse",
-      "id": "047232bd-e9a6-4541-a44d-7ea36b129881",
-      "title": "Cartoon flute 007.wav",
+      "id": "4e901e37-489b-4294-be13-652bdab31699",
+      "title": "Cartoon flute 009.wav",
       "creator": "josefpres",
       "license": "cc0",
-      "page": "https://freesound.org/people/josefpres/sounds/688830",
+      "page": "https://freesound.org/people/josefpres/sounds/688946",
       "provider": "freesound"
     }
   ],
   "slideup": [
     {
       "file": "01.wav",
-      "source": "openverse",
-      "id": "8ea4c0e2-6ea0-4555-8adb-46390bdd3c89",
-      "title": "Cartoon flute 012.wav",
-      "creator": "josefpres",
-      "license": "cc0",
-      "page": "https://freesound.org/people/josefpres/sounds/690012",
-      "provider": "freesound"
-    },
-    {
-      "file": "02.wav",
-      "source": "openverse",
-      "id": "071daac2-ed1f-4e05-8076-ed67bc877d6b",
-      "title": "Cartoon flute 013.wav",
-      "creator": "josefpres",
-      "license": "cc0",
-      "page": "https://freesound.org/people/josefpres/sounds/690023",
-      "provider": "freesound"
-    },
-    {
-      "file": "03.wav",
-      "source": "openverse",
-      "id": "047232bd-e9a6-4541-a44d-7ea36b129881",
-      "title": "Cartoon flute 007.wav",
-      "creator": "josefpres",
-      "license": "cc0",
-      "page": "https://freesound.org/people/josefpres/sounds/688830",
-      "provider": "freesound"
+      "source": "earshot",
+      "title": "a slide whistle going up",
+      "creator": "earshot (made in code)",
+      "license": "own"
     }
   ],
   "hit": [
