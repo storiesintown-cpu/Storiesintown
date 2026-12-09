@@ -13,7 +13,9 @@
       "discarded": false
     },
     "S0003": {
-      "published": [],
+      "published": [
+        1
+      ],
       "discarded": false
     },
     "S0004": {
@@ -79,15 +81,6 @@
   },
   "pending": [
     {
-      "vid": "S0003_p1",
-      "story": "S0003",
-      "part": 1,
-      "seed": 0,
-      "message_id": 36,
-      "title": "In this town, sleeping is illegal (Part 1/3)",
-      "created": "2026-12-09T12:14:28+00:00"
-    },
-    {
       "vid": "S0005_p1",
       "story": "S0005",
       "part": 1,
@@ -101,7 +94,7 @@
     "2026-12-08": 2,
     "2026-12-09": 4
   },
-  "telegram_offset": 444747958,
+  "telegram_offset": 444747959,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -166,6 +159,24 @@
       "t": "2026-12-09T12:53:54+00:00",
       "event": "produced",
       "vid": "S0005_p1"
+    },
+    {
+      "t": "2026-12-09T19:14:47+00:00",
+      "event": "published",
+      "vid": "S0003_p1",
+      "res": {
+        "youtube": {
+          "id": "UWnT_p8CeOE",
+          "url": "https://youtube.com/shorts/UWnT_p8CeOE",
+          "privacy": "public"
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7717383836463892502",
+          "url": "",
+          "mode": "inbox",
+          "status": "PROCESSING"
+        }
+      }
     }
   ]
 }
