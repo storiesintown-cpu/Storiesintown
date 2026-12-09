@@ -30,6 +30,7 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig > /dev/null
           pip install -q -r requirements.txt
           pip install -q "earshot @ git+https://github.com/Leonxlnx/earshot" || echo "earshot not installed"
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q "transformers>=4.40" "librosa>=0.10" || echo "earshot listening extras not installed"
           mkdir -p ~/.fonts && curl -sL -o ~/.fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf && fc-cache -f > /dev/null
           bash scripts/install_piper.sh
       - name: A/B
