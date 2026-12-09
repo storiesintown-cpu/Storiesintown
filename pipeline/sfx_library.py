@@ -84,7 +84,7 @@ def ffmpeg_mono(src, max_s):
 
 
 def search(q, page=1):
-    p = {"q": q, "license": "cc0", "category": "sound_effect", "length": "shortest", "page_size": 30, "page": page}
+    p = {"q": q, "license": "cc0", "category": "sound_effect", "length": "shortest", "page_size": 20, "page": page}
     for i in range(4):
         r = requests.get(API, params=p, headers=UA, timeout=30)
         if r.status_code == 429:
