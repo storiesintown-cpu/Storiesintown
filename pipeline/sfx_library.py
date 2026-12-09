@@ -85,7 +85,7 @@ def ffmpeg_mono(src, max_s):
 
 def search(q):
     """CC0 results for q: short sound effects first, then without filters if those give nothing."""
-    for extra in ({"category": "sound_effect", "length": "shortest"}, {"length": "shortest"}, {}):
+    for extra in ({"length": "shortest"}, {}):
         res = _search(dict({"q": q, "license": "cc0", "page_size": 20}, **extra))
         print(f"   openverse {extra or 'no filter'}: {len(res)} results", flush=True)
         if res:
