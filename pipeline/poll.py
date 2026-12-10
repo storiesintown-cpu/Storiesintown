@@ -32,6 +32,7 @@ def publish(item, st):
         try:
             from .publish_instagram import upload
             r = upload(path, ig["caption"], cfg); res["instagram"] = r
+            if r.get("retried"): print("instagram needed:", r["retried"])
             try:
                 from .publish_instagram import comment as ig_comment
                 ig_comment(r["id"], ig["comment"], cfg); r["comment"] = True

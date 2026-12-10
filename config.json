@@ -28,7 +28,7 @@
     "share_to_feed": true
   },
   "tiktok": {
-    "mode": "direct",
+    "mode": "inbox",
     "privacy_level": "SELF_ONLY"
   },
   "sfx": {

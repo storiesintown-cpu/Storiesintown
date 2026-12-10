@@ -26,13 +26,22 @@ def _container(B, uid, tok, caption, ic):
         "media_type": "REELS", "upload_type": "resumable", "caption": caption[:2200],
         "share_to_feed": str(ic.get("share_to_feed", True)).lower(), "access_token": tok}), "create container")
 
-def _send(B, uid, tok, caption, ic, body, ver):
-    """New container + resumable upload of the whole file; returns the container id."""
+def _send(B, uid, tok, caption, ic, body, ver, how="file", url=""):
+    """New container + upload; returns the container id.
+    how: "file" sends the bytes, "hosted" lets Meta fetch the public GitHub copy (file_url),
+         "video_url" makes a plain (non-resumable) container from that same public URL."""
+    if how == "video_url":
+        return _check(requests.post(f"{B}/{uid}/media", timeout=120, data={
+            "media_type": "REELS", "video_url": url, "caption": caption[:2200],
+            "share_to_feed": str(ic.get("share_to_feed", True)).lower(), "access_token": tok}), "create container")["id"]
     j = _container(B, uid, tok, caption, ic); cid = j["id"]
     uri = j.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{ver}/{cid}"
-    r = requests.post(uri, data=body, timeout=900, headers={
-        "Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(body)),
-        "Content-Type": "application/octet-stream"})
+    if how == "hosted":
+        r = requests.post(uri, timeout=300, headers={"Authorization": f"OAuth {tok}", "file_url": url})
+    else:
+        r = requests.post(uri, data=body, timeout=900, headers={
+            "Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(body)),
+            "Content-Type": "application/octet-stream"})
     if r.status_code >= 400:
         raise RuntimeError(f"upload {r.status_code} {r.text[:300]}")
     return cid
@@ -57,9 +66,12 @@ def upload(path, caption, cfg):
     with open(path, "rb") as f:
         body = f.read()
     errors = []
-    for attempt in range(3):  # Meta's upload/processing fails at random now and then: new container, try again
+    repo = os.environ.get("GITHUB_REPOSITORY", "storiesintown-cpu/Storiesintown")
+    url = f"https://github.com/{repo}/releases/download/videos/{os.path.basename(path)}"
+    # Meta's upload host sometimes refuses the bytes (ProcessingFailedError): then let it fetch the public copy
+    for attempt, how in enumerate(["file", "hosted", "video_url"]):
         try:
-            cid = _send(B, uid, tok, caption, ic, body, _ver(cfg))
+            cid = _send(B, uid, tok, caption, ic, body, _ver(cfg), how, url)
             why = _wait(B, cid, tok)
             if why: raise RuntimeError(why)
             for k in range(6):  # "media not ready" right after FINISHED happens: give it a moment
@@ -72,7 +84,7 @@ def upload(path, caption, cfg):
             if errors: out["retried"] = errors
             return out
         except Exception as e:
-            errors.append(str(e)[:300]); print(f"instagram attempt {attempt + 1} failed: {e}", flush=True)
+            errors.append(f"{how}: {str(e)[:250]}"); print(f"instagram attempt {attempt + 1} ({how}) failed: {e}", flush=True)
             if "5258005" in str(e) or "API access blocked" in str(e):
                 raise RuntimeError("Meta ha bloccato l'accesso API dell'app (API access blocked): serve un controllo nel pannello sviluppatori Meta")
             time.sleep(30)
