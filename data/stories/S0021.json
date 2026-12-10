@@ -1,0 +1,4528 @@
+{
+  "id": "S0021",
+  "engine": "kit",
+  "rule": "In this town, every kid gets a magic egg, and it hatches what you are inside.",
+  "title": "In this town, every kid's magic egg hatches something",
+  "description": "Every kid here gets an egg that hatches what they are inside. Mine waited a whole year, then hatched the one thing that's banned.",
+  "hashtags": [
+    "#dragon",
+    "#magicegg",
+    "#fantasy",
+    "#knight",
+    "#bestfriend",
+    "#series"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, Every Kid Gets A Magic Egg",
+        "rule": "In this town, every kid gets a magic egg, and it hatches what you are inside.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "lula": {
+            "build": "kid",
+            "shirt": "#ff6fae",
+            "front": "dress",
+            "frontAcc": "#ffe5ec",
+            "pants": "#ff6fae",
+            "shoes": "#ffffff",
+            "skin": "#c68642",
+            "hair": "long",
+            "hairColor": "#1f130c",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "toast": {
+            "build": "small",
+            "shirt": "#2e7d32",
+            "front": "armor",
+            "frontAcc": "#a5d6a7",
+            "pants": "#2e7d32",
+            "shoes": "#1b5e20",
+            "skin": "#4caf50",
+            "hair": "spiky",
+            "hairColor": "#1b5e20",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "mama": {
+            "build": "tall",
+            "shirt": "#14532d",
+            "front": "armor",
+            "frontAcc": "#e9c46a",
+            "pants": "#14532d",
+            "shoes": "#0b3d1e",
+            "skin": "#1b5e20",
+            "hair": "spiky",
+            "hairColor": "#0b3d1e",
+            "extras": [
+              "cape"
+            ]
+          },
+          "mini": {
+            "build": "round",
+            "shirt": "#2b2d42",
+            "front": "suit",
+            "frontAcc": "#ffffff",
+            "pants": "#2b2d42",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "bald",
+            "hat": "top",
+            "hatColor": "#111111",
+            "extras": [
+              "sash"
+            ],
+            "faceStyle": {
+              "mustache": "#9e9e9e"
+            }
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "knight": {
+            "preset": "knight"
+          },
+          "teacher": {
+            "preset": "teacher"
+          },
+          "boy": {
+            "preset": "boy"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ],
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "lula": {
+            "name": "en-US-AnaNeural",
+            "pitch": "+6Hz"
+          },
+          "boy": {
+            "name": "en-US-AnaNeural",
+            "pitch": "-8Hz"
+          },
+          "knight": "en-GB-RyanNeural",
+          "toast": {
+            "name": "en-US-AnaNeural",
+            "pitch": "+20Hz"
+          },
+          "mama": {
+            "name": "en-US-JennyNeural",
+            "pitch": "-25Hz",
+            "rate": "-15%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, every kid gets a magic egg, and it hatches what you are inside.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "The baker's egg hatched a loaf of bread that never runs out. He's been eating it for forty years.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "The mayor's egg hatched a tiny mayor. They argue all day.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "My best friend Lula's egg hatched a cloud of sparkles. She can't hide anywhere.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "I sparkle when I'm nervous. It's a problem.",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "lula",
+            "pitch": 3,
+            "emotion": "nervous"
+          },
+          {
+            "text": "Small kids, small eggs. In nineteen eighty, one kid's egg hatched a dragon. It burned the water tower black.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "Since then, dragon eggs are banned. If one hatches, the knight takes it away.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? My egg never hatched. Not in a week. Not in a year.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "I took it to school. I sang to it. I read it bedtime stories. Nothing.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Kids called me Mister Omelette. The teacher gave the egg a C minus.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Maybe it's just a rock, dude.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "boy",
+            "pitch": 1,
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Then, on the night of my birthday, the egg turned black. It got hot. Smoke came out of it.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Lula, it's moving.",
+            "mood": "night",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "scared"
+          },
+          {
+            "text": "Crack. A tiny green head popped out. It looked at me. And sneezed fire on my homework.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "A dragon. The first one in a very long time. By morning, the whole town would know.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "emotion": "whisper"
+          },
+          {
+            "text": "Lula sparkled so hard she lit up the street. Then, a knock on the door.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Open up. Dragon inspection.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "knight",
+            "pitch": -3,
+            "emotion": "angry"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "extras": 4,
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "magic egg",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "boy",
+              "face": "happy",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#ffffff",
+              "s": 1.4,
+              "hold": "boy",
+              "dy": -0.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "magic",
+              "on": "prop:eg"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "hatches what you are",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "boy",
+              "face": "wow",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#ffffff",
+              "s": 1.4,
+              "hold": "boy",
+              "dy": -0.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "hatches",
+              "on": "prop:eg"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "boy",
+            "angle": 20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "The baker's egg",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "proud",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "hold": "baker",
+              "dy": 0.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "egg",
+              "on": "prop:lf"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "never runs out",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "happy",
+              "do": "eat"
+            }
+          ],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "hold": "baker",
+              "dy": 0.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "forty years",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "grin",
+              "do": "eat",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "hold": "baker",
+              "dy": 0.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "forty",
+              "on": "baker",
+              "text": "40 YEARS"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "baker",
+            "angle": -20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "The mayor's egg",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "left",
+              "face": "proud",
+              "do": "hips"
+            },
+            {
+              "who": "mini",
+              "at": "right",
+              "face": "smug",
+              "do": "hips",
+              "s": 0.45
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "They argue",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "left",
+              "face": "angry",
+              "do": "point",
+              "look": "mini"
+            },
+            {
+              "who": "mini",
+              "at": "right",
+              "face": "shout",
+              "do": "angry",
+              "look": "mayor",
+              "s": 0.45
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "My best friend Lula's",
+          "place": "street",
+          "cast": [
+            {
+              "who": "lula",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "Lula's",
+              "on": "lula",
+              "part": "body",
+              "color": "#ffd6f0"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "cloud of sparkles",
+          "place": "street",
+          "cast": [
+            {
+              "who": "lula",
+              "face": "grin",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "lula",
+              "part": "body",
+              "color": "#ffd6f0"
+            },
+            {
+              "type": "sparkle",
+              "at": "sparkles",
+              "on": "lula",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "lula",
+            "angle": -15
+          }
+        },
+        {
+          "at": "She can't hide",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "lula",
+              "at": "right",
+              "face": "sheepish",
+              "do": "sneak"
+            }
+          ],
+          "props": [
+            {
+              "kind": "tree",
+              "at": "left"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "lula",
+              "part": "body",
+              "color": "#ffd6f0"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25
+          }
+        },
+        {
+          "at": "I sparkle when",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "lula",
+              "face": "worried",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "lula",
+              "part": "body",
+              "color": "#ffd6f0"
+            },
+            {
+              "type": "sparkle",
+              "at": "nervous",
+              "on": "lula",
+              "part": "head"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "lula",
+            "angle": -10,
+            "move": "push"
+          }
+        },
+        {
+          "at": "Small kids",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "boy",
+              "face": "smile",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#ffffff",
+              "s": 0.7,
+              "hold": "boy",
+              "dy": -0.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "In nineteen eighty",
+          "place": "tower",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "gasp",
+              "do": "pointUp"
+            }
+          ],
+          "crowd": {
+            "n": 5,
+            "where": "around",
+            "face": "scared",
+            "do": "scared"
+          },
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "hatched a dragon",
+          "tpl": "paper",
+          "place": "kitchen",
+          "design": "dragon",
+          "tool": "crayon",
+          "color": "#e63946",
+          "by": "me"
+        },
+        {
+          "at": "burned the water tower",
+          "place": "tower",
+          "look": "flashback",
+          "tower": "burned",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "burned",
+              "on": "folk5",
+              "part": "above",
+              "size": 2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "dragon eggs are banned",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "left",
+              "face": "angry",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sign",
+              "at": "right",
+              "text": [
+                "NO DRAGON",
+                "EGGS"
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "the knight takes it",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "determined",
+              "do": "hips"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sword",
+              "hold": "knight",
+              "hand": "L",
+              "dy": -0.4
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#ffffff",
+              "s": 1.4,
+              "hold": "me",
+              "dy": -0.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "never hatched",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#ffffff",
+              "s": 1.4,
+              "hold": "me",
+              "dy": -0.2
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:eg",
+            "move": "push"
+          }
+        },
+        {
+          "at": "Not in a year",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#ffffff",
+              "s": 1.4,
+              "hold": "me",
+              "dy": -0.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "year",
+              "on": "me",
+              "count": [
+                1,
+                365
+              ],
+              "dur": 1.0,
+              "suffix": " DAYS"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "I took it to school",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#ffffff",
+              "s": 1.4,
+              "hold": "me",
+              "dy": -0.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "I sang to it",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#ffffff",
+              "s": 1.4,
+              "at": [
+                1.4,
+                1
+              ],
+              "y": 0.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "sang",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "bedtime stories",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smile",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "me"
+            },
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#ffffff",
+              "s": 1.4,
+              "at": "right",
+              "y": 0.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Nothing",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 25,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Mister Omelette",
+          "place": "school",
+          "cast": [
+            {
+              "who": "boy",
+              "at": "left",
+              "face": "laugh",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "sad",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#ffffff",
+              "s": 1.4,
+              "hold": "me",
+              "dy": -0.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Omelette",
+              "on": "me",
+              "text": "MR OMELETTE"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "C minus",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "at": "board",
+              "face": "meh",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "minus",
+              "on": "teacher",
+              "text": "EGG: C-"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "teacher",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Maybe it's just a rock",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "boy",
+              "face": "meh",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "boy",
+            "angle": 20
+          }
+        },
+        {
+          "at": "on the night of my birthday",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "bed",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#ffffff",
+              "s": 1.4,
+              "at": [
+                2,
+                1.5
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "night",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "high"
+          }
+        },
+        {
+          "at": "the egg turned black",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#1d1d24",
+              "s": 1.4,
+              "at": [
+                0,
+                1.5
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "black",
+              "on": "prop:eg",
+              "color": "#ff4d00"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:eg",
+            "move": "push"
+          }
+        },
+        {
+          "at": "Smoke came out",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#1d1d24",
+              "s": 1.4,
+              "at": "right"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "Smoke",
+              "on": "prop:eg",
+              "size": 1.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Lula, it's moving",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "lula",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "scared",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#1d1d24",
+              "s": 1.4,
+              "hold": "me",
+              "dy": -0.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "lula",
+              "part": "body",
+              "color": "#ffd6f0"
+            },
+            {
+              "type": "smoke",
+              "at": "moving",
+              "on": "prop:eg"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Crack",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "sfx": [
+            {
+              "at": "Crack",
+              "s": "crunch"
+            }
+          ],
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#1d1d24",
+              "s": 1.4,
+              "hold": "me",
+              "dy": -0.2,
+              "vanish": "Crack"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "Crack",
+              "on": "prop:eg"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:eg",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "green head popped",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "toast",
+              "face": "wow",
+              "do": "idle",
+              "s": 0.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "appear",
+              "at": "green",
+              "on": "toast"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "toast",
+            "angle": 15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "It looked at me",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "toast",
+              "face": "happy",
+              "do": "look",
+              "look": "cam",
+              "s": 0.6
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": "toast",
+            "angle": -10,
+            "move": "push"
+          }
+        },
+        {
+          "at": "sneezed fire",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "toast",
+              "face": "gasp",
+              "do": "shock",
+              "s": 0.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sneezed",
+              "on": "toast",
+              "part": "face"
+            },
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "toast",
+              "part": "face",
+              "until": "A"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "toast",
+            "angle": 20
+          }
+        },
+        {
+          "at": "my homework",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "hw",
+              "kind": "paper",
+              "at": [
+                0,
+                1
+              ],
+              "design": "messy"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "homework",
+              "on": "prop:hw"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:hw",
+            "move": "push"
+          }
+        },
+        {
+          "at": "A dragon",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "a very long time",
+          "place": "tower",
+          "look": "flashback",
+          "tower": "burned",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "scared",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "By morning",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "gasp",
+              "do": "point"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "gasp",
+            "do": "point"
+          },
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Lula sparkled",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "lula",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "lula",
+              "part": "body",
+              "color": "#ffd6f0"
+            },
+            {
+              "type": "glow",
+              "at": "sparkled",
+              "on": "lula",
+              "part": "body",
+              "color": "#ffd6f0"
+            },
+            {
+              "type": "sparkle",
+              "at": "sparkled",
+              "on": "lula",
+              "part": "above",
+              "n": 40
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low"
+          }
+        },
+        {
+          "at": "lit up the street",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "lula",
+              "face": "gasp",
+              "do": "scared"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "lit",
+              "on": "lula",
+              "part": "body",
+              "color": "#ffd6f0",
+              "size": 3
+            },
+            {
+              "type": "twinkle",
+              "on": "lula",
+              "part": "body",
+              "color": "#ffd6f0"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "move": "pull"
+          }
+        },
+        {
+          "at": "a knock on the door",
+          "place": "home",
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "knock",
+              "s": "knock"
+            }
+          ],
+          "cast": [
+            {
+              "who": "knight",
+              "at": "door",
+              "face": "angry",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "move": "push",
+            "back": true
+          }
+        },
+        {
+          "at": "Open up",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "knight",
+              "at": "door",
+              "face": "angry",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "knight",
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "Dragon inspection",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            },
+            {
+              "who": "toast",
+              "at": "right",
+              "face": "scared",
+              "do": "scared",
+              "s": 0.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Want part two",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, Every Kid Gets A Magic Egg",
+        "rule": "In this town, every kid gets a magic egg, and it hatches what you are inside.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "lula": {
+            "build": "kid",
+            "shirt": "#ff6fae",
+            "front": "dress",
+            "frontAcc": "#ffe5ec",
+            "pants": "#ff6fae",
+            "shoes": "#ffffff",
+            "skin": "#c68642",
+            "hair": "long",
+            "hairColor": "#1f130c",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "toast": {
+            "build": "small",
+            "shirt": "#2e7d32",
+            "front": "armor",
+            "frontAcc": "#a5d6a7",
+            "pants": "#2e7d32",
+            "shoes": "#1b5e20",
+            "skin": "#4caf50",
+            "hair": "spiky",
+            "hairColor": "#1b5e20",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "mama": {
+            "build": "tall",
+            "shirt": "#14532d",
+            "front": "armor",
+            "frontAcc": "#e9c46a",
+            "pants": "#14532d",
+            "shoes": "#0b3d1e",
+            "skin": "#1b5e20",
+            "hair": "spiky",
+            "hairColor": "#0b3d1e",
+            "extras": [
+              "cape"
+            ]
+          },
+          "mini": {
+            "build": "round",
+            "shirt": "#2b2d42",
+            "front": "suit",
+            "frontAcc": "#ffffff",
+            "pants": "#2b2d42",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "bald",
+            "hat": "top",
+            "hatColor": "#111111",
+            "extras": [
+              "sash"
+            ],
+            "faceStyle": {
+              "mustache": "#9e9e9e"
+            }
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "knight": {
+            "preset": "knight"
+          },
+          "teacher": {
+            "preset": "teacher"
+          },
+          "boy": {
+            "preset": "boy"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ],
+          [
+            "part three",
+            "PART 3"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "lula": {
+            "name": "en-US-AnaNeural",
+            "pitch": "+6Hz"
+          },
+          "boy": {
+            "name": "en-US-AnaNeural",
+            "pitch": "-8Hz"
+          },
+          "knight": "en-GB-RyanNeural",
+          "toast": {
+            "name": "en-US-AnaNeural",
+            "pitch": "+20Hz"
+          },
+          "mama": {
+            "name": "en-US-JennyNeural",
+            "pitch": "-25Hz",
+            "rate": "-15%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, every egg hatches what you are inside. Mine hatched a dragon. And the knight was at the door.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "I hid the dragon in my hoodie and opened the door.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Good evening. Any dragons in here?",
+            "mood": "sneaky",
+            "pause": 0.1,
+            "speaker": "knight",
+            "pitch": -3,
+            "emotion": "deadpan"
+          },
+          {
+            "text": "No, sir. Just me. I'm very warm.",
+            "mood": "sneaky",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "He sniffed. He left. My hoodie was smoking.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "I named him Toast. Because of what he did to my homework.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Lula came over with a book about dragons. Page one: dragons hate being alone.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Hiding a dragon is hard. Day one, he ate every apple in the kitchen. Day two, he set the sofa on fire.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Day three, he was the size of my dad.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "So Lula and I tried everything. Plan one: tell everyone he's a very big dog.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Woof?",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "toast",
+            "pitch": 5,
+            "emotion": "nervous"
+          },
+          {
+            "text": "Plan two: hide him at the bakery. He ate the bread that never runs out. It ran out.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Plan three: Lula's sparkles, to make him look like a party. It worked. Until he sneezed.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "The whole street saw. The mayor saw. The tiny mayor saw. Then the knight saw.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Dragon. In the name of the town, it must leave by sunrise.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "knight",
+            "pitch": -3,
+            "emotion": "shout"
+          },
+          {
+            "text": "Toast looked at me with his big yellow eyes. He was scared. So was I.",
+            "mood": "hush",
+            "pause": 0.1,
+            "emotion": "sad"
+          },
+          {
+            "text": "Then the ground shook. The clock tower rang. And something huge landed in the field. Toast wasn't the only dragon.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Want part three? Comment part three!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "bedroom",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#ffffff",
+              "s": 1.4,
+              "hold": "me",
+              "dy": -0.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "prop:eg"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "push"
+          }
+        },
+        {
+          "at": "every egg hatches",
+          "place": "plaza",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "boy",
+              "face": "wow",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#ffffff",
+              "s": 1.4,
+              "hold": "boy",
+              "dy": -0.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "hatches",
+              "on": "prop:eg"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "boy",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Mine hatched a dragon",
+          "place": "bedroom",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "toast",
+              "face": "grin",
+              "do": "idle",
+              "look": "cam",
+              "s": 0.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "dragon",
+              "on": "toast",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "toast",
+            "angle": 20
+          }
+        },
+        {
+          "at": "the knight was at the door",
+          "place": "home",
+          "look": "flashback",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "knight",
+              "at": "door",
+              "face": "angry",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "I hid the dragon",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "opened the door",
+          "place": "home",
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "opened",
+              "s": "squeak"
+            }
+          ],
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "sheepish",
+              "do": "hold",
+              "look": "knight"
+            },
+            {
+              "who": "knight",
+              "at": "door",
+              "face": "meh",
+              "do": "idle",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Good evening",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "knight",
+              "at": "door",
+              "face": "meh",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "knight",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Any dragons",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "knight",
+              "at": "door",
+              "face": "smug",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": "knight",
+            "angle": -10,
+            "move": "push"
+          }
+        },
+        {
+          "at": "No, sir",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "me",
+            "angle": 20
+          }
+        },
+        {
+          "at": "I'm very warm",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "warm",
+              "on": "me",
+              "part": "body",
+              "size": 0.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "me",
+            "angle": -20
+          }
+        },
+        {
+          "at": "He sniffed",
+          "place": "home",
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "sniffed",
+              "s": "swish"
+            }
+          ],
+          "cast": [
+            {
+              "who": "knight",
+              "at": "door",
+              "face": "meh",
+              "do": "look",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "knight",
+            "angle": -15
+          }
+        },
+        {
+          "at": "He left",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "knight",
+              "at": "door",
+              "face": "meh",
+              "do": "idle",
+              "to": "offRight",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 10
+          }
+        },
+        {
+          "at": "My hoodie was smoking",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "hoodie",
+              "on": "me",
+              "part": "body",
+              "size": 1.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "I named him Toast",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "do": "present",
+              "look": "toast"
+            },
+            {
+              "who": "toast",
+              "at": "right",
+              "face": "happy",
+              "do": "wave",
+              "s": 0.7
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "my homework",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "toast",
+              "face": "grin",
+              "do": "idle",
+              "look": "cam",
+              "s": 0.7
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "homework",
+              "on": "toast",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "toast",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Lula came over",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "lula",
+              "at": "left",
+              "face": "smile",
+              "do": "hold",
+              "look": "cam"
+            },
+            {
+              "who": "toast",
+              "at": "right",
+              "face": "happy",
+              "do": "idle",
+              "s": 0.7
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "lula"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "lula",
+              "part": "body",
+              "color": "#ffd6f0"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "dragons hate being alone",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "lula",
+              "face": "worried",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "lula"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "lula",
+              "part": "body",
+              "color": "#ffd6f0"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "lula",
+            "angle": 20,
+            "move": "push"
+          }
+        },
+        {
+          "at": "Hiding a dragon is hard",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Day one",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "toast",
+              "at": "table",
+              "face": "grin",
+              "do": "eat",
+              "s": 0.8
+            }
+          ],
+          "props": [
+            {
+              "kind": "apple",
+              "hold": "toast"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Day",
+              "on": "toast",
+              "text": "DAY 1"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "every apple",
+          "place": "kitchen",
+          "sfx": [
+            {
+              "at": "apple",
+              "s": "chomp"
+            }
+          ],
+          "cast": [
+            {
+              "who": "toast",
+              "at": "table",
+              "face": "laugh",
+              "do": "eat",
+              "look": "cam",
+              "s": 0.8
+            }
+          ],
+          "props": [
+            {
+              "kind": "apple",
+              "hold": "toast"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "toast",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Day two",
+          "place": "living",
+          "cast": [
+            {
+              "who": "toast",
+              "at": "sofa",
+              "face": "sheepish",
+              "do": "sit",
+              "s": 1.1
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Day",
+              "on": "toast",
+              "text": "DAY 2"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "the sofa on fire",
+          "place": "living",
+          "cast": [
+            {
+              "who": "toast",
+              "at": "sofa",
+              "face": "gasp",
+              "do": "sit",
+              "s": 1.1
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "sofa",
+              "on": "toast",
+              "part": "feet",
+              "size": 1.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Day three",
+          "place": "living",
+          "cast": [
+            {
+              "who": "toast",
+              "face": "happy",
+              "do": "idle",
+              "s": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "grow",
+              "at": "three",
+              "on": "toast",
+              "amount": 1.2
+            },
+            {
+              "type": "label",
+              "at": "Day",
+              "on": "toast",
+              "text": "DAY 3"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low",
+            "move": "pull"
+          }
+        },
+        {
+          "at": "the size of my dad",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "idle",
+              "look": "toast"
+            },
+            {
+              "who": "toast",
+              "at": "right",
+              "face": "grin",
+              "do": "wave",
+              "s": 1.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "So Lula and I",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "lula",
+              "at": "left",
+              "face": "worried",
+              "do": "think"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "determined",
+              "do": "think"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "lula",
+              "part": "body",
+              "color": "#ffd6f0"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Plan one",
+          "place": "street",
+          "cast": [
+            {
+              "who": "toast",
+              "face": "sheepish",
+              "do": "idle",
+              "s": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Plan",
+              "on": "toast",
+              "text": "TOTALLY A DOG"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "very big dog",
+          "place": "street",
+          "cast": [
+            {
+              "who": "toast",
+              "face": "talk",
+              "do": "idle",
+              "look": "cam",
+              "s": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "Woof",
+              "on": "toast",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "toast",
+            "angle": -15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Plan two",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "toast",
+              "at": "left",
+              "face": "happy",
+              "do": "idle",
+              "s": 1.6
+            },
+            {
+              "who": "baker",
+              "at": "right",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "He ate the bread",
+          "place": "bakeryIn",
+          "sfx": [
+            {
+              "at": "ate",
+              "s": "chomp"
+            }
+          ],
+          "cast": [
+            {
+              "who": "toast",
+              "at": "left",
+              "face": "laugh",
+              "do": "eat",
+              "s": 1.6
+            },
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "toast"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "It ran out",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "baker",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Plan three",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "toast",
+              "at": "right",
+              "face": "happy",
+              "do": "dance",
+              "s": 1.6
+            },
+            {
+              "who": "lula",
+              "at": "left",
+              "face": "grin",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "lula",
+              "part": "body",
+              "color": "#ffd6f0"
+            },
+            {
+              "type": "confetti",
+              "at": "party"
+            },
+            {
+              "type": "label",
+              "at": "Plan",
+              "on": "toast",
+              "text": "PARTY"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "It worked",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "lula",
+              "face": "laugh",
+              "do": "cheer",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "lula",
+              "part": "body",
+              "color": "#ffd6f0"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "lula",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Until he sneezed",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "toast",
+              "face": "gasp",
+              "do": "shock",
+              "s": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sneezed",
+              "on": "toast",
+              "part": "face"
+            },
+            {
+              "type": "fire",
+              "at": "sneezed",
+              "on": "toast",
+              "part": "face"
+            },
+            {
+              "type": "flash",
+              "at": "sneezed",
+              "amount": 0.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "toast",
+            "angle": -10,
+            "move": "shake"
+          }
+        },
+        {
+          "at": "The whole street saw",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "toast",
+              "face": "sheepish",
+              "do": "idle",
+              "s": 1.6
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "gasp",
+            "do": "shock"
+          },
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "orbit"
+          }
+        },
+        {
+          "at": "The mayor saw",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mayor",
+            "angle": 20
+          }
+        },
+        {
+          "at": "The tiny mayor saw",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mini",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam",
+              "s": 0.45
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mini",
+            "angle": -20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Then the knight saw",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "angry",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "knight",
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "In the name of the town",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "knight",
+              "at": "left",
+              "face": "shout",
+              "do": "point",
+              "look": "toast"
+            },
+            {
+              "who": "toast",
+              "at": "right",
+              "face": "scared",
+              "do": "scared",
+              "s": 1.6
+            }
+          ],
+          "props": [
+            {
+              "kind": "sword",
+              "hold": "knight",
+              "hand": "L"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "by sunrise",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "shout",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "knight",
+            "angle": 15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "Toast looked at me",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "toast",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam",
+              "s": 1.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "toast",
+            "angle": -15
+          }
+        },
+        {
+          "at": "big yellow eyes",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "toast",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam",
+              "s": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "yellow",
+              "on": "toast",
+              "part": "face",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": "toast",
+            "angle": 10,
+            "move": "push"
+          }
+        },
+        {
+          "at": "He was scared",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "toast",
+              "at": "right",
+              "face": "scared",
+              "do": "scared",
+              "s": 1.6
+            },
+            {
+              "who": "me",
+              "at": "left",
+              "face": "sad",
+              "do": "idle",
+              "look": "toast"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "So was I",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Then the ground shook",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "scared",
+            "do": "scared"
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "shook",
+              "amount": 0.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "move": "shake"
+          }
+        },
+        {
+          "at": "The clock tower rang",
+          "place": "plazaEast",
+          "sky": "night",
+          "clock": [
+            12,
+            0
+          ],
+          "sfx": [
+            {
+              "at": "rang",
+              "s": "bell"
+            }
+          ],
+          "cast": [
+            {
+              "who": "folk7",
+              "face": "gasp",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "something huge landed",
+          "place": "field",
+          "sky": "night",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "mama",
+              "face": "evil",
+              "do": "idle",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "huge",
+              "on": "mama",
+              "part": "face",
+              "color": "#ff2d2d"
+            },
+            {
+              "type": "shake",
+              "at": "landed",
+              "amount": 1.0
+            },
+            {
+              "type": "smoke",
+              "at": "landed",
+              "on": "mama",
+              "part": "feet",
+              "size": 2.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "pull"
+          }
+        },
+        {
+          "at": "Toast wasn't the only",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "toast",
+              "face": "wow",
+              "do": "pointUp",
+              "look": "cam",
+              "s": 1.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "toast",
+            "angle": 20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Want part three",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, Every Kid Gets A Magic Egg",
+        "rule": "In this town, every kid gets a magic egg, and it hatches what you are inside.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "lula": {
+            "build": "kid",
+            "shirt": "#ff6fae",
+            "front": "dress",
+            "frontAcc": "#ffe5ec",
+            "pants": "#ff6fae",
+            "shoes": "#ffffff",
+            "skin": "#c68642",
+            "hair": "long",
+            "hairColor": "#1f130c",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "toast": {
+            "build": "small",
+            "shirt": "#2e7d32",
+            "front": "armor",
+            "frontAcc": "#a5d6a7",
+            "pants": "#2e7d32",
+            "shoes": "#1b5e20",
+            "skin": "#4caf50",
+            "hair": "spiky",
+            "hairColor": "#1b5e20",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "mama": {
+            "build": "tall",
+            "shirt": "#14532d",
+            "front": "armor",
+            "frontAcc": "#e9c46a",
+            "pants": "#14532d",
+            "shoes": "#0b3d1e",
+            "skin": "#1b5e20",
+            "hair": "spiky",
+            "hairColor": "#0b3d1e",
+            "extras": [
+              "cape"
+            ]
+          },
+          "mini": {
+            "build": "round",
+            "shirt": "#2b2d42",
+            "front": "suit",
+            "frontAcc": "#ffffff",
+            "pants": "#2b2d42",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "bald",
+            "hat": "top",
+            "hatColor": "#111111",
+            "extras": [
+              "sash"
+            ],
+            "faceStyle": {
+              "mustache": "#9e9e9e"
+            }
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "knight": {
+            "preset": "knight"
+          },
+          "teacher": {
+            "preset": "teacher"
+          },
+          "boy": {
+            "preset": "boy"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "lula": {
+            "name": "en-US-AnaNeural",
+            "pitch": "+6Hz"
+          },
+          "boy": {
+            "name": "en-US-AnaNeural",
+            "pitch": "-8Hz"
+          },
+          "knight": "en-GB-RyanNeural",
+          "toast": {
+            "name": "en-US-AnaNeural",
+            "pitch": "+20Hz"
+          },
+          "mama": {
+            "name": "en-US-JennyNeural",
+            "pitch": "-25Hz",
+            "rate": "-15%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, I hatched a dragon named Toast. The knight said he must leave. Then something huge landed in the field.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "The whole town ran to the field. The mayor. The baker. The knight with his tiny sword.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "It was Toast's mom. As tall as the school. Eyes like two red lamps.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Where is my baby?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "mama",
+            "pitch": -6,
+            "emotion": "creepy"
+          },
+          {
+            "text": "The knight stepped up. She breathed once. His cape caught fire. He sat down.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "The mayor tried a speech. She yawned smoke in his face. The baker tried bread. She ate his hat.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Then she looked at me. And at the little green thing hiding behind my legs.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "I walked forward. My knees were shaking. Toast held my hoodie.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "He's yours. But he likes apples, bedtime stories and setting sofas on fire.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "She bent down, really slow. Smoke everywhere. Then she sniffed my head.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "You kept him warm. You read to him. A dragon egg only hatches for a brave heart.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "mama",
+            "pitch": -6,
+            "emotion": "whisper"
+          },
+          {
+            "text": "Brave? Me? I'm Mister Omelette.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "surprised"
+          },
+          {
+            "text": "Toast hugged me. Then he climbed onto his mom's back, and they flew away over the water tower.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "That night, my room was very quiet. No fire. No smoke. No dragon.",
+            "mood": "night",
+            "pause": 0.1,
+            "emotion": "sad"
+          },
+          {
+            "text": "In the morning, there was something warm on my pillow. A tiny black egg, and a note: for the next brave kid.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Now I'm the town's first dragon keeper. Follow for more towns. And keep your sofa away from me.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "bedroom",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "toast",
+              "face": "happy",
+              "do": "idle",
+              "look": "cam",
+              "s": 0.7
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "toast",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "toast",
+            "move": "push"
+          }
+        },
+        {
+          "at": "The knight said",
+          "place": "street",
+          "look": "flashback",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "shout",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "knight",
+            "angle": 15
+          }
+        },
+        {
+          "at": "something huge landed",
+          "place": "field",
+          "look": "flashback",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mama",
+              "face": "evil",
+              "do": "idle",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "mama",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "The whole town ran",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "farLeft",
+              "face": "scared",
+              "do": "idle"
+            },
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "scared",
+              "do": "idle"
+            },
+            {
+              "who": "knight",
+              "at": "farRight",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "scared",
+            "do": "scared"
+          },
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "move": "follow"
+          }
+        },
+        {
+          "at": "The mayor",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mayor",
+            "angle": 20
+          }
+        },
+        {
+          "at": "The baker",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "baker",
+            "angle": -20
+          }
+        },
+        {
+          "at": "tiny sword",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "determined",
+              "do": "hips"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sword",
+              "hold": "knight",
+              "hand": "L",
+              "dy": -0.4,
+              "s": 0.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "knight",
+            "angle": 15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "It was Toast's mom",
+          "place": "field",
+          "sky": "night",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "mama",
+              "face": "evil",
+              "do": "idle",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "mom",
+              "on": "mama",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "pull"
+          }
+        },
+        {
+          "at": "As tall as the school",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mama",
+              "face": "evil",
+              "do": "hips",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "mama",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "on": "mama",
+            "angle": 20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "two red lamps",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mama",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "red",
+              "on": "mama",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mama",
+            "angle": -15,
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "Where is my baby",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mama",
+              "face": "shout",
+              "do": "angry",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "mama",
+              "part": "face",
+              "color": "#ff2d2d"
+            },
+            {
+              "type": "smoke",
+              "at": "baby",
+              "on": "mama",
+              "part": "face",
+              "size": 2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mama",
+            "angle": 15,
+            "height": "low",
+            "move": "shake"
+          }
+        },
+        {
+          "at": "The knight stepped up",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "knight",
+              "at": "left",
+              "face": "determined",
+              "do": "idle",
+              "look": "mama",
+              "to": [
+                -1,
+                1
+              ],
+              "move": "walk"
+            },
+            {
+              "who": "mama",
+              "at": [
+                6,
+                -4
+              ],
+              "face": "evil",
+              "do": "idle",
+              "s": 3.2
+            }
+          ],
+          "props": [
+            {
+              "kind": "sword",
+              "hold": "knight",
+              "s": 0.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "mama",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          }
+        },
+        {
+          "at": "She breathed once",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mama",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "mama",
+              "part": "face",
+              "color": "#ff2d2d"
+            },
+            {
+              "type": "fire",
+              "at": "breathed",
+              "on": "mama",
+              "part": "face",
+              "size": 2.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "on": "mama",
+            "angle": 15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "His cape caught fire",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "cape",
+              "on": "knight",
+              "part": "body"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "knight",
+            "angle": 20
+          }
+        },
+        {
+          "at": "He sat down",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "sad",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "sat",
+              "on": "knight",
+              "part": "body"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "on": "knight",
+            "angle": -15
+          }
+        },
+        {
+          "at": "The mayor tried a speech",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "talk",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "mayor",
+            "angle": 15
+          }
+        },
+        {
+          "at": "yawned smoke",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mama",
+              "face": "sleepy",
+              "do": "stretch",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "smoke",
+              "on": "mama",
+              "part": "face",
+              "size": 2.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "on": "mama",
+            "angle": -20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "The baker tried bread",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "worried",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "baker"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "baker",
+            "angle": -20
+          }
+        },
+        {
+          "at": "She ate his hat",
+          "place": "field",
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "ate",
+              "s": "chomp"
+            }
+          ],
+          "cast": [
+            {
+              "who": "baker",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "hat",
+              "on": "baker",
+              "part": "head"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "baker",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Then she looked at me",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "the little green thing",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "idle"
+            },
+            {
+              "who": "toast",
+              "at": "right",
+              "face": "scared",
+              "do": "sneak",
+              "s": 1.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "I walked forward",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                -5,
+                2
+              ],
+              "face": "determined",
+              "do": "idle",
+              "look": "mama",
+              "to": [
+                -3,
+                1
+              ],
+              "move": "walk"
+            },
+            {
+              "who": "mama",
+              "at": [
+                5,
+                -4
+              ],
+              "face": "evil",
+              "do": "idle",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "mama",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "My knees were shaking",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "move": "shake"
+          }
+        },
+        {
+          "at": "Toast held my hoodie",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            },
+            {
+              "who": "toast",
+              "at": "right",
+              "face": "sad",
+              "do": "hold",
+              "look": "me",
+              "s": 1.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "He's yours",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "bedtime stories",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "setting sofas on fire",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "toast",
+              "face": "sheepish",
+              "do": "idle",
+              "look": "cam",
+              "s": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "toast",
+              "part": "face",
+              "size": 0.7
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "toast",
+            "angle": -20
+          }
+        },
+        {
+          "at": "She bent down",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mama",
+              "face": "evil",
+              "do": "bow",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "mama",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "on": "mama",
+            "angle": 15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Smoke everywhere",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "Smoke",
+              "on": "me",
+              "part": "above",
+              "size": 3,
+              "color": "#7d828c"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          }
+        },
+        {
+          "at": "sniffed my head",
+          "place": "field",
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "sniffed",
+              "s": "swish"
+            }
+          ],
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "sniffed",
+              "on": "me",
+              "part": "head",
+              "color": "#7d828c"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          }
+        },
+        {
+          "at": "You kept him warm",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mama",
+              "face": "smile",
+              "do": "idle",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "warm",
+              "on": "mama",
+              "part": "face",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mama",
+            "angle": -15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "A dragon egg only",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mama",
+              "face": "smile",
+              "do": "talk",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "dragon",
+              "on": "mama",
+              "part": "face",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mama",
+            "angle": 20,
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "brave heart",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "brave",
+              "on": "me",
+              "part": "body",
+              "color": "#ffd23f"
+            },
+            {
+              "type": "hearts",
+              "at": "heart",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Brave? Me?",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Mister Omelette",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Omelette",
+              "on": "me",
+              "text": "MR OMELETTE"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Toast hugged me",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "love",
+              "do": "hug",
+              "look": "toast"
+            },
+            {
+              "who": "toast",
+              "at": "right",
+              "face": "love",
+              "do": "hug",
+              "look": "me",
+              "s": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "hugged",
+              "on": "toast",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "climbed onto",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "toast",
+              "at": [
+                -3,
+                1
+              ],
+              "face": "happy",
+              "do": "float",
+              "s": 1.6
+            },
+            {
+              "who": "mama",
+              "at": [
+                5,
+                -4
+              ],
+              "face": "smile",
+              "do": "idle",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "climbed",
+              "on": "toast",
+              "amount": 5,
+              "dur": 1.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "they flew away",
+          "place": "tower",
+          "sky": "night",
+          "tower": "burned",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "mama",
+              "face": "smile",
+              "do": "float",
+              "s": 3.2,
+              "y": 6
+            },
+            {
+              "who": "toast",
+              "at": [
+                2,
+                0
+              ],
+              "face": "laugh",
+              "do": "wave",
+              "s": 1.6,
+              "y": 9
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "flew",
+              "on": "mama",
+              "amount": 8,
+              "dur": 2
+            },
+            {
+              "type": "float",
+              "at": "flew",
+              "on": "toast",
+              "amount": 8,
+              "dur": 2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "up"
+          }
+        },
+        {
+          "at": "That night",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "bed",
+              "face": "sad",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "No fire",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "bed",
+              "face": "sad",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "No dragon",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "bed",
+              "face": "cry",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 10,
+            "move": "push"
+          }
+        },
+        {
+          "at": "In the morning",
+          "place": "bedroom",
+          "sky": "room",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sleepy",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "something warm on my pillow",
+          "place": "bedroom",
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#1d1d24",
+              "s": 0.8,
+              "at": "bed",
+              "y": 0.8
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "warm",
+              "on": "prop:eg"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:eg",
+            "move": "push"
+          }
+        },
+        {
+          "at": "A tiny black egg",
+          "place": "bedroom",
+          "sky": "room",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#1d1d24",
+              "s": 0.7,
+              "hold": "me",
+              "hand": "L",
+              "dy": -0.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "black",
+              "on": "prop:eg"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 25
+          }
+        },
+        {
+          "at": "a note",
+          "tpl": "paper",
+          "place": "bedroom",
+          "design": "dragon",
+          "tool": "pencil",
+          "color": "#1b5e20",
+          "by": "me"
+        },
+        {
+          "at": "for the next brave kid",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "next",
+              "on": "me",
+              "text": "FOR THE NEXT BRAVE KID"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "first dragon keeper",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "id": "eg",
+              "kind": "ball",
+              "color": "#1d1d24",
+              "s": 0.8,
+              "hold": "me",
+              "dy": -0.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "keeper",
+              "on": "me",
+              "text": "DRAGON KEEPER"
+            },
+            {
+              "type": "twinkle",
+              "on": "prop:eg"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "keep your sofa",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          }
+        }
+      ]
+    }
+  ]
+}
