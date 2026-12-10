@@ -88,11 +88,21 @@
       "message_id": 39,
       "title": "In this town, every dog has a job. Except mine.",
       "created": "2026-12-09T12:53:54+00:00"
+    },
+    {
+      "vid": "S0003_p2",
+      "story": "S0003",
+      "part": 2,
+      "seed": 0,
+      "message_id": 49,
+      "title": "In this town, sleeping is illegal (Part 2/3)",
+      "created": "2026-12-10T08:25:25+00:00"
     }
   ],
   "produced": {
     "2026-12-08": 2,
-    "2026-12-09": 4
+    "2026-12-09": 4,
+    "2026-12-10": 1
   },
   "telegram_offset": 444747961,
   "log": [
@@ -177,6 +187,11 @@
           "status": "PROCESSING"
         }
       }
+    },
+    {
+      "t": "2026-12-10T08:25:25+00:00",
+      "event": "produced",
+      "vid": "S0003_p2"
     }
   ]
 }
