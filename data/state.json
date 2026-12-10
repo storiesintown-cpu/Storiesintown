@@ -14,7 +14,8 @@
     },
     "S0003": {
       "published": [
-        1
+        1,
+        2
       ],
       "discarded": false
     },
@@ -104,7 +105,7 @@
     "2026-12-09": 4,
     "2026-12-10": 1
   },
-  "telegram_offset": 444747961,
+  "telegram_offset": 444747962,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -192,6 +193,25 @@
       "t": "2026-12-10T08:25:25+00:00",
       "event": "produced",
       "vid": "S0003_p2"
+    },
+    {
+      "t": "2026-12-10T09:01:54+00:00",
+      "event": "published",
+      "vid": "S0003_p2",
+      "res": {
+        "youtube": {
+          "id": "mpXyYkMNt_Q",
+          "url": "https://youtube.com/shorts/mpXyYkMNt_Q",
+          "privacy": "public"
+        },
+        "instagram_error": "Meta ha bloccato l'accesso API dell'app (API access blocked): serve un controllo nel pannello sviluppatori Meta",
+        "tiktok": {
+          "id": "v_inbox_file~v2.7717596088823220246",
+          "url": "",
+          "mode": "inbox",
+          "status": "PROCESSING"
+        }
+      }
     }
   ]
 }
