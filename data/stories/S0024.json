@@ -1,0 +1,3195 @@
+{
+  "id": "S0024",
+  "engine": "kit",
+  "rule": "In this town, once a year, the Night Giant comes and takes the brightest light in town.",
+  "title": "In this town, a giant steals the brightest light",
+  "description": "Once a year a giant walks into town and takes the brightest light. This year, by accident, that light was mine.",
+  "hashtags": [
+    "#giant",
+    "#scaredofthedark",
+    "#monster",
+    "#stars",
+    "#bravery",
+    "#series"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 2,
+      "story": {
+        "title": "In This Town, The Night Giant Takes The Brightest Light",
+        "rule": "In this town, once a year, the Night Giant comes and takes the brightest light in town.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "giant": {
+            "build": "tall",
+            "shirt": "#2b2d42",
+            "front": "coat",
+            "frontAcc": "#3d405b",
+            "pants": "#22223b",
+            "shoes": "#111111",
+            "skin": "#8d99ae",
+            "hair": "bald",
+            "extras": [
+              "hood"
+            ]
+          },
+          "kit": {
+            "build": "kid",
+            "shirt": "#06d6a0",
+            "front": "stripes",
+            "frontAcc": "#ffffff",
+            "pants": "#073b4c",
+            "shoes": "#ef476f",
+            "skin": "#8d5a3b",
+            "hair": "short",
+            "hairColor": "#1f130c",
+            "hat": "cap",
+            "hatColor": "#ef476f"
+          },
+          "mom": {
+            "build": "adult",
+            "shirt": "#e9c46a",
+            "front": "buttons",
+            "frontAcc": "#264653",
+            "pants": "#264653",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#3b2414"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "jeweler": {
+            "preset": "jeweler"
+          },
+          "chief": {
+            "preset": "chief"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ],
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "kit": {
+            "name": "en-US-AnaNeural",
+            "pitch": "+4Hz"
+          },
+          "mom": "en-US-AriaNeural",
+          "giant": {
+            "name": "en-US-GuyNeural",
+            "pitch": "-30Hz",
+            "rate": "-15%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, once a year, the Night Giant comes and takes the brightest light in town.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Nobody has ever stopped him. Nobody has ever really tried.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "So on Giant Night, the whole town goes dark. Lamps off. Ovens off. Phones under the pillow.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "The baker covers his oven with a rug. The jeweler hides every gold bar in a lockbox.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen eighty, the mayor kept one birthday candle on. The giant took the candle, the cake and the table.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I'm scared of the dark. Like, really scared. I check under the bed twice.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "I sleep with a flashlight. Every night. It's my best friend. Don't tell my actual best friend.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "My actual best friend is Kit. Kit is scared of nothing. Kit once arm-wrestled the baker and won.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "It's just a big guy with a bag. Relax.",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "kit",
+            "pitch": 3,
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Giant Night came. The clock hit midnight. Every window went black.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "I lay in bed under three blankets. Flashlight off. Heart going like a drum.",
+            "mood": "hush",
+            "pause": 0.1,
+            "emotion": "nervous"
+          },
+          {
+            "text": "Then I heard it. Footsteps. Big ones. Getting closer. The whole house shook.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Is your light off, sweetie?",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "mom",
+            "pitch": 0,
+            "emotion": "whisper"
+          },
+          {
+            "text": "It's off, Mom.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "whisper"
+          },
+          {
+            "text": "But my thumb slipped. Click. The brightest light in town was mine.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "The window went dark. Not night dark. Giant dark. And a hand as big as a car reached into my room.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "sky": "night",
+          "clock": [
+            11,
+            55
+          ],
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "the Night Giant comes",
+          "place": "field",
+          "sky": "night",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "idle",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Giant",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "pull"
+          }
+        },
+        {
+          "at": "the brightest light",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "worried",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "id": "f2",
+              "kind": "flashlight",
+              "hold": "folk2"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "brightest",
+              "on": "prop:f2",
+              "color": "#fff3b0"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Nobody has ever stopped",
+          "place": "townhall",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "sad",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "really tried",
+          "place": "townhall",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "sheepish",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "chief",
+            "angle": 20
+          }
+        },
+        {
+          "at": "the whole town goes dark",
+          "place": "plaza",
+          "sky": "night",
+          "extras": 3,
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "dark",
+              "at": "dark",
+              "dur": 0.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "high"
+          }
+        },
+        {
+          "at": "Lamps off",
+          "place": "street",
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "off",
+              "s": "click"
+            }
+          ],
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "kind": "lamp",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Ovens off",
+          "place": "bakeryIn",
+          "sky": "roomNight",
+          "sfx": [
+            {
+              "at": "Ovens",
+              "s": "click"
+            }
+          ],
+          "cast": [
+            {
+              "who": "baker",
+              "at": "oven",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Phones under the pillow",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "folk11",
+              "at": "bed",
+              "face": "worried",
+              "do": "sleep"
+            }
+          ],
+          "props": [
+            {
+              "kind": "phone",
+              "at": "bed",
+              "y": 0.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "high"
+          }
+        },
+        {
+          "at": "covers his oven with a rug",
+          "place": "bakeryIn",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "oven",
+              "face": "worried",
+              "do": "carry"
+            }
+          ],
+          "props": [
+            {
+              "kind": "rug",
+              "hold": "baker",
+              "s": 0.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "The jeweler hides",
+          "place": "jewelIn",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "jeweler",
+              "at": "counter",
+              "face": "worried",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "gold",
+              "hold": "jeweler"
+            },
+            {
+              "kind": "lockbox",
+              "at": [
+                1.6,
+                1.2
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "In nineteen eighty",
+          "place": "plaza",
+          "sky": "night",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "happy",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "id": "ck",
+              "kind": "cake",
+              "hold": "mayor",
+              "dy": -0.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "candle",
+              "on": "prop:ck",
+              "size": 0.3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "push"
+          }
+        },
+        {
+          "at": "The giant took the candle",
+          "place": "field",
+          "sky": "night",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "present",
+              "s": 3.2
+            }
+          ],
+          "props": [
+            {
+              "id": "ck",
+              "kind": "cake",
+              "hold": "giant"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "and the table",
+          "place": "plaza",
+          "sky": "night",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mayor",
+            "angle": 20
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "really scared",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "under the bed twice",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "sneak",
+              "look": "bed"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "high"
+          }
+        },
+        {
+          "at": "I sleep with a flashlight",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "fl",
+              "kind": "flashlight",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "flashlight",
+              "on": "prop:fl",
+              "color": "#fff3b0"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "It's my best friend",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "love",
+              "do": "hug",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "fl",
+              "kind": "flashlight",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "best",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Don't tell",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "My actual best friend is Kit",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "kit",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "scared of nothing",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "kit",
+              "face": "smug",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "kit",
+            "angle": -20
+          }
+        },
+        {
+          "at": "arm-wrestled",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "kit",
+              "at": "left",
+              "face": "laugh",
+              "do": "cheer"
+            },
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "cry",
+              "do": "cry"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "It's just a big guy",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "kit",
+              "at": "left",
+              "face": "meh",
+              "do": "shrug",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "worried",
+              "do": "idle",
+              "look": "kit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Giant Night came",
+          "place": "plazaEast",
+          "sky": "night",
+          "clock": [
+            12,
+            0
+          ],
+          "sfx": [
+            {
+              "at": "midnight",
+              "s": "bell"
+            }
+          ],
+          "cast": [
+            {
+              "who": "folk7",
+              "at": "back",
+              "face": "scared",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "Every window went black",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "scared",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "dark",
+              "at": "black",
+              "dur": 0.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          }
+        },
+        {
+          "at": "I lay in bed",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "bed",
+              "face": "scared",
+              "do": "sleep"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "high"
+          }
+        },
+        {
+          "at": "Flashlight off",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "fl",
+              "kind": "flashlight",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "like a drum",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "sfx": [
+            {
+              "at": "drum",
+              "s": "knock"
+            }
+          ],
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "move": "shake"
+          }
+        },
+        {
+          "at": "Then I heard it",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Footsteps",
+          "place": "street",
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "Footsteps",
+              "s": "hit"
+            },
+            {
+              "at": "Big",
+              "s": "hit"
+            }
+          ],
+          "cast": [
+            {
+              "who": "giant",
+              "at": "left",
+              "face": "evil",
+              "do": "idle",
+              "s": 3.2,
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "Getting closer",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "on": "giant",
+            "angle": 15,
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "The whole house shook",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "at": [
+                7,
+                -4
+              ],
+              "face": "evil",
+              "do": "idle",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            },
+            {
+              "type": "shake",
+              "at": "shook",
+              "amount": 0.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "move": "shake"
+          }
+        },
+        {
+          "at": "Is your light off",
+          "place": "living",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "mom",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mom",
+            "angle": 15
+          }
+        },
+        {
+          "at": "It's off, Mom",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "fl",
+              "kind": "flashlight",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "my thumb slipped",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "id": "fl",
+              "kind": "flashlight",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:fl",
+            "move": "push"
+          }
+        },
+        {
+          "at": "Click",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "sfx": [
+            {
+              "at": "Click",
+              "s": "click"
+            }
+          ],
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "fl",
+              "kind": "flashlight",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Click",
+              "on": "prop:fl",
+              "color": "#fff3b0",
+              "size": 2
+            },
+            {
+              "type": "flash",
+              "at": "Click",
+              "amount": 0.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "in town was mine",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "fl",
+              "kind": "flashlight",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:fl",
+              "color": "#fff3b0",
+              "size": 2.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "speed": 1.4
+          }
+        },
+        {
+          "at": "The window went dark",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "fx": [
+            {
+              "type": "dark",
+              "at": "dark",
+              "dur": 0.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Giant dark",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 10,
+            "move": "push"
+          }
+        },
+        {
+          "at": "a hand as big as a car",
+          "place": "home",
+          "sky": "night",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "giant",
+              "at": [
+                6,
+                -3
+              ],
+              "face": "evil",
+              "do": "point",
+              "look": "left",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "reached into my room",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "reached",
+              "amount": 0.8
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "shake"
+          }
+        },
+        {
+          "at": "Want part two",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 2,
+      "story": {
+        "title": "In This Town, The Night Giant Takes The Brightest Light",
+        "rule": "In this town, once a year, the Night Giant comes and takes the brightest light in town.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "giant": {
+            "build": "tall",
+            "shirt": "#2b2d42",
+            "front": "coat",
+            "frontAcc": "#3d405b",
+            "pants": "#22223b",
+            "shoes": "#111111",
+            "skin": "#8d99ae",
+            "hair": "bald",
+            "extras": [
+              "hood"
+            ]
+          },
+          "kit": {
+            "build": "kid",
+            "shirt": "#06d6a0",
+            "front": "stripes",
+            "frontAcc": "#ffffff",
+            "pants": "#073b4c",
+            "shoes": "#ef476f",
+            "skin": "#8d5a3b",
+            "hair": "short",
+            "hairColor": "#1f130c",
+            "hat": "cap",
+            "hatColor": "#ef476f"
+          },
+          "mom": {
+            "build": "adult",
+            "shirt": "#e9c46a",
+            "front": "buttons",
+            "frontAcc": "#264653",
+            "pants": "#264653",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#3b2414"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "jeweler": {
+            "preset": "jeweler"
+          },
+          "chief": {
+            "preset": "chief"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "kit": {
+            "name": "en-US-AnaNeural",
+            "pitch": "+4Hz"
+          },
+          "mom": "en-US-AriaNeural",
+          "giant": {
+            "name": "en-US-GuyNeural",
+            "pitch": "-30Hz",
+            "rate": "-15%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, the Night Giant takes the brightest light. My flashlight clicked on. And a giant hand reached in.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "The hand grabbed my flashlight. And me with it.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "We flew over the roofs, over the water tower, all the way out to the field.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "The giant was taller than the town hall. Grey skin. Eyes like two tiny moons.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Mine. My light.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "giant",
+            "pitch": -6,
+            "emotion": "creepy"
+          },
+          {
+            "text": "Behind him was a mountain of lights. Lamps. Candles. A whole birthday cake from nineteen eighty.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Please. Put me down. I'm scared of the dark.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "scared"
+          },
+          {
+            "text": "The giant froze. He looked at me. Then he whispered.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Me too.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "giant",
+            "pitch": -6,
+            "emotion": "whisper"
+          },
+          {
+            "text": "Turns out the Night Giant is scared of the dark. That's why he takes the lights. Every year. He just wants a night light.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "So I said what Kit always says to me. It's just the dark. It can't hurt you. Count to ten with me.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "We counted together. One. Two. Three. By ten, he turned off the whole mountain.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "We sat there in the dark. Two big scaredy cats. And nothing happened.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Then the stars came out. Thousands of them. He'd never seen them. You can't, with a pile of lamps.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "So pretty.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "giant",
+            "pitch": -6,
+            "emotion": "surprised"
+          },
+          {
+            "text": "He flew me home and gave back every light in town. Even the mayor's cake. Nobody ate it.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Now Giant Night is a party. We all turn the lights off and look at the stars. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "bedroom",
+          "sky": "roomNight",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "fl",
+              "kind": "flashlight",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:fl",
+              "color": "#fff3b0"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "push"
+          }
+        },
+        {
+          "at": "takes the brightest",
+          "place": "field",
+          "sky": "night",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "idle",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "My flashlight clicked on",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "fl",
+              "kind": "flashlight",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "clicked",
+              "on": "prop:fl",
+              "color": "#fff3b0",
+              "size": 2
+            },
+            {
+              "type": "flash",
+              "at": "clicked",
+              "amount": 0.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "a giant hand reached in",
+          "place": "home",
+          "sky": "night",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "giant",
+              "at": [
+                6,
+                -3
+              ],
+              "face": "evil",
+              "do": "point",
+              "look": "left",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "The hand grabbed",
+          "place": "home",
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "grabbed",
+              "s": "whoosh"
+            }
+          ],
+          "cast": [
+            {
+              "who": "giant",
+              "at": [
+                6,
+                -3
+              ],
+              "face": "evil",
+              "do": "hold",
+              "look": "me",
+              "s": 3.2
+            },
+            {
+              "who": "me",
+              "at": [
+                -2,
+                1
+              ],
+              "face": "scared",
+              "do": "scared",
+              "look": "cam",
+              "y": 4
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "And me with it",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam",
+              "y": 4
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "shake"
+          }
+        },
+        {
+          "at": "We flew over the roofs",
+          "place": "street",
+          "sky": "night",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "float",
+              "look": "cam",
+              "y": 8
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "flew",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "left"
+          }
+        },
+        {
+          "at": "over the water tower",
+          "place": "tower",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "float",
+              "look": "cam",
+              "y": 9
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "tower",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low",
+            "move": "right"
+          }
+        },
+        {
+          "at": "out to the field",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "at": [
+                3,
+                -3
+              ],
+              "face": "evil",
+              "do": "idle",
+              "s": 3.2
+            },
+            {
+              "who": "me",
+              "at": [
+                -3,
+                2
+              ],
+              "face": "scared",
+              "do": "idle",
+              "look": "giant"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "taller than the town hall",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "hips",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "on": "giant",
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "Grey skin",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "giant",
+            "angle": 20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "two tiny moons",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "moons",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": "giant",
+            "angle": -10,
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "Mine. My light",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "present",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "props": [
+            {
+              "id": "fl",
+              "kind": "flashlight",
+              "hold": "giant"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            },
+            {
+              "type": "glow",
+              "on": "prop:fl",
+              "color": "#fff3b0"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "giant",
+            "angle": 15,
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "a mountain of lights",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "at": [
+                0,
+                -6
+              ],
+              "face": "smug",
+              "do": "idle",
+              "s": 3.2
+            }
+          ],
+          "props": [
+            {
+              "id": "l1",
+              "kind": "lamp",
+              "at": [
+                -4,
+                -3
+              ]
+            },
+            {
+              "id": "l2",
+              "kind": "lamp",
+              "at": [
+                4,
+                -3
+              ]
+            },
+            {
+              "id": "ck",
+              "kind": "cake",
+              "at": [
+                -2,
+                0
+              ]
+            },
+            {
+              "kind": "flashlight",
+              "at": [
+                2,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            },
+            {
+              "type": "twinkle",
+              "at": "mountain",
+              "on": "prop:l1"
+            },
+            {
+              "type": "twinkle",
+              "at": "mountain",
+              "on": "prop:l2"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "pull"
+          }
+        },
+        {
+          "at": "Candles",
+          "place": "field",
+          "sky": "night",
+          "props": [
+            {
+              "id": "l1",
+              "kind": "lamp",
+              "at": [
+                -4,
+                -3
+              ]
+            },
+            {
+              "id": "l2",
+              "kind": "lamp",
+              "at": [
+                4,
+                -3
+              ]
+            },
+            {
+              "id": "ck",
+              "kind": "cake",
+              "at": [
+                -2,
+                0
+              ]
+            },
+            {
+              "kind": "flashlight",
+              "at": [
+                2,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "Candles",
+              "on": "prop:ck",
+              "size": 0.3
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:ck",
+            "move": "push"
+          }
+        },
+        {
+          "at": "from nineteen eighty",
+          "place": "plaza",
+          "sky": "night",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "happy",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "mayor",
+              "dy": -0.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mayor",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Please. Put me down",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "I'm scared of the dark",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "cry",
+              "do": "cry",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "The giant froze",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "wow",
+              "do": "idle",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "on": "giant",
+            "angle": -15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "He looked at me",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "worried",
+              "do": "look",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "giant",
+            "angle": 20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Then he whispered",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": "giant",
+            "angle": -15,
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "Me too",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "giant",
+            "angle": 10,
+            "height": "low",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Turns out",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -25,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "That's why he takes",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "at": [
+                0,
+                -6
+              ],
+              "face": "sad",
+              "do": "hold",
+              "s": 3.2
+            }
+          ],
+          "props": [
+            {
+              "id": "l1",
+              "kind": "lamp",
+              "at": [
+                -4,
+                -3
+              ]
+            },
+            {
+              "id": "l2",
+              "kind": "lamp",
+              "at": [
+                4,
+                -3
+              ]
+            },
+            {
+              "id": "ck",
+              "kind": "cake",
+              "at": [
+                -2,
+                0
+              ]
+            },
+            {
+              "kind": "flashlight",
+              "at": [
+                2,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Every year",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "at": [
+                0,
+                -6
+              ],
+              "face": "sad",
+              "do": "sit",
+              "s": 3.2
+            }
+          ],
+          "props": [
+            {
+              "id": "l1",
+              "kind": "lamp",
+              "at": [
+                -4,
+                -3
+              ]
+            },
+            {
+              "id": "l2",
+              "kind": "lamp",
+              "at": [
+                4,
+                -3
+              ]
+            },
+            {
+              "id": "ck",
+              "kind": "cake",
+              "at": [
+                -2,
+                0
+              ]
+            },
+            {
+              "kind": "flashlight",
+              "at": [
+                2,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          }
+        },
+        {
+          "at": "He just wants a night light",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "sheepish",
+              "do": "sit",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            },
+            {
+              "type": "twinkle",
+              "at": "night",
+              "on": "giant",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "giant",
+            "angle": -15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "So I said what Kit",
+          "place": "plaza",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "kit",
+              "face": "meh",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "kit",
+            "angle": 15
+          }
+        },
+        {
+          "at": "It's just the dark",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                -3,
+                3
+              ],
+              "face": "smile",
+              "do": "talk",
+              "look": "giant"
+            },
+            {
+              "who": "giant",
+              "at": [
+                3,
+                -4
+              ],
+              "face": "sad",
+              "do": "sit",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "It can't hurt you",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Count to ten",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "pointUp",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "We counted together",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                -3,
+                3
+              ],
+              "face": "smile",
+              "do": "sit",
+              "look": "giant"
+            },
+            {
+              "who": "giant",
+              "at": [
+                3,
+                -4
+              ],
+              "face": "worried",
+              "do": "sit",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          }
+        },
+        {
+          "at": "One. Two",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "One",
+              "on": "me",
+              "count": [
+                1,
+                3
+              ],
+              "step": true,
+              "until": "By"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "By ten",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "at": [
+                0,
+                -6
+              ],
+              "face": "determined",
+              "do": "sit",
+              "s": 3.2
+            }
+          ],
+          "props": [
+            {
+              "id": "l1",
+              "kind": "lamp",
+              "at": [
+                -4,
+                -3
+              ]
+            },
+            {
+              "id": "l2",
+              "kind": "lamp",
+              "at": [
+                4,
+                -3
+              ]
+            },
+            {
+              "id": "ck",
+              "kind": "cake",
+              "at": [
+                -2,
+                0
+              ]
+            },
+            {
+              "kind": "flashlight",
+              "at": [
+                2,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            },
+            {
+              "type": "label",
+              "at": "ten",
+              "on": "giant",
+              "text": "10"
+            },
+            {
+              "type": "dark",
+              "at": "off",
+              "dur": 0.8
+            },
+            {
+              "type": "vanish",
+              "at": "off",
+              "on": "prop:l1"
+            },
+            {
+              "type": "vanish",
+              "at": "off",
+              "on": "prop:l2"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "We sat there in the dark",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                -3,
+                3
+              ],
+              "face": "worried",
+              "do": "sit",
+              "look": "giant"
+            },
+            {
+              "who": "giant",
+              "at": [
+                3,
+                -4
+              ],
+              "face": "worried",
+              "do": "sit",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "high"
+          }
+        },
+        {
+          "at": "Two big scaredy cats",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "nothing happened",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "meh",
+              "do": "sit",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "happened",
+                  "face": "smile"
+                }
+              ],
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "giant",
+            "angle": -15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Then the stars came out",
+          "place": "field",
+          "sky": "night",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                -3,
+                3
+              ],
+              "face": "wow",
+              "do": "pointUp",
+              "look": "cam"
+            },
+            {
+              "who": "giant",
+              "at": [
+                3,
+                -4
+              ],
+              "face": "wow",
+              "do": "sit",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "stars",
+              "on": [
+                0,
+                14,
+                -25
+              ],
+              "size": 10,
+              "n": 60
+            },
+            {
+              "type": "twinkle",
+              "at": "stars",
+              "on": [
+                -12,
+                11,
+                -25
+              ],
+              "size": 6,
+              "n": 30
+            },
+            {
+              "type": "twinkle",
+              "at": "stars",
+              "on": [
+                12,
+                11,
+                -25
+              ],
+              "size": 6,
+              "n": 30
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "up"
+          }
+        },
+        {
+          "at": "Thousands of them",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "pointUp",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": [
+                0,
+                14,
+                -25
+              ],
+              "size": 10,
+              "n": 60
+            },
+            {
+              "type": "twinkle",
+              "on": [
+                -12,
+                11,
+                -25
+              ],
+              "size": 6,
+              "n": 30
+            },
+            {
+              "type": "twinkle",
+              "on": [
+                12,
+                11,
+                -25
+              ],
+              "size": 6,
+              "n": 30
+            },
+            {
+              "type": "sparkle",
+              "at": "Thousands",
+              "on": [
+                0,
+                12,
+                -20
+              ],
+              "n": 60,
+              "size": 6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "He'd never seen them",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "wow",
+              "do": "sit",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "giant",
+            "angle": -20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "a pile of lamps",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "So pretty",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "happy",
+              "do": "sit",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#d8f3ff"
+            },
+            {
+              "type": "twinkle",
+              "at": "pretty",
+              "on": "giant",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": "giant",
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "He flew me home",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "giant",
+              "at": [
+                4,
+                -4
+              ],
+              "face": "happy",
+              "do": "float",
+              "s": 3.2,
+              "y": 3
+            },
+            {
+              "who": "me",
+              "at": [
+                -3,
+                2
+              ],
+              "face": "laugh",
+              "do": "cheer",
+              "look": "cam",
+              "y": 5
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "flew",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "right"
+          }
+        },
+        {
+          "at": "gave back every light",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "happy",
+            "do": "cheer"
+          },
+          "props": [
+            {
+              "id": "l1",
+              "kind": "lamp",
+              "at": [
+                -5,
+                -2
+              ]
+            },
+            {
+              "id": "l2",
+              "kind": "lamp",
+              "at": [
+                5,
+                -2
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "appear",
+              "at": "gave",
+              "on": "prop:l1"
+            },
+            {
+              "type": "appear",
+              "at": "every",
+              "on": "prop:l2"
+            },
+            {
+              "type": "glow",
+              "at": "light",
+              "on": "prop:l1",
+              "color": "#ffe14d"
+            },
+            {
+              "type": "glow",
+              "at": "light",
+              "on": "prop:l2",
+              "color": "#ffe14d"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "orbit"
+          }
+        },
+        {
+          "at": "Even the mayor's cake",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "wow",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "mayor",
+              "dy": -0.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "mayor",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Nobody ate it",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "meh",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "mayor",
+              "dy": -0.4
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "ate",
+              "on": "mayor",
+              "part": "hand",
+              "size": 0.5,
+              "color": "#7a9e4a"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mayor",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Giant Night is a party",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "do": "pointUp"
+            },
+            {
+              "who": "kit",
+              "at": "right",
+              "face": "laugh",
+              "do": "pointUp"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "wow",
+            "do": "pointUp"
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "party",
+              "on": [
+                0,
+                14,
+                -25
+              ],
+              "size": 10,
+              "n": 60
+            },
+            {
+              "type": "twinkle",
+              "at": "party",
+              "on": [
+                -12,
+                11,
+                -25
+              ],
+              "size": 6,
+              "n": 30
+            },
+            {
+              "type": "twinkle",
+              "at": "party",
+              "on": [
+                12,
+                11,
+                -25
+              ],
+              "size": 6,
+              "n": 30
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "look at the stars",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "kit",
+              "at": "left",
+              "face": "wow",
+              "do": "pointUp",
+              "look": "cam"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "happy",
+              "do": "pointUp",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": [
+                0,
+                14,
+                -25
+              ],
+              "size": 10,
+              "n": 60
+            },
+            {
+              "type": "twinkle",
+              "on": [
+                -12,
+                11,
+                -25
+              ],
+              "size": 6,
+              "n": 30
+            },
+            {
+              "type": "twinkle",
+              "on": [
+                12,
+                11,
+                -25
+              ],
+              "size": 6,
+              "n": 30
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        }
+      ]
+    }
+  ]
+}
