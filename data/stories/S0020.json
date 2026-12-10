@@ -1,0 +1,1549 @@
+{
+  "id": "S0020",
+  "engine": "kit",
+  "rule": "In this town, if someone knocks after midnight, you must never say come in.",
+  "title": "In this town, never say come in after midnight",
+  "description": "Here a knock after midnight means you keep your mouth shut. My little brother talks in his sleep.",
+  "hashtags": [
+    "#spooky",
+    "#midnight",
+    "#creepy",
+    "#knockknock",
+    "#brother",
+    "#scarystory"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, Never Say Come In After Midnight",
+        "rule": "In this town, if someone knocks after midnight, you must never say come in.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "pip": {
+            "preset": "theoPj"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "teacher": {
+            "preset": "teacher"
+          },
+          "guest": {
+            "build": "tall",
+            "shirt": "#15151c",
+            "front": "coat",
+            "frontAcc": "#2b2b36",
+            "pants": "#15151c",
+            "shoes": "#0b0b0f",
+            "skin": "#3a3a46",
+            "hair": "bald",
+            "hat": "top",
+            "hatColor": "#0b0b0f",
+            "extras": [
+              "cape"
+            ],
+            "dims": {
+              "legH": 2.6
+            }
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ],
+          [
+            "One hundred",
+            "100"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "pip": "en-US-AnaNeural",
+          "guest": {
+            "name": "en-US-GuyNeural",
+            "pitch": "-30Hz",
+            "rate": "-15%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, if someone knocks after midnight, you must never say come in.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Not come in. Not door's open. Not even a polite maybe.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "So at night, everybody here talks like a robot. Who is it? Go away. Good night.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "The baker sleeps with a sock in his mouth. Just in case.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen eighty, the teacher said come in by accident. Nobody knows what came in. She only teaches at night now.",
+            "mood": "flashback",
+            "pause": 0.1,
+            "emotion": "whisper"
+          },
+          {
+            "text": "And me? I sleep like a rock. My little brother Pip talks in his sleep.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Every night he says random stuff. Pancakes. Seven. Mister Wobbles.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Then, last Tuesday, at midnight... knock, knock, knock.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "I sat up. Pip was asleep. His mouth was moving.",
+            "mood": "hush",
+            "pause": 0.1,
+            "emotion": "scared"
+          },
+          {
+            "text": "Don't. Pip, don't.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "whisper"
+          },
+          {
+            "text": "Come in.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "pip",
+            "pitch": 3,
+            "emotion": "whisper"
+          },
+          {
+            "text": "The door opened by itself. Something tall walked in. Black coat. Glowing red eyes. Smoke where its feet should be.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "It stopped right next to my bed and bent down.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Finally. One hundred years. Somebody invited me.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "guest",
+            "pitch": -5,
+            "emotion": "creepy"
+          },
+          {
+            "text": "I couldn't move. I couldn't scream. Then it pulled something out of its coat. A cake.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Is it a bad time? I brought cake.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "guest",
+            "pitch": -5,
+            "emotion": "nervous"
+          },
+          {
+            "text": "Turns out it's not a monster. It's just the most polite guest in history, and nobody ever let it in.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "We ate cake until sunrise. It told jokes. Terrible ones. It laughed so hard its eyes went pink.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Now it comes every night. It never leaves. It's standing behind me right now. Follow for more towns. Don't say come in.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "sky": "night",
+          "clock": [
+            12,
+            0
+          ],
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "someone knocks",
+          "place": "neighbor",
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "knocks",
+              "s": "knock"
+            }
+          ],
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "door",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "after midnight",
+          "place": "plazaEast",
+          "sky": "night",
+          "clock": [
+            12,
+            0
+          ],
+          "cast": [
+            {
+              "who": "folk7",
+              "face": "scared",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "never say come in",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk11",
+              "face": "scared",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "folk11",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Not come in",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "meh",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Not door's open",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk8",
+              "face": "worried",
+              "do": "no",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "folk8",
+            "angle": -15
+          }
+        },
+        {
+          "at": "polite maybe",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk8",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "folk8",
+            "angle": 15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "So at night",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "meh",
+              "do": "talk",
+              "look": "folk9"
+            },
+            {
+              "who": "folk9",
+              "at": "right",
+              "face": "meh",
+              "do": "talk",
+              "look": "folk3"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Who is it",
+          "place": "neighbor",
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "Who",
+              "s": "knock"
+            }
+          ],
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "door",
+              "face": "meh",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "folk2",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Go away",
+          "place": "neighbor",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "door",
+              "face": "angry",
+              "do": "no",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Good night",
+          "place": "neighbor",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "door",
+              "face": "sleepy",
+              "do": "wave",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "folk2",
+            "angle": 10,
+            "move": "push"
+          }
+        },
+        {
+          "at": "The baker sleeps",
+          "place": "bakeryIn",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "sleepy",
+              "do": "sit"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "sleeps",
+              "on": "baker",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "sock in his mouth",
+          "place": "bakeryIn",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "sleepy",
+              "do": "sit",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "case",
+                  "face": "worried"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "sock",
+              "on": "baker",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "baker",
+            "angle": -20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "In nineteen eighty",
+          "place": "classroom",
+          "sky": "roomNight",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "teacher",
+              "at": "board",
+              "face": "smile",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "push"
+          }
+        },
+        {
+          "at": "by accident",
+          "place": "classroom",
+          "sky": "roomNight",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "gasp",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "teacher",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Nobody knows what came in",
+          "place": "classroom",
+          "sky": "roomNight",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "fx": [
+            {
+              "type": "dark",
+              "at": "came",
+              "dur": 1.0
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "only teaches at night",
+          "place": "classroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "teacher",
+              "at": "board",
+              "face": "evil",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "night",
+              "on": "teacher",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "teacher",
+            "angle": 15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "like a rock",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "bed",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "rock",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "high"
+          }
+        },
+        {
+          "at": "My little brother Pip",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "bed",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "Pip",
+              "on": "pip",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "high"
+          }
+        },
+        {
+          "at": "random stuff",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "bed",
+              "face": "talk",
+              "do": "sleep"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "pip",
+            "angle": 15,
+            "height": "high"
+          }
+        },
+        {
+          "at": "Pancakes",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "bed",
+              "face": "talk",
+              "do": "sleep"
+            }
+          ],
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "Pancakes",
+              "on": "pip",
+              "text": "PANCAKES",
+              "until": "Seven"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "pip",
+            "angle": -15,
+            "height": "high"
+          }
+        },
+        {
+          "at": "Seven",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "bed",
+              "face": "smile",
+              "do": "sleep"
+            }
+          ],
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "Seven",
+              "on": "pip",
+              "text": "7",
+              "until": "Mister"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "pip",
+            "angle": 20,
+            "height": "top"
+          }
+        },
+        {
+          "at": "Mister Wobbles",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "bed",
+              "face": "talk",
+              "do": "sleep"
+            }
+          ],
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "Mister",
+              "on": "pip",
+              "text": "MR WOBBLES"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "pip",
+            "angle": -25,
+            "height": "high"
+          }
+        },
+        {
+          "at": "last Tuesday",
+          "place": "plazaEast",
+          "sky": "night",
+          "clock": [
+            12,
+            0
+          ],
+          "cast": [
+            {
+              "who": "folk7",
+              "at": "back",
+              "face": "scared",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "knock",
+          "place": "home",
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "knock",
+              "s": "knock"
+            },
+            {
+              "at": "knock",
+              "nth": 1,
+              "s": "knock"
+            }
+          ],
+          "cast": [
+            {
+              "who": "guest",
+              "at": "door",
+              "face": "meh",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "move": "push",
+            "back": true
+          }
+        },
+        {
+          "at": "I sat up",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Pip was asleep",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "bed",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "asleep",
+              "on": "pip",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "pip",
+            "angle": 20,
+            "height": "high"
+          }
+        },
+        {
+          "at": "His mouth was moving",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "bed",
+              "face": "talk",
+              "do": "sleep"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "pip",
+            "angle": -15,
+            "height": "high"
+          }
+        },
+        {
+          "at": "Don't. Pip",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 25
+          }
+        },
+        {
+          "at": "Come in",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "bed",
+              "face": "talk",
+              "do": "sleep"
+            }
+          ],
+          "fx": [
+            {
+              "type": "flash",
+              "at": "in",
+              "amount": 0.4
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": "pip",
+            "angle": 10,
+            "height": "high",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "The door opened",
+          "place": "home",
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "opened",
+              "s": "squeak"
+            }
+          ],
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "guest",
+              "at": "door",
+              "face": "evil",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "door",
+              "on": "guest",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low"
+          }
+        },
+        {
+          "at": "Something tall walked in",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "guest",
+              "at": "offRight",
+              "face": "evil",
+              "do": "idle",
+              "to": "right",
+              "move": "walk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "tall",
+              "on": "guest",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Black coat",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "guest",
+              "at": "right",
+              "face": "evil",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Black",
+              "on": "guest",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "guest",
+            "angle": 15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Glowing red eyes",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "guest",
+              "at": "right",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Glowing",
+              "on": "guest",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": "guest",
+            "move": "push"
+          }
+        },
+        {
+          "at": "Smoke where its feet",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "guest",
+              "at": "right",
+              "face": "evil",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Smoke",
+              "on": "guest",
+              "part": "face",
+              "color": "#ff2d2d"
+            },
+            {
+              "type": "smoke",
+              "at": "Smoke",
+              "on": "guest",
+              "part": "feet",
+              "color": "#55555f",
+              "size": 1.4
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "on": "guest",
+            "angle": -20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "It stopped right next",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "look": "guest"
+            },
+            {
+              "who": "guest",
+              "at": "right",
+              "face": "evil",
+              "do": "idle",
+              "look": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "stopped",
+              "on": "guest",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "bent down",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "guest",
+              "at": "right",
+              "face": "evil",
+              "do": "bow",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "bent",
+              "on": "guest",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "guest",
+            "angle": -15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Finally",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "guest",
+              "at": "right",
+              "face": "evil",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Finally",
+              "on": "guest",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": "guest",
+            "move": "push",
+            "speed": 1.4
+          }
+        },
+        {
+          "at": "Somebody invited me",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "guest",
+              "at": "right",
+              "face": "grin",
+              "do": "pointL",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Somebody",
+              "on": "guest",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "guest",
+            "angle": 20
+          }
+        },
+        {
+          "at": "I couldn't move",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "I couldn't scream",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "shake"
+          }
+        },
+        {
+          "at": "pulled something",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "guest",
+              "at": "right",
+              "face": "smile",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "ck",
+              "kind": "cake",
+              "hold": "guest",
+              "dy": -0.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "pulled",
+              "on": "guest",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "guest",
+            "angle": -20
+          }
+        },
+        {
+          "at": "A cake",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "guest",
+              "at": "right",
+              "face": "smile",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "id": "ck",
+              "kind": "cake",
+              "hold": "guest",
+              "dy": -0.2
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:ck",
+            "move": "push"
+          }
+        },
+        {
+          "at": "Is it a bad time",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "guest",
+              "at": "right",
+              "face": "sheepish",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "ck",
+              "kind": "cake",
+              "hold": "guest",
+              "dy": -0.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "bad",
+              "on": "guest",
+              "part": "face",
+              "color": "#ff8fab"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "guest",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Turns out",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "most polite guest",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "guest",
+              "at": "right",
+              "face": "smile",
+              "do": "bow",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "polite",
+              "on": "guest",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "on": "guest",
+            "angle": 20
+          }
+        },
+        {
+          "at": "nobody ever let it in",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "guest",
+              "at": "right",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "guest",
+            "angle": -20
+          }
+        },
+        {
+          "at": "We ate cake until sunrise",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "do": "eat",
+              "look": "guest"
+            },
+            {
+              "who": "guest",
+              "at": "right",
+              "face": "laugh",
+              "do": "eat",
+              "look": "me"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "at": "table"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "It told jokes",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "guest",
+              "at": "right",
+              "face": "laugh",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "guest",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Terrible ones",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "me",
+            "angle": 20
+          }
+        },
+        {
+          "at": "eyes went pink",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "guest",
+              "at": "right",
+              "face": "laugh",
+              "do": "laugh",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "pink",
+              "on": "guest",
+              "part": "face",
+              "color": "#ff8fab"
+            },
+            {
+              "type": "hearts",
+              "at": "pink",
+              "on": "guest",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "guest",
+            "angle": -20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Now it comes every night",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "sleepy",
+              "do": "idle"
+            },
+            {
+              "who": "guest",
+              "at": "right",
+              "face": "smile",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "behind me right now",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "worried",
+              "do": "idle"
+            },
+            {
+              "who": "guest",
+              "at": "back",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "behind",
+              "on": "guest",
+              "part": "face",
+              "color": "#ff2d2d"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "push"
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "Don't",
+                  "face": "scared",
+                  "do": "scared"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        }
+      ]
+    }
+  ]
+}
