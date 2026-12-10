@@ -21,7 +21,9 @@
       "discarded": false
     },
     "S0004": {
-      "published": [],
+      "published": [
+        1
+      ],
       "discarded": false
     },
     "S0005": {
@@ -133,15 +135,6 @@
       "story": "S0004",
       "part": 1,
       "seed": 0,
-      "message_id": 62,
-      "title": "In this town, everyone has to wave. All the time.",
-      "created": "2026-12-10T20:38:03+00:00"
-    },
-    {
-      "vid": "S0004_p1",
-      "story": "S0004",
-      "part": 1,
-      "seed": 0,
       "message_id": 64,
       "title": "In this town, everyone has to wave. All the time.",
       "created": "2026-12-10T21:21:58+00:00"
@@ -152,7 +145,7 @@
     "2026-12-09": 4,
     "2026-12-10": 4
   },
-  "telegram_offset": 444747965,
+  "telegram_offset": 444747966,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -293,6 +286,27 @@
       "t": "2026-12-10T21:21:58+00:00",
       "event": "produced",
       "vid": "S0004_p1"
+    },
+    {
+      "t": "2026-12-10T22:49:06+00:00",
+      "event": "published",
+      "vid": "S0004_p1",
+      "res": {
+        "youtube": {
+          "id": "HrWnYLtZ2Ns",
+          "url": "https://youtube.com/shorts/HrWnYLtZ2Ns",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram_error": "upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+        "tiktok": {
+          "id": "v_inbox_file~v2.7717810394114492438",
+          "url": "",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX",
+          "direct_error": "tiktok init: {'code': 'unaudited_client_can_only_post_to_private_accounts', 'message': 'Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/', 'log_id': '20261210224821DEE03104EB22CFDD43A9'}"
+        }
+      }
     }
   ]
 }
