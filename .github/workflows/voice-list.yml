@@ -4,10 +4,10 @@ jobs:
   list:
     runs-on: ubuntu-latest
     steps:
-      - run: pip install -q edge-tts && python -c "
+      - run: pip install -q edge-tts
+      - shell: python
+        run: |
           import asyncio, edge_tts
-          vs = asyncio.run(edge_tts.list_voices())
-          for v in vs:
-              if v['Locale'].startswith('en-') and ('Multilingual' in v['ShortName'] or v['Locale'] in ('en-US','en-GB')):
-                  print(v['ShortName'], v['Gender'], v.get('VoiceTag', {}).get('VoicePersonalities'))
-          "
+          for v in asyncio.run(edge_tts.list_voices()):
+              if v["Locale"] in ("en-US", "en-GB", "en-AU") :
+                  print("VOICE", v["ShortName"], v["Gender"], v.get("VoiceTag", {}).get("VoicePersonalities"))
