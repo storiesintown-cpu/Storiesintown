@@ -136,12 +136,21 @@
       "message_id": 62,
       "title": "In this town, everyone has to wave. All the time.",
       "created": "2026-12-10T20:38:03+00:00"
+    },
+    {
+      "vid": "S0004_p1",
+      "story": "S0004",
+      "part": 1,
+      "seed": 0,
+      "message_id": 64,
+      "title": "In this town, everyone has to wave. All the time.",
+      "created": "2026-12-10T21:21:58+00:00"
     }
   ],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
-    "2026-12-10": 3
+    "2026-12-10": 4
   },
   "telegram_offset": 444747965,
   "log": [
@@ -277,6 +286,11 @@
     },
     {
       "t": "2026-12-10T20:38:03+00:00",
+      "event": "produced",
+      "vid": "S0004_p1"
+    },
+    {
+      "t": "2026-12-10T21:21:58+00:00",
       "event": "produced",
       "vid": "S0004_p1"
     }
