@@ -4,7 +4,7 @@ description = the story's own one-line pitch (its title rewritten as a sentence)
             + for parts that are not the last: a call to comment "PART n"
             + for the last part of a series: a short "final part" line
 hashtags    = channel tags + story-specific tags (from the story file) + format tags,
-              deduplicated, 12-15 per platform, with each platform's own discovery tag.
+              deduplicated, 15 per platform: 5 in the text, 10 in an automatic first comment.
 """
 import re
 
@@ -31,7 +31,7 @@ def title(meta, part_no, parts):
 def hashtags(meta, part_no, parts, platform, mood=None, n=14):
     tags = list(PLATFORM.get(platform, []))
     story = [_clean_tag(t) for t in meta.get("hashtags", [])]
-    tags += [t for t in story if t and t not in ("#shorts",)]
+    tags += [t for t in story if t and t not in ("#shorts", "#youtubeshorts", "#reels", "#reelsinstagram", "#fyp", "#foryou")]
     tags += CHANNEL
     if parts > 1:
         tags += ["#series", f"#part{part_no}"] + (["#tobecontinued"] if part_no < parts else ["#finale"])
@@ -52,14 +52,32 @@ def description(meta, part_no, parts):
     lines.append("A new town rule every day. Follow Stories In Town!")
     return "\n\n".join(lines)
 
+IN_TEXT, IN_COMMENT = 5, 10  # TikTok and Instagram keep only 5 hashtags in the caption: the rest go in a comment
+
 def build(meta, part_no, platform):
-    """Everything a platform needs: {'title', 'description', 'hashtags', 'caption'}."""
+    """Everything a platform needs: {'title', 'description', 'hashtags', 'comment', 'caption'}.
+    hashtags = the 5 that go in the text; comment = a first comment with 10 more."""
     part = meta["parts"][part_no - 1]; parts = len(meta["parts"])
-    tg = hashtags(meta, part_no, parts, platform, part.get("mood"))
+    allt = hashtags(meta, part_no, parts, platform, part.get("mood"), n=15)
+    for extra in FILLER + CHANNEL:  # make sure there are 15 for 5 + 10
+        if len(allt) >= IN_TEXT + IN_COMMENT: break
+        if extra not in allt: allt.append(extra)
+    plat = PLATFORM.get(platform, [])[:1]
+    generic = set(CHANNEL + FILLER + ["#story", "#shorts", "#youtubeshorts", "#reels", "#reelsinstagram", "#fyp", "#foryou"])
+    story = [t for t in (_clean_tag(x) for x in meta.get("hashtags", [])) if t and t not in generic][:3]
+    first = list(dict.fromkeys(plat + ["#inthistown"] + story))
+    for t in allt:  # fill up to 5 if the story has few specific tags
+        if len(first) >= IN_TEXT: break
+        if t not in first: first.append(t)
+    first = first[:IN_TEXT]
+    others = [p for k, v in PLATFORM.items() if k != platform for p in v]
+    rest = [t for t in allt if t not in first and t not in others]
+    tg, more = first, rest[:IN_COMMENT]
+    comment = " ".join(more)
     t = title(meta, part_no, parts); d = description(meta, part_no, parts)
     if platform == "youtube":
         yt_title = (t + " #shorts")[:100]
-        return {"title": yt_title, "description": f"{d}\n\n{' '.join(tg)}", "hashtags": tg,
-                "tags": [x.lstrip("#") for x in tg], "caption": ""}
+        return {"title": yt_title, "description": f"{d}\n\n{' '.join(tg)}", "hashtags": tg, "comment": comment,
+                "tags": [x.lstrip("#") for x in allt], "caption": ""}
     caption = f"{t}\n\n{d}\n\n{' '.join(tg)}"
-    return {"title": t, "description": d, "hashtags": tg, "caption": caption[:2200]}
+    return {"title": t, "description": d, "hashtags": tg, "comment": comment, "caption": caption[:2200]}

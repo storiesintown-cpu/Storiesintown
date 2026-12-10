@@ -48,7 +48,16 @@ def _status(h, publish_id):
     return "PROCESSING"
 
 def upload(path, caption, cfg):
-    tc = cfg.get("tiktok", {}); mode = tc.get("mode", "inbox")
+    tc = cfg.get("tiktok", {})
+    if tc.get("mode", "inbox") == "direct":
+        try:
+            return _upload(path, caption, tc, "direct")
+        except Exception as e:  # no video.publish scope yet, or TikTok refuses: the inbox still works
+            print("tiktok direct post failed, using the inbox:", e, flush=True)
+            r = _upload(path, caption, tc, "inbox"); r["direct_error"] = str(e)[:300]; return r
+    return _upload(path, caption, tc, "inbox")
+
+def _upload(path, caption, tc, mode):
     tok = tokens(); h = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8"}
     size = os.path.getsize(path)
     src = {"source": "FILE_UPLOAD", "video_size": size, "chunk_size": size, "total_chunk_count": 1}

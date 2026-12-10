@@ -12,12 +12,18 @@ def publish(item, st):
     sts = C.stories(); meta = sts[item["story"]]; pn = item["part"]
     path = C.fetch_video(item["vid"])
     yt, ig, tt = (captions.build(meta, pn, p) for p in ("youtube", "instagram", "tiktok"))
-    ig_manual = None
+    ig_manual = None; tt_comment = None
     res, notes = {}, []
     if plats.get("youtube"):
         try:
             from .publish_youtube import upload
             r = upload(path, yt["title"], yt["description"], yt["tags"], cfg); res["youtube"] = r
+            try:
+                from .publish_youtube import comment
+                comment(r["id"], yt["comment"]); r["comment"] = True
+            except Exception as ce:
+                r["comment_error"] = str(ce)[:300]; print("youtube comment:", ce)
+                notes.append("💬 YouTube: commento con gli hashtag non riuscito (manca il permesso commenti). Commenta a mano:\n" + yt["comment"])
             notes.append(f"▶️ YouTube: {r['url']}" + (" (PRIVATO: progetto Google da verificare)" if r.get("privacy") == "private" and cfg['youtube'].get('privacy') != "private" else ""))
         except Exception as e:
             notes.append(f"⚠️ YouTube non riuscito: {e}"); traceback.print_exc()
@@ -26,6 +32,12 @@ def publish(item, st):
         try:
             from .publish_instagram import upload
             r = upload(path, ig["caption"], cfg); res["instagram"] = r
+            try:
+                from .publish_instagram import comment as ig_comment
+                ig_comment(r["id"], ig["comment"], cfg); r["comment"] = True
+            except Exception as ce:
+                r["comment_error"] = str(ce)[:300]; print("instagram comment:", ce)
+                notes.append("💬 Instagram: commento con gli hashtag non riuscito. Commenta a mano:\n" + ig["comment"])
             notes.append(f"📸 Instagram: {r['url']}")
         except Exception as e:
             notes.append(f"⚠️ Instagram non riuscito: {e}"); traceback.print_exc()
@@ -38,7 +50,8 @@ def publish(item, st):
             if r.get("mode") == "inbox":
                 notes.append("📥 TikTok: bozza inviata. Apri TikTok → tocca la notifica nella posta in arrivo → incolla il testo qui sotto → Pubblica.")
             else:
-                notes.append(f"🎵 TikTok: pubblicato ({r.get('privacy', '')})")
+                notes.append("🎵 TikTok: caricato come video PRIVATO (Solo io) con descrizione e 5 hashtag. Apri il profilo → video → ⋯ → Impostazioni privacy → Tutti.")
+            tt_comment = tt["comment"]
         except Exception as e:
             notes.append(f"⚠️ TikTok non riuscito: {e}. Caricalo a mano con il testo qui sotto."); traceback.print_exc()
             res["tiktok_error"] = str(e)[:900]
@@ -50,6 +63,8 @@ def publish(item, st):
         st.setdefault("log", []).append({"t": C.now(), "event": "published", "vid": item["vid"], "res": res})
     if ig_manual:
         notes.append("📸 Testo per caricare a mano su Instagram:\n\n" + ig_manual)
+    if tt_comment:
+        notes.append("💬 TikTok: appena è pubblico, commenta con:\n" + tt_comment)
     return res, notes, tt["caption"]
 
 def handle_callback(cb, st):

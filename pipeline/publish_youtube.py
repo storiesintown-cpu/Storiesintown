@@ -1,6 +1,6 @@
 """Upload a video to YouTube (Shorts) with the Data API v3.
 
-Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (scope youtube.upload).
+Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (scopes youtube.upload + youtube.force-ssl; the second is needed for the automatic hashtag comment).
 """
 import json, os
 import requests
@@ -33,3 +33,14 @@ def upload(path, title, description, tags, cfg):
     j = r2.json()
     status = j.get("status", {}).get("privacyStatus")
     return {"id": j["id"], "url": f"https://youtube.com/shorts/{j['id']}", "privacy": status}
+
+
+def comment(video_id, text):
+    """First comment under the video (needs the youtube.force-ssl scope in the refresh token)."""
+    tok = access_token()
+    r = requests.post("https://www.googleapis.com/youtube/v3/commentThreads?part=snippet", timeout=60,
+                      headers={"Authorization": f"Bearer {tok}"},
+                      json={"snippet": {"videoId": video_id, "topLevelComment": {"snippet": {"textOriginal": text}}}})
+    if r.status_code >= 400:
+        raise RuntimeError(f"youtube comment {r.status_code}: {r.text[:200]}")
+    return r.json()["id"]

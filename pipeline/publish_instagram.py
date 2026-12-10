@@ -78,6 +78,12 @@ def upload(path, caption, cfg):
             time.sleep(30)
     raise RuntimeError(" | ".join(errors))
 
+def comment(media_id, text, cfg):
+    """First comment under the Reel (needs instagram_manage_comments / instagram_business_manage_comments)."""
+    tok = os.environ["IG_ACCESS_TOKEN"].strip()
+    return _check(requests.post(f"{base(cfg, tok)}/{media_id}/comments", timeout=60,
+                                data={"message": text, "access_token": tok}), "comment")["id"]
+
 def refresh_token():
     """Return a renewed long-lived token, or '' if it cannot be renewed automatically."""
     tok = os.environ["IG_ACCESS_TOKEN"]

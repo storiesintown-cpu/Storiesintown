@@ -28,8 +28,8 @@
     "share_to_feed": true
   },
   "tiktok": {
-    "mode": "inbox",
-    "privacy_level": "PUBLIC_TO_EVERYONE"
+    "mode": "direct",
+    "privacy_level": "SELF_ONLY"
   },
   "sfx": {
     "real": true,
