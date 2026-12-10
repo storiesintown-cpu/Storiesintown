@@ -178,9 +178,47 @@ def align(found, text):
 
 
 # emotion -> (rate %, pitch Hz, volume %) added to the base settings: natural, never cartoonish
-EMOTION = {"surprised": (10, 12, 0), "excited": (10, 9, 5), "happy": (5, 6, 0), "scared": (12, 14, -5),
-           "angry": (4, -2, 10), "shout": (6, 2, 15), "sad": (-12, -6, -5), "whisper": (-6, -2, -30),
-           "nervous": (14, 8, -5), "proud": (-2, 3, 5), "deadpan": (-4, -3, 0), "creepy": (-18, -14, -5)}
+EMOTION = {"surprised": (10, 6, 0), "excited": (10, 5, 5), "happy": (5, 3, 0), "scared": (12, 7, -5),
+           "angry": (4, -1, 10), "shout": (6, 1, 15), "sad": (-10, -3, -5), "whisper": (-6, -1, -30),
+           "nervous": (12, 4, -5), "proud": (-2, 2, 5), "deadpan": (-4, -2, 0), "creepy": (-14, -8, -5)}
+
+# Only these Edge voices are the new, natural-sounding generation; older ones (Guy, Jenny, Ana...) sound robotic.
+NATURAL_MEN = ["en-US-AndrewMultilingualNeural", "en-AU-WilliamMultilingualNeural"]
+NATURAL_WOMEN = ["en-US-AvaMultilingualNeural", "en-US-EmmaMultilingualNeural"]
+OLD_MEN = ("Guy", "Christopher", "Eric", "Roger", "Steffan", "Ryan", "Thomas", "Davis", "Tony", "Jason", "Andrew", "William", "Brian")
+OLD_KIDS = ("Ana", "Maisie")
+_CAST = {}
+
+def natural_voices(story):
+    """Every speaking character -> a natural voice (dict name/rate/pitch), keeping its kind (man, woman, kid, elder,
+    monster) and giving different characters different voices where possible."""
+    key = id(story)
+    if key in _CAST: return _CAST[key]
+    want = dict(story.get("voices") or {})
+    for p in story.get("paragraphs", []):
+        sp = p.get("speaker")
+        if sp and sp != "me" and sp not in want: want[sp] = ""
+    men, women, out = list(NATURAL_MEN), list(NATURAL_WOMEN), {}
+    for who, v in want.items():
+        name = v.get("name", "") if isinstance(v, dict) else str(v or "")
+        pitch = _num(v.get("pitch"), "Hz") if isinstance(v, dict) else 0
+        rate = _num(v.get("rate"), "%") if isinstance(v, dict) else 0
+        if "Multilingual" in name and "Brian" not in name:
+            out[who] = {"name": name, "rate": rate, "pitch": pitch}; continue
+        kid = any(k in name for k in OLD_KIDS) or who in ("theo", "boy", "girl", "kid", "kid1", "kid2")
+        man = (not kid) and (any(m in name for m in OLD_MEN) or (not name and who in ("baker", "mayor", "doctor", "cop", "dad", "grandpa", "teacher_m")))
+        if kid:
+            out[who] = {"name": "en-US-EmmaMultilingualNeural", "rate": 6, "pitch": 10}
+        elif man:
+            nm = men[0] if men else NATURAL_MEN[0]
+            if len(men) > 1: men.pop(0)
+            out[who] = {"name": nm, "rate": max(-15, rate), "pitch": max(-18, min(pitch, 0))}
+        else:
+            nm = women[0] if women else NATURAL_WOMEN[0]
+            if len(women) > 1: women.pop(0)
+            out[who] = {"name": nm, "rate": max(-15, rate), "pitch": max(-12, min(pitch, 6))}
+    _CAST[key] = out
+    return out
 
 def _num(v, unit):
     m = re.match(r"\s*([+-]?\d+(?:\.\d+)?)", str(v or "0"))
@@ -188,12 +226,11 @@ def _num(v, unit):
 
 def para_voice(story, p, voice, rate, pitch):
     """Voice, rate, pitch and volume for one paragraph: the speaker's own Edge voice (story "voices") plus its emotion."""
-    v = (story.get("voices") or {}).get(p.get("speaker")) if p.get("speaker") else None
+    sp = p.get("speaker")
+    v = natural_voices(story).get(sp) if sp and sp != "me" else None
     r, ph, vol = _num(rate, "%"), _num(pitch, "Hz"), 0.0
-    if isinstance(v, str):
-        voice, r, ph = v, r - 10, 0.0          # characters talk a little calmer than the hyped narrator
-    elif isinstance(v, dict):
-        voice = v.get("name", voice); r = _num(v.get("rate", f"{r - 10}%"), "%"); ph = _num(v.get("pitch", "0Hz"), "Hz")
+    if v:  # characters: a natural voice of their own, a little calmer than the hyped narrator
+        voice, r, ph = v["name"], r - 8 + v["rate"], v["pitch"]
     e = EMOTION.get(p.get("emotion"), (0, 0, 0))
     r, ph, vol = r + e[0], ph + e[1], vol + e[2]
     f = lambda x, u: f"{'+' if x >= 0 else '-'}{abs(int(round(x)))}{u}"

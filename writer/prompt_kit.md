@@ -92,11 +92,13 @@ with at least one real exchange between the hero and someone else. Natural, neve
 - **Reaction beat**, once or twice per part: after something surprising, cut to a close shot of the hero (or the listener)
   with `"cam": {"size": "close", "move": "push", "speed": 1.6}`, `face` `gasp`/`wow`/`scared`, `do` `shock`, and
   optionally a tiny line ("Oh." / "No way.") with an emotion.
-- Every speaking character gets an own voice in the story's `"voices"` (never one for `me`): kids `"en-US-AnaNeural"`;
-  women `"en-US-JennyNeural"`, `"en-US-AriaNeural"`, `"en-US-MichelleNeural"`, `"en-GB-SoniaNeural"`; men
-  `"en-US-GuyNeural"`, `"en-US-ChristopherNeural"`, `"en-US-EricNeural"`, `"en-US-RogerNeural"`, `"en-GB-RyanNeural"`.
-  A dict sets more: elders `{"name": "en-US-JennyNeural", "pitch": "-10Hz", "rate": "-8%"}`, monsters
-  `{"name": "en-US-GuyNeural", "pitch": "-30Hz", "rate": "-15%"}` (+ emotion `creepy`). Same voice for a character in every part.
+- Every speaking character gets an own voice in the story's `"voices"` (never one for `me`). Use ONLY the natural voices
+  (older Edge voices sound robotic and get replaced): men `"en-US-AndrewMultilingualNeural"`,
+  `"en-AU-WilliamMultilingualNeural"`; women `"en-US-AvaMultilingualNeural"`, `"en-US-EmmaMultilingualNeural"`;
+  kids `{"name": "en-US-EmmaMultilingualNeural", "pitch": "+10Hz", "rate": "+6%"}`; elders e.g.
+  `{"name": "en-US-AvaMultilingualNeural", "pitch": "-8Hz", "rate": "-8%"}`; monsters
+  `{"name": "en-US-AndrewMultilingualNeural", "pitch": "-18Hz", "rate": "-12%"}` (+ emotion `creepy`). Give two
+  characters in the same scene different voices. Don't set `pitch` on speaker paragraphs. Same voice for a character in every part.
 
 ## Stories: go wide
 

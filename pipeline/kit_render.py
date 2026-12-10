@@ -26,8 +26,8 @@ def prepare(part, proj, fake=False):
         for p in story["paragraphs"]:
             p["pause"] = min(p.get("pause", 0.3), cfg["max_pause"])
         story["tail"] = cfg.get("tail", story.get("tail", 1.5))
-    for p in story["paragraphs"]:  # a character with an own voice is not pitch-shifted on top
-        if p.get("speaker") in (story.get("voices") or {}):
+    for p in story["paragraphs"]:  # every character now has its own natural voice: no robotic pitch-shift on top
+        if p.get("speaker"):
             p.pop("pitch", None)
     json.dump(story, open(os.path.join(proj, "story.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     json.dump(part["shots"], open(os.path.join(proj, "shots.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
