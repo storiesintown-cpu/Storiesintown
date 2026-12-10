@@ -1,0 +1,1538 @@
+{
+  "id": "S0019",
+  "engine": "kit",
+  "rule": "In this town, everyone gets a superpower on their twelfth birthday.",
+  "title": "In this town, everyone gets a superpower at twelve",
+  "description": "At twelve, everybody here gets a power and a class over their head. Mine was the most useless one in town.",
+  "hashtags": [
+    "#superpowers",
+    "#superhero",
+    "#giant",
+    "#yawn",
+    "#birthday",
+    "#underdog"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, Everyone Gets A Superpower At Twelve",
+        "rule": "In this town, everyone gets a superpower on their twelfth birthday.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "nova": {
+            "build": "kid",
+            "shirt": "#00b4d8",
+            "front": "star",
+            "frontAcc": "#ffd166",
+            "pants": "#03045e",
+            "shoes": "#ffd166",
+            "skin": "#8d5a3b",
+            "hair": "pony",
+            "hairColor": "#1f130c",
+            "extras": [
+              "cape"
+            ],
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "bruno": {
+            "build": "kid",
+            "shirt": "#2b9348",
+            "front": "stripes",
+            "frontAcc": "#aacc00",
+            "pants": "#3a3a3a",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#a4161a"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "chief": {
+            "preset": "chief"
+          },
+          "teacher": {
+            "preset": "teacher"
+          },
+          "boy": {
+            "preset": "boy"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "fun",
+        "voices": {
+          "nova": "en-US-AnaNeural",
+          "bruno": {
+            "name": "en-US-GuyNeural",
+            "pitch": "-30Hz",
+            "rate": "-15%"
+          },
+          "mayor": "en-US-RogerNeural",
+          "chief": "en-US-ChristopherNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, everyone gets a superpower on their twelfth birthday.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Your class floats over your head forever. Class S is a hero. Class F is a joke.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "The baker got fire hands. Class A. He bakes bread in four seconds.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "My neighbour Nova can fly. Class S. She delivers the mail through windows.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "The mayor can turn invisible. Class B. Nobody has seen him working since.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Then it was my birthday. The whole family waited. The sky sparkled. And...",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Class F? What does it do?",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "nova",
+            "pitch": 3,
+            "emotion": "surprised"
+          },
+          {
+            "text": "I make people yawn.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "sad"
+          },
+          {
+            "text": "She yawned. Then she laughed so hard she fell out of the sky.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen eighty, a Class F kid could only sneeze glitter. He still does birthday parties.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "So for a year, I was the yawn guy. Boring class? Call me.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Then Big Bruno turned twelve. Class S. He grows. And he was very, very angry about his cake.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Bruno grew as tall as the town hall. Stomping. Roaring.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Who put raisins in my cake?",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "bruno",
+            "pitch": -5,
+            "emotion": "shout"
+          },
+          {
+            "text": "Nova flew at him. He swatted her like a fly. The baker threw fire. Bruno ate it.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Somebody stop him.",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "mayor",
+            "pitch": -2,
+            "emotion": "scared"
+          },
+          {
+            "text": "Everyone looked at the Class S heroes. Then, slowly, they looked at me.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "The yawn guy? We're doomed.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "chief",
+            "pitch": -1,
+            "emotion": "deadpan"
+          },
+          {
+            "text": "I walked up to his giant foot and did the biggest yawn of my life. Bruno yawned. His eyes went heavy. He shrank, and shrank, and fell asleep in the plaza.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Now I'm Class S. Official town bedtime. Follow for more towns. You're yawning, aren't you.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "extras": 4,
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "superpower",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "happy",
+              "do": "cheer"
+            },
+            {
+              "who": "folk4",
+              "at": "right",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "superpower",
+              "on": "folk1",
+              "part": "above"
+            },
+            {
+              "type": "fire",
+              "at": "superpower",
+              "on": "folk4",
+              "part": "hand",
+              "until": "Your"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "twelfth birthday",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "boy",
+              "at": "table",
+              "face": "laugh",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "boy",
+              "dy": -0.3
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "birthday",
+              "on": "boy",
+              "part": "head"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Your class floats",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "smile",
+              "do": "pointUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "class",
+              "on": "folk3",
+              "text": "CLASS B"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "folk3",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Class S is a hero",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Class",
+              "on": "folk6",
+              "text": "CLASS S"
+            },
+            {
+              "type": "twinkle",
+              "at": "hero",
+              "on": "folk6",
+              "part": "body"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Class F is a joke",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk9",
+              "face": "sad",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Class",
+              "on": "folk9",
+              "text": "CLASS F"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "folk9",
+            "angle": -20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "The baker got fire",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "determined",
+              "do": "present"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "baker",
+              "part": "hand"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Class A",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "proud",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "baker",
+              "dy": 0.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Class",
+              "on": "baker",
+              "text": "CLASS A"
+            },
+            {
+              "type": "fire",
+              "at": "Class",
+              "on": "baker",
+              "part": "hand"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "four seconds",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "grin",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "baker",
+              "dy": 0.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "four",
+              "on": "baker",
+              "part": "hand"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "baker",
+            "angle": 20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "My neighbour Nova",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "nova",
+              "face": "happy",
+              "do": "float",
+              "y": 3
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Nova",
+              "on": "nova",
+              "text": "CLASS S"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low",
+            "move": "up"
+          }
+        },
+        {
+          "at": "She delivers the mail",
+          "place": "street",
+          "cast": [
+            {
+              "who": "nova",
+              "face": "grin",
+              "do": "present",
+              "look": "cam",
+              "y": 4
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "hold": "nova",
+              "text": "MAIL"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "through windows",
+          "place": "home",
+          "cast": [
+            {
+              "who": "nova",
+              "face": "laugh",
+              "do": "throw",
+              "y": 3
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "hold": "nova",
+              "text": "MAIL"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -25
+          }
+        },
+        {
+          "at": "The mayor can turn",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "invisible",
+              "on": "mayor"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Nobody has seen him",
+          "place": "office",
+          "cast": [
+            {
+              "who": "folk7",
+              "face": "worried",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "question",
+              "at": "seen",
+              "on": "folk7",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Then it was my birthday",
+          "place": "home",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "The whole family",
+          "place": "living",
+          "cast": [
+            {
+              "who": "folk11",
+              "at": "farLeft",
+              "face": "wow",
+              "do": "idle",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            },
+            {
+              "who": "folk12",
+              "at": "farRight",
+              "face": "worried",
+              "do": "idle",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "The sky sparkled",
+          "place": "home",
+          "sky": "dusk",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "float",
+              "y": 1
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "sparkled",
+              "on": "me",
+              "part": "above",
+              "n": 40
+            },
+            {
+              "type": "twinkle",
+              "at": "sparkled",
+              "on": "me",
+              "part": "body"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "up"
+          }
+        },
+        {
+          "at": "Class F",
+          "place": "home",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Class",
+              "on": "me",
+              "text": "CLASS F"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "What does it do",
+          "place": "home",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "nova",
+              "at": "left",
+              "face": "wow",
+              "do": "talk",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "sad",
+              "do": "idle",
+              "look": "nova"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "What",
+              "on": "me",
+              "text": "CLASS F"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "I make people yawn",
+          "place": "home",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "make",
+              "on": "me",
+              "text": "CLASS F"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "She yawned",
+          "place": "home",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "nova",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "yawned",
+              "on": "nova",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "nova",
+            "angle": -15
+          }
+        },
+        {
+          "at": "laughed so hard",
+          "place": "home",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "nova",
+              "face": "laugh",
+              "do": "laugh",
+              "then": [
+                {
+                  "at": "fell",
+                  "face": "gasp",
+                  "do": "fall",
+                  "y": 0
+                }
+              ],
+              "y": 3
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "In nineteen eighty",
+          "place": "plaza",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "eighty",
+              "on": "folk5",
+              "text": "CLASS F"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "push"
+          }
+        },
+        {
+          "at": "sneeze glitter",
+          "place": "plaza",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "sheepish",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sneeze",
+              "on": "folk5",
+              "part": "face"
+            },
+            {
+              "type": "confetti",
+              "at": "glitter"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "folk5",
+            "angle": 20
+          }
+        },
+        {
+          "at": "birthday parties",
+          "place": "living",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "sad",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "balloon",
+              "hold": "folk5"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "So for a year",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "year",
+              "on": "me",
+              "text": "YAWN GUY"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Boring class",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "at": "board",
+              "face": "talk",
+              "do": "talk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "Boring",
+              "on": "teacher",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Call me",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Then Big Bruno",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bruno",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                1.6,
+                1.4
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "He grows",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bruno",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "grows",
+              "on": "bruno",
+              "text": "CLASS S"
+            },
+            {
+              "type": "grow",
+              "at": "grows",
+              "on": "bruno",
+              "amount": 1.6,
+              "dur": 0.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          }
+        },
+        {
+          "at": "very, very angry",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bruno",
+              "face": "shout",
+              "do": "angry",
+              "s": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "angry",
+              "on": "bruno",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "bruno",
+            "angle": -20,
+            "move": "shake"
+          }
+        },
+        {
+          "at": "Bruno grew as tall",
+          "place": "plazaEast",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "bruno",
+              "face": "angry",
+              "do": "fist",
+              "s": 3.5
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "tall",
+              "amount": 0.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "pull"
+          }
+        },
+        {
+          "at": "Stomping",
+          "place": "plazaEast",
+          "sfx": [
+            {
+              "at": "Roaring",
+              "s": "roar"
+            }
+          ],
+          "cast": [
+            {
+              "who": "bruno",
+              "face": "shout",
+              "do": "angry",
+              "s": 3.5
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "front",
+            "face": "scared",
+            "do": "scared"
+          },
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "move": "shake"
+          }
+        },
+        {
+          "at": "Who put raisins",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bruno",
+              "face": "shout",
+              "do": "point",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "bruno",
+            "angle": 15,
+            "height": "low",
+            "move": "shake"
+          }
+        },
+        {
+          "at": "Nova flew at him",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nova",
+              "at": "farLeft",
+              "face": "determined",
+              "do": "float",
+              "look": "cam",
+              "y": 4
+            },
+            {
+              "who": "bruno",
+              "at": [
+                6,
+                -2
+              ],
+              "face": "angry",
+              "do": "fist",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          }
+        },
+        {
+          "at": "swatted her",
+          "place": "plaza",
+          "sfx": [
+            {
+              "at": "swatted",
+              "s": "hit"
+            }
+          ],
+          "cast": [
+            {
+              "who": "nova",
+              "at": "left",
+              "face": "gasp",
+              "do": "fall",
+              "look": "cam",
+              "y": 2
+            }
+          ],
+          "fx": [
+            {
+              "type": "spin",
+              "at": "swatted",
+              "on": "nova",
+              "amount": 2
+            },
+            {
+              "type": "shake",
+              "at": "swatted",
+              "amount": 0.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10
+          }
+        },
+        {
+          "at": "The baker threw fire",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "determined",
+              "do": "throw"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "threw",
+              "on": "baker",
+              "part": "hand"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Bruno ate it",
+          "place": "plaza",
+          "sfx": [
+            {
+              "at": "ate",
+              "s": "chomp"
+            }
+          ],
+          "cast": [
+            {
+              "who": "bruno",
+              "face": "laugh",
+              "do": "eat",
+              "s": 3.5
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "ate",
+              "on": "bruno",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "bruno",
+            "angle": 20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Somebody stop him",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "appear",
+              "at": "Somebody",
+              "on": "mayor"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "mayor",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Everyone looked at",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nova",
+              "at": "farLeft",
+              "face": "worried",
+              "do": "idle"
+            },
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "worried",
+              "do": "shrug"
+            },
+            {
+              "who": "chief",
+              "at": "farRight",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "they looked at me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "meh",
+            "do": "look"
+          },
+          "cam": {
+            "size": "close",
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "The yawn guy",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "meh",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "chief",
+            "angle": -15
+          }
+        },
+        {
+          "at": "We're doomed",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "sad",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "chief",
+            "angle": 20
+          }
+        },
+        {
+          "at": "I walked up",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                -4,
+                2
+              ],
+              "face": "determined",
+              "do": "idle",
+              "look": "bruno"
+            },
+            {
+              "who": "bruno",
+              "at": [
+                5,
+                -3
+              ],
+              "face": "angry",
+              "do": "fist",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "the biggest yawn",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "ring",
+              "at": "yawn",
+              "on": "me",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Bruno yawned",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bruno",
+              "face": "sleepy",
+              "do": "stretch",
+              "s": 3.5
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "yawned",
+              "on": "bruno",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "on": "bruno",
+            "height": "low"
+          }
+        },
+        {
+          "at": "He shrank",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bruno",
+              "face": "sleepy",
+              "do": "idle",
+              "s": 3.5
+            }
+          ],
+          "fx": [
+            {
+              "type": "shrink",
+              "at": "shrank",
+              "on": "bruno",
+              "amount": 0.3,
+              "dur": 1.4
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          }
+        },
+        {
+          "at": "fell asleep",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bruno",
+              "face": "sleepy",
+              "do": "fall"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "asleep",
+              "on": "bruno",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "high"
+          }
+        },
+        {
+          "at": "Now I'm Class S",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Class",
+              "on": "me",
+              "text": "CLASS S"
+            },
+            {
+              "type": "sparkle",
+              "at": "Class",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Official town bedtime",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "present"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "sleepy",
+            "do": "idle"
+          },
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "then": [
+                {
+                  "at": "yawning",
+                  "face": "smug",
+                  "do": "nod"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Follow",
+              "on": "me",
+              "text": "CLASS S"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        }
+      ]
+    }
+  ]
+}
