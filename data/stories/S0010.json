@@ -1,157 +1,1304 @@
 {
   "id": "S0010",
+  "engine": "kit",
   "rule": "In this town, grown-ups go to school and kids go to work.",
   "title": "In this town, kids have jobs and adults have homework",
-  "description": "The kids run the bank. The grown-ups get detention. And my homework was a disaster. #inthistown #shorts #animation #story",
+  "description": "Here the kids run the bank and the grown-ups get detention. My job? Helping my dad with his homework.",
   "hashtags": [
-    "#inthistown",
-    "#shorts",
-    "#animation",
-    "#story",
+    "#homework",
+    "#kidsvsadults",
+    "#school",
+    "#dad",
+    "#boss",
     "#funny"
   ],
   "parts": [
     {
       "part": 1,
       "parts": 1,
-      "cast": {
-        "hero": "me",
-        "a": "kid",
-        "b": "teacher",
-        "c": "biz",
-        "d": "jogger"
+      "story": {
+        "title": "In This Town, Kids Work And Grown-Ups Go To School",
+        "rule": "In this town, grown-ups go to school and kids go to work.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "theo": {
+            "preset": "theo"
+          },
+          "girl": {
+            "preset": "girl"
+          },
+          "boy": {
+            "preset": "boy"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "chief": {
+            "preset": "chief"
+          },
+          "dad": {
+            "build": "adult",
+            "shirt": "#6a994e",
+            "front": "buttons",
+            "frontAcc": "#f2e8cf",
+            "pants": "#386641",
+            "shoes": "#3b2414",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "mustache": "#3b2414",
+              "glasses": "#111111"
+            }
+          },
+          "kida": {
+            "build": "kid",
+            "shirt": "#212529",
+            "front": "suit",
+            "frontAcc": "#ffd166",
+            "pants": "#212529",
+            "shoes": "#111111",
+            "skin": "#c68642",
+            "hair": "short",
+            "hairColor": "#1f130c",
+            "extras": [
+              "bowtie"
+            ]
+          },
+          "kidb": {
+            "build": "small",
+            "shirt": "#ffd23f",
+            "front": "coat",
+            "frontAcc": "#e63946",
+            "pants": "#333333",
+            "shoes": "#111111",
+            "skin": "#8d5a3b",
+            "hair": "short",
+            "hairColor": "#1f130c",
+            "hat": "helmet",
+            "hatColor": "#e63946"
+          }
+        },
+        "captionMerge": [],
+        "tail": 0.9,
+        "music": "fun",
+        "voices": {
+          "theo": {
+            "name": "en-US-AnaNeural",
+            "pitch": "-6Hz",
+            "rate": "-5%"
+          },
+          "girl": {
+            "name": "en-US-AnaNeural",
+            "pitch": "+8Hz"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, grown-ups go to school and kids go to work.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "The kids run the bank, the bakery and the fire station. The grown-ups carry lunchboxes.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "This kid owns three companies. He's seven. He can't tie his shoes.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Meetings are at snack time. No exceptions.",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "theo",
+            "pitch": 2,
+            "emotion": "proud"
+          },
+          {
+            "text": "Meanwhile, the mayor is in second grade. Again.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Phone away, Mister Mayor. Eyes on the board.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "girl",
+            "pitch": 3,
+            "emotion": "angry"
+          },
+          {
+            "text": "The fire chief got detention for running in the hallway. He calls it training.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I'm eleven. I have the worst job in town.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "I'm my dad's homework helper. Full time. No lunch break.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Every night he comes home with a backpack, a sad face and glue in his hair.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Tonight's homework: draw what you want to be when you grow up.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Dad, you are grown up.",
+            "mood": "night",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "He drew a nap. A very ambitious nap. With a pillow and everything. I gave him a gold star anyway.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "The next morning, the teacher took one look and sent him to the principal. So I went too.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Behind the big desk sat a tiny boss.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Hello again. I'm also the principal.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "theo",
+            "pitch": 2,
+            "emotion": "proud"
+          },
+          {
+            "text": "Theo. The seven-year-old. Also my boss. Also, technically, our landlord.",
+            "mood": "chaos",
+            "pause": 0.1,
+            "emotion": "surprised"
+          },
+          {
+            "text": "Why do kids run everything here?",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "surprised"
+          },
+          {
+            "text": "You said we'd understand when we're older. We got tired of waiting.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "theo",
+            "pitch": 2,
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Dad got an A for honesty. I got a raise. Follow for more towns, before Theo buys this one.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
       },
-      "setting": {
-        "time": "day",
-        "weather": "clear",
-        "location": "park"
-      },
-      "mood": "upbeat",
-      "beats": [
+      "shots": [
         {
-          "shot": "establishing",
-          "crowd": "run",
-          "line": "In this town, grown-ups go to school and kids go to work."
+          "place": "plaza",
+          "extras": 3,
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          }
         },
         {
-          "shot": "wide",
-          "crowd": "walk",
-          "key": true,
-          "line": "The kids run the bank, the hospital and the ice cream budget."
-        },
-        {
-          "shot": "track",
-          "who": "a",
-          "action": "walk",
-          "line": "This kid owns three companies. He's seven. He can't tie his shoes."
-        },
-        {
-          "shot": "closeup",
-          "who": "a",
-          "emotion": "smug",
-          "voice": "a",
-          "line": "Meetings are at snack time. No exceptions."
-        },
-        {
-          "shot": "track",
-          "who": "c",
-          "action": "walk",
-          "line": "Meanwhile, the businessman is in second grade. Again."
-        },
-        {
-          "shot": "two",
-          "who": [
-            "c",
-            "b"
+          "at": "grown-ups go to school",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dad",
+              "at": "left",
+              "face": "meh",
+              "do": "idle"
+            },
+            {
+              "who": "folk3",
+              "at": "right",
+              "face": "sad",
+              "do": "idle"
+            }
           ],
-          "speaker": "b",
-          "voice": "b",
-          "emotion": "angry",
-          "line": "Phone away. Nobody needs to check emails during recess."
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
         },
         {
-          "shot": "track",
-          "who": "d",
-          "action": "run",
-          "line": "The jogger got detention for running. He considers it training."
-        },
-        {
-          "shot": "hero_vs_crowd",
-          "who": "hero",
-          "crowd": "walk",
-          "hero_action": "idle",
-          "key": true,
-          "line": "And then there's me. I failed my homework. Again."
-        },
-        {
-          "shot": "closeup",
-          "who": "hero",
-          "emotion": "sad",
-          "line": "The assignment was simple: draw what you want to be when you grow up."
-        },
-        {
-          "shot": "closeup",
-          "who": "hero",
-          "emotion": "neutral",
-          "line": "I'm thirty-four. I am grown up. This is it."
-        },
-        {
-          "shot": "two",
-          "who": [
-            "hero",
-            "b"
+          "at": "kids go to work",
+          "place": "plazaSouth",
+          "cast": [
+            {
+              "who": "kida",
+              "at": "farLeft",
+              "face": "proud",
+              "do": "idle",
+              "to": "left",
+              "move": "walk"
+            },
+            {
+              "who": "boy",
+              "at": "farRight",
+              "face": "grin",
+              "do": "wave"
+            }
           ],
-          "speaker": "b",
-          "voice": "b",
-          "emotion": "shock",
-          "line": "You drew... a nap?"
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
         },
         {
-          "shot": "closeup",
-          "who": "hero",
-          "emotion": "smug",
-          "voice": "hero",
-          "line": "A very ambitious nap."
-        },
-        {
-          "shot": "wide",
-          "crowd": "none",
-          "who": "hero",
-          "hero_action": "walk",
-          "line": "So they sent me to the principal's office."
-        },
-        {
-          "shot": "closeup",
-          "who": "a",
-          "emotion": "smug",
-          "voice": "a",
-          "crowd": "none",
-          "key": true,
-          "line": "Hello again. I'm also the principal."
-        },
-        {
-          "shot": "closeup",
-          "who": "hero",
-          "emotion": "shock",
-          "line": "The kid. Also my boss. Also, technically, my landlord."
-        },
-        {
-          "shot": "two",
-          "who": [
-            "hero",
-            "a"
+          "at": "the bank",
+          "place": "jewelIn",
+          "cast": [
+            {
+              "who": "kida",
+              "at": "counter",
+              "face": "smug",
+              "do": "present"
+            }
           ],
-          "speaker": "hero",
-          "voice": "hero",
-          "line": "Why do kids run everything here?"
+          "props": [
+            {
+              "kind": "gold",
+              "hold": "kida",
+              "dy": 0.1
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
         },
         {
-          "shot": "closeup",
-          "who": "a",
-          "emotion": "neutral",
-          "voice": "a",
-          "key": true,
-          "line": "You said we'd understand when we're older. We got tired of waiting."
+          "at": "the bakery",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "boy",
+              "at": "counter",
+              "face": "grin",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "boy",
+              "dy": 0.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "the fire station",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "kidb",
+              "face": "determined",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "carry lunchboxes",
+          "place": "plazaSouth",
+          "extras": 2,
+          "cast": [
+            {
+              "who": "dad",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "kind": "lockbox",
+              "hold": "dad",
+              "hand": "L",
+              "dy": -0.6,
+              "s": 0.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "This kid owns",
+          "place": "office",
+          "cast": [
+            {
+              "who": "theo",
+              "at": "desk",
+              "face": "proud",
+              "do": "sit"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "three",
+              "on": "theo",
+              "text": "3 COMPANIES"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "He's seven",
+          "place": "office",
+          "cast": [
+            {
+              "who": "theo",
+              "at": "desk",
+              "face": "smug",
+              "do": "sit"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "seven",
+              "on": "theo",
+              "text": "AGE 7"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "theo",
+            "angle": -20
+          }
+        },
+        {
+          "at": "tie his shoes",
+          "place": "office",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "high"
+          }
+        },
+        {
+          "at": "Meetings are at snack",
+          "place": "office",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "talk",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "kind": "apple",
+              "at": [
+                1.2,
+                1.5
+              ],
+              "y": 1.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "theo",
+            "angle": 15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "No exceptions",
+          "place": "office",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "angry",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": "theo",
+            "angle": -10,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Meanwhile, the mayor",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 10
+          }
+        },
+        {
+          "at": "second grade",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "sad",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "second",
+              "on": "mayor",
+              "text": "GRADE 2"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mayor",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Phone away",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "girl",
+              "at": "board",
+              "face": "angry",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "girl",
+            "angle": 25,
+            "move": "push"
+          }
+        },
+        {
+          "at": "Eyes on the board",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "girl",
+              "at": "left",
+              "face": "angry",
+              "do": "hips",
+              "look": "mayor"
+            },
+            {
+              "who": "mayor",
+              "at": "right",
+              "face": "sheepish",
+              "do": "hold",
+              "look": "girl"
+            }
+          ],
+          "props": [
+            {
+              "kind": "phone",
+              "hold": "mayor"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "The fire chief got",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "detention",
+              "on": "chief",
+              "text": "DETENTION"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "running in the hallway",
+          "place": "school",
+          "cast": [
+            {
+              "who": "chief",
+              "at": "left",
+              "face": "determined",
+              "do": "idle",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "running",
+              "on": "chief"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "move": "follow"
+          }
+        },
+        {
+          "at": "He calls it training",
+          "place": "school",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "proud",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "chief",
+            "angle": 20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "eleven",
+              "on": "me",
+              "text": "AGE 11"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "the worst job",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "homework helper",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "table",
+              "face": "meh",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "pencil",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "helper",
+              "on": "me",
+              "text": "HELPER"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 25
+          }
+        },
+        {
+          "at": "No lunch break",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Every night",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "dad",
+              "at": "left",
+              "face": "meh",
+              "do": "hold",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "a sad face",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "dad",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "dad",
+            "angle": 25,
+            "move": "push"
+          }
+        },
+        {
+          "at": "glue in his hair",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "dad",
+              "face": "cry",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "glue",
+              "on": "dad",
+              "part": "head",
+              "color": "#ffffff"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "dad",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Tonight's homework",
+          "place": "kitchen",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "dad",
+              "at": "left",
+              "face": "sad",
+              "do": "present"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "dad"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "dad",
+              "design": "smiley",
+              "dy": -0.3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10
+          }
+        },
+        {
+          "at": "what you want to be",
+          "place": "kitchen",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "dad",
+              "face": "worried",
+              "do": "think",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "dad",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Dad, you are",
+          "place": "kitchen",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "talk",
+              "look": "dad"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "me",
+            "angle": 20
+          }
+        },
+        {
+          "at": "He drew a nap",
+          "tpl": "paper",
+          "place": "kitchen",
+          "design": "lump",
+          "tool": "crayon",
+          "color": "#5e60ce",
+          "by": "dad"
+        },
+        {
+          "at": "very ambitious nap",
+          "place": "kitchen",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "dad",
+              "face": "proud",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "dad",
+              "design": "lump"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "With a pillow",
+          "place": "kitchen",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "dad",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "pillow",
+              "on": "dad",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "dad",
+            "angle": -15
+          }
+        },
+        {
+          "at": "gold star anyway",
+          "place": "kitchen",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smile",
+              "do": "present",
+              "look": "dad"
+            },
+            {
+              "who": "dad",
+              "at": "right",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "gold",
+              "on": "dad",
+              "part": "above",
+              "color": "#ffd166"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "The next morning",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "girl",
+              "at": "left",
+              "face": "meh",
+              "do": "hold",
+              "look": "dad"
+            },
+            {
+              "who": "dad",
+              "at": "right",
+              "face": "proud",
+              "do": "idle",
+              "look": "girl"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "girl",
+              "design": "lump"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "sent him to the principal",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "girl",
+              "at": "left",
+              "face": "angry",
+              "do": "point",
+              "look": "right"
+            },
+            {
+              "who": "dad",
+              "at": "right",
+              "face": "sad",
+              "do": "idle",
+              "look": "girl"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -25
+          }
+        },
+        {
+          "at": "So I went too",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dad",
+              "at": "farLeft",
+              "face": "sad",
+              "do": "idle",
+              "to": "left",
+              "move": "walk"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "worried",
+              "do": "idle",
+              "look": "dad"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "move": "follow"
+          }
+        },
+        {
+          "at": "Behind the big desk",
+          "place": "office",
+          "cast": [
+            {
+              "who": "theo",
+              "at": "desk",
+              "face": "smug",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "tiny boss",
+          "place": "office",
+          "cast": [
+            {
+              "who": "theo",
+              "at": "desk",
+              "face": "evil",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": "theo",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Hello again",
+          "place": "office",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "smile",
+              "do": "wave",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "theo",
+            "angle": -15
+          }
+        },
+        {
+          "at": "also the principal",
+          "place": "office",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "principal",
+              "on": "theo",
+              "text": "PRINCIPAL"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Theo",
+          "place": "office",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Also my boss",
+          "place": "office",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "smug",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "boss",
+              "on": "theo",
+              "text": "BOSS"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "theo",
+            "angle": 15
+          }
+        },
+        {
+          "at": "our landlord",
+          "place": "office",
+          "cast": [
+            {
+              "who": "theo",
+              "at": "left",
+              "face": "evil",
+              "do": "hips"
+            },
+            {
+              "who": "dad",
+              "at": "right",
+              "face": "meh",
+              "do": "facepalm"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "landlord",
+              "on": "theo",
+              "text": "LANDLORD"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Why do kids",
+          "place": "office",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "shrug",
+              "look": "theo"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "me",
+            "angle": 20
+          }
+        },
+        {
+          "at": "You said we'd",
+          "place": "office",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "meh",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "theo",
+            "angle": -10,
+            "move": "push"
+          }
+        },
+        {
+          "at": "tired of waiting",
+          "place": "office",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "smug",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": "theo",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Dad got an A",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "dad",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "A",
+              "on": "dad",
+              "text": "A+"
+            },
+            {
+              "type": "confetti",
+              "at": "honesty"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "I got a raise",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "hold": "me",
+              "text": "RAISE"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "then": [
+                {
+                  "at": "Theo",
+                  "face": "worried",
+                  "do": "shrug"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
         }
       ]
     }
