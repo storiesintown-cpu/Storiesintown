@@ -1,152 +1,1371 @@
 {
   "id": "S0004",
+  "engine": "kit",
   "rule": "In this town, you have to wave at everyone you see.",
   "title": "In this town, everyone has to wave. All the time.",
-  "description": "Wave at everyone. Every time. One guy decides to try something nobody has done in forty years. #inthistown #shorts #animation #story",
+  "description": "Waving is the law here, forty years and counting. So what happens when one kid just says good morning instead?",
   "hashtags": [
-    "#inthistown",
-    "#shorts",
-    "#animation",
-    "#story",
+    "#waving",
+    "#hello",
+    "#shy",
+    "#smalltown",
+    "#grandma",
     "#funny"
   ],
   "parts": [
     {
       "part": 1,
       "parts": 1,
-      "cast": {
-        "hero": "me",
-        "a": "mailman",
-        "b": "jogger",
-        "c": "biz",
-        "d": "grandma",
-        "e": "cop"
-      },
-      "setting": {
-        "time": "day",
-        "weather": "clear",
-        "location": "street"
-      },
-      "mood": "upbeat",
-      "beats": [
-        {
-          "shot": "establishing",
-          "crowd": "wave",
-          "line": "In this town, you have to wave at everyone you see."
+      "story": {
+        "title": "In This Town, Everyone Has To Wave",
+        "rule": "In this town, you have to wave at everyone you see.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "mailman": {
+            "build": "adult",
+            "shirt": "#3a6ea5",
+            "front": "buttons",
+            "frontAcc": "#ffd166",
+            "pants": "#1d3557",
+            "shoes": "#222222",
+            "skin": "#c68642",
+            "hair": "short",
+            "hairColor": "#222222",
+            "hat": "cap",
+            "hatColor": "#3a6ea5",
+            "faceStyle": {
+              "mustache": "#222222"
+            }
+          },
+          "jogger": {
+            "build": "tall",
+            "shirt": "#e63946",
+            "front": "stripes",
+            "frontAcc": "#ffffff",
+            "shortSleeves": true,
+            "pants": "#222222",
+            "shoes": "#06d6a0",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#e9c46a"
+          },
+          "rose": {
+            "build": "adult",
+            "shirt": "#b5838d",
+            "front": "dress",
+            "frontAcc": "#ffe5ec",
+            "pants": "#b5838d",
+            "shoes": "#6d597a",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#d9d9d9",
+            "faceStyle": {
+              "glasses": "#6d597a",
+              "blush": 1
+            }
+          },
+          "ida": {
+            "build": "round",
+            "shirt": "#2a9d8f",
+            "front": "buttons",
+            "frontAcc": "#ffffff",
+            "pants": "#264653",
+            "shoes": "#222222",
+            "skin": "#8d5a3b",
+            "hair": "curly",
+            "hairColor": "#eeeeee",
+            "faceStyle": {
+              "glasses": "#222222"
+            }
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "chief": {
+            "preset": "chief"
+          },
+          "teacher": {
+            "preset": "teacher"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "theo": {
+            "preset": "theo"
+          }
         },
-        {
-          "shot": "wide",
-          "crowd": "wave",
-          "key": true,
-          "line": "Everyone. Every time. Even if you saw them five seconds ago."
-        },
-        {
-          "shot": "track",
-          "who": "a",
-          "action": "walk",
-          "crowd": "wave",
-          "line": "The mailman waves four thousand times a day."
-        },
-        {
-          "shot": "closeup",
-          "who": "a",
-          "emotion": "smug",
-          "action": "wave",
-          "voice": "a",
-          "line": "My right arm is bigger than my whole body."
-        },
-        {
-          "shot": "track",
-          "who": "b",
-          "action": "run",
-          "line": "The jogger waves at people while running past them. Twice."
-        },
-        {
-          "shot": "two",
-          "who": [
-            "c",
-            "d"
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
           ],
-          "speaker": "c",
-          "voice": "c",
-          "action_a": "wave",
-          "action_b": "wave",
-          "line": "Hi. Hi. Hi again. Still hi."
+          [
+            "four thousand",
+            "4,000"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "calm",
+        "voices": {
+          "mailman": "en-US-GuyNeural",
+          "ida": {
+            "name": "en-GB-SoniaNeural",
+            "pitch": "-10Hz",
+            "rate": "-8%"
+          },
+          "chief": "en-US-ChristopherNeural",
+          "rose": {
+            "name": "en-US-JennyNeural",
+            "pitch": "-10Hz",
+            "rate": "-8%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, you have to wave at everyone you see.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Everyone. Every time. Even if you saw them five seconds ago.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "The mailman waves four thousand times a day.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "My right arm is a legend.",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "mailman",
+            "pitch": -2,
+            "emotion": "proud"
+          },
+          {
+            "text": "The jogger waves at people while running past them. Twice. Once coming, once going.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Two grandmas on the bench have been waving at each other since breakfast.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Hi. Hi again. Still hi.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "ida",
+            "pitch": -1,
+            "emotion": "happy"
+          },
+          {
+            "text": "In nineteen eighty, a man forgot to wave back. They still talk about him. He moved to the field.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "So the baker waves with a loaf. The teacher waves with a chalkboard. Babies wave before they can walk.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I'm not a waver. My hand gets shy.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "I tried once. I waved at a lamp post for ten minutes. It never waved back.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "So one morning, I did something nobody had done in forty years. I opened my mouth.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Good morning. How are you today?",
+            "mood": "sneaky",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "happy"
+          },
+          {
+            "text": "The whole street froze. Hands stuck in the air. Somebody dropped a loaf.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Sir. Did you just talk? On purpose?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "chief",
+            "pitch": -1,
+            "emotion": "surprised"
+          },
+          {
+            "text": "Then Grandma Rose walked over and whispered the town's biggest secret.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Sweetie, we wave so nobody has to talk.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "rose",
+            "pitch": -1,
+            "emotion": "whisper"
+          },
+          {
+            "text": "That was it. The whole town was just shy. Forty years of hello, and nobody ever said it.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "emotion": "surprised"
+          },
+          {
+            "text": "So I said it again. Good morning. And the baker said it back. Then the mailman. Then everyone.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Now the street is loud, and my hand is still shy. Follow for more towns. Waving optional.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "extras": 4,
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          }
         },
         {
-          "shot": "hero_vs_crowd",
-          "who": "hero",
-          "crowd": "wave",
-          "hero_action": "idle",
-          "emotion": "neutral",
-          "key": true,
-          "line": "And then there's me. I'm not a waver."
-        },
-        {
-          "shot": "closeup",
-          "who": "hero",
-          "emotion": "sad",
-          "line": "I tried once. I accidentally waved at a lamp post for ten minutes."
-        },
-        {
-          "shot": "track",
-          "who": "hero",
-          "action": "walk",
-          "crowd": "wave",
-          "line": "So one morning, I did something nobody had done in forty years."
-        },
-        {
-          "shot": "closeup",
-          "who": "hero",
-          "emotion": "neutral",
-          "action": "talk",
-          "voice": "hero",
-          "key": true,
-          "line": "Good morning. How are you today?"
-        },
-        {
-          "shot": "wide",
-          "crowd": "panic",
-          "line": "The whole street froze. Then everybody panicked."
-        },
-        {
-          "shot": "closeup",
-          "who": "e",
-          "emotion": "shock",
-          "voice": "e",
-          "line": "Sir. Did you just use your mouth? On purpose?"
-        },
-        {
-          "shot": "two",
-          "who": [
-            "hero",
-            "d"
+          "at": "you have to wave",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "happy",
+              "do": "wave",
+              "look": "folk4"
+            },
+            {
+              "who": "folk4",
+              "at": "right",
+              "face": "smile",
+              "do": "waveL",
+              "look": "folk1"
+            }
           ],
-          "speaker": "d",
-          "voice": "d",
-          "emotion": "smug",
-          "line": "Sweetie, we wave so nobody has to talk."
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "move": "zoom"
+          }
         },
         {
-          "shot": "closeup",
-          "who": "hero",
-          "emotion": "shock",
-          "key": true,
-          "line": "That was it. The whole town was just shy."
+          "at": "Everyone.",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "grin",
+              "do": "wave"
+            }
+          ],
+          "crowd": {
+            "n": 7,
+            "where": "behind",
+            "face": "happy",
+            "do": "wave"
+          },
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "move": "right"
+          }
         },
         {
-          "shot": "wide",
-          "crowd": "wave",
-          "who": "hero",
-          "hero_action": "wave",
-          "line": "So now I wave too. I haven't said one word since."
+          "at": "Every time",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "left",
+              "face": "smile",
+              "do": "wave",
+              "look": "folk7"
+            },
+            {
+              "who": "folk7",
+              "at": "right",
+              "face": "happy",
+              "do": "waveL",
+              "look": "folk2"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
         },
         {
-          "shot": "closeup",
-          "who": "hero",
-          "emotion": "smug",
-          "crowd": "none",
-          "line": "Well. Except for this entire video."
+          "at": "five seconds ago",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "smile",
+              "do": "wave",
+              "then": [
+                {
+                  "at": "ago",
+                  "face": "meh",
+                  "do": "wave"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "folk2",
+            "angle": 20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "The mailman waves",
+          "place": "street",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "crowd": {
+            "n": 4,
+            "where": "sides",
+            "face": "smile",
+            "do": "wave"
+          },
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "push"
+          }
+        },
+        {
+          "at": "four thousand",
+          "place": "street",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "grin",
+              "do": "wave"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "four",
+              "on": "mailman",
+              "count": [
+                0,
+                4000
+              ],
+              "dur": 1.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "My right arm",
+          "place": "street",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "proud",
+              "do": "wave",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mailman",
+            "angle": -20,
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "The jogger waves",
+          "place": "plazaSouth",
+          "cast": [
+            {
+              "who": "jogger",
+              "at": "left",
+              "face": "happy",
+              "do": "wave",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "jogger",
+              "on": "jogger"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "move": "follow"
+          }
+        },
+        {
+          "at": "Twice.",
+          "place": "plazaSouth",
+          "cast": [
+            {
+              "who": "jogger",
+              "face": "grin",
+              "do": "waveL"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "once going",
+          "place": "plazaSouth",
+          "cast": [
+            {
+              "who": "jogger",
+              "at": "right",
+              "face": "laugh",
+              "do": "wave",
+              "to": "left",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25,
+            "move": "follow"
+          }
+        },
+        {
+          "at": "Two grandmas",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rose",
+              "at": "left",
+              "face": "happy",
+              "do": "wave",
+              "look": "ida"
+            },
+            {
+              "who": "ida",
+              "at": "right",
+              "face": "smile",
+              "do": "idle",
+              "look": "rose",
+              "then": [
+                {
+                  "at": "waving",
+                  "do": "waveL"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "since breakfast",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rose",
+              "at": "left",
+              "face": "smile",
+              "do": "wave",
+              "look": "ida"
+            },
+            {
+              "who": "ida",
+              "at": "right",
+              "face": "happy",
+              "do": "waveL",
+              "look": "rose"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Hi",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "ida",
+              "face": "happy",
+              "do": "wave",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "ida",
+            "angle": -10,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Still hi",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rose",
+              "face": "grin",
+              "do": "waveL",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "rose",
+            "angle": 20
+          }
+        },
+        {
+          "at": "In nineteen eighty",
+          "place": "street",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "around",
+            "face": "gasp",
+            "do": "wave"
+          },
+          "cam": {
+            "size": "wide",
+            "move": "push"
+          }
+        },
+        {
+          "at": "forgot to wave back",
+          "place": "street",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "folk8",
+              "at": "left",
+              "face": "happy",
+              "do": "wave",
+              "look": "folk5"
+            },
+            {
+              "who": "folk5",
+              "at": "right",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "They still talk",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "talk",
+              "do": "talk",
+              "look": "folk9"
+            },
+            {
+              "who": "folk9",
+              "at": "right",
+              "face": "gasp",
+              "do": "shock",
+              "look": "folk3"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "He moved to the field",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "high",
+            "move": "pull"
+          }
+        },
+        {
+          "at": "So the baker waves",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "baker",
+              "dy": 0.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 10
+          }
+        },
+        {
+          "at": "The teacher waves",
+          "place": "school",
+          "cast": [
+            {
+              "who": "teacher",
+              "at": "left",
+              "face": "grin",
+              "do": "wave"
+            }
+          ],
+          "props": [
+            {
+              "kind": "chalkboard",
+              "at": "right",
+              "text": [
+                "HELLO",
+                "CLASS"
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Babies wave",
+          "place": "living",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "happy",
+              "do": "sit",
+              "then": [
+                {
+                  "at": "walk",
+                  "do": "wave"
+                }
+              ],
+              "s": 0.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "high"
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "My hand gets shy",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "I tried once",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smile",
+              "do": "wave",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "lp",
+              "kind": "lamp",
+              "at": "right",
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "ten minutes",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "sleepy",
+              "do": "wave",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "id": "lp",
+              "kind": "lamp",
+              "at": "right",
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "ten",
+              "on": "me",
+              "count": [
+                1,
+                10
+              ],
+              "dur": 1.0,
+              "suffix": " MIN"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -25
+          }
+        },
+        {
+          "at": "It never waved back",
+          "place": "street",
+          "props": [
+            {
+              "id": "lp",
+              "kind": "lamp",
+              "at": "right",
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:lp",
+            "move": "push"
+          }
+        },
+        {
+          "at": "So one morning",
+          "place": "home",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "nobody had done",
+          "place": "plaza",
+          "sky": "morning",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "gasp",
+              "do": "shock"
+            },
+            {
+              "who": "folk9",
+              "at": "right",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25
+          }
+        },
+        {
+          "at": "I opened my mouth",
+          "place": "home",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Good morning",
+          "place": "street",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "talk"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "smile",
+            "do": "wave"
+          },
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "How are you today",
+          "place": "street",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "The whole street froze",
+          "place": "street",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "gasp",
+            "do": "look"
+          },
+          "cam": {
+            "size": "wide",
+            "height": "high",
+            "move": "orbit"
+          }
+        },
+        {
+          "at": "Hands stuck",
+          "place": "street",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "left",
+              "face": "gasp",
+              "do": "shock"
+            },
+            {
+              "who": "mailman",
+              "at": "right",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "dropped a loaf",
+          "place": "street",
+          "sky": "morning",
+          "sfx": [
+            {
+              "at": "dropped",
+              "s": "womp"
+            }
+          ],
+          "cast": [
+            {
+              "who": "baker",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "at": [
+                0.8,
+                1.2
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Sir",
+          "place": "street",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "gasp",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "chief",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "On purpose",
+          "place": "street",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "chief",
+              "at": "left",
+              "face": "shout",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Then Grandma Rose",
+          "place": "street",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "rose",
+              "at": "farLeft",
+              "face": "smile",
+              "do": "idle",
+              "to": "left",
+              "move": "walk"
+            },
+            {
+              "who": "me",
+              "at": "farRight",
+              "face": "worried",
+              "do": "idle",
+              "look": "rose"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 10
+          }
+        },
+        {
+          "at": "biggest secret",
+          "place": "street",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "rose",
+              "at": "left",
+              "face": "smug",
+              "do": "talk",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "worried",
+              "do": "look",
+              "look": "rose"
+            }
+          ],
+          "fx": [
+            {
+              "type": "exclaim",
+              "at": "secret",
+              "on": "rose",
+              "part": "above",
+              "until": "Sweetie"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Sweetie",
+          "place": "street",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "rose",
+              "face": "smile",
+              "do": "talk",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "rose",
+            "angle": 15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "nobody has to talk",
+          "place": "street",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "That was it",
+          "place": "plaza",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "just shy",
+          "place": "plaza",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "sheepish",
+              "do": "wave"
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "sheepish",
+            "do": "wave"
+          },
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "move": "pull"
+          }
+        },
+        {
+          "at": "Forty years of hello",
+          "place": "townhall",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "smile",
+              "do": "wave"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "front",
+            "face": "smile",
+            "do": "wave"
+          },
+          "cam": {
+            "size": "wide",
+            "on": "mayor",
+            "move": "push"
+          }
+        },
+        {
+          "at": "So I said it again",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "the baker said it back",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "happy",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "baker",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Then the mailman",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "laugh",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mailman",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Then everyone",
+          "place": "plaza",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "me",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "happy",
+            "do": "cheer"
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "everyone"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "orbit"
+          }
+        },
+        {
+          "at": "Now the street is loud",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "laugh",
+              "do": "laugh"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "talk",
+            "do": "talk"
+          },
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "still shy",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "then": [
+                {
+                  "at": "Waving",
+                  "face": "smug",
+                  "do": "wave"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
         }
       ]
     }
