@@ -21,6 +21,12 @@ jobs:
               except urllib.error.HTTPError as e: return json.loads(e.read() or b"{}")
           print("account:", get(f"https://{host}/v25.0/{uid}", fields="username,account_type,media_count", access_token=tok))
           print("publishing limit:", get(f"https://{host}/v25.0/{uid}/content_publishing_limit", fields="config,quota_usage", access_token=tok))
+          acc = get("https://graph.facebook.com/v25.0/me/accounts", fields="name,instagram_business_account{id,username}", access_token=tok)
+          for pg in acc.get("data", []):
+              ig = pg.get("instagram_business_account") or {}
+              print("page:", pg.get("name"), "-> instagram:", ig.get("username"), "id ends", str(ig.get("id", ""))[-4:], "same as IG_USER_ID:", ig.get("id") == uid)
+          if "error" in acc: print("pages:", acc)
+          print("IG_USER_ID ends", uid[-4:], "length", len(uid))
           a, s = os.environ.get("META_APP_ID","").strip(), os.environ.get("META_APP_SECRET","").strip()
           if a and s and tok.startswith("EAA"):
               d = get("https://graph.facebook.com/v25.0/debug_token", input_token=tok, access_token=f"{a}|{s}").get("data", {})
