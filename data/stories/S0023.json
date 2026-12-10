@@ -1,0 +1,1582 @@
+{
+  "id": "S0023",
+  "engine": "kit",
+  "rule": "In this town, the age you feel floats over your head.",
+  "title": "In this town, the age you feel floats over your head",
+  "description": "Everybody here wears the age they feel, right over their head. When my grandpa's number hit one hundred and four, I made a plan.",
+  "hashtags": [
+    "#grandpa",
+    "#age",
+    "#family",
+    "#wholesome",
+    "#feelgood",
+    "#grandparents"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, The Age You Feel Floats Over Your Head",
+        "rule": "In this town, the age you feel floats over your head.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "walt": {
+            "build": "adult",
+            "shirt": "#e76f51",
+            "front": "buttons",
+            "frontAcc": "#f4a261",
+            "pants": "#6c757d",
+            "shoes": "#3b2414",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#e5e5e5",
+            "faceStyle": {
+              "mustache": "#e5e5e5",
+              "glasses": "#333333"
+            }
+          },
+          "gran": {
+            "build": "adult",
+            "shirt": "#9d8189",
+            "front": "dress",
+            "frontAcc": "#ffe5ec",
+            "pants": "#9d8189",
+            "shoes": "#6d597a",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e5e5e5",
+            "faceStyle": {
+              "glasses": "#6d597a",
+              "blush": 1
+            }
+          },
+          "baby": {
+            "build": "small",
+            "shirt": "#bde0fe",
+            "front": "pajamas",
+            "frontAcc": "#ffffff",
+            "pants": "#bde0fe",
+            "shoes": "#ffffff",
+            "skin": "#c68642",
+            "hair": "bald"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "teacher": {
+            "preset": "teacher"
+          },
+          "mayor": {
+            "preset": "mayor"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "calm",
+        "voices": {
+          "walt": {
+            "name": "en-US-GuyNeural",
+            "pitch": "-10Hz",
+            "rate": "-8%"
+          },
+          "baker": "en-US-EricNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, the age you feel floats over your head.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Not your real age. The age you feel.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "The baker is fifty. His number says nineteen. He rides his bike with no hands.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "My teacher is thirty. Monday morning? Ninety-two. Babies are usually forty-five. They look tired.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen eighty, the mayor won a dance contest and his number went down to six. He cried. Happy tears.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "So nobody lies about their age here. You can't. It's right there.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I'm eleven. My number is eleven. Boring.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "My grandpa Walt is seventy. His number has always said twenty.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "He taught me to ride a bike. He beat me at every race. He laughs like a car horn.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Then Grandma moved to the city for a year, to take care of her sister. And Grandpa's number started climbing.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Eighty. Ninety. One hundred and four.",
+            "mood": "hush",
+            "pause": 0.1,
+            "emotion": "sad"
+          },
+          {
+            "text": "Grandpa, want to race?",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "happy"
+          },
+          {
+            "text": "Not today, kid. My legs are a hundred and four.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "walt",
+            "pitch": -3,
+            "emotion": "sad"
+          },
+          {
+            "text": "So I made a plan. One day. Every single thing he used to love.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Bike rides. Dancing in the living room. Apples and cake at the bakery.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Walt? You look forty.",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "baker",
+            "pitch": -2,
+            "emotion": "surprised"
+          },
+          {
+            "text": "By dinner, his number said twelve. He beat me in a race. Twice.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Keep up, kid. You're slow.",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "walt",
+            "pitch": -3,
+            "emotion": "excited"
+          },
+          {
+            "text": "By bedtime, his number said seven. He fell asleep on the sofa, smiling.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "And mine? Fifteen. Turns out babysitting your grandpa is hard work. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "extras": 4,
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "the age you feel floats",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "happy",
+              "do": "idle"
+            },
+            {
+              "who": "folk4",
+              "at": "right",
+              "face": "sleepy",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "floats",
+              "on": "folk1",
+              "text": "8"
+            },
+            {
+              "type": "label",
+              "at": "floats",
+              "on": "folk4",
+              "text": "77"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Not your real age",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "grin",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Not",
+              "on": "folk6",
+              "text": "16"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "folk6",
+            "angle": -20
+          }
+        },
+        {
+          "at": "The age you feel",
+          "place": "plaza",
+          "extras": 2,
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "laugh",
+              "do": "dance"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "age",
+              "on": "folk6",
+              "text": "16"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "The baker is fifty",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "fifty",
+              "on": "baker",
+              "text": "AGE 50"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "His number says nineteen",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "grin",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "nineteen",
+              "on": "baker",
+              "text": "19"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "baker",
+            "angle": -20
+          }
+        },
+        {
+          "at": "bike with no hands",
+          "place": "street",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "right",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bike",
+              "at": [
+                0,
+                2.5
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "bike",
+              "on": "baker",
+              "text": "19"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "My teacher is thirty",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "at": "board",
+              "face": "smile",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "thirty",
+              "on": "teacher",
+              "text": "30"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Monday morning",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Monday",
+              "on": "teacher",
+              "text": "92"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "teacher",
+            "angle": -15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Babies are usually",
+          "place": "living",
+          "cast": [
+            {
+              "who": "baby",
+              "face": "meh",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Babies",
+              "on": "baby",
+              "text": "45"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "baby",
+            "angle": 20,
+            "height": "high"
+          }
+        },
+        {
+          "at": "They look tired",
+          "place": "living",
+          "cast": [
+            {
+              "who": "baby",
+              "face": "sleepy",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "They",
+              "on": "baby",
+              "text": "45"
+            },
+            {
+              "type": "zzz",
+              "at": "tired",
+              "on": "baby",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "baby",
+            "angle": -15,
+            "height": "high"
+          }
+        },
+        {
+          "at": "In nineteen eighty",
+          "place": "plaza",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "happy",
+              "do": "dance"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "around",
+            "face": "happy",
+            "do": "clap"
+          },
+          "cam": {
+            "size": "wide",
+            "on": "mayor",
+            "move": "push"
+          }
+        },
+        {
+          "at": "dance contest",
+          "place": "plaza",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "grin",
+              "do": "dance",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "dance",
+              "on": "mayor",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "mayor",
+            "angle": 25
+          }
+        },
+        {
+          "at": "went down to six",
+          "place": "plaza",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "laugh",
+              "do": "cheer",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "down",
+              "on": "mayor",
+              "count": [
+                60,
+                6
+              ],
+              "dur": 0.8
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mayor",
+            "angle": 20
+          }
+        },
+        {
+          "at": "He cried",
+          "place": "plaza",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "cry",
+              "do": "cry"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "cried",
+              "on": "mayor",
+              "text": "6"
+            },
+            {
+              "type": "hearts",
+              "at": "Happy",
+              "on": "mayor",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "mayor",
+            "angle": -20
+          }
+        },
+        {
+          "at": "So nobody lies",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "smug",
+              "do": "talk",
+              "look": "folk9"
+            },
+            {
+              "who": "folk9",
+              "at": "right",
+              "face": "meh",
+              "do": "point",
+              "look": "folk3"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "lies",
+              "on": "folk3",
+              "text": "61"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "It's right there",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "right",
+              "on": "folk3",
+              "text": "61"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "folk3",
+            "angle": -20
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "eleven",
+              "on": "me",
+              "text": "AGE 11"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "My number is eleven",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "number",
+              "on": "me",
+              "text": "11"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "My grandpa Walt",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "walt",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "seventy",
+              "on": "walt",
+              "text": "AGE 70"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "always said twenty",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "walt",
+              "face": "grin",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "always",
+              "on": "walt",
+              "text": "20"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "walt",
+            "angle": 15
+          }
+        },
+        {
+          "at": "He taught me",
+          "place": "street",
+          "cast": [
+            {
+              "who": "walt",
+              "at": "left",
+              "face": "happy",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "grin",
+              "do": "idle",
+              "look": "walt"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bike",
+              "at": [
+                0,
+                2.5
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "taught",
+              "on": "walt",
+              "text": "20"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "every race",
+          "place": "plazaSouth",
+          "cast": [
+            {
+              "who": "walt",
+              "at": [
+                -2,
+                0
+              ],
+              "face": "laugh",
+              "do": "idle",
+              "to": [
+                5,
+                0
+              ],
+              "move": "run"
+            },
+            {
+              "who": "me",
+              "at": [
+                -6.5,
+                0
+              ],
+              "face": "worried",
+              "do": "idle",
+              "to": [
+                0.5,
+                0
+              ],
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "race",
+              "on": "walt"
+            },
+            {
+              "type": "label",
+              "at": "race",
+              "on": "walt",
+              "text": "20"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "move": "follow"
+          }
+        },
+        {
+          "at": "car horn",
+          "place": "plazaSouth",
+          "sfx": [
+            {
+              "at": "horn",
+              "s": "honk"
+            }
+          ],
+          "cast": [
+            {
+              "who": "walt",
+              "face": "laugh",
+              "do": "laugh",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "car",
+              "on": "walt",
+              "text": "20"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "walt",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Then Grandma moved",
+          "place": "home",
+          "cast": [
+            {
+              "who": "gran",
+              "at": "right",
+              "face": "sad",
+              "do": "wave",
+              "look": "walt"
+            },
+            {
+              "who": "walt",
+              "at": "left",
+              "face": "sad",
+              "do": "waveL",
+              "look": "gran"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "hold": "gran",
+              "hand": "L",
+              "dy": -0.5,
+              "text": "CITY"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Grandma",
+              "on": "walt",
+              "text": "20"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "for a year",
+          "place": "home",
+          "cast": [
+            {
+              "who": "walt",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "year",
+              "on": "walt",
+              "text": "20"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "walt",
+            "angle": 20
+          }
+        },
+        {
+          "at": "her sister",
+          "place": "home",
+          "cast": [
+            {
+              "who": "gran",
+              "at": "right",
+              "face": "sad",
+              "do": "idle",
+              "to": "offRight",
+              "move": "walk"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "hold": "gran",
+              "hand": "L",
+              "dy": -0.5,
+              "text": "CITY"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "started climbing",
+          "place": "living",
+          "cast": [
+            {
+              "who": "walt",
+              "at": "sofa",
+              "face": "sad",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "started",
+              "on": "walt",
+              "count": [
+                20,
+                70
+              ],
+              "dur": 1.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Eighty",
+          "place": "living",
+          "cast": [
+            {
+              "who": "walt",
+              "at": "sofa",
+              "face": "sad",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Eighty",
+              "on": "walt",
+              "text": "80"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "walt",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Ninety",
+          "place": "living",
+          "cast": [
+            {
+              "who": "walt",
+              "at": "sofa",
+              "face": "sleepy",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Ninety",
+              "on": "walt",
+              "text": "90"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "walt",
+            "angle": -20
+          }
+        },
+        {
+          "at": "One hundred and four",
+          "place": "living",
+          "cast": [
+            {
+              "who": "walt",
+              "at": "sofa",
+              "face": "cry",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "hundred",
+              "on": "walt",
+              "text": "104"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": "walt",
+            "move": "push"
+          }
+        },
+        {
+          "at": "Grandpa, want to race",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "talk",
+              "look": "walt"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "me",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Not today, kid",
+          "place": "living",
+          "cast": [
+            {
+              "who": "walt",
+              "at": "sofa",
+              "face": "sad",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Not",
+              "on": "walt",
+              "text": "104"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "walt",
+            "angle": -15
+          }
+        },
+        {
+          "at": "My legs",
+          "place": "living",
+          "cast": [
+            {
+              "who": "walt",
+              "at": "sofa",
+              "face": "meh",
+              "do": "sit",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "sad",
+              "do": "idle",
+              "look": "walt"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "legs",
+              "on": "walt",
+              "text": "104"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "So I made a plan",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Every single thing",
+          "tpl": "paper",
+          "place": "bedroom",
+          "design": "bike",
+          "tool": "crayon",
+          "color": "#e76f51",
+          "by": "me"
+        },
+        {
+          "at": "Bike rides",
+          "place": "street",
+          "cast": [
+            {
+              "who": "walt",
+              "at": "left",
+              "face": "smile",
+              "do": "idle",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "grin",
+              "do": "cheer",
+              "look": "walt"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bike",
+              "at": [
+                0,
+                2.5
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Bike",
+              "on": "walt",
+              "text": "90"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Dancing in the living room",
+          "place": "living",
+          "cast": [
+            {
+              "who": "walt",
+              "at": "left",
+              "face": "happy",
+              "do": "dance"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "laugh",
+              "do": "dance"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Dancing",
+              "on": "walt",
+              "text": "60"
+            },
+            {
+              "type": "notes",
+              "at": "Dancing",
+              "on": "walt",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Apples and cake",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "walt",
+              "at": "left",
+              "face": "happy",
+              "do": "eat",
+              "look": "cam"
+            },
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "smile",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "apple",
+              "hold": "walt"
+            },
+            {
+              "kind": "cake",
+              "hold": "baker"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Apples",
+              "on": "walt",
+              "text": "50"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "You look forty",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "wow",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "baker",
+            "angle": 20,
+            "move": "push"
+          }
+        },
+        {
+          "at": "By dinner",
+          "place": "plazaSouth",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "walt",
+              "at": [
+                -2,
+                0
+              ],
+              "face": "laugh",
+              "do": "cheer",
+              "to": [
+                5,
+                0
+              ],
+              "move": "run"
+            },
+            {
+              "who": "me",
+              "at": [
+                -6.5,
+                0
+              ],
+              "face": "sleepy",
+              "do": "idle",
+              "to": [
+                0.5,
+                0
+              ],
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "dinner",
+              "on": "walt",
+              "text": "12"
+            },
+            {
+              "type": "speed",
+              "at": "dinner",
+              "on": "walt"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "move": "follow"
+          }
+        },
+        {
+          "at": "He beat me in a race",
+          "place": "plazaSouth",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "walt",
+              "at": "left",
+              "face": "proud",
+              "do": "cheer"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "sleepy",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "beat",
+              "on": "walt",
+              "text": "12"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Keep up, kid",
+          "place": "plazaSouth",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "walt",
+              "face": "laugh",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Keep",
+              "on": "walt",
+              "text": "12"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "walt",
+            "angle": -15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "By bedtime",
+          "place": "living",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "walt",
+              "at": "sofa",
+              "face": "sleepy",
+              "do": "sit"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "bedtime",
+              "on": "walt",
+              "text": "7"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "fell asleep",
+          "place": "living",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "walt",
+              "at": "sofa",
+              "face": "smile",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "fell",
+              "on": "walt",
+              "text": "7"
+            },
+            {
+              "type": "zzz",
+              "at": "asleep",
+              "on": "walt",
+              "part": "above"
+            },
+            {
+              "type": "hearts",
+              "at": "smiling",
+              "on": "walt",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "walt",
+            "angle": -20,
+            "move": "push"
+          }
+        },
+        {
+          "at": "And mine",
+          "place": "living",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Fifteen",
+              "on": "me",
+              "text": "15"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "babysitting your grandpa",
+          "place": "living",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "babysitting",
+              "on": "me",
+              "text": "15"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "living",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Follow",
+              "on": "me",
+              "text": "15"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -10,
+            "move": "zoom"
+          }
+        }
+      ]
+    }
+  ]
+}
