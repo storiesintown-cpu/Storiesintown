@@ -1,0 +1,1305 @@
+{
+  "id": "S0025",
+  "engine": "kit",
+  "rule": "In this town, the last person still dancing when the music stops becomes mayor.",
+  "title": "In this town, the last one dancing becomes mayor",
+  "description": "When the music stops here, whoever is still dancing runs the town. Thirty years, one winner. Until this Friday.",
+  "hashtags": [
+    "#dance",
+    "#mayor",
+    "#dog",
+    "#freezedance",
+    "#election",
+    "#funny"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, The Last One Dancing Becomes Mayor",
+        "rule": "In this town, the last person still dancing when the music stops becomes mayor.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "teacher": {
+            "preset": "teacher"
+          },
+          "pickle": {
+            "preset": "pickle"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "fun",
+        "voices": {
+          "mayor": "en-US-RogerNeural",
+          "teacher": "en-GB-SoniaNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, the last person still dancing when the music stops becomes mayor.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Every Friday, music plays in the plaza. The whole town dances. Then, silence.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Everyone freezes. Except the one who can't stop. That's your new mayor.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Our mayor has won thirty years in a row. He dances in his sleep. He dances at the bank.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "His speeches are just him doing the robot.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen eighty, the music stopped and the baker sneezed. He was mayor for eleven minutes.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I don't dance. I have two left feet and both of them are shy.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "But my dog Pickle loves Fridays. Every time the music plays, his tail goes crazy.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "This Friday, the mayor brought new moves. The spin. The worm. The double clap.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Beat that, kids.",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "mayor",
+            "pitch": -2,
+            "emotion": "proud"
+          },
+          {
+            "text": "Then the music stopped. Everyone froze. Mid-step. Mid-jump. The baker froze mid-sneeze.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "The mayor froze too. For the first time in thirty years.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "No. No, no, no.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "mayor",
+            "pitch": -2,
+            "emotion": "sad"
+          },
+          {
+            "text": "I didn't move. I never move. That's my whole thing.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "The judge walked through the crowd, checking every single foot.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Frozen. Frozen. Frozen. Wait.",
+            "mood": "sneaky",
+            "pause": 0.1,
+            "speaker": "teacher",
+            "pitch": 0,
+            "emotion": "surprised"
+          },
+          {
+            "text": "Everybody turned. In the middle of the plaza, one tail was still wagging.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Tails count. It's in the rules.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "teacher",
+            "pitch": 0,
+            "emotion": "proud"
+          },
+          {
+            "text": "So now our mayor is a dog. He sleeps through meetings, he loves everybody, and the town has never been happier.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Honestly? Best mayor we've ever had. Follow for more towns. Woof.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "extras": 4,
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "still dancing",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "laugh",
+              "do": "dance"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "gasp",
+            "do": "look"
+          },
+          "fx": [
+            {
+              "type": "notes",
+              "at": "dancing",
+              "on": "folk1",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "becomes mayor",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "proud",
+              "do": "cheer",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "mayor",
+              "on": "folk1",
+              "text": "MAYOR"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "folk1",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Every Friday",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "happy",
+              "do": "dance"
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "happy",
+            "do": "dance"
+          },
+          "fx": [
+            {
+              "type": "notes",
+              "at": "music",
+              "on": "folk3",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "move": "orbit"
+          }
+        },
+        {
+          "at": "The whole town dances",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "laugh",
+            "do": "dance"
+          },
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Then, silence",
+          "place": "plaza",
+          "sfx": [
+            {
+              "at": "silence",
+              "s": "scratch"
+            }
+          ],
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "gasp",
+              "do": "look"
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "gasp",
+            "do": "look"
+          },
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "move": "still"
+          }
+        },
+        {
+          "at": "Everyone freezes",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "gasp",
+              "do": "jump",
+              "y": 1
+            },
+            {
+              "who": "folk9",
+              "at": "right",
+              "face": "wow",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Except the one",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "sheepish",
+              "do": "dance",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "Except",
+              "on": "folk5",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "folk5",
+            "angle": -15
+          }
+        },
+        {
+          "at": "your new mayor",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "wow",
+              "do": "dance"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "new",
+              "on": "folk5",
+              "text": "MAYOR"
+            },
+            {
+              "type": "confetti",
+              "at": "mayor"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Our mayor has won",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "proud",
+              "do": "dance"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "won",
+              "on": "mayor",
+              "text": "30 YEARS"
+            },
+            {
+              "type": "notes",
+              "at": "Our",
+              "on": "mayor",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "in his sleep",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "bed",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "sleep",
+              "on": "mayor",
+              "part": "above"
+            },
+            {
+              "type": "notes",
+              "at": "sleep",
+              "on": "mayor",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "high"
+          }
+        },
+        {
+          "at": "at the bank",
+          "place": "jewelIn",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "left",
+              "face": "grin",
+              "do": "dance"
+            },
+            {
+              "who": "folk7",
+              "at": "counter",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "bank",
+              "on": "mayor",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "His speeches",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "talk",
+              "do": "dance"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "front",
+            "face": "meh",
+            "do": "clap"
+          },
+          "cam": {
+            "size": "wide",
+            "on": "mayor",
+            "move": "push"
+          }
+        },
+        {
+          "at": "doing the robot",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "determined",
+              "do": "dance",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mayor",
+            "angle": 15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "In nineteen eighty",
+          "place": "plaza",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "gasp",
+            "do": "look"
+          },
+          "cam": {
+            "size": "medium",
+            "move": "push"
+          }
+        },
+        {
+          "at": "the baker sneezed",
+          "place": "plaza",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sneezed",
+              "on": "baker",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "baker",
+            "angle": 20
+          }
+        },
+        {
+          "at": "eleven minutes",
+          "place": "townhall",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "eleven",
+              "on": "baker",
+              "count": [
+                1,
+                11
+              ],
+              "dur": 0.8,
+              "suffix": " MIN AS MAYOR"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "two left feet",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "both of them are shy",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "look",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "high"
+          }
+        },
+        {
+          "at": "my dog Pickle",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smile",
+              "do": "idle",
+              "look": "pickle"
+            },
+            {
+              "who": "pickle",
+              "at": "right",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "his tail goes crazy",
+          "place": "home",
+          "sfx": [
+            {
+              "at": "crazy",
+              "s": "yip"
+            }
+          ],
+          "cast": [
+            {
+              "who": "pickle",
+              "face": "happy",
+              "do": "jump",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "tail",
+              "on": "pickle",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "pickle",
+            "angle": -15
+          }
+        },
+        {
+          "at": "This Friday",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "wow",
+            "do": "clap"
+          },
+          "cam": {
+            "size": "full",
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "The spin",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "grin",
+              "do": "dance"
+            }
+          ],
+          "fx": [
+            {
+              "type": "spin",
+              "at": "spin",
+              "on": "mayor",
+              "amount": 2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "The worm",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "laugh",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "high"
+          }
+        },
+        {
+          "at": "The double clap",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "proud",
+              "do": "clap",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mayor",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Beat that",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "smug",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mayor",
+            "angle": -15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "Then the music stopped",
+          "place": "plaza",
+          "sfx": [
+            {
+              "at": "stopped",
+              "s": "scratch"
+            }
+          ],
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "gasp",
+              "do": "look"
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "gasp",
+            "do": "look"
+          },
+          "cam": {
+            "size": "wide",
+            "move": "still"
+          }
+        },
+        {
+          "at": "Everyone froze",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "gasp",
+              "do": "jump",
+              "y": 1
+            },
+            {
+              "who": "folk9",
+              "at": "right",
+              "face": "wow",
+              "do": "dance"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Mid-step",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk9",
+              "face": "gasp",
+              "do": "dance",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "folk9",
+            "angle": 20
+          }
+        },
+        {
+          "at": "mid-sneeze",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "on": "baker",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": "baker",
+            "angle": -10
+          }
+        },
+        {
+          "at": "The mayor froze too",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "gasp",
+              "do": "look",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mayor",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "thirty years",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "worried",
+              "do": "look",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "thirty",
+              "on": "mayor",
+              "text": "30 YEARS"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "mayor",
+            "angle": 20
+          }
+        },
+        {
+          "at": "No. No, no",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "cry",
+              "do": "no",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mayor",
+            "angle": -15
+          }
+        },
+        {
+          "at": "I didn't move",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "That's my whole thing",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "The judge walked",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "teacher",
+              "at": "left",
+              "face": "determined",
+              "do": "idle",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "gasp",
+            "do": "look"
+          },
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "checking every single foot",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "worried",
+              "do": "sneak",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "teacher",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Frozen. Frozen",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "meh",
+              "do": "point",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "Wait",
+                  "face": "gasp",
+                  "do": "shock"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "teacher",
+            "angle": 20,
+            "move": "push"
+          }
+        },
+        {
+          "at": "Everybody turned",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "look",
+              "look": "cam"
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "wow",
+            "do": "point"
+          },
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "move": "orbit"
+          }
+        },
+        {
+          "at": "one tail was still wagging",
+          "place": "plaza",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "pickle",
+              "face": "happy",
+              "do": "jump",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "tail",
+              "on": "pickle",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "on": "pickle",
+            "angle": -15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Tails count",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "proud",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "teacher",
+            "angle": 15
+          }
+        },
+        {
+          "at": "in the rules",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "smug",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "teacher",
+              "dy": -0.3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": "teacher",
+            "angle": -20
+          }
+        },
+        {
+          "at": "our mayor is a dog",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "pickle",
+              "face": "happy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "happy",
+            "do": "cheer"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "mayor",
+              "on": "pickle",
+              "text": "MAYOR"
+            },
+            {
+              "type": "confetti",
+              "at": "dog"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low",
+            "move": "push"
+          }
+        },
+        {
+          "at": "sleeps through meetings",
+          "place": "office",
+          "cast": [
+            {
+              "who": "pickle",
+              "at": [
+                0,
+                2.5
+              ],
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "sleeps",
+              "on": "pickle",
+              "part": "above"
+            },
+            {
+              "type": "label",
+              "at": "sleeps",
+              "on": "pickle",
+              "text": "MAYOR"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "he loves everybody",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "pickle",
+              "at": "right",
+              "face": "happy",
+              "do": "jump"
+            },
+            {
+              "who": "folk4",
+              "at": "left",
+              "face": "laugh",
+              "do": "laugh"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "loves",
+              "on": "pickle",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "never been happier",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "laugh",
+            "do": "cheer"
+          },
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "orbit"
+          }
+        },
+        {
+          "at": "Best mayor",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "sfx": [
+            {
+              "at": "Woof",
+              "s": "bark"
+            }
+          ],
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        }
+      ]
+    }
+  ]
+}
