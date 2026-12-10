@@ -126,12 +126,21 @@
       "message_id": 49,
       "title": "In this town, sleeping is illegal (Part 2/3)",
       "created": "2026-12-10T08:25:25+00:00"
+    },
+    {
+      "vid": "S0003_p3",
+      "story": "S0003",
+      "part": 3,
+      "seed": 0,
+      "message_id": 55,
+      "title": "In this town, sleeping is illegal (Part 3/3)",
+      "created": "2026-12-10T11:57:59+00:00"
     }
   ],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
-    "2026-12-10": 1
+    "2026-12-10": 2
   },
   "telegram_offset": 444747963,
   "log": [
@@ -240,6 +249,11 @@
           "status": "PROCESSING"
         }
       }
+    },
+    {
+      "t": "2026-12-10T11:57:59+00:00",
+      "event": "produced",
+      "vid": "S0003_p3"
     }
   ]
 }
