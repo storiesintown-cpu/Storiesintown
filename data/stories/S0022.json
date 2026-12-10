@@ -1,0 +1,1856 @@
+{
+  "id": "S0022",
+  "engine": "kit",
+  "rule": "In this town, if you say out loud that you wish there were two of you, there are.",
+  "title": "In this town, wish for a copy of yourself and you get one",
+  "description": "Say you wish there were two of you, and pop, there are. I only wanted help with my chores.",
+  "hashtags": [
+    "#clones",
+    "#scifi",
+    "#chores",
+    "#copy",
+    "#weird",
+    "#funny"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, Wish For A Copy And You Get One",
+        "rule": "In this town, if you say out loud that you wish there were two of you, there are.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "jo": {
+            "build": "adult",
+            "shirt": "#ffd166",
+            "front": "stripes",
+            "frontAcc": "#ef476f",
+            "pants": "#073b4c",
+            "shoes": "#111111",
+            "skin": "#c68642",
+            "hair": "curly",
+            "hairColor": "#1f130c"
+          },
+          "jo2": {
+            "build": "adult",
+            "shirt": "#ffd166",
+            "front": "stripes",
+            "frontAcc": "#ef476f",
+            "pants": "#073b4c",
+            "shoes": "#111111",
+            "skin": "#c68642",
+            "hair": "curly",
+            "hairColor": "#1f130c"
+          },
+          "bk1": {
+            "build": "round",
+            "shirt": "#ffffff",
+            "front": "apron",
+            "frontAcc": "#eeeeee",
+            "pants": "#555555",
+            "shoes": "#222222",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#6b4f3a",
+            "hat": "chef",
+            "faceStyle": {
+              "mustache": "#6b4f3a"
+            }
+          },
+          "bk2": {
+            "build": "round",
+            "shirt": "#ffffff",
+            "front": "apron",
+            "frontAcc": "#eeeeee",
+            "pants": "#555555",
+            "shoes": "#222222",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#6b4f3a",
+            "hat": "chef",
+            "faceStyle": {
+              "mustache": "#6b4f3a"
+            }
+          },
+          "bk3": {
+            "build": "round",
+            "shirt": "#ffffff",
+            "front": "apron",
+            "frontAcc": "#eeeeee",
+            "pants": "#555555",
+            "shoes": "#222222",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#6b4f3a",
+            "hat": "chef",
+            "faceStyle": {
+              "mustache": "#6b4f3a"
+            }
+          },
+          "tc1": {
+            "build": "tall",
+            "shirt": "#8ecae6",
+            "front": "smock",
+            "frontAcc": "#ffb703",
+            "pants": "#023047",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#f4a261",
+            "hat": "beret",
+            "hatColor": "#7b2cbf",
+            "faceStyle": {
+              "glasses": "#111111"
+            }
+          },
+          "tc2": {
+            "build": "tall",
+            "shirt": "#8ecae6",
+            "front": "smock",
+            "frontAcc": "#ffb703",
+            "pants": "#023047",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#f4a261",
+            "hat": "beret",
+            "hatColor": "#7b2cbf",
+            "faceStyle": {
+              "glasses": "#111111"
+            }
+          },
+          "tc3": {
+            "build": "tall",
+            "shirt": "#8ecae6",
+            "front": "smock",
+            "frontAcc": "#ffb703",
+            "pants": "#023047",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#f4a261",
+            "hat": "beret",
+            "hatColor": "#7b2cbf",
+            "faceStyle": {
+              "glasses": "#111111"
+            }
+          },
+          "my1": {
+            "build": "round",
+            "shirt": "#2b2d42",
+            "front": "suit",
+            "frontAcc": "#ffffff",
+            "pants": "#2b2d42",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "bald",
+            "hat": "top",
+            "hatColor": "#111111",
+            "extras": [
+              "sash"
+            ],
+            "faceStyle": {
+              "mustache": "#9e9e9e"
+            }
+          },
+          "my2": {
+            "build": "round",
+            "shirt": "#2b2d42",
+            "front": "suit",
+            "frontAcc": "#ffffff",
+            "pants": "#2b2d42",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "bald",
+            "hat": "top",
+            "hatColor": "#111111",
+            "extras": [
+              "sash"
+            ],
+            "faceStyle": {
+              "mustache": "#9e9e9e"
+            }
+          },
+          "m2": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "m3": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "m4": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "m5": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "mom": {
+            "build": "adult",
+            "shirt": "#2a9d8f",
+            "front": "buttons",
+            "frontAcc": "#e9c46a",
+            "pants": "#264653",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111"
+            }
+          },
+          "pickle": {
+            "preset": "pickle"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "fun",
+        "voices": {
+          "m2": {
+            "name": "en-US-AnaNeural",
+            "pitch": "-4Hz"
+          },
+          "m3": {
+            "name": "en-US-AnaNeural",
+            "pitch": "-4Hz",
+            "rate": "-10%"
+          },
+          "mom": "en-US-AriaNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, if you say out loud that you wish there were two of you, there are.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Pop. A copy. Same face, same clothes, same terrible jokes.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "The baker has six of himself. The bakery is open all night now.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "The teacher made one copy to grade homework. The copy made another copy to grade homework.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "The mayor's copy gives the speeches. Nobody has noticed. Including the mayor.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen eighty, a man said it in his sleep. Forty times. He's still sorting out whose socks are whose.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I have chores. Homework. A dog to walk. And zero time to do nothing.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "So one Saturday, I said it.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "I wish there were two of me.",
+            "mood": "sneaky",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "excited"
+          },
+          {
+            "text": "Pop. There he was. Me, again. Grinning.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "So, who's doing the dishes?",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "m2",
+            "pitch": 0,
+            "emotion": "happy"
+          },
+          {
+            "text": "I told him to do my homework. He said, good idea, and said the magic words.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Pop. Pop. Pop. By lunchtime there were eight of me in the kitchen. All sitting down.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Every single one of them was waiting for someone else to start. Except the dog walking. Pickle got walked eight times.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "You're the original. You do it.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "m3",
+            "pitch": 0,
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Then my mom walked in.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Which one of you is mine?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "mom",
+            "pitch": 0,
+            "emotion": "surprised"
+          },
+          {
+            "text": "Eight fingers pointed at me. Then at each other. Wait. Which one was me?",
+            "mood": "hush",
+            "pause": 0.1,
+            "emotion": "surprised"
+          },
+          {
+            "text": "We still don't know. We take turns being the original. Today it's me. Probably. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "extras": 4,
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "wish there were two",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "jo",
+              "at": "left",
+              "face": "happy",
+              "do": "talk",
+              "look": "cam"
+            },
+            {
+              "who": "jo2",
+              "at": "right",
+              "face": "grin",
+              "do": "wave",
+              "look": "jo"
+            }
+          ],
+          "fx": [
+            {
+              "type": "appear",
+              "at": "there are",
+              "on": "jo2"
+            },
+            {
+              "type": "puff",
+              "at": "there are",
+              "on": "jo2",
+              "part": "body"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Pop",
+          "place": "plaza",
+          "sfx": [
+            {
+              "at": "Pop",
+              "s": "pop"
+            }
+          ],
+          "cast": [
+            {
+              "who": "jo",
+              "at": "left",
+              "face": "wow",
+              "do": "shock",
+              "look": "jo2"
+            },
+            {
+              "who": "jo2",
+              "at": "right",
+              "face": "grin",
+              "do": "wave",
+              "look": "jo"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "Pop",
+              "on": "jo2",
+              "part": "head"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Same face",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "jo",
+              "at": "left",
+              "face": "smile",
+              "do": "point",
+              "look": "jo2"
+            },
+            {
+              "who": "jo2",
+              "at": "right",
+              "face": "smile",
+              "do": "point",
+              "look": "jo"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "terrible jokes",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "jo",
+              "at": "left",
+              "face": "laugh",
+              "do": "laugh"
+            },
+            {
+              "who": "jo2",
+              "at": "right",
+              "face": "laugh",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "The baker has six",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "bk1",
+              "at": "farLeft",
+              "face": "proud",
+              "do": "hips"
+            },
+            {
+              "who": "bk2",
+              "at": "center",
+              "face": "happy",
+              "do": "wave"
+            },
+            {
+              "who": "bk3",
+              "at": "farRight",
+              "face": "grin",
+              "do": "hold"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "six",
+              "on": "bk2",
+              "text": "x6"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "open all night",
+          "place": "bakeryIn",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "bk1",
+              "at": "left",
+              "face": "sleepy",
+              "do": "hold"
+            },
+            {
+              "who": "bk2",
+              "at": "right",
+              "face": "happy",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "bk2"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "The teacher made one copy",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "tc1",
+              "at": "left",
+              "face": "talk",
+              "do": "point",
+              "look": "tc2"
+            },
+            {
+              "who": "tc2",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "appear",
+              "at": "copy",
+              "on": "tc2"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "The copy made another",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "tc1",
+              "at": "farLeft",
+              "face": "gasp",
+              "do": "shock"
+            },
+            {
+              "who": "tc2",
+              "at": "center",
+              "face": "smug",
+              "do": "point",
+              "look": "tc3"
+            },
+            {
+              "who": "tc3",
+              "at": "farRight",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "appear",
+              "at": "another",
+              "on": "tc3"
+            },
+            {
+              "type": "puff",
+              "at": "another",
+              "on": "tc3",
+              "part": "body"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "The mayor's copy",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "my2",
+              "face": "talk",
+              "do": "talk"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "front",
+            "face": "smile",
+            "do": "clap"
+          },
+          "cam": {
+            "size": "wide",
+            "on": "my2",
+            "move": "push"
+          }
+        },
+        {
+          "at": "Nobody has noticed",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "meh",
+              "do": "clap"
+            },
+            {
+              "who": "folk9",
+              "at": "right",
+              "face": "sleepy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Including the mayor",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "my1",
+              "face": "happy",
+              "do": "clap",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "my1",
+            "angle": 15
+          }
+        },
+        {
+          "at": "In nineteen eighty",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "bed",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sleep",
+              "on": "folk5",
+              "part": "body"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "high",
+            "move": "push"
+          }
+        },
+        {
+          "at": "Forty times",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "bed",
+              "face": "talk",
+              "do": "sleep"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Forty",
+              "on": "folk5",
+              "count": [
+                1,
+                40
+              ],
+              "dur": 1.0
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "high"
+          }
+        },
+        {
+          "at": "whose socks",
+          "place": "living",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "meh",
+              "do": "facepalm"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "meh",
+            "do": "shrug"
+          },
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "I have chores",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cup",
+              "hold": "me",
+              "dy": -0.3
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "chores",
+              "on": "me",
+              "text": "CHORES"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Homework",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "desk",
+              "face": "meh",
+              "do": "drawDesk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "A dog to walk",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farLeft",
+              "face": "sleepy",
+              "do": "idle",
+              "to": "left",
+              "move": "walk"
+            },
+            {
+              "who": "pickle",
+              "at": "right",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "zero time",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "zero",
+              "on": "me",
+              "text": "0 MIN"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "So one Saturday",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "I wish there were",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "wish",
+              "on": "me",
+              "part": "body"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push"
+          }
+        },
+        {
+          "at": "Pop",
+          "place": "bedroom",
+          "sfx": [
+            {
+              "at": "Pop",
+              "s": "pop"
+            }
+          ],
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "gasp",
+              "do": "shock",
+              "look": "m2"
+            },
+            {
+              "who": "m2",
+              "at": "right",
+              "face": "grin",
+              "do": "wave",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "appear",
+              "at": "Pop",
+              "on": "m2"
+            },
+            {
+              "type": "puff",
+              "at": "Pop",
+              "on": "m2",
+              "part": "body"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Me, again",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "m2",
+              "face": "grin",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "m2",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Grinning",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "who's doing the dishes",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "m2",
+              "face": "smile",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "m2",
+            "angle": 20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "I told him to do",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smug",
+              "do": "point",
+              "look": "m2"
+            },
+            {
+              "who": "m2",
+              "at": "right",
+              "face": "smile",
+              "do": "idle",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "good idea",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "m2",
+              "face": "grin",
+              "do": "nod",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "m2",
+            "angle": 15
+          }
+        },
+        {
+          "at": "said the magic words",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "m2",
+              "face": "evil",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "magic",
+              "on": "m2",
+              "part": "body"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "m2",
+            "angle": -15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "Pop. Pop",
+          "place": "kitchen",
+          "sfx": [
+            {
+              "at": "Pop",
+              "s": "pop"
+            }
+          ],
+          "cast": [
+            {
+              "who": "m2",
+              "at": [
+                -5.4,
+                -1.5
+              ],
+              "face": "grin",
+              "do": "wave"
+            },
+            {
+              "who": "m3",
+              "at": [
+                -2.7,
+                0.5
+              ],
+              "face": "grin",
+              "do": "wave"
+            },
+            {
+              "who": "me",
+              "at": [
+                0,
+                2.6
+              ],
+              "face": "grin",
+              "do": "wave"
+            },
+            {
+              "who": "m4",
+              "at": [
+                2.7,
+                0.5
+              ],
+              "face": "grin",
+              "do": "wave"
+            },
+            {
+              "who": "m5",
+              "at": [
+                5.4,
+                -1.5
+              ],
+              "face": "grin",
+              "do": "wave"
+            }
+          ],
+          "fx": [
+            {
+              "type": "appear",
+              "at": "Pop",
+              "on": "m3"
+            },
+            {
+              "type": "appear",
+              "at": "lunchtime",
+              "on": "m4"
+            },
+            {
+              "type": "appear",
+              "at": "there",
+              "on": "m5"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "eight of me",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "m2",
+              "at": [
+                -5.4,
+                -1.5
+              ],
+              "face": "happy",
+              "do": "idle",
+              "look": "cam"
+            },
+            {
+              "who": "m3",
+              "at": [
+                -2.7,
+                0.5
+              ],
+              "face": "happy",
+              "do": "idle",
+              "look": "cam"
+            },
+            {
+              "who": "me",
+              "at": [
+                0,
+                2.6
+              ],
+              "face": "happy",
+              "do": "idle",
+              "look": "cam"
+            },
+            {
+              "who": "m4",
+              "at": [
+                2.7,
+                0.5
+              ],
+              "face": "happy",
+              "do": "idle",
+              "look": "cam"
+            },
+            {
+              "who": "m5",
+              "at": [
+                5.4,
+                -1.5
+              ],
+              "face": "happy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "eight",
+              "on": "me",
+              "text": "x8"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "high"
+          }
+        },
+        {
+          "at": "All sitting down",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "m2",
+              "at": [
+                -5.4,
+                -1.5
+              ],
+              "face": "meh",
+              "do": "sit"
+            },
+            {
+              "who": "m3",
+              "at": [
+                -2.7,
+                0.5
+              ],
+              "face": "meh",
+              "do": "sit"
+            },
+            {
+              "who": "me",
+              "at": [
+                0,
+                2.6
+              ],
+              "face": "meh",
+              "do": "sit"
+            },
+            {
+              "who": "m4",
+              "at": [
+                2.7,
+                0.5
+              ],
+              "face": "meh",
+              "do": "sit"
+            },
+            {
+              "who": "m5",
+              "at": [
+                5.4,
+                -1.5
+              ],
+              "face": "meh",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Every single one",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "m2",
+              "at": [
+                -5.4,
+                -1.5
+              ],
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            },
+            {
+              "who": "m3",
+              "at": [
+                -2.7,
+                0.5
+              ],
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            },
+            {
+              "who": "me",
+              "at": [
+                0,
+                2.6
+              ],
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            },
+            {
+              "who": "m4",
+              "at": [
+                2.7,
+                0.5
+              ],
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            },
+            {
+              "who": "m5",
+              "at": [
+                5.4,
+                -1.5
+              ],
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "move": "right"
+          }
+        },
+        {
+          "at": "someone else to start",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "m4",
+              "face": "meh",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "m4",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Except the dog walking",
+          "place": "street",
+          "cast": [
+            {
+              "who": "m2",
+              "at": "farLeft",
+              "face": "happy",
+              "do": "idle",
+              "to": "left",
+              "move": "walk"
+            },
+            {
+              "who": "pickle",
+              "at": "center",
+              "face": "happy",
+              "do": "idle",
+              "to": "right",
+              "move": "walk"
+            },
+            {
+              "who": "m3",
+              "at": "farRight",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "move": "follow"
+          }
+        },
+        {
+          "at": "walked eight times",
+          "place": "street",
+          "cast": [
+            {
+              "who": "pickle",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "eight",
+              "on": "pickle",
+              "text": "x8"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "pickle",
+            "angle": -20
+          }
+        },
+        {
+          "at": "You're the original",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "m3",
+              "face": "meh",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "m3",
+            "angle": 20
+          }
+        },
+        {
+          "at": "You do it",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Then my mom walked in",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "mom",
+              "at": "right",
+              "face": "smile",
+              "do": "idle",
+              "look": "cam"
+            },
+            {
+              "who": "me",
+              "at": "left",
+              "face": "sheepish",
+              "do": "idle",
+              "look": "mom"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Which one of you",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "mom",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": "mom",
+            "angle": 15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "Eight fingers pointed",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "m2",
+              "at": [
+                -5.4,
+                -1.5
+              ],
+              "face": "smug",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "m3",
+              "at": [
+                -2.7,
+                0.5
+              ],
+              "face": "smug",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": [
+                0,
+                2.6
+              ],
+              "face": "gasp",
+              "do": "shock"
+            },
+            {
+              "who": "m4",
+              "at": [
+                2.7,
+                0.5
+              ],
+              "face": "smug",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "m5",
+              "at": [
+                5.4,
+                -1.5
+              ],
+              "face": "smug",
+              "do": "point",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Then at each other",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "m2",
+              "at": [
+                -5.4,
+                -1.5
+              ],
+              "face": "angry",
+              "do": "point",
+              "look": "m3"
+            },
+            {
+              "who": "m3",
+              "at": [
+                -2.7,
+                0.5
+              ],
+              "face": "angry",
+              "do": "point",
+              "look": "m2"
+            },
+            {
+              "who": "me",
+              "at": [
+                0,
+                2.6
+              ],
+              "face": "worried",
+              "do": "shrug"
+            },
+            {
+              "who": "m4",
+              "at": [
+                2.7,
+                0.5
+              ],
+              "face": "angry",
+              "do": "point",
+              "look": "m5"
+            },
+            {
+              "who": "m5",
+              "at": [
+                5.4,
+                -1.5
+              ],
+              "face": "angry",
+              "do": "point",
+              "look": "m4"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Which one was me",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "We still don't know",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "m2",
+              "at": [
+                -5.4,
+                -1.5
+              ],
+              "face": "meh",
+              "do": "shrug"
+            },
+            {
+              "who": "m3",
+              "at": [
+                -2.7,
+                0.5
+              ],
+              "face": "meh",
+              "do": "shrug"
+            },
+            {
+              "who": "me",
+              "at": [
+                0,
+                2.6
+              ],
+              "face": "meh",
+              "do": "shrug"
+            },
+            {
+              "who": "m4",
+              "at": [
+                2.7,
+                0.5
+              ],
+              "face": "meh",
+              "do": "shrug"
+            },
+            {
+              "who": "m5",
+              "at": [
+                5.4,
+                -1.5
+              ],
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "take turns",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "m2",
+              "at": [
+                -5.4,
+                -1.5
+              ],
+              "face": "smile",
+              "do": "idle"
+            },
+            {
+              "who": "m3",
+              "at": [
+                -2.7,
+                0.5
+              ],
+              "face": "smile",
+              "do": "idle"
+            },
+            {
+              "who": "me",
+              "at": [
+                0,
+                2.6
+              ],
+              "face": "smile",
+              "do": "idle"
+            },
+            {
+              "who": "m4",
+              "at": [
+                2.7,
+                0.5
+              ],
+              "face": "smile",
+              "do": "idle"
+            },
+            {
+              "who": "m5",
+              "at": [
+                5.4,
+                -1.5
+              ],
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "turns",
+              "on": "m3",
+              "text": "ORIGINAL"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Today it's me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Today",
+              "on": "me",
+              "text": "ORIGINAL"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Probably",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -10
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        }
+      ]
+    }
+  ]
+}
