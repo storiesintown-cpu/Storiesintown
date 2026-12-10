@@ -15,7 +15,8 @@
     "S0003": {
       "published": [
         1,
-        2
+        2,
+        3
       ],
       "discarded": false
     },
@@ -126,15 +127,6 @@
       "message_id": 49,
       "title": "In this town, sleeping is illegal (Part 2/3)",
       "created": "2026-12-10T08:25:25+00:00"
-    },
-    {
-      "vid": "S0003_p3",
-      "story": "S0003",
-      "part": 3,
-      "seed": 0,
-      "message_id": 55,
-      "title": "In this town, sleeping is illegal (Part 3/3)",
-      "created": "2026-12-10T11:57:59+00:00"
     }
   ],
   "produced": {
@@ -142,7 +134,7 @@
     "2026-12-09": 4,
     "2026-12-10": 2
   },
-  "telegram_offset": 444747963,
+  "telegram_offset": 444747964,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -254,6 +246,25 @@
       "t": "2026-12-10T11:57:59+00:00",
       "event": "produced",
       "vid": "S0003_p3"
+    },
+    {
+      "t": "2026-12-10T19:18:38+00:00",
+      "event": "published",
+      "vid": "S0003_p3",
+      "res": {
+        "youtube": {
+          "id": "9gsa5O8-6Gk",
+          "url": "https://youtube.com/shorts/9gsa5O8-6Gk",
+          "privacy": "public"
+        },
+        "instagram_error": "Meta ha bloccato l'accesso API dell'app (API access blocked): serve un controllo nel pannello sviluppatori Meta",
+        "tiktok": {
+          "id": "v_inbox_file~v2.7717755978146187286",
+          "url": "",
+          "mode": "inbox",
+          "status": "PROCESSING"
+        }
+      }
     }
   ]
 }
