@@ -140,13 +140,22 @@
       "message_id": 71,
       "title": "In this town, every dog has a job. Except mine.",
       "created": "2026-12-11T12:07:07+00:00"
+    },
+    {
+      "vid": "S0006_p1",
+      "story": "S0006",
+      "part": 1,
+      "seed": 0,
+      "message_id": 77,
+      "title": "In this town, you get one word a day (Part 1/2)",
+      "created": "2026-12-11T18:20:38+00:00"
     }
   ],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
     "2026-12-10": 4,
-    "2026-12-11": 1
+    "2026-12-11": 2
   },
   "telegram_offset": 444747970,
   "log": [
@@ -343,6 +352,11 @@
           "status": "SEND_TO_USER_INBOX"
         }
       }
+    },
+    {
+      "t": "2026-12-11T18:20:38+00:00",
+      "event": "produced",
+      "vid": "S0006_p1"
     }
   ]
 }
