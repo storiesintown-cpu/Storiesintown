@@ -1,0 +1,45 @@
+{
+ "S0005": {
+  "hash": "48795ac4883f",
+  "errors": [
+   "s38: biscuit's head is inside an object"
+  ]
+ },
+ "S0012": {
+  "hash": "fded0fd50377",
+  "errors": [
+   "s10: girl's body is inside an object"
+  ]
+ },
+ "S0013": {
+  "hash": "2bc2a52de8ce",
+  "errors": [
+   "s40-s43: me's head is inside an object"
+  ]
+ },
+ "S0015": {
+  "hash": "11249c139a86",
+  "errors": [
+   "s08: folk4's body is inside an object"
+  ]
+ },
+ "S0017": {
+  "hash": "4535506e4661",
+  "errors": [
+   "s07, s08: folk5's head is inside the town hall",
+   "s38: dot's head is inside the town hall"
+  ]
+ },
+ "S0021": {
+  "hash": "f34a37608837",
+  "errors": [
+   "s29: toast's face hidden by an object"
+  ]
+ },
+ "S0024": {
+  "hash": "0c91f17f1259",
+  "errors": [
+   "s33, s41: giant's body is inside a house"
+  ]
+ }
+}

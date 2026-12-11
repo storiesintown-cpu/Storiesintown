@@ -12,7 +12,7 @@ def words(part):
 
 NUM = {2: "two", 3: "three"}
 
-def check_kit(story, deep=False):
+def check_kit(story, deep=False, fix=False):
     err = []
     if not re.fullmatch(r"S\d{4}", story.get("id", "")): err.append("id must look like S0012")
     for k in ("rule", "title", "description", "parts"):
@@ -52,15 +52,15 @@ def check_kit(story, deep=False):
                 err.append(f"{tag}: must end with 'Want part {NUM.get(i + 1)}? Comment part {NUM.get(i + 1)}!'")
         if deep and not err:
             from .kit_render import audit
-            ok, report = audit(p)
+            ok, report = audit(p, fix=fix)
             if not ok: err.append(f"{tag}: engine audit failed:\n" + report[-1500:])
     return err
 
 KIT_EMOTIONS = {"surprised", "excited", "happy", "scared", "angry", "shout", "sad", "whisper", "nervous", "proud", "deadpan", "creepy"}
 
-def check(story, deep=False):
+def check(story, deep=False, fix=False):
     if story.get("engine") == "kit":
-        return check_kit(story, deep)
+        return check_kit(story, deep, fix)
     err = []
     if not re.fullmatch(r"S\d{4}", story.get("id", "")): err.append("id must look like S0012")
     for k in ("rule", "title", "description", "parts"):
@@ -110,11 +110,14 @@ def check(story, deep=False):
     return err
 
 def main(files):
-    deep = "--deep" in files; files = [f for f in files if f != "--deep"]
+    fix = "--fix" in files  # with --deep: let the engine move people / turn cameras to clear layout errors, save the result
+    deep = "--deep" in files or fix; files = [f for f in files if f not in ("--deep", "--fix")]
     files = files or sorted(glob.glob(os.path.join(C.STORIES, "S*.json")))
     bad = 0
     for f in files:
-        e = check(C.load(f), deep)
+        story = C.load(f)
+        e = check(story, deep, fix)
+        if fix: C.save(f, story)
         print(("OK   " if not e else "FAIL ") + os.path.basename(f))
         for x in e: print("   -", x)
         bad += bool(e)

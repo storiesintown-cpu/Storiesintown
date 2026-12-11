@@ -66,6 +66,9 @@ def run(local=False, force=False, story=None):
     from . import telegram
     C.store_video(path, job.get("hash"))
     msg = telegram.send_video(path, caption(job, 0), vid)
+    if os.path.exists(path + ".layout.txt"):  # layout errors the automatic fixes couldn't clear
+        try: telegram.send("⚠️ " + vid + ": possibili errori grafici rimasti (controlla questi momenti prima di approvare):\n" + open(path + ".layout.txt", encoding="utf-8").read()[:1500])
+        except Exception as e: print("layout notes not sent:", e)
     if os.path.exists(path + ".notes.txt"):  # earshot's listening notes on the sound
         try: telegram.send("👂 Earshot ha ascoltato " + vid + ":\n" + open(path + ".notes.txt", encoding="utf-8").read())
         except Exception as e: print("notes not sent:", e)

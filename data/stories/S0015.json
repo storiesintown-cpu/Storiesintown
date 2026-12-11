@@ -1,3860 +1,3860 @@
 {
- "id": "S0015",
- "engine": "kit",
- "rule": "In this town, your hair catches fire when you get angry.",
- "title": "In this town, getting angry sets your hair on fire",
- "description": "Anger lights your hair on fire, and the calmest kid in town has to carry the flame on Torch Night.",
- "hashtags": [
-  "#anger",
-  "#fire",
-  "#sister",
-  "#siblings",
-  "#festival"
- ],
- "parts": [
-  {
-   "part": 1,
-   "parts": 3,
-   "story": {
-    "title": "In This Town, Getting Angry Sets Your Hair On Fire",
-    "rule": "In this town, your hair catches fire when you get angry.",
-    "cast": {
-     "me": {
-      "build": "kid",
-      "shirt": "#f77f00",
-      "front": "hoodie",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#ffffff",
-      "skin": "#f1c27d",
-      "hair": "messy",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "glasses": "#111111",
-       "freckles": 1
-      }
-     },
-     "juno": {
-      "build": "kid",
-      "shirt": "#9d4edd",
-      "front": "star",
-      "frontAcc": "#ffd166",
-      "pants": "#3c096c",
-      "shoes": "#ff006e",
-      "skin": "#f1c27d",
-      "hair": "bun",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "freckles": 1
+  "id": "S0015",
+  "engine": "kit",
+  "rule": "In this town, your hair catches fire when you get angry.",
+  "title": "In this town, getting angry sets your hair on fire",
+  "description": "Anger lights your hair on fire, and the calmest kid in town has to carry the flame on Torch Night.",
+  "hashtags": [
+    "#anger",
+    "#fire",
+    "#sister",
+    "#siblings",
+    "#festival"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, Getting Angry Sets Your Hair On Fire",
+        "rule": "In this town, your hair catches fire when you get angry.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "juno": {
+            "build": "kid",
+            "shirt": "#9d4edd",
+            "front": "star",
+            "frontAcc": "#ffd166",
+            "pants": "#3c096c",
+            "shoes": "#ff006e",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "freckles": 1
+            },
+            "dims": {
+              "legH": 1.5
+            }
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "chief": {
+            "preset": "chief"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "teacher": {
+            "preset": "teacher"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen sixty-two",
+            "1962"
+          ],
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "juno": "en-US-AnaNeural",
+          "mayor": "en-US-RogerNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, your hair catches fire when you get angry.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Stub your toe? Little flame. Lose your homework? Bigger flame. Someone takes the last slice of cake? Call the fire chief.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Traffic? We have one car. It's still a problem.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen sixty-two, a man got so angry about a parking ticket, he burned down the water tower.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "So everyone here counts to ten before they speak. The bakery is fireproof. And the fire chief sleeps in his helmet, just in case.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Arguments end fast. Whoever smells like smoke first, loses.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I've never been angry. Not once. My hair has never even been warm.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Kids cut in line? I smile. Someone sits on my glasses? I say, thanks, I needed new ones.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "My big sister Juno is angry all the time. She makes toast with her head. Every morning.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Want toast?",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "juno",
+            "pitch": 2,
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Medium, please.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "happy"
+          },
+          {
+            "text": "Her hair has burned down two hats and one birthday party. Hers.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Every year, we have Torch Night. One kid carries the town flame on their head, all around town, until midnight.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "This year, the mayor pulled one name out of his hat.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "And the runner is...",
+            "mood": "sneaky",
+            "pause": 0.1,
+            "speaker": "mayor",
+            "pitch": -3,
+            "emotion": "excited"
+          },
+          {
+            "text": "Me. The calmest kid in history. Juno laughed so hard her eyebrows caught fire.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "And if the runner's hair isn't burning by sundown, Torch Night is cancelled. Forever. The mayor says it's tradition.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
       },
-      "dims": {
-       "legH": 1.5
-      }
-     },
-     "mayor": {
-      "preset": "mayor"
-     },
-     "chief": {
-      "preset": "chief"
-     },
-     "baker": {
-      "preset": "baker"
-     },
-     "teacher": {
-      "preset": "teacher"
-     }
-    },
-    "captionMerge": [
-     [
-      "nineteen sixty-two",
-      "1962"
-     ],
-     [
-      "part two",
-      "PART 2"
-     ]
-    ],
-    "tail": 0.9,
-    "music": "tense",
-    "voices": {
-     "juno": "en-US-AnaNeural",
-     "mayor": "en-US-RogerNeural"
-    },
-    "paragraphs": [
-     {
-      "text": "In this town, your hair catches fire when you get angry.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "Stub your toe? Little flame. Lose your homework? Bigger flame. Someone takes the last slice of cake? Call the fire chief.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "Traffic? We have one car. It's still a problem.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "In nineteen sixty-two, a man got so angry about a parking ticket, he burned down the water tower.",
-      "mood": "flashback",
-      "pause": 0.1
-     },
-     {
-      "text": "So everyone here counts to ten before they speak. The bakery is fireproof. And the fire chief sleeps in his helmet, just in case.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "Arguments end fast. Whoever smells like smoke first, loses.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "And me? I've never been angry. Not once. My hair has never even been warm.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "Kids cut in line? I smile. Someone sits on my glasses? I say, thanks, I needed new ones.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "My big sister Juno is angry all the time. She makes toast with her head. Every morning.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "Want toast?",
-      "mood": "light",
-      "pause": 0.1,
-      "speaker": "juno",
-      "pitch": 2,
-      "emotion": "deadpan"
-     },
-     {
-      "text": "Medium, please.",
-      "mood": "light",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "happy"
-     },
-     {
-      "text": "Her hair has burned down two hats and one birthday party. Hers.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "Every year, we have Torch Night. One kid carries the town flame on their head, all around town, until midnight.",
-      "mood": "wonder",
-      "pause": 0.1
-     },
-     {
-      "text": "This year, the mayor pulled one name out of his hat.",
-      "mood": "sneaky",
-      "pause": 0.1
-     },
-     {
-      "text": "And the runner is...",
-      "mood": "sneaky",
-      "pause": 0.1,
-      "speaker": "mayor",
-      "pitch": -3,
-      "emotion": "excited"
-     },
-     {
-      "text": "Me. The calmest kid in history. Juno laughed so hard her eyebrows caught fire.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "And if the runner's hair isn't burning by sundown, Torch Night is cancelled. Forever. The mayor says it's tradition.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "Want part two? Comment part two!",
-      "mood": "ending",
-      "pause": 0.1
-     }
-    ]
-   },
-   "shots": [
-    {
-     "place": "plaza",
-     "extras": 4,
-     "cam": {
-      "size": "xwide",
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "your hair catches fire",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk0",
-       "at": "left",
-       "face": "angry",
-       "do": "fist"
-      },
-      {
-       "who": "folk3",
-       "at": "right",
-       "face": "worried",
-       "look": "folk0"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "fire",
-       "on": "folk0",
-       "part": "head",
-       "size": 1.0
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "when you get angry",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk0",
-       "face": "shout",
-       "do": "angry"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "folk0",
-       "part": "head",
-       "size": 1.3
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Stub your toe?",
-     "place": "street",
-     "cast": [
-      {
-       "who": "folk5",
-       "face": "gasp",
-       "do": "kick",
-       "then": [
+      "shots": [
         {
-         "at": "flame",
-         "face": "angry",
-         "do": "fist"
-        }
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "flame",
-       "on": "folk5",
-       "part": "head",
-       "size": 0.5
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Lose your homework?",
-     "place": "school",
-     "cast": [
-      {
-       "who": "folk9",
-       "face": "worried",
-       "do": "think",
-       "then": [
+          "place": "plaza",
+          "extras": 4,
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
         {
-         "at": "Bigger",
-         "face": "angry",
-         "do": "angry"
-        }
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "Bigger",
-       "on": "folk9",
-       "part": "head",
-       "size": 1.0
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Someone takes the last",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "folk8",
-       "at": "left",
-       "face": "happy",
-       "do": "eat"
-      },
-      {
-       "who": "folk2",
-       "at": "right",
-       "face": "gasp",
-       "look": "folk8",
-       "then": [
+          "at": "your hair catches fire",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk0",
+              "at": "left",
+              "face": "angry",
+              "do": "fist"
+            },
+            {
+              "who": "folk3",
+              "at": "right",
+              "face": "worried",
+              "look": "folk0"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "folk0",
+              "part": "head",
+              "size": 1.0
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
         {
-         "at": "cake",
-         "face": "shout",
-         "do": "angry"
-        }
-       ]
-      }
-     ],
-     "props": [
-      {
-       "kind": "cake",
-       "at": [
-        0,
-        1.4
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "cake",
-       "on": "folk2",
-       "part": "head",
-       "size": 1.6
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 10
-     }
-    },
-    {
-     "at": "Call the fire chief",
-     "place": "street",
-     "cast": [
-      {
-       "who": "chief",
-       "at": "left",
-       "face": "determined",
-       "to": "right",
-       "move": "run"
-      }
-     ],
-     "fx": [
-      {
-       "type": "speed",
-       "at": "chief",
-       "on": "chief"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 35,
-      "move": "follow"
-     }
-    },
-    {
-     "at": "Traffic?",
-     "place": "street",
-     "cast": [
-      {
-       "who": "folk4",
-       "at": "left",
-       "face": "angry",
-       "do": "fist"
-      }
-     ],
-     "props": [
-      {
-       "kind": "car",
-       "at": [
-        1.8,
-        0.6
-       ],
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "Traffic",
-       "on": "folk4",
-       "part": "head",
-       "size": 0.8
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "It's still a problem",
-     "place": "street",
-     "cast": [
-      {
-       "who": "folk4",
-       "face": "shout",
-       "do": "angry"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "folk4",
-       "part": "head",
-       "size": 1.4
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "folk4"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "In nineteen sixty-two",
-     "place": "street",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "folk6",
-       "at": "left",
-       "face": "angry",
-       "do": "fist"
-      }
-     ],
-     "props": [
-      {
-       "kind": "car",
-       "id": "car",
-       "at": [
-        2.6,
-        0
-       ],
-       "ry": -20,
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "parking ticket",
-     "place": "street",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "folk6",
-       "face": "shout",
-       "do": "angry"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "ticket",
-       "on": "folk6",
-       "part": "head",
-       "size": 1.8
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "folk6"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "burned down the water tower",
-     "place": "tower",
-     "look": "flashback",
-     "tower": "burned",
-     "cast": [
-      {
-       "who": "folk6",
-       "face": "sheepish",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "height": "low"
-     }
-    },
-    {
-     "at": "So everyone here counts",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk1",
-       "at": "left",
-       "face": "angry",
-       "do": "fist",
-       "then": [
+          "at": "when you get angry",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk0",
+              "face": "shout",
+              "do": "angry"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "folk0",
+              "part": "head",
+              "size": 1.3
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
         {
-         "at": "ten",
-         "face": "meh",
-         "do": "nod"
-        }
-       ]
-      },
-      {
-       "who": "folk7",
-       "at": "right",
-       "face": "worried",
-       "look": "folk1"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "counts",
-       "on": "folk1",
-       "text": "1, 2, 3..."
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "The bakery is fireproof",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "baker",
-       "face": "proud",
-       "do": "hips"
-      }
-     ],
-     "props": [
-      {
-       "kind": "sign",
-       "id": "fp",
-       "at": [
-        2.4,
-        1
-       ],
-       "text": [
-        "FIREPROOF"
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "And the fire chief sleeps",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "chief",
-       "at": "bed",
-       "face": "sleepy",
-       "do": "sleep"
-      }
-     ],
-     "fx": [
-      {
-       "type": "zzz",
-       "on": "chief"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "just in case",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "chief",
-       "at": "bed",
-       "face": "sleepy",
-       "do": "sleep"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "chief"
-      ],
-      "height": "high",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Arguments end fast",
-     "place": "plazaSouth",
-     "cast": [
-      {
-       "who": "folk10",
-       "at": "left",
-       "face": "angry",
-       "do": "talk",
-       "look": "folk11"
-      },
-      {
-       "who": "folk11",
-       "at": "right",
-       "face": "angry",
-       "do": "talk",
-       "look": "folk10"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "fast",
-       "on": "folk10",
-       "part": "head",
-       "size": 0.7
-      },
-      {
-       "type": "fire",
-       "at": "fast",
-       "on": "folk11",
-       "part": "head",
-       "size": 0.7
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Whoever smells like smoke",
-     "place": "plazaSouth",
-     "cast": [
-      {
-       "who": "folk10",
-       "face": "sheepish",
-       "do": "shrug"
-      }
-     ],
-     "fx": [
-      {
-       "type": "smoke",
-       "at": "smoke",
-       "on": "folk10",
-       "part": "above",
-       "color": "#7d828c"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "folk10"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "And me?",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "face": "smile",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "never been angry",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "face": "happy",
-       "do": "nod"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20
-     }
-    },
-    {
-     "at": "never even been warm",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "face": "proud",
-       "do": "pointUp"
-      }
-     ],
-     "fx": [
-      {
-       "type": "sparkle",
-       "at": "warm",
-       "on": "me",
-       "part": "above"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Kids cut in line",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "boy",
-       "at": "left",
-       "face": "smug",
-       "look": "cam"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "smile"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Someone sits on",
-     "place": "living",
-     "cast": [
-      {
-       "who": "folk12",
-       "at": "sofa",
-       "face": "meh",
-       "do": "sit"
-      },
-      {
-       "who": "me",
-       "at": "left",
-       "face": "smile"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "I needed new ones",
-     "place": "living",
-     "cast": [
-      {
-       "who": "me",
-       "face": "happy",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -10
-     }
-    },
-    {
-     "at": "My big sister Juno",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "angry",
-       "do": "hips"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "Juno",
-       "on": "juno",
-       "part": "head",
-       "size": 0.8
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "She makes toast",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "meh",
-       "do": "hold"
-      }
-     ],
-     "props": [
-      {
-       "kind": "loaf",
-       "hold": "juno",
-       "dy": 0.5
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "toast",
-       "on": "juno",
-       "part": "head",
-       "size": 1.2
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "juno"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "Every morning",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "meh",
-       "do": "eat"
-      },
-      {
-       "who": "juno",
-       "at": "right",
-       "face": "angry",
-       "do": "eat"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "juno",
-       "part": "head",
-       "size": 1.0
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Want toast?",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "meh",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "loaf",
-       "hold": "juno",
-       "dy": 0.3
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "juno",
-       "part": "head",
-       "size": 1.0
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "juno"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "Medium, please",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "me",
-       "face": "happy",
-       "do": "nod"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15
-     }
-    },
-    {
-     "at": "burned down two hats",
-     "place": "living",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "angry",
-       "do": "fist"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "burned",
-       "on": "juno",
-       "part": "head",
-       "size": 1.4
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "one birthday party",
-     "place": "living",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "shout",
-       "do": "angry",
-       "then": [
+          "at": "Stub your toe?",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "gasp",
+              "do": "kick",
+              "then": [
+                {
+                  "at": "flame",
+                  "face": "angry",
+                  "do": "fist"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "flame",
+              "on": "folk5",
+              "part": "head",
+              "size": 0.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
         {
-         "at": "Hers",
-         "face": "cry",
-         "do": "cry"
-        }
-       ]
-      }
-     ],
-     "props": [
-      {
-       "kind": "cake",
-       "at": [
-        1.6,
-        1
-       ]
-      },
-      {
-       "kind": "balloon",
-       "at": [
-        -1.8,
-        0
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "party",
-       "on": "juno",
-       "part": "head",
-       "size": 1.6,
-       "until": "Hers"
-      },
-      {
-       "type": "smoke",
-       "at": "Hers",
-       "on": "juno",
-       "part": "above",
-       "color": "#7d828c"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Every year",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "folk1",
-       "face": "happy",
-       "do": "cheer"
-      }
-     ],
-     "crowd": {
-      "n": 8,
-      "where": "behind",
-      "face": "happy",
-      "do": "cheer"
-     },
-     "fx": [
-      {
-       "type": "fire",
-       "at": "Torch",
-       "on": "folk1",
-       "part": "head",
-       "size": 1.5
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "height": "low"
-     }
-    },
-    {
-     "at": "One kid carries",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "boy",
-       "at": "left",
-       "face": "determined",
-       "to": "right",
-       "move": "run"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "flame",
-       "on": "boy",
-       "part": "head",
-       "size": 1.4
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20,
-      "move": "follow"
-     }
-    },
-    {
-     "at": "until midnight",
-     "place": "plazaEast",
-     "sky": "night",
-     "clock": [
-      12,
-      0
-     ],
-     "cast": [
-      {
-       "who": "boy",
-       "face": "happy",
-       "do": "cheer"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "boy",
-       "part": "head",
-       "size": 1.4
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "height": "low"
-     }
-    },
-    {
-     "at": "This year",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "proud",
-       "do": "hold"
-      }
-     ],
-     "crowd": {
-      "n": 6,
-      "where": "front",
-      "face": "wow",
-      "do": "idle"
-     },
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "one name out of his hat",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "grin",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "hold": "mayor",
-       "design": "stickYou"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mayor"
-      ],
-      "angle": 20,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "And the runner is",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "proud",
-       "do": "talk"
-      }
-     ],
-     "crowd": {
-      "n": 6,
-      "where": "front",
-      "face": "wow",
-      "do": "idle"
-     },
-     "cam": {
-      "size": "medium",
-      "on": [
-       "mayor"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "Me. The",
-     "place": "plaza",
-     "whoosh": true,
-     "cast": [
-      {
-       "who": "me",
-       "face": "gasp",
-       "do": "shock",
-       "then": [
+          "at": "Lose your homework?",
+          "place": "school",
+          "cast": [
+            {
+              "who": "folk9",
+              "face": "worried",
+              "do": "think",
+              "then": [
+                {
+                  "at": "Bigger",
+                  "face": "angry",
+                  "do": "angry"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "Bigger",
+              "on": "folk9",
+              "part": "head",
+              "size": 1.0
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
         {
-         "at": "calmest",
-         "face": "meh",
-         "do": "shrug"
-        }
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "calmest",
-       "on": "me",
-       "text": "CALMEST KID"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "Juno laughed so hard",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "laugh",
-       "do": "laugh",
-       "then": [
+          "at": "Someone takes the last",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk8",
+              "at": "left",
+              "face": "happy",
+              "do": "eat"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "gasp",
+              "look": "folk8",
+              "then": [
+                {
+                  "at": "cake",
+                  "face": "shout",
+                  "do": "angry"
+                }
+              ]
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                0,
+                1.4
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "cake",
+              "on": "folk2",
+              "part": "head",
+              "size": 1.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 10
+          }
+        },
         {
-         "at": "fire",
-         "face": "gasp",
-         "do": "shock"
+          "at": "Call the fire chief",
+          "place": "street",
+          "cast": [
+            {
+              "who": "chief",
+              "at": "left",
+              "face": "determined",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "chief",
+              "on": "chief"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 35,
+            "move": "follow"
+          }
+        },
+        {
+          "at": "Traffic?",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "right",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "props": [
+            {
+              "kind": "car",
+              "at": [
+                1.8,
+                0.6
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "Traffic",
+              "on": "folk4",
+              "part": "head",
+              "size": 0.8
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "It's still a problem",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk4",
+              "face": "shout",
+              "do": "angry"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "folk4",
+              "part": "head",
+              "size": 1.4
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "folk4"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "In nineteen sixty-two",
+          "place": "street",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "left",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "props": [
+            {
+              "kind": "car",
+              "id": "car",
+              "at": [
+                2.6,
+                0
+              ],
+              "ry": -20,
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "parking ticket",
+          "place": "street",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "shout",
+              "do": "angry"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "ticket",
+              "on": "folk6",
+              "part": "head",
+              "size": 1.8
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "folk6"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "burned down the water tower",
+          "place": "tower",
+          "look": "flashback",
+          "tower": "burned",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "So everyone here counts",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "angry",
+              "do": "fist",
+              "then": [
+                {
+                  "at": "ten",
+                  "face": "meh",
+                  "do": "nod"
+                }
+              ]
+            },
+            {
+              "who": "folk7",
+              "at": "right",
+              "face": "worried",
+              "look": "folk1"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "counts",
+              "on": "folk1",
+              "text": "1, 2, 3..."
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "The bakery is fireproof",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sign",
+              "id": "fp",
+              "at": [
+                2.4,
+                1
+              ],
+              "text": [
+                "FIREPROOF"
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "And the fire chief sleeps",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "chief",
+              "at": "bed",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "chief"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "just in case",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "chief",
+              "at": "bed",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "chief"
+            ],
+            "height": "high",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Arguments end fast",
+          "place": "plazaSouth",
+          "cast": [
+            {
+              "who": "folk10",
+              "at": "left",
+              "face": "angry",
+              "do": "talk",
+              "look": "folk11"
+            },
+            {
+              "who": "folk11",
+              "at": "right",
+              "face": "angry",
+              "do": "talk",
+              "look": "folk10"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fast",
+              "on": "folk10",
+              "part": "head",
+              "size": 0.7
+            },
+            {
+              "type": "fire",
+              "at": "fast",
+              "on": "folk11",
+              "part": "head",
+              "size": 0.7
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Whoever smells like smoke",
+          "place": "plazaSouth",
+          "cast": [
+            {
+              "who": "folk10",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "smoke",
+              "on": "folk10",
+              "part": "above",
+              "color": "#7d828c"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "folk10"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "never been angry",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "nod"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "never even been warm",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "pointUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "warm",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Kids cut in line",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "boy",
+              "at": "left",
+              "face": "smug",
+              "look": "cam"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "smile"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Someone sits on",
+          "place": "living",
+          "cast": [
+            {
+              "who": "folk12",
+              "at": "sofa",
+              "face": "meh",
+              "do": "sit"
+            },
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smile"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "I needed new ones",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -10
+          }
+        },
+        {
+          "at": "My big sister Juno",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "angry",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "Juno",
+              "on": "juno",
+              "part": "head",
+              "size": 0.8
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "She makes toast",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "meh",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "juno",
+              "dy": 0.5
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "toast",
+              "on": "juno",
+              "part": "head",
+              "size": 1.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "juno"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "Every morning",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "meh",
+              "do": "eat"
+            },
+            {
+              "who": "juno",
+              "at": "right",
+              "face": "angry",
+              "do": "eat"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "juno",
+              "part": "head",
+              "size": 1.0
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Want toast?",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "meh",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "juno",
+              "dy": 0.3
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "juno",
+              "part": "head",
+              "size": 1.0
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "juno"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "Medium, please",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "nod"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "burned down two hats",
+          "place": "living",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "burned",
+              "on": "juno",
+              "part": "head",
+              "size": 1.4
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "one birthday party",
+          "place": "living",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "shout",
+              "do": "angry",
+              "then": [
+                {
+                  "at": "Hers",
+                  "face": "cry",
+                  "do": "cry"
+                }
+              ]
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                1.6,
+                1
+              ]
+            },
+            {
+              "kind": "balloon",
+              "at": [
+                -1.8,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "party",
+              "on": "juno",
+              "part": "head",
+              "size": 1.6,
+              "until": "Hers"
+            },
+            {
+              "type": "smoke",
+              "at": "Hers",
+              "on": "juno",
+              "part": "above",
+              "color": "#7d828c"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Every year",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "happy",
+            "do": "cheer"
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "Torch",
+              "on": "folk1",
+              "part": "head",
+              "size": 1.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "One kid carries",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "boy",
+              "at": "left",
+              "face": "determined",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "flame",
+              "on": "boy",
+              "part": "head",
+              "size": 1.4
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          }
+        },
+        {
+          "at": "until midnight",
+          "place": "plazaEast",
+          "sky": "night",
+          "clock": [
+            12,
+            0
+          ],
+          "cast": [
+            {
+              "who": "boy",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "boy",
+              "part": "head",
+              "size": 1.4
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "This year",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "proud",
+              "do": "hold"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "front",
+            "face": "wow",
+            "do": "idle"
+          },
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "one name out of his hat",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "grin",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "mayor",
+              "design": "stickYou"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mayor"
+            ],
+            "angle": 20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "And the runner is",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "proud",
+              "do": "talk"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "front",
+            "face": "wow",
+            "do": "idle"
+          },
+          "cam": {
+            "size": "medium",
+            "on": [
+              "mayor"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "Me. The",
+          "place": "plaza",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "then": [
+                {
+                  "at": "calmest",
+                  "face": "meh",
+                  "do": "shrug"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "calmest",
+              "on": "me",
+              "text": "CALMEST KID"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Juno laughed so hard",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "laugh",
+              "do": "laugh",
+              "then": [
+                {
+                  "at": "fire",
+                  "face": "gasp",
+                  "do": "shock"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "juno",
+              "part": "head",
+              "size": 0.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "And if the runner's",
+          "place": "townhall",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "determined",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 10
+          }
+        },
+        {
+          "at": "by sundown",
+          "place": "plazaEast",
+          "sky": "dusk",
+          "clock": [
+            6,
+            0
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "Torch Night is cancelled",
+          "place": "townhall",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "meh",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mayor"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "Forever.",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "The mayor says",
+          "place": "townhall",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "smug",
+              "do": "nod"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Want part two?",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
         }
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "fire",
-       "on": "juno",
-       "part": "head",
-       "size": 0.6
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "And if the runner's",
-     "place": "townhall",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "determined",
-       "do": "pointUp"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 10
-     }
-    },
-    {
-     "at": "by sundown",
-     "place": "plazaEast",
-     "sky": "dusk",
-     "clock": [
-      6,
-      0
-     ],
-     "cam": {
-      "size": "wide",
-      "height": "low"
-     }
-    },
-    {
-     "at": "Torch Night is cancelled",
-     "place": "townhall",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "meh",
-       "do": "no"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mayor"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "Forever.",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "me",
-       "face": "worried",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15,
-      "move": "push"
-     }
-    },
-    {
-     "at": "The mayor says",
-     "place": "townhall",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "smug",
-       "do": "nod"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Want part two?",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "me",
-       "face": "grin",
-       "do": "point"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "move": "zoom"
-     }
-    }
-   ]
-  },
-  {
-   "part": 2,
-   "parts": 3,
-   "story": {
-    "title": "In This Town, Getting Angry Sets Your Hair On Fire",
-    "rule": "In this town, your hair catches fire when you get angry.",
-    "cast": {
-     "me": {
-      "build": "kid",
-      "shirt": "#f77f00",
-      "front": "hoodie",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#ffffff",
-      "skin": "#f1c27d",
-      "hair": "messy",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "glasses": "#111111",
-       "freckles": 1
-      }
-     },
-     "juno": {
-      "build": "kid",
-      "shirt": "#9d4edd",
-      "front": "star",
-      "frontAcc": "#ffd166",
-      "pants": "#3c096c",
-      "shoes": "#ff006e",
-      "skin": "#f1c27d",
-      "hair": "bun",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "freckles": 1
-      },
-      "dims": {
-       "legH": 1.5
-      }
-     },
-     "mayor": {
-      "preset": "mayor"
-     },
-     "chief": {
-      "preset": "chief"
-     },
-     "baker": {
-      "preset": "baker"
-     },
-     "teacher": {
-      "preset": "teacher"
-     }
-    },
-    "captionMerge": [
-     [
-      "part three",
-      "PART 3"
-     ]
-    ],
-    "tail": 0.9,
-    "music": "tense",
-    "voices": {
-     "juno": "en-US-AnaNeural",
-     "mayor": "en-US-RogerNeural"
-    },
-    "paragraphs": [
-     {
-      "text": "Previously, in this town, anger sets your hair on fire, and I, the calmest kid alive, must carry the flame.",
-      "mood": "flashback",
-      "pause": 0.1
-     },
-     {
-      "text": "I had until sundown. So the whole town got together to make me angry. On purpose.",
-      "mood": "sneaky",
-      "pause": 0.1
-     },
-     {
-      "text": "Juno ate my birthday cake right in front of me. Slowly. With my fork.",
-      "mood": "sneaky",
-      "pause": 0.1
-     },
-     {
-      "text": "Enjoy your cake.",
-      "mood": "sneaky",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "happy"
-     },
-     {
-      "text": "The teacher gave me triple homework on a Saturday.",
-      "mood": "sneaky",
-      "pause": 0.1
-     },
-     {
-      "text": "Thank you. I love learning.",
-      "mood": "sneaky",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "happy"
-     },
-     {
-      "text": "The baker stepped on my toe. On purpose. Twice. I said sorry. To him.",
-      "mood": "chaos",
-      "pause": 0.1
-     },
-     {
-      "text": "The fire chief took my bike and rode it into a lamp post. I said, nice riding.",
-      "mood": "chaos",
-      "pause": 0.1
-     },
-     {
-      "text": "The mayor called me Larry. My name isn't Larry. I said, close enough.",
-      "mood": "chaos",
-      "pause": 0.1
-     },
-     {
-      "text": "My hair stayed cold. The sun started to go down. The whole town groaned.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "Juno's hair was blazing. She was angry for me, which is sweet, in a scary way.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "Get angry. For once.",
-      "mood": "trouble",
-      "pause": 0.1,
-      "speaker": "juno",
-      "pitch": 2,
-      "emotion": "angry"
-     },
-     {
-      "text": "The mayor sighed and held up a big red sign. It said, cancelled. Forever.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "Then he looked at Juno, and said, loud enough for everyone to hear,",
-      "mood": "hush",
-      "pause": 0.1
-     },
-     {
-      "text": "Your toast is terrible anyway.",
-      "mood": "hush",
-      "pause": 0.1,
-      "speaker": "mayor",
-      "pitch": -3,
-      "emotion": "deadpan"
-     },
-     {
-      "text": "The whole plaza went quiet. Juno looked down at her shoes. And for the first time ever, her hair went out.",
-      "mood": "hush",
-      "pause": 0.1
-     },
-     {
-      "text": "Something hot climbed up my neck. My ears went red. My glasses fogged up. And my hair started to smoke.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "Want part three? Comment part three!",
-      "mood": "ending",
-      "pause": 0.1
-     }
-    ]
-   },
-   "shots": [
-    {
-     "place": "plaza",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "folk0",
-       "face": "angry",
-       "do": "fist"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "folk0",
-       "part": "head",
-       "size": 1.2
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "your hair on fire",
-     "place": "plaza",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "folk0",
-       "face": "shout",
-       "do": "angry"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "folk0",
-       "part": "head",
-       "size": 1.6
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "folk0"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "the calmest kid",
-     "place": "plaza",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "me",
-       "face": "smile",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20
-     }
-    },
-    {
-     "at": "carry the flame",
-     "place": "townhall",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "grin",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "hold": "mayor",
-       "design": "stickYou"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mayor"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "I had until sundown",
-     "place": "plazaEast",
-     "clock": [
-      2,
-      0
-     ],
-     "cam": {
-      "size": "wide",
-      "height": "low"
-     }
-    },
-    {
-     "at": "So the whole town",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "face": "smile",
-       "do": "idle"
-      }
-     ],
-     "crowd": {
-      "n": 9,
-      "where": "around",
-      "face": "evil",
-      "do": "hips"
-     },
-     "cam": {
-      "size": "wide",
-      "on": "crowd"
-     }
-    },
-    {
-     "at": "On purpose.",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "face": "meh",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Juno ate my birthday cake",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "juno",
-       "at": "left",
-       "face": "evil",
-       "do": "eat",
-       "look": "me"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "smile",
-       "look": "juno"
-      }
-     ],
-     "props": [
-      {
-       "kind": "cake",
-       "at": [
-        -1.4,
-        1.2
-       ]
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Slowly.",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "evil",
-       "do": "eat"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "juno"
-      ],
-      "angle": 15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "With my fork",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "smug",
-       "do": "eat"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "on": [
-       "juno"
-      ],
-      "angle": -10
-     }
-    },
-    {
-     "at": "Enjoy your cake",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "me",
-       "face": "happy",
-       "do": "nod"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20
-     }
-    },
-    {
-     "at": "The teacher gave me",
-     "place": "classroom",
-     "cast": [
-      {
-       "who": "teacher",
-       "at": "board",
-       "face": "evil",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "book",
-       "hold": "teacher"
-      },
-      {
-       "kind": "book",
-       "at": [
-        1.2,
-        1.2
-       ],
-       "y": 0,
-       "s": 1.6
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 10
-     }
-    },
-    {
-     "at": "on a Saturday",
-     "place": "classroom",
-     "cast": [
-      {
-       "who": "teacher",
-       "at": "board",
-       "face": "evil",
-       "do": "laugh"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "teacher"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "I love learning",
-     "place": "classroom",
-     "cast": [
-      {
-       "who": "me",
-       "face": "happy",
-       "do": "cheer"
-      }
-     ],
-     "props": [
-      {
-       "kind": "book",
-       "hold": "me"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "The baker stepped",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "left",
-       "face": "evil",
-       "do": "kick"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "smile"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Twice.",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "baker",
-       "face": "evil",
-       "do": "laugh"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "baker"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "I said sorry",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "me",
-       "face": "sheepish",
-       "do": "bow"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -10
-     }
-    },
-    {
-     "at": "To him.",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "baker",
-       "face": "gasp",
-       "do": "shrug"
-      }
-     ],
-     "fx": [
-      {
-       "type": "question",
-       "at": "him",
-       "on": "baker"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "baker"
-      ],
-      "angle": 20,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "The fire chief took",
-     "place": "street",
-     "cast": [
-      {
-       "who": "chief",
-       "at": "left",
-       "face": "evil",
-       "to": "right",
-       "move": "run"
-      }
-     ],
-     "props": [
-      {
-       "kind": "bike",
-       "at": [
-        0,
-        1
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20,
-      "move": "follow"
-     }
-    },
-    {
-     "at": "lamp post",
-     "place": "street",
-     "cast": [
-      {
-       "who": "chief",
-       "face": "gasp",
-       "do": "fall"
-      }
-     ],
-     "props": [
-      {
-       "kind": "bike",
-       "at": [
-        0.8,
-        1
-       ],
-       "ry": 80
-      }
-     ],
-     "fx": [
-      {
-       "type": "shake",
-       "at": "lamp",
-       "amount": 0.5
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "nice riding",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "face": "happy",
-       "do": "clap"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15
-     }
-    },
-    {
-     "at": "The mayor called me",
-     "place": "plazaEast",
-     "cast": [
-      {
-       "who": "mayor",
-       "at": "left",
-       "face": "evil",
-       "do": "point",
-       "look": "me"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "smile"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "Larry",
-       "on": "me",
-       "text": "LARRY?"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "My name isn't",
-     "place": "plazaEast",
-     "cast": [
-      {
-       "who": "me",
-       "face": "meh",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 10
-     }
-    },
-    {
-     "at": "close enough",
-     "place": "plazaEast",
-     "cast": [
-      {
-       "who": "me",
-       "face": "happy",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "My hair stayed cold",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "me",
-       "face": "smile",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "The sun started",
-     "place": "plazaEast",
-     "sky": "dusk",
-     "clock": [
-      5,
-      50
-     ],
-     "cam": {
-      "size": "wide",
-      "height": "low"
-     }
-    },
-    {
-     "at": "The whole town groaned",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "folk1",
-       "face": "sad",
-       "do": "facepalm"
-      }
-     ],
-     "crowd": {
-      "n": 9,
-      "where": "around",
-      "face": "sad",
-      "do": "facepalm"
-     },
-     "cam": {
-      "size": "wide",
-      "on": "crowd",
-      "height": "low"
-     }
-    },
-    {
-     "at": "Juno's hair was blazing",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "shout",
-       "do": "angry"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "blazing",
-       "on": "juno",
-       "part": "head",
-       "size": 1.8
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "which is sweet",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "angry",
-       "do": "fist"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "juno",
-       "part": "head",
-       "size": 1.8
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "juno"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "Get angry.",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "shout",
-       "do": "fist"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "juno",
-       "part": "head",
-       "size": 2.0
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "on": [
-       "juno"
-      ],
-      "angle": -10
-     }
-    },
-    {
-     "at": "The mayor sighed",
-     "place": "townhall",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "sad",
-       "do": "hold"
-      }
-     ],
-     "props": [
-      {
-       "kind": "sign",
-       "id": "cx",
-       "at": [
-        2.8,
-        -0.6
-       ],
-       "text": [
-        "CANCELLED"
-       ],
-       "color": "#e63946"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -10
-     }
-    },
-    {
-     "at": "It said, cancelled",
-     "place": "townhall",
-     "sky": "dusk",
-     "props": [
-      {
-       "kind": "sign",
-       "id": "cx",
-       "at": "center",
-       "text": [
-        "CANCELLED"
-       ],
-       "color": "#e63946",
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "insert",
-      "on": [
-       "prop:cx"
       ]
-     }
     },
     {
-     "at": "Forever.",
-     "place": "townhall",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "sad",
-       "do": "no"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mayor"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "Then he looked at Juno",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "mayor",
-       "at": "left",
-       "face": "meh",
-       "look": "juno"
+      "part": 2,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, Getting Angry Sets Your Hair On Fire",
+        "rule": "In this town, your hair catches fire when you get angry.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "juno": {
+            "build": "kid",
+            "shirt": "#9d4edd",
+            "front": "star",
+            "frontAcc": "#ffd166",
+            "pants": "#3c096c",
+            "shoes": "#ff006e",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "freckles": 1
+            },
+            "dims": {
+              "legH": 1.5
+            }
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "chief": {
+            "preset": "chief"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "teacher": {
+            "preset": "teacher"
+          }
+        },
+        "captionMerge": [
+          [
+            "part three",
+            "PART 3"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "juno": "en-US-AnaNeural",
+          "mayor": "en-US-RogerNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, anger sets your hair on fire, and I, the calmest kid alive, must carry the flame.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "I had until sundown. So the whole town got together to make me angry. On purpose.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Juno ate my birthday cake right in front of me. Slowly. With my fork.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Enjoy your cake.",
+            "mood": "sneaky",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "happy"
+          },
+          {
+            "text": "The teacher gave me triple homework on a Saturday.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Thank you. I love learning.",
+            "mood": "sneaky",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "happy"
+          },
+          {
+            "text": "The baker stepped on my toe. On purpose. Twice. I said sorry. To him.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "The fire chief took my bike and rode it into a lamp post. I said, nice riding.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "The mayor called me Larry. My name isn't Larry. I said, close enough.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "My hair stayed cold. The sun started to go down. The whole town groaned.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Juno's hair was blazing. She was angry for me, which is sweet, in a scary way.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Get angry. For once.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "juno",
+            "pitch": 2,
+            "emotion": "angry"
+          },
+          {
+            "text": "The mayor sighed and held up a big red sign. It said, cancelled. Forever.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Then he looked at Juno, and said, loud enough for everyone to hear,",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Your toast is terrible anyway.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "mayor",
+            "pitch": -3,
+            "emotion": "deadpan"
+          },
+          {
+            "text": "The whole plaza went quiet. Juno looked down at her shoes. And for the first time ever, her hair went out.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Something hot climbed up my neck. My ears went red. My glasses fogged up. And my hair started to smoke.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Want part three? Comment part three!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
       },
-      {
-       "who": "juno",
-       "at": "right",
-       "face": "angry",
-       "look": "mayor"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "juno",
-       "part": "head",
-       "size": 1.4
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "loud enough",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "smug",
-       "do": "talk"
-      }
-     ],
-     "crowd": {
-      "n": 8,
-      "where": "behind",
-      "face": "wow",
-      "do": "idle"
-     },
-     "cam": {
-      "size": "wide",
-      "on": "crowd",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Your toast is terrible",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "evil",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mayor"
-      ],
-      "angle": 10,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "The whole plaza went quiet",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "sad",
-       "do": "idle"
-      }
-     ],
-     "crowd": {
-      "n": 9,
-      "where": "around",
-      "face": "gasp",
-      "do": "idle"
-     },
-     "sfx": [
-      {
-       "at": "quiet",
-       "s": "crickets"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "on": "crowd"
-     }
-    },
-    {
-     "at": "Juno looked down",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "sad",
-       "do": "look"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "juno",
-       "part": "head",
-       "size": 1.0,
-       "until": "first"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "juno"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "for the first time ever",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "sad",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "juno",
-       "part": "head",
-       "size": 0.5
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "on": [
-       "juno"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "her hair went out",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "cry",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "smoke",
-       "at": "out",
-       "on": "juno",
-       "part": "above",
-       "color": "#7d828c"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "juno"
-      ],
-      "angle": 15,
-      "move": "push"
-     }
-    },
-    {
-     "at": "Something hot",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "me",
-       "face": "meh",
-       "do": "idle",
-       "then": [
+      "shots": [
         {
-         "at": "neck",
-         "face": "worried"
-        }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push"
-     }
-    },
-    {
-     "at": "My ears went red",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "me",
-       "face": "angry",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "glow",
-       "at": "red",
-       "on": "me",
-       "part": "face",
-       "color": "#ff4d4d"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "angle": 10
-     }
-    },
-    {
-     "at": "My glasses fogged",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "me",
-       "face": "angry",
-       "do": "fist"
-      }
-     ],
-     "fx": [
-      {
-       "type": "smoke",
-       "at": "fogged",
-       "on": "me",
-       "part": "face",
-       "color": "#dddddd",
-       "size": 0.6
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "angle": -15
-     }
-    },
-    {
-     "at": "And my hair started",
-     "place": "plaza",
-     "sky": "dusk",
-     "whoosh": true,
-     "cast": [
-      {
-       "who": "me",
-       "face": "angry",
-       "do": "fist"
-      }
-     ],
-     "fx": [
-      {
-       "type": "smoke",
-       "at": "smoke",
-       "on": "me",
-       "part": "above",
-       "color": "#7d828c",
-       "size": 1.4
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "height": "low",
-      "angle": 15,
-      "move": "shake"
-     }
-    },
-    {
-     "at": "Want part three?",
-     "place": "plaza",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "me",
-       "face": "grin",
-       "do": "point"
-      }
-     ],
-     "fx": [
-      {
-       "type": "smoke",
-       "on": "me",
-       "part": "above",
-       "color": "#7d828c"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "move": "zoom"
-     }
-    }
-   ]
-  },
-  {
-   "part": 3,
-   "parts": 3,
-   "story": {
-    "title": "In This Town, Getting Angry Sets Your Hair On Fire",
-    "rule": "In this town, your hair catches fire when you get angry.",
-    "cast": {
-     "me": {
-      "build": "kid",
-      "shirt": "#f77f00",
-      "front": "hoodie",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#ffffff",
-      "skin": "#f1c27d",
-      "hair": "messy",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "glasses": "#111111",
-       "freckles": 1
-      }
-     },
-     "juno": {
-      "build": "kid",
-      "shirt": "#9d4edd",
-      "front": "star",
-      "frontAcc": "#ffd166",
-      "pants": "#3c096c",
-      "shoes": "#ff006e",
-      "skin": "#f1c27d",
-      "hair": "bun",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "freckles": 1
-      },
-      "dims": {
-       "legH": 1.5
-      }
-     },
-     "mayor": {
-      "preset": "mayor"
-     },
-     "chief": {
-      "preset": "chief"
-     },
-     "baker": {
-      "preset": "baker"
-     },
-     "teacher": {
-      "preset": "teacher"
-     }
-    },
-    "captionMerge": [],
-    "tail": 0.9,
-    "music": "tense",
-    "voices": {
-     "juno": "en-US-AnaNeural",
-     "mayor": "en-US-RogerNeural"
-    },
-    "paragraphs": [
-     {
-      "text": "Previously, in this town, nobody could make me angry, until the mayor insulted my sister's toast.",
-      "mood": "flashback",
-      "pause": 0.1
-     },
-     {
-      "text": "My hair didn't just catch fire. It exploded, like a birthday candle the size of a house.",
-      "mood": "chaos",
-      "pause": 0.1
-     },
-     {
-      "text": "Biggest flame in town history. The fire chief fainted. The mayor's moustache curled up. The baker started toasting bread on me.",
-      "mood": "chaos",
-      "pause": 0.1
-     },
-     {
-      "text": "I grabbed Juno's hand.",
-      "mood": "wonder",
-      "pause": 0.1
-     },
-     {
-      "text": "Come on. Run.",
-      "mood": "wonder",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "excited"
-     },
-     {
-      "text": "Torch Night was back on.",
-      "mood": "wonder",
-      "pause": 0.1
-     },
-     {
-      "text": "Past the bakery. Down the main street. Around the town hall, three times. Through the field and back.",
-      "mood": "wonder",
-      "pause": 0.1
-     },
-     {
-      "text": "Every window in town lit up behind us, one by one, like a giant birthday cake.",
-      "mood": "wonder",
-      "pause": 0.1
-     },
-     {
-      "text": "People came out of their houses and cheered. Even the angry ones. Especially the angry ones.",
-      "mood": "wonder",
-      "pause": 0.1
-     },
-     {
-      "text": "At midnight, Torch Night was officially the brightest in history. The mayor gave us a medal each. Mine melted.",
-      "mood": "love",
-      "pause": 0.1
-     },
-     {
-      "text": "Juno cried a little.",
-      "mood": "love",
-      "pause": 0.1
-     },
-     {
-      "text": "I'm not crying.",
-      "mood": "love",
-      "pause": 0.1,
-      "speaker": "juno",
-      "pitch": 2,
-      "emotion": "sad"
-     },
-     {
-      "text": "Then her hair caught fire because I saw.",
-      "mood": "love",
-      "pause": 0.1
-     },
-     {
-      "text": "Then the mayor came over, and winked at Juno.",
-      "mood": "sneaky",
-      "pause": 0.1
-     },
-     {
-      "text": "Nice work. Same time next year?",
-      "mood": "sneaky",
-      "pause": 0.1,
-      "speaker": "mayor",
-      "pitch": -3,
-      "emotion": "whisper"
-     },
-     {
-      "text": "Wait. What?",
-      "mood": "light",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "surprised"
-     },
-     {
-      "text": "Turns out, the whole thing was Juno's plan. She wrote that insult herself, and paid the mayor in toast.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "She knew the only thing that could make me angry was someone being mean to her.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "Her toast is actually amazing. I'm still a little angry about that.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "Follow for more towns. And never insult my sister.",
-      "mood": "ending",
-      "pause": 0.1
-     }
-    ]
-   },
-   "shots": [
-    {
-     "place": "plaza",
-     "sky": "dusk",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "me",
-       "face": "smile",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15
-     }
-    },
-    {
-     "at": "until the mayor insulted",
-     "place": "plaza",
-     "sky": "dusk",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "evil",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mayor"
-      ],
-      "angle": 10
-     }
-    },
-    {
-     "at": "my sister's toast",
-     "place": "plaza",
-     "sky": "dusk",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "sad",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "juno"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "My hair didn't just",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "angry",
-       "do": "fist"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "fire",
-       "on": "me",
-       "part": "head",
-       "size": 1.0
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20
-     }
-    },
-    {
-     "at": "It exploded",
-     "place": "plaza",
-     "sky": "night",
-     "whoosh": true,
-     "cast": [
-      {
-       "who": "me",
-       "face": "shout",
-       "do": "cheer"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "exploded",
-       "on": "me",
-       "part": "head",
-       "size": 3.0
-      },
-      {
-       "type": "flash",
-       "at": "exploded",
-       "amount": 0.6
-      },
-      {
-       "type": "shake",
-       "at": "exploded",
-       "amount": 0.8
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "height": "low",
-      "move": "pull"
-     }
-    },
-    {
-     "at": "the size of a house",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "shout",
-       "do": "angry"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "me",
-       "part": "head",
-       "size": 4.0
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "height": "low",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Biggest flame",
-     "place": "plazaEast",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "angry",
-       "do": "fist"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "me",
-       "part": "head",
-       "size": 4.0
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "height": "low",
-      "angle": 15
-     }
-    },
-    {
-     "at": "The fire chief fainted",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "chief",
-       "face": "gasp",
-       "do": "fall"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "moustache curled up",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "scared",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mayor"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "The baker started toasting",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "left",
-       "face": "happy",
-       "do": "hold",
-       "look": "me"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "angry",
-       "do": "idle"
-      }
-     ],
-     "props": [
-      {
-       "kind": "loaf",
-       "hold": "baker",
-       "dy": 0.4
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "me",
-       "part": "head",
-       "size": 2.5
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "I grabbed Juno's hand",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "determined",
-       "look": "juno"
-      },
-      {
-       "who": "juno",
-       "at": "right",
-       "face": "wow",
-       "look": "me"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "me",
-       "part": "head",
-       "size": 2.5
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Come on. Run.",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "determined",
-       "do": "point"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "me",
-       "part": "head",
-       "size": 2.0
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "Torch Night was back on",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "happy",
-       "to": "offRight",
-       "move": "run"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "me",
-       "part": "head",
-       "size": 2.5
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "height": "low"
-     }
-    },
-    {
-     "at": "Past the bakery",
-     "place": "bakery",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "determined",
-       "to": "right",
-       "move": "run"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "me",
-       "part": "head",
-       "size": 2.5
-      },
-      {
-       "type": "speed",
-       "at": "bakery",
-       "on": "me"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 30,
-      "move": "follow"
-     }
-    },
-    {
-     "at": "Down the main street",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "right",
-       "face": "determined",
-       "to": "left",
-       "move": "run"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "me",
-       "part": "head",
-       "size": 2.5
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -20,
-      "move": "follow"
-     }
-    },
-    {
-     "at": "Around the town hall",
-     "place": "townhall",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "happy",
-       "to": "right",
-       "move": "run"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "me",
-       "part": "head",
-       "size": 2.5
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": 20,
-      "move": "follow"
-     }
-    },
-    {
-     "at": "three times",
-     "place": "plazaEast",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "happy",
-       "do": "cheer"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "me",
-       "part": "head",
-       "size": 2.5
-      },
-      {
-       "type": "label",
-       "at": "three",
-       "on": "me",
-       "text": "x3"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "height": "low",
-      "move": "orbit"
-     }
-    },
-    {
-     "at": "Through the field",
-     "place": "field",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "happy",
-       "to": "right",
-       "move": "run"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "me",
-       "part": "head",
-       "size": 2.5
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": 15,
-      "move": "follow"
-     }
-    },
-    {
-     "at": "Every window in town",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "happy",
-       "do": "pointUp"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "me",
-       "part": "head",
-       "size": 2.5
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "height": "low"
-     }
-    },
-    {
-     "at": "one by one",
-     "place": "neighbor",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "folk3",
-       "at": "center",
-       "face": "wow",
-       "do": "pointUp"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     }
-    },
-    {
-     "at": "like a giant birthday cake",
-     "place": "plaza",
-     "sky": "night",
-     "cam": {
-      "size": "xwide",
-      "move": "push"
-     }
-    },
-    {
-     "at": "People came out",
-     "place": "neighbor",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "folk3",
-       "at": "left",
-       "face": "happy",
-       "do": "cheer"
-      },
-      {
-       "who": "folk4",
-       "at": "right",
-       "face": "happy",
-       "do": "cheer"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Even the angry ones",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "folk5",
-       "face": "angry",
-       "do": "cheer"
-      }
-     ],
-     "crowd": {
-      "n": 9,
-      "where": "around",
-      "face": "laugh",
-      "do": "cheer"
-     },
-     "fx": [
-      {
-       "type": "fire",
-       "at": "angry",
-       "on": "folk5",
-       "part": "head",
-       "size": 1.0
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "on": "crowd"
-     }
-    },
-    {
-     "at": "Especially the angry",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "folk5",
-       "face": "shout",
-       "do": "cheer"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "folk5",
-       "part": "head",
-       "size": 1.6
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "folk5"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "At midnight",
-     "place": "plazaEast",
-     "sky": "night",
-     "clock": [
-      12,
-      0
-     ],
-     "cast": [
-      {
-       "who": "me",
-       "face": "happy",
-       "do": "cheer"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "me",
-       "part": "head",
-       "size": 2.5
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "height": "low"
-     }
-    },
-    {
-     "at": "the brightest in history",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "proud",
-       "do": "hips"
-      },
-      {
-       "who": "juno",
-       "at": "right",
-       "face": "happy",
-       "do": "cheer"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "me",
-       "part": "head",
-       "size": 2.5
-      },
-      {
-       "type": "confetti",
-       "at": "brightest",
-       "on": [
-        0,
-        5,
-        0
-       ]
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "height": "low",
-      "angle": -15
-     }
-    },
-    {
-     "at": "The mayor gave us",
-     "place": "townhall",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "proud",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "trophy",
-       "hold": "mayor"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 10
-     }
-    },
-    {
-     "at": "Mine melted.",
-     "place": "townhall",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "sheepish",
-       "do": "shrug"
-      }
-     ],
-     "props": [
-      {
-       "kind": "trophy",
-       "hold": "me"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "me",
-       "part": "head",
-       "size": 1.5
-      },
-      {
-       "type": "puff",
-       "at": "melted",
-       "on": "me",
-       "part": "hand"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Juno cried a little",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "cry",
-       "do": "cry"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "juno"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "I'm not crying",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "sad",
-       "do": "hips"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "juno"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "Then her hair caught",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "angry",
-       "do": "fist"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "fire",
-       "on": "juno",
-       "part": "head",
-       "size": 1.2
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "on": [
-       "juno"
-      ],
-      "angle": 25
-     }
-    },
-    {
-     "at": "because I saw",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "laugh",
-       "do": "point",
-       "look": "juno"
-      },
-      {
-       "who": "juno",
-       "at": "right",
-       "face": "angry",
-       "do": "fist"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "juno",
-       "part": "head",
-       "size": 1.2
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Then the mayor came over",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mayor",
-       "at": "left",
-       "face": "smug",
-       "look": "juno"
-      },
-      {
-       "who": "juno",
-       "at": "right",
-       "face": "smile",
-       "look": "mayor"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "winked at Juno",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "grin",
-       "do": "nod"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mayor"
-      ],
-      "angle": 15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Nice work.",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "grin",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mayor"
-      ],
-      "angle": -10
-     }
-    },
-    {
-     "at": "Same time next year",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "evil",
-       "do": "nod"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "juno"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "Wait. What?",
-     "place": "plaza",
-     "sky": "night",
-     "whoosh": true,
-     "cast": [
-      {
-       "who": "me",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15,
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "the whole thing was Juno's plan",
-     "place": "kitchen",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "evil",
-       "do": "drawDesk"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "at": [
-        0,
-        1.2
-       ],
-       "y": 1,
-       "design": "messy"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "She wrote that insult",
-     "place": "kitchen",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "evil",
-       "do": "laugh"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "juno"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "paid the mayor in toast",
-     "place": "kitchen",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "juno",
-       "at": "left",
-       "face": "smug",
-       "do": "present",
-       "look": "mayor"
-      },
-      {
-       "who": "mayor",
-       "at": "right",
-       "face": "happy",
-       "do": "hold"
-      }
-     ],
-     "props": [
-      {
-       "kind": "loaf",
-       "hold": "mayor",
-       "dy": 0.3
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "She knew",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "juno",
-       "face": "love",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "juno"
-      ],
-      "angle": 10
-     }
-    },
-    {
-     "at": "someone being mean",
-     "place": "plaza",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "happy",
-       "do": "hug",
-       "look": "juno"
-      },
-      {
-       "who": "juno",
-       "at": "right",
-       "face": "love",
-       "do": "hug",
-       "look": "me"
-      }
-     ],
-     "fx": [
-      {
-       "type": "hearts",
-       "at": "mean",
-       "on": "juno",
-       "part": "head"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Her toast is actually",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "wow",
-       "do": "eat"
-      },
-      {
-       "who": "juno",
-       "at": "right",
-       "face": "smug",
-       "do": "hold"
-      }
-     ],
-     "props": [
-      {
-       "kind": "loaf",
-       "hold": "me",
-       "dy": 0.3
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "on": "juno",
-       "part": "head",
-       "size": 0.8
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "a little angry",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "me",
-       "face": "angry",
-       "do": "eat"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "angry",
-       "on": "me",
-       "part": "head",
-       "size": 0.6
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Follow for more towns",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "face": "grin",
-       "do": "point",
-       "then": [
+          "place": "plaza",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "folk0",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "folk0",
+              "part": "head",
+              "size": 1.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
         {
-         "at": "sister",
-         "face": "angry",
-         "do": "fist"
+          "at": "your hair on fire",
+          "place": "plaza",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "folk0",
+              "face": "shout",
+              "do": "angry"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "folk0",
+              "part": "head",
+              "size": 1.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "folk0"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "the calmest kid",
+          "place": "plaza",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "carry the flame",
+          "place": "townhall",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "grin",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "mayor",
+              "design": "stickYou"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mayor"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "I had until sundown",
+          "place": "plazaEast",
+          "clock": [
+            2,
+            0
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "So the whole town",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "crowd": {
+            "n": 9,
+            "where": "around",
+            "face": "evil",
+            "do": "hips"
+          },
+          "cam": {
+            "size": "wide",
+            "on": "crowd"
+          }
+        },
+        {
+          "at": "On purpose.",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Juno ate my birthday cake",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "juno",
+              "at": "left",
+              "face": "evil",
+              "do": "eat",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "smile",
+              "look": "juno"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                -1.4,
+                1.2
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Slowly.",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "evil",
+              "do": "eat"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "juno"
+            ],
+            "angle": 15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "With my fork",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "smug",
+              "do": "eat"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": [
+              "juno"
+            ],
+            "angle": -10
+          }
+        },
+        {
+          "at": "Enjoy your cake",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "nod"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "The teacher gave me",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "at": "board",
+              "face": "evil",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "teacher"
+            },
+            {
+              "kind": "book",
+              "at": [
+                1.2,
+                1.2
+              ],
+              "y": 0,
+              "s": 1.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 10
+          }
+        },
+        {
+          "at": "on a Saturday",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "at": "board",
+              "face": "evil",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "teacher"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "I love learning",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "The baker stepped",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "left",
+              "face": "evil",
+              "do": "kick"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "smile"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Twice.",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "evil",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "baker"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "I said sorry",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "bow"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -10
+          }
+        },
+        {
+          "at": "To him.",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "gasp",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "question",
+              "at": "him",
+              "on": "baker"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "baker"
+            ],
+            "angle": 20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "The fire chief took",
+          "place": "street",
+          "cast": [
+            {
+              "who": "chief",
+              "at": "left",
+              "face": "evil",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bike",
+              "at": [
+                0,
+                1
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          }
+        },
+        {
+          "at": "lamp post",
+          "place": "street",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "gasp",
+              "do": "fall"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bike",
+              "at": [
+                0.8,
+                1
+              ],
+              "ry": 80
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "lamp",
+              "amount": 0.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "nice riding",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "clap"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "The mayor called me",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "left",
+              "face": "evil",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "smile"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Larry",
+              "on": "me",
+              "text": "LARRY?"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "My name isn't",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 10
+          }
+        },
+        {
+          "at": "close enough",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "My hair stayed cold",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "The sun started",
+          "place": "plazaEast",
+          "sky": "dusk",
+          "clock": [
+            5,
+            50
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "The whole town groaned",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "sad",
+              "do": "facepalm"
+            }
+          ],
+          "crowd": {
+            "n": 9,
+            "where": "around",
+            "face": "sad",
+            "do": "facepalm"
+          },
+          "cam": {
+            "size": "wide",
+            "on": "crowd",
+            "height": "low"
+          }
+        },
+        {
+          "at": "Juno's hair was blazing",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "shout",
+              "do": "angry"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "blazing",
+              "on": "juno",
+              "part": "head",
+              "size": 1.8
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "which is sweet",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "juno",
+              "part": "head",
+              "size": 1.8
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "juno"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "Get angry.",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "shout",
+              "do": "fist"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "juno",
+              "part": "head",
+              "size": 2.0
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": [
+              "juno"
+            ],
+            "angle": -10
+          }
+        },
+        {
+          "at": "The mayor sighed",
+          "place": "townhall",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "sad",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sign",
+              "id": "cx",
+              "at": [
+                2.8,
+                -0.6
+              ],
+              "text": [
+                "CANCELLED"
+              ],
+              "color": "#e63946"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10
+          }
+        },
+        {
+          "at": "It said, cancelled",
+          "place": "townhall",
+          "sky": "dusk",
+          "props": [
+            {
+              "kind": "sign",
+              "id": "cx",
+              "at": "center",
+              "text": [
+                "CANCELLED"
+              ],
+              "color": "#e63946",
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": [
+              "prop:cx"
+            ]
+          }
+        },
+        {
+          "at": "Forever.",
+          "place": "townhall",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "sad",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mayor"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "Then he looked at Juno",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "left",
+              "face": "meh",
+              "look": "juno"
+            },
+            {
+              "who": "juno",
+              "at": "right",
+              "face": "angry",
+              "look": "mayor"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "juno",
+              "part": "head",
+              "size": 1.4
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "loud enough",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "smug",
+              "do": "talk"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "wow",
+            "do": "idle"
+          },
+          "cam": {
+            "size": "wide",
+            "on": "crowd",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Your toast is terrible",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "evil",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mayor"
+            ],
+            "angle": 10,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "The whole plaza went quiet",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "crowd": {
+            "n": 9,
+            "where": "around",
+            "face": "gasp",
+            "do": "idle"
+          },
+          "sfx": [
+            {
+              "at": "quiet",
+              "s": "crickets"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "on": "crowd"
+          }
+        },
+        {
+          "at": "Juno looked down",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "sad",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "juno",
+              "part": "head",
+              "size": 1.0,
+              "until": "first"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "juno"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "for the first time ever",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "juno",
+              "part": "head",
+              "size": 0.5
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": [
+              "juno"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "her hair went out",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "cry",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "out",
+              "on": "juno",
+              "part": "above",
+              "color": "#7d828c"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "juno"
+            ],
+            "angle": 15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "Something hot",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "neck",
+                  "face": "worried"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          }
+        },
+        {
+          "at": "My ears went red",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "me",
+              "face": "angry",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "red",
+              "on": "me",
+              "part": "face",
+              "color": "#ff4d4d"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 10
+          }
+        },
+        {
+          "at": "My glasses fogged",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "me",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "fogged",
+              "on": "me",
+              "part": "face",
+              "color": "#dddddd",
+              "size": 0.6
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15
+          }
+        },
+        {
+          "at": "And my hair started",
+          "place": "plaza",
+          "sky": "dusk",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "me",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "smoke",
+              "on": "me",
+              "part": "above",
+              "color": "#7d828c",
+              "size": 1.4
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "height": "low",
+            "angle": 15,
+            "move": "shake"
+          }
+        },
+        {
+          "at": "Want part three?",
+          "place": "plaza",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "on": "me",
+              "part": "above",
+              "color": "#7d828c"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
         }
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "sister",
-       "on": "me",
-       "part": "head",
-       "size": 1.0
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "move": "zoom"
-     }
+      ]
+    },
+    {
+      "part": 3,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, Getting Angry Sets Your Hair On Fire",
+        "rule": "In this town, your hair catches fire when you get angry.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "juno": {
+            "build": "kid",
+            "shirt": "#9d4edd",
+            "front": "star",
+            "frontAcc": "#ffd166",
+            "pants": "#3c096c",
+            "shoes": "#ff006e",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "freckles": 1
+            },
+            "dims": {
+              "legH": 1.5
+            }
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "chief": {
+            "preset": "chief"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "teacher": {
+            "preset": "teacher"
+          }
+        },
+        "captionMerge": [],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "juno": "en-US-AnaNeural",
+          "mayor": "en-US-RogerNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, nobody could make me angry, until the mayor insulted my sister's toast.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "My hair didn't just catch fire. It exploded, like a birthday candle the size of a house.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Biggest flame in town history. The fire chief fainted. The mayor's moustache curled up. The baker started toasting bread on me.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "I grabbed Juno's hand.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Come on. Run.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "excited"
+          },
+          {
+            "text": "Torch Night was back on.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Past the bakery. Down the main street. Around the town hall, three times. Through the field and back.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Every window in town lit up behind us, one by one, like a giant birthday cake.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "People came out of their houses and cheered. Even the angry ones. Especially the angry ones.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "At midnight, Torch Night was officially the brightest in history. The mayor gave us a medal each. Mine melted.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Juno cried a little.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "I'm not crying.",
+            "mood": "love",
+            "pause": 0.1,
+            "speaker": "juno",
+            "pitch": 2,
+            "emotion": "sad"
+          },
+          {
+            "text": "Then her hair caught fire because I saw.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Then the mayor came over, and winked at Juno.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Nice work. Same time next year?",
+            "mood": "sneaky",
+            "pause": 0.1,
+            "speaker": "mayor",
+            "pitch": -3,
+            "emotion": "whisper"
+          },
+          {
+            "text": "Wait. What?",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "surprised"
+          },
+          {
+            "text": "Turns out, the whole thing was Juno's plan. She wrote that insult herself, and paid the mayor in toast.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "She knew the only thing that could make me angry was someone being mean to her.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Her toast is actually amazing. I'm still a little angry about that.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Follow for more towns. And never insult my sister.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "sky": "dusk",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "until the mayor insulted",
+          "place": "plaza",
+          "sky": "dusk",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "evil",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mayor"
+            ],
+            "angle": 10
+          }
+        },
+        {
+          "at": "my sister's toast",
+          "place": "plaza",
+          "sky": "dusk",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "juno"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "My hair didn't just",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "me",
+              "part": "head",
+              "size": 1.0
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "It exploded",
+          "place": "plaza",
+          "sky": "night",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "me",
+              "face": "shout",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "exploded",
+              "on": "me",
+              "part": "head",
+              "size": 3.0
+            },
+            {
+              "type": "flash",
+              "at": "exploded",
+              "amount": 0.6
+            },
+            {
+              "type": "shake",
+              "at": "exploded",
+              "amount": 0.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low",
+            "move": "pull"
+          }
+        },
+        {
+          "at": "the size of a house",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "shout",
+              "do": "angry"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "head",
+              "size": 4.0
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Biggest flame",
+          "place": "plazaEast",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "head",
+              "size": 4.0
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "angle": 15
+          }
+        },
+        {
+          "at": "The fire chief fainted",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "gasp",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "moustache curled up",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mayor"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "The baker started toasting",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "left",
+              "face": "happy",
+              "do": "hold",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "angry",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "baker",
+              "dy": 0.4
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "head",
+              "size": 2.5
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "I grabbed Juno's hand",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "look": "juno"
+            },
+            {
+              "who": "juno",
+              "at": "right",
+              "face": "wow",
+              "look": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "head",
+              "size": 2.5
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Come on. Run.",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "point"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "head",
+              "size": 2.0
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Torch Night was back on",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "to": "offRight",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "head",
+              "size": 2.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "Past the bakery",
+          "place": "bakery",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "head",
+              "size": 2.5
+            },
+            {
+              "type": "speed",
+              "at": "bakery",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 30,
+            "move": "follow"
+          }
+        },
+        {
+          "at": "Down the main street",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "right",
+              "face": "determined",
+              "to": "left",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "head",
+              "size": 2.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "move": "follow"
+          }
+        },
+        {
+          "at": "Around the town hall",
+          "place": "townhall",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "head",
+              "size": 2.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "move": "follow"
+          }
+        },
+        {
+          "at": "three times",
+          "place": "plazaEast",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "head",
+              "size": 2.5
+            },
+            {
+              "type": "label",
+              "at": "three",
+              "on": "me",
+              "text": "x3"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "move": "orbit"
+          }
+        },
+        {
+          "at": "Through the field",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "head",
+              "size": 2.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "move": "follow"
+          }
+        },
+        {
+          "at": "Every window in town",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "pointUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "head",
+              "size": 2.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "one by one",
+          "place": "neighbor",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "wow",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "like a giant birthday cake",
+          "place": "plaza",
+          "sky": "night",
+          "cam": {
+            "size": "xwide",
+            "move": "push"
+          }
+        },
+        {
+          "at": "People came out",
+          "place": "neighbor",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "happy",
+              "do": "cheer"
+            },
+            {
+              "who": "folk4",
+              "at": "right",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Even the angry ones",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "angry",
+              "do": "cheer"
+            }
+          ],
+          "crowd": {
+            "n": 9,
+            "where": "around",
+            "face": "laugh",
+            "do": "cheer"
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "angry",
+              "on": "folk5",
+              "part": "head",
+              "size": 1.0
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "on": "crowd"
+          }
+        },
+        {
+          "at": "Especially the angry",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "shout",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "folk5",
+              "part": "head",
+              "size": 1.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "folk5"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "At midnight",
+          "place": "plazaEast",
+          "sky": "night",
+          "clock": [
+            12,
+            0
+          ],
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "head",
+              "size": 2.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "the brightest in history",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "proud",
+              "do": "hips"
+            },
+            {
+              "who": "juno",
+              "at": "right",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "head",
+              "size": 2.5
+            },
+            {
+              "type": "confetti",
+              "at": "brightest",
+              "on": [
+                0,
+                5,
+                0
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low",
+            "angle": -15
+          }
+        },
+        {
+          "at": "The mayor gave us",
+          "place": "townhall",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "proud",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "trophy",
+              "hold": "mayor"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 10
+          }
+        },
+        {
+          "at": "Mine melted.",
+          "place": "townhall",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "props": [
+            {
+              "kind": "trophy",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "head",
+              "size": 1.5
+            },
+            {
+              "type": "puff",
+              "at": "melted",
+              "on": "me",
+              "part": "hand"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Juno cried a little",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "cry",
+              "do": "cry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "juno"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "I'm not crying",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "sad",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "juno"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "Then her hair caught",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "juno",
+              "part": "head",
+              "size": 1.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": [
+              "juno"
+            ],
+            "angle": 25
+          }
+        },
+        {
+          "at": "because I saw",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "laugh",
+              "do": "point",
+              "look": "juno"
+            },
+            {
+              "who": "juno",
+              "at": "right",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "juno",
+              "part": "head",
+              "size": 1.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Then the mayor came over",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "left",
+              "face": "smug",
+              "look": "juno"
+            },
+            {
+              "who": "juno",
+              "at": "right",
+              "face": "smile",
+              "look": "mayor"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "winked at Juno",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "grin",
+              "do": "nod"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mayor"
+            ],
+            "angle": 15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Nice work.",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "grin",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mayor"
+            ],
+            "angle": -10
+          }
+        },
+        {
+          "at": "Same time next year",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "evil",
+              "do": "nod"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "juno"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "Wait. What?",
+          "place": "plaza",
+          "sky": "night",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "the whole thing was Juno's plan",
+          "place": "kitchen",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "evil",
+              "do": "drawDesk"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "at": [
+                0,
+                1.2
+              ],
+              "y": 1,
+              "design": "messy"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "She wrote that insult",
+          "place": "kitchen",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "evil",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "juno"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "paid the mayor in toast",
+          "place": "kitchen",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "juno",
+              "at": "left",
+              "face": "smug",
+              "do": "present",
+              "look": "mayor"
+            },
+            {
+              "who": "mayor",
+              "at": "right",
+              "face": "happy",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "mayor",
+              "dy": 0.3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "She knew",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "love",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "juno"
+            ],
+            "angle": 10
+          }
+        },
+        {
+          "at": "someone being mean",
+          "place": "plaza",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "do": "hug",
+              "look": "juno"
+            },
+            {
+              "who": "juno",
+              "at": "right",
+              "face": "love",
+              "do": "hug",
+              "look": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "mean",
+              "on": "juno",
+              "part": "head"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Her toast is actually",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "wow",
+              "do": "eat"
+            },
+            {
+              "who": "juno",
+              "at": "right",
+              "face": "smug",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me",
+              "dy": 0.3
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "juno",
+              "part": "head",
+              "size": 0.8
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "a little angry",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "angry",
+              "do": "eat"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "angry",
+              "on": "me",
+              "part": "head",
+              "size": 0.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "then": [
+                {
+                  "at": "sister",
+                  "face": "angry",
+                  "do": "fist"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "sister",
+              "on": "me",
+              "part": "head",
+              "size": 1.0
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

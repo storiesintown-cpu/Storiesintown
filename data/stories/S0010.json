@@ -545,14 +545,14 @@
           "cast": [
             {
               "who": "girl",
-              "at": "left",
+              "at": "right",
               "face": "angry",
               "do": "hips",
               "look": "mayor"
             },
             {
               "who": "mayor",
-              "at": "right",
+              "at": "front",
               "face": "sheepish",
               "do": "hold",
               "look": "girl"
@@ -794,7 +794,7 @@
           "cast": [
             {
               "who": "dad",
-              "at": "left",
+              "at": "front",
               "face": "sad",
               "do": "present"
             },
@@ -952,7 +952,7 @@
           "cast": [
             {
               "who": "girl",
-              "at": "left",
+              "at": "front",
               "face": "meh",
               "do": "hold",
               "look": "dad"
@@ -983,7 +983,7 @@
           "cast": [
             {
               "who": "girl",
-              "at": "left",
+              "at": "front",
               "face": "angry",
               "do": "point",
               "look": "right"

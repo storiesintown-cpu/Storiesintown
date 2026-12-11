@@ -1,1593 +1,1593 @@
 {
- "id": "S0016",
- "engine": "kit",
- "rule": "In this town, every time you sneeze, something nearby vanishes.",
- "title": "In this town, every sneeze makes something vanish",
- "description": "Sneeze and something disappears. I have the worst allergies in town, and a thief who smelled like flowers.",
- "hashtags": [
-  "#sneeze",
-  "#allergies",
-  "#thief",
-  "#lostandfound",
-  "#bestfriend"
- ],
- "parts": [
-  {
-   "part": 1,
-   "parts": 1,
-   "story": {
-    "title": "In This Town, Every Sneeze Makes Something Vanish",
-    "rule": "In this town, every time you sneeze, something nearby vanishes.",
-    "cast": {
-     "me": {
-      "build": "kid",
-      "shirt": "#f77f00",
-      "front": "hoodie",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#ffffff",
-      "skin": "#f1c27d",
-      "hair": "messy",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "glasses": "#111111",
-       "freckles": 1
-      }
-     },
-     "kip": {
-      "build": "kid",
-      "shirt": "#3a86ff",
-      "front": "stripes",
-      "frontAcc": "#ffbe0b",
-      "pants": "#8338ec",
-      "shoes": "#ffbe0b",
-      "skin": "#e0ac69",
-      "hair": "fringe",
-      "hairColor": "#f4d35e",
-      "faceStyle": {
-       "blush": 1
-      }
-     },
-     "thief": {
-      "build": "tall",
-      "shirt": "#22223b",
-      "front": "stripes",
-      "frontAcc": "#f2e9e4",
-      "pants": "#22223b",
-      "shoes": "#111111",
-      "skin": "#c68642",
-      "hair": "short",
-      "hairColor": "#111111",
-      "hat": "cap",
-      "hatColor": "#111111",
-      "faceStyle": {
-       "mustache": "#111111"
-      }
-     },
-     "mayor": {
-      "preset": "mayor"
-     },
-     "chief": {
-      "preset": "chief"
-     },
-     "baker": {
-      "preset": "baker"
-     },
-     "jeweler": {
-      "preset": "jeweler"
-     },
-     "theo": {
-      "preset": "theo"
-     }
-    },
-    "captionMerge": [
-     [
-      "nineteen eighty-eight",
-      "1988"
-     ]
-    ],
-    "tail": 0.9,
-    "music": "fun",
-    "voices": {
-     "kip": "en-US-AnaNeural",
-     "thief": "en-US-EricNeural"
-    },
-    "paragraphs": [
-     {
-      "text": "In this town, every time you sneeze, something nearby vanishes.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "Sneeze in class? There goes your homework. Sneeze at dinner? Bye-bye, cake.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "Sneeze on a first date? Enjoy dinner alone.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "In nineteen eighty-eight, the mayor sneezed so hard, his car vanished. And his hat. And his left shoe.",
-      "mood": "flashback",
-      "pause": 0.1
-     },
-     {
-      "text": "So flowers are banned. Pepper is illegal. And the jewel shop keeps its gold in sneeze-proof boxes. When the baker gets a cold, the whole bakery closes. Mostly because the bread is gone.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "And me? Worst allergies in town. I've lost four bikes, two hats, and my little brother. Briefly.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "My best friend Kip always has whatever you lost.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "I'm just lucky.",
-      "mood": "light",
-      "pause": 0.1,
-      "speaker": "kip",
-      "pitch": 2,
-      "emotion": "proud"
-     },
-     {
-      "text": "Lost your ball? Kip has it. Lost your homework? Kip has it, and it's done.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "Then one night, a thief stole a bag of gold from the jewel shop.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "The fire chief chased him. Too slow. The mayor blocked the road. He went around. The baker threw bread. Missed.",
-      "mood": "chaos",
-      "pause": 0.1
-     },
-     {
-      "text": "Then he ran right past me.",
-      "mood": "hush",
-      "pause": 0.1
-     },
-     {
-      "text": "Out of my way, kid.",
-      "mood": "hush",
-      "pause": 0.1,
-      "speaker": "thief",
-      "pitch": -4,
-      "emotion": "angry"
-     },
-     {
-      "text": "And he smelled like flowers. My nose twitched. My eyes watered.",
-      "mood": "hush",
-      "pause": 0.1
-     },
-     {
-      "text": "Ah... ah... achoo.",
-      "mood": "wonder",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "shout"
-     },
-     {
-      "text": "The biggest sneeze of my life. The gold vanished right out of his hands. So did his shoes.",
-      "mood": "wonder",
-      "pause": 0.1
-     },
-     {
-      "text": "The next morning, Kip walked into the jewel shop with the gold.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "Lucky, I guess.",
-      "mood": "light",
-      "pause": 0.1,
-      "speaker": "kip",
-      "pitch": 2,
-      "emotion": "deadpan"
-     },
-     {
-      "text": "Turns out, everything this town ever sneezed lands in Kip's bedroom. Including the mayor's car.",
-      "mood": "love",
-      "pause": 0.1
-     },
-     {
-      "text": "Follow for more towns. And Kip, I want my bikes back.",
-      "mood": "ending",
-      "pause": 0.1
-     }
-    ]
-   },
-   "shots": [
+  "id": "S0016",
+  "engine": "kit",
+  "rule": "In this town, every time you sneeze, something nearby vanishes.",
+  "title": "In this town, every sneeze makes something vanish",
+  "description": "Sneeze and something disappears. I have the worst allergies in town, and a thief who smelled like flowers.",
+  "hashtags": [
+    "#sneeze",
+    "#allergies",
+    "#thief",
+    "#lostandfound",
+    "#bestfriend"
+  ],
+  "parts": [
     {
-     "place": "plaza",
-     "extras": 4,
-     "cam": {
-      "size": "xwide",
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "every time you sneeze",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk0",
-       "at": "left",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "props": [
-      {
-       "kind": "ball",
-       "at": [
-        1.8,
-        1
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "sneeze",
-       "on": "folk0",
-       "part": "face"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "something nearby vanishes",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk0",
-       "at": "left",
-       "face": "wow",
-       "do": "point",
-       "look": "right"
-      }
-     ],
-     "props": [
-      {
-       "kind": "ball",
-       "id": "b",
-       "at": [
-        1.8,
-        1
-       ],
-       "vanish": "vanishes",
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "vanish",
-       "at": "vanishes",
-       "on": "prop:b"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Sneeze in class?",
-     "place": "classroom",
-     "cast": [
-      {
-       "who": "folk9",
-       "at": "center",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "id": "hw",
-       "hold": "folk9",
-       "design": "messy",
-       "vanish": "goes"
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "Sneeze",
-       "on": "folk9",
-       "part": "face"
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, Every Sneeze Makes Something Vanish",
+        "rule": "In this town, every time you sneeze, something nearby vanishes.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "kip": {
+            "build": "kid",
+            "shirt": "#3a86ff",
+            "front": "stripes",
+            "frontAcc": "#ffbe0b",
+            "pants": "#8338ec",
+            "shoes": "#ffbe0b",
+            "skin": "#e0ac69",
+            "hair": "fringe",
+            "hairColor": "#f4d35e",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "thief": {
+            "build": "tall",
+            "shirt": "#22223b",
+            "front": "stripes",
+            "frontAcc": "#f2e9e4",
+            "pants": "#22223b",
+            "shoes": "#111111",
+            "skin": "#c68642",
+            "hair": "short",
+            "hairColor": "#111111",
+            "hat": "cap",
+            "hatColor": "#111111",
+            "faceStyle": {
+              "mustache": "#111111"
+            }
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "chief": {
+            "preset": "chief"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "jeweler": {
+            "preset": "jeweler"
+          },
+          "theo": {
+            "preset": "theo"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty-eight",
+            "1988"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "fun",
+        "voices": {
+          "kip": "en-US-AnaNeural",
+          "thief": "en-US-EricNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, every time you sneeze, something nearby vanishes.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Sneeze in class? There goes your homework. Sneeze at dinner? Bye-bye, cake.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Sneeze on a first date? Enjoy dinner alone.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen eighty-eight, the mayor sneezed so hard, his car vanished. And his hat. And his left shoe.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "So flowers are banned. Pepper is illegal. And the jewel shop keeps its gold in sneeze-proof boxes. When the baker gets a cold, the whole bakery closes. Mostly because the bread is gone.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? Worst allergies in town. I've lost four bikes, two hats, and my little brother. Briefly.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "My best friend Kip always has whatever you lost.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "I'm just lucky.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "kip",
+            "pitch": 2,
+            "emotion": "proud"
+          },
+          {
+            "text": "Lost your ball? Kip has it. Lost your homework? Kip has it, and it's done.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Then one night, a thief stole a bag of gold from the jewel shop.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "The fire chief chased him. Too slow. The mayor blocked the road. He went around. The baker threw bread. Missed.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Then he ran right past me.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Out of my way, kid.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "thief",
+            "pitch": -4,
+            "emotion": "angry"
+          },
+          {
+            "text": "And he smelled like flowers. My nose twitched. My eyes watered.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Ah... ah... achoo.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "shout"
+          },
+          {
+            "text": "The biggest sneeze of my life. The gold vanished right out of his hands. So did his shoes.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "The next morning, Kip walked into the jewel shop with the gold.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Lucky, I guess.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "kip",
+            "pitch": 2,
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Turns out, everything this town ever sneezed lands in Kip's bedroom. Including the mayor's car.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Follow for more towns. And Kip, I want my bikes back.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
       },
-      {
-       "type": "vanish",
-       "at": "goes",
-       "on": "prop:hw"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Sneeze at dinner?",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "folk11",
-       "at": "left",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "props": [
-      {
-       "kind": "cake",
-       "id": "ck",
-       "at": [
-        1.4,
-        1
-       ],
-       "vanish": "Bye-bye",
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "Sneeze",
-       "on": "folk11",
-       "part": "face"
-      },
-      {
-       "type": "vanish",
-       "at": "Bye-bye",
-       "on": "prop:ck"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Sneeze on a first date",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "folk2",
-       "at": "left",
-       "face": "love",
-       "do": "idle",
-       "look": "folk7"
-      },
-      {
-       "who": "folk7",
-       "at": "right",
-       "face": "love",
-       "do": "idle",
-       "look": "folk2",
-       "then": [
+      "shots": [
         {
-         "at": "date",
-         "face": "gasp",
-         "do": "shock"
-        }
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "date",
-       "on": "folk7",
-       "part": "face"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Enjoy dinner alone",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "folk2",
-       "at": "left",
-       "face": "love",
-       "do": "idle",
-       "look": "folk7",
-       "then": [
+          "place": "plaza",
+          "extras": 4,
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
         {
-         "at": "alone",
-         "face": "sad",
-         "do": "shrug"
-        }
-       ]
-      },
-      {
-       "who": "folk7",
-       "at": "right",
-       "face": "love",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "vanish",
-       "at": "Enjoy",
-       "on": "folk7"
-      },
-      {
-       "type": "puff",
-       "at": "Enjoy",
-       "on": "folk7",
-       "part": "body"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "In nineteen eighty-eight",
-     "place": "street",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "mayor",
-       "at": "left",
-       "face": "proud",
-       "do": "hips"
-      }
-     ],
-     "props": [
-      {
-       "kind": "car",
-       "id": "car",
-       "at": [
-        2,
-        0.6
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "sneezed so hard",
-     "place": "street",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "mayor",
-       "at": "left",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "props": [
-      {
-       "kind": "car",
-       "id": "car",
-       "at": [
-        2,
-        0.6
-       ],
-       "vanish": "vanished",
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "sneezed",
-       "on": "mayor",
-       "part": "face"
-      },
-      {
-       "type": "vanish",
-       "at": "vanished",
-       "on": "prop:car"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "And his hat",
-     "place": "street",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "sad",
-       "do": "facepalm"
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "hat",
-       "on": "mayor",
-       "part": "head"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mayor"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "And his left shoe",
-     "place": "street",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "meh",
-       "do": "shrug"
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "shoe",
-       "on": "mayor",
-       "part": "feet"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "height": "low",
-      "angle": -15
-     }
-    },
-    {
-     "at": "So flowers are banned",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk4",
-       "face": "meh",
-       "do": "no"
-      }
-     ],
-     "props": [
-      {
-       "kind": "sign",
-       "id": "s",
-       "at": [
-        2.4,
-        1
-       ],
-       "text": [
-        "NO FLOWERS"
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Pepper is illegal",
-     "place": "shopIn",
-     "cast": [
-      {
-       "who": "shop",
-       "at": "counter",
-       "face": "smug",
-       "do": "no"
-      }
-     ],
-     "props": [
-      {
-       "kind": "sign",
-       "id": "p",
-       "at": [
-        2.4,
-        0.4
-       ],
-       "text": [
-        "NO PEPPER"
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "And the jewel shop",
-     "place": "jewelIn",
-     "cast": [
-      {
-       "who": "jeweler",
-       "at": "counter",
-       "face": "proud",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "lockbox",
-       "at": [
-        0,
-        1.4
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "sneeze-proof boxes",
-     "place": "jewelIn",
-     "cast": [
-      {
-       "who": "jeweler",
-       "at": "counter",
-       "face": "smug",
-       "do": "nod"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "jeweler"
-      ],
-      "angle": -20,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "When the baker gets a cold",
-     "place": "bakeryIn",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "counter",
-       "face": "sad",
-       "do": "idle",
-       "then": [
+          "at": "every time you sneeze",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk0",
+              "at": "left",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "ball",
+              "at": [
+                1.8,
+                1
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sneeze",
+              "on": "folk0",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
         {
-         "at": "closes",
-         "face": "gasp",
-         "do": "shock"
-        }
-       ]
-      }
-     ],
-     "props": [
-      {
-       "kind": "loaf",
-       "id": "l",
-       "at": [
-        1.2,
-        0.6
-       ],
-       "y": 1
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "closes",
-       "on": "baker",
-       "part": "face"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 10
-     }
-    },
-    {
-     "at": "Mostly because",
-     "place": "bakeryIn",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "counter",
-       "face": "cry",
-       "do": "shrug"
-      }
-     ],
-     "props": [
-      {
-       "kind": "loaf",
-       "id": "l2",
-       "hold": "baker",
-       "vanish": "gone"
-      }
-     ],
-     "fx": [
-      {
-       "type": "vanish",
-       "at": "gone",
-       "on": "prop:l2"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "baker"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "And me?",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "face": "meh",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "me",
-       "on": "me",
-       "part": "face"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Worst allergies",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "face": "sad",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "allergies",
-       "on": "me",
-       "part": "face"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20
-     }
-    },
-    {
-     "at": "I've lost four bikes",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "meh",
-       "do": "shrug"
-      }
-     ],
-     "props": [
-      {
-       "kind": "bike",
-       "id": "bk",
-       "at": [
-        1.6,
-        1
-       ],
-       "vanish": "bikes",
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "vanish",
-       "at": "bikes",
-       "on": "prop:bk"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "two hats",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "face": "gasp",
-       "do": "facepalm"
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "hats",
-       "on": "me",
-       "part": "head"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15
-     }
-    },
-    {
-     "at": "and my little brother",
-     "place": "living",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "gasp",
-       "do": "shock"
-      },
-      {
-       "who": "theo",
-       "at": "right",
-       "face": "happy",
-       "do": "wave"
-      }
-     ],
-     "fx": [
-      {
-       "type": "vanish",
-       "at": "brother",
-       "on": "theo"
-      },
-      {
-       "type": "puff",
-       "at": "brother",
-       "on": "me",
-       "part": "face"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "My best friend Kip",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "smile",
-       "look": "kip"
-      },
-      {
-       "who": "kip",
-       "at": "right",
-       "face": "happy",
-       "do": "wave"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "I'm just lucky",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "kip",
-       "face": "smug",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "kip"
-      ],
-      "angle": -15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Lost your ball?",
-     "place": "school",
-     "cast": [
-      {
-       "who": "folk5",
-       "at": "left",
-       "face": "sad",
-       "do": "shrug"
-      },
-      {
-       "who": "kip",
-       "at": "right",
-       "face": "grin",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "ball",
-       "hold": "kip"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Lost your homework?",
-     "place": "classroom",
-     "cast": [
-      {
-       "who": "folk9",
-       "at": "left",
-       "face": "worried",
-       "do": "think"
-      },
-      {
-       "who": "kip",
-       "at": "right",
-       "face": "grin",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "hold": "kip",
-       "design": "smiley"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "and it's done",
-     "place": "classroom",
-     "cast": [
-      {
-       "who": "kip",
-       "face": "proud",
-       "do": "nod"
-      }
-     ],
-     "fx": [
-      {
-       "type": "sparkle",
-       "at": "done",
-       "on": "kip",
-       "part": "above"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "kip"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "Then one night",
-     "place": "jewelShop",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "thief",
-       "at": "door",
-       "face": "evil",
-       "do": "sneak"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "stole a bag of gold",
-     "place": "jewelShop",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "thief",
-       "face": "evil",
-       "do": "carry"
-      }
-     ],
-     "props": [
-      {
-       "kind": "bag",
-       "id": "gold",
-       "hold": "thief",
-       "text": [
-        "GOLD"
-       ],
-       "dy": 0.3
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "The fire chief chased",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "chief",
-       "at": "left",
-       "face": "determined",
-       "to": "right",
-       "move": "run"
-      }
-     ],
-     "fx": [
-      {
-       "type": "speed",
-       "at": "chased",
-       "on": "chief"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 30,
-      "move": "follow"
-     }
-    },
-    {
-     "at": "Too slow.",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "chief",
-       "face": "sad",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "chief"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "The mayor blocked",
-     "place": "plazaSouth",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "determined",
-       "do": "hips"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20
-     }
-    },
-    {
-     "at": "He went around",
-     "place": "plazaSouth",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mayor",
-       "at": "front",
-       "face": "gasp",
-       "do": "shock"
-      },
-      {
-       "who": "thief",
-       "at": "backLeft",
-       "face": "evil",
-       "do": "carry",
-       "to": "backRight",
-       "move": "run"
-      }
-     ],
-     "props": [
-      {
-       "kind": "bag",
-       "id": "gold",
-       "hold": "thief",
-       "text": [
-        "GOLD"
-       ],
-       "dy": 0.3
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": 20
-     }
-    },
-    {
-     "at": "The baker threw bread",
-     "place": "bakery",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "baker",
-       "face": "angry",
-       "do": "throw",
-       "then": [
+          "at": "something nearby vanishes",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk0",
+              "at": "left",
+              "face": "wow",
+              "do": "point",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "kind": "ball",
+              "id": "b",
+              "at": [
+                1.8,
+                1
+              ],
+              "vanish": "vanishes",
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "vanishes",
+              "on": "prop:b"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
         {
-         "at": "Missed",
-         "face": "sad",
-         "do": "facepalm"
-        }
-       ]
-      }
-     ],
-     "props": [
-      {
-       "kind": "loaf",
-       "hold": "baker"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Then he ran right past me",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "worried",
-       "look": "thief"
-      },
-      {
-       "who": "thief",
-       "at": "right",
-       "face": "evil",
-       "do": "carry"
-      }
-     ],
-     "props": [
-      {
-       "kind": "bag",
-       "id": "gold",
-       "hold": "thief",
-       "text": [
-        "GOLD"
-       ],
-       "dy": 0.3
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Out of my way",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "thief",
-       "face": "angry",
-       "do": "point",
-       "look": "me"
-      }
-     ],
-     "props": [
-      {
-       "kind": "bag",
-       "id": "gold",
-       "hold": "thief",
-       "text": [
-        "GOLD"
-       ],
-       "dy": 0.3
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "thief"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "smelled like flowers",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "worried",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "twinkle",
-       "at": "flowers",
-       "on": "me",
-       "part": "face",
-       "color": "#ff8fab"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push"
-     }
-    },
-    {
-     "at": "My nose twitched",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "worried",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "angle": -10
-     }
-    },
-    {
-     "at": "My eyes watered",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "cry",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Ah",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "worried",
-       "do": "idle",
-       "then": [
+          "at": "Sneeze in class?",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "folk9",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "id": "hw",
+              "hold": "folk9",
+              "design": "messy",
+              "vanish": "goes"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "Sneeze",
+              "on": "folk9",
+              "part": "face"
+            },
+            {
+              "type": "vanish",
+              "at": "goes",
+              "on": "prop:hw"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
         {
-         "at": "achoo",
-         "face": "shout",
-         "do": "shock"
-        }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -25,
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "The biggest sneeze",
-     "place": "street",
-     "sky": "night",
-     "whoosh": true,
-     "cast": [
-      {
-       "who": "me",
-       "face": "shout",
-       "do": "shock"
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "biggest",
-       "on": "me",
-       "part": "face",
-       "size": 3
-      },
-      {
-       "type": "flash",
-       "at": "biggest",
-       "amount": 0.5
-      },
-      {
-       "type": "shake",
-       "at": "biggest",
-       "amount": 0.8
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "height": "low",
-      "angle": -15,
-      "move": "shake"
-     }
-    },
-    {
-     "at": "The gold vanished",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "thief",
-       "face": "gasp",
-       "do": "carry"
-      }
-     ],
-     "props": [
-      {
-       "kind": "bag",
-       "id": "gold",
-       "hold": "thief",
-       "text": [
-        "GOLD"
-       ],
-       "dy": 0.3,
-       "vanish": "vanished"
-      }
-     ],
-     "fx": [
-      {
-       "type": "vanish",
-       "at": "vanished",
-       "on": "prop:gold"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "So did his shoes",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "thief",
-       "face": "scared",
-       "do": "scared"
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "shoes",
-       "on": "thief",
-       "part": "feet"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "height": "low",
-      "angle": -15
-     }
-    },
-    {
-     "at": "The next morning",
-     "place": "jewelIn",
-     "sky": "room",
-     "cast": [
-      {
-       "who": "jeweler",
-       "at": "counter",
-       "face": "sad",
-       "do": "idle"
-      },
-      {
-       "who": "kip",
-       "at": "left",
-       "face": "happy",
-       "do": "carry"
-      }
-     ],
-     "props": [
-      {
-       "kind": "bag",
-       "id": "gold",
-       "hold": "kip",
-       "text": [
-        "GOLD"
-       ],
-       "dy": 0.3
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Lucky, I guess",
-     "place": "jewelIn",
-     "cast": [
-      {
-       "who": "kip",
-       "face": "smug",
-       "do": "shrug"
-      }
-     ],
-     "props": [
-      {
-       "kind": "bag",
-       "id": "gold",
-       "hold": "kip",
-       "text": [
-        "GOLD"
-       ],
-       "dy": 0.3
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "kip"
-      ],
-      "angle": -15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Turns out, everything",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "kip",
-       "at": "left",
-       "face": "grin",
-       "do": "hips"
-      }
-     ],
-     "props": [
-      {
-       "kind": "bike",
-       "at": [
-        1.6,
-        0.6
-       ]
-      },
-      {
-       "kind": "bike",
-       "at": [
-        2.4,
-        -0.4
-       ]
-      },
-      {
-       "kind": "ball",
-       "at": [
-        0.6,
-        1.4
-       ]
-      },
-      {
-       "kind": "cake",
-       "at": [
-        -2.2,
-        0.8
-       ]
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Including the mayor's car",
-     "place": "bedroom",
-     "whoosh": true,
-     "cast": [
-      {
-       "who": "kip",
-       "at": "left",
-       "face": "smug",
-       "do": "shrug"
-      }
-     ],
-     "props": [
-      {
-       "kind": "car",
-       "at": [
-        1.6,
-        -0.2
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Follow for more towns",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "face": "grin",
-       "do": "point",
-       "then": [
+          "at": "Sneeze at dinner?",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk11",
+              "at": "front",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "id": "ck",
+              "at": [
+                1.4,
+                1
+              ],
+              "vanish": "Bye-bye",
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "Sneeze",
+              "on": "folk11",
+              "part": "face"
+            },
+            {
+              "type": "vanish",
+              "at": "Bye-bye",
+              "on": "prop:ck"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
         {
-         "at": "Kip",
-         "face": "angry",
-         "do": "hips"
+          "at": "Sneeze on a first date",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "front",
+              "face": "love",
+              "do": "idle",
+              "look": "folk7"
+            },
+            {
+              "who": "folk7",
+              "at": "right",
+              "face": "love",
+              "do": "idle",
+              "look": "folk2",
+              "then": [
+                {
+                  "at": "date",
+                  "face": "gasp",
+                  "do": "shock"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "date",
+              "on": "folk7",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Enjoy dinner alone",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "front",
+              "face": "love",
+              "do": "idle",
+              "look": "folk7",
+              "then": [
+                {
+                  "at": "alone",
+                  "face": "sad",
+                  "do": "shrug"
+                }
+              ]
+            },
+            {
+              "who": "folk7",
+              "at": "right",
+              "face": "love",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "Enjoy",
+              "on": "folk7"
+            },
+            {
+              "type": "puff",
+              "at": "Enjoy",
+              "on": "folk7",
+              "part": "body"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "In nineteen eighty-eight",
+          "place": "street",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "left",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "props": [
+            {
+              "kind": "car",
+              "id": "car",
+              "at": [
+                2,
+                0.6
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "sneezed so hard",
+          "place": "street",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "left",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "car",
+              "id": "car",
+              "at": [
+                2,
+                0.6
+              ],
+              "vanish": "vanished",
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sneezed",
+              "on": "mayor",
+              "part": "face"
+            },
+            {
+              "type": "vanish",
+              "at": "vanished",
+              "on": "prop:car"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "And his hat",
+          "place": "street",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "sad",
+              "do": "facepalm"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "hat",
+              "on": "mayor",
+              "part": "head"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mayor"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "And his left shoe",
+          "place": "street",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "shoe",
+              "on": "mayor",
+              "part": "feet"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low",
+            "angle": -15
+          }
+        },
+        {
+          "at": "So flowers are banned",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk4",
+              "face": "meh",
+              "do": "no"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sign",
+              "id": "s",
+              "at": [
+                2.4,
+                1
+              ],
+              "text": [
+                "NO FLOWERS"
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Pepper is illegal",
+          "place": "shopIn",
+          "cast": [
+            {
+              "who": "shop",
+              "at": "counter",
+              "face": "smug",
+              "do": "no"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sign",
+              "id": "p",
+              "at": [
+                2.4,
+                0.4
+              ],
+              "text": [
+                "NO PEPPER"
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "And the jewel shop",
+          "place": "jewelIn",
+          "cast": [
+            {
+              "who": "jeweler",
+              "at": "counter",
+              "face": "proud",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "lockbox",
+              "at": [
+                0,
+                1.4
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "sneeze-proof boxes",
+          "place": "jewelIn",
+          "cast": [
+            {
+              "who": "jeweler",
+              "at": "counter",
+              "face": "smug",
+              "do": "nod"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "jeweler"
+            ],
+            "angle": -20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "When the baker gets a cold",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "sad",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "closes",
+                  "face": "gasp",
+                  "do": "shock"
+                }
+              ]
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "id": "l",
+              "at": [
+                1.2,
+                0.6
+              ],
+              "y": 1
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "closes",
+              "on": "baker",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 10
+          }
+        },
+        {
+          "at": "Mostly because",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "cry",
+              "do": "shrug"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "id": "l2",
+              "hold": "baker",
+              "vanish": "gone"
+            }
+          ],
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "gone",
+              "on": "prop:l2"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "baker"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "me",
+              "on": "me",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Worst allergies",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "allergies",
+              "on": "me",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "I've lost four bikes",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bike",
+              "id": "bk",
+              "at": [
+                1.6,
+                1
+              ],
+              "vanish": "bikes",
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "bikes",
+              "on": "prop:bk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "two hats",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "facepalm"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "hats",
+              "on": "me",
+              "part": "head"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "and my little brother",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "gasp",
+              "do": "shock"
+            },
+            {
+              "who": "theo",
+              "at": "right",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "brother",
+              "on": "theo"
+            },
+            {
+              "type": "puff",
+              "at": "brother",
+              "on": "me",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "My best friend Kip",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smile",
+              "look": "kip"
+            },
+            {
+              "who": "kip",
+              "at": "right",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "I'm just lucky",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "kip",
+              "face": "smug",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "kip"
+            ],
+            "angle": -15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Lost your ball?",
+          "place": "school",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "left",
+              "face": "sad",
+              "do": "shrug"
+            },
+            {
+              "who": "kip",
+              "at": "right",
+              "face": "grin",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "ball",
+              "hold": "kip"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Lost your homework?",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "folk9",
+              "at": "front",
+              "face": "worried",
+              "do": "think"
+            },
+            {
+              "who": "kip",
+              "at": "right",
+              "face": "grin",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "kip",
+              "design": "smiley"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "and it's done",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "kip",
+              "face": "proud",
+              "do": "nod"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "done",
+              "on": "kip",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "kip"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "Then one night",
+          "place": "jewelShop",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "thief",
+              "at": "door",
+              "face": "evil",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "stole a bag of gold",
+          "place": "jewelShop",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "thief",
+              "face": "evil",
+              "do": "carry"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "id": "gold",
+              "hold": "thief",
+              "text": [
+                "GOLD"
+              ],
+              "dy": 0.3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "The fire chief chased",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "chief",
+              "at": "left",
+              "face": "determined",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "chased",
+              "on": "chief"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 30,
+            "move": "follow"
+          }
+        },
+        {
+          "at": "Too slow.",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "chief"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "The mayor blocked",
+          "place": "plazaSouth",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "determined",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "He went around",
+          "place": "plazaSouth",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "front",
+              "face": "gasp",
+              "do": "shock"
+            },
+            {
+              "who": "thief",
+              "at": "backLeft",
+              "face": "evil",
+              "do": "carry",
+              "to": "backRight",
+              "move": "run"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "id": "gold",
+              "hold": "thief",
+              "text": [
+                "GOLD"
+              ],
+              "dy": 0.3
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          }
+        },
+        {
+          "at": "The baker threw bread",
+          "place": "bakery",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "angry",
+              "do": "throw",
+              "then": [
+                {
+                  "at": "Missed",
+                  "face": "sad",
+                  "do": "facepalm"
+                }
+              ]
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "baker"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Then he ran right past me",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "look": "thief"
+            },
+            {
+              "who": "thief",
+              "at": "right",
+              "face": "evil",
+              "do": "carry"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "id": "gold",
+              "hold": "thief",
+              "text": [
+                "GOLD"
+              ],
+              "dy": 0.3
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Out of my way",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "thief",
+              "face": "angry",
+              "do": "point",
+              "look": "me"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "id": "gold",
+              "hold": "thief",
+              "text": [
+                "GOLD"
+              ],
+              "dy": 0.3
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "thief"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "smelled like flowers",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "flowers",
+              "on": "me",
+              "part": "face",
+              "color": "#ff8fab"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          }
+        },
+        {
+          "at": "My nose twitched",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -10
+          }
+        },
+        {
+          "at": "My eyes watered",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "cry",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Ah",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "achoo",
+                  "face": "shout",
+                  "do": "shock"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -25,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "The biggest sneeze",
+          "place": "street",
+          "sky": "night",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "me",
+              "face": "shout",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "biggest",
+              "on": "me",
+              "part": "face",
+              "size": 3
+            },
+            {
+              "type": "flash",
+              "at": "biggest",
+              "amount": 0.5
+            },
+            {
+              "type": "shake",
+              "at": "biggest",
+              "amount": 0.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low",
+            "angle": -15,
+            "move": "shake"
+          }
+        },
+        {
+          "at": "The gold vanished",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "thief",
+              "face": "gasp",
+              "do": "carry"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "id": "gold",
+              "hold": "thief",
+              "text": [
+                "GOLD"
+              ],
+              "dy": 0.3,
+              "vanish": "vanished"
+            }
+          ],
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "vanished",
+              "on": "prop:gold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "So did his shoes",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "thief",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "shoes",
+              "on": "thief",
+              "part": "feet"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low",
+            "angle": -15
+          }
+        },
+        {
+          "at": "The next morning",
+          "place": "jewelIn",
+          "sky": "room",
+          "cast": [
+            {
+              "who": "jeweler",
+              "at": "counter",
+              "face": "sad",
+              "do": "idle"
+            },
+            {
+              "who": "kip",
+              "at": "left",
+              "face": "happy",
+              "do": "carry"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "id": "gold",
+              "hold": "kip",
+              "text": [
+                "GOLD"
+              ],
+              "dy": 0.3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Lucky, I guess",
+          "place": "jewelIn",
+          "cast": [
+            {
+              "who": "kip",
+              "face": "smug",
+              "do": "shrug"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "id": "gold",
+              "hold": "kip",
+              "text": [
+                "GOLD"
+              ],
+              "dy": 0.3
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "kip"
+            ],
+            "angle": -15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Turns out, everything",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "kip",
+              "at": "front",
+              "face": "grin",
+              "do": "hips"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bike",
+              "at": [
+                1.6,
+                0.6
+              ]
+            },
+            {
+              "kind": "bike",
+              "at": [
+                2.4,
+                -0.4
+              ]
+            },
+            {
+              "kind": "ball",
+              "at": [
+                0.6,
+                1.4
+              ]
+            },
+            {
+              "kind": "cake",
+              "at": [
+                -2.2,
+                0.8
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Including the mayor's car",
+          "place": "bedroom",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "kip",
+              "at": "left",
+              "face": "smug",
+              "do": "shrug"
+            }
+          ],
+          "props": [
+            {
+              "kind": "car",
+              "at": [
+                1.6,
+                -0.2
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "then": [
+                {
+                  "at": "Kip",
+                  "face": "angry",
+                  "do": "hips"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
         }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "move": "zoom"
-     }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

@@ -136,6 +136,13 @@ Load `stories-in-town` (channel rules), `short-drama-hook-engineering` (hooks an
 brief on length or file format, this brief wins: the engine needs these exact formats, and every video must pass one minute.
 Series parts get a "PART x/y" label on screen automatically: don't add it yourself.
 
+## Layout check
+
+`python -m pipeline.validate --fix data/stories/<id>.json` runs the engine's audit, moves people off furniture / out of each
+other and turns cameras to clear hidden faces automatically, and saves the result. Run it first; then fix by hand what it
+still reports (pick another place or mark, make a giant smaller or move it away from houses, keep dogs out of rooms full
+of desks). A story with layout errors left is not rendered.
+
 ## Check before saving
 
 `python -m pipeline.validate --deep data/stories/<id>.json` builds each part with fake timing and runs the engine's audit.

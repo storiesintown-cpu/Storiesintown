@@ -1,1445 +1,1445 @@
 {
- "id": "S0007",
- "engine": "kit",
- "rule": "In this town, the only car never stops.",
- "title": "In this town, the only car never stops",
- "description": "You run, you jump in, you jump out. Three weeks in the back seat, I finally looked up at the little red button.",
- "hashtags": [
-  "#inthistown",
-  "#car",
-  "#commute",
-  "#ride",
-  "#birthdaycake"
- ],
- "parts": [
-  {
-   "part": 1,
-   "parts": 1,
-   "story": {
-    "title": "In This Town, The Only Car Never Stops",
-    "rule": "In this town, the only car never stops.",
-    "cast": {
-     "me": {
-      "build": "kid",
-      "shirt": "#f77f00",
-      "front": "hoodie",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#ffffff",
-      "skin": "#f1c27d",
-      "hair": "messy",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "glasses": "#111111",
-       "freckles": 1
-      }
-     },
-     "jogger": {
-      "build": "adult",
-      "shirt": "#2ec4b6",
-      "front": "stripes",
-      "frontAcc": "#ffffff",
-      "pants": "#1d3557",
-      "shoes": "#ff9f1c",
-      "skin": "#8d5a3b",
-      "hair": "short",
-      "hairColor": "#111111",
-      "shortSleeves": true,
-      "extras": [
-       "belt"
+  "id": "S0007",
+  "engine": "kit",
+  "rule": "In this town, the only car never stops.",
+  "title": "In this town, the only car never stops",
+  "description": "You run, you jump in, you jump out. Three weeks in the back seat, I finally looked up at the little red button.",
+  "hashtags": [
+    "#inthistown",
+    "#car",
+    "#commute",
+    "#ride",
+    "#birthdaycake"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, The Only Car Never Stops",
+        "rule": "In this town, the only car never stops.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "jogger": {
+            "build": "adult",
+            "shirt": "#2ec4b6",
+            "front": "stripes",
+            "frontAcc": "#ffffff",
+            "pants": "#1d3557",
+            "shoes": "#ff9f1c",
+            "skin": "#8d5a3b",
+            "hair": "short",
+            "hairColor": "#111111",
+            "shortSleeves": true,
+            "extras": [
+              "belt"
+            ]
+          },
+          "banker": {
+            "build": "tall",
+            "shirt": "#495057",
+            "front": "suit",
+            "frontAcc": "#e9ecef",
+            "pants": "#343a40",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#6b4f2a",
+            "extras": [
+              "bowtie"
+            ],
+            "faceStyle": {
+              "glasses": "#222222"
+            }
+          },
+          "grandma": {
+            "build": "round",
+            "shirt": "#e5989b",
+            "front": "buttons",
+            "frontAcc": "#ffffff",
+            "pants": "#6d597a",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#d9d9d9",
+            "faceStyle": {
+              "glasses": "#7a4a2a",
+              "blush": 1
+            }
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          }
+        },
+        "captionMerge": [
+          [
+            "six fifteen",
+            "6:15"
+          ],
+          [
+            "four hundred",
+            "400"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "fun",
+        "voices": {
+          "jogger": "en-US-GuyNeural",
+          "banker": "en-US-ChristopherNeural",
+          "baker": "en-US-RogerNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, the only car never stops.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Not for red lights. Not for birthdays. Not for the mayor, who has tried.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "To get a ride, you run next to it and jump in. The jogger loves it.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Commute and cardio. Two birds, one car.",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "jogger",
+            "emotion": "proud"
+          },
+          {
+            "text": "The banker throws his money bag in first. Then he just hopes.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Grandma took up running at ninety, just to catch the six fifteen.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Getting out is worse. You jump, you roll, you say sorry to the bakery.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I have been in that back seat for three weeks.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "I'm too scared to jump. So I just keep going around. I've seen the town hall four hundred times.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Same seat again? You live here now.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "banker",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "I have a toothbrush in the cup holder.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "sad"
+          },
+          {
+            "text": "Then, one night, above my head, I noticed a little red button. It said stop.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Has anyone ever pressed this?",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "surprised"
+          },
+          {
+            "text": "Nobody had. In nine years, nobody had even looked up.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "I pressed it. Brakes screamed. And for the first time in history, the car stopped.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Everybody inside flew into the front seat. Grandma flew into the bakery.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "The driver stepped out. It was the baker. Holding a very old cake.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Nine years. I was waiting for someone to press it.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "baker",
+            "pitch": -2,
+            "emotion": "angry"
+          },
+          {
+            "text": "The cake was for me. Ordered for my first birthday. I'm ten now.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "It tasted like the back seat. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "extras": 4,
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "the only car",
+          "place": "street",
+          "props": [
+            {
+              "kind": "car",
+              "id": "car",
+              "at": [
+                0,
+                0.6
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "on": "prop:car"
+            }
+          ],
+          "sfx": [
+            {
+              "s": "honk",
+              "at": "never"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "right"
+          }
+        },
+        {
+          "at": "Not for red lights",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "car",
+              "id": "car",
+              "at": [
+                2,
+                0.4
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "on": "prop:car"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Not for birthdays",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "left",
+              "face": "sad",
+              "do": "shrug"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                2.2,
+                0.8
+              ]
+            },
+            {
+              "kind": "balloon",
+              "at": [
+                2.8,
+                -0.4
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Not for the mayor",
+          "place": "street",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "left",
+              "face": "angry",
+              "do": "wave",
+              "then": [
+                {
+                  "at": "mayor",
+                  "face": "shout",
+                  "do": "fist"
+                }
+              ]
+            }
+          ],
+          "props": [
+            {
+              "kind": "car",
+              "id": "car",
+              "at": [
+                2.2,
+                0.4
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "on": "prop:car"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "who has tried",
+          "place": "street",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "cry",
+              "do": "cry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mayor"
+            ],
+            "angle": -10,
+            "move": "push"
+          }
+        },
+        {
+          "at": "To get a ride",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "worried",
+              "to": "right",
+              "move": "run",
+              "then": [
+                {
+                  "at": "jump",
+                  "face": "gasp",
+                  "do": "jump"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "on": "folk3"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "move": "follow"
+          }
+        },
+        {
+          "at": "The jogger loves it",
+          "place": "street",
+          "cast": [
+            {
+              "who": "jogger",
+              "at": "center",
+              "face": "proud",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Commute and cardio",
+          "place": "street",
+          "cast": [
+            {
+              "who": "jogger",
+              "face": "proud",
+              "do": "talk",
+              "then": [
+                {
+                  "at": "one",
+                  "face": "grin",
+                  "do": "point"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "jogger"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "The banker throws",
+          "place": "street",
+          "cast": [
+            {
+              "who": "banker",
+              "at": "left",
+              "face": "determined",
+              "do": "throw"
+            }
+          ],
+          "props": [
+            {
+              "kind": "car",
+              "id": "car",
+              "at": [
+                2.2,
+                0.2
+              ],
+              "key": true
+            },
+            {
+              "kind": "bag",
+              "at": [
+                0.6,
+                1.2
+              ],
+              "y": 1.5,
+              "text": "$"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "on": "prop:car"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Then he just hopes",
+          "place": "street",
+          "cast": [
+            {
+              "who": "banker",
+              "face": "worried",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "banker"
+            ],
+            "angle": -20,
+            "move": "push"
+          }
+        },
+        {
+          "at": "Grandma took up running",
+          "place": "street",
+          "cast": [
+            {
+              "who": "grandma",
+              "at": "left",
+              "face": "determined",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "on": "grandma"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "follow"
+          }
+        },
+        {
+          "at": "at ninety",
+          "place": "street",
+          "cast": [
+            {
+              "who": "grandma",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "ninety",
+              "on": "grandma",
+              "text": "AGE 90"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "grandma"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "the six fifteen",
+          "place": "townhall",
+          "clock": [
+            6,
+            15
+          ],
+          "cast": [
+            {
+              "who": "grandma",
+              "at": "right",
+              "face": "determined",
+              "to": "left",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low",
+            "angle": 10
+          }
+        },
+        {
+          "at": "Getting out is worse",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "left",
+              "face": "scared",
+              "do": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "car",
+              "id": "car",
+              "at": [
+                2.4,
+                -0.2
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "you roll",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "meh",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "say sorry to the bakery",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "sheepish",
+              "do": "bow"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "sit"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "in that back seat",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "meh",
+              "do": "sit"
+            }
+          ],
+          "props": [
+            {
+              "kind": "car",
+              "id": "car",
+              "at": [
+                2.2,
+                0.2
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "on": "prop:car"
+            },
+            {
+              "type": "label",
+              "at": "three",
+              "on": "me",
+              "text": "DAY 21"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "I'm too scared",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "shake"
+          }
+        },
+        {
+          "at": "keep going around",
+          "place": "plaza",
+          "props": [
+            {
+              "kind": "car",
+              "id": "car",
+              "at": [
+                0,
+                1
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "spin",
+              "at": "around",
+              "on": "prop:car",
+              "amount": 1,
+              "dur": 1.2
+            },
+            {
+              "type": "speed",
+              "on": "prop:car"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          }
+        },
+        {
+          "at": "I've seen the town hall",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "meh",
+              "do": "sit"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "town",
+              "on": "me",
+              "count": [
+                396,
+                400
+              ],
+              "step": true,
+              "until": "times"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10
+          }
+        },
+        {
+          "at": "Same seat again?",
+          "place": "street",
+          "cast": [
+            {
+              "who": "banker",
+              "at": "left",
+              "face": "smug",
+              "do": "talk",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "meh",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "You live here now",
+          "place": "street",
+          "cast": [
+            {
+              "who": "banker",
+              "face": "smug",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "banker"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "I have a toothbrush",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "Then, one night",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sleepy",
+              "do": "sit"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "above my head",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "blink",
+              "do": "pointUp",
+              "then": [
+                {
+                  "at": "button",
+                  "face": "wow",
+                  "do": "pointUp"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "button",
+              "on": "me",
+              "part": "above",
+              "color": "#ff3b3b"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "up"
+          }
+        },
+        {
+          "at": "It said stop",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "pointUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "stop",
+              "on": "me",
+              "text": "STOP"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "me"
+            ],
+            "angle": -10,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Has anyone ever",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "wow",
+              "do": "pointUp"
+            },
+            {
+              "who": "folk5",
+              "at": "right",
+              "face": "sleepy",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Nobody had.",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "jogger",
+              "at": "left",
+              "face": "meh",
+              "do": "shrug"
+            },
+            {
+              "who": "grandma",
+              "at": "right",
+              "face": "meh",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "nobody had even",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "grandma",
+              "face": "gasp",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "grandma"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "I pressed it",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "pointUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "ring",
+              "at": "pressed",
+              "on": "me",
+              "part": "hand"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": [
+              "me"
+            ],
+            "angle": -15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Brakes screamed",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "left",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "props": [
+            {
+              "kind": "car",
+              "id": "car",
+              "at": [
+                2,
+                0.4
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "screamed",
+              "amount": 0.6
+            },
+            {
+              "type": "smoke",
+              "at": "screamed",
+              "on": "prop:car",
+              "part": "feet",
+              "color": "#7d828c"
+            }
+          ],
+          "sfx": [
+            {
+              "s": "scratch",
+              "at": "Brakes"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "shake"
+          }
+        },
+        {
+          "at": "for the first time",
+          "place": "street",
+          "sky": "night",
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "wow",
+            "do": "shock"
+          },
+          "props": [
+            {
+              "kind": "car",
+              "id": "car",
+              "at": [
+                0,
+                0.6
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -10
+          }
+        },
+        {
+          "at": "the car stopped",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "flash",
+              "at": "stopped",
+              "amount": 0.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Everybody inside flew",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "banker",
+              "at": "left",
+              "face": "scared",
+              "do": "fall"
+            },
+            {
+              "who": "jogger",
+              "at": "right",
+              "face": "gasp",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Grandma flew",
+          "place": "bakery",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "grandma",
+              "at": "center",
+              "face": "gasp",
+              "do": "fall"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "bakery",
+              "on": "grandma",
+              "part": "body"
+            }
+          ],
+          "sfx": [
+            {
+              "s": "crunch",
+              "at": "bakery"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "The driver stepped out",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "left",
+              "face": "meh",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "out",
+                  "face": "smug",
+                  "do": "hips"
+                }
+              ]
+            }
+          ],
+          "props": [
+            {
+              "kind": "car",
+              "id": "car",
+              "at": [
+                2.6,
+                -0.6
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "It was the baker",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "baker"
+            ],
+            "angle": -15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "Holding a very old cake",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "left",
+              "face": "meh",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "id": "old",
+              "at": [
+                1.4,
+                1.2
+              ],
+              "s": 1.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "old",
+              "on": "prop:old",
+              "part": "above",
+              "color": "#7d828c",
+              "size": 0.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Nine years.",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "angry",
+              "do": "angry"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "Nine",
+              "on": "baker",
+              "part": "head",
+              "size": 0.7
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "baker"
+            ],
+            "angle": -20,
+            "move": "shake"
+          }
+        },
+        {
+          "at": "waiting for someone",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "left",
+              "face": "shout",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 10
+          }
+        },
+        {
+          "at": "The cake was for me",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Ordered for my first",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "wow",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                0.6,
+                1.2
+              ],
+              "s": 1.2
+            },
+            {
+              "kind": "sign",
+              "at": [
+                2.8,
+                -0.6
+              ],
+              "text": [
+                "HAPPY 1ST",
+                "BIRTHDAY"
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "I'm ten now",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "ten",
+              "on": "me",
+              "text": "AGE 10"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "It tasted like",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "meh",
+              "do": "eat"
+            },
+            {
+              "who": "baker",
+              "at": "right",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        }
       ]
-     },
-     "banker": {
-      "build": "tall",
-      "shirt": "#495057",
-      "front": "suit",
-      "frontAcc": "#e9ecef",
-      "pants": "#343a40",
-      "shoes": "#111111",
-      "skin": "#f1c27d",
-      "hair": "short",
-      "hairColor": "#6b4f2a",
-      "extras": [
-       "bowtie"
-      ],
-      "faceStyle": {
-       "glasses": "#222222"
-      }
-     },
-     "grandma": {
-      "build": "round",
-      "shirt": "#e5989b",
-      "front": "buttons",
-      "frontAcc": "#ffffff",
-      "pants": "#6d597a",
-      "shoes": "#ffffff",
-      "skin": "#f1c27d",
-      "hair": "bun",
-      "hairColor": "#d9d9d9",
-      "faceStyle": {
-       "glasses": "#7a4a2a",
-       "blush": 1
-      }
-     },
-     "mayor": {
-      "preset": "mayor"
-     },
-     "baker": {
-      "preset": "baker"
-     }
-    },
-    "captionMerge": [
-     [
-      "six fifteen",
-      "6:15"
-     ],
-     [
-      "four hundred",
-      "400"
-     ]
-    ],
-    "tail": 0.9,
-    "music": "fun",
-    "voices": {
-     "jogger": "en-US-GuyNeural",
-     "banker": "en-US-ChristopherNeural",
-     "baker": "en-US-RogerNeural"
-    },
-    "paragraphs": [
-     {
-      "text": "In this town, the only car never stops.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "Not for red lights. Not for birthdays. Not for the mayor, who has tried.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "To get a ride, you run next to it and jump in. The jogger loves it.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "Commute and cardio. Two birds, one car.",
-      "mood": "playful",
-      "pause": 0.1,
-      "speaker": "jogger",
-      "emotion": "proud"
-     },
-     {
-      "text": "The banker throws his money bag in first. Then he just hopes.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "Grandma took up running at ninety, just to catch the six fifteen.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "Getting out is worse. You jump, you roll, you say sorry to the bakery.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "And me? I have been in that back seat for three weeks.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "I'm too scared to jump. So I just keep going around. I've seen the town hall four hundred times.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "Same seat again? You live here now.",
-      "mood": "trouble",
-      "pause": 0.1,
-      "speaker": "banker",
-      "emotion": "deadpan"
-     },
-     {
-      "text": "I have a toothbrush in the cup holder.",
-      "mood": "trouble",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "sad"
-     },
-     {
-      "text": "Then, one night, above my head, I noticed a little red button. It said stop.",
-      "mood": "wonder",
-      "pause": 0.1
-     },
-     {
-      "text": "Has anyone ever pressed this?",
-      "mood": "wonder",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "surprised"
-     },
-     {
-      "text": "Nobody had. In nine years, nobody had even looked up.",
-      "mood": "hush",
-      "pause": 0.1
-     },
-     {
-      "text": "I pressed it. Brakes screamed. And for the first time in history, the car stopped.",
-      "mood": "chaos",
-      "pause": 0.1
-     },
-     {
-      "text": "Everybody inside flew into the front seat. Grandma flew into the bakery.",
-      "mood": "chaos",
-      "pause": 0.1
-     },
-     {
-      "text": "The driver stepped out. It was the baker. Holding a very old cake.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "Nine years. I was waiting for someone to press it.",
-      "mood": "trouble",
-      "pause": 0.1,
-      "speaker": "baker",
-      "pitch": -2,
-      "emotion": "angry"
-     },
-     {
-      "text": "The cake was for me. Ordered for my first birthday. I'm ten now.",
-      "mood": "love",
-      "pause": 0.1
-     },
-     {
-      "text": "It tasted like the back seat. Follow for more towns.",
-      "mood": "ending",
-      "pause": 0.1
-     }
-    ]
-   },
-   "shots": [
-    {
-     "place": "plaza",
-     "extras": 4,
-     "cam": {
-      "size": "xwide",
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "the only car",
-     "place": "street",
-     "props": [
-      {
-       "kind": "car",
-       "id": "car",
-       "at": [
-        0,
-        0.6
-       ],
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "speed",
-       "on": "prop:car"
-      }
-     ],
-     "sfx": [
-      {
-       "s": "honk",
-       "at": "never"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20,
-      "move": "right"
-     }
-    },
-    {
-     "at": "Not for red lights",
-     "place": "street",
-     "cast": [
-      {
-       "who": "folk1",
-       "at": "left",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "props": [
-      {
-       "kind": "car",
-       "id": "car",
-       "at": [
-        2,
-        0.4
-       ],
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "speed",
-       "on": "prop:car"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Not for birthdays",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk2",
-       "at": "left",
-       "face": "sad",
-       "do": "shrug"
-      }
-     ],
-     "props": [
-      {
-       "kind": "cake",
-       "at": [
-        2.2,
-        0.8
-       ]
-      },
-      {
-       "kind": "balloon",
-       "at": [
-        2.8,
-        -0.4
-       ]
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Not for the mayor",
-     "place": "street",
-     "cast": [
-      {
-       "who": "mayor",
-       "at": "left",
-       "face": "angry",
-       "do": "wave",
-       "then": [
-        {
-         "at": "mayor",
-         "face": "shout",
-         "do": "fist"
-        }
-       ]
-      }
-     ],
-     "props": [
-      {
-       "kind": "car",
-       "id": "car",
-       "at": [
-        2.2,
-        0.4
-       ],
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "speed",
-       "on": "prop:car"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     }
-    },
-    {
-     "at": "who has tried",
-     "place": "street",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "cry",
-       "do": "cry"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mayor"
-      ],
-      "angle": -10,
-      "move": "push"
-     }
-    },
-    {
-     "at": "To get a ride",
-     "place": "street",
-     "cast": [
-      {
-       "who": "folk3",
-       "at": "left",
-       "face": "worried",
-       "to": "right",
-       "move": "run",
-       "then": [
-        {
-         "at": "jump",
-         "face": "gasp",
-         "do": "jump"
-        }
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "speed",
-       "on": "folk3"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15,
-      "move": "follow"
-     }
-    },
-    {
-     "at": "The jogger loves it",
-     "place": "street",
-     "cast": [
-      {
-       "who": "jogger",
-       "at": "center",
-       "face": "proud",
-       "do": "stretch"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Commute and cardio",
-     "place": "street",
-     "cast": [
-      {
-       "who": "jogger",
-       "face": "proud",
-       "do": "talk",
-       "then": [
-        {
-         "at": "one",
-         "face": "grin",
-         "do": "point"
-        }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "jogger"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "The banker throws",
-     "place": "street",
-     "cast": [
-      {
-       "who": "banker",
-       "at": "left",
-       "face": "determined",
-       "do": "throw"
-      }
-     ],
-     "props": [
-      {
-       "kind": "car",
-       "id": "car",
-       "at": [
-        2.2,
-        0.2
-       ],
-       "key": true
-      },
-      {
-       "kind": "bag",
-       "at": [
-        0.6,
-        1.2
-       ],
-       "y": 1.5,
-       "text": "$"
-      }
-     ],
-     "fx": [
-      {
-       "type": "speed",
-       "on": "prop:car"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Then he just hopes",
-     "place": "street",
-     "cast": [
-      {
-       "who": "banker",
-       "face": "worried",
-       "do": "hold"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "banker"
-      ],
-      "angle": -20,
-      "move": "push"
-     }
-    },
-    {
-     "at": "Grandma took up running",
-     "place": "street",
-     "cast": [
-      {
-       "who": "grandma",
-       "at": "left",
-       "face": "determined",
-       "to": "right",
-       "move": "run"
-      }
-     ],
-     "fx": [
-      {
-       "type": "speed",
-       "on": "grandma"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20,
-      "move": "follow"
-     }
-    },
-    {
-     "at": "at ninety",
-     "place": "street",
-     "cast": [
-      {
-       "who": "grandma",
-       "face": "determined",
-       "do": "fist"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "ninety",
-       "on": "grandma",
-       "text": "AGE 90"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "grandma"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "the six fifteen",
-     "place": "townhall",
-     "clock": [
-      6,
-      15
-     ],
-     "cast": [
-      {
-       "who": "grandma",
-       "at": "right",
-       "face": "determined",
-       "to": "left",
-       "move": "run"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "height": "low",
-      "angle": 10
-     }
-    },
-    {
-     "at": "Getting out is worse",
-     "place": "street",
-     "cast": [
-      {
-       "who": "folk4",
-       "at": "left",
-       "face": "scared",
-       "do": "jump"
-      }
-     ],
-     "props": [
-      {
-       "kind": "car",
-       "id": "car",
-       "at": [
-        2.4,
-        -0.2
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "you roll",
-     "place": "street",
-     "cast": [
-      {
-       "who": "folk4",
-       "at": "center",
-       "face": "meh",
-       "do": "fall"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "say sorry to the bakery",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "folk4",
-       "at": "center",
-       "face": "sheepish",
-       "do": "bow"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "And me?",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "face": "sheepish",
-       "do": "sit"
-      }
-     ],
-     "fx": [
-      {
-       "type": "speed",
-       "on": "me"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15,
-      "move": "push"
-     }
-    },
-    {
-     "at": "in that back seat",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "meh",
-       "do": "sit"
-      }
-     ],
-     "props": [
-      {
-       "kind": "car",
-       "id": "car",
-       "at": [
-        2.2,
-        0.2
-       ],
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "speed",
-       "on": "prop:car"
-      },
-      {
-       "type": "label",
-       "at": "three",
-       "on": "me",
-       "text": "DAY 21"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     }
-    },
-    {
-     "at": "I'm too scared",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "face": "scared",
-       "do": "scared"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "shake"
-     }
-    },
-    {
-     "at": "keep going around",
-     "place": "plaza",
-     "props": [
-      {
-       "kind": "car",
-       "id": "car",
-       "at": [
-        0,
-        1
-       ],
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "spin",
-       "at": "around",
-       "on": "prop:car",
-       "amount": 1,
-       "dur": 1.2
-      },
-      {
-       "type": "speed",
-       "on": "prop:car"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": 15
-     }
-    },
-    {
-     "at": "I've seen the town hall",
-     "place": "plazaEast",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "meh",
-       "do": "sit"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "town",
-       "on": "me",
-       "count": [
-        396,
-        400
-       ],
-       "step": true,
-       "until": "times"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -10
-     }
-    },
-    {
-     "at": "Same seat again?",
-     "place": "street",
-     "cast": [
-      {
-       "who": "banker",
-       "at": "left",
-       "face": "smug",
-       "do": "talk",
-       "look": "me"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "meh",
-       "do": "sit"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "You live here now",
-     "place": "street",
-     "cast": [
-      {
-       "who": "banker",
-       "face": "smug",
-       "do": "point"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "banker"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "I have a toothbrush",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "face": "sad",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15,
-      "move": "push"
-     }
-    },
-    {
-     "at": "Then, one night",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "sleepy",
-       "do": "sit"
-      }
-     ],
-     "fx": [
-      {
-       "type": "zzz",
-       "on": "me"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "above my head",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "blink",
-       "do": "pointUp",
-       "then": [
-        {
-         "at": "button",
-         "face": "wow",
-         "do": "pointUp"
-        }
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "glow",
-       "at": "button",
-       "on": "me",
-       "part": "above",
-       "color": "#ff3b3b"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "up"
-     }
-    },
-    {
-     "at": "It said stop",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "gasp",
-       "do": "pointUp"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "stop",
-       "on": "me",
-       "text": "STOP"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "me"
-      ],
-      "angle": -10,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Has anyone ever",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "wow",
-       "do": "pointUp"
-      },
-      {
-       "who": "folk5",
-       "at": "right",
-       "face": "sleepy",
-       "look": "me"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Nobody had.",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "jogger",
-       "at": "left",
-       "face": "meh",
-       "do": "shrug"
-      },
-      {
-       "who": "grandma",
-       "at": "right",
-       "face": "meh",
-       "do": "no"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "nobody had even",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "grandma",
-       "face": "gasp",
-       "do": "pointUp"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "grandma"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "I pressed it",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "determined",
-       "do": "pointUp"
-      }
-     ],
-     "fx": [
-      {
-       "type": "ring",
-       "at": "pressed",
-       "on": "me",
-       "part": "hand"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "on": [
-       "me"
-      ],
-      "angle": -15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Brakes screamed",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "folk5",
-       "at": "left",
-       "face": "scared",
-       "do": "scared"
-      }
-     ],
-     "props": [
-      {
-       "kind": "car",
-       "id": "car",
-       "at": [
-        2,
-        0.4
-       ],
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "shake",
-       "at": "screamed",
-       "amount": 0.6
-      },
-      {
-       "type": "smoke",
-       "at": "screamed",
-       "on": "prop:car",
-       "part": "feet",
-       "color": "#7d828c"
-      }
-     ],
-     "sfx": [
-      {
-       "s": "scratch",
-       "at": "Brakes"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20,
-      "move": "shake"
-     }
-    },
-    {
-     "at": "for the first time",
-     "place": "street",
-     "sky": "night",
-     "crowd": {
-      "n": 6,
-      "where": "behind",
-      "face": "wow",
-      "do": "shock"
-     },
-     "props": [
-      {
-       "kind": "car",
-       "id": "car",
-       "at": [
-        0,
-        0.6
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -10
-     }
-    },
-    {
-     "at": "the car stopped",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "fx": [
-      {
-       "type": "flash",
-       "at": "stopped",
-       "amount": 0.5
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "Everybody inside flew",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "banker",
-       "at": "left",
-       "face": "scared",
-       "do": "fall"
-      },
-      {
-       "who": "jogger",
-       "at": "right",
-       "face": "gasp",
-       "do": "fall"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Grandma flew",
-     "place": "bakery",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "grandma",
-       "at": "center",
-       "face": "gasp",
-       "do": "fall"
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "bakery",
-       "on": "grandma",
-       "part": "body"
-      }
-     ],
-     "sfx": [
-      {
-       "s": "crunch",
-       "at": "bakery"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "The driver stepped out",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "left",
-       "face": "meh",
-       "do": "idle",
-       "then": [
-        {
-         "at": "out",
-         "face": "smug",
-         "do": "hips"
-        }
-       ]
-      }
-     ],
-     "props": [
-      {
-       "kind": "car",
-       "id": "car",
-       "at": [
-        2.6,
-        -0.6
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     }
-    },
-    {
-     "at": "It was the baker",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "baker",
-       "face": "meh",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "baker"
-      ],
-      "angle": -15,
-      "move": "push"
-     }
-    },
-    {
-     "at": "Holding a very old cake",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "left",
-       "face": "meh",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "cake",
-       "id": "old",
-       "at": [
-        1.4,
-        1.2
-       ],
-       "s": 1.2
-      }
-     ],
-     "fx": [
-      {
-       "type": "smoke",
-       "at": "old",
-       "on": "prop:old",
-       "part": "above",
-       "color": "#7d828c",
-       "size": 0.6
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Nine years.",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "baker",
-       "face": "angry",
-       "do": "angry"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "Nine",
-       "on": "baker",
-       "part": "head",
-       "size": 0.7
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "baker"
-      ],
-      "angle": -20,
-      "move": "shake"
-     }
-    },
-    {
-     "at": "waiting for someone",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "left",
-       "face": "shout",
-       "do": "point",
-       "look": "me"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "scared",
-       "do": "scared"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 10
-     }
-    },
-    {
-     "at": "The cake was for me",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "Ordered for my first",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "wow",
-       "do": "hold"
-      }
-     ],
-     "props": [
-      {
-       "kind": "cake",
-       "at": [
-        0.6,
-        1.2
-       ],
-       "s": 1.2
-      },
-      {
-       "kind": "sign",
-       "at": [
-        2.8,
-        -0.6
-       ],
-       "text": [
-        "HAPPY 1ST",
-        "BIRTHDAY"
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "I'm ten now",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "meh",
-       "do": "shrug"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "ten",
-       "on": "me",
-       "text": "AGE 10"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20
-     }
-    },
-    {
-     "at": "It tasted like",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "meh",
-       "do": "eat"
-      },
-      {
-       "who": "baker",
-       "at": "right",
-       "face": "smug",
-       "do": "hips"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Follow for more towns",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "grin",
-       "do": "point"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "move": "zoom"
-     }
     }
-   ]
-  }
- ]
+  ]
 }

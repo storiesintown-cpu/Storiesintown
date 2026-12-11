@@ -1,2782 +1,2782 @@
 {
- "id": "S0006",
- "engine": "kit",
- "rule": "In this town, you can only say one word per day.",
- "title": "In this town, you get one word a day",
- "description": "One word per day, no refunds. I saved mine for forty days to say one perfect sentence.",
- "hashtags": [
-  "#words",
-  "#crush",
-  "#silence",
-  "#firstdate",
-  "#series"
- ],
- "parts": [
-  {
-   "part": 1,
-   "parts": 2,
-   "story": {
-    "title": "In This Town, You Get One Word A Day",
-    "rule": "In this town, you can only say one word per day.",
-    "cast": {
-     "me": {
-      "build": "kid",
-      "shirt": "#f77f00",
-      "front": "hoodie",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#ffffff",
-      "skin": "#f1c27d",
-      "hair": "messy",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "glasses": "#111111",
-       "freckles": 1
-      }
-     },
-     "nia": {
-      "preset": "girl"
-     },
-     "theo": {
-      "preset": "theo"
-     },
-     "grandma": {
-      "build": "round",
-      "shirt": "#e07a5f",
-      "front": "buttons",
-      "frontAcc": "#fdf0d5",
-      "pants": "#6d597a",
-      "shoes": "#3d405b",
-      "skin": "#c68642",
-      "hair": "bun",
-      "hairColor": "#d9d9d9",
-      "faceStyle": {
-       "glasses": "#6d597a",
-       "blush": 1
-      }
-     },
-     "cop": {
-      "build": "adult",
-      "shirt": "#1d3557",
-      "front": "buttons",
-      "frontAcc": "#f1c40f",
-      "pants": "#14213d",
-      "shoes": "#111111",
-      "skin": "#f1c27d",
-      "hair": "short",
-      "hairColor": "#6b4423",
-      "hat": "cap",
-      "hatColor": "#1d3557",
-      "faceStyle": {
-       "mustache": "#6b4423"
-      }
-     },
-     "baker": {
-      "preset": "baker"
-     },
-     "mayor": {
-      "preset": "mayor"
-     },
-     "shop": {
-      "preset": "shop"
-     }
-    },
-    "captionMerge": [
-     [
-      "forty",
-      "40"
-     ],
-     [
-      "nineteen ninety-eight",
-      "1998"
-     ],
-     [
-      "part two",
-      "PART 2"
-     ]
-    ],
-    "tail": 0.9,
-    "music": "calm",
-    "voices": {
-     "baker": "en-US-RogerNeural",
-     "theo": "en-US-AnaNeural",
-     "nia": "en-US-AnaNeural",
-     "grandma": {
-      "name": "en-US-JennyNeural",
-      "pitch": "-10Hz",
-      "rate": "-8%"
-     },
-     "cop": "en-US-GuyNeural"
-    },
-    "paragraphs": [
-     {
-      "text": "In this town, you can only say one word per day.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "One word. Choose carefully. No refunds. No do-overs. And um counts as a word. Sneezing is a gray area.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "The baker has said the same word every day since nineteen ninety-eight. Every customer. Every birthday.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "Soup.",
-      "mood": "playful",
-      "pause": 0.1,
-      "speaker": "baker",
-      "pitch": -3,
-      "emotion": "deadpan"
-     },
-     {
-      "text": "He doesn't even sell soup. Nobody knows why. Nobody can ask.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "My neighbour Theo wastes his word every morning, the second his alarm goes off.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "Huh?",
-      "mood": "playful",
-      "pause": 0.1,
-      "speaker": "theo",
-      "pitch": 3,
-      "emotion": "surprised"
-     },
-     {
-      "text": "Morning.",
-      "mood": "playful",
-      "pause": 0.1,
-      "speaker": "grandma",
-      "pitch": -2,
-      "emotion": "happy"
-     },
-     {
-      "text": "Grandma says it at midnight. Just to confuse the police. It works every time.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "Weddings take one second. Arguments take a month. Knock knock jokes take two days. The mayor's yearly speech is one word long, and everybody claps for an hour.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "And then there's me. I haven't said a single word in forty days. Not to my mom. Not to my dentist.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "I've been saving. Forty days. Forty words. Enough for one perfect sentence.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "Because every day at the bakery, I see Nia. She once said nice. To a loaf of bread. I still think about it.",
-      "mood": "love",
-      "pause": 0.1
-     },
-     {
-      "text": "Today was the day. I bought two cups of cocoa, walked up to her, and opened my mouth.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "Would you have cake with me Saturday?",
-      "mood": "hush",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "nervous"
-     },
-     {
-      "text": "Seven words. The whole bakery gasped. Grandma dropped her bread. Thirty-three left in the bank. Nia smiled and opened her mouth.",
-      "mood": "hush",
-      "pause": 0.1
-     },
-     {
-      "text": "Arrested.",
-      "mood": "trouble",
-      "pause": 0.1,
-      "speaker": "cop",
-      "pitch": -2,
-      "emotion": "shout"
-     },
-     {
-      "text": "Want part two? Comment part two!",
-      "mood": "ending",
-      "pause": 0.1
-     }
-    ]
-   },
-   "shots": [
+  "id": "S0006",
+  "engine": "kit",
+  "rule": "In this town, you can only say one word per day.",
+  "title": "In this town, you get one word a day",
+  "description": "One word per day, no refunds. I saved mine for forty days to say one perfect sentence.",
+  "hashtags": [
+    "#words",
+    "#crush",
+    "#silence",
+    "#firstdate",
+    "#series"
+  ],
+  "parts": [
     {
-     "place": "plaza",
-     "extras": 4,
-     "cam": {
-      "size": "xwide",
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "one word per day",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk0",
-       "at": "left",
-       "face": "smile",
-       "do": "talk",
-       "look": "folk3"
+      "part": 1,
+      "parts": 2,
+      "story": {
+        "title": "In This Town, You Get One Word A Day",
+        "rule": "In this town, you can only say one word per day.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "nia": {
+            "preset": "girl"
+          },
+          "theo": {
+            "preset": "theo"
+          },
+          "grandma": {
+            "build": "round",
+            "shirt": "#e07a5f",
+            "front": "buttons",
+            "frontAcc": "#fdf0d5",
+            "pants": "#6d597a",
+            "shoes": "#3d405b",
+            "skin": "#c68642",
+            "hair": "bun",
+            "hairColor": "#d9d9d9",
+            "faceStyle": {
+              "glasses": "#6d597a",
+              "blush": 1
+            }
+          },
+          "cop": {
+            "build": "adult",
+            "shirt": "#1d3557",
+            "front": "buttons",
+            "frontAcc": "#f1c40f",
+            "pants": "#14213d",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#6b4423",
+            "hat": "cap",
+            "hatColor": "#1d3557",
+            "faceStyle": {
+              "mustache": "#6b4423"
+            }
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "shop": {
+            "preset": "shop"
+          }
+        },
+        "captionMerge": [
+          [
+            "forty",
+            "40"
+          ],
+          [
+            "nineteen ninety-eight",
+            "1998"
+          ],
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "calm",
+        "voices": {
+          "baker": "en-US-RogerNeural",
+          "theo": "en-US-AnaNeural",
+          "nia": "en-US-AnaNeural",
+          "grandma": {
+            "name": "en-US-JennyNeural",
+            "pitch": "-10Hz",
+            "rate": "-8%"
+          },
+          "cop": "en-US-GuyNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, you can only say one word per day.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "One word. Choose carefully. No refunds. No do-overs. And um counts as a word. Sneezing is a gray area.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "The baker has said the same word every day since nineteen ninety-eight. Every customer. Every birthday.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Soup.",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "baker",
+            "pitch": -3,
+            "emotion": "deadpan"
+          },
+          {
+            "text": "He doesn't even sell soup. Nobody knows why. Nobody can ask.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "My neighbour Theo wastes his word every morning, the second his alarm goes off.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Huh?",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "theo",
+            "pitch": 3,
+            "emotion": "surprised"
+          },
+          {
+            "text": "Morning.",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "grandma",
+            "pitch": -2,
+            "emotion": "happy"
+          },
+          {
+            "text": "Grandma says it at midnight. Just to confuse the police. It works every time.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Weddings take one second. Arguments take a month. Knock knock jokes take two days. The mayor's yearly speech is one word long, and everybody claps for an hour.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "And then there's me. I haven't said a single word in forty days. Not to my mom. Not to my dentist.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "I've been saving. Forty days. Forty words. Enough for one perfect sentence.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Because every day at the bakery, I see Nia. She once said nice. To a loaf of bread. I still think about it.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Today was the day. I bought two cups of cocoa, walked up to her, and opened my mouth.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Would you have cake with me Saturday?",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Seven words. The whole bakery gasped. Grandma dropped her bread. Thirty-three left in the bank. Nia smiled and opened her mouth.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Arrested.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "cop",
+            "pitch": -2,
+            "emotion": "shout"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
       },
-      {
-       "who": "folk3",
-       "at": "right",
-       "face": "meh",
-       "look": "folk0"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "word",
-       "on": "folk0",
-       "text": "1 WORD LEFT"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "One word. Choose",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk0",
-       "at": "left",
-       "face": "worried",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "on": "folk0",
-       "text": "0 WORDS LEFT"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "folk0"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "carefully",
-     "place": "street",
-     "cast": [
-      {
-       "who": "folk3",
-       "face": "worried",
-       "do": "think"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "No refunds",
-     "place": "shopIn",
-     "cast": [
-      {
-       "who": "shop",
-       "at": "counter",
-       "face": "meh",
-       "do": "no"
-      }
-     ],
-     "props": [
-      {
-       "kind": "sign",
-       "at": [
-        2.8,
-        -0.6
-       ],
-       "text": [
-        "NO REFUNDS"
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "No do-overs",
-     "place": "street",
-     "cast": [
-      {
-       "who": "folk5",
-       "face": "sad",
-       "do": "facepalm"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15
-     }
-    },
-    {
-     "at": "And um counts",
-     "place": "plazaSouth",
-     "cast": [
-      {
-       "who": "folk6",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "counts",
-       "on": "folk6",
-       "text": "UM = 1 WORD"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Sneezing is",
-     "place": "plazaSouth",
-     "cast": [
-      {
-       "who": "folk6",
-       "face": "worried",
-       "do": "shrug"
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "Sneezing",
-       "on": "folk6",
-       "part": "face"
-      },
-      {
-       "type": "question",
-       "at": "gray",
-       "on": "folk6"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "The baker has said",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "left",
-       "face": "proud",
-       "do": "hips",
-       "then": [
+      "shots": [
         {
-         "at": "same word",
-         "face": "smug",
-         "do": "pointUp"
-        }
-       ]
-      }
-     ],
-     "props": [
-      {
-       "kind": "chalkboard",
-       "at": [
-        2.8,
-        -0.6
-       ],
-       "text": [
-        "SINCE 1998"
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "every day since",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "left",
-       "face": "proud",
-       "do": "nod"
-      }
-     ],
-     "props": [
-      {
-       "kind": "chalkboard",
-       "at": [
-        2.8,
-        -0.6
-       ],
-       "text": [
-        "SINCE 1998"
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "baker"
-      ],
-      "angle": -20,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Every customer",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "left",
-       "face": "smile",
-       "do": "present",
-       "look": "folk2"
-      },
-      {
-       "who": "folk2",
-       "at": "right",
-       "face": "happy",
-       "do": "wave"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Every birthday",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "left",
-       "face": "happy",
-       "do": "cheer"
-      }
-     ],
-     "props": [
-      {
-       "kind": "cake",
-       "at": [
-        2.4,
-        0.6
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "baker"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "Soup.",
-     "place": "bakeryIn",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "counter",
-       "face": "meh",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "baker"
-      ],
-      "angle": -15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "He doesn't even sell",
-     "place": "bakeryIn",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "counter",
-       "face": "meh",
-       "do": "shrug"
-      }
-     ],
-     "props": [
-      {
-       "kind": "loaf",
-       "at": [
-        1.8,
-        0.6
-       ]
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Nobody knows why",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "folk7",
-       "at": "left",
-       "face": "meh",
-       "do": "shrug"
-      },
-      {
-       "who": "folk8",
-       "at": "right",
-       "face": "worried",
-       "do": "think"
-      }
-     ],
-     "fx": [
-      {
-       "type": "question",
-       "at": "why",
-       "on": "folk7"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Nobody can ask",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "folk8",
-       "at": "right",
-       "face": "sad",
-       "do": "no"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "folk8"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "My neighbour Theo",
-     "place": "neighbor",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "theo",
-       "at": "left",
-       "face": "sleepy",
-       "do": "stretch"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "his alarm goes off",
-     "place": "bedroom",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "theo",
-       "at": "bed",
-       "face": "sleepy",
-       "do": "sleep",
-       "then": [
+          "place": "plaza",
+          "extras": 4,
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
         {
-         "at": "alarm",
-         "face": "gasp"
+          "at": "one word per day",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk0",
+              "at": "left",
+              "face": "smile",
+              "do": "talk",
+              "look": "folk3"
+            },
+            {
+              "who": "folk3",
+              "at": "right",
+              "face": "meh",
+              "look": "folk0"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "word",
+              "on": "folk0",
+              "text": "1 WORD LEFT"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "One word. Choose",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk0",
+              "at": "left",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk0",
+              "text": "0 WORDS LEFT"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "folk0"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "carefully",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "worried",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "No refunds",
+          "place": "shopIn",
+          "cast": [
+            {
+              "who": "shop",
+              "at": "counter",
+              "face": "meh",
+              "do": "no"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                2.8,
+                -0.6
+              ],
+              "text": [
+                "NO REFUNDS"
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "No do-overs",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "sad",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "And um counts",
+          "place": "plazaSouth",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "counts",
+              "on": "folk6",
+              "text": "UM = 1 WORD"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Sneezing is",
+          "place": "plazaSouth",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "worried",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "Sneezing",
+              "on": "folk6",
+              "part": "face"
+            },
+            {
+              "type": "question",
+              "at": "gray",
+              "on": "folk6"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "The baker has said",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "left",
+              "face": "proud",
+              "do": "hips",
+              "then": [
+                {
+                  "at": "same word",
+                  "face": "smug",
+                  "do": "pointUp"
+                }
+              ]
+            }
+          ],
+          "props": [
+            {
+              "kind": "chalkboard",
+              "at": [
+                2.8,
+                -0.6
+              ],
+              "text": [
+                "SINCE 1998"
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "every day since",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "left",
+              "face": "proud",
+              "do": "nod"
+            }
+          ],
+          "props": [
+            {
+              "kind": "chalkboard",
+              "at": [
+                2.8,
+                -0.6
+              ],
+              "text": [
+                "SINCE 1998"
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "baker"
+            ],
+            "angle": -20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Every customer",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "left",
+              "face": "smile",
+              "do": "present",
+              "look": "folk2"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Every birthday",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "left",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                2.4,
+                0.6
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "baker"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "Soup.",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "meh",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "baker"
+            ],
+            "angle": -15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "He doesn't even sell",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "at": [
+                1.8,
+                0.6
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Nobody knows why",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "folk7",
+              "at": "left",
+              "face": "meh",
+              "do": "shrug"
+            },
+            {
+              "who": "folk8",
+              "at": "right",
+              "face": "worried",
+              "do": "think"
+            }
+          ],
+          "fx": [
+            {
+              "type": "question",
+              "at": "why",
+              "on": "folk7"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Nobody can ask",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "folk8",
+              "at": "right",
+              "face": "sad",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "folk8"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "My neighbour Theo",
+          "place": "neighbor",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "theo",
+              "at": "left",
+              "face": "sleepy",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "his alarm goes off",
+          "place": "bedroom",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "theo",
+              "at": "bed",
+              "face": "sleepy",
+              "do": "sleep",
+              "then": [
+                {
+                  "at": "alarm",
+                  "face": "gasp"
+                }
+              ]
+            }
+          ],
+          "sfx": [
+            {
+              "at": "alarm",
+              "s": "bell"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Huh?",
+          "place": "neighbor",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "theo",
+              "at": "left",
+              "face": "gasp",
+              "do": "talk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "on": "theo",
+              "text": "0 WORDS LEFT"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "theo"
+            ],
+            "angle": -20,
+            "move": "push"
+          }
+        },
+        {
+          "at": "Morning.",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "grandma",
+              "at": "left",
+              "face": "happy",
+              "do": "wave"
+            },
+            {
+              "who": "cop",
+              "at": "right",
+              "face": "worried",
+              "look": "grandma"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Grandma says it",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "cop",
+              "at": "right",
+              "face": "worried",
+              "do": "think"
+            }
+          ],
+          "fx": [
+            {
+              "type": "question",
+              "at": "midnight",
+              "on": "cop"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "cop"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "Just to confuse",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "grandma",
+              "at": "left",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "grandma"
+            ],
+            "angle": 20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "It works every time",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "grandma",
+              "at": "left",
+              "face": "grin",
+              "do": "wave"
+            },
+            {
+              "who": "cop",
+              "at": "right",
+              "face": "gasp",
+              "do": "facepalm",
+              "look": "grandma"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Weddings take one second",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "love",
+              "do": "nod",
+              "look": "folk2"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "love",
+              "do": "nod",
+              "look": "folk1"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "second",
+              "on": "folk1",
+              "part": "head"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Arguments take a month",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "front",
+              "face": "angry",
+              "do": "hips",
+              "look": "folk4"
+            },
+            {
+              "who": "folk4",
+              "at": "right",
+              "face": "angry",
+              "do": "hips",
+              "look": "folk3"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "month",
+              "on": "folk3",
+              "text": "DAY 30"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Knock knock jokes",
+          "place": "living",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "left",
+              "face": "grin",
+              "do": "talk"
+            },
+            {
+              "who": "folk6",
+              "at": "right",
+              "face": "sleepy",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "days",
+              "on": "folk6",
+              "text": "DAY 2: WHO'S THERE?"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "The mayor's yearly speech",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "proud",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low",
+            "angle": 20
+          }
+        },
+        {
+          "at": "everybody claps",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "center",
+              "face": "proud",
+              "do": "bow"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "happy",
+            "do": "clap"
+          },
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          }
+        },
+        {
+          "at": "And then there's me",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "in forty days",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "forty",
+              "on": "me",
+              "text": "DAY 40"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Not to my mom",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "meh",
+              "do": "no"
+            },
+            {
+              "who": "folk12",
+              "at": "right",
+              "face": "worried",
+              "do": "talk",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Not to my dentist",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "I've been saving",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "desk",
+              "face": "happy",
+              "do": "drawDesk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -70
+          }
+        },
+        {
+          "at": "Forty words",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "words",
+              "on": "me",
+              "text": "40 WORDS"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Enough for one perfect",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "perfect",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Because every day",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "love",
+              "look": "nia"
+            },
+            {
+              "who": "nia",
+              "at": "right",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "I see Nia",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "nia",
+              "at": "right",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "Nia",
+              "on": "nia",
+              "part": "head"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "nia"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "She once said nice",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "nia",
+              "at": "left",
+              "face": "happy",
+              "do": "talk"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "at": [
+                1.8,
+                0.6
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "To a loaf of bread",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "nia",
+              "at": "left",
+              "face": "love",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "at": [
+                1.8,
+                0.6
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "zoom",
+            "on": [
+              "nia"
+            ]
+          }
+        },
+        {
+          "at": "I still think about it",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "love",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "think",
+              "on": "me",
+              "part": "head"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Today was the day",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "two cups of cocoa",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "proud",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cup",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "walked up to her",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smile",
+              "do": "hold",
+              "look": "nia"
+            },
+            {
+              "who": "nia",
+              "at": "right",
+              "face": "smile",
+              "look": "me"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cup",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "opened my mouth",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "talk"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cup",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          }
+        },
+        {
+          "at": "Would you have cake",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "sheepish",
+              "do": "hold",
+              "look": "nia"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cup",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "with me Saturday",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "nia",
+              "at": "right",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "nia"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "Seven words.",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Seven",
+              "on": "me",
+              "text": "7 WORDS"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "The whole bakery gasped",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "gasp",
+            "do": "shock"
+          },
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Grandma dropped her bread",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "grandma",
+              "at": "left",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "at": [
+                1.6,
+                1.2
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Thirty-three left",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "proud",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Thirty-three",
+              "on": "me",
+              "text": "33 LEFT"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Nia smiled",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "nia",
+              "at": "right",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": [
+              "nia"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "opened her mouth",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "nia",
+              "at": "right",
+              "face": "smile",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": [
+              "nia"
+            ],
+            "angle": 15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "Arrested.",
+          "place": "bakery",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "cop",
+              "at": "right",
+              "face": "angry",
+              "do": "point",
+              "look": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "flash",
+              "at": "Arrested"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "cop"
+            ],
+            "angle": 20,
+            "move": "shake"
+          }
+        },
+        {
+          "at": "Want part two?",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
         }
-       ]
-      }
-     ],
-     "sfx": [
-      {
-       "at": "alarm",
-       "s": "bell"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Huh?",
-     "place": "neighbor",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "theo",
-       "at": "left",
-       "face": "gasp",
-       "do": "talk"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "on": "theo",
-       "text": "0 WORDS LEFT"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "theo"
-      ],
-      "angle": -20,
-      "move": "push"
-     }
-    },
-    {
-     "at": "Morning.",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "grandma",
-       "at": "left",
-       "face": "happy",
-       "do": "wave"
-      },
-      {
-       "who": "cop",
-       "at": "right",
-       "face": "worried",
-       "look": "grandma"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Grandma says it",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "cop",
-       "at": "right",
-       "face": "worried",
-       "do": "think"
-      }
-     ],
-     "fx": [
-      {
-       "type": "question",
-       "at": "midnight",
-       "on": "cop"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "cop"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "Just to confuse",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "grandma",
-       "at": "left",
-       "face": "smug",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "grandma"
-      ],
-      "angle": 20,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "It works every time",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "grandma",
-       "at": "left",
-       "face": "grin",
-       "do": "wave"
-      },
-      {
-       "who": "cop",
-       "at": "right",
-       "face": "gasp",
-       "do": "facepalm",
-       "look": "grandma"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Weddings take one second",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "folk1",
-       "at": "left",
-       "face": "love",
-       "do": "nod",
-       "look": "folk2"
-      },
-      {
-       "who": "folk2",
-       "at": "right",
-       "face": "love",
-       "do": "nod",
-       "look": "folk1"
-      }
-     ],
-     "fx": [
-      {
-       "type": "hearts",
-       "at": "second",
-       "on": "folk1",
-       "part": "head"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Arguments take a month",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "folk3",
-       "at": "left",
-       "face": "angry",
-       "do": "hips",
-       "look": "folk4"
-      },
-      {
-       "who": "folk4",
-       "at": "right",
-       "face": "angry",
-       "do": "hips",
-       "look": "folk3"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "month",
-       "on": "folk3",
-       "text": "DAY 30"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Knock knock jokes",
-     "place": "living",
-     "cast": [
-      {
-       "who": "folk5",
-       "at": "left",
-       "face": "grin",
-       "do": "talk"
-      },
-      {
-       "who": "folk6",
-       "at": "right",
-       "face": "sleepy",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "days",
-       "on": "folk6",
-       "text": "DAY 2: WHO'S THERE?"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "The mayor's yearly speech",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "proud",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "height": "low",
-      "angle": 20
-     }
-    },
-    {
-     "at": "everybody claps",
-     "place": "plazaEast",
-     "cast": [
-      {
-       "who": "mayor",
-       "at": "center",
-       "face": "proud",
-       "do": "bow"
-      }
-     ],
-     "crowd": {
-      "n": 8,
-      "where": "behind",
-      "face": "happy",
-      "do": "clap"
-     },
-     "cam": {
-      "size": "wide",
-      "angle": -15
-     }
-    },
-    {
-     "at": "And then there's me",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "face": "smile",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "in forty days",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "face": "proud",
-       "do": "hips"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "forty",
-       "on": "me",
-       "text": "DAY 40"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Not to my mom",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "meh",
-       "do": "no"
-      },
-      {
-       "who": "folk12",
-       "at": "right",
-       "face": "worried",
-       "do": "talk",
-       "look": "me"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Not to my dentist",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "face": "smug",
-       "do": "no"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "I've been saving",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "me",
-       "at": "desk",
-       "face": "happy",
-       "do": "drawDesk"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Forty words",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "me",
-       "face": "grin",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "words",
-       "on": "me",
-       "text": "40 WORDS"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Enough for one perfect",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "me",
-       "face": "determined",
-       "do": "fist"
-      }
-     ],
-     "fx": [
-      {
-       "type": "sparkle",
-       "at": "perfect",
-       "on": "me",
-       "part": "above"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Because every day",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "love",
-       "look": "nia"
-      },
-      {
-       "who": "nia",
-       "at": "right",
-       "face": "smile",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "I see Nia",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "nia",
-       "at": "right",
-       "face": "happy",
-       "do": "wave"
-      }
-     ],
-     "fx": [
-      {
-       "type": "hearts",
-       "at": "Nia",
-       "on": "nia",
-       "part": "head"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "nia"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "She once said nice",
-     "place": "bakeryIn",
-     "cast": [
-      {
-       "who": "nia",
-       "at": "left",
-       "face": "happy",
-       "do": "talk"
-      }
-     ],
-     "props": [
-      {
-       "kind": "loaf",
-       "at": [
-        1.8,
-        0.6
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "To a loaf of bread",
-     "place": "bakeryIn",
-     "cast": [
-      {
-       "who": "nia",
-       "at": "left",
-       "face": "love",
-       "do": "idle"
-      }
-     ],
-     "props": [
-      {
-       "kind": "loaf",
-       "at": [
-        1.8,
-        0.6
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15,
-      "move": "zoom",
-      "on": [
-       "nia"
       ]
-     }
     },
     {
-     "at": "I still think about it",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "face": "love",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "hearts",
-       "at": "think",
-       "on": "me",
-       "part": "head"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Today was the day",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "face": "determined",
-       "do": "fist"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20
-     }
-    },
-    {
-     "at": "two cups of cocoa",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "proud",
-       "do": "hold"
-      }
-     ],
-     "props": [
-      {
-       "kind": "cup",
-       "hold": "me"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "walked up to her",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "smile",
-       "do": "hold",
-       "look": "nia"
+      "part": 2,
+      "parts": 2,
+      "story": {
+        "title": "In This Town, You Get One Word A Day",
+        "rule": "In this town, you can only say one word per day.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "nia": {
+            "preset": "girl"
+          },
+          "theo": {
+            "preset": "theo"
+          },
+          "grandma": {
+            "build": "round",
+            "shirt": "#e07a5f",
+            "front": "buttons",
+            "frontAcc": "#fdf0d5",
+            "pants": "#6d597a",
+            "shoes": "#3d405b",
+            "skin": "#c68642",
+            "hair": "bun",
+            "hairColor": "#d9d9d9",
+            "faceStyle": {
+              "glasses": "#6d597a",
+              "blush": 1
+            }
+          },
+          "cop": {
+            "build": "adult",
+            "shirt": "#1d3557",
+            "front": "buttons",
+            "frontAcc": "#f1c40f",
+            "pants": "#14213d",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#6b4423",
+            "hat": "cap",
+            "hatColor": "#1d3557",
+            "faceStyle": {
+              "mustache": "#6b4423"
+            }
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "shop": {
+            "preset": "shop"
+          }
+        },
+        "captionMerge": [
+          [
+            "forty",
+            "40"
+          ],
+          [
+            "thirty-three",
+            "33"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "calm",
+        "voices": {
+          "baker": "en-US-RogerNeural",
+          "theo": "en-US-AnaNeural",
+          "nia": "en-US-AnaNeural",
+          "grandma": {
+            "name": "en-US-JennyNeural",
+            "pitch": "-10Hz",
+            "rate": "-8%"
+          },
+          "cop": "en-US-GuyNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, one word a day. I saved forty, spent seven on Nia, and got arrested.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "Hoarding.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "cop",
+            "pitch": -2,
+            "emotion": "angry"
+          },
+          {
+            "text": "Turns out saving words is illegal. It's called hoarding. Nobody tells you that. Literally. Nobody can.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "The trial was at the town hall, and the judge was the mayor. He'd used his word on breakfast, so he held up a sign.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Guilty? The whole room nodded. Nodding is free. Shrugging is free. Only words cost.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "I still had thirty-three words, and every single one was another crime. My lawyer was Theo. He'd already said huh. Twice, somehow.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Then Grandma stood up, walked to the front, and cleared her throat.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "He",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "grandma",
+            "pitch": -2,
+            "emotion": "proud"
+          },
+          {
+            "text": "was",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "theo",
+            "pitch": 3
+          },
+          {
+            "text": "being",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "baker",
+            "pitch": -3
+          },
+          {
+            "text": "nice.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "nia",
+            "emotion": "happy"
+          },
+          {
+            "text": "Four people. One word each. The longest sentence in the history of this town. The cop dropped his sign. The baker cried into a loaf.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Case dismissed. The mayor had no words left, so he just did a little dance. Badly.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Nia had already used her word on me. So I spent one more of mine.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Saturday?",
+            "mood": "love",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "She couldn't answer. She just nodded so hard her ponytail almost flew off. The baker had to sit down.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "On Saturday, at the bakery, she said her word for the day. Yes. We had cake. Nobody said anything else. Best date ever.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Now I'm saving again. Wedding vows are long. See you in two years. Maybe three. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
       },
-      {
-       "who": "nia",
-       "at": "right",
-       "face": "smile",
-       "look": "me"
-      }
-     ],
-     "props": [
-      {
-       "kind": "cup",
-       "hold": "me"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "opened my mouth",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "worried",
-       "do": "talk"
-      }
-     ],
-     "props": [
-      {
-       "kind": "cup",
-       "hold": "me"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push"
-     }
-    },
-    {
-     "at": "Would you have cake",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "sheepish",
-       "do": "hold",
-       "look": "nia"
-      }
-     ],
-     "props": [
-      {
-       "kind": "cup",
-       "hold": "me"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15
-     }
-    },
-    {
-     "at": "with me Saturday",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "nia",
-       "at": "right",
-       "face": "wow",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "nia"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "Seven words.",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "Seven",
-       "on": "me",
-       "text": "7 WORDS"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15,
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "The whole bakery gasped",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "center",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "crowd": {
-      "n": 6,
-      "where": "behind",
-      "face": "gasp",
-      "do": "shock"
-     },
-     "cam": {
-      "size": "wide",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Grandma dropped her bread",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "grandma",
-       "at": "left",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "props": [
-      {
-       "kind": "loaf",
-       "at": [
-        1.6,
-        1.2
-       ]
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Thirty-three left",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "proud",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "Thirty-three",
-       "on": "me",
-       "text": "33 LEFT"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Nia smiled",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "nia",
-       "at": "right",
-       "face": "happy",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "on": [
-       "nia"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "opened her mouth",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "nia",
-       "at": "right",
-       "face": "smile",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "on": [
-       "nia"
-      ],
-      "angle": 15,
-      "move": "push"
-     }
-    },
-    {
-     "at": "Arrested.",
-     "place": "bakery",
-     "whoosh": true,
-     "cast": [
-      {
-       "who": "cop",
-       "at": "right",
-       "face": "angry",
-       "do": "point",
-       "look": "me"
-      }
-     ],
-     "fx": [
-      {
-       "type": "flash",
-       "at": "Arrested"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "cop"
-      ],
-      "angle": 20,
-      "move": "shake"
-     }
-    },
-    {
-     "at": "Want part two?",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "me",
-       "face": "grin",
-       "do": "point"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "move": "zoom"
-     }
+      "shots": [
+        {
+          "place": "bakery",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "sheepish",
+              "do": "hold",
+              "look": "nia"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cup",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "I saved forty",
+          "place": "bedroom",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "forty",
+              "on": "me",
+              "text": "40 WORDS"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "spent seven on Nia",
+          "place": "bakery",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "nia",
+              "at": "right",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "nia"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "got arrested",
+          "place": "bakery",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "cop",
+              "at": "right",
+              "face": "angry",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "cop"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "Hoarding.",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "cop",
+              "at": "right",
+              "face": "angry",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Turns out saving words",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "sad",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "It's called hoarding",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "cop",
+              "at": "right",
+              "face": "angry",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "cop"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "Nobody tells you that",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk0",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Literally. Nobody can",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk0",
+              "face": "meh",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "folk0"
+            ],
+            "angle": -15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "The trial was",
+          "place": "townhall",
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "meh",
+            "do": "look"
+          },
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "angle": 15
+          }
+        },
+        {
+          "at": "the judge was the mayor",
+          "place": "office",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "desk",
+              "face": "proud",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "He'd used his word",
+          "place": "office",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "desk",
+              "face": "sheepish",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mayor"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "so he held up a sign",
+          "place": "office",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "left",
+              "face": "smug",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sign",
+              "id": "g",
+              "at": [
+                2.8,
+                -0.6
+              ],
+              "text": [
+                "GUILTY?"
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Guilty? The whole room",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "center",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "meh",
+            "do": "nod"
+          },
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Nodding is free",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "smug",
+              "do": "nod"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Shrugging is free",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Only words cost",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                2.8,
+                -0.6
+              ],
+              "text": [
+                "1 WORD = 1 DAY"
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mayor"
+            ],
+            "angle": -15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "I still had thirty-three",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "thirty-three",
+              "on": "me",
+              "text": "33 WORDS"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "another crime",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared"
+            },
+            {
+              "who": "cop",
+              "at": "right",
+              "face": "angry",
+              "do": "hips",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "My lawyer was Theo",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "theo",
+              "at": "right",
+              "face": "proud",
+              "do": "hips"
+            },
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "look": "theo"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "He'd already said huh",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "theo",
+              "at": "right",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "huh",
+              "on": "theo",
+              "text": "0 WORDS LEFT"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "theo"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "Twice, somehow",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "theo",
+              "at": "right",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "theo"
+            ],
+            "angle": -20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Then Grandma stood up",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "grandma",
+              "at": "left",
+              "face": "determined",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "cleared her throat",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "grandma",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "grandma"
+            ],
+            "angle": 20,
+            "move": "push"
+          }
+        },
+        {
+          "at": "He",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "grandma",
+              "face": "proud",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": [
+              "grandma"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "was",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "determined",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": [
+              "theo"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "being",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "determined",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": [
+              "baker"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "nice.",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "nia",
+              "face": "happy",
+              "do": "talk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "nice",
+              "on": "nia",
+              "part": "head"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": [
+              "nia"
+            ],
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Four people.",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "One word each",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "grandma",
+              "at": "farLeft",
+              "face": "proud",
+              "do": "hips"
+            },
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "proud",
+              "do": "nod"
+            },
+            {
+              "who": "nia",
+              "at": "farRight",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          }
+        },
+        {
+          "at": "The longest sentence",
+          "place": "townhall",
+          "crowd": {
+            "n": 9,
+            "where": "around",
+            "face": "laugh",
+            "do": "cheer"
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "longest"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low",
+            "angle": 20
+          }
+        },
+        {
+          "at": "The cop dropped",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "cop",
+              "at": "left",
+              "face": "sad",
+              "do": "shrug"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                2.8,
+                -0.6
+              ],
+              "text": [
+                "GUILTY?"
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "The baker cried",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "cry",
+              "do": "cry"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "at": [
+                2.2,
+                0.8
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "baker"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "Case dismissed",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "center",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "so he just did",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "happy",
+              "do": "dance"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mayor"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "Nia had already",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "love",
+              "look": "nia"
+            },
+            {
+              "who": "nia",
+              "at": "right",
+              "face": "happy",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "So I spent one more",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Saturday?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "sheepish",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "She couldn't answer",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nia",
+              "at": "right",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "nia"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "nodded so hard",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "laugh",
+              "look": "nia"
+            },
+            {
+              "who": "nia",
+              "at": "right",
+              "face": "laugh",
+              "do": "nod"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "The baker had to sit",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "left",
+              "face": "wow",
+              "do": "sit"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bench",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "On Saturday, at the bakery",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "look": "nia"
+            },
+            {
+              "who": "nia",
+              "at": "right",
+              "face": "happy",
+              "look": "me"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                0,
+                1.6
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          }
+        },
+        {
+          "at": "she said her word",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "nia",
+              "at": "right",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "nia"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "Yes.",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "nia",
+              "at": "right",
+              "face": "love",
+              "do": "talk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "Yes",
+              "on": "nia",
+              "part": "head"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": [
+              "nia"
+            ],
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "We had cake",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "do": "eat"
+            },
+            {
+              "who": "nia",
+              "at": "right",
+              "face": "happy",
+              "do": "eat"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                0,
+                1.4
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Nobody said anything",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "love",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "anything",
+              "on": "me",
+              "part": "head"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Best date ever",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "nia",
+              "at": "right",
+              "face": "love",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "nia"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "Now I'm saving again",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "saving",
+              "on": "me",
+              "text": "DAY 1"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Wedding vows",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "long",
+              "on": "me",
+              "text": "730 WORDS"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "See you in two years",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Maybe three",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        }
+      ]
     }
-   ]
-  },
-  {
-   "part": 2,
-   "parts": 2,
-   "story": {
-    "title": "In This Town, You Get One Word A Day",
-    "rule": "In this town, you can only say one word per day.",
-    "cast": {
-     "me": {
-      "build": "kid",
-      "shirt": "#f77f00",
-      "front": "hoodie",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#ffffff",
-      "skin": "#f1c27d",
-      "hair": "messy",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "glasses": "#111111",
-       "freckles": 1
-      }
-     },
-     "nia": {
-      "preset": "girl"
-     },
-     "theo": {
-      "preset": "theo"
-     },
-     "grandma": {
-      "build": "round",
-      "shirt": "#e07a5f",
-      "front": "buttons",
-      "frontAcc": "#fdf0d5",
-      "pants": "#6d597a",
-      "shoes": "#3d405b",
-      "skin": "#c68642",
-      "hair": "bun",
-      "hairColor": "#d9d9d9",
-      "faceStyle": {
-       "glasses": "#6d597a",
-       "blush": 1
-      }
-     },
-     "cop": {
-      "build": "adult",
-      "shirt": "#1d3557",
-      "front": "buttons",
-      "frontAcc": "#f1c40f",
-      "pants": "#14213d",
-      "shoes": "#111111",
-      "skin": "#f1c27d",
-      "hair": "short",
-      "hairColor": "#6b4423",
-      "hat": "cap",
-      "hatColor": "#1d3557",
-      "faceStyle": {
-       "mustache": "#6b4423"
-      }
-     },
-     "baker": {
-      "preset": "baker"
-     },
-     "mayor": {
-      "preset": "mayor"
-     },
-     "shop": {
-      "preset": "shop"
-     }
-    },
-    "captionMerge": [
-     [
-      "forty",
-      "40"
-     ],
-     [
-      "thirty-three",
-      "33"
-     ]
-    ],
-    "tail": 0.9,
-    "music": "calm",
-    "voices": {
-     "baker": "en-US-RogerNeural",
-     "theo": "en-US-AnaNeural",
-     "nia": "en-US-AnaNeural",
-     "grandma": {
-      "name": "en-US-JennyNeural",
-      "pitch": "-10Hz",
-      "rate": "-8%"
-     },
-     "cop": "en-US-GuyNeural"
-    },
-    "paragraphs": [
-     {
-      "text": "Previously, in this town, one word a day. I saved forty, spent seven on Nia, and got arrested.",
-      "mood": "flashback",
-      "pause": 0.1
-     },
-     {
-      "text": "Hoarding.",
-      "mood": "trouble",
-      "pause": 0.1,
-      "speaker": "cop",
-      "pitch": -2,
-      "emotion": "angry"
-     },
-     {
-      "text": "Turns out saving words is illegal. It's called hoarding. Nobody tells you that. Literally. Nobody can.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "The trial was at the town hall, and the judge was the mayor. He'd used his word on breakfast, so he held up a sign.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "Guilty? The whole room nodded. Nodding is free. Shrugging is free. Only words cost.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "I still had thirty-three words, and every single one was another crime. My lawyer was Theo. He'd already said huh. Twice, somehow.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "Then Grandma stood up, walked to the front, and cleared her throat.",
-      "mood": "hush",
-      "pause": 0.1
-     },
-     {
-      "text": "He",
-      "mood": "hush",
-      "pause": 0.1,
-      "speaker": "grandma",
-      "pitch": -2,
-      "emotion": "proud"
-     },
-     {
-      "text": "was",
-      "mood": "hush",
-      "pause": 0.1,
-      "speaker": "theo",
-      "pitch": 3
-     },
-     {
-      "text": "being",
-      "mood": "hush",
-      "pause": 0.1,
-      "speaker": "baker",
-      "pitch": -3
-     },
-     {
-      "text": "nice.",
-      "mood": "hush",
-      "pause": 0.1,
-      "speaker": "nia",
-      "emotion": "happy"
-     },
-     {
-      "text": "Four people. One word each. The longest sentence in the history of this town. The cop dropped his sign. The baker cried into a loaf.",
-      "mood": "wonder",
-      "pause": 0.1
-     },
-     {
-      "text": "Case dismissed. The mayor had no words left, so he just did a little dance. Badly.",
-      "mood": "wonder",
-      "pause": 0.1
-     },
-     {
-      "text": "Nia had already used her word on me. So I spent one more of mine.",
-      "mood": "love",
-      "pause": 0.1
-     },
-     {
-      "text": "Saturday?",
-      "mood": "love",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "nervous"
-     },
-     {
-      "text": "She couldn't answer. She just nodded so hard her ponytail almost flew off. The baker had to sit down.",
-      "mood": "love",
-      "pause": 0.1
-     },
-     {
-      "text": "On Saturday, at the bakery, she said her word for the day. Yes. We had cake. Nobody said anything else. Best date ever.",
-      "mood": "love",
-      "pause": 0.1
-     },
-     {
-      "text": "Now I'm saving again. Wedding vows are long. See you in two years. Maybe three. Follow for more towns.",
-      "mood": "ending",
-      "pause": 0.1
-     }
-    ]
-   },
-   "shots": [
-    {
-     "place": "bakery",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "sheepish",
-       "do": "hold",
-       "look": "nia"
-      }
-     ],
-     "props": [
-      {
-       "kind": "cup",
-       "hold": "me"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15
-     }
-    },
-    {
-     "at": "I saved forty",
-     "place": "bedroom",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "me",
-       "face": "proud",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "forty",
-       "on": "me",
-       "text": "40 WORDS"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20
-     }
-    },
-    {
-     "at": "spent seven on Nia",
-     "place": "bakery",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "nia",
-       "at": "right",
-       "face": "wow",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "nia"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "got arrested",
-     "place": "bakery",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "cop",
-       "at": "right",
-       "face": "angry",
-       "do": "point"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "cop"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "Hoarding.",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "cop",
-       "at": "right",
-       "face": "angry",
-       "do": "point",
-       "look": "me"
-      },
-      {
-       "who": "me",
-       "at": "left",
-       "face": "scared",
-       "do": "scared"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Turns out saving words",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "sad",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20
-     }
-    },
-    {
-     "at": "It's called hoarding",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "cop",
-       "at": "right",
-       "face": "angry",
-       "do": "no"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "cop"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "Nobody tells you that",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk0",
-       "face": "meh",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Literally. Nobody can",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk0",
-       "face": "meh",
-       "do": "no"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "folk0"
-      ],
-      "angle": -15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "The trial was",
-     "place": "townhall",
-     "crowd": {
-      "n": 6,
-      "where": "behind",
-      "face": "meh",
-      "do": "look"
-     },
-     "cam": {
-      "size": "wide",
-      "height": "low",
-      "angle": 15
-     }
-    },
-    {
-     "at": "the judge was the mayor",
-     "place": "office",
-     "cast": [
-      {
-       "who": "mayor",
-       "at": "desk",
-       "face": "proud",
-       "do": "sit"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "He'd used his word",
-     "place": "office",
-     "cast": [
-      {
-       "who": "mayor",
-       "at": "desk",
-       "face": "sheepish",
-       "do": "sit"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mayor"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "so he held up a sign",
-     "place": "office",
-     "cast": [
-      {
-       "who": "mayor",
-       "at": "left",
-       "face": "smug",
-       "do": "hold"
-      }
-     ],
-     "props": [
-      {
-       "kind": "sign",
-       "id": "g",
-       "at": [
-        2.8,
-        -0.6
-       ],
-       "text": [
-        "GUILTY?"
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Guilty? The whole room",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "mayor",
-       "at": "center",
-       "face": "smug",
-       "do": "idle"
-      }
-     ],
-     "crowd": {
-      "n": 8,
-      "where": "behind",
-      "face": "meh",
-      "do": "nod"
-     },
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Nodding is free",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "folk1",
-       "face": "smug",
-       "do": "nod"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Shrugging is free",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "folk2",
-       "face": "meh",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Only words cost",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "smug",
-       "do": "hips"
-      }
-     ],
-     "props": [
-      {
-       "kind": "sign",
-       "at": [
-        2.8,
-        -0.6
-       ],
-       "text": [
-        "1 WORD = 1 DAY"
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mayor"
-      ],
-      "angle": -15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "I still had thirty-three",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "me",
-       "face": "worried",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "thirty-three",
-       "on": "me",
-       "text": "33 WORDS"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15
-     }
-    },
-    {
-     "at": "another crime",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "scared",
-       "do": "scared"
-      },
-      {
-       "who": "cop",
-       "at": "right",
-       "face": "angry",
-       "do": "hips",
-       "look": "me"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "My lawyer was Theo",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "theo",
-       "at": "right",
-       "face": "proud",
-       "do": "hips"
-      },
-      {
-       "who": "me",
-       "at": "left",
-       "face": "worried",
-       "look": "theo"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     }
-    },
-    {
-     "at": "He'd already said huh",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "theo",
-       "at": "right",
-       "face": "sheepish",
-       "do": "shrug"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "huh",
-       "on": "theo",
-       "text": "0 WORDS LEFT"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "theo"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "Twice, somehow",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "theo",
-       "at": "right",
-       "face": "sheepish",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "theo"
-      ],
-      "angle": -20,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Then Grandma stood up",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "grandma",
-       "at": "left",
-       "face": "determined",
-       "to": "center",
-       "move": "walk"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "cleared her throat",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "grandma",
-       "face": "determined",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "grandma"
-      ],
-      "angle": 20,
-      "move": "push"
-     }
-    },
-    {
-     "at": "He",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "grandma",
-       "face": "proud",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "on": [
-       "grandma"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "was",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "theo",
-       "face": "determined",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "on": [
-       "theo"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "being",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "baker",
-       "face": "determined",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "on": [
-       "baker"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "nice.",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "nia",
-       "face": "happy",
-       "do": "talk"
-      }
-     ],
-     "fx": [
-      {
-       "type": "hearts",
-       "at": "nice",
-       "on": "nia",
-       "part": "head"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "on": [
-       "nia"
-      ],
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Four people.",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "me",
-       "face": "wow",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15,
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "One word each",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "grandma",
-       "at": "farLeft",
-       "face": "proud",
-       "do": "hips"
-      },
-      {
-       "who": "baker",
-       "at": "center",
-       "face": "proud",
-       "do": "nod"
-      },
-      {
-       "who": "nia",
-       "at": "farRight",
-       "face": "happy",
-       "do": "wave"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -20
-     }
-    },
-    {
-     "at": "The longest sentence",
-     "place": "townhall",
-     "crowd": {
-      "n": 9,
-      "where": "around",
-      "face": "laugh",
-      "do": "cheer"
-     },
-     "fx": [
-      {
-       "type": "confetti",
-       "at": "longest"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "height": "low",
-      "angle": 20
-     }
-    },
-    {
-     "at": "The cop dropped",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "cop",
-       "at": "left",
-       "face": "sad",
-       "do": "shrug"
-      }
-     ],
-     "props": [
-      {
-       "kind": "sign",
-       "at": [
-        2.8,
-        -0.6
-       ],
-       "text": [
-        "GUILTY?"
-       ]
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "The baker cried",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "baker",
-       "face": "cry",
-       "do": "cry"
-      }
-     ],
-     "props": [
-      {
-       "kind": "loaf",
-       "at": [
-        2.2,
-        0.8
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "baker"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "Case dismissed",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "mayor",
-       "at": "center",
-       "face": "happy",
-       "do": "cheer"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "so he just did",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "happy",
-       "do": "dance"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mayor"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "Nia had already",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "love",
-       "look": "nia"
-      },
-      {
-       "who": "nia",
-       "at": "right",
-       "face": "happy",
-       "look": "me"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "So I spent one more",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "determined",
-       "do": "fist"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Saturday?",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "sheepish",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15,
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "She couldn't answer",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "nia",
-       "at": "right",
-       "face": "happy",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "nia"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "nodded so hard",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "laugh",
-       "look": "nia"
-      },
-      {
-       "who": "nia",
-       "at": "right",
-       "face": "laugh",
-       "do": "nod"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "The baker had to sit",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "left",
-       "face": "wow",
-       "do": "sit"
-      }
-     ],
-     "props": [
-      {
-       "kind": "bench",
-       "at": "left"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20
-     }
-    },
-    {
-     "at": "On Saturday, at the bakery",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "happy",
-       "look": "nia"
-      },
-      {
-       "who": "nia",
-       "at": "right",
-       "face": "happy",
-       "look": "me"
-      }
-     ],
-     "props": [
-      {
-       "kind": "cake",
-       "at": [
-        0,
-        1.6
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": 20
-     }
-    },
-    {
-     "at": "she said her word",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "nia",
-       "at": "right",
-       "face": "smile",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "nia"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "Yes.",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "nia",
-       "at": "right",
-       "face": "love",
-       "do": "talk"
-      }
-     ],
-     "fx": [
-      {
-       "type": "hearts",
-       "at": "Yes",
-       "on": "nia",
-       "part": "head"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "on": [
-       "nia"
-      ],
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "We had cake",
-     "place": "bakeryIn",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "happy",
-       "do": "eat"
-      },
-      {
-       "who": "nia",
-       "at": "right",
-       "face": "happy",
-       "do": "eat"
-      }
-     ],
-     "props": [
-      {
-       "kind": "cake",
-       "at": [
-        0,
-        1.4
-       ]
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Nobody said anything",
-     "place": "bakeryIn",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "love",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "hearts",
-       "at": "anything",
-       "on": "me",
-       "part": "head"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Best date ever",
-     "place": "bakeryIn",
-     "cast": [
-      {
-       "who": "nia",
-       "at": "right",
-       "face": "love",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "nia"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "Now I'm saving again",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "me",
-       "face": "determined",
-       "do": "fist"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "saving",
-       "on": "me",
-       "text": "DAY 1"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Wedding vows",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "me",
-       "face": "grin",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "long",
-       "on": "me",
-       "text": "730 WORDS"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20
-     }
-    },
-    {
-     "at": "See you in two years",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "me",
-       "face": "smug",
-       "do": "hips"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Maybe three",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "me",
-       "face": "sheepish",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Follow for more towns",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "me",
-       "face": "grin",
-       "do": "point"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "move": "zoom"
-     }
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -4,7 +4,7 @@ A kit part in data/stories/Sxxxx.json looks like:
   {"part": 1, "parts": 3, "story": {<kit story.json>}, "shots": [<kit shots.json>]}
 Steps (the skill's own tools): voice (free Kokoro) -> timeline -> build -> audit -> render -> sound -> finish.
 """
-import hashlib, json, os, shutil, subprocess, sys
+import hashlib, json, os, re, shutil, subprocess, sys
 from . import common as C
 
 KIT = os.path.join(C.ROOT, "kit", "in-this-town")
@@ -66,7 +66,10 @@ def film(part, out_path, voice="am_michael", fps=None):
          f"--pitch={cfg.get('voice_pitch', '+8Hz')}", "--speed", str(cfg.get("kokoro_speed", 1.0))], proj, "voice")
     run([sys.executable, "tools/timeline.py"], proj, "timeline")
     run([sys.executable, "tools/build.py"], proj, "build")
-    subprocess.run(["node", "tools/audit.mjs"], cwd=proj)  # report only: the writer already fixed errors
+    left = autofix(proj)  # layout errors (people inside furniture, hidden faces...): fix what can be fixed automatically
+    lp = out_path + ".layout.txt"
+    if os.path.exists(lp): os.remove(lp)
+    if left: open(lp, "w", encoding="utf-8").write("\n".join(left))
     run(HF + ["render", "--quality", cfg.get("quality", "looks"), "--fps", str(fps), "--output", "renders/film.mp4"],
         proj, "render", timeout=4 * 3600)
     return proj
@@ -99,17 +102,88 @@ def notes(out_path):
     except Exception as e:
         print("--- earshot skipped:", e)
 
-def audit(part):
+MARKS = ["front", "frontLeft", "frontRight", "left", "right", "center", "farLeft", "farRight"]
+ERR = re.compile(r"^\s*(s\d+)\s+[\d.]+s\s+ERROR\s+(.*)$")
+
+def _errors(proj):
+    r = subprocess.run(["node", "tools/audit.mjs"], cwd=proj, capture_output=True, text=True)
+    out = {}
+    for line in (r.stdout or "").splitlines():
+        m = ERR.match(line)
+        if m: out.setdefault(m.group(1), []).append(m.group(2))
+    return out
+
+def _seated_filter(proj, errs):
+    """Drops 'body inside' errors of people placed at a furniture spot (desk, sofa, bed...): they touch it by design."""
+    shots = json.load(open(os.path.join(proj, "shots.json"), encoding="utf-8"))
+    def seated(sid, msg):
+        m = re.match(r"(\S+?)'s body is inside", msg); i = int(sid[1:]) - 1
+        if not m or not 0 <= i < len(shots): return False
+        c = next((c for c in (shots[i].get("cast") or []) if c.get("who") == m.group(1)), {})
+        return isinstance(c.get("at"), str) and c["at"] not in MARKS
+    out = {}
+    for k, v in errs.items():
+        v = [m for m in v if not seated(k, m)]
+        if v: out[k] = v
+    return out
+
+def autofix(proj, rounds=4):
+    """Runs the engine's audit and, for every shot with an error, tries another mark for the person involved
+    (someone inside furniture / inside someone else) or another camera angle (hidden face, face out of frame,
+    camera in a wall). Re-builds and re-checks; returns the errors that are left (empty = clean)."""
+    path = os.path.join(proj, "shots.json")
+    a0s = {}  # each shot's original camera angle
+    for rnd in range(rounds + 1):
+        errs = _seated_filter(proj, _errors(proj))
+        if not errs:
+            if rnd: print(f"--- autofix: clean after {rnd} round(s)", flush=True)
+            return []
+        if rnd == rounds:
+            break
+        shots = json.load(open(path, encoding="utf-8"))
+        for sid, msgs in errs.items():
+            i = int(sid[1:]) - 1
+            if not 0 <= i < len(shots): continue
+            sh = shots[i]; cast = sh.get("cast") or []
+            used = {c.get("at") for c in cast if isinstance(c.get("at"), str)}
+            moved = False
+            for msg in msgs:
+                m = re.match(r"(\S+?)'s (?:head|body) is inside", msg) or re.match(r"(\S+) and (\S+) stand inside each other", msg)
+                if m:
+                    who = m.group(1)
+                    if m.lastindex == 2 and rnd % 2: who = m.group(2)  # two people too close: alternate who moves
+                    c = next((c for c in cast if c.get("who") == who), None)
+                    if c is not None and (c.get("at") is None or c.get("at") in MARKS):
+                        free = [k for k in MARKS if k not in used and k != c.get("at")]
+                        if free:
+                            c["at"] = free[rnd % len(free)]; used.add(c["at"]); moved = True
+                            c.pop("to", None)  # a walk from the old mark would end inside the object again
+                    continue
+            if any(k in " ".join(msgs) for k in ("hidden by", "out of frame", "camera ")) or (not moved and msgs):
+                cam = sh.setdefault("cam", {})
+                a0 = a0s.setdefault(i, cam.get("angle", 0))
+                cam["angle"] = max(-70, min(70, a0 + [35, -35, 60, -60][rnd % 4]))
+                if rnd >= 2 and cam.get("size") in ("xclose", "close"): cam["size"] = "medium"
+        json.dump(shots, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+        print(f"--- autofix round {rnd + 1}: {sum(len(v) for v in errs.values())} error(s) in {len(errs)} shot(s)", flush=True)
+        run([sys.executable, "tools/build.py"], proj, "build")
+    left = [f"{k}: {m}" for k, v in sorted(errs.items()) for m in v]
+    print("--- autofix: still wrong:", left, flush=True)
+    return left
+
+def audit(part, fix=False):
     """Writer-side check without voice: fake timing + build + the engine's audit. Returns (ok, report text)."""
     proj = os.path.join(C.OUT, "audit_tmp")
     try:
         prepare(part, proj, fake=True)
     except RuntimeError as e:
         return False, str(e)
-    r = subprocess.run(["node", "tools/audit.mjs"], cwd=proj, capture_output=True, text=True)
-    text = (r.stdout + r.stderr)[-3000:]
-    ok = r.returncode == 0
-    return ok, text
+    if fix:  # writer side: let the automatic fixes run, then hand the fixed shots back
+        left = autofix(proj)
+        part["shots"] = json.load(open(os.path.join(proj, "shots.json"), encoding="utf-8"))
+        return not left, "\n".join(left)
+    errs = _seated_filter(proj, _errors(proj))
+    return not errs, "\n".join(f"{k}: {m}" for k, v in sorted(errs.items()) for m in v)
 
 
 FONT = os.path.join(KIT, "assets", "starter", "assets", "fonts", "InterDisplay-Black.otf")

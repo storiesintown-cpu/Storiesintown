@@ -1,4343 +1,4343 @@
 {
- "id": "S0009",
- "engine": "kit",
- "rule": "In this town, nobody knows who the mayor is.",
- "title": "In this town, nobody knows who the mayor is",
- "description": "Laws, speeches, a mysterious golden envelope every midnight, and no face. I just wanted my hammock back.",
- "hashtags": [
-  "#inthistown",
-  "#shorts",
-  "#animation",
-  "#mystery",
-  "#series"
- ],
- "parts": [
-  {
-   "part": 1,
-   "parts": 3,
-   "story": {
-    "title": "In This Town, Nobody Knows Who The Mayor Is",
-    "rule": "In this town, nobody knows who the mayor is.",
-    "cast": {
-     "me": {
-      "build": "kid",
-      "shirt": "#f77f00",
-      "front": "hoodie",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#ffffff",
-      "skin": "#f1c27d",
-      "hair": "messy",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "glasses": "#111111",
-       "freckles": 1
-      }
-     },
-     "mailman": {
-      "build": "adult",
-      "shirt": "#3a6ea5",
-      "front": "buttons",
-      "frontAcc": "#ffd166",
-      "pants": "#1d3557",
-      "shoes": "#222222",
-      "skin": "#c68642",
-      "hair": "short",
-      "hairColor": "#222222",
-      "hat": "cap",
-      "hatColor": "#3a6ea5",
-      "faceStyle": {
-       "mustache": "#222222"
-      }
-     },
-     "teacher": {
-      "build": "tall",
-      "shirt": "#212529",
-      "front": "coat",
-      "frontAcc": "#495057",
-      "pants": "#212529",
-      "shoes": "#111111",
-      "skin": "#f1c27d",
-      "hair": "bun",
-      "hairColor": "#e07a2f",
-      "hat": "beret",
-      "hatColor": "#7b2cbf",
-      "faceStyle": {
-       "glasses": "#7b2cbf",
-       "mustache": "#3b2414"
-      }
-     },
-     "biz": {
-      "build": "adult",
-      "shirt": "#495057",
-      "front": "suit",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#111111",
-      "skin": "#f1c27d",
-      "hair": "short",
-      "hairColor": "#8d6e63",
-      "extras": [
-       "bowtie"
-      ]
-     },
-     "cop": {
-      "build": "round",
-      "shirt": "#1d3557",
-      "front": "buttons",
-      "frontAcc": "#ffd166",
-      "pants": "#1d3557",
-      "shoes": "#111111",
-      "skin": "#8d5a3b",
-      "hair": "short",
-      "hairColor": "#111111",
-      "hat": "cap",
-      "hatColor": "#1d3557"
-     },
-     "baker": {
-      "preset": "baker"
-     },
-     "pickle": {
-      "preset": "pickle"
-     }
-    },
-    "captionMerge": [
-     [
-      "three years",
-      "3 years"
-     ],
-     [
-      "part two",
-      "PART 2"
-     ]
-    ],
-    "tail": 0.9,
-    "music": "tense",
-    "voices": {
-     "mailman": "en-US-GuyNeural",
-     "teacher": "en-GB-SoniaNeural",
-     "biz": "en-US-ChristopherNeural",
-     "baker": "en-US-RogerNeural",
-     "cop": "en-US-EricNeural"
-    },
-    "paragraphs": [
-     {
-      "text": "In this town, nobody knows who the mayor is.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "There are laws. There are speeches on the loudspeaker. There's an office with a big desk, and the chair is always empty.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "Every week, a new law appears on the town hall door. No name. Just a gold stamp. No whistling on Tuesdays. Bread must be round. Benches face left.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "Everyone has a theory. The businessman says it's obviously him.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "Look at this suit.",
-      "mood": "light",
-      "pause": 0.1,
-      "speaker": "biz",
-      "pitch": -2,
-      "emotion": "proud"
-     },
-     {
-      "text": "He's never been invited to anything. Not even his own birthday party.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "The baker isn't saying it's him. But the bread tax was his idea.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "No comment. Buy a loaf.",
-      "mood": "light",
-      "pause": 0.1,
-      "speaker": "baker",
-      "pitch": -3,
-      "emotion": "deadpan"
-     },
-     {
-      "text": "At night, people follow each other around, hoping to catch the mayor in the act. Half the town follows the other half.",
-      "mood": "sneaky",
-      "pause": 0.1
-     },
-     {
-      "text": "And me? I don't care who the mayor is. I care because on Monday, a new law said no hammocks. The cop took mine. It was my best friend.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "So I decided to find the mayor. And complain. Politely. With a list.",
-      "mood": "sneaky",
-      "pause": 0.1
-     },
-     {
-      "text": "Every night at midnight, the mailman delivers one golden envelope.",
-      "mood": "sneaky",
-      "pause": 0.1
-     },
-     {
-      "text": "Official mayor mail. Don't ask.",
-      "mood": "sneaky",
-      "pause": 0.1,
-      "speaker": "mailman",
-      "pitch": -2,
-      "emotion": "deadpan"
-     },
-     {
-      "text": "So I followed him. Six streets. One bakery. One very confused dog.",
-      "mood": "hush",
-      "pause": 0.1
-     },
-     {
-      "text": "You're following him too?",
-      "mood": "hush",
-      "pause": 0.1,
-      "speaker": "teacher",
-      "pitch": 1,
-      "emotion": "whisper"
-     },
-     {
-      "text": "Maybe?",
-      "mood": "hush",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "nervous"
-     },
-     {
-      "text": "Get your own mystery.",
-      "mood": "hush",
-      "pause": 0.1,
-      "speaker": "teacher",
-      "pitch": 1,
-      "emotion": "angry"
-     },
-     {
-      "text": "My teacher. In a black coat and a fake moustache. She'd been following him for three years.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "Then the mailman stopped, turned around, and looked right at us.",
-      "mood": "hush",
-      "pause": 0.1
-     },
-     {
-      "text": "Want part two? Comment part two!",
-      "mood": "ending",
-      "pause": 0.1
-     }
-    ]
-   },
-   "shots": [
+  "id": "S0009",
+  "engine": "kit",
+  "rule": "In this town, nobody knows who the mayor is.",
+  "title": "In this town, nobody knows who the mayor is",
+  "description": "Laws, speeches, a mysterious golden envelope every midnight, and no face. I just wanted my hammock back.",
+  "hashtags": [
+    "#inthistown",
+    "#shorts",
+    "#animation",
+    "#mystery",
+    "#series"
+  ],
+  "parts": [
     {
-     "place": "plaza",
-     "extras": 4,
-     "cam": {
-      "size": "xwide",
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "nobody knows",
-     "place": "plazaEast",
-     "cast": [
-      {
-       "who": "folk0",
-       "at": "left",
-       "face": "worried",
-       "do": "think",
-       "look": "folk3"
+      "part": 1,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, Nobody Knows Who The Mayor Is",
+        "rule": "In this town, nobody knows who the mayor is.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "mailman": {
+            "build": "adult",
+            "shirt": "#3a6ea5",
+            "front": "buttons",
+            "frontAcc": "#ffd166",
+            "pants": "#1d3557",
+            "shoes": "#222222",
+            "skin": "#c68642",
+            "hair": "short",
+            "hairColor": "#222222",
+            "hat": "cap",
+            "hatColor": "#3a6ea5",
+            "faceStyle": {
+              "mustache": "#222222"
+            }
+          },
+          "teacher": {
+            "build": "tall",
+            "shirt": "#212529",
+            "front": "coat",
+            "frontAcc": "#495057",
+            "pants": "#212529",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e07a2f",
+            "hat": "beret",
+            "hatColor": "#7b2cbf",
+            "faceStyle": {
+              "glasses": "#7b2cbf",
+              "mustache": "#3b2414"
+            }
+          },
+          "biz": {
+            "build": "adult",
+            "shirt": "#495057",
+            "front": "suit",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#8d6e63",
+            "extras": [
+              "bowtie"
+            ]
+          },
+          "cop": {
+            "build": "round",
+            "shirt": "#1d3557",
+            "front": "buttons",
+            "frontAcc": "#ffd166",
+            "pants": "#1d3557",
+            "shoes": "#111111",
+            "skin": "#8d5a3b",
+            "hair": "short",
+            "hairColor": "#111111",
+            "hat": "cap",
+            "hatColor": "#1d3557"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "pickle": {
+            "preset": "pickle"
+          }
+        },
+        "captionMerge": [
+          [
+            "three years",
+            "3 years"
+          ],
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "mailman": "en-US-GuyNeural",
+          "teacher": "en-GB-SoniaNeural",
+          "biz": "en-US-ChristopherNeural",
+          "baker": "en-US-RogerNeural",
+          "cop": "en-US-EricNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, nobody knows who the mayor is.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "There are laws. There are speeches on the loudspeaker. There's an office with a big desk, and the chair is always empty.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Every week, a new law appears on the town hall door. No name. Just a gold stamp. No whistling on Tuesdays. Bread must be round. Benches face left.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Everyone has a theory. The businessman says it's obviously him.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Look at this suit.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "biz",
+            "pitch": -2,
+            "emotion": "proud"
+          },
+          {
+            "text": "He's never been invited to anything. Not even his own birthday party.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "The baker isn't saying it's him. But the bread tax was his idea.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "No comment. Buy a loaf.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "baker",
+            "pitch": -3,
+            "emotion": "deadpan"
+          },
+          {
+            "text": "At night, people follow each other around, hoping to catch the mayor in the act. Half the town follows the other half.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I don't care who the mayor is. I care because on Monday, a new law said no hammocks. The cop took mine. It was my best friend.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "So I decided to find the mayor. And complain. Politely. With a list.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Every night at midnight, the mailman delivers one golden envelope.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Official mayor mail. Don't ask.",
+            "mood": "sneaky",
+            "pause": 0.1,
+            "speaker": "mailman",
+            "pitch": -2,
+            "emotion": "deadpan"
+          },
+          {
+            "text": "So I followed him. Six streets. One bakery. One very confused dog.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "You're following him too?",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "teacher",
+            "pitch": 1,
+            "emotion": "whisper"
+          },
+          {
+            "text": "Maybe?",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Get your own mystery.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "teacher",
+            "pitch": 1,
+            "emotion": "angry"
+          },
+          {
+            "text": "My teacher. In a black coat and a fake moustache. She'd been following him for three years.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Then the mailman stopped, turned around, and looked right at us.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
       },
-      {
-       "who": "folk3",
-       "at": "right",
-       "face": "meh",
-       "do": "shrug"
-      }
-     ],
-     "fx": [
-      {
-       "type": "question",
-       "at": "knows",
-       "on": "folk0"
-      },
-      {
-       "type": "question",
-       "at": "mayor",
-       "on": "folk3"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "There are laws",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "folk1",
-       "at": "left",
-       "face": "meh",
-       "do": "look",
-       "look": "right"
-      }
-     ],
-     "props": [
-      {
-       "kind": "sign",
-       "id": "l",
-       "at": [
-        2.8,
-        -0.6
-       ],
-       "text": [
-        "LAW 1",
-        "LAW 2",
-        "LAW 3"
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "speeches on the loudspeaker",
-     "place": "plazaEast",
-     "crowd": {
-      "n": 6,
-      "where": "behind",
-      "face": "wow",
-      "do": "look"
-     },
-     "sfx": [
-      {
-       "at": "loudspeaker",
-       "s": "beep"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "height": "low",
-      "angle": 20
-     }
-    },
-    {
-     "at": "an office with",
-     "place": "office",
-     "cast": [
-      {
-       "who": "folk4",
-       "at": "left",
-       "face": "wow",
-       "do": "sneak"
-      }
-     ],
-     "props": [
-      {
-       "kind": "chair",
-       "id": "ch",
-       "at": [
-        1.2,
-        0.2
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "the chair is always empty",
-     "place": "office",
-     "cast": [
-      {
-       "who": "folk4",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "fx": [
-      {
-       "type": "question",
-       "at": "empty",
-       "on": "folk4"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "folk4"
-      ],
-      "angle": -20,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Every week",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "folk5",
-       "at": "left",
-       "face": "wow",
-       "do": "pointUp",
-       "look": "right"
-      }
-     ],
-     "props": [
-      {
-       "kind": "sign",
-       "id": "law",
-       "at": [
-        2.8,
-        -0.6
-       ],
-       "text": [
-        "NEW LAW"
-       ],
-       "key": true,
-       "appear": "appears"
-      }
-     ],
-     "fx": [
-      {
-       "type": "appear",
-       "at": "appears",
-       "on": "prop:law"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20
-     }
-    },
-    {
-     "at": "No name.",
-     "place": "townhall",
-     "props": [
-      {
-       "kind": "sign",
-       "id": "law",
-       "at": [
-        2.8,
-        -0.6
-       ],
-       "text": [
-        "NEW LAW"
-       ],
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "glow",
-       "at": "gold",
-       "on": "prop:law",
-       "color": "#ffd166"
-      }
-     ],
-     "cam": {
-      "size": "insert",
-      "on": [
-       "prop:law"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "No whistling on Tuesdays",
-     "place": "street",
-     "cast": [
-      {
-       "who": "folk6",
-       "face": "happy",
-       "do": "idle",
-       "then": [
+      "shots": [
         {
-         "at": "Tuesdays",
-         "face": "sad"
-        }
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "folk6",
-       "until": "Tuesdays"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Bread must be round",
-     "place": "bakeryIn",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "counter",
-       "face": "meh",
-       "do": "present",
-       "then": [
-        {
-         "at": "round",
-         "face": "sheepish",
-         "do": "shrug"
-        }
-       ]
-      }
-     ],
-     "props": [
-      {
-       "kind": "loaf",
-       "at": [
-        1.4,
-        0.8
-       ]
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Benches face left",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk7",
-       "at": "bench",
-       "face": "meh",
-       "do": "sit",
-       "look": "left"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Everyone has a theory",
-     "place": "plazaSouth",
-     "cast": [
-      {
-       "who": "folk8",
-       "at": "left",
-       "face": "worried",
-       "do": "think"
-      },
-      {
-       "who": "folk9",
-       "at": "right",
-       "face": "meh",
-       "do": "think"
-      }
-     ],
-     "fx": [
-      {
-       "type": "question",
-       "at": "theory",
-       "on": "folk8"
-      },
-      {
-       "type": "question",
-       "at": "theory",
-       "on": "folk9"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "The businessman says",
-     "place": "street",
-     "cast": [
-      {
-       "who": "biz",
-       "face": "smug",
-       "do": "hips"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Look at this suit",
-     "place": "street",
-     "cast": [
-      {
-       "who": "biz",
-       "face": "proud",
-       "do": "talk"
-      }
-     ],
-     "fx": [
-      {
-       "type": "sparkle",
-       "at": "suit",
-       "on": "biz",
-       "part": "body"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "biz"
-      ],
-      "angle": -15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "He's never been invited",
-     "place": "street",
-     "cast": [
-      {
-       "who": "biz",
-       "face": "sad",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Not even his own",
-     "place": "living",
-     "cast": [
-      {
-       "who": "biz",
-       "at": "sofa",
-       "face": "sad",
-       "do": "sit"
-      }
-     ],
-     "props": [
-      {
-       "kind": "cake",
-       "at": [
-        1.8,
-        1
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "party",
-       "on": "biz",
-       "text": "GUESTS: 0"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "The baker isn't saying",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "baker",
-       "face": "smug",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "the bread tax",
-     "place": "bakeryIn",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "counter",
-       "face": "smug",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "priceTag",
-       "at": [
-        2,
-        0.6
-       ],
-       "text": [
-        "TAX"
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "baker"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "No comment.",
-     "place": "bakeryIn",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "counter",
-       "face": "meh",
-       "do": "no",
-       "then": [
-        {
-         "at": "Buy",
-         "face": "grin",
-         "do": "present"
-        }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "baker"
-      ],
-      "angle": 15,
-      "move": "push"
-     }
-    },
-    {
-     "at": "At night",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "folk1",
-       "at": "farLeft",
-       "face": "worried",
-       "do": "sneak"
-      },
-      {
-       "who": "folk2",
-       "at": "farRight",
-       "face": "worried",
-       "do": "sneak",
-       "look": "folk1"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -15
-     }
-    },
-    {
-     "at": "catch the mayor",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "folk3",
-       "face": "determined",
-       "do": "hold"
-      }
-     ],
-     "props": [
-      {
-       "kind": "flashlight",
-       "hold": "folk3"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Half the town follows",
-     "place": "plaza",
-     "sky": "night",
-     "crowd": {
-      "n": 8,
-      "where": "line",
-      "face": "worried",
-      "do": "sneak"
-     },
-     "cam": {
-      "size": "wide",
-      "on": "crowd",
-      "angle": -10
-     }
-    },
-    {
-     "at": "And me?",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "face": "meh",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "I don't care",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "face": "meh",
-       "do": "shrug",
-       "then": [
-        {
-         "at": "because",
-         "face": "determined",
-         "do": "fist"
-        }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20
-     }
-    },
-    {
-     "at": "on Monday",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "gasp",
-       "do": "shock",
-       "look": "right"
-      }
-     ],
-     "props": [
-      {
-       "kind": "sign",
-       "id": "h",
-       "at": [
-        2.8,
-        -0.6
-       ],
-       "text": [
-        "NO",
-        "HAMMOCKS"
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "The cop took mine",
-     "place": "home",
-     "cast": [
-      {
-       "who": "cop",
-       "at": "left",
-       "face": "smug",
-       "do": "carry",
-       "to": "offLeft",
-       "move": "walk"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "sad",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "It was my best friend",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "face": "cry",
-       "do": "cry"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "So I decided",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "me",
-       "at": "desk",
-       "face": "determined",
-       "do": "drawDesk"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "And complain.",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "me",
-       "face": "angry",
-       "do": "fist",
-       "then": [
-        {
-         "at": "Politely",
-         "face": "smile",
-         "do": "nod"
+          "place": "plaza",
+          "extras": 4,
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          }
         },
         {
-         "at": "list",
-         "face": "grin",
-         "do": "present"
-        }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Every night at midnight",
-     "place": "plazaEast",
-     "sky": "night",
-     "clock": [
-      12,
-      0
-     ],
-     "cam": {
-      "size": "wide",
-      "height": "low"
-     }
-    },
-    {
-     "at": "the mailman delivers",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mailman",
-       "at": "left",
-       "face": "proud",
-       "to": "right",
-       "move": "walk"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     }
-    },
-    {
-     "at": "one golden envelope",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mailman",
-       "face": "proud",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "id": "env",
-       "design": "smiley",
-       "color": "#ffd166",
-       "hold": "mailman"
-      }
-     ],
-     "fx": [
-      {
-       "type": "glow",
-       "at": "golden",
-       "on": "prop:env",
-       "color": "#ffd166"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mailman"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "Official mayor mail",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mailman",
-       "face": "meh",
-       "do": "talk",
-       "then": [
-        {
-         "at": "Don't",
-         "face": "meh",
-         "do": "no"
-        }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mailman"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "So I followed him",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mailman",
-       "at": "right",
-       "face": "meh",
-       "to": "offRight",
-       "move": "walk"
-      },
-      {
-       "who": "me",
-       "at": "farLeft",
-       "face": "determined",
-       "do": "sneak",
-       "to": "left",
-       "move": "sneak"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20,
-      "move": "follow"
-     }
-    },
-    {
-     "at": "Six streets",
-     "place": "plazaSouth",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "determined",
-       "do": "sneak",
-       "to": "right",
-       "move": "sneak"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": 15
-     }
-    },
-    {
-     "at": "One bakery",
-     "place": "bakery",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "determined",
-       "do": "sneak"
-      },
-      {
-       "who": "baker",
-       "at": "right",
-       "face": "wow",
-       "do": "idle",
-       "look": "me"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "One very confused dog",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "pickle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "question",
-       "at": "confused",
-       "on": "pickle"
-      }
-     ],
-     "sfx": [
-      {
-       "at": "dog",
-       "s": "yip"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "pickle"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "You're following him",
-     "place": "neighbor",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "teacher",
-       "face": "smug",
-       "do": "sneak"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "teacher"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "too?",
-     "place": "neighbor",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "gasp",
-       "do": "shock",
-       "then": [
-        {
-         "at": "Maybe",
-         "face": "sheepish",
-         "do": "shrug"
-        }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "Get your own mystery",
-     "place": "neighbor",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "teacher",
-       "face": "angry",
-       "do": "hips"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "teacher"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "My teacher.",
-     "place": "neighbor",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "teacher",
-       "at": "left",
-       "face": "smug",
-       "do": "hips"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "wow",
-       "do": "idle",
-       "look": "teacher"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "a fake moustache",
-     "place": "neighbor",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "teacher",
-       "face": "proud",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "sparkle",
-       "at": "moustache",
-       "on": "teacher",
-       "part": "face"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "on": [
-       "teacher"
-      ],
-      "angle": 15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "for three years",
-     "place": "neighbor",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "teacher",
-       "face": "determined",
-       "do": "nod"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "years",
-       "on": "teacher",
-       "text": "3 YEARS"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "teacher"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "Then the mailman stopped",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mailman",
-       "at": "center",
-       "face": "meh",
-       "do": "idle",
-       "look": "away",
-       "then": [
-        {
-         "at": "turned",
-         "face": "meh",
-         "do": "look",
-         "look": "cam"
-        }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     }
-    },
-    {
-     "at": "looked right at us",
-     "place": "street",
-     "sky": "night",
-     "whoosh": true,
-     "cast": [
-      {
-       "who": "mailman",
-       "face": "angry",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "on": [
-       "mailman"
-      ],
-      "angle": -10,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Want part two?",
-     "place": "neighbor",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "grin",
-       "do": "point"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "move": "zoom"
-     }
-    }
-   ]
-  },
-  {
-   "part": 2,
-   "parts": 3,
-   "story": {
-    "title": "In This Town, Nobody Knows Who The Mayor Is",
-    "rule": "In this town, nobody knows who the mayor is.",
-    "cast": {
-     "me": {
-      "build": "kid",
-      "shirt": "#f77f00",
-      "front": "hoodie",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#ffffff",
-      "skin": "#f1c27d",
-      "hair": "messy",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "glasses": "#111111",
-       "freckles": 1
-      }
-     },
-     "mailman": {
-      "build": "adult",
-      "shirt": "#3a6ea5",
-      "front": "buttons",
-      "frontAcc": "#ffd166",
-      "pants": "#1d3557",
-      "shoes": "#222222",
-      "skin": "#c68642",
-      "hair": "short",
-      "hairColor": "#222222",
-      "hat": "cap",
-      "hatColor": "#3a6ea5",
-      "faceStyle": {
-       "mustache": "#222222"
-      }
-     },
-     "teacher": {
-      "build": "tall",
-      "shirt": "#212529",
-      "front": "coat",
-      "frontAcc": "#495057",
-      "pants": "#212529",
-      "shoes": "#111111",
-      "skin": "#f1c27d",
-      "hair": "bun",
-      "hairColor": "#e07a2f",
-      "hat": "beret",
-      "hatColor": "#7b2cbf",
-      "faceStyle": {
-       "glasses": "#7b2cbf",
-       "mustache": "#3b2414"
-      }
-     },
-     "biz": {
-      "build": "adult",
-      "shirt": "#495057",
-      "front": "suit",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#111111",
-      "skin": "#f1c27d",
-      "hair": "short",
-      "hairColor": "#8d6e63",
-      "extras": [
-       "bowtie"
-      ]
-     },
-     "cop": {
-      "build": "round",
-      "shirt": "#1d3557",
-      "front": "buttons",
-      "frontAcc": "#ffd166",
-      "pants": "#1d3557",
-      "shoes": "#111111",
-      "skin": "#8d5a3b",
-      "hair": "short",
-      "hairColor": "#111111",
-      "hat": "cap",
-      "hatColor": "#1d3557"
-     },
-     "baker": {
-      "preset": "baker"
-     },
-     "pickle": {
-      "preset": "pickle"
-     }
-    },
-    "captionMerge": [
-     [
-      "three years",
-      "3 years"
-     ],
-     [
-      "part three",
-      "PART 3"
-     ]
-    ],
-    "tail": 0.9,
-    "music": "tense",
-    "voices": {
-     "mailman": "en-US-GuyNeural",
-     "teacher": "en-GB-SoniaNeural",
-     "biz": "en-US-ChristopherNeural",
-     "baker": "en-US-RogerNeural",
-     "cop": "en-US-EricNeural"
-    },
-    "paragraphs": [
-     {
-      "text": "Previously, in this town, nobody knows who the mayor is, and the mailman just caught us following him.",
-      "mood": "flashback",
-      "pause": 0.1
-     },
-     {
-      "text": "Are you following me? I'm not a parade.",
-      "mood": "trouble",
-      "pause": 0.1,
-      "speaker": "mailman",
-      "pitch": -2,
-      "emotion": "angry"
-     },
-     {
-      "text": "No. We're jogging. Slowly. Behind you.",
-      "mood": "trouble",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "nervous"
-     },
-     {
-      "text": "The teacher started jogging on the spot, very badly. Her moustache fell off. She put it back on upside down.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "The mailman sighed and walked away. We counted to ten. Then we followed him again, from further back.",
-      "mood": "sneaky",
-      "pause": 0.1
-     },
-     {
-      "text": "The teacher whispered that he always loses her at the same spot. Three years. Same spot. Every night.",
-      "mood": "sneaky",
-      "pause": 0.1
-     },
-     {
-      "text": "The spot was the field outside town. Midnight. Pitch dark. Nothing but grass and one lamp post.",
-      "mood": "sneaky",
-      "pause": 0.1
-     },
-     {
-      "text": "Then a cop jumped out of the grass with a flashlight. He'd clearly been waiting there all night.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "Halt. Field's closed. Unless you're the mayor.",
-      "mood": "trouble",
-      "pause": 0.1,
-      "speaker": "cop",
-      "pitch": -1,
-      "emotion": "angry"
-     },
-     {
-      "text": "Do we look like the mayor?",
-      "mood": "trouble",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "deadpan"
-     },
-     {
-      "text": "Honestly? Nobody knows. Go ahead.",
-      "mood": "light",
-      "pause": 0.1,
-      "speaker": "cop",
-      "pitch": -1,
-      "emotion": "deadpan"
-     },
-     {
-      "text": "So we kept going. Past the field. Back into town. Past the bakery. Down my street. Into my yard.",
-      "mood": "sneaky",
-      "pause": 0.1
-     },
-     {
-      "text": "The mailman walked straight up to my house, knelt down, and slid the golden envelope under my door.",
-      "mood": "hush",
-      "pause": 0.1
-     },
-     {
-      "text": "You? You're the mayor?",
-      "mood": "trouble",
-      "pause": 0.1,
-      "speaker": "teacher",
-      "pitch": 1,
-      "emotion": "shout"
-     },
-     {
-      "text": "I don't know. I don't even open my mail. I throw it all under my bed, like a normal person.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "So we tiptoed upstairs, past my snoring dog, and lifted the blanket.",
-      "mood": "hush",
-      "pause": 0.1
-     },
-     {
-      "text": "Three years of golden envelopes. Hundreds. Unopened. And every single one said: to the mayor.",
-      "mood": "chaos",
-      "pause": 0.1
-     },
-     {
-      "text": "Want part three? Comment part three!",
-      "mood": "ending",
-      "pause": 0.1
-     }
-    ]
-   },
-   "shots": [
-    {
-     "place": "street",
-     "sky": "night",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "mailman",
-       "at": "center",
-       "face": "angry",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "who the mayor is",
-     "place": "plazaEast",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "folk0",
-       "at": "left",
-       "face": "worried",
-       "do": "think"
-      },
-      {
-       "who": "folk3",
-       "at": "right",
-       "face": "meh",
-       "do": "shrug"
-      }
-     ],
-     "fx": [
-      {
-       "type": "question",
-       "at": "mayor",
-       "on": "folk0"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20
-     }
-    },
-    {
-     "at": "caught us following",
-     "place": "neighbor",
-     "sky": "night",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "teacher",
-       "at": "left",
-       "face": "gasp",
-       "do": "sneak"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "gasp",
-       "do": "sneak"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Are you following me?",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mailman",
-       "face": "angry",
-       "do": "hips"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mailman"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "not a parade",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mailman",
-       "at": "left",
-       "face": "angry",
-       "do": "point",
-       "look": "me"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "worried",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "We're jogging",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "sheepish",
-       "do": "idle",
-       "then": [
-        {
-         "at": "Slowly",
-         "face": "sheepish",
-         "do": "jump"
-        }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Behind you",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "grin",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15,
-      "move": "push"
-     }
-    },
-    {
-     "at": "The teacher started jogging",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "teacher",
-       "at": "left",
-       "face": "determined",
-       "do": "jump"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "meh",
-       "do": "idle",
-       "look": "teacher"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Her moustache fell off",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "teacher",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "fell",
-       "on": "teacher",
-       "part": "face"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "teacher"
-      ],
-      "angle": -15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "upside down",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "teacher",
-       "face": "sheepish",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "on": [
-       "teacher"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "The mailman sighed",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mailman",
-       "at": "left",
-       "face": "meh",
-       "do": "facepalm",
-       "then": [
-        {
-         "at": "walked",
-         "face": "meh",
-         "do": "idle",
-         "to": "right",
-         "move": "walk"
-        }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 10
-     }
-    },
-    {
-     "at": "We counted to ten",
-     "place": "neighbor",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "determined",
-       "do": "sneak"
-      },
-      {
-       "who": "teacher",
-       "at": "right",
-       "face": "determined",
-       "do": "sneak"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "ten",
-       "on": "me",
-       "text": "1... 10"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Then we followed him again",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "farLeft",
-       "face": "determined",
-       "do": "sneak",
-       "to": "right",
-       "move": "sneak"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -15,
-      "move": "follow"
-     }
-    },
-    {
-     "at": "The teacher whispered",
-     "place": "neighbor",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "teacher",
-       "face": "smug",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "teacher"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "the same spot",
-     "place": "neighbor",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "teacher",
-       "face": "determined",
-       "do": "point"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "on": [
-       "teacher"
-      ],
-      "angle": 10,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Three years.",
-     "place": "neighbor",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "teacher",
-       "face": "determined",
-       "do": "nod",
-       "then": [
-        {
-         "at": "Every",
-         "face": "meh",
-         "do": "shrug"
-        }
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "years",
-       "on": "teacher",
-       "text": "3 YEARS"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "teacher"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "The spot was the field",
-     "place": "field",
-     "sky": "night",
-     "cam": {
-      "size": "wide",
-      "height": "low"
-     }
-    },
-    {
-     "at": "Pitch dark",
-     "place": "field",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "scared",
-       "do": "scared"
-      },
-      {
-       "who": "teacher",
-       "at": "right",
-       "face": "scared",
-       "do": "scared"
-      }
-     ],
-     "fx": [
-      {
-       "type": "dark",
-       "at": "Pitch",
-       "dur": 0.6
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     }
-    },
-    {
-     "at": "one lamp post",
-     "place": "field",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "worried",
-       "do": "look",
-       "look": "right"
-      }
-     ],
-     "props": [
-      {
-       "kind": "lamp",
-       "id": "lp",
-       "at": [
-        2.6,
-        -0.6
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Then a cop jumped",
-     "place": "field",
-     "sky": "night",
-     "whoosh": true,
-     "cast": [
-      {
-       "who": "cop",
-       "at": "center",
-       "face": "angry",
-       "do": "jump",
-       "then": [
-        {
-         "at": "flashlight",
-         "face": "angry",
-         "do": "point"
-        }
-       ]
-      }
-     ],
-     "props": [
-      {
-       "kind": "flashlight",
-       "hold": "cop"
-      }
-     ],
-     "fx": [
-      {
-       "type": "exclaim",
-       "at": "jumped",
-       "on": "cop"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "He'd clearly been",
-     "place": "field",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "cop",
-       "face": "sleepy",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "zzz",
-       "at": "waiting",
-       "on": "cop"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "cop"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "Halt.",
-     "place": "field",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "cop",
-       "face": "angry",
-       "do": "hips"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "cop"
-      ],
-      "angle": 20,
-      "move": "push"
-     }
-    },
-    {
-     "at": "Unless you're the mayor",
-     "place": "field",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "cop",
-       "at": "right",
-       "face": "smug",
-       "do": "point",
-       "look": "me"
-      },
-      {
-       "who": "me",
-       "at": "left",
-       "face": "meh",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Do we look like",
-     "place": "field",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "meh",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Honestly?",
-     "place": "field",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "cop",
-       "face": "meh",
-       "do": "think",
-       "then": [
-        {
-         "at": "Nobody",
-         "face": "meh",
-         "do": "shrug"
+          "at": "nobody knows",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "folk0",
+              "at": "left",
+              "face": "worried",
+              "do": "think",
+              "look": "folk3"
+            },
+            {
+              "who": "folk3",
+              "at": "right",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "question",
+              "at": "knows",
+              "on": "folk0"
+            },
+            {
+              "type": "question",
+              "at": "mayor",
+              "on": "folk3"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
         },
         {
-         "at": "Go",
-         "face": "meh",
-         "do": "waveL"
-        }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "cop"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "So we kept going",
-     "place": "field",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "farLeft",
-       "face": "determined",
-       "to": "farRight",
-       "move": "walk"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": 20,
-      "move": "follow"
-     }
-    },
-    {
-     "at": "Back into town",
-     "place": "plazaSouth",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "farLeft",
-       "face": "determined",
-       "to": "center",
-       "move": "walk"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Past the bakery",
-     "place": "bakery",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "determined",
-       "do": "sneak",
-       "to": "right",
-       "move": "sneak"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Down my street",
-     "place": "street",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mailman",
-       "at": "left",
-       "face": "meh",
-       "to": "right",
-       "move": "walk"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Into my yard",
-     "place": "home",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mailman",
-       "at": "farLeft",
-       "face": "meh",
-       "to": "left",
-       "move": "walk"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -10
-     }
-    },
-    {
-     "at": "The mailman walked straight",
-     "place": "home",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mailman",
-       "at": "center",
-       "face": "meh",
-       "do": "idle",
-       "then": [
+          "at": "There are laws",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "meh",
+              "do": "look",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sign",
+              "id": "l",
+              "at": [
+                2.8,
+                -0.6
+              ],
+              "text": [
+                "LAW 1",
+                "LAW 2",
+                "LAW 3"
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
         {
-         "at": "knelt",
-         "face": "meh",
-         "do": "sneak"
+          "at": "speeches on the loudspeaker",
+          "place": "plazaEast",
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "wow",
+            "do": "look"
+          },
+          "sfx": [
+            {
+              "at": "loudspeaker",
+              "s": "beep"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "angle": 20
+          }
+        },
+        {
+          "at": "an office with",
+          "place": "office",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "left",
+              "face": "wow",
+              "do": "sneak"
+            }
+          ],
+          "props": [
+            {
+              "kind": "chair",
+              "id": "ch",
+              "at": [
+                1.2,
+                0.2
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "the chair is always empty",
+          "place": "office",
+          "cast": [
+            {
+              "who": "folk4",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "question",
+              "at": "empty",
+              "on": "folk4"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "folk4"
+            ],
+            "angle": -20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Every week",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "left",
+              "face": "wow",
+              "do": "pointUp",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sign",
+              "id": "law",
+              "at": [
+                2.8,
+                -0.6
+              ],
+              "text": [
+                "NEW LAW"
+              ],
+              "key": true,
+              "appear": "appears"
+            }
+          ],
+          "fx": [
+            {
+              "type": "appear",
+              "at": "appears",
+              "on": "prop:law"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "No name.",
+          "place": "townhall",
+          "props": [
+            {
+              "kind": "sign",
+              "id": "law",
+              "at": [
+                2.8,
+                -0.6
+              ],
+              "text": [
+                "NEW LAW"
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "gold",
+              "on": "prop:law",
+              "color": "#ffd166"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": [
+              "prop:law"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "No whistling on Tuesdays",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "happy",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "Tuesdays",
+                  "face": "sad"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "folk6",
+              "until": "Tuesdays"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Bread must be round",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "meh",
+              "do": "present",
+              "then": [
+                {
+                  "at": "round",
+                  "face": "sheepish",
+                  "do": "shrug"
+                }
+              ]
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "at": [
+                1.4,
+                0.8
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Benches face left",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk7",
+              "at": "bench",
+              "face": "meh",
+              "do": "sit",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Everyone has a theory",
+          "place": "plazaSouth",
+          "cast": [
+            {
+              "who": "folk8",
+              "at": "left",
+              "face": "worried",
+              "do": "think"
+            },
+            {
+              "who": "folk9",
+              "at": "right",
+              "face": "meh",
+              "do": "think"
+            }
+          ],
+          "fx": [
+            {
+              "type": "question",
+              "at": "theory",
+              "on": "folk8"
+            },
+            {
+              "type": "question",
+              "at": "theory",
+              "on": "folk9"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "The businessman says",
+          "place": "street",
+          "cast": [
+            {
+              "who": "biz",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Look at this suit",
+          "place": "street",
+          "cast": [
+            {
+              "who": "biz",
+              "face": "proud",
+              "do": "talk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "suit",
+              "on": "biz",
+              "part": "body"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "biz"
+            ],
+            "angle": -15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "He's never been invited",
+          "place": "street",
+          "cast": [
+            {
+              "who": "biz",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Not even his own",
+          "place": "living",
+          "cast": [
+            {
+              "who": "biz",
+              "at": "sofa",
+              "face": "sad",
+              "do": "sit"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                1.8,
+                1
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "party",
+              "on": "biz",
+              "text": "GUESTS: 0"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "The baker isn't saying",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "the bread tax",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "smug",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "priceTag",
+              "at": [
+                2,
+                0.6
+              ],
+              "text": [
+                "TAX"
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "baker"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "No comment.",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "meh",
+              "do": "no",
+              "then": [
+                {
+                  "at": "Buy",
+                  "face": "grin",
+                  "do": "present"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "baker"
+            ],
+            "angle": 15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "At night",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "farLeft",
+              "face": "worried",
+              "do": "sneak"
+            },
+            {
+              "who": "folk2",
+              "at": "farRight",
+              "face": "worried",
+              "do": "sneak",
+              "look": "folk1"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          }
+        },
+        {
+          "at": "catch the mayor",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "determined",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "flashlight",
+              "hold": "folk3"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Half the town follows",
+          "place": "plaza",
+          "sky": "night",
+          "crowd": {
+            "n": 8,
+            "where": "line",
+            "face": "worried",
+            "do": "sneak"
+          },
+          "cam": {
+            "size": "wide",
+            "on": "crowd",
+            "angle": -10
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "I don't care",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "shrug",
+              "then": [
+                {
+                  "at": "because",
+                  "face": "determined",
+                  "do": "fist"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "on Monday",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "gasp",
+              "do": "shock",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sign",
+              "id": "h",
+              "at": [
+                2.8,
+                -0.6
+              ],
+              "text": [
+                "NO",
+                "HAMMOCKS"
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "The cop took mine",
+          "place": "home",
+          "cast": [
+            {
+              "who": "cop",
+              "at": "left",
+              "face": "smug",
+              "do": "carry",
+              "to": "offLeft",
+              "move": "walk"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "It was my best friend",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "cry",
+              "do": "cry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "So I decided",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "desk",
+              "face": "determined",
+              "do": "drawDesk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -45
+          }
+        },
+        {
+          "at": "And complain.",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "angry",
+              "do": "fist",
+              "then": [
+                {
+                  "at": "Politely",
+                  "face": "smile",
+                  "do": "nod"
+                },
+                {
+                  "at": "list",
+                  "face": "grin",
+                  "do": "present"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Every night at midnight",
+          "place": "plazaEast",
+          "sky": "night",
+          "clock": [
+            12,
+            0
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "the mailman delivers",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mailman",
+              "at": "left",
+              "face": "proud",
+              "to": "right",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "one golden envelope",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "proud",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "id": "env",
+              "design": "smiley",
+              "color": "#ffd166",
+              "hold": "mailman"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "golden",
+              "on": "prop:env",
+              "color": "#ffd166"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mailman"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "Official mayor mail",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "meh",
+              "do": "talk",
+              "then": [
+                {
+                  "at": "Don't",
+                  "face": "meh",
+                  "do": "no"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mailman"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "So I followed him",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mailman",
+              "at": "right",
+              "face": "meh",
+              "to": "offRight",
+              "move": "walk"
+            },
+            {
+              "who": "me",
+              "at": "farLeft",
+              "face": "determined",
+              "do": "sneak",
+              "to": "left",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "follow"
+          }
+        },
+        {
+          "at": "Six streets",
+          "place": "plazaSouth",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "sneak",
+              "to": "right",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          }
+        },
+        {
+          "at": "One bakery",
+          "place": "bakery",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "sneak"
+            },
+            {
+              "who": "baker",
+              "at": "right",
+              "face": "wow",
+              "do": "idle",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "One very confused dog",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "pickle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "question",
+              "at": "confused",
+              "on": "pickle"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "dog",
+              "s": "yip"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "pickle"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "You're following him",
+          "place": "neighbor",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "smug",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "teacher"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "too?",
+          "place": "neighbor",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "then": [
+                {
+                  "at": "Maybe",
+                  "face": "sheepish",
+                  "do": "shrug"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Get your own mystery",
+          "place": "neighbor",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "angry",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "teacher"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "My teacher.",
+          "place": "neighbor",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "teacher",
+              "at": "left",
+              "face": "smug",
+              "do": "hips"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "wow",
+              "do": "idle",
+              "look": "teacher"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "a fake moustache",
+          "place": "neighbor",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "proud",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "moustache",
+              "on": "teacher",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": [
+              "teacher"
+            ],
+            "angle": 15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "for three years",
+          "place": "neighbor",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "determined",
+              "do": "nod"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "years",
+              "on": "teacher",
+              "text": "3 YEARS"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "teacher"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "Then the mailman stopped",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mailman",
+              "at": "center",
+              "face": "meh",
+              "do": "idle",
+              "look": "away",
+              "then": [
+                {
+                  "at": "turned",
+                  "face": "meh",
+                  "do": "look",
+                  "look": "cam"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "looked right at us",
+          "place": "street",
+          "sky": "night",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "angry",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": [
+              "mailman"
+            ],
+            "angle": -10,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Want part two?",
+          "place": "neighbor",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
         }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
+      ]
     },
     {
-     "at": "slid the golden envelope",
-     "place": "home",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "mailman",
-       "face": "meh",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "id": "env",
-       "design": "smiley",
-       "color": "#ffd166",
-       "hold": "mailman"
-      }
-     ],
-     "fx": [
-      {
-       "type": "glow",
-       "at": "golden",
-       "on": "prop:env",
-       "color": "#ffd166"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mailman"
-      ],
-      "angle": 20
-     }
+      "part": 2,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, Nobody Knows Who The Mayor Is",
+        "rule": "In this town, nobody knows who the mayor is.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "mailman": {
+            "build": "adult",
+            "shirt": "#3a6ea5",
+            "front": "buttons",
+            "frontAcc": "#ffd166",
+            "pants": "#1d3557",
+            "shoes": "#222222",
+            "skin": "#c68642",
+            "hair": "short",
+            "hairColor": "#222222",
+            "hat": "cap",
+            "hatColor": "#3a6ea5",
+            "faceStyle": {
+              "mustache": "#222222"
+            }
+          },
+          "teacher": {
+            "build": "tall",
+            "shirt": "#212529",
+            "front": "coat",
+            "frontAcc": "#495057",
+            "pants": "#212529",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e07a2f",
+            "hat": "beret",
+            "hatColor": "#7b2cbf",
+            "faceStyle": {
+              "glasses": "#7b2cbf",
+              "mustache": "#3b2414"
+            }
+          },
+          "biz": {
+            "build": "adult",
+            "shirt": "#495057",
+            "front": "suit",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#8d6e63",
+            "extras": [
+              "bowtie"
+            ]
+          },
+          "cop": {
+            "build": "round",
+            "shirt": "#1d3557",
+            "front": "buttons",
+            "frontAcc": "#ffd166",
+            "pants": "#1d3557",
+            "shoes": "#111111",
+            "skin": "#8d5a3b",
+            "hair": "short",
+            "hairColor": "#111111",
+            "hat": "cap",
+            "hatColor": "#1d3557"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "pickle": {
+            "preset": "pickle"
+          }
+        },
+        "captionMerge": [
+          [
+            "three years",
+            "3 years"
+          ],
+          [
+            "part three",
+            "PART 3"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "mailman": "en-US-GuyNeural",
+          "teacher": "en-GB-SoniaNeural",
+          "biz": "en-US-ChristopherNeural",
+          "baker": "en-US-RogerNeural",
+          "cop": "en-US-EricNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, nobody knows who the mayor is, and the mailman just caught us following him.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "Are you following me? I'm not a parade.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "mailman",
+            "pitch": -2,
+            "emotion": "angry"
+          },
+          {
+            "text": "No. We're jogging. Slowly. Behind you.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "The teacher started jogging on the spot, very badly. Her moustache fell off. She put it back on upside down.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "The mailman sighed and walked away. We counted to ten. Then we followed him again, from further back.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "The teacher whispered that he always loses her at the same spot. Three years. Same spot. Every night.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "The spot was the field outside town. Midnight. Pitch dark. Nothing but grass and one lamp post.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Then a cop jumped out of the grass with a flashlight. He'd clearly been waiting there all night.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Halt. Field's closed. Unless you're the mayor.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "cop",
+            "pitch": -1,
+            "emotion": "angry"
+          },
+          {
+            "text": "Do we look like the mayor?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Honestly? Nobody knows. Go ahead.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "cop",
+            "pitch": -1,
+            "emotion": "deadpan"
+          },
+          {
+            "text": "So we kept going. Past the field. Back into town. Past the bakery. Down my street. Into my yard.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "The mailman walked straight up to my house, knelt down, and slid the golden envelope under my door.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "You? You're the mayor?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "teacher",
+            "pitch": 1,
+            "emotion": "shout"
+          },
+          {
+            "text": "I don't know. I don't even open my mail. I throw it all under my bed, like a normal person.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "So we tiptoed upstairs, past my snoring dog, and lifted the blanket.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Three years of golden envelopes. Hundreds. Unopened. And every single one said: to the mayor.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Want part three? Comment part three!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "street",
+          "sky": "night",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mailman",
+              "at": "center",
+              "face": "angry",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "who the mayor is",
+          "place": "plazaEast",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "folk0",
+              "at": "left",
+              "face": "worried",
+              "do": "think"
+            },
+            {
+              "who": "folk3",
+              "at": "right",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "question",
+              "at": "mayor",
+              "on": "folk0"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "caught us following",
+          "place": "neighbor",
+          "sky": "night",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "teacher",
+              "at": "left",
+              "face": "gasp",
+              "do": "sneak"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "gasp",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Are you following me?",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "angry",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mailman"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "not a parade",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mailman",
+              "at": "left",
+              "face": "angry",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "We're jogging",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "Slowly",
+                  "face": "sheepish",
+                  "do": "jump"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Behind you",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "The teacher started jogging",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "teacher",
+              "at": "left",
+              "face": "determined",
+              "do": "jump"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "teacher"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Her moustache fell off",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "fell",
+              "on": "teacher",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "teacher"
+            ],
+            "angle": -15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "upside down",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": [
+              "teacher"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "The mailman sighed",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mailman",
+              "at": "left",
+              "face": "meh",
+              "do": "facepalm",
+              "then": [
+                {
+                  "at": "walked",
+                  "face": "meh",
+                  "do": "idle",
+                  "to": "right",
+                  "move": "walk"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 10
+          }
+        },
+        {
+          "at": "We counted to ten",
+          "place": "neighbor",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "sneak"
+            },
+            {
+              "who": "teacher",
+              "at": "right",
+              "face": "determined",
+              "do": "sneak"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "ten",
+              "on": "me",
+              "text": "1... 10"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Then we followed him again",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farLeft",
+              "face": "determined",
+              "do": "sneak",
+              "to": "right",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "move": "follow"
+          }
+        },
+        {
+          "at": "The teacher whispered",
+          "place": "neighbor",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "smug",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "teacher"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "the same spot",
+          "place": "neighbor",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "determined",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": [
+              "teacher"
+            ],
+            "angle": 10,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Three years.",
+          "place": "neighbor",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "determined",
+              "do": "nod",
+              "then": [
+                {
+                  "at": "Every",
+                  "face": "meh",
+                  "do": "shrug"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "years",
+              "on": "teacher",
+              "text": "3 YEARS"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "teacher"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "The spot was the field",
+          "place": "field",
+          "sky": "night",
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "Pitch dark",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared"
+            },
+            {
+              "who": "teacher",
+              "at": "right",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "fx": [
+            {
+              "type": "dark",
+              "at": "Pitch",
+              "dur": 0.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "one lamp post",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "look",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "kind": "lamp",
+              "id": "lp",
+              "at": [
+                2.6,
+                -0.6
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Then a cop jumped",
+          "place": "field",
+          "sky": "night",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "cop",
+              "at": "center",
+              "face": "angry",
+              "do": "jump",
+              "then": [
+                {
+                  "at": "flashlight",
+                  "face": "angry",
+                  "do": "point"
+                }
+              ]
+            }
+          ],
+          "props": [
+            {
+              "kind": "flashlight",
+              "hold": "cop"
+            }
+          ],
+          "fx": [
+            {
+              "type": "exclaim",
+              "at": "jumped",
+              "on": "cop"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "He'd clearly been",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "cop",
+              "face": "sleepy",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "waiting",
+              "on": "cop"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "cop"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "Halt.",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "cop",
+              "face": "angry",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "cop"
+            ],
+            "angle": 20,
+            "move": "push"
+          }
+        },
+        {
+          "at": "Unless you're the mayor",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "cop",
+              "at": "right",
+              "face": "smug",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "left",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Do we look like",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Honestly?",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "cop",
+              "face": "meh",
+              "do": "think",
+              "then": [
+                {
+                  "at": "Nobody",
+                  "face": "meh",
+                  "do": "shrug"
+                },
+                {
+                  "at": "Go",
+                  "face": "meh",
+                  "do": "waveL"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "cop"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "So we kept going",
+          "place": "field",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farLeft",
+              "face": "determined",
+              "to": "farRight",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "move": "follow"
+          }
+        },
+        {
+          "at": "Back into town",
+          "place": "plazaSouth",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farLeft",
+              "face": "determined",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Past the bakery",
+          "place": "bakery",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "sneak",
+              "to": "right",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Down my street",
+          "place": "street",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mailman",
+              "at": "left",
+              "face": "meh",
+              "to": "right",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Into my yard",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mailman",
+              "at": "farLeft",
+              "face": "meh",
+              "to": "left",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10
+          }
+        },
+        {
+          "at": "The mailman walked straight",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mailman",
+              "at": "center",
+              "face": "meh",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "knelt",
+                  "face": "meh",
+                  "do": "sneak"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "slid the golden envelope",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "meh",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "id": "env",
+              "design": "smiley",
+              "color": "#ffd166",
+              "hold": "mailman"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "golden",
+              "on": "prop:env",
+              "color": "#ffd166"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mailman"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "You? You're the mayor?",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "shout",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "teacher"
+            ],
+            "angle": -20,
+            "move": "push"
+          }
+        },
+        {
+          "at": "I don't know",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "I don't even open",
+          "place": "home",
+          "sky": "night",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "under my bed",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "grin",
+              "do": "throw"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "like a normal person",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "nod"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "So we tiptoed upstairs",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "sneak"
+            },
+            {
+              "who": "teacher",
+              "at": "right",
+              "face": "worried",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10
+          }
+        },
+        {
+          "at": "past my snoring dog",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "pickle",
+              "at": [
+                1.5,
+                1.5
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "snoring",
+              "on": "pickle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "on": [
+              "pickle"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "lifted the blanket",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "hold"
+            },
+            {
+              "who": "teacher",
+              "at": "right",
+              "face": "wow",
+              "do": "idle",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Three years of golden",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "wow",
+              "do": "shock"
+            },
+            {
+              "who": "teacher",
+              "at": "right",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "id": "e0",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                -1.6,
+                1.6
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e1",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                -0.4,
+                1.9
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e2",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                0.8,
+                1.7
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e3",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                1.9,
+                1.3
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e4",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                -2.4,
+                1.0
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e5",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                2.6,
+                0.6
+              ],
+              "s": 0.8
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "golden",
+              "on": "prop:e0"
+            },
+            {
+              "type": "twinkle",
+              "at": "golden",
+              "on": "prop:e2"
+            },
+            {
+              "type": "twinkle",
+              "at": "golden",
+              "on": "prop:e4"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low"
+          }
+        },
+        {
+          "at": "Hundreds.",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Unopened.",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "props": [
+            {
+              "kind": "paper",
+              "id": "e0",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                -1.6,
+                1.6
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e1",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                -0.4,
+                1.9
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e2",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                0.8,
+                1.7
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e3",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                1.9,
+                1.3
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e4",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                -2.4,
+                1.0
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e5",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                2.6,
+                0.6
+              ],
+              "s": 0.8
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "prop:e0"
+            },
+            {
+              "type": "twinkle",
+              "on": "prop:e2"
+            },
+            {
+              "type": "twinkle",
+              "on": "prop:e4"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": [
+              "prop:e1"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "And every single one",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "gasp",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "teacher"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "to the mayor",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "props": [
+            {
+              "kind": "paper",
+              "id": "e0",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                -1.6,
+                1.6
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e1",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                -0.4,
+                1.9
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e2",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                0.8,
+                1.7
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e3",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                1.9,
+                1.3
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e4",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                -2.4,
+                1.0
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e5",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                2.6,
+                0.6
+              ],
+              "s": 0.8
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "mayor",
+              "on": "prop:e2",
+              "text": "TO: THE MAYOR"
+            },
+            {
+              "type": "twinkle",
+              "on": "prop:e0"
+            },
+            {
+              "type": "twinkle",
+              "on": "prop:e2"
+            },
+            {
+              "type": "twinkle",
+              "on": "prop:e4"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": [
+              "prop:e2"
+            ],
+            "angle": 20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Want part three?",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        }
+      ]
     },
     {
-     "at": "You? You're the mayor?",
-     "place": "home",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "teacher",
-       "face": "shout",
-       "do": "point"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "teacher"
-      ],
-      "angle": -20,
-      "move": "push"
-     }
-    },
-    {
-     "at": "I don't know",
-     "place": "home",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "I don't even open",
-     "place": "home",
-     "sky": "night",
-     "cast": [
-      {
-       "who": "me",
-       "face": "sheepish",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15
-     }
-    },
-    {
-     "at": "under my bed",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "grin",
-       "do": "throw"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "like a normal person",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "me",
-       "face": "smug",
-       "do": "nod"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20
-     }
-    },
-    {
-     "at": "So we tiptoed upstairs",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "worried",
-       "do": "sneak"
+      "part": 3,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, Nobody Knows Who The Mayor Is",
+        "rule": "In this town, nobody knows who the mayor is.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "mailman": {
+            "build": "adult",
+            "shirt": "#3a6ea5",
+            "front": "buttons",
+            "frontAcc": "#ffd166",
+            "pants": "#1d3557",
+            "shoes": "#222222",
+            "skin": "#c68642",
+            "hair": "short",
+            "hairColor": "#222222",
+            "hat": "cap",
+            "hatColor": "#3a6ea5",
+            "faceStyle": {
+              "mustache": "#222222"
+            }
+          },
+          "teacher": {
+            "build": "tall",
+            "shirt": "#212529",
+            "front": "coat",
+            "frontAcc": "#495057",
+            "pants": "#212529",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e07a2f",
+            "hat": "beret",
+            "hatColor": "#7b2cbf",
+            "faceStyle": {
+              "glasses": "#7b2cbf",
+              "mustache": "#3b2414"
+            }
+          },
+          "biz": {
+            "build": "adult",
+            "shirt": "#495057",
+            "front": "suit",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#8d6e63",
+            "extras": [
+              "bowtie"
+            ]
+          },
+          "cop": {
+            "build": "round",
+            "shirt": "#1d3557",
+            "front": "buttons",
+            "frontAcc": "#ffd166",
+            "pants": "#1d3557",
+            "shoes": "#111111",
+            "skin": "#8d5a3b",
+            "hair": "short",
+            "hairColor": "#111111",
+            "hat": "cap",
+            "hatColor": "#1d3557"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "pickle": {
+            "preset": "pickle"
+          }
+        },
+        "captionMerge": [
+          [
+            "three years",
+            "3 years"
+          ],
+          [
+            "eleven",
+            "11"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "mailman": "en-US-GuyNeural",
+          "teacher": "en-GB-SoniaNeural",
+          "biz": "en-US-ChristopherNeural",
+          "baker": "en-US-RogerNeural",
+          "cop": "en-US-EricNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, the mailman led us to the mayor's mail. It was under my bed.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "I opened the oldest envelope. Three years old. It smelled like dust and destiny.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Congratulations. Nobody else ran. You are the mayor.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Then who's been running the town?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "teacher",
+            "pitch": 1,
+            "emotion": "surprised"
+          },
+          {
+            "text": "We heard a cough. The mailman was standing in my doorway.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "You never answered. So I wrote the laws.",
+            "mood": "sneaky",
+            "pause": 0.1,
+            "speaker": "mailman",
+            "pitch": -2,
+            "emotion": "proud"
+          },
+          {
+            "text": "The mailman. The gold stamp was his. The bread tax. The benches. The hammock law. All the mailman.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Why no hammocks?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "angry"
+          },
+          {
+            "text": "He said hammocks block his route. Very dangerous for mailmen.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "By sunrise, the news was everywhere. Ten people were standing in front of my house.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "I can't believe it's not me.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "biz",
+            "pitch": -2,
+            "emotion": "sad"
+          },
+          {
+            "text": "The baker just wanted to know if the bread tax was still on. It was not.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "So I climbed onto the town hall steps and gave my first speech as mayor.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "New law. Everybody opens their mail. Also, I resign.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "proud"
+          },
+          {
+            "text": "The town cheered. Then everybody ran home and opened their mail. The cop found eleven birthday cards.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "The teacher found one too. There'd been a new election, and nobody else ran. Again.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Hammocks are allowed. Detention for anyone who follows me.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "teacher",
+            "pitch": 1,
+            "emotion": "proud"
+          },
+          {
+            "text": "The mailman gave me my hammock back. I hung it between two lamp posts and fell asleep in about four seconds.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Then I found a new golden envelope. Nobody else ran for hammock inspector. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
       },
-      {
-       "who": "teacher",
-       "at": "right",
-       "face": "worried",
-       "do": "sneak"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -10
-     }
-    },
-    {
-     "at": "past my snoring dog",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "pickle",
-       "at": [
-        1.5,
-        1.5
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "zzz",
-       "at": "snoring",
-       "on": "pickle"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "on": [
-       "pickle"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "lifted the blanket",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "determined",
-       "do": "hold"
-      },
-      {
-       "who": "teacher",
-       "at": "right",
-       "face": "wow",
-       "do": "idle",
-       "look": "me"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Three years of golden",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "whoosh": true,
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "wow",
-       "do": "shock"
-      },
-      {
-       "who": "teacher",
-       "at": "right",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "id": "e0",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        -1.6,
-        1.6
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e1",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        -0.4,
-        1.9
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e2",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        0.8,
-        1.7
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e3",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        1.9,
-        1.3
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e4",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        -2.4,
-        1.0
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e5",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        2.6,
-        0.6
-       ],
-       "s": 0.8
-      }
-     ],
-     "fx": [
-      {
-       "type": "twinkle",
-       "at": "golden",
-       "on": "prop:e0"
-      },
-      {
-       "type": "twinkle",
-       "at": "golden",
-       "on": "prop:e2"
-      },
-      {
-       "type": "twinkle",
-       "at": "golden",
-       "on": "prop:e4"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "height": "low"
-     }
-    },
-    {
-     "at": "Hundreds.",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "me",
-       "face": "wow",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15,
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "Unopened.",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "props": [
-      {
-       "kind": "paper",
-       "id": "e0",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        -1.6,
-        1.6
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e1",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        -0.4,
-        1.9
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e2",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        0.8,
-        1.7
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e3",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        1.9,
-        1.3
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e4",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        -2.4,
-        1.0
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e5",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        2.6,
-        0.6
-       ],
-       "s": 0.8
-      }
-     ],
-     "fx": [
-      {
-       "type": "twinkle",
-       "on": "prop:e0"
-      },
-      {
-       "type": "twinkle",
-       "on": "prop:e2"
-      },
-      {
-       "type": "twinkle",
-       "on": "prop:e4"
-      }
-     ],
-     "cam": {
-      "size": "insert",
-      "on": [
-       "prop:e1"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "And every single one",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "teacher",
-       "face": "gasp",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "teacher"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "to the mayor",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "props": [
-      {
-       "kind": "paper",
-       "id": "e0",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        -1.6,
-        1.6
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e1",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        -0.4,
-        1.9
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e2",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        0.8,
-        1.7
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e3",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        1.9,
-        1.3
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e4",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        -2.4,
-        1.0
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e5",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        2.6,
-        0.6
-       ],
-       "s": 0.8
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "mayor",
-       "on": "prop:e2",
-       "text": "TO: THE MAYOR"
-      },
-      {
-       "type": "twinkle",
-       "on": "prop:e0"
-      },
-      {
-       "type": "twinkle",
-       "on": "prop:e2"
-      },
-      {
-       "type": "twinkle",
-       "on": "prop:e4"
-      }
-     ],
-     "cam": {
-      "size": "insert",
-      "on": [
-       "prop:e2"
-      ],
-      "angle": 20,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Want part three?",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "me",
-       "face": "grin",
-       "do": "point"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "move": "zoom"
-     }
+      "shots": [
+        {
+          "place": "home",
+          "sky": "night",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mailman",
+              "at": "center",
+              "face": "meh",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "id": "env",
+              "design": "smiley",
+              "color": "#ffd166",
+              "hold": "mailman"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "the mayor's mail",
+          "place": "home",
+          "sky": "night",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "meh",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mailman"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "It was under my bed",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "wow",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "id": "e0",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                -1.6,
+                1.6
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e1",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                -0.4,
+                1.9
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e2",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                0.8,
+                1.7
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e3",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                1.9,
+                1.3
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e4",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                -2.4,
+                1.0
+              ],
+              "s": 0.8
+            },
+            {
+              "kind": "paper",
+              "id": "e5",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                2.6,
+                0.6
+              ],
+              "s": 0.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "I opened the oldest",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "id": "env",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                1.6,
+                1.0
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Three years old",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "meh",
+              "do": "look",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "id": "env",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                1.6,
+                1.0
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "dust and destiny",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "dust",
+              "on": "me",
+              "part": "head"
+            },
+            {
+              "type": "twinkle",
+              "at": "destiny",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Congratulations.",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "props": [
+            {
+              "kind": "paper",
+              "id": "env",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                0.8,
+                1.4
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "Congratulations",
+              "on": "prop:env"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": [
+              "prop:env"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "You are the mayor",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "mayor",
+              "on": "me",
+              "text": "MAYOR"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Then who's been running",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "worried",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "teacher"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "We heard a cough",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "look",
+              "look": "right"
+            },
+            {
+              "who": "teacher",
+              "at": "right",
+              "face": "worried",
+              "do": "look",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "standing in my doorway",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "gasp",
+              "do": "shock"
+            },
+            {
+              "who": "mailman",
+              "at": "right",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "You never answered",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mailman"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "So I wrote the laws",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "laws",
+              "on": "mailman",
+              "part": "hand",
+              "color": "#ffd166"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mailman"
+            ],
+            "angle": -20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "The mailman.",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          }
+        },
+        {
+          "at": "The gold stamp was his",
+          "place": "townhall",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "mailman",
+              "at": "left",
+              "face": "smug",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sign",
+              "id": "law",
+              "at": [
+                2.8,
+                -0.6
+              ],
+              "text": [
+                "NEW LAW"
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "gold",
+              "on": "prop:law",
+              "color": "#ffd166"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "The bread tax",
+          "place": "bakeryIn",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "kind": "priceTag",
+              "at": [
+                2,
+                0.6
+              ],
+              "text": [
+                "TAX"
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "The benches",
+          "place": "plaza",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "folk7",
+              "at": "bench",
+              "face": "meh",
+              "do": "sit",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "The hammock law",
+          "place": "townhall",
+          "look": "flashback",
+          "props": [
+            {
+              "kind": "sign",
+              "id": "h",
+              "at": [
+                2.8,
+                -0.6
+              ],
+              "text": [
+                "NO",
+                "HAMMOCKS"
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": [
+              "prop:h"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "All the mailman",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "smug",
+              "do": "nod"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mailman"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "Why no hammocks?",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "me",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "He said hammocks block",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "meh",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mailman"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "Very dangerous for mailmen",
+          "place": "bedroom",
+          "sky": "roomNight",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "worried",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mailman"
+            ],
+            "angle": -10,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "By sunrise",
+          "place": "home",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "wow",
+            "do": "look"
+          },
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Ten people were standing",
+          "place": "home",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "wow",
+            "do": "point"
+          },
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "I can't believe",
+          "place": "home",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "biz",
+              "face": "sad",
+              "do": "cry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "biz"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "The baker just wanted",
+          "place": "home",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "left",
+              "face": "worried",
+              "do": "talk",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "It was not.",
+          "place": "home",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "cry",
+              "do": "cry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "baker"
+            ],
+            "angle": 20,
+            "move": "push"
+          }
+        },
+        {
+          "at": "So I climbed onto",
+          "place": "townhall",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "front",
+            "face": "wow",
+            "do": "look"
+          },
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "first speech as mayor",
+          "place": "townhall",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "talk"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "front",
+            "face": "wow",
+            "do": "look"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "mayor",
+              "on": "me",
+              "text": "MAYOR"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "height": "low",
+            "angle": -15,
+            "on": [
+              "me"
+            ]
+          }
+        },
+        {
+          "at": "New law.",
+          "place": "townhall",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "me"
+            ]
+          }
+        },
+        {
+          "at": "Everybody opens their mail",
+          "place": "townhall",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "zoom",
+            "on": [
+              "me"
+            ]
+          }
+        },
+        {
+          "at": "Also, I resign",
+          "place": "townhall",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "bow"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push",
+            "speed": 1.6,
+            "on": [
+              "me"
+            ]
+          }
+        },
+        {
+          "at": "The town cheered",
+          "place": "townhall",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "biz",
+              "at": "left",
+              "face": "laugh",
+              "do": "cheer"
+            },
+            {
+              "who": "cop",
+              "at": "right",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "laugh",
+            "do": "cheer"
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "cheered"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "on": "crowd"
+          }
+        },
+        {
+          "at": "Then everybody ran home",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "happy",
+              "to": "farLeft",
+              "move": "run"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "happy",
+              "to": "farRight",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          }
+        },
+        {
+          "at": "opened their mail",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "wow",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "id": "m1",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                1.6,
+                1.0
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "The cop found eleven",
+          "place": "street",
+          "cast": [
+            {
+              "who": "cop",
+              "at": "left",
+              "face": "love",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "id": "m2",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                1.8,
+                1.0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "birthday",
+              "on": "cop",
+              "part": "head"
+            },
+            {
+              "type": "label",
+              "at": "eleven",
+              "on": "cop",
+              "text": "11 CARDS"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "The teacher found one",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "at": "left",
+              "face": "wow",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "id": "m3",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                1.8,
+                1.0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "found",
+              "on": "prop:m3",
+              "color": "#ffd166"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "a new election",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "teacher"
+            ],
+            "angle": -20
+          }
+        },
+        {
+          "at": "and nobody else ran",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "wow",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "Again",
+                  "face": "smug",
+                  "do": "hips"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Again",
+              "on": "teacher",
+              "text": "MAYOR"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "teacher"
+            ],
+            "angle": 15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Hammocks are allowed",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "proud",
+              "do": "pointUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Hammocks",
+              "on": "teacher",
+              "text": "MAYOR"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Detention for anyone",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "evil",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "teacher"
+            ],
+            "angle": 20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "The mailman gave me",
+          "place": "home",
+          "sky": "afternoon",
+          "cast": [
+            {
+              "who": "mailman",
+              "at": "left",
+              "face": "sheepish",
+              "do": "present",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "I hung it between",
+          "place": "home",
+          "sky": "afternoon",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "stretch"
+            }
+          ],
+          "props": [
+            {
+              "kind": "lamp",
+              "at": [
+                -2.8,
+                -0.6
+              ]
+            },
+            {
+              "kind": "lamp",
+              "at": [
+                2.8,
+                -0.6
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "fell asleep",
+          "place": "home",
+          "sky": "afternoon",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "asleep",
+                  "face": "sleepy"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "asleep",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "four seconds",
+          "place": "home",
+          "sky": "afternoon",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sleepy",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "me"
+            },
+            {
+              "type": "label",
+              "at": "four",
+              "on": "me",
+              "text": "4 SEC"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Then I found a new",
+          "place": "home",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "wow",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "id": "n",
+              "design": "smiley",
+              "color": "#ffd166",
+              "at": [
+                1.6,
+                1.0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "golden",
+              "on": "prop:n",
+              "color": "#ffd166"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "hammock inspector",
+          "place": "home",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "inspector",
+              "on": "me",
+              "text": "INSPECTOR"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "home",
+          "sky": "dusk",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        }
+      ]
     }
-   ]
-  },
-  {
-   "part": 3,
-   "parts": 3,
-   "story": {
-    "title": "In This Town, Nobody Knows Who The Mayor Is",
-    "rule": "In this town, nobody knows who the mayor is.",
-    "cast": {
-     "me": {
-      "build": "kid",
-      "shirt": "#f77f00",
-      "front": "hoodie",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#ffffff",
-      "skin": "#f1c27d",
-      "hair": "messy",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "glasses": "#111111",
-       "freckles": 1
-      }
-     },
-     "mailman": {
-      "build": "adult",
-      "shirt": "#3a6ea5",
-      "front": "buttons",
-      "frontAcc": "#ffd166",
-      "pants": "#1d3557",
-      "shoes": "#222222",
-      "skin": "#c68642",
-      "hair": "short",
-      "hairColor": "#222222",
-      "hat": "cap",
-      "hatColor": "#3a6ea5",
-      "faceStyle": {
-       "mustache": "#222222"
-      }
-     },
-     "teacher": {
-      "build": "tall",
-      "shirt": "#212529",
-      "front": "coat",
-      "frontAcc": "#495057",
-      "pants": "#212529",
-      "shoes": "#111111",
-      "skin": "#f1c27d",
-      "hair": "bun",
-      "hairColor": "#e07a2f",
-      "hat": "beret",
-      "hatColor": "#7b2cbf",
-      "faceStyle": {
-       "glasses": "#7b2cbf",
-       "mustache": "#3b2414"
-      }
-     },
-     "biz": {
-      "build": "adult",
-      "shirt": "#495057",
-      "front": "suit",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#111111",
-      "skin": "#f1c27d",
-      "hair": "short",
-      "hairColor": "#8d6e63",
-      "extras": [
-       "bowtie"
-      ]
-     },
-     "cop": {
-      "build": "round",
-      "shirt": "#1d3557",
-      "front": "buttons",
-      "frontAcc": "#ffd166",
-      "pants": "#1d3557",
-      "shoes": "#111111",
-      "skin": "#8d5a3b",
-      "hair": "short",
-      "hairColor": "#111111",
-      "hat": "cap",
-      "hatColor": "#1d3557"
-     },
-     "baker": {
-      "preset": "baker"
-     },
-     "pickle": {
-      "preset": "pickle"
-     }
-    },
-    "captionMerge": [
-     [
-      "three years",
-      "3 years"
-     ],
-     [
-      "eleven",
-      "11"
-     ]
-    ],
-    "tail": 0.9,
-    "music": "tense",
-    "voices": {
-     "mailman": "en-US-GuyNeural",
-     "teacher": "en-GB-SoniaNeural",
-     "biz": "en-US-ChristopherNeural",
-     "baker": "en-US-RogerNeural",
-     "cop": "en-US-EricNeural"
-    },
-    "paragraphs": [
-     {
-      "text": "Previously, in this town, the mailman led us to the mayor's mail. It was under my bed.",
-      "mood": "flashback",
-      "pause": 0.1
-     },
-     {
-      "text": "I opened the oldest envelope. Three years old. It smelled like dust and destiny.",
-      "mood": "hush",
-      "pause": 0.1
-     },
-     {
-      "text": "Congratulations. Nobody else ran. You are the mayor.",
-      "mood": "wonder",
-      "pause": 0.1
-     },
-     {
-      "text": "Then who's been running the town?",
-      "mood": "trouble",
-      "pause": 0.1,
-      "speaker": "teacher",
-      "pitch": 1,
-      "emotion": "surprised"
-     },
-     {
-      "text": "We heard a cough. The mailman was standing in my doorway.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "You never answered. So I wrote the laws.",
-      "mood": "sneaky",
-      "pause": 0.1,
-      "speaker": "mailman",
-      "pitch": -2,
-      "emotion": "proud"
-     },
-     {
-      "text": "The mailman. The gold stamp was his. The bread tax. The benches. The hammock law. All the mailman.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "Why no hammocks?",
-      "mood": "trouble",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "angry"
-     },
-     {
-      "text": "He said hammocks block his route. Very dangerous for mailmen.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "By sunrise, the news was everywhere. Ten people were standing in front of my house.",
-      "mood": "chaos",
-      "pause": 0.1
-     },
-     {
-      "text": "I can't believe it's not me.",
-      "mood": "light",
-      "pause": 0.1,
-      "speaker": "biz",
-      "pitch": -2,
-      "emotion": "sad"
-     },
-     {
-      "text": "The baker just wanted to know if the bread tax was still on. It was not.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "So I climbed onto the town hall steps and gave my first speech as mayor.",
-      "mood": "wonder",
-      "pause": 0.1
-     },
-     {
-      "text": "New law. Everybody opens their mail. Also, I resign.",
-      "mood": "wonder",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "proud"
-     },
-     {
-      "text": "The town cheered. Then everybody ran home and opened their mail. The cop found eleven birthday cards.",
-      "mood": "chaos",
-      "pause": 0.1
-     },
-     {
-      "text": "The teacher found one too. There'd been a new election, and nobody else ran. Again.",
-      "mood": "wonder",
-      "pause": 0.1
-     },
-     {
-      "text": "Hammocks are allowed. Detention for anyone who follows me.",
-      "mood": "light",
-      "pause": 0.1,
-      "speaker": "teacher",
-      "pitch": 1,
-      "emotion": "proud"
-     },
-     {
-      "text": "The mailman gave me my hammock back. I hung it between two lamp posts and fell asleep in about four seconds.",
-      "mood": "love",
-      "pause": 0.1
-     },
-     {
-      "text": "Then I found a new golden envelope. Nobody else ran for hammock inspector. Follow for more towns.",
-      "mood": "ending",
-      "pause": 0.1
-     }
-    ]
-   },
-   "shots": [
-    {
-     "place": "home",
-     "sky": "night",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "mailman",
-       "at": "center",
-       "face": "meh",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "id": "env",
-       "design": "smiley",
-       "color": "#ffd166",
-       "hold": "mailman"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "the mayor's mail",
-     "place": "home",
-     "sky": "night",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "mailman",
-       "face": "meh",
-       "do": "present"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mailman"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "It was under my bed",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "wow",
-       "do": "shock"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "id": "e0",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        -1.6,
-        1.6
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e1",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        -0.4,
-        1.9
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e2",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        0.8,
-        1.7
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e3",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        1.9,
-        1.3
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e4",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        -2.4,
-        1.0
-       ],
-       "s": 0.8
-      },
-      {
-       "kind": "paper",
-       "id": "e5",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        2.6,
-        0.6
-       ],
-       "s": 0.8
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "I opened the oldest",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "determined",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "id": "env",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        1.6,
-        1.0
-       ]
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Three years old",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "meh",
-       "do": "look",
-       "look": "right"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "id": "env",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        1.6,
-        1.0
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20
-     }
-    },
-    {
-     "at": "dust and destiny",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "me",
-       "face": "wow",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "dust",
-       "on": "me",
-       "part": "head"
-      },
-      {
-       "type": "twinkle",
-       "at": "destiny",
-       "on": "me",
-       "part": "above"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Congratulations.",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "props": [
-      {
-       "kind": "paper",
-       "id": "env",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        0.8,
-        1.4
-       ],
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "sparkle",
-       "at": "Congratulations",
-       "on": "prop:env"
-      }
-     ],
-     "cam": {
-      "size": "insert",
-      "on": [
-       "prop:env"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "You are the mayor",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "whoosh": true,
-     "cast": [
-      {
-       "who": "me",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "mayor",
-       "on": "me",
-       "text": "MAYOR"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "Then who's been running",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "teacher",
-       "face": "worried",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "teacher"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "We heard a cough",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "worried",
-       "do": "look",
-       "look": "right"
-      },
-      {
-       "who": "teacher",
-       "at": "right",
-       "face": "worried",
-       "do": "look",
-       "look": "left"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "standing in my doorway",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "gasp",
-       "do": "shock"
-      },
-      {
-       "who": "mailman",
-       "at": "right",
-       "face": "smug",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "You never answered",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "mailman",
-       "face": "meh",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mailman"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "So I wrote the laws",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "mailman",
-       "face": "proud",
-       "do": "hips"
-      }
-     ],
-     "fx": [
-      {
-       "type": "glow",
-       "at": "laws",
-       "on": "mailman",
-       "part": "hand",
-       "color": "#ffd166"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mailman"
-      ],
-      "angle": -20,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "The mailman.",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "me",
-       "face": "gasp",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push"
-     }
-    },
-    {
-     "at": "The gold stamp was his",
-     "place": "townhall",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "mailman",
-       "at": "left",
-       "face": "smug",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "sign",
-       "id": "law",
-       "at": [
-        2.8,
-        -0.6
-       ],
-       "text": [
-        "NEW LAW"
-       ],
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "glow",
-       "at": "gold",
-       "on": "prop:law",
-       "color": "#ffd166"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "The bread tax",
-     "place": "bakeryIn",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "counter",
-       "face": "sad",
-       "do": "idle"
-      }
-     ],
-     "props": [
-      {
-       "kind": "priceTag",
-       "at": [
-        2,
-        0.6
-       ],
-       "text": [
-        "TAX"
-       ]
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "The benches",
-     "place": "plaza",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "folk7",
-       "at": "bench",
-       "face": "meh",
-       "do": "sit",
-       "look": "left"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "The hammock law",
-     "place": "townhall",
-     "look": "flashback",
-     "props": [
-      {
-       "kind": "sign",
-       "id": "h",
-       "at": [
-        2.8,
-        -0.6
-       ],
-       "text": [
-        "NO",
-        "HAMMOCKS"
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "insert",
-      "on": [
-       "prop:h"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "All the mailman",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "mailman",
-       "face": "smug",
-       "do": "nod"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mailman"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "Why no hammocks?",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "me",
-       "face": "angry",
-       "do": "fist"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15
-     }
-    },
-    {
-     "at": "He said hammocks block",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "mailman",
-       "face": "meh",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mailman"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "Very dangerous for mailmen",
-     "place": "bedroom",
-     "sky": "roomNight",
-     "cast": [
-      {
-       "who": "mailman",
-       "face": "worried",
-       "do": "scared"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mailman"
-      ],
-      "angle": -10,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "By sunrise",
-     "place": "home",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "wow",
-       "do": "idle"
-      }
-     ],
-     "crowd": {
-      "n": 8,
-      "where": "behind",
-      "face": "wow",
-      "do": "look"
-     },
-     "cam": {
-      "size": "wide",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Ten people were standing",
-     "place": "home",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "worried",
-       "do": "idle"
-      }
-     ],
-     "crowd": {
-      "n": 10,
-      "where": "behind",
-      "face": "wow",
-      "do": "point"
-     },
-     "cam": {
-      "size": "full",
-      "angle": -20
-     }
-    },
-    {
-     "at": "I can't believe",
-     "place": "home",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "biz",
-       "face": "sad",
-       "do": "cry"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "biz"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "The baker just wanted",
-     "place": "home",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "left",
-       "face": "worried",
-       "do": "talk",
-       "look": "me"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "meh",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "It was not.",
-     "place": "home",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "baker",
-       "face": "cry",
-       "do": "cry"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "baker"
-      ],
-      "angle": 20,
-      "move": "push"
-     }
-    },
-    {
-     "at": "So I climbed onto",
-     "place": "townhall",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "me",
-       "face": "determined",
-       "do": "idle"
-      }
-     ],
-     "crowd": {
-      "n": 8,
-      "where": "front",
-      "face": "wow",
-      "do": "look"
-     },
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "first speech as mayor",
-     "place": "townhall",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "me",
-       "face": "proud",
-       "do": "talk"
-      }
-     ],
-     "crowd": {
-      "n": 8,
-      "where": "front",
-      "face": "wow",
-      "do": "look"
-     },
-     "fx": [
-      {
-       "type": "label",
-       "at": "mayor",
-       "on": "me",
-       "text": "MAYOR"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "height": "low",
-      "angle": -15,
-      "on": [
-       "me"
-      ]
-     }
-    },
-    {
-     "at": "New law.",
-     "place": "townhall",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "me",
-       "face": "proud",
-       "do": "pointUp"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "on": [
-       "me"
-      ]
-     }
-    },
-    {
-     "at": "Everybody opens their mail",
-     "place": "townhall",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "me",
-       "face": "determined",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15,
-      "move": "zoom",
-      "on": [
-       "me"
-      ]
-     }
-    },
-    {
-     "at": "Also, I resign",
-     "place": "townhall",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "me",
-       "face": "smug",
-       "do": "bow"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15,
-      "move": "push",
-      "speed": 1.6,
-      "on": [
-       "me"
-      ]
-     }
-    },
-    {
-     "at": "The town cheered",
-     "place": "townhall",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "biz",
-       "at": "left",
-       "face": "laugh",
-       "do": "cheer"
-      },
-      {
-       "who": "cop",
-       "at": "right",
-       "face": "laugh",
-       "do": "cheer"
-      }
-     ],
-     "crowd": {
-      "n": 10,
-      "where": "around",
-      "face": "laugh",
-      "do": "cheer"
-     },
-     "fx": [
-      {
-       "type": "confetti",
-       "at": "cheered"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "on": "crowd"
-     }
-    },
-    {
-     "at": "Then everybody ran home",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk1",
-       "at": "left",
-       "face": "happy",
-       "to": "farLeft",
-       "move": "run"
-      },
-      {
-       "who": "folk2",
-       "at": "right",
-       "face": "happy",
-       "to": "farRight",
-       "move": "run"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -20
-     }
-    },
-    {
-     "at": "opened their mail",
-     "place": "neighbor",
-     "cast": [
-      {
-       "who": "folk3",
-       "at": "left",
-       "face": "wow",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "id": "m1",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        1.6,
-        1.0
-       ]
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "The cop found eleven",
-     "place": "street",
-     "cast": [
-      {
-       "who": "cop",
-       "at": "left",
-       "face": "love",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "id": "m2",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        1.8,
-        1.0
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "hearts",
-       "at": "birthday",
-       "on": "cop",
-       "part": "head"
-      },
-      {
-       "type": "label",
-       "at": "eleven",
-       "on": "cop",
-       "text": "11 CARDS"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "The teacher found one",
-     "place": "classroom",
-     "cast": [
-      {
-       "who": "teacher",
-       "at": "left",
-       "face": "wow",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "id": "m3",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        1.8,
-        1.0
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "glow",
-       "at": "found",
-       "on": "prop:m3",
-       "color": "#ffd166"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "a new election",
-     "place": "classroom",
-     "cast": [
-      {
-       "who": "teacher",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "teacher"
-      ],
-      "angle": -20
-     }
-    },
-    {
-     "at": "and nobody else ran",
-     "place": "classroom",
-     "cast": [
-      {
-       "who": "teacher",
-       "face": "wow",
-       "do": "idle",
-       "then": [
-        {
-         "at": "Again",
-         "face": "smug",
-         "do": "hips"
-        }
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "Again",
-       "on": "teacher",
-       "text": "MAYOR"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "teacher"
-      ],
-      "angle": 15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Hammocks are allowed",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "teacher",
-       "face": "proud",
-       "do": "pointUp"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "Hammocks",
-       "on": "teacher",
-       "text": "MAYOR"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Detention for anyone",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "teacher",
-       "face": "evil",
-       "do": "point"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "teacher"
-      ],
-      "angle": 20,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "The mailman gave me",
-     "place": "home",
-     "sky": "afternoon",
-     "cast": [
-      {
-       "who": "mailman",
-       "at": "left",
-       "face": "sheepish",
-       "do": "present",
-       "look": "me"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "happy",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "I hung it between",
-     "place": "home",
-     "sky": "afternoon",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "happy",
-       "do": "stretch"
-      }
-     ],
-     "props": [
-      {
-       "kind": "lamp",
-       "at": [
-        -2.8,
-        -0.6
-       ]
-      },
-      {
-       "kind": "lamp",
-       "at": [
-        2.8,
-        -0.6
-       ]
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20
-     }
-    },
-    {
-     "at": "fell asleep",
-     "place": "home",
-     "sky": "afternoon",
-     "cast": [
-      {
-       "who": "me",
-       "face": "happy",
-       "do": "idle",
-       "then": [
-        {
-         "at": "asleep",
-         "face": "sleepy"
-        }
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "zzz",
-       "at": "asleep",
-       "on": "me"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15
-     }
-    },
-    {
-     "at": "four seconds",
-     "place": "home",
-     "sky": "afternoon",
-     "cast": [
-      {
-       "who": "me",
-       "face": "sleepy",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "zzz",
-       "on": "me"
-      },
-      {
-       "type": "label",
-       "at": "four",
-       "on": "me",
-       "text": "4 SEC"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Then I found a new",
-     "place": "home",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "wow",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "id": "n",
-       "design": "smiley",
-       "color": "#ffd166",
-       "at": [
-        1.6,
-        1.0
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "glow",
-       "at": "golden",
-       "on": "prop:n",
-       "color": "#ffd166"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "hammock inspector",
-     "place": "home",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "me",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "inspector",
-       "on": "me",
-       "text": "INSPECTOR"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15,
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "Follow for more towns",
-     "place": "home",
-     "sky": "dusk",
-     "cast": [
-      {
-       "who": "me",
-       "face": "grin",
-       "do": "point"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "move": "zoom"
-     }
-    }
-   ]
-  }
- ]
+  ]
 }

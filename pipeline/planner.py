@@ -3,6 +3,7 @@
 Each story is written whole (all its parts at once, so the series stays consistent);
 parts are produced and published in order, one at a time.
 """
+import os
 from . import common as C
 
 def slot_sizes(n, cfg=None, pl=None):
@@ -21,7 +22,16 @@ def story_status(st, sid):
     return st.setdefault("stories", {}).setdefault(sid, {"published": [], "discarded": False})
 
 def ready(story):
-    """Only stories that pass today's rules get rendered (kit engine, length for the fast pace)."""
+    """Only stories that pass today's rules get rendered (kit engine, length for the fast pace, no known layout errors)."""
+    lc = C.load(os.path.join(C.DATA, "layout_check.json"), {}) or {}
+    sid = story.get("id", "")
+    if sid in lc:  # layout errors the automatic fixes can't clear: wait for the writer (a rewrite changes the hash)
+        import hashlib
+        try:
+            if hashlib.sha1(open(os.path.join(C.STORIES, sid + ".json"), "rb").read()).hexdigest()[:12] == lc[sid].get("hash"):
+                return False
+        except OSError:
+            pass
     if C.config().get("kit_only", True) and story.get("engine") != "kit":
         return False
     from .validate import check

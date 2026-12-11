@@ -1003,10 +1003,46 @@
       }
       const camR = new THREE.Vector3().setFromMatrixColumn(cam.matrixWorld, 0);
       const hid = hidden(cam.position, [sb], meshes, camR);
-      if (hid.length && hid[0].frac >= 0.6) issues.push({ level: "error", msg: `${sb.who}'s face hidden by ${hid[0].by}` });
-      else if (hid.length && hid[0].frac >= 0.4) issues.push({ level: "warn", msg: `${sb.who}'s face half hidden by ${hid[0].by}` });
+      if (hid.length && hid[0].frac >= 0.4) issues.push({ level: "error", msg: `${sb.who}'s face hidden by ${hid[0].by}` });
+      else if (hid.length && hid[0].frac >= 0.2) issues.push({ level: "warn", msg: `${sb.who}'s face partly hidden by ${hid[0].by}` });
     }
     return issues;
+  };
+  // a cast member's head or body inside furniture, a prop, a board or a wall (call after A.audit at the same time)
+  const isPerson = (o) => {
+    for (let x = o; x; x = x.parent) {
+      if (Object.values(A.ROLES).some((a) => a.root === x) || Object.values(T.CAST).some((a) => a.root === x) || T.FOLK.some((a) => a.root === x)) return true;
+    }
+    return false;
+  };
+  A.inside = (s, t) => {
+    const out = [], meshes = solidMeshes(), list = (s.cast || []).filter((cs) => cs.a.root.visible);
+    const held = Object.values(s.props || {}).filter((pr) => pr.p.hold).map((pr) => pr.g);
+    const inv = new THREE.Matrix4(), lp = V(), ws = V();
+    for (const cs of list) {
+      const a = cs.a, sc = a.root.scale.x, h = headOf(a), base = a.root.getWorldPosition(V());
+      const chest = base.clone().lerp(h, 0.55);
+      const hr = (a.b ? a.b.head : 1.2) * sc * 0.3, cr = (a.b ? a.b.torW : 1.4) * sc * 0.25;
+      const sitting = cs.states && /sit|lie|sleep/.test(String((curState(cs.states, t) || {}).do || ""));  // seated people touch their seat: check only the head
+      let done = false;
+      for (const m of meshes) {
+        if (done) break;
+        if (ownedBy(m, a.root) || isPerson(m) || held.some((g) => ownedBy(m, g))) continue;
+        const g = m.geometry; if (!g) continue;
+        if (!g.boundingBox) g.computeBoundingBox();
+        m.updateMatrixWorld(true); inv.copy(m.matrixWorld).invert(); m.getWorldScale(ws);
+        const k = Math.max(ws.x, ws.y, ws.z) || 1;
+        const bb = g.boundingBox, size = bb.getSize(V()).multiply(ws);
+        if (size.x > 40 || size.z > 40) continue;                       // ground, roads, big floors
+        for (const [p, r, part] of (sitting ? [[h, hr, "head"]] : [[h, hr, "head"], [chest, cr, "body"]])) {
+          lp.copy(p).applyMatrix4(inv);
+          if (bb.distanceToPoint(lp) * k < r && m.localToWorld(bb.max.clone()).y > base.y + 0.25) {
+            out.push({ level: "error", msg: `${cs.who}'s ${part} is inside ${nameOf(m)} (move them or the object)` }); done = true; break;
+          }
+        }
+      }
+    }
+    return out;
   };
   // two cast members standing inside each other (call after A.audit at the same time)
   A.overlaps = (s, t) => {

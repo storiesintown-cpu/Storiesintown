@@ -1001,7 +1001,8 @@
           ],
           "cam": {
             "size": "wide",
-            "move": "shake"
+            "move": "shake",
+            "angle": -70
           }
         },
         {
@@ -1216,7 +1217,7 @@
           ],
           "cam": {
             "size": "wide",
-            "angle": -15,
+            "angle": -70,
             "height": "low"
           }
         },

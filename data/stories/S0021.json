@@ -840,7 +840,8 @@
               "who": "me",
               "face": "happy",
               "do": "talk",
-              "look": "cam"
+              "look": "cam",
+              "at": "front"
             }
           ],
           "props": [
@@ -2517,7 +2518,7 @@
           ],
           "cam": {
             "size": "medium",
-            "angle": 20
+            "angle": -70
           }
         },
         {

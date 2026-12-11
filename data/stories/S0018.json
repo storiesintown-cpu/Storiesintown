@@ -1,2465 +1,2465 @@
 {
- "id": "S0018",
- "engine": "kit",
- "rule": "In this town, you hum whenever you're keeping a secret.",
- "title": "In this town, keeping a secret makes you hum",
- "description": "Every secret makes you hum. The whole town planned Grandma's surprise party, and I had to walk her there.",
- "hashtags": [
-  "#secrets",
-  "#surpriseparty",
-  "#grandma",
-  "#birthday",
-  "#humming"
- ],
- "parts": [
-  {
-   "part": 1,
-   "parts": 2,
-   "story": {
-    "title": "In This Town, Keeping A Secret Makes You Hum",
-    "rule": "In this town, you hum whenever you're keeping a secret.",
-    "cast": {
-     "me": {
-      "build": "kid",
-      "shirt": "#f77f00",
-      "front": "hoodie",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#ffffff",
-      "skin": "#f1c27d",
-      "hair": "messy",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "glasses": "#111111",
-       "freckles": 1
-      }
-     },
-     "bea": {
-      "build": "round",
-      "shirt": "#b8a1d9",
-      "front": "buttons",
-      "frontAcc": "#f8f0ff",
-      "pants": "#5e548e",
-      "shoes": "#9f86c0",
-      "skin": "#f1c27d",
-      "hair": "bun",
-      "hairColor": "#d9d9d9",
-      "faceStyle": {
-       "glasses": "#9f86c0",
-       "blush": 1
-      }
-     },
-     "mom": {
-      "build": "adult",
-      "shirt": "#2ec4b6",
-      "front": "buttons",
-      "frontAcc": "#cbf3f0",
-      "pants": "#3a3a5a",
-      "shoes": "#222222",
-      "skin": "#f1c27d",
-      "hair": "long",
-      "hairColor": "#3b2414"
-     },
-     "mayor": {
-      "preset": "mayor"
-     },
-     "baker": {
-      "preset": "baker"
-     },
-     "chief": {
-      "preset": "chief"
-     },
-     "jeweler": {
-      "preset": "jeweler"
-     },
-     "boy": {
-      "preset": "boy"
-     },
-     "girl": {
-      "preset": "girl"
-     }
-    },
-    "captionMerge": [
-     [
-      "nineteen seventy-five",
-      "1975"
-     ],
-     [
-      "ninety",
-      "90"
-     ],
-     [
-      "part two",
-      "PART 2"
-     ]
-    ],
-    "tail": 0.9,
-    "music": "calm",
-    "voices": {
-     "bea": {
-      "name": "en-US-JennyNeural",
-      "pitch": "-10Hz",
-      "rate": "-8%"
-     },
-     "mayor": "en-US-RogerNeural",
-     "jeweler": "en-GB-RyanNeural",
-     "crowd": "en-US-ChristopherNeural"
-    },
-    "paragraphs": [
-     {
-      "text": "In this town, you hum whenever you're keeping a secret.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "Know who broke the window? Hum. Peeked at your birthday present? Hum. Planning a surprise? Hum hum hum. Forget the words to a song? That's just regular humming.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "Big secrets hum louder. In nineteen seventy-five, the jeweler hid one gold bar. He's been humming ever since. Ask him about it.",
-      "mood": "flashback",
-      "pause": 0.1
-     },
-     {
-      "text": "What gold bar?",
-      "mood": "flashback",
-      "pause": 0.1,
-      "speaker": "jeweler",
-      "pitch": -3,
-      "emotion": "nervous"
-     },
-     {
-      "text": "So nobody here can play hide and seek. Poker is illegal. And spies move away within a week.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "And me? I can't keep a secret for five seconds. I've never hummed in my life.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "Mom once asked who ate the cake.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "Me. And Dad. Mostly Dad.",
-      "mood": "light",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "proud"
-     },
-     {
-      "text": "My grandma Bea hums all day long. We think she just really likes music.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "She hums at breakfast. She hums at the dentist. She once hummed through an entire wedding.",
-      "mood": "light",
-      "pause": 0.1
-     },
-     {
-      "text": "On Saturday, Grandma turns ninety. And the whole town is throwing her a surprise party.",
-      "mood": "sneaky",
-      "pause": 0.1
-     },
-     {
-      "text": "Which means the whole town is humming. The baker. The mayor. The fire chief, in a really low voice.",
-      "mood": "sneaky",
-      "pause": 0.1
-     },
-     {
-      "text": "And someone had to bring her to the plaza at noon, without giving it away. Grandma notices everything.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "The town picked me. The boy who can't keep a secret.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "Why me?",
-      "mood": "trouble",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "surprised"
-     },
-     {
-      "text": "She trusts you.",
-      "mood": "trouble",
-      "pause": 0.1,
-      "speaker": "mayor",
-      "pitch": -3,
-      "emotion": "deadpan"
-     },
-     {
-      "text": "And on Saturday morning, right at her front door, I felt something strange in my throat. A little buzz.",
-      "mood": "hush",
-      "pause": 0.1
-     },
-     {
-      "text": "Want part two? Comment part two!",
-      "mood": "ending",
-      "pause": 0.1
-     }
-    ]
-   },
-   "shots": [
+  "id": "S0018",
+  "engine": "kit",
+  "rule": "In this town, you hum whenever you're keeping a secret.",
+  "title": "In this town, keeping a secret makes you hum",
+  "description": "Every secret makes you hum. The whole town planned Grandma's surprise party, and I had to walk her there.",
+  "hashtags": [
+    "#secrets",
+    "#surpriseparty",
+    "#grandma",
+    "#birthday",
+    "#humming"
+  ],
+  "parts": [
     {
-     "place": "plaza",
-     "extras": 4,
-     "cam": {
-      "size": "xwide",
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "you hum",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk0",
-       "at": "left",
-       "face": "sheepish",
-       "do": "idle"
+      "part": 1,
+      "parts": 2,
+      "story": {
+        "title": "In This Town, Keeping A Secret Makes You Hum",
+        "rule": "In this town, you hum whenever you're keeping a secret.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "bea": {
+            "build": "round",
+            "shirt": "#b8a1d9",
+            "front": "buttons",
+            "frontAcc": "#f8f0ff",
+            "pants": "#5e548e",
+            "shoes": "#9f86c0",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#d9d9d9",
+            "faceStyle": {
+              "glasses": "#9f86c0",
+              "blush": 1
+            }
+          },
+          "mom": {
+            "build": "adult",
+            "shirt": "#2ec4b6",
+            "front": "buttons",
+            "frontAcc": "#cbf3f0",
+            "pants": "#3a3a5a",
+            "shoes": "#222222",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#3b2414"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "chief": {
+            "preset": "chief"
+          },
+          "jeweler": {
+            "preset": "jeweler"
+          },
+          "boy": {
+            "preset": "boy"
+          },
+          "girl": {
+            "preset": "girl"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen seventy-five",
+            "1975"
+          ],
+          [
+            "ninety",
+            "90"
+          ],
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "calm",
+        "voices": {
+          "bea": {
+            "name": "en-US-JennyNeural",
+            "pitch": "-10Hz",
+            "rate": "-8%"
+          },
+          "mayor": "en-US-RogerNeural",
+          "jeweler": "en-GB-RyanNeural",
+          "crowd": "en-US-ChristopherNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, you hum whenever you're keeping a secret.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Know who broke the window? Hum. Peeked at your birthday present? Hum. Planning a surprise? Hum hum hum. Forget the words to a song? That's just regular humming.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Big secrets hum louder. In nineteen seventy-five, the jeweler hid one gold bar. He's been humming ever since. Ask him about it.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "What gold bar?",
+            "mood": "flashback",
+            "pause": 0.1,
+            "speaker": "jeweler",
+            "pitch": -3,
+            "emotion": "nervous"
+          },
+          {
+            "text": "So nobody here can play hide and seek. Poker is illegal. And spies move away within a week.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I can't keep a secret for five seconds. I've never hummed in my life.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Mom once asked who ate the cake.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Me. And Dad. Mostly Dad.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "proud"
+          },
+          {
+            "text": "My grandma Bea hums all day long. We think she just really likes music.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "She hums at breakfast. She hums at the dentist. She once hummed through an entire wedding.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "On Saturday, Grandma turns ninety. And the whole town is throwing her a surprise party.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Which means the whole town is humming. The baker. The mayor. The fire chief, in a really low voice.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "And someone had to bring her to the plaza at noon, without giving it away. Grandma notices everything.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "The town picked me. The boy who can't keep a secret.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Why me?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "surprised"
+          },
+          {
+            "text": "She trusts you.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "mayor",
+            "pitch": -3,
+            "emotion": "deadpan"
+          },
+          {
+            "text": "And on Saturday morning, right at her front door, I felt something strange in my throat. A little buzz.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
       },
-      {
-       "who": "folk3",
-       "at": "right",
-       "face": "meh",
-       "look": "folk0"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "at": "hum",
-       "on": "folk0"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "keeping a secret",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk0",
-       "face": "sheepish",
-       "do": "shrug"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "folk0"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Know who broke",
-     "place": "street",
-     "cast": [
-      {
-       "who": "boy",
-       "at": "left",
-       "face": "sheepish",
-       "do": "idle",
-       "then": [
+      "shots": [
         {
-         "at": "Hum",
-         "face": "sheepish",
-         "do": "shrug"
-        }
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "at": "Hum",
-       "on": "boy"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Peeked at your",
-     "place": "living",
-     "cast": [
-      {
-       "who": "girl",
-       "at": "left",
-       "face": "grin",
-       "do": "idle"
-      }
-     ],
-     "props": [
-      {
-       "kind": "gift",
-       "at": [
-        1.4,
-        1
-       ],
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "at": "Hum",
-       "on": "girl"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Planning a surprise",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "folk5",
-       "at": "left",
-       "face": "grin",
-       "do": "talk",
-       "look": "folk6"
-      },
-      {
-       "who": "folk6",
-       "at": "right",
-       "face": "grin",
-       "do": "nod"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "at": "surprise",
-       "on": "folk5"
-      },
-      {
-       "type": "notes",
-       "at": "surprise",
-       "on": "folk6"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Hum hum hum",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "folk6",
-       "face": "grin",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "folk6",
-       "size": 1.8
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "folk6"
-      ],
-      "angle": -20,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Forget the words",
-     "place": "plazaSouth",
-     "cast": [
-      {
-       "who": "folk7",
-       "face": "meh",
-       "do": "shrug"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "at": "regular",
-       "on": "folk7"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Big secrets hum louder",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk8",
-       "face": "worried",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "at": "louder",
-       "on": "folk8",
-       "size": 2
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "height": "low",
-      "angle": 10
-     }
-    },
-    {
-     "at": "In nineteen seventy-five",
-     "place": "jewelIn",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "jeweler",
-       "at": "counter",
-       "face": "evil",
-       "do": "sneak"
-      }
-     ],
-     "props": [
-      {
-       "kind": "gold",
-       "at": [
-        1,
-        1.2
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "He's been humming",
-     "place": "jewelIn",
-     "cast": [
-      {
-       "who": "jeweler",
-       "at": "counter",
-       "face": "sheepish",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "jeweler"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "jeweler"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "Ask him about it",
-     "place": "jewelShop",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "grin",
-       "do": "point",
-       "look": "jeweler"
-      },
-      {
-       "who": "jeweler",
-       "at": "right",
-       "face": "worried",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "jeweler"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "What gold bar?",
-     "place": "jewelShop",
-     "cast": [
-      {
-       "who": "jeweler",
-       "face": "worried",
-       "do": "talk"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "at": "bar",
-       "on": "jeweler",
-       "size": 2
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "jeweler"
-      ],
-      "angle": -20,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "So nobody here can play",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "boy",
-       "at": "left",
-       "face": "sad",
-       "do": "idle"
-      },
-      {
-       "who": "girl",
-       "at": "right",
-       "face": "sad",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "boy"
-      },
-      {
-       "type": "notes",
-       "on": "girl"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Poker is illegal",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "smug",
-       "do": "no"
-      }
-     ],
-     "props": [
-      {
-       "kind": "sign",
-       "id": "s",
-       "at": [
-        2.3,
-        1
-       ],
-       "text": [
-        "NO POKER"
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "And spies move away",
-     "place": "street",
-     "cast": [
-      {
-       "who": "folk9",
-       "at": "left",
-       "face": "worried",
-       "do": "sneak",
-       "to": "offRight",
-       "move": "sneak"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "folk9"
-      },
-      {
-       "type": "label",
-       "at": "spies",
-       "on": "folk9",
-       "text": "SPY"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20,
-      "move": "follow"
-     }
-    },
-    {
-     "at": "And me?",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "face": "smile",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "for five seconds",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "face": "sheepish",
-       "do": "shrug"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "seconds",
-       "on": "me",
-       "text": "5... 4..."
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20
-     }
-    },
-    {
-     "at": "never hummed in my life",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "face": "proud",
-       "do": "hips"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Mom once asked",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "mom",
-       "at": "left",
-       "face": "angry",
-       "do": "hips",
-       "look": "me"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "smile"
-      }
-     ],
-     "props": [
-      {
-       "kind": "cake",
-       "at": [
-        0,
-        1.4
-       ]
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Me. And Dad",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "me",
-       "face": "proud",
-       "do": "talk",
-       "then": [
-        {
-         "at": "Mostly",
-         "face": "grin",
-         "do": "point"
-        }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "My grandma Bea",
-     "place": "home",
-     "cast": [
-      {
-       "who": "bea",
-       "face": "happy",
-       "do": "wave"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "at": "hums",
-       "on": "bea"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "really likes music",
-     "place": "home",
-     "cast": [
-      {
-       "who": "bea",
-       "face": "happy",
-       "do": "dance"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "bea"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "bea"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "She hums at breakfast",
-     "place": "kitchen",
-     "cast": [
-      {
-       "who": "bea",
-       "face": "happy",
-       "do": "eat"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "bea"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "She hums at the dentist",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bea",
-       "face": "happy",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "bea"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "an entire wedding",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "bea",
-       "face": "happy",
-       "do": "clap"
-      }
-     ],
-     "crowd": {
-      "n": 6,
-      "where": "behind",
-      "face": "meh",
-      "do": "look"
-     },
-     "fx": [
-      {
-       "type": "notes",
-       "on": "bea",
-       "size": 1.6
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "On Saturday",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "proud",
-       "do": "pointUp"
-      }
-     ],
-     "crowd": {
-      "n": 8,
-      "where": "behind",
-      "face": "grin",
-      "do": "idle"
-     },
-     "props": [
-      {
-       "kind": "sign",
-       "id": "b",
-       "at": [
-        2.6,
-        1
-       ],
-       "text": [
-        "BEA 90",
-        "SHH"
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -15
-     }
-    },
-    {
-     "at": "the whole town is throwing",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk2",
-       "at": "left",
-       "face": "grin",
-       "do": "hold"
-      },
-      {
-       "who": "folk4",
-       "at": "right",
-       "face": "grin",
-       "do": "cheer"
-      }
-     ],
-     "props": [
-      {
-       "kind": "balloon",
-       "hold": "folk2"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     }
-    },
-    {
-     "at": "surprise party",
-     "place": "bakeryIn",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "counter",
-       "face": "grin",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "cake",
-       "at": [
-        1.4,
-        0.8
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Which means the whole town",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk1",
-       "face": "sheepish",
-       "do": "idle"
-      }
-     ],
-     "crowd": {
-      "n": 9,
-      "where": "around",
-      "face": "sheepish",
-      "do": "idle"
-     },
-     "fx": [
-      {
-       "type": "notes",
-       "on": "folk1",
-       "size": 2
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "on": "crowd"
-     }
-    },
-    {
-     "at": "The baker.",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "baker",
-       "face": "grin",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "baker"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "baker"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "The mayor.",
-     "place": "plazaEast",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "smug",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "mayor"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mayor"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "The fire chief",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "chief",
-       "face": "meh",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "chief",
-       "size": 1.8,
-       "color": "#555555"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "height": "low",
-      "angle": -10
-     }
-    },
-    {
-     "at": "And someone had to bring her",
-     "place": "plaza",
-     "clock": [
-      12,
-      0
-     ],
-     "cam": {
-      "size": "wide",
-      "height": "low"
-     }
-    },
-    {
-     "at": "without giving it away",
-     "place": "home",
-     "cast": [
-      {
-       "who": "bea",
-       "face": "smile",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "bea"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Grandma notices everything",
-     "place": "home",
-     "cast": [
-      {
-       "who": "bea",
-       "face": "meh",
-       "do": "look"
-      }
-     ],
-     "fx": [
-      {
-       "type": "question",
-       "at": "everything",
-       "on": "bea"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "bea"
-      ],
-      "angle": -20,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "The town picked me",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "proud",
-       "do": "point",
-       "look": "me"
-      },
-      {
-       "who": "me",
-       "at": "left",
-       "face": "wow",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "The boy who can't",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "me",
-       "face": "sheepish",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Why me?",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "me",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15,
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "She trusts you",
-     "place": "townhall",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "meh",
-       "do": "nod"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "mayor"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "mayor"
-      ],
-      "angle": 15
-     }
-    },
-    {
-     "at": "And on Saturday morning",
-     "place": "home",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "smile",
-       "do": "wave"
-      },
-      {
-       "who": "bea",
-       "at": "door",
-       "face": "happy",
-       "do": "wave"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20
-     }
-    },
-    {
-     "at": "something strange",
-     "place": "home",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "me",
-       "face": "worried",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15,
-      "move": "push"
-     }
-    },
-    {
-     "at": "A little buzz",
-     "place": "home",
-     "sky": "morning",
-     "whoosh": true,
-     "cast": [
-      {
-       "who": "me",
-       "face": "scared",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "at": "buzz",
-       "on": "me",
-       "size": 0.5
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "angle": -15
-     }
-    },
-    {
-     "at": "Want part two?",
-     "place": "home",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "me",
-       "face": "grin",
-       "do": "point"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "me",
-       "size": 0.5
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "move": "zoom"
-     }
-    }
-   ]
-  },
-  {
-   "part": 2,
-   "parts": 2,
-   "story": {
-    "title": "In This Town, Keeping A Secret Makes You Hum",
-    "rule": "In this town, you hum whenever you're keeping a secret.",
-    "cast": {
-     "me": {
-      "build": "kid",
-      "shirt": "#f77f00",
-      "front": "hoodie",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#ffffff",
-      "skin": "#f1c27d",
-      "hair": "messy",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "glasses": "#111111",
-       "freckles": 1
-      }
-     },
-     "bea": {
-      "build": "round",
-      "shirt": "#b8a1d9",
-      "front": "buttons",
-      "frontAcc": "#f8f0ff",
-      "pants": "#5e548e",
-      "shoes": "#9f86c0",
-      "skin": "#f1c27d",
-      "hair": "bun",
-      "hairColor": "#d9d9d9",
-      "faceStyle": {
-       "glasses": "#9f86c0",
-       "blush": 1
-      }
-     },
-     "mom": {
-      "build": "adult",
-      "shirt": "#2ec4b6",
-      "front": "buttons",
-      "frontAcc": "#cbf3f0",
-      "pants": "#3a3a5a",
-      "shoes": "#222222",
-      "skin": "#f1c27d",
-      "hair": "long",
-      "hairColor": "#3b2414"
-     },
-     "mayor": {
-      "preset": "mayor"
-     },
-     "baker": {
-      "preset": "baker"
-     },
-     "chief": {
-      "preset": "chief"
-     },
-     "jeweler": {
-      "preset": "jeweler"
-     },
-     "boy": {
-      "preset": "boy"
-     },
-     "girl": {
-      "preset": "girl"
-     }
-    },
-    "captionMerge": [
-     [
-      "nineteen seventy-five",
-      "1975"
-     ],
-     [
-      "ninety",
-      "90"
-     ],
-     [
-      "one hundred",
-      "100"
-     ]
-    ],
-    "tail": 0.9,
-    "music": "calm",
-    "voices": {
-     "bea": {
-      "name": "en-US-JennyNeural",
-      "pitch": "-10Hz",
-      "rate": "-8%"
-     },
-     "mayor": "en-US-RogerNeural",
-     "jeweler": "en-GB-RyanNeural",
-     "crowd": "en-US-ChristopherNeural"
-    },
-    "paragraphs": [
-     {
-      "text": "Previously, in this town, secrets make you hum, and I had to walk Grandma to her own surprise party.",
-      "mood": "flashback",
-      "pause": 0.1
-     },
-     {
-      "text": "I opened my mouth to say good morning, and for the first time in my life, I hummed. Loudly.",
-      "mood": "sneaky",
-      "pause": 0.1
-     },
-     {
-      "text": "Are you humming, sweetie?",
-      "mood": "sneaky",
-      "pause": 0.1,
-      "speaker": "bea",
-      "pitch": -2,
-      "emotion": "surprised"
-     },
-     {
-      "text": "No. It's a song.",
-      "mood": "sneaky",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "nervous"
-     },
-     {
-      "text": "So I hummed harder, so it sounded like a song. She joined in. Now we were a band.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "I put a whole loaf in my mouth. Now I was humming bread.",
-      "mood": "playful",
-      "pause": 0.1
-     },
-     {
-      "text": "Then the baker walked by, humming. The mayor, humming. The fire chief, humming in a really low voice. The jeweler was still humming about the gold.",
-      "mood": "chaos",
-      "pause": 0.1
-     },
-     {
-      "text": "Grandma squinted at all of us.",
-      "mood": "trouble",
-      "pause": 0.1
-     },
-     {
-      "text": "Why is everyone humming?",
-      "mood": "trouble",
-      "pause": 0.1,
-      "speaker": "bea",
-      "pitch": -2,
-      "emotion": "deadpan"
-     },
-     {
-      "text": "Big music festival.",
-      "mood": "trouble",
-      "pause": 0.1,
-      "speaker": "me",
-      "emotion": "nervous"
-     },
-     {
-      "text": "So I took her the long way, through the field, where nobody was humming. Just grass. Very quiet grass. Grandma loved it.",
-      "mood": "wonder",
-      "pause": 0.1
-     },
-     {
-      "text": "At noon, we finally reached the plaza. I counted to three, and the whole town jumped out.",
-      "mood": "wonder",
-      "pause": 0.1
-     },
-     {
-      "text": "Surprise.",
-      "mood": "chaos",
-      "pause": 0.1,
-      "speaker": "crowd",
-      "emotion": "shout"
-     },
-     {
-      "text": "My humming stopped. Grandma didn't even blink. She'd heard us humming since Tuesday.",
-      "mood": "hush",
-      "pause": 0.1
-     },
-     {
-      "text": "Then she stopped humming, for the first time in my life, and said,",
-      "mood": "hush",
-      "pause": 0.1
-     },
-     {
-      "text": "I'm not ninety. I'm one hundred.",
-      "mood": "hush",
-      "pause": 0.1,
-      "speaker": "bea",
-      "pitch": -2,
-      "emotion": "proud"
-     },
-     {
-      "text": "She'd been humming that secret for ten years. We needed ten more candles. The baker fainted. The jeweler finally gave back the gold bar.",
-      "mood": "love",
-      "pause": 0.1
-     },
-     {
-      "text": "Follow for more towns. And if your grandma hums, check her birthday.",
-      "mood": "ending",
-      "pause": 0.1
-     }
-    ]
-   },
-   "shots": [
-    {
-     "place": "plaza",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "folk0",
-       "face": "sheepish",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "folk0"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "I had to walk Grandma",
-     "place": "home",
-     "look": "flashback",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "smile",
-       "do": "wave"
-      },
-      {
-       "who": "bea",
-       "at": "door",
-       "face": "happy",
-       "do": "wave"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20
-     }
-    },
-    {
-     "at": "I opened my mouth",
-     "place": "home",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "me",
-       "face": "smile",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15
-     }
-    },
-    {
-     "at": "for the first time",
-     "place": "home",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "me",
-       "face": "worried",
-       "do": "idle",
-       "then": [
-        {
-         "at": "hummed",
-         "face": "gasp",
-         "do": "shock"
+          "place": "plaza",
+          "extras": 4,
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          }
         },
         {
-         "at": "Loudly",
-         "face": "scared",
-         "do": "facepalm"
-        }
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "at": "hummed",
-       "on": "me",
-       "size": 2
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "Are you humming",
-     "place": "home",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "bea",
-       "at": "door",
-       "face": "wow",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "bea"
-      ],
-      "angle": 20
-     }
-    },
-    {
-     "at": "No. It's a song",
-     "place": "home",
-     "sky": "morning",
-     "cast": [
-      {
-       "who": "me",
-       "face": "sheepish",
-       "do": "shrug"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "me"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15
-     }
-    },
-    {
-     "at": "So I hummed harder",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "grin",
-       "do": "dance"
-      },
-      {
-       "who": "bea",
-       "at": "right",
-       "face": "happy",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "me",
-       "size": 1.6
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "so it sounded like",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "face": "grin",
-       "do": "dance"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "me",
-       "size": 1.6
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15
-     }
-    },
-    {
-     "at": "She joined in",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "grin",
-       "do": "dance"
-      },
-      {
-       "who": "bea",
-       "at": "right",
-       "face": "happy",
-       "do": "dance"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "me"
-      },
-      {
-       "type": "notes",
-       "on": "bea"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Now we were a band",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "laugh",
-       "do": "dance"
-      },
-      {
-       "who": "bea",
-       "at": "right",
-       "face": "laugh",
-       "do": "dance"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "me",
-       "size": 1.6
-      },
-      {
-       "type": "notes",
-       "on": "bea",
-       "size": 1.6
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "height": "low",
-      "angle": 10
-     }
-    },
-    {
-     "at": "I put a whole loaf",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "face": "determined",
-       "do": "eat"
-      }
-     ],
-     "props": [
-      {
-       "kind": "loaf",
-       "hold": "me",
-       "dy": 0.4
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "me"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20
-     }
-    },
-    {
-     "at": "humming bread",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "face": "meh",
-       "do": "eat"
-      }
-     ],
-     "props": [
-      {
-       "kind": "loaf",
-       "hold": "me",
-       "dy": 0.4
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "me",
-       "size": 0.6
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Then the baker walked by",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "left",
-       "face": "grin",
-       "to": "right",
-       "move": "walk"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "baker"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     }
-    },
-    {
-     "at": "The mayor, humming",
-     "place": "plazaEast",
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "smug",
-       "do": "wave"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "mayor"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     }
-    },
-    {
-     "at": "The fire chief, humming",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "chief",
-       "face": "meh",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "chief",
-       "size": 1.8,
-       "color": "#555555"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "height": "low",
-      "angle": 20
-     }
-    },
-    {
-     "at": "The jeweler was still",
-     "place": "jewelShop",
-     "cast": [
-      {
-       "who": "jeweler",
-       "face": "sheepish",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "jeweler",
-       "size": 1.6
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -10
-     }
-    },
-    {
-     "at": "about the gold",
-     "place": "jewelShop",
-     "cast": [
-      {
-       "who": "jeweler",
-       "face": "worried",
-       "do": "idle"
-      }
-     ],
-     "props": [
-      {
-       "kind": "gold",
-       "hold": "jeweler"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "jeweler",
-       "size": 1.6
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "jeweler"
-      ],
-      "angle": 15,
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "Grandma squinted",
-     "place": "plazaSouth",
-     "cast": [
-      {
-       "who": "bea",
-       "face": "meh",
-       "do": "look"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "bea"
-      ],
-      "angle": 15,
-      "move": "push"
-     }
-    },
-    {
-     "at": "Why is everyone humming",
-     "place": "plazaSouth",
-     "cast": [
-      {
-       "who": "bea",
-       "at": "left",
-       "face": "meh",
-       "do": "hips",
-       "look": "me"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "worried",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "me"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     }
-    },
-    {
-     "at": "Big music festival",
-     "place": "plazaSouth",
-     "cast": [
-      {
-       "who": "me",
-       "face": "sheepish",
-       "do": "shrug"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "me"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15,
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "So I took her the long way",
-     "place": "field",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "smile",
-       "do": "wave"
-      },
-      {
-       "who": "bea",
-       "at": "right",
-       "face": "happy",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -15
-     }
-    },
-    {
-     "at": "where nobody was humming",
-     "place": "field",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "happy",
-       "do": "stretch"
-      },
-      {
-       "who": "bea",
-       "at": "right",
-       "face": "happy",
-       "do": "stretch"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Just grass",
-     "place": "field",
-     "cast": [
-      {
-       "who": "me",
-       "face": "meh",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "height": "low",
-      "angle": -10
-     }
-    },
-    {
-     "at": "Very quiet grass",
-     "place": "field",
-     "cast": [
-      {
-       "who": "me",
-       "face": "meh",
-       "do": "look"
-      }
-     ],
-     "sfx": [
-      {
-       "at": "quiet",
-       "s": "crickets"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Grandma loved it",
-     "place": "field",
-     "cast": [
-      {
-       "who": "bea",
-       "face": "love",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "hearts",
-       "at": "loved",
-       "on": "bea",
-       "part": "head"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "bea"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "At noon",
-     "place": "plazaEast",
-     "clock": [
-      12,
-      0
-     ],
-     "cam": {
-      "size": "wide",
-      "height": "low"
-     }
-    },
-    {
-     "at": "I counted to three",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "determined",
-       "look": "bea"
-      },
-      {
-       "who": "bea",
-       "at": "right",
-       "face": "smile"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "three",
-       "on": "me",
-       "text": "1... 2... 3"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "the whole town jumped out",
-     "place": "plaza",
-     "whoosh": true,
-     "cast": [
-      {
-       "who": "mayor",
-       "face": "laugh",
-       "do": "jump"
-      }
-     ],
-     "crowd": {
-      "n": 10,
-      "where": "around",
-      "face": "laugh",
-      "do": "jump"
-     },
-     "fx": [
-      {
-       "type": "confetti",
-       "at": "jumped"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "on": "crowd",
-      "height": "low"
-     }
-    },
-    {
-     "at": "Surprise.",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "farLeft",
-       "face": "laugh",
-       "do": "cheer"
-      },
-      {
-       "who": "mayor",
-       "at": "center",
-       "face": "laugh",
-       "do": "cheer"
-      },
-      {
-       "who": "chief",
-       "at": "farRight",
-       "face": "laugh",
-       "do": "cheer"
-      }
-     ],
-     "fx": [
-      {
-       "type": "confetti",
-       "at": "Surprise"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20
-     }
-    },
-    {
-     "at": "My humming stopped",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "face": "happy",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15
-     }
-    },
-    {
-     "at": "Grandma didn't even blink",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "bea",
-       "face": "meh",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "bea"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "since Tuesday",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "bea",
-       "face": "smug",
-       "do": "hips"
-      }
-     ],
-     "fx": [
-      {
-       "type": "notes",
-       "on": "bea"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Then she stopped humming",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "bea",
-       "face": "determined",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "bea"
-      ],
-      "angle": -10,
-      "move": "push"
-     }
-    },
-    {
-     "at": "for the first time in my life",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "I'm not ninety",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "bea",
-       "face": "proud",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "on": [
-       "bea"
-      ],
-      "angle": -15
-     }
-    },
-    {
-     "at": "I'm one hundred",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "bea",
-       "face": "smug",
-       "do": "talk"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "hundred",
-       "on": "bea",
-       "text": "100"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "on": [
-       "bea"
-      ],
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "She'd been humming that secret",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push",
-      "speed": 1.6
-     }
-    },
-    {
-     "at": "ten more candles",
-     "place": "bakeryIn",
-     "cast": [
-      {
-       "who": "baker",
-       "at": "counter",
-       "face": "scared",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "cake",
-       "at": [
-        1.4,
-        0.8
-       ],
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     }
-    },
-    {
-     "at": "The baker fainted",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "baker",
-       "face": "gasp",
-       "do": "fall"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     }
-    },
-    {
-     "at": "The jeweler finally",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "jeweler",
-       "at": "left",
-       "face": "sheepish",
-       "do": "present",
-       "look": "mayor"
-      },
-      {
-       "who": "mayor",
-       "at": "right",
-       "face": "wow"
-      }
-     ],
-     "props": [
-      {
-       "kind": "gold",
-       "hold": "jeweler"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     }
-    },
-    {
-     "at": "Follow for more towns",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "face": "grin",
-       "do": "point"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "move": "zoom"
-     }
-    },
-    {
-     "at": "And if your grandma",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "face": "smug",
-       "do": "hips",
-       "then": [
+          "at": "you hum",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk0",
+              "at": "left",
+              "face": "sheepish",
+              "do": "idle"
+            },
+            {
+              "who": "folk3",
+              "at": "right",
+              "face": "meh",
+              "look": "folk0"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "hum",
+              "on": "folk0"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
         {
-         "at": "birthday",
-         "face": "grin",
-         "do": "nod"
+          "at": "keeping a secret",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk0",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "folk0"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Know who broke",
+          "place": "street",
+          "cast": [
+            {
+              "who": "boy",
+              "at": "left",
+              "face": "sheepish",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "Hum",
+                  "face": "sheepish",
+                  "do": "shrug"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "Hum",
+              "on": "boy"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Peeked at your",
+          "place": "living",
+          "cast": [
+            {
+              "who": "girl",
+              "at": "left",
+              "face": "grin",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "kind": "gift",
+              "at": [
+                1.4,
+                1
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "Hum",
+              "on": "girl"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Planning a surprise",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "left",
+              "face": "grin",
+              "do": "talk",
+              "look": "folk6"
+            },
+            {
+              "who": "folk6",
+              "at": "right",
+              "face": "grin",
+              "do": "nod"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "surprise",
+              "on": "folk5"
+            },
+            {
+              "type": "notes",
+              "at": "surprise",
+              "on": "folk6"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Hum hum hum",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "grin",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "folk6",
+              "size": 1.8
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "folk6"
+            ],
+            "angle": -20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Forget the words",
+          "place": "plazaSouth",
+          "cast": [
+            {
+              "who": "folk7",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "regular",
+              "on": "folk7"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Big secrets hum louder",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk8",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "louder",
+              "on": "folk8",
+              "size": 2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low",
+            "angle": 10
+          }
+        },
+        {
+          "at": "In nineteen seventy-five",
+          "place": "jewelIn",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "jeweler",
+              "at": "counter",
+              "face": "evil",
+              "do": "sneak"
+            }
+          ],
+          "props": [
+            {
+              "kind": "gold",
+              "at": [
+                1,
+                1.2
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -45
+          }
+        },
+        {
+          "at": "He's been humming",
+          "place": "jewelIn",
+          "cast": [
+            {
+              "who": "jeweler",
+              "at": "counter",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "jeweler"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "jeweler"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "Ask him about it",
+          "place": "jewelShop",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "grin",
+              "do": "point",
+              "look": "jeweler"
+            },
+            {
+              "who": "jeweler",
+              "at": "right",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "jeweler"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "What gold bar?",
+          "place": "jewelShop",
+          "cast": [
+            {
+              "who": "jeweler",
+              "face": "worried",
+              "do": "talk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "bar",
+              "on": "jeweler",
+              "size": 2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "jeweler"
+            ],
+            "angle": -20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "So nobody here can play",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "boy",
+              "at": "left",
+              "face": "sad",
+              "do": "idle"
+            },
+            {
+              "who": "girl",
+              "at": "right",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "boy"
+            },
+            {
+              "type": "notes",
+              "on": "girl"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Poker is illegal",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "smug",
+              "do": "no"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sign",
+              "id": "s",
+              "at": [
+                2.3,
+                1
+              ],
+              "text": [
+                "NO POKER"
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "And spies move away",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk9",
+              "at": "left",
+              "face": "worried",
+              "do": "sneak",
+              "to": "offRight",
+              "move": "sneak"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "folk9"
+            },
+            {
+              "type": "label",
+              "at": "spies",
+              "on": "folk9",
+              "text": "SPY"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "for five seconds",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "seconds",
+              "on": "me",
+              "text": "5... 4..."
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "never hummed in my life",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Mom once asked",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "mom",
+              "at": "front",
+              "face": "angry",
+              "do": "hips",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "smile"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                0,
+                1.4
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Me. And Dad",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "talk",
+              "then": [
+                {
+                  "at": "Mostly",
+                  "face": "grin",
+                  "do": "point"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "My grandma Bea",
+          "place": "home",
+          "cast": [
+            {
+              "who": "bea",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "hums",
+              "on": "bea"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "really likes music",
+          "place": "home",
+          "cast": [
+            {
+              "who": "bea",
+              "face": "happy",
+              "do": "dance"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "bea"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "bea"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "She hums at breakfast",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "bea",
+              "face": "happy",
+              "do": "eat"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "bea"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "She hums at the dentist",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bea",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "bea"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "an entire wedding",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "bea",
+              "face": "happy",
+              "do": "clap"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "meh",
+            "do": "look"
+          },
+          "fx": [
+            {
+              "type": "notes",
+              "on": "bea",
+              "size": 1.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "On Saturday",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "proud",
+              "do": "pointUp"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "grin",
+            "do": "idle"
+          },
+          "props": [
+            {
+              "kind": "sign",
+              "id": "b",
+              "at": [
+                2.6,
+                1
+              ],
+              "text": [
+                "BEA 90",
+                "SHH"
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          }
+        },
+        {
+          "at": "the whole town is throwing",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "left",
+              "face": "grin",
+              "do": "hold"
+            },
+            {
+              "who": "folk4",
+              "at": "right",
+              "face": "grin",
+              "do": "cheer"
+            }
+          ],
+          "props": [
+            {
+              "kind": "balloon",
+              "hold": "folk2"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "surprise party",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "grin",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                1.4,
+                0.8
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Which means the whole town",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "crowd": {
+            "n": 9,
+            "where": "around",
+            "face": "sheepish",
+            "do": "idle"
+          },
+          "fx": [
+            {
+              "type": "notes",
+              "on": "folk1",
+              "size": 2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "on": "crowd"
+          }
+        },
+        {
+          "at": "The baker.",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "grin",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "baker"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "baker"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "The mayor.",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "mayor"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mayor"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "The fire chief",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "chief",
+              "size": 1.8,
+              "color": "#555555"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "height": "low",
+            "angle": -10
+          }
+        },
+        {
+          "at": "And someone had to bring her",
+          "place": "plaza",
+          "clock": [
+            12,
+            0
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "without giving it away",
+          "place": "home",
+          "cast": [
+            {
+              "who": "bea",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "bea"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Grandma notices everything",
+          "place": "home",
+          "cast": [
+            {
+              "who": "bea",
+              "face": "meh",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "question",
+              "at": "everything",
+              "on": "bea"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "bea"
+            ],
+            "angle": -20,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "The town picked me",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "proud",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "left",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "The boy who can't",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Why me?",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "She trusts you",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "meh",
+              "do": "nod"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "mayor"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "mayor"
+            ],
+            "angle": 15
+          }
+        },
+        {
+          "at": "And on Saturday morning",
+          "place": "home",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smile",
+              "do": "wave"
+            },
+            {
+              "who": "bea",
+              "at": "door",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "something strange",
+          "place": "home",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "A little buzz",
+          "place": "home",
+          "sky": "morning",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "buzz",
+              "on": "me",
+              "size": 0.5
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Want part two?",
+          "place": "home",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "me",
+              "size": 0.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
         }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20
-     }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 2,
+      "story": {
+        "title": "In This Town, Keeping A Secret Makes You Hum",
+        "rule": "In this town, you hum whenever you're keeping a secret.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "bea": {
+            "build": "round",
+            "shirt": "#b8a1d9",
+            "front": "buttons",
+            "frontAcc": "#f8f0ff",
+            "pants": "#5e548e",
+            "shoes": "#9f86c0",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#d9d9d9",
+            "faceStyle": {
+              "glasses": "#9f86c0",
+              "blush": 1
+            }
+          },
+          "mom": {
+            "build": "adult",
+            "shirt": "#2ec4b6",
+            "front": "buttons",
+            "frontAcc": "#cbf3f0",
+            "pants": "#3a3a5a",
+            "shoes": "#222222",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#3b2414"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "chief": {
+            "preset": "chief"
+          },
+          "jeweler": {
+            "preset": "jeweler"
+          },
+          "boy": {
+            "preset": "boy"
+          },
+          "girl": {
+            "preset": "girl"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen seventy-five",
+            "1975"
+          ],
+          [
+            "ninety",
+            "90"
+          ],
+          [
+            "one hundred",
+            "100"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "calm",
+        "voices": {
+          "bea": {
+            "name": "en-US-JennyNeural",
+            "pitch": "-10Hz",
+            "rate": "-8%"
+          },
+          "mayor": "en-US-RogerNeural",
+          "jeweler": "en-GB-RyanNeural",
+          "crowd": "en-US-ChristopherNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, secrets make you hum, and I had to walk Grandma to her own surprise party.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "I opened my mouth to say good morning, and for the first time in my life, I hummed. Loudly.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Are you humming, sweetie?",
+            "mood": "sneaky",
+            "pause": 0.1,
+            "speaker": "bea",
+            "pitch": -2,
+            "emotion": "surprised"
+          },
+          {
+            "text": "No. It's a song.",
+            "mood": "sneaky",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "So I hummed harder, so it sounded like a song. She joined in. Now we were a band.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "I put a whole loaf in my mouth. Now I was humming bread.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Then the baker walked by, humming. The mayor, humming. The fire chief, humming in a really low voice. The jeweler was still humming about the gold.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Grandma squinted at all of us.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Why is everyone humming?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "bea",
+            "pitch": -2,
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Big music festival.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "So I took her the long way, through the field, where nobody was humming. Just grass. Very quiet grass. Grandma loved it.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "At noon, we finally reached the plaza. I counted to three, and the whole town jumped out.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Surprise.",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "crowd",
+            "emotion": "shout"
+          },
+          {
+            "text": "My humming stopped. Grandma didn't even blink. She'd heard us humming since Tuesday.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Then she stopped humming, for the first time in my life, and said,",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "I'm not ninety. I'm one hundred.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "bea",
+            "pitch": -2,
+            "emotion": "proud"
+          },
+          {
+            "text": "She'd been humming that secret for ten years. We needed ten more candles. The baker fainted. The jeweler finally gave back the gold bar.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Follow for more towns. And if your grandma hums, check her birthday.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "folk0",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "folk0"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "I had to walk Grandma",
+          "place": "home",
+          "look": "flashback",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smile",
+              "do": "wave"
+            },
+            {
+              "who": "bea",
+              "at": "door",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "I opened my mouth",
+          "place": "home",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "for the first time",
+          "place": "home",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "hummed",
+                  "face": "gasp",
+                  "do": "shock"
+                },
+                {
+                  "at": "Loudly",
+                  "face": "scared",
+                  "do": "facepalm"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "hummed",
+              "on": "me",
+              "size": 2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Are you humming",
+          "place": "home",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "bea",
+              "at": "door",
+              "face": "wow",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "bea"
+            ],
+            "angle": 20
+          }
+        },
+        {
+          "at": "No. It's a song",
+          "place": "home",
+          "sky": "morning",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "So I hummed harder",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "grin",
+              "do": "dance"
+            },
+            {
+              "who": "bea",
+              "at": "right",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "me",
+              "size": 1.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "so it sounded like",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "dance"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "me",
+              "size": 1.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "She joined in",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "grin",
+              "do": "dance"
+            },
+            {
+              "who": "bea",
+              "at": "right",
+              "face": "happy",
+              "do": "dance"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "me"
+            },
+            {
+              "type": "notes",
+              "on": "bea"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Now we were a band",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "laugh",
+              "do": "dance"
+            },
+            {
+              "who": "bea",
+              "at": "right",
+              "face": "laugh",
+              "do": "dance"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "me",
+              "size": 1.6
+            },
+            {
+              "type": "notes",
+              "on": "bea",
+              "size": 1.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "height": "low",
+            "angle": 10
+          }
+        },
+        {
+          "at": "I put a whole loaf",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "eat"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me",
+              "dy": 0.4
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "humming bread",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "eat"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me",
+              "dy": 0.4
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "me",
+              "size": 0.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Then the baker walked by",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "left",
+              "face": "grin",
+              "to": "right",
+              "move": "walk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "baker"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "The mayor, humming",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "smug",
+              "do": "wave"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "mayor"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "The fire chief, humming",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "chief",
+              "size": 1.8,
+              "color": "#555555"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "height": "low",
+            "angle": 20
+          }
+        },
+        {
+          "at": "The jeweler was still",
+          "place": "jewelShop",
+          "cast": [
+            {
+              "who": "jeweler",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "jeweler",
+              "size": 1.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10
+          }
+        },
+        {
+          "at": "about the gold",
+          "place": "jewelShop",
+          "cast": [
+            {
+              "who": "jeweler",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "kind": "gold",
+              "hold": "jeweler"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "jeweler",
+              "size": 1.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "jeweler"
+            ],
+            "angle": 15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Grandma squinted",
+          "place": "plazaSouth",
+          "cast": [
+            {
+              "who": "bea",
+              "face": "meh",
+              "do": "look"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "bea"
+            ],
+            "angle": 15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "Why is everyone humming",
+          "place": "plazaSouth",
+          "cast": [
+            {
+              "who": "bea",
+              "at": "left",
+              "face": "meh",
+              "do": "hips",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Big music festival",
+          "place": "plazaSouth",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "So I took her the long way",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smile",
+              "do": "wave"
+            },
+            {
+              "who": "bea",
+              "at": "right",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          }
+        },
+        {
+          "at": "where nobody was humming",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "do": "stretch"
+            },
+            {
+              "who": "bea",
+              "at": "right",
+              "face": "happy",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Just grass",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low",
+            "angle": -10
+          }
+        },
+        {
+          "at": "Very quiet grass",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "look"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "quiet",
+              "s": "crickets"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Grandma loved it",
+          "place": "field",
+          "cast": [
+            {
+              "who": "bea",
+              "face": "love",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "loved",
+              "on": "bea",
+              "part": "head"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "bea"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "At noon",
+          "place": "plazaEast",
+          "clock": [
+            12,
+            0
+          ],
+          "cam": {
+            "size": "wide",
+            "height": "low"
+          }
+        },
+        {
+          "at": "I counted to three",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "look": "bea"
+            },
+            {
+              "who": "bea",
+              "at": "right",
+              "face": "smile"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "three",
+              "on": "me",
+              "text": "1... 2... 3"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "the whole town jumped out",
+          "place": "plaza",
+          "whoosh": true,
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "laugh",
+              "do": "jump"
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "laugh",
+            "do": "jump"
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "jumped"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "on": "crowd",
+            "height": "low"
+          }
+        },
+        {
+          "at": "Surprise.",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "farLeft",
+              "face": "laugh",
+              "do": "cheer"
+            },
+            {
+              "who": "mayor",
+              "at": "center",
+              "face": "laugh",
+              "do": "cheer"
+            },
+            {
+              "who": "chief",
+              "at": "farRight",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "Surprise"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "My humming stopped",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Grandma didn't even blink",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bea",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "bea"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "since Tuesday",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bea",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "on": "bea"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Then she stopped humming",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bea",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "bea"
+            ],
+            "angle": -10,
+            "move": "push"
+          }
+        },
+        {
+          "at": "for the first time in my life",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "I'm not ninety",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bea",
+              "face": "proud",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "bea"
+            ],
+            "angle": -15
+          }
+        },
+        {
+          "at": "I'm one hundred",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bea",
+              "face": "smug",
+              "do": "talk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "hundred",
+              "on": "bea",
+              "text": "100"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "on": [
+              "bea"
+            ],
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "She'd been humming that secret",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "ten more candles",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "scared",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                1.4,
+                0.8
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "The baker fainted",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "gasp",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "The jeweler finally",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "jeweler",
+              "at": "left",
+              "face": "sheepish",
+              "do": "present",
+              "look": "mayor"
+            },
+            {
+              "who": "mayor",
+              "at": "right",
+              "face": "wow"
+            }
+          ],
+          "props": [
+            {
+              "kind": "gold",
+              "hold": "jeweler"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "And if your grandma",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "hips",
+              "then": [
+                {
+                  "at": "birthday",
+                  "face": "grin",
+                  "do": "nod"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
