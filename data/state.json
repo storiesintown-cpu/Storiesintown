@@ -151,13 +151,22 @@
       "message_id": 77,
       "title": "In this town, you get one word a day (Part 1/2)",
       "created": "2026-12-11T18:20:38+00:00"
+    },
+    {
+      "vid": "S0006_p2",
+      "story": "S0006",
+      "part": 2,
+      "seed": 0,
+      "message_id": 83,
+      "title": "In this town, you get one word a day (Part 2/2)",
+      "created": "2026-12-11T21:22:31+00:00"
     }
   ],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
     "2026-12-10": 4,
-    "2026-12-11": 2
+    "2026-12-11": 3
   },
   "telegram_offset": 444747972,
   "log": [
@@ -387,6 +396,11 @@
           "status": "PROCESSING"
         }
       }
+    },
+    {
+      "t": "2026-12-11T21:22:31+00:00",
+      "event": "produced",
+      "vid": "S0006_p2"
     }
   ]
 }
