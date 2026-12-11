@@ -86,6 +86,7 @@ def handle_callback(cb, st):
         st["pending"].remove(item)
         C.drop_video(vid)
         telegram.edit_caption(item["message_id"], f"🔁 In rifacimento (arriva tra circa un'ora)\n{item['title']}")
+        C.save_state(st); C.commit_state()  # the new render must see that this video is no longer waiting
         if not C.dispatch("produce.yml", story=item["story"]):
             telegram.send("⚠️ Non riesco ad avviare il nuovo rendering: premi /nuovo")
     elif action == "no":

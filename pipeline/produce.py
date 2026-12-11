@@ -50,6 +50,10 @@ def run(local=False, force=False, story=None):
     if not force and len(st.get("pending", [])) >= cfg.get("max_pending", 2):
         print("waiting for approvals"); return
     job = planner.next_job(st, only=story)
+    if not job and story:  # a 🔁 may have been saved a moment after this run started: read the state again
+        import time; time.sleep(20); st = C.fresh_state(); job = planner.next_job(st, only=story)
+    if not job and story:
+        print(f"{story}: nothing to render (already waiting or published)"); return
     if not job:
         msg = "📭 Coda vuota: servono nuove storie (attività programmata di Claude o ANTHROPIC_API_KEY)."
         print(msg)
