@@ -113,15 +113,6 @@
   },
   "pending": [
     {
-      "vid": "S0005_p1",
-      "story": "S0005",
-      "part": 1,
-      "seed": 0,
-      "message_id": 39,
-      "title": "In this town, every dog has a job. Except mine.",
-      "created": "2026-12-09T12:53:54+00:00"
-    },
-    {
       "vid": "S0003_p2",
       "story": "S0003",
       "part": 2,
@@ -145,7 +136,7 @@
     "2026-12-09": 4,
     "2026-12-10": 4
   },
-  "telegram_offset": 444747967,
+  "telegram_offset": 444747968,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
