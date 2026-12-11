@@ -129,12 +129,22 @@
       "message_id": 64,
       "title": "In this town, everyone has to wave. All the time.",
       "created": "2026-12-10T21:21:58+00:00"
+    },
+    {
+      "vid": "S0005_p1",
+      "story": "S0005",
+      "part": 1,
+      "seed": 0,
+      "message_id": 71,
+      "title": "In this town, every dog has a job. Except mine.",
+      "created": "2026-12-11T12:07:07+00:00"
     }
   ],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
-    "2026-12-10": 4
+    "2026-12-10": 4,
+    "2026-12-11": 1
   },
   "telegram_offset": 444747968,
   "log": [
@@ -298,6 +308,11 @@
           "direct_error": "tiktok init: {'code': 'unaudited_client_can_only_post_to_private_accounts', 'message': 'Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/', 'log_id': '20261210224821DEE03104EB22CFDD43A9'}"
         }
       }
+    },
+    {
+      "t": "2026-12-11T12:07:07+00:00",
+      "event": "produced",
+      "vid": "S0005_p1"
     }
   ]
 }
