@@ -195,17 +195,25 @@
     T.rt = T.HEADLESS ? { texture: null } : new THREE.WebGLRenderTarget(T.W, T.H, { samples: 4, type: THREE.HalfFloatType });
     T.post = new THREE.ShaderMaterial({
       depthTest: false, depthWrite: false, toneMapped: false,
-      uniforms: { src: { value: T.rt.texture }, exposure: { value: 1 }, sepia: { value: 0 }, sat: { value: 1.08 }, vig: { value: 0.22 }, flash: { value: 0 }, dark: { value: 0 }, grain: { value: 0 }, seed: { value: 0 }, tint: { value: new THREE.Color(1, 1, 1) } },
+      uniforms: { src: { value: T.rt.texture }, exposure: { value: 1 }, sepia: { value: 0 }, sat: { value: 1.08 }, vig: { value: 0.22 }, flash: { value: 0 }, dark: { value: 0 }, grain: { value: 0 }, seed: { value: 0 }, tint: { value: new THREE.Color(1, 1, 1) }, look: { value: (typeof window !== "undefined" && window.__LOOK !== undefined) ? window.__LOOK : 1 } },
       vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }",
-      fragmentShader: `uniform sampler2D src; uniform float exposure, sepia, sat, vig, flash, dark, grain, seed; uniform vec3 tint; varying vec2 vUv;
+      fragmentShader: `uniform sampler2D src; uniform float exposure, sepia, sat, vig, flash, dark, grain, seed, look; uniform vec3 tint; varying vec2 vUv;
         vec3 fit(vec3 v){ vec3 a = v*(v+0.0245786)-0.000090537; vec3 b = v*(0.983729*v+0.4329510)+0.238081; return a/b; }
         vec3 aces(vec3 c){ const mat3 I = mat3(vec3(0.59719,0.07600,0.02840), vec3(0.35458,0.90834,0.13383), vec3(0.04823,0.01566,0.83777));
           const mat3 O = mat3(vec3(1.60475,-0.10208,-0.00327), vec3(-0.53108,1.10813,-0.07276), vec3(-0.07367,-0.00605,1.07602));
           c *= exposure/0.6; c = I*c; c = fit(c); c = O*c; return clamp(c,0.0,1.0); }
         vec3 oetf(vec3 c){ return mix(pow(c, vec3(0.41666))*1.055-0.055, c*12.92, vec3(lessThanEqual(c, vec3(0.0031308)))); }
         float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)) + seed) * 43758.5453); }
-        void main(){ vec3 c = texture2D(src, vUv).rgb * tint; c = aces(c); c = oetf(c);
+        void main(){ vec2 px = vec2(1.0/1080.0, 1.0/1920.0);
+          vec3 c0 = texture2D(src, vUv).rgb;
+          vec3 nb = (texture2D(src, vUv+vec2(px.x,0.0)).rgb + texture2D(src, vUv-vec2(px.x,0.0)).rgb + texture2D(src, vUv+vec2(0.0,px.y)).rgb + texture2D(src, vUv-vec2(0.0,px.y)).rgb) * 0.25;
+          vec3 c = max(c0 + (c0 - nb) * 0.45 * look, vec3(0.0)) * tint;   // crisper block edges (survives the platforms' compression)
+          c = aces(c); c = oetf(c);
           float l = dot(c, vec3(0.299,0.587,0.114)); c = mix(vec3(l), c, sat);
+          c = mix(c, c*c*(3.0-2.0*c), 0.22 * look);                                     // soft S-curve: more depth
+          float l2 = dot(c, vec3(0.299,0.587,0.114));
+          c += look * (vec3(0.025, 0.008, -0.02) * smoothstep(0.45, 1.0, l2) + vec3(-0.012, 0.0, 0.02) * (1.0 - smoothstep(0.0, 0.45, l2)));  // warm lights, cool shadows
+          c = clamp(c, 0.0, 1.0);
           vec3 sp = vec3(l*1.07+0.06, l*0.93+0.03, l*0.72); c = mix(c, sp, sepia);
           vec2 q = vUv - 0.5; q.x *= 0.62; c *= 1.0 - vig * smoothstep(0.18, 0.62, length(q)) ;
           c += (h(vUv*vec2(1080.0,1920.0)) - 0.5) * grain;
