@@ -85,7 +85,8 @@ def run(local=False, force=False, story=None):
     made_today = st.setdefault("produced", {}).get(C.today(), 0)
     st.setdefault("pending", [])
     st["pending"].append({"vid": vid, "story": job["story"], "part": job["part"], "seed": 0,
-                          "message_id": msg["message_id"], "title": title_for(job), "created": C.now()})
+                          "message_id": msg["message_id"], "title": title_for(job), "created": C.now(),
+                          "clean": C.config().get("kit", {}).get("music") == "external"})
     st["produced"][C.today()] = made_today + 1
     st.setdefault("log", []).append({"t": C.now(), "event": "produced", "vid": vid})
     C.save_state(st)

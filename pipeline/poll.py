@@ -12,7 +12,7 @@ def publish(item, st):
     sts = C.stories(); meta = sts[item["story"]]; pn = item["part"]
     path = C.fetch_video(item["vid"])   # the stored video (voice + effects only when music is "external")
     yt, ig, tt = (captions.build(meta, pn, p) for p in ("youtube", "instagram", "tiktok"))
-    ext = cfg.get("kit", {}).get("music") == "external"
+    ext = cfg.get("kit", {}).get("music") == "external" and item.get("clean")  # older videos already have their music
     yt_path, sound = path, None
     if ext:
         from . import sounds
