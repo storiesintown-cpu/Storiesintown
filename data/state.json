@@ -40,7 +40,9 @@
       "discarded": false
     },
     "S0007": {
-      "published": [],
+      "published": [
+        1
+      ],
       "discarded": false
     },
     "S0008": {
@@ -180,7 +182,7 @@
     "2026-12-11": 3,
     "2026-12-12": 1
   },
-  "telegram_offset": 444747975,
+  "telegram_offset": 444747976,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -441,6 +443,34 @@
       "t": "2026-12-12T13:25:06+00:00",
       "event": "produced",
       "vid": "S0007_p1"
+    },
+    {
+      "t": "2026-12-12T13:58:23+00:00",
+      "event": "published",
+      "vid": "S0007_p1",
+      "res": {
+        "youtube": {
+          "id": "59xeyPQlCMo",
+          "url": "https://youtube.com/shorts/59xeyPQlCMo",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18011701958792880",
+          "url": "https://www.instagram.com/reel/Dg2dQy2giSW/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment_error": "instagram comment: 400 {\"error\":{\"message\":\"This API call does not support the requested response format\",\"code\":20,\"type\":\"OAuthException\",\"error_subcode\":1772107,\"is_transient\":false,\"error_user_msg\":\"Il tuo commento su Instagram non è stato aggiunto.\",\"error_user_title\":\"Commento di Instagram non"
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7718415495330580502",
+          "url": "",
+          "mode": "inbox",
+          "status": "PROCESSING"
+        }
+      }
     }
   ]
 }
