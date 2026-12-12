@@ -49,6 +49,7 @@
     "kokoro_speed": 1.2,
     "max_pause": 0.12,
     "tail": 0.9,
-    "final_speed": 1.12
+    "final_speed": 1.12,
+    "music": "external"
   }
 }

@@ -32,3 +32,18 @@ def answer(cb_id, text=""):
     try: _call("answerCallbackQuery", callback_query_id=cb_id, text=text[:190])
     except RuntimeError: pass
 def updates(offset, wait=0): return _call("getUpdates", offset=offset, timeout=wait, allowed_updates=["callback_query", "message"])
+
+def send_clip(path, caption):
+    """A video without approval buttons (calibration samples)."""
+    with open(path, "rb") as f:
+        return _call("sendVideo", files={"video": f}, chat_id=chat_id(), caption=caption[:1024], supports_streaming=True,
+                     width=1080, height=1920)
+
+def download(file_id, dst):
+    """A file the user sent to the bot (up to 20 MB) saved at dst."""
+    info = _call("getFile", file_id=file_id)
+    tok = os.environ["TELEGRAM_BOT_TOKEN"].strip()
+    r = requests.get(f"https://api.telegram.org/file/bot{tok}/{info['file_path']}", timeout=300)
+    r.raise_for_status()
+    open(dst, "wb").write(r.content)
+    return dst

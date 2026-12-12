@@ -10,14 +10,22 @@ from . import common as C, planner, telegram, produce, captions
 def publish(item, st):
     cfg = C.config(); plats = cfg.get("platforms", {})
     sts = C.stories(); meta = sts[item["story"]]; pn = item["part"]
-    path = C.fetch_video(item["vid"])
+    path = C.fetch_video(item["vid"])   # the stored video (voice + effects only when music is "external")
     yt, ig, tt = (captions.build(meta, pn, p) for p in ("youtube", "instagram", "tiktok"))
+    ext = cfg.get("kit", {}).get("music") == "external"
+    yt_path, sound = path, None
+    if ext:
+        from . import sounds
+        try:
+            yt_path, fam, sound = sounds.youtube_version(path, meta, pn)
+        except Exception as e:
+            print("youtube mix failed:", e); traceback.print_exc()
     ig_manual = None; tt_comment = None
     res, notes = {}, []
     if plats.get("youtube"):
         try:
             from .publish_youtube import upload
-            r = upload(path, yt["title"], yt["description"], yt["tags"], cfg); res["youtube"] = r
+            r = upload(yt_path, yt["title"], yt["description"], yt["tags"], cfg); res["youtube"] = r
             try:
                 from .publish_youtube import comment
                 comment(r["id"], yt["comment"]); r["comment"] = True
@@ -31,7 +39,17 @@ def publish(item, st):
     if plats.get("instagram"):
         try:
             from .publish_instagram import upload
-            r = upload(path, ig["caption"], cfg); res["instagram"] = r
+            audio = sounds.ig_config(path, sound) if ext else None
+            if audio:
+                try:
+                    r = upload(path, ig["caption"], cfg, audio=audio); r["sound"] = {"title": sound.get("title"), **audio}
+                except Exception as ae:  # the library sound can't be attached: publish with the music mixed in
+                    print("instagram sound failed:", ae)
+                    notes.append(f"🎵 Instagram: suono «{sound.get('title')}» non accettato ({str(ae)[:120]}), pubblicato con la musica nel video.")
+                    r = upload(yt_path, ig["caption"], cfg, hosted=(yt_path == path))
+            else:
+                r = upload(yt_path, ig["caption"], cfg, hosted=(yt_path == path))
+            res["instagram"] = r
             if r.get("retried"): print("instagram needed:", r["retried"])
             try:
                 from .publish_instagram import comment as ig_comment
@@ -39,7 +57,7 @@ def publish(item, st):
             except Exception as ce:
                 r["comment_error"] = str(ce)[:300]; print("instagram comment:", ce)
                 notes.append("💬 Instagram: commento con gli hashtag non riuscito. Commenta a mano:\n" + ig["comment"])
-            notes.append(f"📸 Instagram: {r['url']}")
+            notes.append(f"📸 Instagram: {r['url']}" + (f" (suono: {r['sound']['title']}, volume {r['sound']['audio_volume']}%)" if r.get("sound") else ""))
         except Exception as e:
             notes.append(f"⚠️ Instagram non riuscito: {e}"); traceback.print_exc()
             res["instagram_error"] = str(e)[:900]
@@ -97,8 +115,76 @@ def handle_callback(cb, st):
         C.drop_video(vid)
         st.setdefault("log", []).append({"t": C.now(), "event": "discarded", "vid": vid})
 
+HELP_SOUNDS = ("🎵 Suoni:\n/suoni parola → cerca su Instagram (senza parola: di tendenza)\n"
+               "/usa ansia|serena|comica N → collega il risultato N alla famiglia\n"
+               "manda un MP3 con didascalia ansia|serena|comica → versione YouTube dell'ultimo suono di quella famiglia\n"
+               "/suoni_lista → cosa è impostato · /togli famiglia N · /ritocca famiglia N +3 (dB)\n"
+               "/livello 14 → quanti dB la musica sta sotto la voce (più alto = musica più bassa)\n"
+               "/calibra → 3 prove (musica bassa, media, alta) sull'ultimo video in attesa")
+
+def sound_command(msg, text):
+    """Telegram commands and MP3 uploads for the viral sounds. True if the message was about sounds."""
+    from . import sounds
+    raw = (msg.get("text") or msg.get("caption") or "").strip()
+    media = msg.get("audio") or (msg.get("document") if str((msg.get("document") or {}).get("mime_type", "")).startswith("audio") else None) or msg.get("voice")
+    if media:
+        tmp = os.path.join(C.OUT, "tg_audio"); os.makedirs(C.OUT, exist_ok=True)
+        telegram.download(media["file_id"], tmp)
+        fam, e = sounds.add_mp3(raw, tmp, media.get("file_name", ""))
+        telegram.send(f"✅ MP3 salvato per {sounds.NAME[fam]}: «{e.get('title')}». Da ora i video {sounds.NAME[fam]} su YouTube usano questa musica.\n\n" + sounds.listing())
+        return True
+    if text.startswith("/suoni_lista"):
+        telegram.send(sounds.listing()); return True
+    if text.startswith("/suoni"):
+        q = raw.split(None, 1)[1] if len(raw.split(None, 1)) > 1 else ""
+        res = sounds.search(q)
+        if not res:
+            telegram.send("Nessun suono trovato (Instagram mostra solo quelli autorizzati per le app). Prova un'altra parola."); return True
+        lines = [f"{i}. {'🎤' if r['type'] == 'original_sound' else '🎵'} {r['title']}{(' – ' + r['artist']) if r['artist'] else ''} ({r['seconds']}s)"
+                 + (f"\n   {r['link'] or r['preview']}" if (r['link'] or r['preview']) else "") for i, r in enumerate(res, 1)]
+        telegram.send(("🔎 " + (q or "di tendenza") + "\n\n" + "\n".join(lines) + "\n\nScegli con /usa ansia|serena|comica N")[:4000]); return True
+    if text.startswith("/usa"):
+        parts = raw.split()
+        if len(parts) < 3 or not parts[2].isdigit():
+            telegram.send("Scrivi così: /usa ansia 3"); return True
+        fam, a = sounds.use(parts[1], int(parts[2]))
+        telegram.send(f"✅ «{a['title']}» collegato a {sounds.NAME[fam]} per Instagram" + (f" (volume misurato: {a['ig_lufs']:.0f} LUFS)" if a.get('ig_lufs') is not None else "")
+                      + f".\nOra mandami l'MP3 dello stesso brano con didascalia «{sounds.NAME[fam]}» per YouTube."); return True
+    if text.startswith("/togli"):
+        p = raw.split(); fam, e = sounds.remove(p[1], int(p[2])); telegram.send(f"🗑 Tolto «{e.get('title')}» da {sounds.NAME[fam]}"); return True
+    if text.startswith("/ritocca"):
+        p = raw.split(); fam, e = sounds.trim(p[1], int(p[2]), float(p[3].replace(',', '.')))
+        telegram.send(f"🎚 «{e.get('title')}»: {e['trim_db']:+g} dB rispetto al livello normale"); return True
+    if text.startswith("/livello"):
+        p = raw.split()
+        d = sounds.load(); d["ratio_db"] = float(p[1].replace(',', '.')); sounds.save(d)
+        telegram.send(f"🎚 Musica {d['ratio_db']:g} dB sotto la voce su tutti i video nuovi."); return True
+    if text.startswith("/calibra"):
+        calibrate(); return True
+    if text.startswith("/aiuto") or text.startswith("/help"):
+        telegram.send(HELP_SOUNDS); return True
+    return False
+
+def calibrate():
+    """Three 25-second samples of the newest waiting video with the music at three levels."""
+    from . import sounds
+    st = C.state(); pend = st.get("pending", [])
+    if not pend:
+        telegram.send("Serve un video in attesa per la prova: arriverà col prossimo."); return
+    it = pend[-1]; meta = C.stories()[it["story"]]
+    path = C.fetch_video(it["vid"]); cut = path.replace(".mp4", "_cal.mp4")
+    import subprocess
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", "3", "-t", "25", "-i", path, "-c", "copy", cut], check=True)
+    for db, lab in ((20, "BASSA"), (14, "MEDIA"), (9, "ALTA")):
+        fam, e = sounds.pick(meta, it["part"])
+        music = os.path.join(C.ROOT, e["mp3"]) if e and e.get("mp3") else sounds._theme_wav(fam, 30, meta.get("id", ""))
+        out = sounds.mix(cut, cut.replace(".mp4", f"_{db}.mp4"), music, ratio_db=db, trim_db=(e or {}).get("trim_db", 0))
+        telegram.send_clip(out, f"Musica {lab}: {db} dB sotto la voce → scegli con /livello {db}")
+
 def handle_text(msg, st):
-    text = (msg.get("text") or "").strip().lower()
+    text = (msg.get("text") or msg.get("caption") or "").strip().lower()
+    if sound_command(msg, text):
+        return
     if text.startswith("/stato"):
         pend = "\n".join(f"• {p['vid']} – {p['title']}" for p in st.get("pending", [])) or "nessuno"
         nxt = planner.next_job(st)

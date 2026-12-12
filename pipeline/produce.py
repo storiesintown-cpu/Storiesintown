@@ -65,7 +65,16 @@ def run(local=False, force=False, story=None):
     if local: return path
     from . import telegram
     C.store_video(path, job.get("hash"))
-    msg = telegram.send_video(path, caption(job, 0), vid)
+    preview, note = path, ""
+    if C.config().get("kit", {}).get("music") == "external":  # show the YouTube version: clean video + its music
+        try:
+            from . import sounds
+            preview, fam, e = sounds.youtube_version(path, job["meta"], job["part"])
+            note = (f"\n🎵 {sounds.NAME[fam]}: " + (f"{e.get('title')}" + ("" if e.get("ig_audio_id") else " (solo YouTube)") if e
+                    else "nostra musica (nessun suono impostato per questa famiglia: /suoni)"))
+        except Exception as ex:
+            print("preview mix failed:", ex); preview = path
+    msg = telegram.send_video(preview, caption(job, 0) + note, vid)
     if os.path.exists(path + ".layout.txt"):  # layout errors the automatic fixes couldn't clear
         try: telegram.send("⚠️ " + vid + ": possibili errori grafici rimasti (controlla questi momenti prima di approvare):\n" + open(path + ".layout.txt", encoding="utf-8").read()[:1500])
         except Exception as e: print("layout notes not sent:", e)

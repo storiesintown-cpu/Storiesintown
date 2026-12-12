@@ -448,7 +448,9 @@ def main():
         s["_end"] = shots[i + 1]["_start"] if i + 1 < len(shots) else END
     v = build_voice(TL, N); sf.write(os.path.join(OUT, "voice.wav"), v, SR, subtype="FLOAT")
     story = json.load(open(os.path.join(ROOT, "story.json"), encoding="utf-8"))
-    if story.get("music") == "moods":  # the kit's original score that follows each paragraph's mood
+    if story.get("music") == "none":  # music added later (viral sounds on Instagram / YouTube mix)
+        m, secs = np.zeros((N, 2), np.float32), []
+    elif story.get("music") == "moods":  # the kit's original score that follows each paragraph's mood
         m, secs = build_music(TL, N, END)
     else:
         m, secs = build_music_theme(TL, N, END, story)

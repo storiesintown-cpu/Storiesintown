@@ -7,7 +7,7 @@ Secrets: IG_USER_ID, IG_ACCESS_TOKEN. Optional for automatic renewal of EAA toke
 META_APP_ID, META_APP_SECRET (App settings -> Basic in the Meta developer dashboard).
 Needs an Instagram professional account (Creator or Business).
 """
-import os, time
+import json, os, time
 import requests
 
 def _ver(cfg): return cfg.get("instagram", {}).get("graph_version", "v25.0")
@@ -26,14 +26,15 @@ def _container(B, uid, tok, caption, ic):
         "media_type": "REELS", "upload_type": "resumable", "caption": caption[:2200],
         "share_to_feed": str(ic.get("share_to_feed", True)).lower(), "access_token": tok}), "create container")
 
-def _send(B, uid, tok, caption, ic, body, ver, how="file", url=""):
+def _send(B, uid, tok, caption, ic, body, ver, how="file", url="", audio=None):
     """New container + upload; returns the container id.
     how: "file" sends the bytes, "hosted" lets Meta fetch the public GitHub copy (file_url),
          "video_url" makes a plain (non-resumable) container from that same public URL."""
     if how == "video_url":
-        return _check(requests.post(f"{B}/{uid}/media", timeout=120, data={
-            "media_type": "REELS", "video_url": url, "caption": caption[:2200],
-            "share_to_feed": str(ic.get("share_to_feed", True)).lower(), "access_token": tok}), "create container")["id"]
+        data = {"media_type": "REELS", "video_url": url, "caption": caption[:2200],
+                "share_to_feed": str(ic.get("share_to_feed", True)).lower(), "access_token": tok}
+        if audio: data["audio_configuration"] = json.dumps(audio)  # a sound from Instagram's library on top of the video
+        return _check(requests.post(f"{B}/{uid}/media", timeout=120, data=data), "create container")["id"]
     j = _container(B, uid, tok, caption, ic); cid = j["id"]
     uri = j.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{ver}/{cid}"
     if how == "hosted":
@@ -60,7 +61,7 @@ def _wait(B, cid, tok, minutes=20):
         time.sleep(10)
     return f"processing still not finished after {minutes} min: {last}"
 
-def upload(path, caption, cfg):
+def upload(path, caption, cfg, audio=None, hosted=True):
     tok, uid = os.environ["IG_ACCESS_TOKEN"].strip(), os.environ["IG_USER_ID"].strip()
     ic = cfg.get("instagram", {}); B = base(cfg, tok)
     with open(path, "rb") as f:
@@ -69,9 +70,10 @@ def upload(path, caption, cfg):
     repo = os.environ.get("GITHUB_REPOSITORY", "storiesintown-cpu/Storiesintown")
     url = f"https://github.com/{repo}/releases/download/videos/{os.path.basename(path)}"
     # Meta's upload host sometimes refuses the bytes (ProcessingFailedError): then let it fetch the public copy
-    for attempt, how in enumerate(["file", "hosted", "video_url"]):
+    ways = ["video_url", "video_url"] if audio else (["file", "hosted", "video_url"] if hosted else ["file", "file"])
+    for attempt, how in enumerate(ways):
         try:
-            cid = _send(B, uid, tok, caption, ic, body, _ver(cfg), how, url)
+            cid = _send(B, uid, tok, caption, ic, body, _ver(cfg), how, url, audio)
             why = _wait(B, cid, tok)
             if why: raise RuntimeError(why)
             for k in range(6):  # "media not ready" right after FINISHED happens: give it a moment

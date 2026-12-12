@@ -26,6 +26,8 @@ def prepare(part, proj, fake=False):
         for p in story["paragraphs"]:
             p["pause"] = min(p.get("pause", 0.3), cfg["max_pause"])
         story["tail"] = cfg.get("tail", story.get("tail", 1.5))
+    if cfg.get("music") == "external":  # the video carries voice + effects only; the sound is added per platform
+        story["music"] = "none"
     for p in story["paragraphs"]:  # every character now has its own natural voice: no robotic pitch-shift on top
         if p.get("speaker"):
             p.pop("pitch", None)
@@ -208,6 +210,8 @@ def deliver(path, part, label=True, speed=True):
     vf, af = "null", "anull"
     if abs(sp - 1) >= 0.01:  # the whole film a little faster: livelier moves, quicker voice (pitch kept)
         vf, af = f"setpts=PTS/{sp:.4f}", f"atempo={sp:.4f}"
+    if C.config().get("kit", {}).get("music") == "external":  # same loudness every time, so the music can be levelled under it
+        af = (af + "," if af != "anull" else "") + "loudnorm=I=-16:TP=-1.5:LRA=11"
     if n > 1:
         vf += (f",drawtext=fontfile='{FONT}':text='PART {k}/{n}':fontsize=64:fontcolor=white:borderw=6:bordercolor=black@0.85"
               ":x=(w-text_w)/2:y=150")

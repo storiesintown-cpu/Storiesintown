@@ -121,9 +121,17 @@ dark colours, `evil`/`angry` face, red `glow` on the face, `smoke`/`fire`, `sky`
 `twinkle`/`glow`; dragons and other creatures need `assets/lib/custom.js` (`references/custom.md`), use them in series where
 the payoff is worth it.
 
+## Genre mix (from December 2026)
+
+The channel's audience wants FANTASY. About 70% of stories: superpowers and power classes/ranks, magic eggs and what
+hatches, magic powers and spells, duels and fights (sword, shield, punches, kicks, fire, glow, giant opponents),
+monsters and visitors nobody has beaten, dragons, curses, portals. About 30%: surreal or spooky. Plain everyday rules
+(honesty, compliments, sleep, jobs) only as a rare change of pace. Big stakes, clear visual powers, a fight or a
+showdown in most stories, cliffhangers in series. Endings vary, the hero can lose.
+
 ## Music
 
-Set `"music"` in each part's story to the family that fits the whole story: `"tense"` (scary, anxious, the viewer
+Set `"music"` in each part's story to the family that fits the whole story (the platforms then put a viral sound of that family under the voice): `"tense"` (scary, anxious, the viewer
 wants it to end), `"calm"` (serene, happy ending), `"fun"` (comedy, silly chaos). The engine picks the track; the same
 family in every part of a series. Choose by the story's real tone, not by habit: across a batch
 use all three families (roughly a third each); anxious or spooky stories and most monster/visitor series are `tense`,
