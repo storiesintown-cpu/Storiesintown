@@ -200,6 +200,55 @@ def use(fam_word, n):
     return fam, a
 
 
+def _pcm(path, seconds=40, sr=22050):
+    import numpy as np
+    r = subprocess.run(["ffmpeg", "-v", "error", "-t", str(seconds), "-i", path, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+                       capture_output=True, check=True)
+    return np.frombuffer(r.stdout, np.float32), sr
+
+
+def find_loop(path):
+    """(start, length) in seconds of the song's first bars: tempo from the onset envelope, loop of 4 or 8 bars
+    (whichever is closer to 12 s), starting at the first strong beat."""
+    import numpy as np
+    x, sr = _pcm(path)
+    hop = 128
+    n = len(x) // hop
+    if n < 200: return 0.0, min(len(x) / sr, 12.0)
+    frames = x[: n * hop].reshape(n, hop)
+    env = np.log1p(100 * np.sqrt((frames ** 2).mean(1)))
+    on = np.maximum(0, np.diff(env, prepend=env[0]))
+    on -= on.mean()
+    fps = sr / hop
+    ac = np.correlate(on, on, "full")[len(on) - 1:]
+    lo, hi = int(fps * 60 / 180), int(fps * 60 / 70)  # 70-180 BPM
+    k = lo + int(np.argmax(ac[lo:hi]))
+    a, b, c = ac[k - 1], ac[k], ac[k + 1]          # parabolic peak: sub-frame precision
+    off = 0.5 * (a - c) / (a - 2 * b + c) if (a - 2 * b + c) != 0 else 0.0
+    beat = (k + off) / fps
+    # refine on the whole excerpt: the lag of 8 beats is measured directly (errors don't add up)
+    k8 = int(round(8 * beat * fps)); w = max(2, int(0.03 * fps))
+    if k8 + w + 1 < len(ac):
+        j = k8 - w + int(np.argmax(ac[k8 - w:k8 + w + 1]))
+        a, b, c = ac[j - 1], ac[j], ac[j + 1]
+        off = 0.5 * (a - c) / (a - 2 * b + c) if (a - 2 * b + c) != 0 else 0.0
+        beat = (j + off) / fps / 8
+    bar = 4 * beat
+    bars = min((4, 8, 16), key=lambda k: abs(k * bar - 12))
+    strong = np.where(on > on.max() * 0.4)[0]
+    start = float(strong[0] / fps) if len(strong) else 0.0
+    start = max(0.0, start - 0.02)
+    return round(float(start), 3), round(float(bars * bar), 3)
+
+
+def make_loop(src, dst, start, length):
+    """The loop segment with a tiny fade at both ends so the repeat is seamless."""
+    f = 0.03
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{start:.3f}", "-t", f"{length:.3f}", "-i", src, "-vn",
+                    "-af", f"afade=t=in:d={f},afade=t=out:st={max(0, length - f):.3f}:d={f}",
+                    "-c:a", "libmp3lame", "-b:a", "192k", dst], check=True)
+
+
 def add_mp3(fam_word, local_path, filename=""):
     """An MP3 from Telegram: the YouTube version of the family's last sound that has none (or a YouTube-only sound)."""
     fam = IT.get((fam_word or "").lower().split()[0] if fam_word else "")
@@ -209,10 +258,18 @@ def add_mp3(fam_word, local_path, filename=""):
     target = next((e for e in reversed(lst) if not e.get("mp3")), None)
     if target is None:
         target = {"title": os.path.splitext(filename)[0] or "mp3", "artist": "", "ig_audio_id": None}; lst.append(target)
-    k = len([f for f in os.listdir(DIR) if f.startswith(fam)]) + 1
-    dst = os.path.join(DIR, f"{fam}_{k}.mp3")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", local_path, "-vn", "-c:a", "libmp3lame", "-b:a", "192k", dst], check=True)
+    k = len([f for f in os.listdir(DIR) if f.startswith(fam) and "_full" not in f]) + 1
+    full = os.path.join(DIR, f"{fam}_{k}_full.mp3"); dst = os.path.join(DIR, f"{fam}_{k}.mp3")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", local_path, "-vn", "-c:a", "libmp3lame", "-b:a", "192k", full], check=True)
+    m = re.search(r"(\d+(?:[.,]\d+)?)\s*-\s*(\d+(?:[.,]\d+)?)", fam_word or "")
+    if m:  # seconds chosen by hand in the caption, e.g. "ansia 0-12"
+        a, b = float(m.group(1).replace(",", ".")), float(m.group(2).replace(",", "."))
+        start, length = a, max(2.0, b - a)
+    else:
+        start, length = find_loop(full)
+    make_loop(full, dst, start, length)
     target["mp3"] = os.path.relpath(dst, C.ROOT); target["mp3_lufs"] = lufs(dst)
+    target["loop"] = {"start": start, "length": length, "full": os.path.relpath(full, C.ROOT)}
     save(d)
     return fam, target
 

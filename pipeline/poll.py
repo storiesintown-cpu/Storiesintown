@@ -132,7 +132,13 @@ def sound_command(msg, text):
         tmp = os.path.join(C.OUT, "tg_audio"); os.makedirs(C.OUT, exist_ok=True)
         telegram.download(media["file_id"], tmp)
         fam, e = sounds.add_mp3(raw, tmp, media.get("file_name", ""))
-        telegram.send(f"✅ MP3 salvato per {sounds.NAME[fam]}: «{e.get('title')}». Da ora i video {sounds.NAME[fam]} su YouTube usano questa musica.\n\n" + sounds.listing())
+        lp = e.get("loop") or {}
+        telegram.send(f"✅ MP3 salvato per {sounds.NAME[fam]}: «{e.get('title')}». Loop: dal secondo {lp.get('start', 0):.1f} per {lp.get('length', 0):.1f} s, ripetuto per tutto il video"
+                      f" (per sceglierlo a mano rimanda l'MP3 con didascalia «{sounds.NAME[fam]} 0-12»).\n\n" + sounds.listing())
+        try:
+            telegram._call("sendAudio", files={"audio": open(os.path.join(C.ROOT, e["mp3"]), "rb")}, chat_id=telegram.chat_id(),
+                           caption=f"🔁 Il loop di «{e.get('title')}»")
+        except Exception as ex: print("loop preview not sent:", ex)
         return True
     if text.startswith("/suoni_lista"):
         telegram.send(sounds.listing()); return True
