@@ -162,6 +162,31 @@ def search(query=""):
     return found
 
 
+def audio_id_from(text):
+    """The sound's id from an Instagram audio link (instagram.com/reels/audio/<id>/) or a bare number."""
+    m = re.search(r"/audio/(\d+)", text) or re.fullmatch(r"\s*(\d{6,})\s*", text)
+    return m.group(1) if m else None
+
+
+def use_link(fam_word, text):
+    """Adds the sound of an Instagram audio link to a family (checks it with the Audio API and measures it)."""
+    fam = IT.get(fam_word.lower())
+    if not fam: raise ValueError("famiglia: ansia, serena o comica")
+    aid = audio_id_from(text)
+    if not aid: raise ValueError("non trovo l'id del suono nel link (deve contenere /reels/audio/numero)")
+    uid = os.environ["IG_USER_ID"].strip()
+    try:
+        a = _graph(aid, user_id=uid)
+    except Exception as e:
+        raise RuntimeError(f"Instagram non dà questo suono alle app ({str(e)[:120]}). Prova a cercarlo con /suoni + titolo")
+    e = {"ig_audio_id": str(a.get("audio_id") or a.get("id") or aid), "title": a.get("title", "?"),
+         "artist": a.get("display_artist") or a.get("ig_username") or "", "type": a.get("audio_type", ""),
+         "seconds": round((a.get("duration_in_ms") or 0) / 1000), "link": text.strip()}
+    e["ig_lufs"] = lufs(a["download_url"]) if a.get("download_url") else None
+    d = load(); d["families"].setdefault(fam, []).append(e); save(d)
+    return fam, e
+
+
 def use(fam_word, n):
     """Adds result n of the last search to a family; measures its loudness from Instagram's preview."""
     fam = IT.get(fam_word.lower())

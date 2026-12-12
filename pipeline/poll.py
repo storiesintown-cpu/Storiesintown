@@ -117,6 +117,7 @@ def handle_callback(cb, st):
 
 HELP_SOUNDS = ("🎵 Suoni:\n/suoni parola → cerca su Instagram (senza parola: di tendenza)\n"
                "/usa ansia|serena|comica N → collega il risultato N alla famiglia\n"
+               "/usa ansia|serena|comica <link del suono Instagram> → collega quel suono\n"
                "manda un MP3 con didascalia ansia|serena|comica → versione YouTube dell'ultimo suono di quella famiglia\n"
                "/suoni_lista → cosa è impostato · /togli famiglia N · /ritocca famiglia N +3 (dB)\n"
                "/livello 14 → quanti dB la musica sta sotto la voce (più alto = musica più bassa)\n"
@@ -145,9 +146,12 @@ def sound_command(msg, text):
         telegram.send(("🔎 " + (q or "di tendenza") + "\n\n" + "\n".join(lines) + "\n\nScegli con /usa ansia|serena|comica N")[:4000]); return True
     if text.startswith("/usa"):
         parts = raw.split()
-        if len(parts) < 3 or not parts[2].isdigit():
-            telegram.send("Scrivi così: /usa ansia 3"); return True
-        fam, a = sounds.use(parts[1], int(parts[2]))
+        if len(parts) < 3:
+            telegram.send("Scrivi così: /usa ansia 3 (dopo /suoni) oppure /usa ansia <link del suono Instagram>"); return True
+        if "instagram.com" in parts[2] or (parts[2].isdigit() and len(parts[2]) > 5):
+            fam, a = sounds.use_link(parts[1], parts[2])
+        else:
+            fam, a = sounds.use(parts[1], int(parts[2]))
         telegram.send(f"✅ «{a['title']}» collegato a {sounds.NAME[fam]} per Instagram" + (f" (volume misurato: {a['ig_lufs']:.0f} LUFS)" if a.get('ig_lufs') is not None else "")
                       + f".\nOra mandami l'MP3 dello stesso brano con didascalia «{sounds.NAME[fam]}» per YouTube."); return True
     if text.startswith("/togli"):
