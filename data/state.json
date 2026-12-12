@@ -173,6 +173,16 @@
       "title": "In this town, the only car never stops",
       "created": "2026-12-12T13:25:06+00:00",
       "clean": false
+    },
+    {
+      "vid": "S0008_p1",
+      "story": "S0008",
+      "part": 1,
+      "seed": 0,
+      "message_id": 97,
+      "title": "In this town, jokes are medicine",
+      "created": "2026-12-12T19:36:23+00:00",
+      "clean": false
     }
   ],
   "produced": {
@@ -180,7 +190,7 @@
     "2026-12-09": 4,
     "2026-12-10": 4,
     "2026-12-11": 3,
-    "2026-12-12": 1
+    "2026-12-12": 2
   },
   "telegram_offset": 444747977,
   "log": [
@@ -471,6 +481,11 @@
           "status": "PROCESSING"
         }
       }
+    },
+    {
+      "t": "2026-12-12T19:36:23+00:00",
+      "event": "produced",
+      "vid": "S0008_p1"
     }
   ]
 }
