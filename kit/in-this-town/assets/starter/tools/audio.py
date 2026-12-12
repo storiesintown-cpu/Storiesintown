@@ -394,8 +394,10 @@ def limiter(x, ceil_db=-1.5, look_ms=5.0, rel_ms=140.0):
 
 
 def mix(voice, music, sfx):
-    Lv, _ = lufs_arr(voice); Lm, _ = lufs_arr(music); Ls, _ = lufs_arr(sfx) if np.abs(sfx).max() > 0 else (-70.0, 0)
-    gm = 10 ** ((Lv - 13.0 - Lm) / 20); gs = 10 ** ((Lv - 9.0 - Ls) / 20) if Ls > -69 else 0.0
+    Lv, _ = lufs_arr(voice)
+    Lm, _ = lufs_arr(music) if np.abs(music).max() > 0 else (-70.0, 0)   # no music: the platforms add a sound later
+    Ls, _ = lufs_arr(sfx) if np.abs(sfx).max() > 0 else (-70.0, 0)
+    gm = 10 ** ((Lv - 13.0 - Lm) / 20) if Lm > -69 else 0.0; gs = 10 ** ((Lv - 9.0 - Ls) / 20) if Ls > -69 else 0.0
     H = 480
     rms = np.sqrt(np.convolve((voice ** 2).mean(1), np.ones(H) / H, "same"))
     active = (20 * np.log10(rms + 1e-9) > -45).astype(np.float32)

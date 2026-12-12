@@ -61,7 +61,12 @@ def film(part, out_path, voice="am_michael", fps=None):
     """Everything up to the silent rendered film; returns the project folder."""
     cfg = C.config().get("kit", {})
     fps = fps or cfg.get("fps", 30)
-    proj = os.path.join(C.OUT, "proj_" + os.path.splitext(os.path.basename(out_path))[0])
+    vid = os.path.splitext(os.path.basename(out_path))[0]
+    proj = os.path.join(C.OUT, "proj_" + vid)
+    key = part_hash(part)
+    if C.reuse_film(vid, key, proj):  # an earlier run got this far: only the sound and finishing are left
+        print(f"--- reusing the rendered film of {vid}", flush=True)
+        return proj
     prepare(part, proj)
     run([sys.executable, "tools/voice.py", "--engine", cfg.get("voice_engine", "local"), "--voice", cfg.get("voice", voice),
          "--edge-voice", cfg.get("edge_voice", "en-US-BrianMultilingualNeural"), f"--rate={cfg.get('voice_rate', '+15%')}",
@@ -74,6 +79,7 @@ def film(part, out_path, voice="am_michael", fps=None):
     if left: open(lp, "w", encoding="utf-8").write("\n".join(left))
     run(HF + ["render", "--quality", cfg.get("quality", "looks"), "--fps", str(fps), "--output", "renders/film.mp4"],
         proj, "render", timeout=4 * 3600)
+    C.store_film(vid, key, proj)
     return proj
 
 def sound(proj, part, out_path, real=None):

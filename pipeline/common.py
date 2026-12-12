@@ -75,6 +75,24 @@ def store_video(path, h=None):
         r = _renders(); r[os.path.splitext(os.path.basename(path))[0]] = h
         json.dump(r, open(RENDERS, "w"), indent=1, sort_keys=True)
 
+def store_film(vid, h, proj):
+    """Keeps the finished silent film (and the project files the sound step needs) so a later failure doesn't cost the render."""
+    if not in_actions(): return
+    tgz = os.path.join(OUT, vid + "_film.tgz")
+    subprocess.run(["tar", "czf", tgz, "--exclude=node_modules", "--exclude=renders/frames", "-C", proj, "."], check=False)
+    if gh("release", "upload", RELEASE_TAG, tgz, "--clobber", check=False).returncode == 0:
+        r = _renders(); r[vid + "_film"] = h
+        json.dump(r, open(RENDERS, "w"), indent=1, sort_keys=True)
+
+def reuse_film(vid, h, proj):
+    """True (project restored into proj) when this exact part's film was already rendered by an earlier run."""
+    if not in_actions() or _renders().get(vid + "_film") != h: return False
+    os.makedirs(proj, exist_ok=True)
+    gh("release", "download", RELEASE_TAG, "-p", vid + "_film.tgz", "-D", OUT, "--clobber", check=False)
+    tgz = os.path.join(OUT, vid + "_film.tgz")
+    if not os.path.exists(tgz): return False
+    return subprocess.run(["tar", "xzf", tgz, "-C", proj]).returncode == 0 and os.path.exists(os.path.join(proj, "renders", "film.mp4"))
+
 def reuse_video(vid, h):
     """True (and the file in out/) if the release already holds a render of exactly this part."""
     if not in_actions() or _renders().get(vid) != h: return False
