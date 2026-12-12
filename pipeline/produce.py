@@ -66,7 +66,9 @@ def run(local=False, force=False, story=None):
     from . import telegram
     C.store_video(path, job.get("hash"))
     preview, note = path, ""
-    if C.config().get("kit", {}).get("music") == "external":  # show the YouTube version: clean video + its music
+    from .kit_render import external
+    clean = "story" in job["data"] and external(job["data"])
+    if clean:  # show the YouTube version: clean video + its music
         try:
             from . import sounds
             preview, fam, e = sounds.youtube_version(path, job["meta"], job["part"])
@@ -86,7 +88,7 @@ def run(local=False, force=False, story=None):
     st.setdefault("pending", [])
     st["pending"].append({"vid": vid, "story": job["story"], "part": job["part"], "seed": 0,
                           "message_id": msg["message_id"], "title": title_for(job), "created": C.now(),
-                          "clean": C.config().get("kit", {}).get("music") == "external"})
+                          "clean": clean})
     st["produced"][C.today()] = made_today + 1
     st.setdefault("log", []).append({"t": C.now(), "event": "produced", "vid": vid})
     C.save_state(st)

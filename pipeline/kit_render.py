@@ -16,6 +16,15 @@ def run(cmd, cwd, label, timeout=None):
     if r.returncode != 0:
         raise RuntimeError(f"{label} failed (exit {r.returncode})")
 
+def external(part):
+    """Voice + effects only (sound added per platform) when music is "external" AND the story's family already has
+    a sound set; otherwise the engine's own music stays in the video, as before."""
+    if C.config().get("kit", {}).get("music") != "external": return False
+    from . import sounds
+    m = (part.get("story") or {}).get("music", "")
+    fam = next((f for f in ("tense", "calm", "fun") if str(m).startswith(f)), None) or sounds.family_of({"parts": [part]}, 1)
+    return any(e.get("ig_audio_id") or e.get("mp3") for e in sounds.load()["families"].get(fam, []))
+
 def prepare(part, proj, fake=False):
     """Creates the project folder and writes story.json / shots.json; with fake=True also builds with fake timing."""
     if os.path.exists(proj): shutil.rmtree(proj)
@@ -26,7 +35,7 @@ def prepare(part, proj, fake=False):
         for p in story["paragraphs"]:
             p["pause"] = min(p.get("pause", 0.3), cfg["max_pause"])
         story["tail"] = cfg.get("tail", story.get("tail", 1.5))
-    if cfg.get("music") == "external":  # the video carries voice + effects only; the sound is added per platform
+    if external(part):  # the video carries voice + effects only; the sound is added per platform
         story["music"] = "none"
     for p in story["paragraphs"]:  # every character now has its own natural voice: no robotic pitch-shift on top
         if p.get("speaker"):
@@ -216,7 +225,7 @@ def deliver(path, part, label=True, speed=True):
     vf, af = "null", "anull"
     if abs(sp - 1) >= 0.01:  # the whole film a little faster: livelier moves, quicker voice (pitch kept)
         vf, af = f"setpts=PTS/{sp:.4f}", f"atempo={sp:.4f}"
-    if C.config().get("kit", {}).get("music") == "external":  # same loudness every time, so the music can be levelled under it
+    if external(part):  # same loudness every time, so the music can be levelled under it
         af = (af + "," if af != "anull" else "") + "loudnorm=I=-16:TP=-1.5:LRA=11"
     if n > 1:
         vf += (f",drawtext=fontfile='{FONT}':text='PART {k}/{n}':fontsize=64:fontcolor=white:borderw=6:bordercolor=black@0.85"
