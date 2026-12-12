@@ -18,9 +18,11 @@ from . import common as C
 
 PATH = os.path.join(C.DATA, "sounds.json")
 DIR = os.path.join(C.DATA, "sounds")
-IT = {"ansia": "tense", "ansiosa": "tense", "tesa": "tense", "paura": "tense", "serena": "calm", "calma": "calm",
-      "tranquilla": "calm", "comica": "fun", "divertente": "fun", "tense": "tense", "calm": "calm", "fun": "fun"}
-NAME = {"tense": "ansia", "calm": "serena", "fun": "comica"}
+IT = {"ansia": "tense", "ansiosa": "tense", "tesa": "tense", "paura": "tense",
+      "tranquillo": "calm", "tranquilla": "calm", "serena": "calm", "calma": "calm",
+      "normale": "fun", "normalità": "fun", "normalita": "fun", "comica": "fun", "divertente": "fun",
+      "tense": "tense", "calm": "calm", "fun": "fun"}
+NAME = {"tense": "ansia", "calm": "tranquillo", "fun": "normale"}
 DEFAULT_RATIO = 14  # dB the music sits under the voice (bigger = quieter music)
 
 
@@ -72,9 +74,12 @@ def family_of(meta, part_no):
 def pick(meta, part_no):
     """(family, sound entry or None). Same sound for every part of a series; sounds of a family take turns."""
     fam = family_of(meta, part_no)
-    lst = [e for e in load()["families"].get(fam, []) if e.get("ig_audio_id") or e.get("mp3")]
+    lst = [e for e in load()["families"].get(fam, []) if (e.get("ig_audio_id") and e.get("ig_ok", True)) or e.get("mp3")]
     if not lst: return fam, None
     h = int(hashlib.md5(meta.get("id", "").encode()).hexdigest(), 16)
+    mains = [e for e in lst if e.get("main")]; spares = [e for e in lst if not e.get("main")]
+    if mains and spares:  # the main sound about half of the time, the spares take turns in the rest
+        return fam, (mains[h % len(mains)] if h % 100 < 50 else spares[(h // 100) % len(spares)])
     return fam, lst[h % len(lst)]
 
 
@@ -123,7 +128,7 @@ def youtube_version(video, meta, part_no, out=None):
 # ------------------------------------------------------------------ Instagram
 def ig_config(video, entry):
     """audio_configuration for the Reel, or None. Volume worked out like the YouTube mix (linear %)."""
-    if not entry or not entry.get("ig_audio_id"): return None
+    if not entry or not entry.get("ig_audio_id") or entry.get("ig_ok") is False: return None
     ratio = load()["ratio_db"]
     v = lufs(video) or -16.0
     il = entry.get("ig_lufs")
@@ -241,12 +246,58 @@ def find_loop(path):
     return round(float(start), 3), round(float(bars * bar), 3)
 
 
-def make_loop(src, dst, start, length):
-    """The loop segment with a tiny fade at both ends so the repeat is seamless."""
-    f = 0.03
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{start:.3f}", "-t", f"{length:.3f}", "-i", src, "-vn",
-                    "-af", f"afade=t=in:d={f},afade=t=out:st={max(0, length - f):.3f}:d={f}",
-                    "-c:a", "libmp3lame", "-b:a", "192k", dst], check=True)
+def _logspec(x, n=2048, h=512):
+    import numpy as np
+    if len(x) < n + h: return np.zeros(1)
+    fr = np.lib.stride_tricks.sliding_window_view(x, n)[::h] * np.hanning(n)
+    return np.log1p(np.abs(np.fft.rfft(fr, axis=1))[:, :400])
+
+
+def loop_score(x, sr, st, L, w=2.0):
+    """How seamless a loop is: the sound right after its end vs right after its start (1 = identical)."""
+    import numpy as np
+    a = _logspec(x[int(st * sr):int((st + w) * sr)]); b = _logspec(x[int((st + L) * sr):int((st + L + w) * sr)])
+    m = min(a.size, b.size)
+    if m < 100: return -1.0
+    return float(np.corrcoef(a.ravel()[:m], b.ravel()[:m])[0, 1])
+
+
+def best_loop(path, max_end=None, search=24.0):
+    """The most seamless loop among whole-bar lengths (6-20 s) starting on a beat in the song's first seconds.
+    max_end: the loop must end before this second (e.g. an instrumental intro before the singing starts)."""
+    st0, L0 = find_loop(path)
+    x, sr = _pcm(path, seconds=(max_end or search) + 24)
+    beat = L0 / (4 * min((4, 8, 16), key=lambda k: abs(L0 / k / 4 - 0.5)))  # find_loop's length is 4/8/16 bars
+    best = (-2.0, st0, L0)
+    limit = (max_end or search)
+    for k in (8, 12, 16, 24, 32, 48):  # beats
+        L = k * beat
+        if not 6.0 <= L <= 20.0: continue
+        j = 0
+        while True:
+            st = st0 + j * beat; j += 1
+            if st + L > limit or st > search: break
+            sc = loop_score(x, sr, st, L) - 0.004 * abs(L - 12) - 0.002 * st
+            if sc > best[0]: best = (sc, st, L)
+    return round(float(best[1]), 3), round(float(best[2]), 3), round(float(best[0]), 3)
+
+
+def make_loop(src, dst, start, length, xf=0.25):
+    """The loop segment, its tail crossfaded into its head so the repeat has no seam (stereo, 44.1 kHz)."""
+    import numpy as np
+    sr = 44100
+    r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{start:.3f}", "-t", f"{length + xf + 0.05:.3f}", "-i", src,
+                        "-ac", "2", "-ar", str(sr), "-f", "f32le", "-"], capture_output=True, check=True)
+    x = np.frombuffer(r.stdout, np.float32).reshape(-1, 2).copy()
+    n, k = int(length * sr), int(xf * sr)
+    k = min(k, len(x) - n) if len(x) > n else 0
+    out = x[:n].copy()
+    if k > 0:
+        t = np.linspace(0, 1, k, dtype=np.float32)[:, None]
+        out[:k] = x[:k] * np.sqrt(t) + x[n:n + k] * np.sqrt(1 - t)   # equal-power crossfade of tail into head
+    p = subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "2", "-i", "-",
+                        "-c:a", "flac", dst], input=out.tobytes(), check=True)   # flac: no encoder gap, loops seamlessly
+    return dst
 
 
 def add_mp3(fam_word, local_path, filename=""):
@@ -258,15 +309,15 @@ def add_mp3(fam_word, local_path, filename=""):
     target = next((e for e in reversed(lst) if not e.get("mp3")), None)
     if target is None:
         target = {"title": os.path.splitext(filename)[0] or "mp3", "artist": "", "ig_audio_id": None}; lst.append(target)
-    k = len([f for f in os.listdir(DIR) if f.startswith(fam) and "_full" not in f]) + 1
-    full = os.path.join(DIR, f"{fam}_{k}_full.mp3"); dst = os.path.join(DIR, f"{fam}_{k}.mp3")
+    k = len([f for f in os.listdir(DIR) if f.startswith(fam) and f.endswith(".flac")]) + 1
+    full = os.path.join(DIR, f"{fam}_{k}_full.mp3"); dst = os.path.join(DIR, f"{fam}_{k}.flac")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", local_path, "-vn", "-c:a", "libmp3lame", "-b:a", "192k", full], check=True)
     m = re.search(r"(\d+(?:[.,]\d+)?)\s*-\s*(\d+(?:[.,]\d+)?)", fam_word or "")
     if m:  # seconds chosen by hand in the caption, e.g. "ansia 0-12"
         a, b = float(m.group(1).replace(",", ".")), float(m.group(2).replace(",", "."))
         start, length = a, max(2.0, b - a)
     else:
-        start, length = find_loop(full)
+        start, length, _ = best_loop(full)
     make_loop(full, dst, start, length)
     target["mp3"] = os.path.relpath(dst, C.ROOT); target["mp3_lufs"] = lufs(dst)
     target["loop"] = {"start": start, "length": length, "full": os.path.relpath(full, C.ROOT)}
@@ -296,3 +347,41 @@ def trim(fam_word, n, db):
     fam = IT.get(fam_word.lower()); d = load(); lst = d["families"].get(fam or "", [])
     if not 1 <= n <= len(lst): raise ValueError("numero non valido (vedi /suoni_lista)")
     lst[n - 1]["trim_db"] = float(db); save(d); return fam, lst[n - 1]
+
+
+def ig_check():
+    """Checks every Instagram sound with the Audio API (available to apps?), stores title, artist and loudness."""
+    d = load(); uid = os.environ["IG_USER_ID"].strip(); report = []
+    for fam, lst in d["families"].items():
+        for e in lst:
+            if not e.get("ig_audio_id"): continue
+            try:
+                a = _graph(e["ig_audio_id"], user_id=uid)
+                e["ig_ok"] = True
+                e["title"] = a.get("title") or e.get("title"); e["artist"] = a.get("display_artist") or a.get("ig_username") or e.get("artist", "")
+                e["seconds"] = round((a.get("duration_in_ms") or 0) / 1000)
+                if a.get("download_url"): e["ig_lufs"] = lufs(a["download_url"])
+                report.append(f"✅ {NAME[fam]} {e.get('n', '')}: {e['title']}{(' – ' + e['artist']) if e.get('artist') else ''}"
+                              + (f" ({e['ig_lufs']:.0f} LUFS)" if e.get("ig_lufs") is not None else ""))
+            except Exception as ex:
+                e["ig_ok"] = False; e["ig_error"] = str(ex)[:200]
+                report.append(f"❌ {NAME[fam]} {e.get('n', '')}: Instagram non lo dà alle app ({str(ex)[:90]}). Su Instagram userò la sua versione MP3 nel video.")
+    save(d)
+    return report
+
+
+def ig_simulation(video, entry, out):
+    """What the Reel will sound like: the clean video + Instagram's own preview of the sound at the volume the bot
+    will ask for (Instagram doesn't duck the music under the voice, so neither does this)."""
+    conf = ig_config(video, entry)
+    if not conf: return None
+    a = _graph(entry["ig_audio_id"], user_id=os.environ["IG_USER_ID"].strip())
+    url = a.get("download_url")
+    if not url: return None
+    vol = conf["audio_volume"] / 100.0
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", video, "-stream_loop", "-1", "-i", url, "-filter_complex",
+                    f"[1:a]volume={vol:.3f},aformat=channel_layouts=stereo[m];[0:a]aformat=channel_layouts=stereo[v];"
+                    f"[v][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", out],
+                   check=True, timeout=600)
+    return out, conf

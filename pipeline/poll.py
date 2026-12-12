@@ -116,9 +116,9 @@ def handle_callback(cb, st):
         st.setdefault("log", []).append({"t": C.now(), "event": "discarded", "vid": vid})
 
 HELP_SOUNDS = ("🎵 Suoni:\n/suoni parola → cerca su Instagram (senza parola: di tendenza)\n"
-               "/usa ansia|serena|comica N → collega il risultato N alla famiglia\n"
-               "/usa ansia|serena|comica <link del suono Instagram> → collega quel suono\n"
-               "manda un MP3 con didascalia ansia|serena|comica → versione YouTube dell'ultimo suono di quella famiglia\n"
+               "/usa ansia|normale|tranquillo N → collega il risultato N alla famiglia\n"
+               "/usa ansia|normale|tranquillo <link del suono Instagram> → collega quel suono\n"
+               "manda un MP3 con didascalia ansia|normale|tranquillo → versione YouTube dell'ultimo suono di quella famiglia\n"
                "/suoni_lista → cosa è impostato · /togli famiglia N · /ritocca famiglia N +3 (dB)\n"
                "/livello 14 → quanti dB la musica sta sotto la voce (più alto = musica più bassa)\n"
                "/calibra → 3 prove (musica bassa, media, alta) sull'ultimo video in attesa")
@@ -136,8 +136,11 @@ def sound_command(msg, text):
         telegram.send(f"✅ MP3 salvato per {sounds.NAME[fam]}: «{e.get('title')}». Loop: dal secondo {lp.get('start', 0):.1f} per {lp.get('length', 0):.1f} s, ripetuto per tutto il video"
                       f" (per sceglierlo a mano rimanda l'MP3 con didascalia «{sounds.NAME[fam]} 0-12»).\n\n" + sounds.listing())
         try:
-            telegram._call("sendAudio", files={"audio": open(os.path.join(C.ROOT, e["mp3"]), "rb")}, chat_id=telegram.chat_id(),
-                           caption=f"🔁 Il loop di «{e.get('title')}»")
+            prev = os.path.join(C.OUT, "loop_preview.mp3")
+            import subprocess
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-stream_loop", "2", "-i", os.path.join(C.ROOT, e["mp3"]), "-c:a", "libmp3lame", "-b:a", "192k", prev], check=True)
+            telegram._call("sendAudio", files={"audio": open(prev, "rb")}, chat_id=telegram.chat_id(),
+                           caption=f"🔁 Il loop di «{e.get('title')}», ripetuto 3 volte")
         except Exception as ex: print("loop preview not sent:", ex)
         return True
     if text.startswith("/suoni_lista"):
@@ -149,7 +152,7 @@ def sound_command(msg, text):
             telegram.send("Nessun suono trovato (Instagram mostra solo quelli autorizzati per le app). Prova un'altra parola."); return True
         lines = [f"{i}. {'🎤' if r['type'] == 'original_sound' else '🎵'} {r['title']}{(' – ' + r['artist']) if r['artist'] else ''} ({r['seconds']}s)"
                  + (f"\n   {r['link'] or r['preview']}" if (r['link'] or r['preview']) else "") for i, r in enumerate(res, 1)]
-        telegram.send(("🔎 " + (q or "di tendenza") + "\n\n" + "\n".join(lines) + "\n\nScegli con /usa ansia|serena|comica N")[:4000]); return True
+        telegram.send(("🔎 " + (q or "di tendenza") + "\n\n" + "\n".join(lines) + "\n\nScegli con /usa ansia|normale|tranquillo N")[:4000]); return True
     if text.startswith("/usa"):
         parts = raw.split()
         if len(parts) < 3:
@@ -167,7 +170,7 @@ def sound_command(msg, text):
         telegram.send(f"🎚 «{e.get('title')}»: {e['trim_db']:+g} dB rispetto al livello normale"); return True
     if text.startswith("/livello"):
         p = raw.split()
-        d = sounds.load(); d["ratio_db"] = float(p[1].replace(',', '.')); sounds.save(d)
+        d = sounds.load(); d["ratio_db"] = float(p[1].replace(',', '.')); d["calibrated"] = True; sounds.save(d)
         telegram.send(f"🎚 Musica {d['ratio_db']:g} dB sotto la voce su tutti i video nuovi."); return True
     if text.startswith("/calibra"):
         calibrate(); return True

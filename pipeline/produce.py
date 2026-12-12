@@ -38,6 +38,26 @@ def render_job(job, seed=0):
         dur = render_part(job["data"], out, job["prev"], seed=seed)
     return vid, out, dur
 
+def demos(path, job):
+    """Until the music level is confirmed (/livello): 3 YouTube levels and the Instagram simulation of this video."""
+    from . import sounds
+    if sounds.load().get("calibrated"): return
+    fam, e = sounds.pick(job["meta"], job["part"])
+    import subprocess
+    cut = path.replace(".mp4", "_demo.mp4")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", "2", "-t", "28", "-i", path, "-c", "copy", cut], check=True)
+    music = os.path.join(C.ROOT, e["mp3"]) if e and e.get("mp3") else sounds._theme_wav(fam, 30, job["meta"].get("id", ""))
+    telegram.send("🎚 Prova livelli (28 s di questo video). Le 3 versioni YouTube hanno la musica a 3 altezze; scegli con /livello. "
+                  "Dopo, arriva la simulazione di come suonerà su Instagram.")
+    for db, lab in ((20, "BASSA"), (14, "MEDIA"), (9, "ALTA")):
+        out = sounds.mix(cut, cut.replace(".mp4", f"_{db}.mp4"), music, ratio_db=db, trim_db=(e or {}).get("trim_db", 0))
+        telegram.send_clip(out, f"YouTube · musica {lab} ({db} dB sotto la voce) → /livello {db}")
+    if e and e.get("ig_audio_id") and e.get("ig_ok", True):
+        r = sounds.ig_simulation(cut, e, cut.replace(".mp4", "_ig.mp4"))
+        if r:
+            telegram.send_clip(r[0], f"Instagram (simulazione) · suono «{e.get('title')}» al {r[1]['audio_volume']}% sotto la voce al 100%, "
+                                     f"livello attuale {sounds.load()['ratio_db']:g} dB. Instagram non abbassa la musica quando si parla.")
+
 def run(local=False, force=False, story=None):
     cfg, st = C.config(), C.state()
     # 1) keep the story queue filled (only if an API key is configured)
@@ -77,6 +97,9 @@ def run(local=False, force=False, story=None):
         except Exception as ex:
             print("preview mix failed:", ex); preview = path
     msg = telegram.send_video(preview, caption(job, 0) + note, vid)
+    if clean:
+        try: demos(path, job)
+        except Exception as ex: print("demos failed:", ex)
     if os.path.exists(path + ".layout.txt"):  # layout errors the automatic fixes couldn't clear
         try: telegram.send("⚠️ " + vid + ": possibili errori grafici rimasti (controlla questi momenti prima di approvare):\n" + open(path + ".layout.txt", encoding="utf-8").read()[:1500])
         except Exception as e: print("layout notes not sent:", e)

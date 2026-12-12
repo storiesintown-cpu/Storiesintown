@@ -1,0 +1,31 @@
+name: sounds-setup
+# Checks the Instagram sounds in data/sounds.json with the Audio API and reports on Telegram.
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q requests numpy
+          git config user.name "in-this-town-bot" && git config user.email "bot@users.noreply.github.com"
+      - env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          python - <<'PY'
+          from pipeline import sounds, telegram
+          rep = sounds.ig_check()
+          print("\n".join(rep))
+          telegram.send("🎵 Suoni Instagram controllati:\n" + "\n".join(rep) + "\n\n" + sounds.listing())
+          PY
+      - if: always()
+        run: bash scripts/commit_state.sh
