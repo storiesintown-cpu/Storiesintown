@@ -126,14 +126,15 @@
   },
   "pending": [
     {
-      "vid": "S0009_p3",
-      "story": "S0009",
-      "part": 3,
+      "vid": "S0010_p1",
+      "story": "S0010",
+      "part": 1,
       "seed": 0,
-      "message_id": 113,
-      "title": "In this town, nobody knows who the mayor is (Part 3/3)",
-      "created": "2026-12-13T18:00:30+00:00",
-      "clean": true
+      "message_id": null,
+      "title": "In this town, kids have jobs and adults have homework",
+      "created": "2026-12-13T20:35:39+00:00",
+      "clean": true,
+      "send_at": "2026-12-13T21:00:00+00:00"
     }
   ],
   "produced": {
@@ -142,7 +143,7 @@
     "2026-12-10": 4,
     "2026-12-11": 3,
     "2026-12-12": 3,
-    "2026-12-13": 2
+    "2026-12-13": 3
   },
   "telegram_offset": 444747982,
   "log": [
@@ -565,6 +566,11 @@
           "status": "PROCESSING"
         }
       }
+    },
+    {
+      "t": "2026-12-13T20:35:39+00:00",
+      "event": "produced",
+      "vid": "S0010_p1"
     }
   ]
 }
