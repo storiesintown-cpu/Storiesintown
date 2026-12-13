@@ -129,11 +129,10 @@
       "story": "S0009",
       "part": 3,
       "seed": 0,
-      "message_id": null,
+      "message_id": 113,
       "title": "In this town, nobody knows who the mayor is (Part 3/3)",
       "created": "2026-12-13T18:00:30+00:00",
-      "clean": true,
-      "send_at": "2026-12-13T18:00:00+00:00"
+      "clean": true
     }
   ],
   "produced": {
