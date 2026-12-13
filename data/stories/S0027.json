@@ -1,0 +1,4034 @@
+{
+  "id": "S0027",
+  "engine": "kit",
+  "rule": "In this town, every winter, the Hollow King climbs down from the clock tower and duels one kid. Nobody has ever won.",
+  "title": "In this town, the Hollow King duels one kid every winter",
+  "description": "Every winter a giant in a crown climbs down from the clock tower and takes the loser's favourite memory. This year he picked my best friend.",
+  "hashtags": [
+    "#fantasy",
+    "#duel",
+    "#monster",
+    "#memories",
+    "#bestfriend",
+    "#series"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, The Hollow King Duels One Kid",
+        "rule": "In this town, every winter, the Hollow King climbs down from the clock tower and duels one kid. Nobody has ever won.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "king": {
+            "build": "tall",
+            "shirt": "#1b1b2f",
+            "front": "armor",
+            "frontAcc": "#3a3a5c",
+            "pants": "#111111",
+            "shoes": "#111111",
+            "skin": "#4a4e69",
+            "hair": "bald",
+            "hat": "crown",
+            "hatColor": "#6c757d",
+            "extras": [
+              "cape"
+            ]
+          },
+          "juno": {
+            "build": "kid",
+            "shirt": "#7209b7",
+            "front": "star",
+            "frontAcc": "#ffd60a",
+            "pants": "#3a0ca3",
+            "shoes": "#ffd60a",
+            "skin": "#8d5a3b",
+            "hair": "curly",
+            "hairColor": "#1f130c"
+          },
+          "knight": {
+            "preset": "knight"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ],
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "king": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          },
+          "juno": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "knight": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "mayor": "en-US-AndrewMultilingualNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, every winter, the Hollow King climbs down from the clock tower and duels one kid. Nobody has ever won.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "He picks with a name. It burns on the clock face at midnight, and the whole town reads it.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Lose, and he takes one thing from you. Your favourite memory. Forever.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "The baker lost at ten. He can't remember his own birthday. We sing to him every day, just in case.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen eighty, Sir Barnaby fought him for an hour. He still doesn't know what he forgot. That's the worst part.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "So every winter, kids hide. Under beds. In ovens. One kid moved to his grandma's for three months.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I'm the kid who's never been picked for anything. Not teams. Not class pet day. Nothing.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "My best friend Juno says that's lucky.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Nobody picks you. Nobody fights you. Perfect life.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "juno",
+            "emotion": "happy"
+          },
+          {
+            "text": "Then came midnight. The whole town stood in the plaza, staring at the clock.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "The bell rang twelve times. Letters of fire crawled across the clock face.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "The Hollow King has chosen...",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "mayor",
+            "emotion": "nervous"
+          },
+          {
+            "text": "It wasn't my name. It was Juno's.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Me? No. No, no, no.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "juno",
+            "emotion": "scared"
+          },
+          {
+            "text": "Juno is the bravest person I know. But she was shaking. And I did something stupid.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Take me instead.",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "shout"
+          },
+          {
+            "text": "The clock went dark. Then the tower doors creaked open, and something very tall stepped out.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "clock": [
+            11,
+            55
+          ]
+        },
+        {
+          "at": "the Hollow King climbs",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "idle",
+              "at": "center",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "pull",
+            "height": "low"
+          },
+          "sky": "night",
+          "whoosh": true,
+          "fx": [
+            {
+              "type": "glow",
+              "at": "King",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "duels one kid",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk11",
+              "face": "scared",
+              "do": "hold",
+              "at": "left"
+            },
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "hold",
+              "at": "right",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sword",
+              "s": 2,
+              "hold": "king"
+            },
+            {
+              "kind": "shield",
+              "hold": "folk11"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "Nobody has ever won",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk11",
+              "face": "sad",
+              "do": "cry",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "He picks with a name",
+          "place": "plazaEast",
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "night",
+          "clock": [
+            12,
+            0
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "worried",
+            "do": "pointUp"
+          }
+        },
+        {
+          "at": "burns on the clock face",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "burns",
+              "on": "folk5",
+              "part": "face",
+              "color": "#ff8c42"
+            }
+          ]
+        },
+        {
+          "at": "the whole town reads it",
+          "place": "plaza",
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "high"
+          },
+          "sky": "night",
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "scared",
+            "do": "look"
+          }
+        },
+        {
+          "at": "Lose, and he takes",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk11",
+              "face": "meh",
+              "do": "idle",
+              "at": "left"
+            },
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "point",
+              "at": "right",
+              "look": "folk11",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "sparkle",
+              "at": "takes",
+              "on": "folk11",
+              "part": "head",
+              "color": "#bde0fe"
+            }
+          ]
+        },
+        {
+          "at": "Your favourite memory",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk11",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "puff",
+              "at": "memory",
+              "on": "folk11",
+              "part": "head"
+            }
+          ]
+        },
+        {
+          "at": "Forever.",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "idle",
+              "at": "right",
+              "look": "cam",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 10,
+            "move": "push",
+            "on": [
+              "king"
+            ]
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "The baker lost",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "meh",
+              "do": "idle",
+              "at": "counter"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "his own birthday",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "worried",
+              "do": "think",
+              "at": "counter",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "question",
+              "at": "birthday",
+              "on": "baker"
+            }
+          ]
+        },
+        {
+          "at": "We sing to him",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "talk",
+              "at": "left"
+            },
+            {
+              "who": "baker",
+              "face": "happy",
+              "do": "idle",
+              "at": "counter"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25
+          },
+          "fx": [
+            {
+              "type": "notes",
+              "at": "sing",
+              "on": "me",
+              "part": "above"
+            },
+            {
+              "type": "confetti",
+              "at": "just"
+            }
+          ]
+        },
+        {
+          "at": "In nineteen eighty",
+          "place": "field",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "determined",
+              "do": "kick",
+              "at": "left"
+            },
+            {
+              "who": "king",
+              "face": "angry",
+              "do": "fist",
+              "at": "right",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "night",
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "for an hour",
+          "place": "field",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "determined",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night",
+          "look": "flashback",
+          "props": [
+            {
+              "kind": "sword",
+              "s": 1.0,
+              "hold": "knight"
+            }
+          ]
+        },
+        {
+          "at": "He still doesn't know",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "sad",
+              "do": "sit",
+              "at": "bench"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "the worst part",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "sad",
+              "do": "sit",
+              "at": "bench",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          }
+        },
+        {
+          "at": "So every winter, kids hide",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "folk12",
+              "face": "scared",
+              "do": "sneak",
+              "at": "bed"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "high"
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "In ovens",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "folk13",
+              "face": "scared",
+              "do": "sneak",
+              "at": "oven"
+            },
+            {
+              "who": "baker",
+              "face": "gasp",
+              "do": "shock",
+              "at": "counter"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "moved to his grandma's",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk14",
+              "face": "worried",
+              "do": "walk",
+              "at": "left",
+              "to": "offRight",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "follow"
+          },
+          "props": [
+            {
+              "kind": "bag",
+              "hold": "folk14",
+              "text": [
+                "SOCKS"
+              ]
+            }
+          ]
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "never been picked",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "happy",
+              "do": "point",
+              "at": "farLeft"
+            },
+            {
+              "who": "folk2",
+              "face": "happy",
+              "do": "cheer",
+              "at": "center"
+            },
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "idle",
+              "at": "farRight"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Not class pet day",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "shrug",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "Nothing",
+                  "face": "meh",
+                  "do": "idle"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "My best friend Juno",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "proud",
+              "do": "hips",
+              "at": "left"
+            },
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Nobody picks you",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "talk",
+              "do": "talk",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "juno"
+            ]
+          }
+        },
+        {
+          "at": "Perfect life",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "grin",
+              "do": "cheer",
+              "at": "left"
+            },
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "shrug",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -25
+          }
+        },
+        {
+          "at": "Then came midnight",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "left"
+            },
+            {
+              "who": "juno",
+              "face": "worried",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "night",
+          "clock": [
+            11,
+            59
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "worried",
+            "do": "look"
+          }
+        },
+        {
+          "at": "staring at the clock",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "look",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "The bell rang",
+          "place": "plazaEast",
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "night",
+          "clock": [
+            12,
+            0
+          ],
+          "sfx": [
+            {
+              "at": "bell",
+              "s": "bell"
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "scared",
+            "do": "look"
+          }
+        },
+        {
+          "at": "Letters of fire",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "at": "left"
+            },
+            {
+              "who": "juno",
+              "face": "gasp",
+              "do": "shock",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "fire",
+              "on": "me",
+              "part": "face",
+              "color": "#ff8c42"
+            },
+            {
+              "type": "glow",
+              "at": "fire",
+              "on": "juno",
+              "part": "face",
+              "color": "#ff8c42"
+            }
+          ]
+        },
+        {
+          "at": "The Hollow King has chosen",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "worried",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "mayor",
+              "design": "messy"
+            }
+          ]
+        },
+        {
+          "at": "It wasn't my name",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "It was Juno's",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "on": [
+              "juno"
+            ],
+            "speed": 1.6
+          },
+          "sky": "night",
+          "whoosh": true
+        },
+        {
+          "at": "Me? No.",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Juno is the bravest",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "worried",
+              "do": "idle",
+              "at": "right"
+            },
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "left",
+              "look": "juno"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25
+          },
+          "sky": "night"
+        },
+        {
+          "at": "But she was shaking",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15,
+            "move": "shake"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I did something stupid",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Take me instead",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "shout",
+              "do": "fist",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "gasp",
+            "do": "shock"
+          }
+        },
+        {
+          "at": "The clock went dark",
+          "place": "plazaEast",
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "dark",
+              "at": "dark",
+              "dur": 0.8
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "scared",
+            "do": "scared"
+          }
+        },
+        {
+          "at": "tower doors creaked open",
+          "place": "townhall",
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "creaked",
+              "s": "squeak"
+            }
+          ],
+          "crowd": {
+            "n": 4,
+            "where": "sides",
+            "face": "scared",
+            "do": "scared"
+          }
+        },
+        {
+          "at": "something very tall",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "whoosh": true,
+          "fx": [
+            {
+              "type": "glow",
+              "at": "tall",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "smoke",
+              "on": "king",
+              "part": "feet",
+              "color": "#2b2d42"
+            }
+          ]
+        },
+        {
+          "at": "stepped out",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "on": [
+              "me"
+            ],
+            "speed": 1.6
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "shake",
+              "at": "stepped",
+              "amount": 0.6
+            }
+          ]
+        },
+        {
+          "at": "Want part two",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25,
+            "move": "zoom"
+          },
+          "sky": "night"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, The Hollow King Duels One Kid",
+        "rule": "In this town, every winter, the Hollow King climbs down from the clock tower and duels one kid. Nobody has ever won.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "king": {
+            "build": "tall",
+            "shirt": "#1b1b2f",
+            "front": "armor",
+            "frontAcc": "#3a3a5c",
+            "pants": "#111111",
+            "shoes": "#111111",
+            "skin": "#4a4e69",
+            "hair": "bald",
+            "hat": "crown",
+            "hatColor": "#6c757d",
+            "extras": [
+              "cape"
+            ]
+          },
+          "juno": {
+            "build": "kid",
+            "shirt": "#7209b7",
+            "front": "star",
+            "frontAcc": "#ffd60a",
+            "pants": "#3a0ca3",
+            "shoes": "#ffd60a",
+            "skin": "#8d5a3b",
+            "hair": "curly",
+            "hairColor": "#1f130c"
+          },
+          "knight": {
+            "preset": "knight"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ],
+          [
+            "part three",
+            "PART 3"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "king": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          },
+          "juno": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "knight": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "mayor": "en-US-AndrewMultilingualNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, the Hollow King chose my best friend. I told him to take me instead.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "He said yes. The duel was in seven days. Out on the field. At midnight. Alone.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "I had never held a sword. So I knocked on Sir Barnaby's door.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Lift your sword, boy. Higher. Higher.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "knight"
+          },
+          {
+            "text": "Day one, I dropped it on my foot. Day two, I dropped it on his foot.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Juno trained me too. Punches. Kicks. Spinning kicks. I mostly just spun around.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "You're getting worse. How?",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "juno",
+            "emotion": "surprised"
+          },
+          {
+            "text": "The baker gave me a shield. It was a cake pan. It still smelled like cake.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "But the King never loses, so I studied every fight since nineteen eighty.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Every loser forgot their favourite thing. And every year, the King looked a little less hollow.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "He's not stealing memories. He's eating them.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "whisper"
+          },
+          {
+            "text": "Barnaby went pale. Then he told me something nobody in town knew.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "I didn't lose, kid. I gave him one. On purpose.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "knight",
+            "emotion": "sad"
+          },
+          {
+            "text": "Before I could ask why, the clock struck midnight. Day seven.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "I walked onto the frozen field with a cake pan and a sword I could barely lift.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "The Hollow King drew his blade. It was made of light. Of everyone's memories.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Then he said my name. Not my name. The name only my grandma ever called me.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Want part three? Comment part three!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "sky": "night",
+          "look": "flashback"
+        },
+        {
+          "at": "chose my best friend",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "scared",
+              "do": "scared",
+              "at": "right"
+            },
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "look": "flashback"
+        },
+        {
+          "at": "I told him",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "shout",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "night",
+          "look": "flashback"
+        },
+        {
+          "at": "take me instead",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "night",
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "He said yes",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "nod",
+              "at": "center",
+              "look": "cam",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "push",
+            "height": "low",
+            "on": [
+              "king"
+            ]
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "in seven days",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "clock": [
+            12,
+            0
+          ]
+        },
+        {
+          "at": "Out on the field",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "high"
+          }
+        },
+        {
+          "at": "Alone.",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          }
+        },
+        {
+          "at": "I had never held a sword",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 1.0,
+              "hold": "me"
+            }
+          ]
+        },
+        {
+          "at": "So I knocked",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "left",
+              "look": "door"
+            },
+            {
+              "who": "knight",
+              "face": "meh",
+              "do": "idle",
+              "at": "door"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sfx": [
+            {
+              "at": "knocked",
+              "s": "knock"
+            }
+          ]
+        },
+        {
+          "at": "Lift your sword",
+          "place": "field",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "talk",
+              "do": "pointUp",
+              "at": "right",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "carry",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 1.0,
+              "hold": "me"
+            }
+          ]
+        },
+        {
+          "at": "Higher. Higher.",
+          "place": "field",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "shout",
+              "do": "pointUp",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "knight"
+            ]
+          }
+        },
+        {
+          "at": "Day one",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 1.0,
+              "at": [
+                0.8,
+                1.2
+              ],
+              "ry": 90
+            }
+          ],
+          "sfx": [
+            {
+              "at": "foot",
+              "s": "hit"
+            }
+          ]
+        },
+        {
+          "at": "Day two",
+          "place": "field",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "angry",
+              "do": "jump",
+              "at": "right"
+            },
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sfx": [
+            {
+              "at": "his",
+              "s": "hit"
+            }
+          ]
+        },
+        {
+          "at": "Juno trained me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "determined",
+              "do": "fist",
+              "at": "left"
+            },
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Punches.",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sfx": [
+            {
+              "at": "Punches",
+              "s": "hit"
+            }
+          ]
+        },
+        {
+          "at": "Kicks.",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "determined",
+              "do": "kick"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "sfx": [
+            {
+              "at": "Kicks",
+              "s": "kick"
+            }
+          ]
+        },
+        {
+          "at": "I mostly just spun",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "spin",
+              "at": "spun",
+              "on": "me",
+              "amount": 3,
+              "dur": 1.2
+            }
+          ]
+        },
+        {
+          "at": "You're getting worse",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "juno",
+              "face": "gasp",
+              "do": "facepalm",
+              "at": "left"
+            },
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "The baker gave me a shield",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "proud",
+              "do": "present",
+              "at": "counter"
+            },
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "baker"
+            }
+          ]
+        },
+        {
+          "at": "It was a cake pan",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "me"
+            }
+          ]
+        },
+        {
+          "at": "smelled like cake",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "props": [
+            {
+              "kind": "shield",
+              "id": "pn",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "cake",
+              "on": "me",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "the King never loses",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "smug",
+              "do": "hips",
+              "at": "center",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "I studied every fight",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "think",
+              "do": "drawDesk",
+              "at": "desk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "kind": "book",
+              "at": "desk",
+              "y": 1.0
+            }
+          ]
+        },
+        {
+          "at": "since nineteen eighty",
+          "place": "field",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "determined",
+              "do": "kick",
+              "at": "left"
+            },
+            {
+              "who": "king",
+              "face": "angry",
+              "do": "fist",
+              "at": "right",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "sky": "night",
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "Every loser forgot",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "meh",
+              "do": "idle",
+              "at": "counter",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "question",
+              "at": "forgot",
+              "on": "baker"
+            }
+          ]
+        },
+        {
+          "at": "And every year",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "smug",
+              "do": "idle",
+              "at": "center",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "a little less hollow",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "smug",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "move": "push",
+            "on": [
+              "king"
+            ]
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "glow",
+              "at": "hollow",
+              "on": "king",
+              "part": "body",
+              "color": "#bde0fe"
+            }
+          ]
+        },
+        {
+          "at": "He's not stealing",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "on": [
+              "me"
+            ],
+            "speed": 1.6
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "He's eating them",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "Barnaby went pale",
+          "place": "living",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "gasp",
+              "do": "idle",
+              "at": "sofa",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "something nobody in town knew",
+          "place": "living",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "sad",
+              "do": "talk",
+              "at": "left",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "right",
+              "look": "knight"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "I didn't lose",
+          "place": "living",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "knight"
+            ]
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "On purpose",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "on": [
+              "me"
+            ],
+            "speed": 1.6
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "the clock struck midnight",
+          "place": "plazaEast",
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "night",
+          "clock": [
+            12,
+            0
+          ],
+          "sfx": [
+            {
+              "at": "struck",
+              "s": "bell"
+            }
+          ]
+        },
+        {
+          "at": "Day seven",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I walked onto",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "walk",
+              "at": "left",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "move": "follow"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "me",
+              "hand": "L"
+            },
+            {
+              "kind": "sword",
+              "s": 1.0,
+              "hold": "me"
+            }
+          ]
+        },
+        {
+          "at": "with a cake pan",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "me"
+            }
+          ]
+        },
+        {
+          "at": "barely lift",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sword",
+              "s": 1.0,
+              "hold": "me"
+            }
+          ]
+        },
+        {
+          "at": "drew his blade",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "carry",
+              "at": "center",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sword",
+              "s": 2.2,
+              "id": "kb",
+              "hold": "king"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "made of light",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "carry",
+              "at": "center",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sword",
+              "s": 2.2,
+              "id": "kb",
+              "hold": "king"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "glow",
+              "at": "light",
+              "on": "prop:kb",
+              "color": "#e0fbfc",
+              "size": 2
+            }
+          ]
+        },
+        {
+          "at": "everyone's memories",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "hold",
+              "at": "center",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "on": [
+              "king"
+            ]
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sword",
+              "s": 2.2,
+              "id": "kb",
+              "hold": "king"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:kb",
+              "color": "#e0fbfc",
+              "size": 2
+            },
+            {
+              "type": "twinkle",
+              "at": "memories",
+              "on": "prop:kb"
+            }
+          ]
+        },
+        {
+          "at": "Then he said my name",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "point",
+              "at": "right",
+              "look": "me",
+              "s": 2.8
+            },
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "Not my name",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "only my grandma",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 10,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "whoosh": true
+        },
+        {
+          "at": "Want part three",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          },
+          "sky": "night"
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, The Hollow King Duels One Kid",
+        "rule": "In this town, every winter, the Hollow King climbs down from the clock tower and duels one kid. Nobody has ever won.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "king": {
+            "build": "tall",
+            "shirt": "#1b1b2f",
+            "front": "armor",
+            "frontAcc": "#3a3a5c",
+            "pants": "#111111",
+            "shoes": "#111111",
+            "skin": "#4a4e69",
+            "hair": "bald",
+            "hat": "crown",
+            "hatColor": "#6c757d",
+            "extras": [
+              "cape"
+            ]
+          },
+          "juno": {
+            "build": "kid",
+            "shirt": "#7209b7",
+            "front": "star",
+            "frontAcc": "#ffd60a",
+            "pants": "#3a0ca3",
+            "shoes": "#ffd60a",
+            "skin": "#8d5a3b",
+            "hair": "curly",
+            "hairColor": "#1f130c"
+          },
+          "knight": {
+            "preset": "knight"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "pickle": {
+            "preset": "pickle"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "king": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          },
+          "juno": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "knight": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "mayor": "en-US-AndrewMultilingualNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, I faced the Hollow King. He knew a name only my grandma ever used.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "Little Pip. She called you Little Pip.",
+            "mood": "night",
+            "pause": 0.1,
+            "speaker": "king",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Grandma lives far away now. That name was my favourite memory. And he wanted it.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "He swung. I blocked with the cake pan. Bong. The whole field shook.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "I swung back. Missed. He laughed, and his laugh sounded like the wind in an empty house.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Sword gone. Pan dented. I was flat on my back in the grass.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Every kid loses. Give it to me.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "king",
+            "emotion": "creepy"
+          },
+          {
+            "text": "And that's when I got it. He doesn't steal memories. He's starving for them. Because nobody has a single memory of him.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "So I didn't fight. I stood up and I told him about my grandma. All of it. The pancakes. The bad songs. Little Pip.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Here. You can keep the story. Not the name.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "sad"
+          },
+          {
+            "text": "The King froze. The light in his sword went soft.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Then something poured out of him. Little lights. Hundreds of them. Flying home.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "The baker remembered his birthday. Sir Barnaby remembered his dog. They cried in the street.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "And the Hollow King? He shrank, and shrank, into a little old man with a kind face.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Nobody ever told me a story before.",
+            "mood": "love",
+            "pause": 0.1,
+            "speaker": "king",
+            "emotion": "sad"
+          },
+          {
+            "text": "Now he lives in the clock tower, and every winter the kids climb up and tell him one.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "He's still a little scary. He grades them. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "point",
+              "at": "right",
+              "look": "me",
+              "s": 2.8
+            },
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night",
+          "look": "flashback"
+        },
+        {
+          "at": "He knew a name",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "night",
+          "look": "flashback"
+        },
+        {
+          "at": "Little Pip.",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 10,
+            "move": "push",
+            "on": [
+              "king"
+            ]
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "She called you",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "point",
+              "at": "right",
+              "look": "me",
+              "s": 2.8
+            },
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "Grandma lives far away",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk15",
+              "face": "happy",
+              "do": "hug",
+              "at": "left"
+            },
+            {
+              "who": "me",
+              "face": "love",
+              "do": "hug",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "room",
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "Grandma",
+              "on": "me",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "my favourite memory",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "And he wanted it",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "present",
+              "at": "center",
+              "look": "cam",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "wanted",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "He swung",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "angry",
+              "do": "throw",
+              "at": "right",
+              "s": 2.8
+            },
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "hold",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sword",
+              "s": 2.2,
+              "hold": "king"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "I blocked",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "hold",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "Bong",
+                  "face": "gasp",
+                  "do": "shock"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "move": "shake"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "shield",
+              "id": "pn",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "flash",
+              "at": "Bong",
+              "amount": 0.6
+            },
+            {
+              "type": "ring",
+              "at": "Bong",
+              "on": "prop:pn"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "Bong",
+              "s": "bell"
+            }
+          ]
+        },
+        {
+          "at": "The whole field shook",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "left"
+            },
+            {
+              "who": "king",
+              "face": "angry",
+              "do": "angry",
+              "at": "right",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -10,
+            "height": "high"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "shake",
+              "at": "shook",
+              "amount": 0.8
+            }
+          ]
+        },
+        {
+          "at": "I swung back",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "throw",
+              "at": "left"
+            },
+            {
+              "who": "king",
+              "face": "smug",
+              "do": "idle",
+              "at": "right",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sword",
+              "s": 1.0,
+              "hold": "me"
+            }
+          ]
+        },
+        {
+          "at": "Missed.",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "He laughed",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "laugh",
+              "do": "laugh",
+              "at": "center",
+              "look": "cam",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low",
+            "on": [
+              "king"
+            ]
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "an empty house",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "laugh",
+              "do": "laugh",
+              "at": "center",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "on": [
+              "king"
+            ]
+          },
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "empty",
+              "s": "wind"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "smoke",
+              "at": "empty",
+              "on": "king",
+              "part": "above",
+              "color": "#2b2d42"
+            }
+          ]
+        },
+        {
+          "at": "Sword gone",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sword",
+              "s": 1.0,
+              "at": [
+                3.5,
+                1
+              ],
+              "ry": 90
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "gone",
+              "on": "me",
+              "part": "hand"
+            }
+          ]
+        },
+        {
+          "at": "Pan dented",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:pn"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "shield",
+              "id": "pn",
+              "hold": "me"
+            }
+          ]
+        },
+        {
+          "at": "flat on my back",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "top"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Every kid loses",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "point",
+              "at": "center",
+              "look": "cam",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "Give it to me",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "present",
+              "at": "center",
+              "look": "cam",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -10,
+            "move": "push",
+            "on": [
+              "king"
+            ]
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "that's when I got it",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 30,
+            "move": "push",
+            "on": [
+              "me"
+            ],
+            "speed": 1.6
+          },
+          "sky": "night"
+        },
+        {
+          "at": "He's starving for them",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "sad",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "on": [
+              "king"
+            ]
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "nobody has a single memory",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "sad",
+              "do": "idle",
+              "at": "center",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "high"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "So I didn't fight",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "stretch",
+              "at": "left"
+            },
+            {
+              "who": "king",
+              "face": "meh",
+              "do": "idle",
+              "at": "right",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I told him about my grandma",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "talk",
+              "at": "left",
+              "look": "king"
+            },
+            {
+              "who": "king",
+              "face": "meh",
+              "do": "idle",
+              "at": "right",
+              "look": "me",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "The pancakes",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk15",
+              "face": "laugh",
+              "do": "present",
+              "at": "counter"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "folk15"
+            }
+          ]
+        },
+        {
+          "at": "The bad songs",
+          "place": "living",
+          "cast": [
+            {
+              "who": "folk15",
+              "face": "laugh",
+              "do": "dance",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "notes",
+              "at": "songs",
+              "on": "folk15",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "Little Pip.",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "love",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "You can keep the story",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "present",
+              "at": "left",
+              "look": "king"
+            },
+            {
+              "who": "king",
+              "face": "wow",
+              "do": "idle",
+              "at": "right",
+              "look": "me",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "story",
+              "on": "me",
+              "part": "hand"
+            }
+          ]
+        },
+        {
+          "at": "Not the name",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "The King froze",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "gasp",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low",
+            "on": [
+              "king"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "went soft",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "sad",
+              "do": "hold",
+              "at": "center",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "on": [
+              "king"
+            ]
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sword",
+              "s": 2.2,
+              "id": "kb",
+              "hold": "king"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "soft",
+              "on": "prop:kb",
+              "color": "#ffd6a5",
+              "size": 1.2
+            }
+          ]
+        },
+        {
+          "at": "something poured out",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "wow",
+              "do": "float",
+              "at": "center",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "night",
+          "whoosh": true,
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "poured",
+              "on": "king",
+              "part": "body",
+              "color": "#e0fbfc",
+              "n": 40
+            },
+            {
+              "type": "twinkle",
+              "at": "lights",
+              "on": "king",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "Flying home",
+          "place": "street",
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "Flying",
+              "on": [
+                0,
+                6,
+                -2
+              ],
+              "color": "#e0fbfc",
+              "n": 30
+            },
+            {
+              "type": "twinkle",
+              "at": "home",
+              "on": [
+                0,
+                4,
+                0
+              ]
+            }
+          ],
+          "extras": 3
+        },
+        {
+          "at": "The baker remembered",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "laugh",
+              "do": "cheer",
+              "at": "counter"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "remembered",
+              "on": "baker",
+              "part": "head",
+              "color": "#e0fbfc"
+            },
+            {
+              "type": "confetti",
+              "at": "birthday"
+            }
+          ]
+        },
+        {
+          "at": "Sir Barnaby remembered his dog",
+          "place": "street",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "cry",
+              "do": "hug",
+              "at": "left"
+            },
+            {
+              "who": "pickle",
+              "face": "happy",
+              "do": "jump",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "dog",
+              "on": "knight",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "They cried in the street",
+          "place": "street",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "cry",
+              "do": "cry",
+              "at": "left"
+            },
+            {
+              "who": "baker",
+              "face": "cry",
+              "do": "cry",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "And the Hollow King",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "sad",
+              "do": "idle",
+              "at": "center",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "He shrank",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "wow",
+              "do": "idle",
+              "at": "center",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -10
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "shrink",
+              "at": "shrank",
+              "on": "king",
+              "amount": 0.4,
+              "dur": 1.5
+            },
+            {
+              "type": "sparkle",
+              "at": "shrank",
+              "on": "king",
+              "part": "body"
+            }
+          ]
+        },
+        {
+          "at": "a little old man",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "smile",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 1.0
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "kind",
+              "on": "king",
+              "part": "face",
+              "color": "#ffd6a5"
+            }
+          ]
+        },
+        {
+          "at": "Nobody ever told me",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "sad",
+              "do": "idle",
+              "at": "right",
+              "look": "me",
+              "s": 1.0
+            },
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle",
+              "at": "left",
+              "look": "king"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "a story before",
+          "place": "field",
+          "cast": [
+            {
+              "who": "king",
+              "face": "cry",
+              "do": "idle",
+              "look": "cam",
+              "s": 1.0
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": [
+              "king"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Now he lives in the clock tower",
+          "place": "plazaEast",
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "clock": [
+            4,
+            0
+          ],
+          "extras": 3
+        },
+        {
+          "at": "the kids climb up",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk11",
+              "face": "happy",
+              "do": "walk",
+              "at": "left",
+              "to": "door",
+              "move": "walk"
+            },
+            {
+              "who": "juno",
+              "face": "happy",
+              "do": "walk",
+              "at": "farLeft",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "tell him one",
+          "place": "office",
+          "cast": [
+            {
+              "who": "king",
+              "face": "smile",
+              "do": "sit",
+              "at": "desk",
+              "s": 1.0
+            },
+            {
+              "who": "juno",
+              "face": "laugh",
+              "do": "talk",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "one",
+              "on": "king",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "He grades them",
+          "place": "office",
+          "cast": [
+            {
+              "who": "king",
+              "face": "smug",
+              "do": "hold",
+              "at": "desk",
+              "look": "cam",
+              "s": 1.0
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "king",
+              "design": "messy"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "grades",
+              "on": "king",
+              "text": "C-"
+            }
+          ]
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        }
+      ]
+    }
+  ]
+}
