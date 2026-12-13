@@ -1,0 +1,1414 @@
+{
+  "id": "S0031",
+  "engine": "kit",
+  "rule": "In this town, when the street lamps go out behind you, never look back.",
+  "title": "In this town, when the lamps go out, never look back",
+  "description": "Walk home after ten and the street lamps go dark behind you, one by one. Tonight something behind me spoke with my little brother's voice.",
+  "hashtags": [
+    "#spooky",
+    "#creepy",
+    "#nightwalk",
+    "#brother",
+    "#scary",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, When The Lamps Go Out, Never Look Back",
+        "rule": "In this town, when the street lamps go out behind you, never look back.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "ollie": {
+            "build": "small",
+            "shirt": "#90e0ef",
+            "front": "pajamas",
+            "frontAcc": "#ffffff",
+            "pants": "#90e0ef",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#3b2414"
+          },
+          "thing": {
+            "build": "tall",
+            "shirt": "#0b0b12",
+            "front": "coat",
+            "frontAcc": "#14141f",
+            "pants": "#0b0b12",
+            "shoes": "#000000",
+            "skin": "#1a1a24",
+            "hair": "bald",
+            "extras": [
+              "hood"
+            ]
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ],
+          [
+            "Ten fifteen",
+            "10:15"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "ollie": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "thing": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, when the street lamps go out behind you, never look back.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "It starts after ten. You walk home. Behind you, the lamps go dark, one by one.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Click. Click. Click. Something is walking in the dark part. Always right behind.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Keep walking, and you get home fine. Look back, and nobody knows. Because nobody who looked has told.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "So kids here get home early. Grown-ups walk with their eyes on their shoes. The baker sleeps at the bakery.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen eighty, the mayor turned around to wave at a friend. The next morning, he was very polite and never blinked.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I don't believe in it. I think it's a story for little kids. Mostly.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "My little brother Ollie believes it with his whole body.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Promise you'll never look back.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "ollie",
+            "emotion": "scared"
+          },
+          {
+            "text": "Promise. It's just broken lamps.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Then one night, I stayed too late at my friend's house. Ten fifteen. I walked home alone.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Behind me: click. The first lamp went out.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Click. Click. I walked faster. The dark walked faster too.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Then I heard it. A voice. My brother's voice. Right behind me.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Hey. Turn around. It's me.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "thing",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Ollie was home. In bed. I knew that. My neck still started to turn.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "I didn't look. I ran. I slammed the door, and Ollie was right there in his pyjamas.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Did you look back?",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "ollie",
+            "emotion": "whisper"
+          },
+          {
+            "text": "No. Did you?",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "He smiled. And he didn't blink. Follow for more towns. Don't look back.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night"
+        },
+        {
+          "at": "the street lamps go out",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "worried",
+              "do": "walk",
+              "at": "front"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "lamp",
+              "id": "l1",
+              "at": [
+                -3,
+                -1
+              ]
+            },
+            {
+              "kind": "lamp",
+              "id": "l2",
+              "at": [
+                3,
+                -3
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:l1",
+              "color": "#fff3b0",
+              "until": "out"
+            },
+            {
+              "type": "glow",
+              "on": "prop:l2",
+              "color": "#fff3b0",
+              "until": "out"
+            },
+            {
+              "type": "dark",
+              "at": "out",
+              "dur": 0.6
+            }
+          ],
+          "sfx": [
+            {
+              "at": "out",
+              "s": "click"
+            }
+          ]
+        },
+        {
+          "at": "never look back",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "It starts after ten",
+          "place": "plazaEast",
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "night",
+          "clock": [
+            10,
+            0
+          ],
+          "sfx": [
+            {
+              "at": "ten",
+              "s": "bell"
+            }
+          ]
+        },
+        {
+          "at": "You walk home",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "worried",
+              "do": "walk",
+              "at": "back",
+              "to": "front",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "lamp",
+              "id": "l1",
+              "at": [
+                -3,
+                -1
+              ]
+            },
+            {
+              "kind": "lamp",
+              "id": "l2",
+              "at": [
+                3,
+                -3
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:l1",
+              "color": "#fff3b0"
+            },
+            {
+              "type": "glow",
+              "on": "prop:l2",
+              "color": "#fff3b0"
+            }
+          ]
+        },
+        {
+          "at": "the lamps go dark",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "scared",
+              "do": "walk",
+              "at": "front"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "high"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "lamp",
+              "id": "l1",
+              "at": [
+                -3,
+                -1
+              ]
+            },
+            {
+              "kind": "lamp",
+              "id": "l2",
+              "at": [
+                3,
+                -3
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:l1",
+              "color": "#fff3b0",
+              "until": "dark"
+            },
+            {
+              "type": "glow",
+              "on": "prop:l2",
+              "color": "#fff3b0",
+              "until": "dark"
+            },
+            {
+              "type": "dark",
+              "at": "dark",
+              "dur": 0.6
+            }
+          ]
+        },
+        {
+          "at": "Click. Click. Click.",
+          "place": "street",
+          "cam": {
+            "size": "insert",
+            "on": "prop:l1"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "lamp",
+              "id": "l1",
+              "at": [
+                -3,
+                -1
+              ]
+            },
+            {
+              "kind": "lamp",
+              "id": "l2",
+              "at": [
+                3,
+                -3
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:l1",
+              "color": "#fff3b0",
+              "until": "Click"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "Click",
+              "s": "click"
+            }
+          ]
+        },
+        {
+          "at": "Something is walking",
+          "place": "street",
+          "cast": [
+            {
+              "who": "thing",
+              "face": "meh",
+              "do": "idle",
+              "at": [
+                0,
+                -6
+              ],
+              "look": "cam",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "whoosh": true,
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "walking",
+              "on": "thing",
+              "part": "feet",
+              "color": "#0b0b12"
+            }
+          ]
+        },
+        {
+          "at": "Always right behind",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "scared",
+              "do": "sneak",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Keep walking",
+          "place": "home",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "happy",
+              "do": "walk",
+              "at": "left",
+              "to": "door",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Look back, and nobody knows",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "scared",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "dark",
+              "at": "knows",
+              "dur": 0.6
+            }
+          ]
+        },
+        {
+          "at": "nobody who looked",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk4",
+              "face": "meh",
+              "do": "shrug",
+              "at": "left"
+            },
+            {
+              "who": "folk5",
+              "face": "meh",
+              "do": "shrug",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "So kids here get home early",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk11",
+              "face": "worried",
+              "do": "idle",
+              "at": "left",
+              "to": "offRight",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "move": "follow"
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "speed",
+              "at": "early",
+              "on": "folk11"
+            }
+          ]
+        },
+        {
+          "at": "eyes on their shoes",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "worried",
+              "do": "walk",
+              "look": 180
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "back": true
+          },
+          "sky": "night"
+        },
+        {
+          "at": "The baker sleeps",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "sleepy",
+              "do": "sit",
+              "at": [
+                1.5,
+                2.5
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "sleeps",
+              "on": "baker",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "In nineteen eighty",
+          "place": "street",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "happy",
+              "do": "walk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night",
+          "look": "flashback"
+        },
+        {
+          "at": "to wave at a friend",
+          "place": "street",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "happy",
+              "do": "wave",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "look": "flashback"
+        },
+        {
+          "at": "The next morning",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "smile",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "never blinked",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "smile",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -10,
+            "move": "push"
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "And me?",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "zoom"
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "I don't believe in it",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "a story for little kids",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "shrug",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "Mostly",
+                  "face": "worried",
+                  "do": "idle"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "My little brother Ollie",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "ollie",
+              "face": "scared",
+              "do": "idle",
+              "at": "bed"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "with his whole body",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "ollie",
+              "face": "scared",
+              "do": "scared",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "Promise you'll never",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "ollie",
+              "face": "scared",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "ollie"
+            ]
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "Promise. It's just",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "me"
+            ]
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "Then one night",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "wave",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Ten fifteen",
+          "place": "plazaEast",
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "night",
+          "clock": [
+            10,
+            15
+          ]
+        },
+        {
+          "at": "I walked home alone",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "walk",
+              "at": "back",
+              "to": "front",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "lamp",
+              "id": "l1",
+              "at": [
+                -3,
+                -1
+              ]
+            },
+            {
+              "kind": "lamp",
+              "id": "l2",
+              "at": [
+                3,
+                -3
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:l1",
+              "color": "#fff3b0"
+            },
+            {
+              "type": "glow",
+              "on": "prop:l2",
+              "color": "#fff3b0"
+            }
+          ]
+        },
+        {
+          "at": "Behind me",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "click",
+              "s": "click"
+            }
+          ]
+        },
+        {
+          "at": "The first lamp went out",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "front"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "high"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "lamp",
+              "id": "l1",
+              "at": [
+                -3,
+                -1
+              ]
+            },
+            {
+              "kind": "lamp",
+              "id": "l2",
+              "at": [
+                3,
+                -3
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:l2",
+              "color": "#fff3b0"
+            },
+            {
+              "type": "glow",
+              "on": "prop:l1",
+              "color": "#fff3b0",
+              "until": "out"
+            }
+          ]
+        },
+        {
+          "at": "Click. Click. I walked",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "walk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "follow"
+          },
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "Click",
+              "s": "click"
+            }
+          ]
+        },
+        {
+          "at": "I walked faster",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "walk",
+              "at": "back",
+              "to": "front",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "follow"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "speed",
+              "at": "faster",
+              "on": "me"
+            }
+          ]
+        },
+        {
+          "at": "The dark walked faster too",
+          "place": "street",
+          "cast": [
+            {
+              "who": "thing",
+              "face": "meh",
+              "do": "idle",
+              "at": [
+                0,
+                -4
+              ],
+              "look": "cam",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 10,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "dark",
+              "at": "dark",
+              "dur": 0.5
+            }
+          ]
+        },
+        {
+          "at": "Then I heard it",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "on": [
+              "me"
+            ],
+            "speed": 1.6
+          },
+          "sky": "night"
+        },
+        {
+          "at": "My brother's voice",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Hey. Turn around.",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "at": "front",
+              "look": "cam"
+            },
+            {
+              "who": "thing",
+              "face": "meh",
+              "do": "idle",
+              "at": [
+                0,
+                -5
+              ],
+              "look": "cam",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10,
+            "on": [
+              "me"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "It's me.",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Ollie was home",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "ollie",
+              "face": "sleepy",
+              "do": "sleep",
+              "at": "bed"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "high"
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "home",
+              "on": "ollie",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "My neck still started",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I didn't look",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I ran",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "back",
+              "to": "front",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ran",
+              "on": "me"
+            }
+          ]
+        },
+        {
+          "at": "I slammed the door",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "door"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "slammed",
+              "s": "slam"
+            }
+          ]
+        },
+        {
+          "at": "Ollie was right there",
+          "place": "living",
+          "cast": [
+            {
+              "who": "ollie",
+              "face": "meh",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "roomNight",
+          "whoosh": true
+        },
+        {
+          "at": "Did you look back?",
+          "place": "living",
+          "cast": [
+            {
+              "who": "ollie",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "ollie"
+            ]
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "No. Did you?",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "me"
+            ]
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "He smiled",
+          "place": "living",
+          "cast": [
+            {
+              "who": "ollie",
+              "face": "smile",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "on": [
+              "ollie"
+            ]
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "he didn't blink",
+          "place": "living",
+          "cast": [
+            {
+              "who": "ollie",
+              "face": "smile",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 10,
+            "move": "push",
+            "speed": 0.6
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "dark",
+              "at": "blink",
+              "dur": 0.4
+            }
+          ]
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "zoom"
+          },
+          "sky": "roomNight"
+        }
+      ]
+    }
+  ]
+}
