@@ -130,11 +130,10 @@
       "story": "S0010",
       "part": 1,
       "seed": 0,
-      "message_id": null,
+      "message_id": 117,
       "title": "In this town, kids have jobs and adults have homework",
       "created": "2026-12-13T20:35:39+00:00",
-      "clean": true,
-      "send_at": "2026-12-13T21:00:00+00:00"
+      "clean": true
     }
   ],
   "produced": {
