@@ -1,0 +1,1592 @@
+{
+  "id": "S0028",
+  "engine": "kit",
+  "rule": "In this town, if you bump into someone, you swap bodies until sunset.",
+  "title": "In this town, bumping into someone swaps your bodies",
+  "description": "One bump and you live in someone else's body until sunset. I'm the clumsiest kid in town, and today the mayor gives his big speech.",
+  "hashtags": [
+    "#bodyswap",
+    "#clumsy",
+    "#mayor",
+    "#comedy",
+    "#animation",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, Bump Into Someone And You Swap Bodies",
+        "rule": "In this town, if you bump into someone, you swap bodies until sunset.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "dot": {
+            "build": "small",
+            "shirt": "#ffafcc",
+            "front": "dress",
+            "frontAcc": "#ffffff",
+            "pants": "#ffafcc",
+            "shoes": "#cdb4db",
+            "skin": "#f1c27d",
+            "hair": "pony",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "freckles": 1
+            }
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "pickle": {
+            "preset": "pickle"
+          },
+          "theo": {
+            "preset": "theo"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "fun",
+        "voices": {
+          "dot": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "mayor": "en-US-AndrewMultilingualNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, if you bump into someone, you swap bodies until sunset.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "So nobody here runs. Nobody turns a corner fast. Hallways are very, very wide.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Bump the baker, you spend the day kneading bread. Bump a dog, you spend the day licking things.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen eighty, two grandpas bumped at a wedding. Their wives still aren't sure who came home.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I'm the clumsiest kid in town. I trip on flat floors. I trip on air.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Last Tuesday I was me, then a mailman, then a toddler, then me again.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Today was the worst day for it. The mayor's big speech. The whole town on the plaza.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "My little sister Dot begged me.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Please. Don't bump anyone today.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "dot",
+            "emotion": "nervous"
+          },
+          {
+            "text": "I'll be a statue. Promise.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "proud"
+          },
+          {
+            "text": "Then a dog ran by. I jumped. I spun. And I bumped right into the mayor.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Flash. Suddenly I was round. I had a moustache. And a top hat. And a speech in my hand.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "And the mayor? He was in my body, stealing Dot's apple.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Being twelve is amazing. Nobody asks me anything.",
+            "mood": "sneaky",
+            "pause": 0.1,
+            "speaker": "mayor",
+            "emotion": "happy"
+          },
+          {
+            "text": "Two minutes later, the whole town was waiting. So I gave the speech.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Free cake for everyone. No school on Fridays.",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "excited"
+          },
+          {
+            "text": "The crowd went wild. They lifted me up. They chanted my name. Well, his name.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "At sunset we swapped back. The mayor had to keep every promise.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Now he wants to bump into me every Tuesday. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "extras": 4
+        },
+        {
+          "at": "if you bump into someone",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "smile",
+              "do": "walk",
+              "at": "left",
+              "to": "center",
+              "move": "walk"
+            },
+            {
+              "who": "folk2",
+              "face": "smile",
+              "do": "walk",
+              "at": "right",
+              "to": [
+                1.2,
+                0
+              ],
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "bump",
+              "amount": 0.5
+            }
+          ]
+        },
+        {
+          "at": "you swap bodies",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "gasp",
+              "do": "shock",
+              "at": "left"
+            },
+            {
+              "who": "folk2",
+              "face": "gasp",
+              "do": "shock",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "spin",
+              "at": "swap",
+              "on": "folk1",
+              "amount": 1
+            },
+            {
+              "type": "spin",
+              "at": "swap",
+              "on": "folk2",
+              "amount": 1
+            },
+            {
+              "type": "sparkle",
+              "at": "bodies",
+              "on": "folk1",
+              "part": "head"
+            },
+            {
+              "type": "sparkle",
+              "at": "bodies",
+              "on": "folk2",
+              "part": "head"
+            }
+          ]
+        },
+        {
+          "at": "until sunset",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "meh",
+              "do": "shrug",
+              "at": "left"
+            },
+            {
+              "who": "folk2",
+              "face": "meh",
+              "do": "shrug",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "So nobody here runs",
+          "place": "plazaSouth",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "worried",
+              "do": "sneak",
+              "at": "left",
+              "to": "right",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "move": "follow"
+          }
+        },
+        {
+          "at": "Nobody turns a corner",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk4",
+              "face": "worried",
+              "do": "sneak",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "very, very wide",
+          "place": "school",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "smile",
+              "do": "wave",
+              "at": "farLeft"
+            },
+            {
+              "who": "folk6",
+              "face": "smile",
+              "do": "waveL",
+              "at": "farRight"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          }
+        },
+        {
+          "at": "Bump the baker",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "folk7",
+              "face": "smile",
+              "do": "idle",
+              "at": "left"
+            },
+            {
+              "who": "baker",
+              "face": "smile",
+              "do": "idle",
+              "at": "counter"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "Bump",
+              "amount": 0.4
+            }
+          ]
+        },
+        {
+          "at": "kneading bread",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "folk7",
+              "face": "meh",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "folk7"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "kneading",
+              "on": "folk7",
+              "text": "BAKER"
+            }
+          ]
+        },
+        {
+          "at": "Bump a dog",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk8",
+              "face": "smile",
+              "do": "walk",
+              "at": "left"
+            },
+            {
+              "who": "pickle",
+              "face": "happy",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "dog",
+              "amount": 0.4
+            }
+          ]
+        },
+        {
+          "at": "licking things",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk8",
+              "face": "tongue",
+              "do": "sneak",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "zoom"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "licking",
+              "on": "folk8",
+              "text": "DOG"
+            }
+          ]
+        },
+        {
+          "at": "In nineteen eighty",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk9",
+              "face": "happy",
+              "do": "walk",
+              "at": "left",
+              "then": [
+                {
+                  "at": "bumped",
+                  "face": "gasp",
+                  "do": "shock"
+                }
+              ]
+            },
+            {
+              "who": "folk10",
+              "face": "happy",
+              "do": "walk",
+              "at": "right",
+              "then": [
+                {
+                  "at": "bumped",
+                  "face": "gasp",
+                  "do": "shock"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "move": "push"
+          },
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "wedding"
+            },
+            {
+              "type": "flash",
+              "at": "bumped",
+              "amount": 0.4
+            }
+          ]
+        },
+        {
+          "at": "Their wives",
+          "place": "home",
+          "cast": [
+            {
+              "who": "folk11",
+              "face": "worried",
+              "do": "hips",
+              "at": "left"
+            },
+            {
+              "who": "folk12",
+              "face": "worried",
+              "do": "hips",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "who came home",
+          "place": "home",
+          "cast": [
+            {
+              "who": "folk11",
+              "face": "worried",
+              "do": "think",
+              "at": "left"
+            },
+            {
+              "who": "folk9",
+              "face": "sheepish",
+              "do": "wave",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "question",
+              "at": "who",
+              "on": "folk11"
+            }
+          ]
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "the clumsiest kid",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "I trip on flat floors",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "I trip on air",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "jump",
+              "then": [
+                {
+                  "at": "air",
+                  "face": "scared",
+                  "do": "fall"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Last Tuesday",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "ME"
+            }
+          ]
+        },
+        {
+          "at": "then a mailman",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk13",
+              "face": "meh",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "bag",
+              "hold": "folk13",
+              "text": [
+                "MAIL"
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk13",
+              "text": "ME"
+            }
+          ]
+        },
+        {
+          "at": "then a toddler",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "cry",
+              "do": "cry",
+              "s": 0.7
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "theo",
+              "text": "ME"
+            }
+          ]
+        },
+        {
+          "at": "then me again",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Today was the worst day",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "proud",
+              "do": "idle",
+              "at": [
+                0,
+                -2.5
+              ],
+              "y": 1.1
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -10,
+            "height": "low"
+          },
+          "props": [
+            {
+              "kind": "stage",
+              "at": [
+                0,
+                -2.5
+              ],
+              "text": [
+                "BIG SPEECH"
+              ]
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "front",
+            "face": "smile",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "The mayor's big speech",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "proud",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "mayor",
+              "design": "messy"
+            }
+          ]
+        },
+        {
+          "at": "The whole town on the plaza",
+          "place": "plaza",
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "high"
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "smile",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "My little sister Dot",
+          "place": "home",
+          "cast": [
+            {
+              "who": "dot",
+              "face": "worried",
+              "do": "hips",
+              "at": "left"
+            },
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Please.",
+          "place": "home",
+          "cast": [
+            {
+              "who": "dot",
+              "face": "worried",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "dot"
+            ]
+          }
+        },
+        {
+          "at": "I'll be a statue",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "me"
+            ]
+          }
+        },
+        {
+          "at": "Promise.",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "nod",
+              "at": "right",
+              "look": "dot"
+            },
+            {
+              "who": "dot",
+              "face": "meh",
+              "do": "hips",
+              "at": "left",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Then a dog ran by",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "pickle",
+              "face": "happy",
+              "do": "idle",
+              "at": "left",
+              "to": "offRight",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ran",
+              "on": "pickle"
+            }
+          ]
+        },
+        {
+          "at": "I jumped",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "jump",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "I spun",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "spin",
+              "at": "spun",
+              "on": "me",
+              "amount": 2,
+              "dur": 0.8
+            }
+          ]
+        },
+        {
+          "at": "bumped right into the mayor",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "at": "left"
+            },
+            {
+              "who": "mayor",
+              "face": "gasp",
+              "do": "shock",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "whoosh": true,
+          "fx": [
+            {
+              "type": "flash",
+              "at": "mayor",
+              "amount": 0.8
+            },
+            {
+              "type": "shake",
+              "at": "mayor",
+              "amount": 0.6
+            }
+          ]
+        },
+        {
+          "at": "Suddenly I was round",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "on": [
+              "mayor"
+            ],
+            "speed": 1.6
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "mayor",
+              "text": "ME"
+            }
+          ]
+        },
+        {
+          "at": "I had a moustache",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "wow",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "mayor",
+              "text": "ME"
+            }
+          ]
+        },
+        {
+          "at": "And a top hat",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "wow",
+              "do": "pointUp",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "mayor",
+              "text": "ME"
+            }
+          ]
+        },
+        {
+          "at": "a speech in my hand",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "worried",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:sp"
+          },
+          "props": [
+            {
+              "kind": "paper",
+              "id": "sp",
+              "hold": "mayor",
+              "design": "messy"
+            }
+          ]
+        },
+        {
+          "at": "And the mayor?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "MAYOR"
+            }
+          ]
+        },
+        {
+          "at": "stealing Dot's apple",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "eat",
+              "at": "right"
+            },
+            {
+              "who": "dot",
+              "face": "angry",
+              "do": "angry",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "apple",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "MAYOR"
+            }
+          ]
+        },
+        {
+          "at": "Being twelve is amazing",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "laugh",
+              "do": "laugh",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "me"
+            ]
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "MAYOR"
+            }
+          ]
+        },
+        {
+          "at": "Nobody asks me anything",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "sit",
+              "at": "bench",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "MAYOR"
+            }
+          ]
+        },
+        {
+          "at": "the whole town was waiting",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "worried",
+              "do": "idle",
+              "at": [
+                0,
+                -2.5
+              ],
+              "y": 1.1
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "props": [
+            {
+              "kind": "stage",
+              "at": [
+                0,
+                -2.5
+              ],
+              "text": [
+                "BIG SPEECH"
+              ]
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "front",
+            "face": "meh",
+            "do": "idle"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "mayor",
+              "text": "ME"
+            }
+          ]
+        },
+        {
+          "at": "So I gave the speech",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "worried",
+              "do": "talk",
+              "at": [
+                0,
+                -2.5
+              ],
+              "look": "cam",
+              "y": 1.1
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low",
+            "on": [
+              "mayor"
+            ]
+          },
+          "props": [
+            {
+              "kind": "stage",
+              "at": [
+                0,
+                -2.5
+              ],
+              "text": [
+                "BIG SPEECH"
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "on": "mayor",
+              "text": "ME"
+            }
+          ]
+        },
+        {
+          "at": "Free cake for everyone",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "shout",
+              "do": "pointUp",
+              "at": [
+                0,
+                -2.5
+              ],
+              "look": "cam",
+              "y": 1.1
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "on": [
+              "mayor"
+            ]
+          },
+          "props": [
+            {
+              "kind": "stage",
+              "at": [
+                0,
+                -2.5
+              ],
+              "text": [
+                "BIG SPEECH"
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "on": "mayor",
+              "text": "ME"
+            }
+          ]
+        },
+        {
+          "at": "No school on Fridays",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "laugh",
+              "do": "cheer",
+              "at": [
+                0,
+                -2.5
+              ],
+              "y": 1.1
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "props": [
+            {
+              "kind": "stage",
+              "at": [
+                0,
+                -2.5
+              ],
+              "text": [
+                "BIG SPEECH"
+              ]
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "front",
+            "face": "wow",
+            "do": "cheer"
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "Fridays"
+            }
+          ]
+        },
+        {
+          "at": "The crowd went wild",
+          "place": "plaza",
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "high"
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "laugh",
+            "do": "cheer"
+          },
+          "sfx": [
+            {
+              "at": "wild",
+              "s": "crowd"
+            }
+          ]
+        },
+        {
+          "at": "They lifted me up",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "laugh",
+              "do": "cheer",
+              "at": "center",
+              "y": 2.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "crowd": {
+            "n": 6,
+            "where": "around",
+            "face": "laugh",
+            "do": "carry"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "mayor",
+              "text": "ME"
+            }
+          ]
+        },
+        {
+          "at": "They chanted my name",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "proud",
+              "do": "cheer",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "mayor"
+            ]
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "mayor",
+              "text": "ME"
+            }
+          ]
+        },
+        {
+          "at": "Well, his name",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "MAYOR"
+            }
+          ]
+        },
+        {
+          "at": "At sunset",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "idle",
+              "at": "left"
+            },
+            {
+              "who": "mayor",
+              "face": "gasp",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "flash",
+              "at": "swapped",
+              "amount": 0.5
+            },
+            {
+              "type": "sparkle",
+              "at": "swapped",
+              "on": "me",
+              "part": "head"
+            },
+            {
+              "type": "sparkle",
+              "at": "swapped",
+              "on": "mayor",
+              "part": "head"
+            }
+          ]
+        },
+        {
+          "at": "keep every promise",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "sad",
+              "do": "carry",
+              "at": "counter"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "mayor"
+            }
+          ]
+        },
+        {
+          "at": "Now he wants to bump",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "grin",
+              "do": "hips",
+              "at": "right",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "zoom"
+          }
+        }
+      ]
+    }
+  ]
+}
