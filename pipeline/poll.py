@@ -46,9 +46,15 @@ def publish(item, st):
                 except Exception as ae:  # the library sound can't be attached: publish with the music mixed in
                     print("instagram sound failed:", ae)
                     notes.append(f"🎵 Instagram: suono «{sound.get('title')}» non accettato ({str(ae)[:120]}), pubblicato con la musica nel video.")
-                    r = upload(yt_path, ig["caption"], cfg, hosted=(yt_path == path))
+                    try: C.store_video(yt_path)
+                    except Exception: pass
+                    r = upload(yt_path, ig["caption"], cfg, hosted=True)
             else:
-                r = upload(yt_path, ig["caption"], cfg, hosted=(yt_path == path))
+                hosted = True
+                if yt_path != path:   # the music-mixed copy must be public too, so Meta can fetch it if the direct upload fails
+                    try: C.store_video(yt_path)
+                    except Exception as he: hosted = False; print("mixed copy not hosted:", he)
+                r = upload(yt_path, ig["caption"], cfg, hosted=hosted)
             res["instagram"] = r
             if r.get("retried"): print("instagram needed:", r["retried"])
             try:
