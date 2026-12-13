@@ -1,0 +1,1491 @@
+{
+  "id": "S0029",
+  "engine": "kit",
+  "rule": "In this town, your power rank floats over your head, and you only move up by beating someone one rank higher.",
+  "title": "In this town, your power rank floats over your head",
+  "description": "Everyone here wears their power rank like a hat, and I started at the bottom. One summer of duels later, only the mysterious rank S was left.",
+  "hashtags": [
+    "#superpowers",
+    "#powerrank",
+    "#grandma",
+    "#fantasy",
+    "#animation",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, Your Power Rank Floats Over Your Head",
+        "rule": "In this town, your power rank floats over your head, and you only move up by beating someone one rank higher.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "granny": {
+            "build": "small",
+            "shirt": "#b5838d",
+            "front": "buttons",
+            "frontAcc": "#ffffff",
+            "pants": "#6d6875",
+            "shoes": "#3d3d3d",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#d9d9d9",
+            "faceStyle": {
+              "glasses": "#6d6875",
+              "blush": 1
+            }
+          },
+          "toby": {
+            "build": "kid",
+            "shirt": "#2a9d8f",
+            "front": "stripes",
+            "frontAcc": "#e9c46a",
+            "pants": "#264653",
+            "shoes": "#e76f51",
+            "skin": "#e0ac69",
+            "hair": "fringe",
+            "hairColor": "#6b3e1f"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "chief": {
+            "preset": "chief"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen fifty",
+            "1950"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "calm",
+        "voices": {
+          "granny": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "chief": "en-AU-WilliamMultilingualNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, your power rank floats over your head. To move up, you have to beat someone one rank higher.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Rank F can light a candle. Rank C can kick a door off its hinges. Rank A can fly to school.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "The mailman is rank B. Nobody argues about late letters.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Rank S? Only one person in town. Nobody knows who. Nobody has ever seen the letter.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? Rank F. My power is making my hands warm. Great in winter. Useless in a fight.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "So this summer, I climbed.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Rank E was Toby. He threw rocks with his mind. I dodged until he got tired.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Rank D was the baker. Fire hands. I warmed his bread first. He was too impressed to fight.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Rank C. The fire chief. Big kicks. I ducked, and he kicked himself into the bakery.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Okay. Okay. You win, kid.",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "chief",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Rank B. Rank A. A month of bruises. Then I was rank A, and only one fight was left.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "The letter S appeared over one head in the plaza. A tiny head. With a bun.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Grandma?",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "surprised"
+          },
+          {
+            "text": "Took you long enough, sweetie.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "granny",
+            "emotion": "happy"
+          },
+          {
+            "text": "My grandma. Who knits. Who falls asleep during her own stories.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "She didn't even stand up. She snapped her fingers, and I was floating upside down over the town hall.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "How long have you been rank S?",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Since nineteen fifty. Now come down. Dinner.",
+            "mood": "love",
+            "pause": 0.1,
+            "speaker": "granny",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "I lost in two seconds. But now, every winter, she lets me warm her hands. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "extras": 4
+        },
+        {
+          "at": "your power rank floats",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "proud",
+              "do": "hips",
+              "at": "left"
+            },
+            {
+              "who": "folk2",
+              "face": "smile",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "rank",
+              "on": "folk1",
+              "text": "RANK B"
+            },
+            {
+              "type": "label",
+              "at": "rank",
+              "on": "folk2",
+              "text": "RANK D"
+            }
+          ]
+        },
+        {
+          "at": "To move up",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "determined",
+              "do": "fist",
+              "at": "left",
+              "look": "folk1"
+            },
+            {
+              "who": "folk1",
+              "face": "smug",
+              "do": "fist",
+              "at": "right",
+              "look": "folk2"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk1",
+              "text": "RANK B"
+            },
+            {
+              "type": "label",
+              "on": "folk2",
+              "text": "RANK D"
+            }
+          ]
+        },
+        {
+          "at": "one rank higher",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "folk2"
+            ]
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk2",
+              "text": "RANK D"
+            }
+          ]
+        },
+        {
+          "at": "Rank F can light",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "proud",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "id": "ck",
+              "hold": "folk3"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk3",
+              "text": "RANK F"
+            },
+            {
+              "type": "fire",
+              "at": "candle",
+              "on": "prop:ck",
+              "size": 0.3
+            }
+          ]
+        },
+        {
+          "at": "Rank C can kick",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "folk4",
+              "face": "determined",
+              "do": "kick",
+              "at": "left",
+              "look": "door"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk4",
+              "text": "RANK C"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "door",
+              "s": "kick"
+            },
+            {
+              "at": "hinges",
+              "s": "slam"
+            }
+          ]
+        },
+        {
+          "at": "Rank A can fly",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "happy",
+              "do": "float",
+              "y": 4
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk5",
+              "text": "RANK A"
+            },
+            {
+              "type": "speed",
+              "at": "fly",
+              "on": "folk5"
+            }
+          ]
+        },
+        {
+          "at": "The mailman is rank B",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "smug",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "bag",
+              "hold": "folk6",
+              "text": [
+                "MAIL"
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "B",
+              "on": "folk6",
+              "text": "RANK B"
+            }
+          ]
+        },
+        {
+          "at": "Nobody argues",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk7",
+              "face": "meh",
+              "do": "nod",
+              "at": "left",
+              "look": "folk6"
+            },
+            {
+              "who": "folk6",
+              "face": "smug",
+              "do": "hips",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk6",
+              "text": "RANK B"
+            }
+          ]
+        },
+        {
+          "at": "Rank S?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk8",
+              "face": "think",
+              "do": "think",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "question",
+              "at": "S",
+              "on": "folk8"
+            }
+          ]
+        },
+        {
+          "at": "Only one person in town",
+          "place": "plaza",
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "high"
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "meh",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "Nobody has ever seen",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk9",
+              "face": "meh",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "zoom"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "Rank",
+              "on": "me",
+              "text": "RANK F"
+            }
+          ]
+        },
+        {
+          "at": "making my hands warm",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "RANK F"
+            },
+            {
+              "type": "glow",
+              "at": "warm",
+              "on": "me",
+              "part": "hand",
+              "color": "#ff9f1c"
+            }
+          ]
+        },
+        {
+          "at": "Great in winter",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "kind": "cup",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "hand",
+              "color": "#ff9f1c"
+            }
+          ]
+        },
+        {
+          "at": "Useless in a fight",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "RANK F"
+            }
+          ]
+        },
+        {
+          "at": "So this summer",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "RANK F"
+            }
+          ]
+        },
+        {
+          "at": "Rank E was Toby",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "toby",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "Toby",
+              "on": "toby",
+              "text": "RANK E"
+            }
+          ]
+        },
+        {
+          "at": "He threw rocks",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "toby",
+              "face": "evil",
+              "do": "point",
+              "at": "right",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "ball",
+              "id": "r1",
+              "at": [
+                0,
+                0.5
+              ],
+              "y": 1.5,
+              "s": 0.5,
+              "color": "#8d8d8d"
+            },
+            {
+              "kind": "ball",
+              "id": "r2",
+              "at": [
+                1,
+                0.5
+              ],
+              "y": 2.2,
+              "s": 0.4,
+              "color": "#8d8d8d"
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "rocks",
+              "on": "prop:r1",
+              "amount": 1
+            },
+            {
+              "type": "twinkle",
+              "at": "mind",
+              "on": "toby",
+              "part": "head",
+              "color": "#c77dff"
+            }
+          ]
+        },
+        {
+          "at": "I dodged",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "jump",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "dodged",
+              "on": "me"
+            }
+          ]
+        },
+        {
+          "at": "until he got tired",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "toby",
+              "face": "sleepy",
+              "do": "sit",
+              "at": "bench"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "tired",
+              "on": "toby",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "Rank D was the baker",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "determined",
+              "do": "fist",
+              "at": "counter"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "baker",
+              "text": "RANK D"
+            },
+            {
+              "type": "fire",
+              "at": "Fire",
+              "on": "baker",
+              "part": "hand",
+              "size": 0.6
+            }
+          ]
+        },
+        {
+          "at": "I warmed his bread",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "warmed",
+              "on": "me",
+              "part": "hand",
+              "color": "#ff9f1c"
+            },
+            {
+              "type": "smoke",
+              "at": "bread",
+              "on": "me",
+              "part": "hand",
+              "color": "#f1f1f1"
+            }
+          ]
+        },
+        {
+          "at": "too impressed to fight",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "love",
+              "do": "clap",
+              "at": "counter"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "impressed",
+              "on": "baker",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "Rank C. The fire chief.",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "chief",
+              "text": "RANK C"
+            }
+          ]
+        },
+        {
+          "at": "Big kicks",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "angry",
+              "do": "kick"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sfx": [
+            {
+              "at": "kicks",
+              "s": "kick"
+            }
+          ]
+        },
+        {
+          "at": "I ducked",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "sneak",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "kicked himself into the bakery",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "gasp",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "bakery",
+              "amount": 0.7
+            },
+            {
+              "type": "puff",
+              "at": "bakery",
+              "on": "chief"
+            }
+          ]
+        },
+        {
+          "at": "Okay. Okay.",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "sheepish",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "chief"
+            ]
+          }
+        },
+        {
+          "at": "Rank B. Rank A.",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "B",
+              "on": "me",
+              "text": "RANK B"
+            },
+            {
+              "type": "label",
+              "at": "A",
+              "on": "me",
+              "text": "RANK A"
+            }
+          ]
+        },
+        {
+          "at": "A month of bruises",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "RANK A"
+            }
+          ]
+        },
+        {
+          "at": "only one fight was left",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "RANK A"
+            }
+          ]
+        },
+        {
+          "at": "The letter S appeared",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny",
+              "face": "smile",
+              "do": "sit",
+              "at": "bench"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "whoosh": true,
+          "fx": [
+            {
+              "type": "label",
+              "at": "appeared",
+              "on": "granny",
+              "text": "RANK S"
+            },
+            {
+              "type": "sparkle",
+              "at": "appeared",
+              "on": "granny",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "A tiny head",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny",
+              "face": "smile",
+              "do": "sit",
+              "at": "bench",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "granny",
+              "text": "RANK S"
+            }
+          ]
+        },
+        {
+          "at": "With a bun",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "on": [
+              "me"
+            ],
+            "speed": 1.6
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "RANK A"
+            }
+          ]
+        },
+        {
+          "at": "Took you long enough",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny",
+              "face": "smug",
+              "do": "sit",
+              "at": "bench",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "granny"
+            ]
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "granny",
+              "text": "RANK S"
+            }
+          ]
+        },
+        {
+          "at": "Who knits",
+          "place": "living",
+          "cast": [
+            {
+              "who": "granny",
+              "face": "smile",
+              "do": "sit",
+              "at": "sofa"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Who falls asleep",
+          "place": "living",
+          "cast": [
+            {
+              "who": "granny",
+              "face": "sleepy",
+              "do": "sit",
+              "at": "sofa",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "asleep",
+              "on": "granny",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "She didn't even stand up",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny",
+              "face": "smug",
+              "do": "sit",
+              "at": "bench"
+            },
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "She snapped her fingers",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny",
+              "face": "smug",
+              "do": "point",
+              "at": "bench",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "granny"
+            ]
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "snapped",
+              "on": "granny",
+              "part": "hand"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "snapped",
+              "s": "click"
+            }
+          ]
+        },
+        {
+          "at": "I was floating",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "float",
+              "y": 7
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "whoosh": true,
+          "fx": [
+            {
+              "type": "spin",
+              "at": "upside",
+              "on": "me",
+              "amount": 0.5
+            }
+          ]
+        },
+        {
+          "at": "over the town hall",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "float",
+              "look": "cam",
+              "y": 8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low",
+            "on": [
+              "me"
+            ]
+          }
+        },
+        {
+          "at": "How long have you been",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "float",
+              "look": "cam",
+              "y": 3
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "me"
+            ]
+          }
+        },
+        {
+          "at": "Since nineteen fifty",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny",
+              "face": "meh",
+              "do": "sit",
+              "at": "bench",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "granny"
+            ]
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "granny",
+              "text": "RANK S"
+            }
+          ]
+        },
+        {
+          "at": "Now come down",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny",
+              "face": "smile",
+              "do": "point",
+              "at": "bench"
+            },
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "fall",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sfx": [
+            {
+              "at": "down",
+              "s": "womp"
+            }
+          ]
+        },
+        {
+          "at": "I lost in two seconds",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "RANK A"
+            }
+          ]
+        },
+        {
+          "at": "every winter",
+          "place": "living",
+          "cast": [
+            {
+              "who": "granny",
+              "face": "love",
+              "do": "sit",
+              "at": "sofa"
+            },
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "present",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "winter",
+              "on": "me",
+              "part": "hand",
+              "color": "#ff9f1c"
+            }
+          ]
+        },
+        {
+          "at": "warm her hands",
+          "place": "living",
+          "cast": [
+            {
+              "who": "granny",
+              "face": "love",
+              "do": "sit",
+              "at": "sofa",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "granny"
+            ]
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "hands",
+              "on": "granny",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "zoom"
+          },
+          "sky": "roomNight"
+        }
+      ]
+    }
+  ]
+}
