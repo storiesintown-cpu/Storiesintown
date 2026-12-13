@@ -1,0 +1,1434 @@
+{
+  "id": "S0026",
+  "engine": "kit",
+  "rule": "In this town, on your thirteenth birthday a sword falls from the sky, and its size shows how brave you are.",
+  "title": "In this town, your sword shows how brave you are",
+  "description": "Every kid here gets a sword from the sky, and mine was the size of a fork. Then the bully took a little girl's balloon.",
+  "hashtags": [
+    "#sword",
+    "#brave",
+    "#bully",
+    "#fantasy",
+    "#animation",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, Your Sword Shows How Brave You Are",
+        "rule": "In this town, on your thirteenth birthday a sword falls from the sky, and its size shows how brave you are.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "brick": {
+            "build": "adult",
+            "shirt": "#9b2226",
+            "front": "stripes",
+            "frontAcc": "#ffb703",
+            "pants": "#22223b",
+            "shoes": "#111111",
+            "skin": "#e0ac69",
+            "hair": "spiky",
+            "hairColor": "#6b3e1f"
+          },
+          "pia": {
+            "build": "small",
+            "shirt": "#a2d2ff",
+            "front": "dress",
+            "frontAcc": "#ffffff",
+            "pants": "#a2d2ff",
+            "shoes": "#ff6fae",
+            "skin": "#8d5a3b",
+            "hair": "pony",
+            "hairColor": "#1f130c",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "chief": {
+            "preset": "chief"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "knight": {
+            "preset": "knight"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "fun",
+        "voices": {
+          "brick": "en-AU-WilliamMultilingualNeural",
+          "pia": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, on your thirteenth birthday, a sword falls from the sky. Its size shows how brave you are.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "The fire chief got a sword taller than the bakery. The mayor got a letter opener.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "The baker's sword is shaped like a bread knife. He's very proud of that.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Big swords get the good jobs. Knight. Hero. Guy who opens jars.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen eighty, a girl got a sword so big it's still stuck in the field. Nobody can pull it out.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? Yesterday was my thirteenth birthday. The whole plaza looked up.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Something fell. Tiny. Shiny. It landed in my cake. It was a sword. The size of a fork.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Then came Brick. Thirteen last month. His sword is so big he drags it around in a wheelbarrow.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Is that a sword or a toothpick?",
+            "mood": "sneaky",
+            "pause": 0.1,
+            "speaker": "brick",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "That afternoon, Brick grabbed little Pia's balloon and laughed.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Give it back, Brick.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Or what? You'll butter me?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "brick",
+            "emotion": "happy"
+          },
+          {
+            "text": "Everyone stepped back. Brick lifted his giant sword. I lifted my fork.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "And then my tiny sword started to glow. And grow. Because it doesn't show how brave you were born. It shows how brave you are right now.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Whoa. It's huge.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "pia",
+            "emotion": "surprised"
+          },
+          {
+            "text": "It got bigger than Brick's. Bigger than the fire chief's. Bigger than the school.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Brick dropped the balloon and ran. Pia cheered. I won.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Then I tried to lift it. I can't. It's been lying across the plaza for a week. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "extras": 4
+        },
+        {
+          "at": "a sword falls",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "wow",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 1.2,
+              "id": "sk",
+              "at": [
+                1.6,
+                1.0
+              ],
+              "appear": "falls"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "falls",
+              "on": "prop:sk"
+            }
+          ]
+        },
+        {
+          "at": "Its size shows",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "proud",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 1.0,
+              "hold": "folk2"
+            }
+          ]
+        },
+        {
+          "at": "how brave you are",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "proud",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 1.0,
+              "id": "f2",
+              "hold": "folk2"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "brave",
+              "on": "prop:f2",
+              "color": "#ffe14d"
+            }
+          ]
+        },
+        {
+          "at": "The fire chief got",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "proud",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 2.4,
+              "hold": "chief"
+            }
+          ]
+        },
+        {
+          "at": "The mayor got",
+          "place": "office",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "sheepish",
+              "do": "present",
+              "at": "desk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 0.3,
+              "hold": "mayor"
+            }
+          ]
+        },
+        {
+          "at": "The baker's sword",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "proud",
+              "do": "hold",
+              "at": "counter"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 1.0,
+              "hold": "baker"
+            }
+          ]
+        },
+        {
+          "at": "very proud of that",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "grin",
+              "do": "hold",
+              "at": "counter",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "zoom"
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 1.0,
+              "hold": "baker"
+            }
+          ]
+        },
+        {
+          "at": "Big swords get",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "wow",
+            "do": "cheer"
+          }
+        },
+        {
+          "at": "Hero.",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "Hero"
+            }
+          ]
+        },
+        {
+          "at": "Guy who opens jars",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk8",
+              "face": "determined",
+              "do": "hold",
+              "then": [
+                {
+                  "at": "jars",
+                  "face": "meh",
+                  "do": "shrug"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 1.0,
+              "hold": "folk8"
+            }
+          ]
+        },
+        {
+          "at": "In nineteen eighty",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk9",
+              "face": "laugh",
+              "do": "cheer",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "kind": "sword",
+              "s": 5,
+              "at": [
+                2,
+                -2
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "sword",
+              "on": [
+                2,
+                6,
+                -2
+              ]
+            }
+          ]
+        },
+        {
+          "at": "still stuck in the field",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "angry",
+              "do": "carry",
+              "at": "left"
+            },
+            {
+              "who": "folk4",
+              "face": "worried",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 5,
+              "at": [
+                0,
+                -2.5
+              ]
+            }
+          ]
+        },
+        {
+          "at": "Nobody can pull",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "sad",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 5,
+              "at": [
+                0,
+                -4
+              ]
+            }
+          ]
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "my thirteenth birthday",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "birthday"
+            }
+          ]
+        },
+        {
+          "at": "The whole plaza looked up",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "wow",
+            "do": "pointUp"
+          }
+        },
+        {
+          "at": "Something fell",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "pointUp",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "fell",
+              "on": [
+                0,
+                7,
+                0
+              ],
+              "size": 1.4
+            }
+          ]
+        },
+        {
+          "at": "Tiny. Shiny.",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:tiny"
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 0.3,
+              "id": "tiny",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "Shiny",
+              "on": "prop:tiny"
+            }
+          ]
+        },
+        {
+          "at": "It landed in my cake",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "id": "ck",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "landed",
+              "on": "prop:ck"
+            }
+          ]
+        },
+        {
+          "at": "It was a sword",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 0.3,
+              "hold": "me"
+            }
+          ]
+        },
+        {
+          "at": "The size of a fork",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -10,
+            "move": "push"
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 0.3,
+              "hold": "me"
+            }
+          ]
+        },
+        {
+          "at": "Then came Brick",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "brick",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low"
+          },
+          "whoosh": true
+        },
+        {
+          "at": "Thirteen last month",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "brick",
+              "face": "smug",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "in a wheelbarrow",
+          "place": "street",
+          "cast": [
+            {
+              "who": "brick",
+              "face": "smug",
+              "do": "walk",
+              "at": "left",
+              "to": "right",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "move": "follow"
+          },
+          "props": [
+            {
+              "kind": "wheelbarrow",
+              "at": [
+                3,
+                1.2
+              ]
+            },
+            {
+              "kind": "sword",
+              "s": 2.5,
+              "at": [
+                3,
+                1.2
+              ],
+              "y": 1.0,
+              "ry": 90
+            }
+          ]
+        },
+        {
+          "at": "Is that a sword",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "brick",
+              "face": "talk",
+              "do": "point",
+              "at": "left",
+              "look": "me",
+              "then": [
+                {
+                  "at": "toothpick",
+                  "face": "laugh",
+                  "do": "laugh"
+                }
+              ]
+            },
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "present",
+              "at": "right",
+              "look": "brick"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 0.3,
+              "hold": "me"
+            }
+          ]
+        },
+        {
+          "at": "That afternoon",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "brick",
+              "face": "evil",
+              "do": "hold",
+              "at": "left"
+            },
+            {
+              "who": "pia",
+              "face": "cry",
+              "do": "cry",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "balloon",
+              "hold": "brick",
+              "color": "#ff4d6d"
+            }
+          ]
+        },
+        {
+          "at": "and laughed",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "brick",
+              "face": "laugh",
+              "do": "laugh",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "balloon",
+              "hold": "brick",
+              "color": "#ff4d6d"
+            }
+          ]
+        },
+        {
+          "at": "Give it back",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "brick"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "on": [
+              "me"
+            ]
+          }
+        },
+        {
+          "at": "Or what?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "brick",
+              "face": "smug",
+              "do": "hips",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "brick"
+            ]
+          }
+        },
+        {
+          "at": "butter me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "brick",
+              "face": "laugh",
+              "do": "laugh",
+              "at": "left",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "face": "angry",
+              "do": "fist",
+              "at": "right",
+              "look": "brick"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 10
+          }
+        },
+        {
+          "at": "Everyone stepped back",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "brick",
+              "face": "angry",
+              "do": "idle",
+              "at": "left"
+            },
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "scared",
+            "do": "scared"
+          }
+        },
+        {
+          "at": "Brick lifted",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "brick",
+              "face": "angry",
+              "do": "carry"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25,
+            "height": "low"
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 2.2,
+              "hold": "brick"
+            }
+          ]
+        },
+        {
+          "at": "I lifted my fork",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "carry",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 0.3,
+              "hold": "me"
+            }
+          ]
+        },
+        {
+          "at": "started to glow",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 0.3,
+              "id": "mine",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glow",
+              "on": "prop:mine",
+              "color": "#7ee8fa",
+              "size": 1.5
+            }
+          ]
+        },
+        {
+          "at": "And grow",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 0.3,
+              "id": "mine",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:mine",
+              "color": "#7ee8fa"
+            },
+            {
+              "type": "grow",
+              "at": "grow",
+              "on": "prop:mine",
+              "amount": 3,
+              "dur": 0.8
+            }
+          ]
+        },
+        {
+          "at": "Because it doesn't",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "on": [
+              "me"
+            ],
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "brave you are right now",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "brave",
+              "on": "me",
+              "part": "body",
+              "color": "#7ee8fa"
+            }
+          ]
+        },
+        {
+          "at": "Whoa.",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "pia",
+              "face": "wow",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "on": [
+              "pia"
+            ]
+          }
+        },
+        {
+          "at": "bigger than Brick's",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "idle",
+              "at": "left"
+            },
+            {
+              "who": "brick",
+              "face": "gasp",
+              "do": "shock",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 4,
+              "at": [
+                0,
+                -1.5
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": [
+                0,
+                4,
+                -1.5
+              ],
+              "color": "#7ee8fa"
+            }
+          ]
+        },
+        {
+          "at": "the fire chief's",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Bigger than the school",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "pointUp",
+              "at": "front"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 8,
+              "at": [
+                0,
+                -3
+              ]
+            }
+          ],
+          "whoosh": true
+        },
+        {
+          "at": "Brick dropped the balloon",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "brick",
+              "face": "scared",
+              "do": "idle",
+              "at": "left",
+              "then": [
+                {
+                  "at": "ran",
+                  "to": "offRight",
+                  "move": "run"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ran",
+              "on": "brick"
+            }
+          ]
+        },
+        {
+          "at": "Pia cheered",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "pia",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "balloon",
+              "hold": "pia",
+              "color": "#ff4d6d"
+            }
+          ],
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "cheered"
+            }
+          ]
+        },
+        {
+          "at": "I won.",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "cheer",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Then I tried to lift it",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "carry",
+              "at": "front"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 6,
+              "at": [
+                0,
+                -2
+              ],
+              "ry": 90
+            }
+          ]
+        },
+        {
+          "at": "I can't",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "lying across the plaza",
+          "place": "plaza",
+          "cam": {
+            "size": "top"
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "s": 7,
+              "at": [
+                0,
+                -1
+              ],
+              "ry": 90
+            }
+          ],
+          "extras": 3
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        }
+      ]
+    }
+  ]
+}
