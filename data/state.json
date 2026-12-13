@@ -60,7 +60,9 @@
       "discarded": false
     },
     "S0010": {
-      "published": [],
+      "published": [
+        1
+      ],
       "discarded": false
     },
     "S0011": {
@@ -124,18 +126,7 @@
       "discarded": false
     }
   },
-  "pending": [
-    {
-      "vid": "S0010_p1",
-      "story": "S0010",
-      "part": 1,
-      "seed": 0,
-      "message_id": 117,
-      "title": "In this town, kids have jobs and adults have homework",
-      "created": "2026-12-13T20:35:39+00:00",
-      "clean": true
-    }
-  ],
+  "pending": [],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
@@ -144,7 +135,7 @@
     "2026-12-12": 3,
     "2026-12-13": 3
   },
-  "telegram_offset": 444747982,
+  "telegram_offset": 444747983,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -570,6 +561,34 @@
       "t": "2026-12-13T20:35:39+00:00",
       "event": "produced",
       "vid": "S0010_p1"
+    },
+    {
+      "t": "2026-12-13T22:23:21+00:00",
+      "event": "published",
+      "vid": "S0010_p1",
+      "res": {
+        "youtube": {
+          "id": "NfBUyKVyav4",
+          "url": "https://youtube.com/shorts/NfBUyKVyav4",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18100915616244612",
+          "url": "https://www.instagram.com/reel/Dg578YtOSwY/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7718916905511372822",
+          "url": "",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX"
+        }
+      }
     }
   ]
 }
