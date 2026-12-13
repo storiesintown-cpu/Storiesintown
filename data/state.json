@@ -124,69 +124,15 @@
   },
   "pending": [
     {
-      "vid": "S0003_p2",
-      "story": "S0003",
+      "vid": "S0009_p2",
+      "story": "S0009",
       "part": 2,
       "seed": 0,
-      "message_id": 49,
-      "title": "In this town, sleeping is illegal (Part 2/3)",
-      "created": "2026-12-10T08:25:25+00:00"
-    },
-    {
-      "vid": "S0004_p1",
-      "story": "S0004",
-      "part": 1,
-      "seed": 0,
-      "message_id": 64,
-      "title": "In this town, everyone has to wave. All the time.",
-      "created": "2026-12-10T21:21:58+00:00"
-    },
-    {
-      "vid": "S0005_p1",
-      "story": "S0005",
-      "part": 1,
-      "seed": 0,
-      "message_id": 71,
-      "title": "In this town, every dog has a job. Except mine.",
-      "created": "2026-12-11T12:07:07+00:00"
-    },
-    {
-      "vid": "S0006_p1",
-      "story": "S0006",
-      "part": 1,
-      "seed": 0,
-      "message_id": 77,
-      "title": "In this town, you get one word a day (Part 1/2)",
-      "created": "2026-12-11T18:20:38+00:00"
-    },
-    {
-      "vid": "S0006_p2",
-      "story": "S0006",
-      "part": 2,
-      "seed": 0,
-      "message_id": 83,
-      "title": "In this town, you get one word a day (Part 2/2)",
-      "created": "2026-12-11T21:22:31+00:00"
-    },
-    {
-      "vid": "S0007_p1",
-      "story": "S0007",
-      "part": 1,
-      "seed": 0,
-      "message_id": 91,
-      "title": "In this town, the only car never stops",
-      "created": "2026-12-12T13:25:06+00:00",
-      "clean": false
-    },
-    {
-      "vid": "S0008_p1",
-      "story": "S0008",
-      "part": 1,
-      "seed": 0,
-      "message_id": 97,
-      "title": "In this town, jokes are medicine",
-      "created": "2026-12-12T19:36:23+00:00",
-      "clean": false
+      "message_id": null,
+      "title": "In this town, nobody knows who the mayor is (Part 2/3)",
+      "created": "2026-12-13T11:57:05+00:00",
+      "clean": true,
+      "send_at": "2026-12-13T12:00:00+00:00"
     }
   ],
   "produced": {
@@ -194,7 +140,8 @@
     "2026-12-09": 4,
     "2026-12-10": 4,
     "2026-12-11": 3,
-    "2026-12-12": 3
+    "2026-12-12": 3,
+    "2026-12-13": 1
   },
   "telegram_offset": 444747980,
   "log": [
@@ -551,6 +498,11 @@
           "status": "SEND_TO_USER_INBOX"
         }
       }
+    },
+    {
+      "t": "2026-12-13T11:57:05+00:00",
+      "event": "produced",
+      "vid": "S0009_p2"
     }
   ]
 }
