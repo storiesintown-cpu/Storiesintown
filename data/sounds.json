@@ -113,9 +113,10 @@
     "mp3_lufs": -16.0,
     "loop": {
      "start": 42.284,
-     "length": 18.12,
+     "length": 17.5,
      "score": 0.99,
-     "full": "data/sounds/calm_1_full.mp3"
+     "full": "data/sounds/calm_1_full.mp3",
+     "note": "ends before the phrase's last note (user request)"
     },
     "ig_lufs": null,
     "ig_ok": false,
@@ -131,9 +132,9 @@
     "mp3": "data/sounds/calm_2.flac",
     "mp3_lufs": -16.0,
     "loop": {
-     "start": 8.591,
-     "length": 6.861,
-     "score": 0.684,
+     "start": 38.379,
+     "length": 27.826,
+     "score": 0.992,
      "full": "data/sounds/calm_2_full.mp3"
     },
     "ig_lufs": null,
