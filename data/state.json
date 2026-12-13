@@ -53,7 +53,8 @@
     },
     "S0009": {
       "published": [
-        1
+        1,
+        2
       ],
       "discarded": false
     },
@@ -122,18 +123,7 @@
       "discarded": false
     }
   },
-  "pending": [
-    {
-      "vid": "S0009_p2",
-      "story": "S0009",
-      "part": 2,
-      "seed": 0,
-      "message_id": 108,
-      "title": "In this town, nobody knows who the mayor is (Part 2/3)",
-      "created": "2026-12-13T11:57:05+00:00",
-      "clean": true
-    }
-  ],
+  "pending": [],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
@@ -142,7 +132,7 @@
     "2026-12-12": 3,
     "2026-12-13": 1
   },
-  "telegram_offset": 444747980,
+  "telegram_offset": 444747981,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -502,6 +492,34 @@
       "t": "2026-12-13T11:57:05+00:00",
       "event": "produced",
       "vid": "S0009_p2"
+    },
+    {
+      "t": "2026-12-13T13:01:19+00:00",
+      "event": "published",
+      "vid": "S0009_p2",
+      "res": {
+        "youtube": {
+          "id": "BGGFil8py7s",
+          "url": "https://youtube.com/shorts/BGGFil8py7s",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18134056133511079",
+          "url": "https://www.instagram.com/reel/Dg47ieSTpBK/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment_error": "instagram comment: 400 {\"error\":{\"message\":\"This API call does not support the requested response format\",\"code\":20,\"type\":\"OAuthException\",\"error_subcode\":1772107,\"is_transient\":false,\"error_user_msg\":\"Il tuo commento su Instagram non è stato aggiunto.\",\"error_user_title\":\"Commento di Instagram non"
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7718771921152821270",
+          "url": "",
+          "mode": "inbox",
+          "status": "PROCESSING"
+        }
+      }
     }
   ]
 }
