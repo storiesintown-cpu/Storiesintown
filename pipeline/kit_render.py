@@ -23,7 +23,7 @@ def external(part):
     from . import sounds
     m = (part.get("story") or {}).get("music", "")
     fam = next((f for f in ("tense", "calm", "fun") if str(m).startswith(f)), None) or sounds.family_of({"parts": [part]}, 1)
-    return any(e.get("ig_audio_id") or e.get("mp3") for e in sounds.load()["families"].get(fam, []))
+    return sounds.pick({"id": "x", "parts": [part]}, 1)[1] is not None   # any family falls back to "normale" main
 
 def prepare(part, proj, fake=False):
     """Creates the project folder and writes story.json / shots.json; with fake=True also builds with fake timing."""

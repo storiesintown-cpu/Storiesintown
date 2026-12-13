@@ -74,8 +74,16 @@ def family_of(meta, part_no):
 def pick(meta, part_no):
     """(family, sound entry or None). Same sound for every part of a series; sounds of a family take turns."""
     fam = family_of(meta, part_no)
-    lst = [e for e in load()["families"].get(fam, []) if (e.get("ig_audio_id") and e.get("ig_ok", True)) or e.get("mp3")]
-    if not lst: return fam, None
+    def usable(f):
+        return [e for e in load()["families"].get(f, []) if e.get("mp3") and os.path.exists(os.path.join(C.ROOT, e["mp3"]))]
+    try: m = str(meta["parts"][part_no - 1].get("story", {}).get("music", ""))
+    except Exception: m = ""
+    known = any(m.startswith(f) for f in ("tense", "calm", "fun")) or m.split()[0:1] and m.split()[0].lower() in IT
+    lst = usable(fam) if known else []
+    if not lst:   # unknown family or no working sound: the "normale" main sound (track 4)
+        fb = usable("fun"); main = [e for e in fb if e.get("main")] or fb
+        if main: return "fun", main[0]
+        return fam, None
     h = int(hashlib.md5(meta.get("id", "").encode()).hexdigest(), 16)
     mains = [e for e in lst if e.get("main")]; spares = [e for e in lst if not e.get("main")]
     if mains and spares:  # the main sound about half of the time, the spares take turns in the rest
