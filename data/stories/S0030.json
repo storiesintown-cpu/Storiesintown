@@ -1,0 +1,2777 @@
+{
+  "id": "S0030",
+  "engine": "kit",
+  "rule": "In this town, whoever touches the old crown in the town hall becomes king until midnight.",
+  "title": "In this town, touch the old crown and you become king",
+  "description": "One touch of the old crown and the whole town obeys you until midnight. My cousin touched it, and at midnight it still wouldn't come off.",
+  "hashtags": [
+    "#crown",
+    "#curse",
+    "#king",
+    "#cousin",
+    "#fantasy",
+    "#series"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 2,
+      "story": {
+        "title": "In This Town, Touch The Old Crown And You Become King",
+        "rule": "In this town, whoever touches the old crown in the town hall becomes king until midnight.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "rex": {
+            "build": "kid",
+            "shirt": "#e63946",
+            "front": "stripes",
+            "frontAcc": "#ffffff",
+            "pants": "#1d3557",
+            "shoes": "#f1faee",
+            "skin": "#c68642",
+            "hair": "spiky",
+            "hairColor": "#1f130c"
+          },
+          "king": {
+            "build": "kid",
+            "shirt": "#e63946",
+            "front": "stripes",
+            "frontAcc": "#ffffff",
+            "pants": "#1d3557",
+            "shoes": "#f1faee",
+            "skin": "#c68642",
+            "hair": "spiky",
+            "hairColor": "#1f130c",
+            "hat": "crown",
+            "hatColor": "#f4c430"
+          },
+          "kinga": {
+            "build": "adult",
+            "shirt": "#6a4c93",
+            "front": "suit",
+            "frontAcc": "#ffffff",
+            "pants": "#22223b",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#6b3e1f",
+            "hat": "crown",
+            "hatColor": "#f4c430"
+          },
+          "mailman": {
+            "build": "adult",
+            "shirt": "#457b9d",
+            "front": "buttons",
+            "frontAcc": "#f1c40f",
+            "pants": "#1d3557",
+            "shoes": "#111111",
+            "skin": "#e0ac69",
+            "hair": "short",
+            "hairColor": "#9e9e9e",
+            "faceStyle": {
+              "mustache": "#9e9e9e"
+            },
+            "hat": "cap",
+            "hatColor": "#1d3557"
+          },
+          "mailking": {
+            "build": "adult",
+            "shirt": "#457b9d",
+            "front": "buttons",
+            "frontAcc": "#f1c40f",
+            "pants": "#1d3557",
+            "shoes": "#111111",
+            "skin": "#e0ac69",
+            "hair": "short",
+            "hairColor": "#9e9e9e",
+            "faceStyle": {
+              "mustache": "#9e9e9e"
+            },
+            "hat": "crown",
+            "hatColor": "#f4c430"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "chief": {
+            "preset": "chief"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ],
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "rex": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "king": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, whoever touches the old crown in the town hall becomes king until midnight.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Kings get everything. Every order is obeyed. Every word comes true.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Say jump, the town jumps. Say dance, the baker dances until his legs give up.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "But at midnight you must take it off. If you're still wearing it, you stay king forever. As a statue.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen eighty, a mailman kept it past midnight. He turned to solid gold. He's still up in the tower.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "And the crown rolled back to its glass case. Nobody goes near it.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I clean the town hall on Saturdays. I'm the only one with a key.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "My cousin Rex thinks that's the coolest thing in the world.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Just one touch. One second. Come on.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "rex",
+            "emotion": "excited"
+          },
+          {
+            "text": "Absolutely not.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "So of course, on Saturday, Rex followed me in. And touched it.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "The crown flew onto his head. His eyes glowed red. And the whole town hall started to shake.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Kneel.",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "king",
+            "emotion": "creepy"
+          },
+          {
+            "text": "And everybody knelt. The mayor. The baker. My own legs did it without asking me.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Rex made the fire chief carry him. He made the school serve cake for lunch. Forever.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "At first it was funny. Then it was eleven at night, and he wouldn't take it off.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Why would I? I'm king.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "king",
+            "emotion": "proud"
+          },
+          {
+            "text": "Ten minutes to midnight. And the crown was starting to glow.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "extras": 3
+        },
+        {
+          "at": "whoever touches the old crown",
+          "place": "office",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "wow",
+              "do": "present",
+              "at": "front",
+              "look": "center"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "table",
+              "at": [
+                0,
+                -0.5
+              ]
+            },
+            {
+              "kind": "trophy",
+              "id": "cr",
+              "at": [
+                0,
+                -0.5
+              ],
+              "y": 1.0,
+              "color": "#f4c430",
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "crown",
+              "on": "prop:cr"
+            }
+          ]
+        },
+        {
+          "at": "becomes king",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "kinga",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "whoosh": true,
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "king",
+              "on": "kinga",
+              "part": "head",
+              "color": "#f4c430"
+            }
+          ]
+        },
+        {
+          "at": "Kings get everything",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "kinga",
+              "face": "smug",
+              "do": "hips",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "meh",
+            "do": "bow"
+          }
+        },
+        {
+          "at": "Every order is obeyed",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "kinga",
+              "face": "smug",
+              "do": "point",
+              "at": "left",
+              "look": "folk2"
+            },
+            {
+              "who": "folk2",
+              "face": "worried",
+              "do": "bow",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Every word comes true",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "kinga",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "true",
+              "on": "kinga",
+              "part": "head",
+              "color": "#f4c430"
+            }
+          ]
+        },
+        {
+          "at": "Say jump",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "kinga",
+              "face": "smug",
+              "do": "pointUp",
+              "at": "back"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "crowd": {
+            "n": 8,
+            "where": "front",
+            "face": "worried",
+            "do": "jump"
+          }
+        },
+        {
+          "at": "Say dance",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "worried",
+              "do": "dance",
+              "at": "counter"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "notes",
+              "at": "dance",
+              "on": "baker",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "until his legs give up",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "cry",
+              "do": "cry",
+              "at": [
+                1.5,
+                3
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "at midnight you must",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "kinga",
+              "face": "worried",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "off",
+                  "face": "scared",
+                  "do": "hold"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night",
+          "clock": [
+            11,
+            59
+          ]
+        },
+        {
+          "at": "If you're still wearing it",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "kinga",
+              "face": "worried",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25
+          },
+          "sky": "night",
+          "clock": [
+            11,
+            59
+          ]
+        },
+        {
+          "at": "you stay king forever",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "kinga",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "night",
+          "clock": [
+            12,
+            0
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "forever",
+              "on": "kinga",
+              "part": "body",
+              "color": "#f4c430"
+            }
+          ]
+        },
+        {
+          "at": "As a statue.",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "kinga",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "kinga",
+              "part": "body",
+              "color": "#f4c430",
+              "size": 1.6
+            }
+          ]
+        },
+        {
+          "at": "In nineteen eighty",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "mailking",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night",
+          "look": "flashback",
+          "clock": [
+            12,
+            0
+          ]
+        },
+        {
+          "at": "He turned to solid gold",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "mailking",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "gold",
+              "on": "mailking",
+              "part": "body",
+              "color": "#f4c430",
+              "size": 1.6
+            }
+          ]
+        },
+        {
+          "at": "still up in the tower",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "meh",
+              "do": "idle",
+              "at": [
+                0,
+                3
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "mailman",
+              "part": "body",
+              "color": "#f4c430",
+              "size": 1.6
+            }
+          ]
+        },
+        {
+          "at": "the crown rolled back",
+          "place": "office",
+          "cam": {
+            "size": "insert",
+            "on": "prop:cr"
+          },
+          "props": [
+            {
+              "kind": "table",
+              "at": [
+                0,
+                -0.5
+              ]
+            },
+            {
+              "kind": "trophy",
+              "id": "cr",
+              "at": [
+                0,
+                -0.5
+              ],
+              "y": 1.0,
+              "color": "#f4c430",
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "crown",
+              "on": "prop:cr"
+            }
+          ]
+        },
+        {
+          "at": "Nobody goes near it",
+          "place": "office",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "scared",
+              "do": "sneak",
+              "at": "front",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "table",
+              "at": [
+                0,
+                -0.5
+              ]
+            },
+            {
+              "kind": "trophy",
+              "id": "cr",
+              "at": [
+                0,
+                -0.5
+              ],
+              "y": 1.0,
+              "color": "#f4c430",
+              "key": true
+            }
+          ]
+        },
+        {
+          "at": "And me?",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "I clean the town hall",
+          "place": "office",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "rub",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "props": [
+            {
+              "kind": "stick",
+              "hold": "me"
+            }
+          ]
+        },
+        {
+          "at": "the only one with a key",
+          "place": "office",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "coin",
+              "hold": "me",
+              "color": "#f4c430"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "key",
+              "on": "me",
+              "part": "hand"
+            }
+          ]
+        },
+        {
+          "at": "My cousin Rex",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rex",
+              "face": "grin",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "the coolest thing",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rex",
+              "face": "wow",
+              "do": "cheer",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "coolest",
+              "on": "rex",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "Just one touch",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rex",
+              "face": "grin",
+              "do": "talk",
+              "at": "left",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "at": "right",
+              "look": "rex"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "One second",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rex",
+              "face": "love",
+              "do": "hug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "rex"
+            ]
+          }
+        },
+        {
+          "at": "Absolutely not",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "no",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "me"
+            ]
+          }
+        },
+        {
+          "at": "Rex followed me in",
+          "place": "office",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "rub",
+              "at": "left"
+            },
+            {
+              "who": "rex",
+              "face": "evil",
+              "do": "sneak",
+              "at": "front"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -50
+          },
+          "props": [
+            {
+              "kind": "table",
+              "at": [
+                0,
+                -0.5
+              ]
+            },
+            {
+              "kind": "trophy",
+              "id": "cr",
+              "at": [
+                0,
+                -0.5
+              ],
+              "y": 1.0,
+              "color": "#f4c430",
+              "key": true
+            }
+          ]
+        },
+        {
+          "at": "And touched it",
+          "place": "office",
+          "cast": [
+            {
+              "who": "rex",
+              "face": "grin",
+              "do": "present",
+              "at": "right",
+              "look": "center"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "table",
+              "at": [
+                0,
+                -0.5
+              ]
+            },
+            {
+              "kind": "trophy",
+              "id": "cr",
+              "at": [
+                0,
+                -0.5
+              ],
+              "y": 1.0,
+              "color": "#f4c430",
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "flash",
+              "at": "touched",
+              "amount": 0.7
+            }
+          ]
+        },
+        {
+          "at": "The crown flew onto his head",
+          "place": "office",
+          "cast": [
+            {
+              "who": "king",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -10
+          },
+          "whoosh": true,
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "crown",
+              "on": "king",
+              "part": "head",
+              "color": "#f4c430"
+            }
+          ]
+        },
+        {
+          "at": "His eyes glowed red",
+          "place": "office",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "red",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "the whole town hall",
+          "place": "plazaEast",
+          "cam": {
+            "size": "wide",
+            "angle": -10,
+            "move": "shake",
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "town",
+              "amount": 0.9
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "scared",
+            "do": "scared"
+          }
+        },
+        {
+          "at": "to shake",
+          "place": "office",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "on": [
+              "king"
+            ],
+            "speed": 1.6
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "shake",
+              "at": "shake",
+              "amount": 0.6
+            }
+          ]
+        },
+        {
+          "at": "And everybody knelt",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "hips",
+              "at": "back"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "crowd": {
+            "n": 10,
+            "where": "front",
+            "face": "scared",
+            "do": "bow"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "The mayor.",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "scared",
+              "do": "bow"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "The baker.",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "scared",
+              "do": "bow"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "My own legs",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "bow",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "without asking me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "bow",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "on": [
+              "me"
+            ],
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "carry him",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "sad",
+              "do": "carry",
+              "at": "center"
+            },
+            {
+              "who": "king",
+              "face": "laugh",
+              "do": "cheer",
+              "at": "center",
+              "y": 2.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "serve cake for lunch",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "folk11",
+              "face": "sad",
+              "do": "hold",
+              "at": "front",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "folk11"
+            }
+          ]
+        },
+        {
+          "at": "Forever.",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "king",
+              "face": "smug",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "At first it was funny",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "laugh",
+              "do": "laugh",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "eleven at night",
+          "place": "plazaEast",
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night",
+          "clock": [
+            11,
+            0
+          ]
+        },
+        {
+          "at": "he wouldn't take it off",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "king",
+              "face": "angry",
+              "do": "hips",
+              "at": "right"
+            },
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "talk",
+              "at": "left",
+              "look": "king"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "Why would I?",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "king",
+              "face": "smug",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "king"
+            ]
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "Ten minutes to midnight",
+          "place": "plazaEast",
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "night",
+          "clock": [
+            11,
+            50
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "worried",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "starting to glow",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "glow",
+              "at": "glow",
+              "on": "king",
+              "part": "body",
+              "color": "#f4c430"
+            }
+          ]
+        },
+        {
+          "at": "Want part two",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "zoom"
+          },
+          "sky": "night"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 2,
+      "story": {
+        "title": "In This Town, Touch The Old Crown And You Become King",
+        "rule": "In this town, whoever touches the old crown in the town hall becomes king until midnight.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "rex": {
+            "build": "kid",
+            "shirt": "#e63946",
+            "front": "stripes",
+            "frontAcc": "#ffffff",
+            "pants": "#1d3557",
+            "shoes": "#f1faee",
+            "skin": "#c68642",
+            "hair": "spiky",
+            "hairColor": "#1f130c"
+          },
+          "king": {
+            "build": "kid",
+            "shirt": "#e63946",
+            "front": "stripes",
+            "frontAcc": "#ffffff",
+            "pants": "#1d3557",
+            "shoes": "#f1faee",
+            "skin": "#c68642",
+            "hair": "spiky",
+            "hairColor": "#1f130c",
+            "hat": "crown",
+            "hatColor": "#f4c430"
+          },
+          "kinga": {
+            "build": "adult",
+            "shirt": "#6a4c93",
+            "front": "suit",
+            "frontAcc": "#ffffff",
+            "pants": "#22223b",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#6b3e1f",
+            "hat": "crown",
+            "hatColor": "#f4c430"
+          },
+          "mailman": {
+            "build": "adult",
+            "shirt": "#457b9d",
+            "front": "buttons",
+            "frontAcc": "#f1c40f",
+            "pants": "#1d3557",
+            "shoes": "#111111",
+            "skin": "#e0ac69",
+            "hair": "short",
+            "hairColor": "#9e9e9e",
+            "faceStyle": {
+              "mustache": "#9e9e9e"
+            },
+            "hat": "cap",
+            "hatColor": "#1d3557"
+          },
+          "mailking": {
+            "build": "adult",
+            "shirt": "#457b9d",
+            "front": "buttons",
+            "frontAcc": "#f1c40f",
+            "pants": "#1d3557",
+            "shoes": "#111111",
+            "skin": "#e0ac69",
+            "hair": "short",
+            "hairColor": "#9e9e9e",
+            "faceStyle": {
+              "mustache": "#9e9e9e"
+            },
+            "hat": "crown",
+            "hatColor": "#f4c430"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "chief": {
+            "preset": "chief"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "rex": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "king": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, my cousin Rex put on the cursed crown. Ten minutes to midnight, it wouldn't come off.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "Try one. I begged him. Nicely.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Rex, please. Take it off.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Make me.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "king",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Try two. The fire chief grabbed it. Pulled so hard he flew across the plaza. Crown didn't move.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Try three. The baker brought his biggest cake. Rex ate the cake. Crown stayed.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Five minutes. Rex's face was turning gold. Like a statue. Like the mailman in the tower.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Then I thought about it. A crown only works if people obey. And a king nobody obeys...",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "...is just a kid in a funny hat.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "So I did the bravest thing I've ever done. I stood up while everyone knelt.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Kneel.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "king",
+            "emotion": "angry"
+          },
+          {
+            "text": "No.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "angry"
+          },
+          {
+            "text": "My legs shook. My knees begged. But I stayed standing. Then the baker stood up too. Then the mayor. Then the whole town.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "The red glow in Rex's eyes flickered. The crown cracked. And at one minute to midnight, it fell off.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Rex sat down in the middle of the plaza and cried. Then he said sorry to every single person.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "I'm sorry. Especially about the cake forever.",
+            "mood": "love",
+            "pause": 0.1,
+            "speaker": "rex",
+            "emotion": "sad"
+          },
+          {
+            "text": "We locked the crown back in its case. Then we heard footsteps. The gold mailman had climbed down from the tower.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "He was still a little shiny. He had forty years of letters to deliver. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "office",
+          "cast": [
+            {
+              "who": "rex",
+              "face": "grin",
+              "do": "present",
+              "at": "right",
+              "look": "center"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "kind": "table",
+              "at": [
+                0,
+                -0.5
+              ]
+            },
+            {
+              "kind": "trophy",
+              "id": "cr",
+              "at": [
+                0,
+                -0.5
+              ],
+              "y": 1.0,
+              "color": "#f4c430",
+              "key": true
+            }
+          ]
+        },
+        {
+          "at": "the cursed crown",
+          "place": "office",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "Ten minutes to midnight",
+          "place": "plazaEast",
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "night",
+          "look": "flashback",
+          "clock": [
+            11,
+            50
+          ]
+        },
+        {
+          "at": "it wouldn't come off",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "king",
+              "face": "angry",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "Try one",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "talk",
+              "at": "left",
+              "look": "king"
+            },
+            {
+              "who": "king",
+              "face": "smug",
+              "do": "hips",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "Nicely.",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": [
+              "me"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Rex, please",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "me"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Make me.",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "on": [
+              "king"
+            ],
+            "speed": 1.6
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "Try two",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "determined",
+              "do": "hold",
+              "at": "left",
+              "look": "king"
+            },
+            {
+              "who": "king",
+              "face": "smug",
+              "do": "hips",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "Pulled so hard",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "angry",
+              "do": "carry",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "chief"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "he flew across the plaza",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "scared",
+              "do": "fall",
+              "at": "left",
+              "to": "offLeft",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "speed",
+              "at": "flew",
+              "on": "chief"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "flew",
+              "s": "slidewhistle"
+            }
+          ]
+        },
+        {
+          "at": "Crown didn't move",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "king",
+              "face": "smug",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "king"
+            ]
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "Try three",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "worried",
+              "do": "present",
+              "at": "left",
+              "look": "king"
+            },
+            {
+              "who": "king",
+              "face": "smug",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "baker"
+            }
+          ]
+        },
+        {
+          "at": "Rex ate the cake",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "king",
+              "face": "grin",
+              "do": "eat",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "king"
+            ]
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "king"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "ate",
+              "s": "chomp"
+            }
+          ]
+        },
+        {
+          "at": "Crown stayed",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "king",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "Five minutes",
+          "place": "plazaEast",
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night",
+          "clock": [
+            11,
+            55
+          ]
+        },
+        {
+          "at": "turning gold",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "king",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "gold",
+              "on": "king",
+              "part": "body",
+              "color": "#f4c430"
+            },
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ]
+        },
+        {
+          "at": "Like the mailman",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "meh",
+              "do": "idle",
+              "at": [
+                0,
+                3
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "mailman",
+              "part": "body",
+              "color": "#f4c430",
+              "size": 1.6
+            }
+          ]
+        },
+        {
+          "at": "Then I thought about it",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "think",
+              "do": "think",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "A crown only works",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "king",
+              "face": "evil",
+              "do": "hips",
+              "at": "back"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "night",
+          "crowd": {
+            "n": 10,
+            "where": "front",
+            "face": "scared",
+            "do": "bow"
+          }
+        },
+        {
+          "at": "a king nobody obeys",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "a kid in a funny hat",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "king",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "So I did the bravest",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I stood up while",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "high"
+          },
+          "sky": "night",
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "scared",
+            "do": "bow"
+          }
+        },
+        {
+          "at": "everyone knelt",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "king",
+              "face": "angry",
+              "do": "point",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "Kneel",
+                  "face": "shout",
+                  "do": "point"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "on": [
+              "king"
+            ],
+            "speed": 1.6
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "shake",
+              "at": "Kneel",
+              "amount": 0.6
+            }
+          ]
+        },
+        {
+          "at": "No.",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "angry",
+              "do": "fist",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "shook",
+                  "face": "scared",
+                  "do": "scared"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "move": "push",
+            "on": [
+              "me"
+            ]
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "shake",
+              "at": "shook",
+              "amount": 0.4
+            }
+          ]
+        },
+        {
+          "at": "My knees begged",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "But I stayed standing",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Then the baker stood up",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Then the mayor",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Then the whole town",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "fist",
+              "at": "front"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "night",
+          "crowd": {
+            "n": 12,
+            "where": "behind",
+            "face": "determined",
+            "do": "fist"
+          },
+          "whoosh": true
+        },
+        {
+          "at": "The red glow",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "king",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "king",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "flash",
+              "at": "flickered",
+              "amount": 0.3
+            }
+          ]
+        },
+        {
+          "at": "The crown cracked",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "king",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "flash",
+              "at": "cracked",
+              "amount": 0.7
+            },
+            {
+              "type": "sparkle",
+              "at": "cracked",
+              "on": "king",
+              "part": "head",
+              "color": "#f4c430"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "cracked",
+              "s": "crunch"
+            }
+          ]
+        },
+        {
+          "at": "one minute to midnight",
+          "place": "plazaEast",
+          "cam": {
+            "size": "wide",
+            "angle": 10,
+            "height": "low"
+          },
+          "sky": "night",
+          "clock": [
+            11,
+            59
+          ]
+        },
+        {
+          "at": "it fell off",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rex",
+              "face": "gasp",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "puff",
+              "at": "fell",
+              "on": "rex",
+              "part": "head"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "fell",
+              "s": "clink"
+            }
+          ]
+        },
+        {
+          "at": "Rex sat down",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rex",
+              "face": "cry",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "said sorry to every",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rex",
+              "face": "sad",
+              "do": "talk",
+              "at": "left",
+              "look": "baker"
+            },
+            {
+              "who": "baker",
+              "face": "smile",
+              "do": "idle",
+              "at": "right",
+              "look": "rex"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I'm sorry",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rex",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "rex"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "about the cake forever",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rex",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "rex"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "We locked the crown",
+          "place": "office",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "at": "left"
+            },
+            {
+              "who": "rex",
+              "face": "sheepish",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "props": [
+            {
+              "kind": "table",
+              "at": [
+                0,
+                -0.5
+              ]
+            },
+            {
+              "kind": "trophy",
+              "id": "cr",
+              "at": [
+                0,
+                -0.5
+              ],
+              "y": 1.0,
+              "color": "#f4c430",
+              "key": true
+            }
+          ]
+        },
+        {
+          "at": "we heard footsteps",
+          "place": "office",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "on": [
+              "me"
+            ],
+            "speed": 1.6
+          },
+          "sfx": [
+            {
+              "at": "footsteps",
+              "s": "knock"
+            }
+          ]
+        },
+        {
+          "at": "The gold mailman",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "wow",
+              "do": "walk",
+              "at": [
+                -2,
+                2
+              ],
+              "to": "front",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "whoosh": true,
+          "fx": [
+            {
+              "type": "glow",
+              "on": "mailman",
+              "part": "body",
+              "color": "#f4c430"
+            }
+          ]
+        },
+        {
+          "at": "still a little shiny",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "smile",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "shiny",
+              "on": "mailman",
+              "part": "body",
+              "color": "#f4c430"
+            }
+          ]
+        },
+        {
+          "at": "forty years of letters",
+          "place": "street",
+          "cast": [
+            {
+              "who": "mailman",
+              "face": "determined",
+              "do": "carry"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "bag",
+              "hold": "mailman",
+              "text": [
+                "MAIL"
+              ],
+              "s": 1.5
+            }
+          ]
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "zoom"
+          }
+        }
+      ]
+    }
+  ]
+}
