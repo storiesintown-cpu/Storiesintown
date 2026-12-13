@@ -61,9 +61,14 @@ def publish(item, st):
                 from .publish_instagram import comment as ig_comment
                 ig_comment(r["id"], ig["comment"], cfg); r["comment"] = True
             except Exception as ce:
-                r["comment_error"] = str(ce)[:300]; print("instagram comment:", ce)
-                ig_comment_later(r["id"], ig["comment"], cfg)
-                notes.append("💬 Instagram ha rifiutato il commento immediato (filtro anti-spam): riprovo da solo tra 4 e 12 minuti.")
+                print("instagram comment:", ce)
+                from .publish_instagram import has_comment
+                time.sleep(15)
+                if has_comment(r["id"], ig["comment"], cfg): r["comment"] = True   # it went through despite the error
+                else:
+                    r["comment_error"] = str(ce)[:300]
+                    ig_comment_later(r["id"], ig["comment"], cfg)
+                    notes.append("💬 Instagram: commento con gli hashtag in attesa, riprovo da solo tra 4 e 12 minuti.")
             notes.append(f"📸 Instagram: {r['url']}" + (f" (suono: {r['sound']['title']}, volume {r['sound']['audio_volume']}%)" if r.get("sound") else ""))
         except Exception as e:
             notes.append(f"⚠️ Instagram non riuscito: {e}"); traceback.print_exc()
@@ -98,11 +103,15 @@ def ig_comment_later(media_id, text, cfg):
     retry later, in the background, with a short line before the hashtags."""
     import threading
     def go():
-        from .publish_instagram import comment as ig_comment
+        from .publish_instagram import comment as ig_comment, has_comment
+        ok = "💬 Instagram: commento con gli hashtag pubblicato."
         for wait, t in ((240, text), (480, "Which part surprised you most? 👇\n\n" + text)):
             time.sleep(wait)
-            try: ig_comment(media_id, t, cfg); telegram.send("💬 Instagram: commento con gli hashtag pubblicato."); return
+            if has_comment(media_id, text, cfg): telegram.send(ok); return   # an earlier try did go through
+            try: ig_comment(media_id, t, cfg); telegram.send(ok); return
             except Exception as e: print("instagram comment retry:", e, flush=True)
+        time.sleep(20)
+        if has_comment(media_id, text, cfg): telegram.send(ok); return
         telegram.send("💬 Instagram: il commento non passa il filtro. Commenta a mano:\n" + text)
     threading.Thread(target=go, daemon=True).start()
 

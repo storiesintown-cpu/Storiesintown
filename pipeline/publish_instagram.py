@@ -98,6 +98,18 @@ def comment(media_id, text, cfg):
     return _check(requests.post(f"{base(cfg, tok)}/{media_id}/comments", timeout=60,
                                 data={"message": text, "access_token": tok}), "comment")["id"]
 
+def has_comment(media_id, text, cfg):
+    """True if a comment starting like `text` is already under the Reel (Instagram sometimes posts it and still
+    answers with an error, so this is checked before saying it failed or trying again)."""
+    tok = os.environ["IG_ACCESS_TOKEN"].strip()
+    try:
+        r = requests.get(f"{base(cfg, tok)}/{media_id}/comments", timeout=60,
+                         params={"fields": "text", "limit": 50, "access_token": tok}).json()
+    except Exception:
+        return False
+    key = " ".join(text.split())[-60:]   # the hashtags at the end (a retry may add a line before them)
+    return any(key in " ".join((c.get("text") or "").split()) for c in r.get("data", []))
+
 def refresh_token():
     """Return a renewed long-lived token, or '' if it cannot be renewed automatically."""
     tok = os.environ["IG_ACCESS_TOKEN"]

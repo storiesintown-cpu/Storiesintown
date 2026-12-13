@@ -1,6 +1,6 @@
 {
- "ratio_db": 14,
- "calibrated": false,
+ "ratio_db": 11.0,
+ "calibrated": true,
  "families": {
   "tense": [
    {
