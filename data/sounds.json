@@ -1,165 +1,165 @@
 {
-  "ratio_db": 14,
-  "calibrated": false,
-  "families": {
-    "tense": [
-      {
-        "n": 1,
-        "main": true,
-        "title": "Brano 1",
-        "artist": "",
-        "ig_audio_id": "1062166318698739",
-        "link": "https://www.instagram.com/reels/audio/1062166318698739",
-        "mp3": "data/sounds/tense_1.flac",
-        "mp3_lufs": -17.1,
-        "loop": {
-          "start": 5.367,
-          "length": 10.414,
-          "score": 0.859,
-          "full": "data/sounds/tense_1_full.mp3"
-        },
-        "ig_lufs": null,
-        "ig_ok": false,
-        "ig_error": "Unsupported get request. Object with ID '1062166318698739' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at h"
-      },
-      {
-        "n": 2,
-        "main": false,
-        "title": "Brano 2",
-        "artist": "",
-        "ig_audio_id": "2414515525733990",
-        "link": "https://www.instagram.com/reels/audio/2414515525733990",
-        "mp3": "data/sounds/tense_2.flac",
-        "mp3_lufs": -16.1,
-        "loop": {
-          "start": 3.571,
-          "length": 10.494,
-          "score": 0.783,
-          "full": "data/sounds/tense_2_full.mp3"
-        },
-        "ig_lufs": null,
-        "ig_ok": false,
-        "ig_error": "Unsupported get request. Object with ID '2414515525733990' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at h"
-      },
-      {
-        "n": 3,
-        "main": false,
-        "title": "Brano 3",
-        "artist": "",
-        "ig_audio_id": "697184999799413",
-        "link": "https://www.instagram.com/reels/audio/697184999799413",
-        "mp3": "data/sounds/tense_3.flac",
-        "mp3_lufs": -17.2,
-        "loop": {
-          "start": 0.456,
-          "length": 12.468,
-          "score": 0.922,
-          "full": "data/sounds/tense_3_full.mp3"
-        },
-        "ig_lufs": null,
-        "ig_ok": false,
-        "ig_error": "Unsupported get request. Object with ID '697184999799413' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at ht"
-      }
-    ],
-    "fun": [
-      {
-        "n": 4,
-        "main": true,
-        "title": "Brano 4",
-        "artist": "",
-        "ig_audio_id": "1887584382592598",
-        "link": "https://www.instagram.com/reels/audio/1887584382592598",
-        "mp3": "data/sounds/fun_1.flac",
-        "mp3_lufs": -15.6,
-        "loop": {
-          "start": 0.705,
-          "length": 9.285,
-          "score": 0.925,
-          "full": "data/sounds/fun_1_full.mp3"
-        },
-        "ig_lufs": null,
-        "ig_ok": false,
-        "ig_error": "Unsupported get request. Object with ID '1887584382592598' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at h"
-      },
-      {
-        "n": 5,
-        "main": false,
-        "title": "Brano 5",
-        "artist": "",
-        "ig_audio_id": "1601256745033437",
-        "link": "https://www.instagram.com/reels/audio/1601256745033437",
-        "mp3": "data/sounds/fun_2.flac",
-        "mp3_lufs": -10.9,
-        "loop": {
-          "start": 8.048,
-          "length": 9.556,
-          "score": 0.819,
-          "full": "data/sounds/fun_2_full.mp3"
-        },
-        "ig_lufs": null,
-        "ig_ok": false,
-        "ig_error": "Unsupported get request. Object with ID '1601256745033437' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at h"
-      }
-    ],
-    "calm": [
-      {
-        "n": 6,
-        "main": true,
-        "title": "Brano 6",
-        "artist": "",
-        "ig_audio_id": "1298211738397900",
-        "link": "https://www.instagram.com/reels/audio/1298211738397900",
-        "mp3": "data/sounds/calm_1.flac",
-        "mp3_lufs": -10.8,
-        "loop": {
-          "start": 6.978,
-          "length": 16.545,
-          "score": 0.798,
-          "full": "data/sounds/calm_1_full.mp3"
-        },
-        "ig_lufs": null,
-        "ig_ok": false,
-        "ig_error": "Unsupported get request. Object with ID '1298211738397900' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at h"
-      },
-      {
-        "n": 7,
-        "main": false,
-        "title": "Brano 7",
-        "artist": "",
-        "ig_audio_id": "2703711453134684",
-        "link": "https://www.instagram.com/reels/audio/2703711453134684",
-        "mp3": "data/sounds/calm_2.flac",
-        "mp3_lufs": -18.3,
-        "loop": {
-          "start": 8.591,
-          "length": 6.861,
-          "score": 0.684,
-          "full": "data/sounds/calm_2_full.mp3"
-        },
-        "ig_lufs": null,
-        "ig_ok": false,
-        "ig_error": "Unsupported get request. Object with ID '2703711453134684' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at h"
-      },
-      {
-        "n": 8,
-        "main": false,
-        "title": "Brano 8",
-        "artist": "",
-        "ig_audio_id": "907167519912089",
-        "link": "https://www.instagram.com/reels/audio/907167519912089",
-        "mp3": "data/sounds/calm_3.flac",
-        "mp3_lufs": -42.7,
-        "loop": {
-          "start": 11.516,
-          "length": 8.551,
-          "score": 0.693,
-          "full": "data/sounds/calm_3_full.mp3"
-        },
-        "ig_lufs": null,
-        "ig_ok": false,
-        "ig_error": "Unsupported get request. Object with ID '907167519912089' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at ht"
-      }
-    ]
-  },
-  "last_search": []
+ "ratio_db": 14,
+ "calibrated": false,
+ "families": {
+  "tense": [
+   {
+    "n": 1,
+    "main": true,
+    "title": "Brano 1",
+    "artist": "",
+    "ig_audio_id": "1062166318698739",
+    "link": "https://www.instagram.com/reels/audio/1062166318698739",
+    "mp3": "data/sounds/tense_1.flac",
+    "mp3_lufs": -16.0,
+    "loop": {
+     "start": 5.367,
+     "length": 10.414,
+     "score": 0.859,
+     "full": "data/sounds/tense_1_full.mp3"
+    },
+    "ig_lufs": null,
+    "ig_ok": false,
+    "ig_error": "Unsupported get request. Object with ID '1062166318698739' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at h"
+   },
+   {
+    "n": 2,
+    "main": false,
+    "title": "Brano 2",
+    "artist": "",
+    "ig_audio_id": "2414515525733990",
+    "link": "https://www.instagram.com/reels/audio/2414515525733990",
+    "mp3": "data/sounds/tense_2.flac",
+    "mp3_lufs": -16.0,
+    "loop": {
+     "start": 3.571,
+     "length": 10.494,
+     "score": 0.783,
+     "full": "data/sounds/tense_2_full.mp3"
+    },
+    "ig_lufs": null,
+    "ig_ok": false,
+    "ig_error": "Unsupported get request. Object with ID '2414515525733990' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at h"
+   },
+   {
+    "n": 3,
+    "main": false,
+    "title": "Brano 3",
+    "artist": "",
+    "ig_audio_id": "697184999799413",
+    "link": "https://www.instagram.com/reels/audio/697184999799413",
+    "mp3": "data/sounds/tense_3.flac",
+    "mp3_lufs": -16.0,
+    "loop": {
+     "start": 0.456,
+     "length": 12.468,
+     "score": 0.922,
+     "full": "data/sounds/tense_3_full.mp3"
+    },
+    "ig_lufs": null,
+    "ig_ok": false,
+    "ig_error": "Unsupported get request. Object with ID '697184999799413' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at ht"
+   }
+  ],
+  "fun": [
+   {
+    "n": 4,
+    "main": true,
+    "title": "Brano 4",
+    "artist": "",
+    "ig_audio_id": "1887584382592598",
+    "link": "https://www.instagram.com/reels/audio/1887584382592598",
+    "mp3": "data/sounds/fun_1.flac",
+    "mp3_lufs": -16.0,
+    "loop": {
+     "start": 0.705,
+     "length": 9.285,
+     "score": 0.925,
+     "full": "data/sounds/fun_1_full.mp3"
+    },
+    "ig_lufs": null,
+    "ig_ok": false,
+    "ig_error": "Unsupported get request. Object with ID '1887584382592598' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at h"
+   },
+   {
+    "n": 5,
+    "main": false,
+    "title": "Brano 5",
+    "artist": "",
+    "ig_audio_id": "1601256745033437",
+    "link": "https://www.instagram.com/reels/audio/1601256745033437",
+    "mp3": "data/sounds/fun_2.flac",
+    "mp3_lufs": -16.0,
+    "loop": {
+     "start": 8.048,
+     "length": 9.556,
+     "score": 0.819,
+     "full": "data/sounds/fun_2_full.mp3"
+    },
+    "ig_lufs": null,
+    "ig_ok": false,
+    "ig_error": "Unsupported get request. Object with ID '1601256745033437' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at h"
+   }
+  ],
+  "calm": [
+   {
+    "n": 6,
+    "main": true,
+    "title": "Brano 6",
+    "artist": "",
+    "ig_audio_id": "1298211738397900",
+    "link": "https://www.instagram.com/reels/audio/1298211738397900",
+    "mp3": "data/sounds/calm_1.flac",
+    "mp3_lufs": -16.0,
+    "loop": {
+     "start": 42.284,
+     "length": 18.12,
+     "score": 0.99,
+     "full": "data/sounds/calm_1_full.mp3"
+    },
+    "ig_lufs": null,
+    "ig_ok": false,
+    "ig_error": "Unsupported get request. Object with ID '1298211738397900' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at h"
+   },
+   {
+    "n": 7,
+    "main": false,
+    "title": "Brano 7",
+    "artist": "",
+    "ig_audio_id": "2703711453134684",
+    "link": "https://www.instagram.com/reels/audio/2703711453134684",
+    "mp3": "data/sounds/calm_2.flac",
+    "mp3_lufs": -16.0,
+    "loop": {
+     "start": 8.591,
+     "length": 6.861,
+     "score": 0.684,
+     "full": "data/sounds/calm_2_full.mp3"
+    },
+    "ig_lufs": null,
+    "ig_ok": false,
+    "ig_error": "Unsupported get request. Object with ID '2703711453134684' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at h"
+   },
+   {
+    "n": 8,
+    "main": false,
+    "title": "Brano 8",
+    "artist": "",
+    "ig_audio_id": "907167519912089",
+    "link": "https://www.instagram.com/reels/audio/907167519912089",
+    "mp3": "data/sounds/calm_3.flac",
+    "mp3_lufs": -16.0,
+    "loop": {
+     "start": 23.177,
+     "length": 9.056,
+     "score": 0.995,
+     "full": "data/sounds/calm_3_full.mp3"
+    },
+    "ig_lufs": null,
+    "ig_ok": false,
+    "ig_error": "Unsupported get request. Object with ID '907167519912089' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at ht"
+   }
+  ]
+ },
+ "last_search": []
 }

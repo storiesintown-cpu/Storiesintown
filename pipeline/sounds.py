@@ -262,7 +262,7 @@ def loop_score(x, sr, st, L, w=2.0):
     return float(np.corrcoef(a.ravel()[:m], b.ravel()[:m])[0, 1])
 
 
-def best_loop(path, max_end=None, search=24.0):
+def best_loop(path, max_end=None, search=24.0, max_len=20.0, len_penalty=0.004):
     """The most seamless loop among whole-bar lengths (6-20 s) starting on a beat in the song's first seconds.
     max_end: the loop must end before this second (e.g. an instrumental intro before the singing starts)."""
     st0, L0 = find_loop(path)
@@ -270,19 +270,19 @@ def best_loop(path, max_end=None, search=24.0):
     beat = L0 / (4 * min((4, 8, 16), key=lambda k: abs(L0 / k / 4 - 0.5)))  # find_loop's length is 4/8/16 bars
     best = (-2.0, st0, L0)
     limit = (max_end or search)
-    for k in (8, 12, 16, 24, 32, 48):  # beats
+    for k in (8, 12, 16, 24, 32, 48, 64):  # beats
         L = k * beat
-        if not 6.0 <= L <= 20.0: continue
+        if not 6.0 <= L <= max_len: continue
         j = 0
         while True:
             st = st0 + j * beat; j += 1
             if st + L > limit or st > search: break
-            sc = loop_score(x, sr, st, L) - 0.004 * abs(L - 12) - 0.002 * st
+            sc = loop_score(x, sr, st, L) - len_penalty * abs(L - 12) - 0.002 * st
             if sc > best[0]: best = (sc, st, L)
     return round(float(best[1]), 3), round(float(best[2]), 3), round(float(best[0]), 3)
 
 
-def make_loop(src, dst, start, length, xf=0.25):
+def make_loop(src, dst, start, length, xf=0.4, dip=0.08, dip_gain=0.7, target_lufs=-16.0):
     """The loop segment, its tail crossfaded into its head so the repeat has no seam (stereo, 44.1 kHz)."""
     import numpy as np
     sr = 44100
@@ -295,6 +295,19 @@ def make_loop(src, dst, start, length, xf=0.25):
     if k > 0:
         t = np.linspace(0, 1, k, dtype=np.float32)[:, None]
         out[:k] = x[:k] * np.sqrt(t) + x[n:n + k] * np.sqrt(1 - t)   # equal-power crossfade of tail into head
+    d = int(dip * sr)   # a short, light volume dip at the seam (fade out / fade in) so the repeat never clicks
+    if d > 0 and len(out) > 2 * d:
+        c = (1 - np.cos(np.linspace(0, np.pi, d, dtype=np.float32))) / 2
+        out[:d] *= (dip_gain + (1 - dip_gain) * c)[:, None]
+        out[-d:] *= (dip_gain + (1 - dip_gain) * c[::-1])[:, None]
+    if target_lufs is not None:   # every loop at the same loudness (the quiet ones come up)
+        tmp = dst + ".tmp.wav"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "2", "-i", "-", tmp],
+                       input=out.tobytes(), check=True)
+        g = 10 ** ((target_lufs - lufs(tmp)) / 20); os.remove(tmp)
+        out = out * g
+        pk = np.abs(out).max()
+        if pk > 0.95: out *= 0.95 / pk
     p = subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "2", "-i", "-",
                         "-c:a", "flac", dst], input=out.tobytes(), check=True)   # flac: no encoder gap, loops seamlessly
     return dst
@@ -385,3 +398,31 @@ def ig_simulation(video, entry, out):
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", out],
                    check=True, timeout=600)
     return out, conf
+
+
+def free_loop(path, max_end=None, search=60.0, min_len=8.0, max_len=30.0, w=2.0, top=40):
+    """Beat-free loop search for ambient tracks where the beat grid is unreliable: every (start, length) pair on a
+    ~12 ms grid, scored by spectral similarity over w seconds after the seam, then refined with loop_score."""
+    import numpy as np
+    x, sr = _pcm(path, seconds=(max_end or search) + max_len + w + 1)
+    h = 512
+    S = _logspec(x, 2048, h); S = S - S.mean(1, keepdims=True); S /= (np.linalg.norm(S, axis=1, keepdims=True) + 1e-9)
+    T = len(S); fps = sr / h; W = int(w * fps)
+    limit = (max_end or (search + max_len))
+    cands = []
+    for l in range(int(min_len * fps), int(max_len * fps) + 1):
+        n = T - l
+        if n <= W: break
+        sim = np.einsum("ij,ij->i", S[:n], S[l:l + n])
+        c = np.convolve(sim, np.ones(W) / W, "valid")   # mean similarity over the w s after the seam
+        ends = (np.arange(len(c)) + l) / fps
+        c[(ends > limit - w) | (np.arange(len(c)) / fps > search)] = -9
+        i = int(c.argmax()); cands.append((float(c[i]), i / fps, l / fps))
+    cands.sort(reverse=True)
+    best = (-2, 0, 0)
+    for _, st, L in cands[:top]:
+        for dst in (-0.02, 0, 0.02):
+            for dl in (-0.03, -0.015, 0, 0.015, 0.03):
+                sc = loop_score(x, sr, max(0, st + dst), L + dl, w)
+                if sc > best[0]: best = (sc, max(0, st + dst), L + dl)
+    return round(best[1], 3), round(best[2], 3), round(best[0], 3)
