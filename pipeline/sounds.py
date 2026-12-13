@@ -290,7 +290,7 @@ def best_loop(path, max_end=None, search=24.0, max_len=20.0, len_penalty=0.004):
     return round(float(best[1]), 3), round(float(best[2]), 3), round(float(best[0]), 3)
 
 
-def make_loop(src, dst, start, length, xf=0.4, dip=0.08, dip_gain=0.7, target_lufs=-16.0):
+def make_loop(src, dst, start, length, xf=0.4, dip=0.22, dip_gain=0.6, target_lufs=-16.0):
     """The loop segment, its tail crossfaded into its head so the repeat has no seam (stereo, 44.1 kHz)."""
     import numpy as np
     sr = 44100
