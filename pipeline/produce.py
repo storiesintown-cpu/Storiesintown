@@ -40,7 +40,7 @@ def render_job(job, seed=0):
 
 def demos(path, job):
     """Until the music level is confirmed (/livello): 3 YouTube levels and the Instagram simulation of this video."""
-    from . import sounds
+    from . import sounds, telegram
     if sounds.load().get("calibrated"): return
     fam, e = sounds.pick(job["meta"], job["part"])
     import subprocess
