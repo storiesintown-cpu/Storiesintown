@@ -1,0 +1,1374 @@
+{
+  "id": "S0032",
+  "engine": "kit",
+  "rule": "In this town, the first star you see at night grants one wish, but somebody else in town gets the exact opposite.",
+  "title": "In this town, every wish gives someone else the opposite",
+  "description": "The first star grants your wish, but somebody else in town gets the exact opposite. I finally made one, for the grumpiest lady on my street.",
+  "hashtags": [
+    "#wish",
+    "#stars",
+    "#neighbor",
+    "#friendship",
+    "#fantasy",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, Every Wish Gives Someone The Opposite",
+        "rule": "In this town, the first star you see at night grants one wish, but somebody else in town gets the exact opposite.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "holloway": {
+            "build": "adult",
+            "shirt": "#6d597a",
+            "front": "buttons",
+            "frontAcc": "#e5989b",
+            "pants": "#355070",
+            "shoes": "#3d3d3d",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#d9d9d9",
+            "faceStyle": {
+              "glasses": "#355070"
+            }
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "jeweler": {
+            "preset": "jeweler"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty",
+            "1980"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "calm",
+        "voices": {
+          "holloway": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, the first star you see at night grants one wish. But somebody else in town gets the exact opposite.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Wish to be taller? Somebody across town shrinks. Wish for cake? Somebody's cake vanishes.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Wish to win the race? Somebody trips. It's fair. It's also why nobody here likes wishing.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen eighty, the jeweler wished to be rich. The mayor woke up with one coin.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "So here, people close their curtains at sunset. Nobody looks up. Just in case.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I look up every night. I've never wished once. I just like the stars.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "My neighbour, Mrs. Holloway, is the grumpiest person in town. She yells at my bike.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Get off my grass, you little goblin.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "holloway",
+            "emotion": "angry"
+          },
+          {
+            "text": "Nobody visits her. For years. On her birthday she ate a cake alone on her steps.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Tonight, the first star came out. I looked up. And for the first time, I wished.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "I wish Mrs. Holloway had a friend.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "whisper"
+          },
+          {
+            "text": "Sparkles. The star blinked twice. And somewhere in town, somebody was about to lose one.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "I checked everyone. The baker, the mayor, the kids. All fine.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "The next morning, someone knocked. Mrs. Holloway. Holding a cake. Smiling. It looked painful for her.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "You. Goblin. Want some cake?",
+            "mood": "love",
+            "pause": 0.1,
+            "speaker": "holloway",
+            "emotion": "happy"
+          },
+          {
+            "text": "Yes, please.",
+            "mood": "love",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "happy"
+          },
+          {
+            "text": "We're friends now. And the opposite? I found out who lost a friend.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Me. My bike rolled down the hill that morning and never came back. We were very close. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "dusk",
+          "extras": 3
+        },
+        {
+          "at": "the first star you see",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "wow",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "star",
+              "on": [
+                0,
+                10,
+                -6
+              ],
+              "color": "#fff3b0"
+            }
+          ]
+        },
+        {
+          "at": "grants one wish",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "love",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "wish",
+              "on": "folk1",
+              "part": "above",
+              "color": "#fff3b0"
+            }
+          ]
+        },
+        {
+          "at": "somebody else in town",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Wish to be taller",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "grow",
+              "at": "taller",
+              "on": "folk3",
+              "amount": 1.3,
+              "dur": 0.8
+            }
+          ]
+        },
+        {
+          "at": "Somebody across town shrinks",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk4",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "shrink",
+              "at": "shrinks",
+              "on": "folk4",
+              "amount": 0.6,
+              "dur": 0.8
+            }
+          ]
+        },
+        {
+          "at": "Wish for cake",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "happy",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "id": "c1",
+              "appear": "cake",
+              "hold": "folk5"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "cake",
+              "on": "prop:c1"
+            }
+          ]
+        },
+        {
+          "at": "Somebody's cake vanishes",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "smile",
+              "do": "hold",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "vanishes",
+                  "face": "gasp",
+                  "do": "shock"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "id": "c2",
+              "hold": "folk6",
+              "vanish": "vanishes"
+            }
+          ],
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "vanishes",
+              "on": "prop:c2"
+            }
+          ]
+        },
+        {
+          "at": "Wish to win the race",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk7",
+              "face": "laugh",
+              "do": "idle",
+              "at": "left",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "race",
+              "on": "folk7"
+            }
+          ]
+        },
+        {
+          "at": "Somebody trips",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk8",
+              "face": "gasp",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "It's fair",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk9",
+              "face": "meh",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "nobody here likes wishing",
+          "place": "plaza",
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "high"
+          },
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "meh",
+            "do": "no"
+          }
+        },
+        {
+          "at": "In nineteen eighty",
+          "place": "jewelIn",
+          "cast": [
+            {
+              "who": "jeweler",
+              "face": "laugh",
+              "do": "cheer",
+              "at": "counter"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "kind": "bag",
+              "at": [
+                1.5,
+                1.5
+              ],
+              "text": [
+                "$$$"
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "rich",
+              "on": "jeweler",
+              "part": "above",
+              "color": "#f4c430"
+            }
+          ]
+        },
+        {
+          "at": "The mayor woke up",
+          "place": "office",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "sad",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "kind": "coin",
+              "hold": "mayor"
+            }
+          ]
+        },
+        {
+          "at": "close their curtains",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk10",
+              "face": "worried",
+              "do": "walk",
+              "at": "left",
+              "to": "right",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "move": "follow"
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Nobody looks up",
+          "place": "plaza",
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "sky": "dusk",
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "worried",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "Just in case",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk11",
+              "face": "worried",
+              "do": "sneak",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "And me?",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "zoom"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I look up every night",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "night",
+              "on": [
+                0,
+                9,
+                -5
+              ],
+              "color": "#fff3b0"
+            }
+          ]
+        },
+        {
+          "at": "I've never wished once",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I just like the stars",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "love",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "stars",
+              "on": "me",
+              "part": "above",
+              "color": "#fff3b0"
+            }
+          ]
+        },
+        {
+          "at": "My neighbour, Mrs. Holloway",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "holloway",
+              "face": "angry",
+              "do": "hips",
+              "at": "door"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "the grumpiest person",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "holloway",
+              "face": "angry",
+              "do": "angry",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "holloway"
+            ]
+          }
+        },
+        {
+          "at": "She yells at my bike",
+          "place": "street",
+          "cast": [
+            {
+              "who": "holloway",
+              "face": "shout",
+              "do": "point",
+              "at": "left",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "props": [
+            {
+              "kind": "bike",
+              "at": [
+                3.5,
+                1.5
+              ],
+              "ry": 90
+            }
+          ]
+        },
+        {
+          "at": "Get off my grass",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "holloway",
+              "face": "shout",
+              "do": "point",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "goblin",
+                  "face": "angry",
+                  "do": "fist"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "on": [
+              "holloway"
+            ]
+          }
+        },
+        {
+          "at": "Nobody visits her",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "holloway",
+              "face": "sad",
+              "do": "idle",
+              "at": "door"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "high"
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "For years",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "holloway",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "On her birthday",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "holloway",
+              "face": "sad",
+              "do": "sit",
+              "at": "door"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "holloway"
+            }
+          ]
+        },
+        {
+          "at": "ate a cake alone",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "holloway",
+              "face": "cry",
+              "do": "eat",
+              "at": "door",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "holloway"
+            }
+          ]
+        },
+        {
+          "at": "Tonight, the first star",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "star",
+              "on": [
+                0,
+                10,
+                -6
+              ],
+              "color": "#fff3b0"
+            }
+          ]
+        },
+        {
+          "at": "I looked up",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "for the first time",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I wish Mrs. Holloway",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "love",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 10,
+            "move": "push",
+            "speed": 0.7
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "friend",
+              "on": "me",
+              "part": "above",
+              "color": "#fff3b0"
+            }
+          ]
+        },
+        {
+          "at": "Sparkles.",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "night",
+          "whoosh": true,
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "Sparkles",
+              "on": [
+                0,
+                10,
+                -6
+              ],
+              "color": "#fff3b0",
+              "n": 40,
+              "size": 1.6
+            }
+          ]
+        },
+        {
+          "at": "The star blinked twice",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "push",
+            "on": [
+              "me"
+            ],
+            "speed": 1.6
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "flash",
+              "at": "blinked",
+              "amount": 0.3
+            },
+            {
+              "type": "flash",
+              "at": "twice",
+              "amount": 0.3
+            }
+          ]
+        },
+        {
+          "at": "somebody was about to lose",
+          "place": "street",
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "high"
+          },
+          "sky": "night",
+          "extras": 2
+        },
+        {
+          "at": "I checked everyone",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "talk",
+              "at": "left",
+              "look": "baker"
+            },
+            {
+              "who": "baker",
+              "face": "happy",
+              "do": "wave",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "the mayor",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "the kids",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk12",
+              "face": "laugh",
+              "do": "jump",
+              "at": "left"
+            },
+            {
+              "who": "folk13",
+              "face": "laugh",
+              "do": "cheer",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "All fine",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "think",
+              "do": "think",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "question",
+              "at": "fine",
+              "on": "me"
+            }
+          ]
+        },
+        {
+          "at": "someone knocked",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "idle",
+              "at": "door",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "morning",
+          "sfx": [
+            {
+              "at": "knocked",
+              "s": "knock"
+            }
+          ]
+        },
+        {
+          "at": "Holding a cake",
+          "place": "home",
+          "cast": [
+            {
+              "who": "holloway",
+              "face": "meh",
+              "do": "present",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "morning",
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "holloway"
+            }
+          ]
+        },
+        {
+          "at": "Smiling.",
+          "place": "home",
+          "cast": [
+            {
+              "who": "holloway",
+              "face": "smile",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "holloway"
+            ]
+          },
+          "sky": "morning",
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "holloway"
+            }
+          ]
+        },
+        {
+          "at": "It looked painful",
+          "place": "home",
+          "cast": [
+            {
+              "who": "holloway",
+              "face": "sheepish",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15,
+            "move": "push"
+          },
+          "sky": "morning"
+        },
+        {
+          "at": "You. Goblin.",
+          "place": "home",
+          "cast": [
+            {
+              "who": "holloway",
+              "face": "grin",
+              "do": "present",
+              "at": "right",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "idle",
+              "at": "left",
+              "look": "holloway"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "morning",
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "holloway"
+            }
+          ]
+        },
+        {
+          "at": "Yes, please",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "nod",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "me"
+            ]
+          },
+          "sky": "morning"
+        },
+        {
+          "at": "We're friends now",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "holloway",
+              "face": "laugh",
+              "do": "eat",
+              "at": "left"
+            },
+            {
+              "who": "me",
+              "face": "laugh",
+              "do": "eat",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "holloway"
+            },
+            {
+              "kind": "cake",
+              "hold": "me",
+              "s": 0.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "friends",
+              "on": "holloway",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "And the opposite?",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "me",
+              "face": "think",
+              "do": "think",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "My bike rolled down the hill",
+          "place": "field",
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "whoosh": true,
+          "props": [
+            {
+              "kind": "bike",
+              "id": "bk",
+              "at": [
+                0,
+                0
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "rolled",
+              "on": "prop:bk"
+            }
+          ]
+        },
+        {
+          "at": "never came back",
+          "place": "field",
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "high"
+          },
+          "props": [
+            {
+              "kind": "bike",
+              "id": "bk",
+              "at": [
+                0,
+                -4
+              ],
+              "vanish": "back",
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "back",
+              "on": "prop:bk"
+            }
+          ]
+        },
+        {
+          "at": "We were very close",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "cry",
+              "do": "cry",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "zoom"
+          }
+        }
+      ]
+    }
+  ]
+}
