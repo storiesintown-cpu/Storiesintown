@@ -52,7 +52,9 @@
       "discarded": false
     },
     "S0009": {
-      "published": [],
+      "published": [
+        1
+      ],
       "discarded": false
     },
     "S0010": {
@@ -185,16 +187,6 @@
       "title": "In this town, jokes are medicine",
       "created": "2026-12-12T19:36:23+00:00",
       "clean": false
-    },
-    {
-      "vid": "S0009_p1",
-      "story": "S0009",
-      "part": 1,
-      "seed": 0,
-      "message_id": 103,
-      "title": "In this town, nobody knows who the mayor is (Part 1/3)",
-      "created": "2026-12-12T22:57:54+00:00",
-      "clean": false
     }
   ],
   "produced": {
@@ -204,7 +196,7 @@
     "2026-12-11": 3,
     "2026-12-12": 3
   },
-  "telegram_offset": 444747979,
+  "telegram_offset": 444747980,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -531,6 +523,34 @@
       "t": "2026-12-12T22:57:54+00:00",
       "event": "produced",
       "vid": "S0009_p1"
+    },
+    {
+      "t": "2026-12-13T00:34:15+00:00",
+      "event": "published",
+      "vid": "S0009_p1",
+      "res": {
+        "youtube": {
+          "id": "L0uKSXKZ5yg",
+          "url": "https://youtube.com/shorts/L0uKSXKZ5yg",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18086695907361963",
+          "url": "https://www.instagram.com/reel/Dg3mW6Tx9eu/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment_error": "instagram comment: 400 {\"error\":{\"message\":\"This API call does not support the requested response format\",\"code\":20,\"type\":\"OAuthException\",\"error_subcode\":1772107,\"is_transient\":false,\"error_user_msg\":\"Il tuo commento su Instagram non è stato aggiunto.\",\"error_user_title\":\"Commento di Instagram non"
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7718579841469171734",
+          "url": "",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX"
+        }
+      }
     }
   ]
 }
