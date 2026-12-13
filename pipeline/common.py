@@ -21,7 +21,14 @@ def save(path, obj):
     os.replace(tmp, path)
 
 def config(): return load(os.path.join(ROOT, "config.json"), {})
-def state(): return load(os.path.join(DATA, "state.json"), {})
+def state():
+    s = load(os.path.join(DATA, "state.json"), {})
+    # self-heal: a part already published/discarded can't still be waiting (a concurrent save may have put it back)
+    done = {f"{sid}_p{n}" for sid, x in s.get("stories", {}).items() for n in x.get("published", [])}
+    gone = {sid for sid, x in s.get("stories", {}).items() if x.get("discarded")}
+    if s.get("pending"):
+        s["pending"] = [q for q in s["pending"] if q["vid"] not in done and q.get("story") not in gone]
+    return s
 def save_state(s): save(os.path.join(DATA, "state.json"), s)
 
 def fresh_state():

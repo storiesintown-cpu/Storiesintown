@@ -62,7 +62,8 @@ def publish(item, st):
                 ig_comment(r["id"], ig["comment"], cfg); r["comment"] = True
             except Exception as ce:
                 r["comment_error"] = str(ce)[:300]; print("instagram comment:", ce)
-                notes.append("💬 Instagram: commento con gli hashtag non riuscito. Commenta a mano:\n" + ig["comment"])
+                ig_comment_later(r["id"], ig["comment"], cfg)
+                notes.append("💬 Instagram ha rifiutato il commento immediato (filtro anti-spam): riprovo da solo tra 4 e 12 minuti.")
             notes.append(f"📸 Instagram: {r['url']}" + (f" (suono: {r['sound']['title']}, volume {r['sound']['audio_volume']}%)" if r.get("sound") else ""))
         except Exception as e:
             notes.append(f"⚠️ Instagram non riuscito: {e}"); traceback.print_exc()
@@ -91,6 +92,19 @@ def publish(item, st):
     if tt_comment:
         notes.append("💬 TikTok: appena è pubblico, commenta con:\n" + tt_comment)
     return res, notes, tt["caption"]
+
+def ig_comment_later(media_id, text, cfg):
+    """Instagram often rejects a hashtag-only comment posted seconds after the Reel (spam filter, subcode 1772107):
+    retry later, in the background, with a short line before the hashtags."""
+    import threading
+    def go():
+        from .publish_instagram import comment as ig_comment
+        for wait, t in ((240, text), (480, "Which part surprised you most? 👇\n\n" + text)):
+            time.sleep(wait)
+            try: ig_comment(media_id, t, cfg); telegram.send("💬 Instagram: commento con gli hashtag pubblicato."); return
+            except Exception as e: print("instagram comment retry:", e, flush=True)
+        telegram.send("💬 Instagram: il commento non passa il filtro. Commenta a mano:\n" + text)
+    threading.Thread(target=go, daemon=True).start()
 
 def handle_callback(cb, st):
     data = cb.get("data", ""); action, _, vid = data.partition(":")

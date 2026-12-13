@@ -47,9 +47,9 @@ def next_job(st=None, sts=None, only=None):
         if ss["discarded"]: continue
         n = len(story["parts"])
         nxt = len(ss["published"]) + 1
+        while nxt <= n and C.video_id(sid, nxt) in busy:
+            nxt += 1  # this part is waiting (or about to be published by hand): a series goes on with its next part
         if nxt > n: continue
-        if C.video_id(sid, nxt) in busy:
-            continue  # this part is already awaiting approval; try the next story
         if not ss["published"] and not ready(story):
             continue  # old format or not up to the current rules: waits for the writer to redo it
         prev = [story["parts"][i] for i in range(nxt - 1)]

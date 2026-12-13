@@ -58,17 +58,66 @@ def demos(path, job):
             telegram.send_clip(r[0], f"Instagram (simulazione) · suono «{e.get('title')}» al {r[1]['audio_volume']}% sotto la voce al 100%, "
                                      f"livello attuale {sounds.load()['ratio_db']:g} dB. Instagram non abbassa la musica quando si parla.")
 
-def run(local=False, force=False, story=None):
+def next_slot(cfg, within_h=4.0):
+    """The next fixed delivery time (config "slots", Italian time) within a few hours, as a UTC ISO string."""
+    import datetime as dt
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo(cfg.get("slots_tz", "Europe/Rome")); now = dt.datetime.now(tz)
+    for day in (0, 1):
+        for hm in sorted(cfg.get("slots", [])):
+            h, m = map(int, hm.split(":"))
+            t = (now + dt.timedelta(days=day)).replace(hour=h, minute=m, second=0, microsecond=0)
+            if now < t <= now + dt.timedelta(hours=within_h):
+                return t.astimezone(dt.timezone.utc).isoformat()
+    return None
+
+def send_bundle(b, job=None):
+    """Sends a finished video (and its notes) to Telegram; returns the message."""
+    from . import telegram
+    path, vid = b["path"], b["vid"]
+    msg = telegram.send_video(b["preview"], b["caption"], vid)
+    if b.get("clean") and job:
+        try: demos(path, job)
+        except Exception as ex: print("demos failed:", ex)
+    if os.path.exists(path + ".layout.txt"):  # layout errors the automatic fixes couldn't clear
+        try: telegram.send("⚠️ " + vid + ": possibili errori grafici rimasti (controlla questi momenti prima di approvare):\n" + open(path + ".layout.txt", encoding="utf-8").read()[:1500])
+        except Exception as e: print("layout notes not sent:", e)
+    if os.path.exists(path + ".notes.txt"):  # earshot's listening notes on the sound
+        try: telegram.send("👂 Earshot ha ascoltato " + vid + ":\n" + open(path + ".notes.txt", encoding="utf-8").read())
+        except Exception as e: print("notes not sent:", e)
+    return msg
+
+def deliver():
+    """Deliver job: waits for the fixed time, sends the held video, records its message."""
+    import json, time, datetime as dt
+    f = os.path.join(C.OUT, "outbox.json")
+    if not os.path.exists(f): print("nothing to deliver"); return
+    b = json.load(open(f))
+    wait = (dt.datetime.fromisoformat(b["send_at"]) - dt.datetime.now(dt.timezone.utc)).total_seconds()
+    st = C.fresh_state()
+    item = next((p for p in st.get("pending", []) if p["vid"] == b["vid"]), None)
+    if item is None: print("already handled"); return
+    if wait > 0: print(f"waiting {wait/60:.0f} min"); time.sleep(wait)
+    meta = C.stories().get(b["story"])
+    job = {"story": b["story"], "part": b["part"], "meta": meta, "data": meta["parts"][b["part"] - 1]} if meta else None
+    msg = send_bundle(b, job)
+    st = C.fresh_state()
+    for p in st.get("pending", []):
+        if p["vid"] == b["vid"]: p["message_id"] = msg["message_id"]; p.pop("send_at", None)
+    C.save_state(st)
+
+def run(local=False, force=False, story=None, scheduled=False):
     cfg, st = C.config(), C.state()
     # 1) keep the story queue filled (only if an API key is configured)
     if os.environ.get("ANTHROPIC_API_KEY") and planner.queued_videos(st) < cfg.get("min_queued_videos", 4):
         writer.write_api(cfg.get("write_batch", 3))
     # 2) limits
     made_today = st.setdefault("produced", {}).get(C.today(), 0)
-    if not force and made_today >= cfg.get("videos_per_day", 1):
+    if not force and not scheduled and made_today >= cfg.get("videos_per_day", 1):
         print("daily limit reached"); return
     if not force and len(st.get("pending", [])) >= cfg.get("max_pending", 2):
         print("waiting for approvals"); return
+    send_at = next_slot(cfg) if scheduled else None
     job = planner.next_job(st, only=story)
     if not job and story:  # a 🔁 may have been saved a moment after this run started: read the state again
         import time; time.sleep(20); st = C.fresh_state(); job = planner.next_job(st, only=story)
@@ -96,22 +145,20 @@ def run(local=False, force=False, story=None):
                     else "nostra musica (nessun suono impostato per questa famiglia: /suoni)"))
         except Exception as ex:
             print("preview mix failed:", ex); preview = path
-    msg = telegram.send_video(preview, caption(job, 0) + note, vid)
-    if clean:
-        try: demos(path, job)
-        except Exception as ex: print("demos failed:", ex)
-    if os.path.exists(path + ".layout.txt"):  # layout errors the automatic fixes couldn't clear
-        try: telegram.send("⚠️ " + vid + ": possibili errori grafici rimasti (controlla questi momenti prima di approvare):\n" + open(path + ".layout.txt", encoding="utf-8").read()[:1500])
-        except Exception as e: print("layout notes not sent:", e)
-    if os.path.exists(path + ".notes.txt"):  # earshot's listening notes on the sound
-        try: telegram.send("👂 Earshot ha ascoltato " + vid + ":\n" + open(path + ".notes.txt", encoding="utf-8").read())
-        except Exception as e: print("notes not sent:", e)
+    bundle = {"vid": vid, "story": job["story"], "part": job["part"], "path": path, "preview": preview,
+              "caption": caption(job, 0) + note, "clean": clean, "send_at": send_at}
+    msg = {"message_id": None}
+    if send_at:  # scheduled run: the deliver job sends it at the fixed time
+        import json
+        json.dump(bundle, open(os.path.join(C.OUT, "outbox.json"), "w"))
+    else:
+        msg = send_bundle(bundle, job)
     st = C.fresh_state()  # the listener may have published or discarded things during the render
     made_today = st.setdefault("produced", {}).get(C.today(), 0)
     st.setdefault("pending", [])
     st["pending"].append({"vid": vid, "story": job["story"], "part": job["part"], "seed": 0,
                           "message_id": msg["message_id"], "title": title_for(job), "created": C.now(),
-                          "clean": clean})
+                          "clean": clean, **({"send_at": send_at} if send_at else {})})
     st["produced"][C.today()] = made_today + 1
     st.setdefault("log", []).append({"t": C.now(), "event": "produced", "vid": vid})
     C.save_state(st)
@@ -120,5 +167,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--local", action="store_true"); ap.add_argument("--force", action="store_true")
     ap.add_argument("--story", default=None)
+    ap.add_argument("--scheduled", action="store_true"); ap.add_argument("--deliver", action="store_true")
     a = ap.parse_args()
-    run(local=a.local, force=a.force, story=a.story)
+    if a.deliver: deliver()
+    else: run(local=a.local, force=a.force, story=a.story, scheduled=a.scheduled)
