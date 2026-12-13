@@ -123,14 +123,26 @@
       "discarded": false
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "vid": "S0009_p3",
+      "story": "S0009",
+      "part": 3,
+      "seed": 0,
+      "message_id": null,
+      "title": "In this town, nobody knows who the mayor is (Part 3/3)",
+      "created": "2026-12-13T18:00:30+00:00",
+      "clean": true,
+      "send_at": "2026-12-13T18:00:00+00:00"
+    }
+  ],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
     "2026-12-10": 4,
     "2026-12-11": 3,
     "2026-12-12": 3,
-    "2026-12-13": 1
+    "2026-12-13": 2
   },
   "telegram_offset": 444747981,
   "log": [
@@ -520,6 +532,11 @@
           "status": "PROCESSING"
         }
       }
+    },
+    {
+      "t": "2026-12-13T18:00:30+00:00",
+      "event": "produced",
+      "vid": "S0009_p3"
     }
   ]
 }
