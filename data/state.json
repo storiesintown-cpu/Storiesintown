@@ -126,14 +126,26 @@
       "discarded": false
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "vid": "S0026_p1",
+      "story": "S0026",
+      "part": 1,
+      "seed": 0,
+      "message_id": 123,
+      "title": "In this town, your sword shows how brave you are",
+      "created": "2026-12-14T13:42:26+00:00",
+      "clean": true
+    }
+  ],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
     "2026-12-10": 4,
     "2026-12-11": 3,
     "2026-12-12": 3,
-    "2026-12-13": 3
+    "2026-12-13": 3,
+    "2026-12-14": 1
   },
   "telegram_offset": 444747984,
   "log": [
@@ -589,6 +601,11 @@
           "status": "SEND_TO_USER_INBOX"
         }
       }
+    },
+    {
+      "t": "2026-12-14T13:42:26+00:00",
+      "event": "produced",
+      "vid": "S0026_p1"
     }
   ]
 }
