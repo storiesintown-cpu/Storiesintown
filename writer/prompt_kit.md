@@ -144,6 +144,12 @@ Load `stories-in-town` (channel rules), `short-drama-hook-engineering` (hooks an
 brief on length or file format, this brief wins: the engine needs these exact formats, and every video must pass one minute.
 Series parts get a "PART x/y" label on screen automatically: don't add it yourself.
 
+## Allowed actions and faces (the render stops on anything else)
+
+- `do` must be one of: angry, bow, carry, cheer, clap, cry, dance, draw, drawDesk, eat, facepalm, fall, fist, float, hips, hold, hug, idle, jump, kick, laugh, look, no, nod, point, pointL, pointUp, present, rub, scared, shock, shrug, sit, sleep, sneak, stretch, talk, think, throw, wave, waveL.
+- `face` must be one of: angry, blink, cry, determined, evil, gasp, grin, happy, laugh, love, meh, proud, sad, scared, sheepish, shout, sleepy, smile, smug, talk, tongue, worried, wow.
+- Walking is not an action: keep `do` (e.g. "idle", "talk", "carry") and use `"to": "<mark>"` with `"move": "walk"` (or "run", "sneak").
+
 ## Layout check
 
 `python -m pipeline.validate --fix data/stories/<id>.json` runs the engine's audit, moves people off furniture / out of each

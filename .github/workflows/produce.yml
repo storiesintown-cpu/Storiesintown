@@ -10,6 +10,10 @@ on:
         description: "Facoltativo: id della storia da produrre subito (es. S0011)"
         required: false
         default: ""
+      scheduled:
+        description: "Avviato dal bot per un orario fisso (lo consegna a quell'ora)"
+        required: false
+        default: "false"
 permissions:
   contents: write
 jobs:
@@ -25,12 +29,24 @@ jobs:
         with: { python-version: "3.12" }
       - name: Anything to do?
         id: check
+        env:
+          EVENT: ${{ github.event_name }}
         run: |
           python - <<'EOF' >> "$GITHUB_OUTPUT"
           import json
           from pipeline import common as C
+          import os, datetime as dt
+          from zoneinfo import ZoneInfo
           c = C.config(); s = C.state()   # state() drops stale waiting items
           busy = len(s.get("pending", [])) >= c.get("max_pending", 2)
+          if os.environ.get("EVENT") == "schedule":   # backup timer: skip if the bot already started this slot
+              from pipeline.produce import next_slot
+              ns = next_slot(c)
+              if ns:
+                  k = dt.datetime.fromisoformat(ns).astimezone(ZoneInfo(c.get("slots_tz", "Europe/Rome"))).strftime("%Y-%m-%d %H:%M")
+                  busy = busy or k in s.get("slot_runs", {})
+              else:
+                  busy = True
           print("go=" + ("no" if busy else "yes"))
           EOF
       - uses: actions/setup-node@v4
@@ -62,12 +78,12 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python -m pipeline.produce ${{ github.event_name == 'workflow_dispatch' && '--force' || '--scheduled' }} ${{ inputs.story && format('--story {0}', inputs.story) || '' }}
+        run: python -m pipeline.produce ${{ (github.event_name == 'schedule' || inputs.scheduled == 'true') && '--scheduled' || '--force' }} ${{ inputs.story && format('--story {0}', inputs.story) || '' }}
       - name: Save state
         if: always() && (steps.check.outputs.go == 'yes' || github.event_name == 'workflow_dispatch')
         run: bash scripts/commit_state.sh
       - name: Keep the video for the deliver job
-        if: steps.check.outputs.go == 'yes' && github.event_name == 'schedule'
+        if: steps.check.outputs.go == 'yes' && (github.event_name == 'schedule' || inputs.scheduled == 'true')
         uses: actions/upload-artifact@v4
         with:
           name: outbox
@@ -81,7 +97,7 @@ jobs:
   deliver:
     # Waits until the fixed time without holding the "pipeline" lock, so 🔁 and /nuovo are never blocked.
     needs: produce
-    if: github.event_name == 'schedule'
+    if: github.event_name == 'schedule' || inputs.scheduled == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:

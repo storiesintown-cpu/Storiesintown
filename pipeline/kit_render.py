@@ -25,6 +25,54 @@ def external(part):
     fam = next((f for f in ("tense", "calm", "fun") if str(m).startswith(f)), None) or sounds.family_of({"parts": [part]}, 1)
     return sounds.pick({"id": "x", "parts": [part]}, 1)[1] is not None   # any family falls back to "normale" main
 
+def _js_keys(fname, start):
+    """Top-level keys of a JS object literal in the kit's library (the engine's own list of actions / faces)."""
+    import re
+    src = open(os.path.join(KIT, "assets", "starter", "assets", "lib", fname), encoding="utf-8").read()
+    i = src.index(start); i = src.index("{", i); d = 0
+    for j in range(i, len(src)):
+        d += src[j] == "{"; d -= src[j] == "}"
+        if d == 0: break
+    body = src[i + 1:j]; keys, d = [], 0
+    for m in re.finditer(r"[{}]|(?:^|,|\n)\s*([A-Za-z_]+)\s*[:(]", body):
+        t = m.group(0)
+        if t == "{": d += 1
+        elif t == "}": d -= 1
+        elif d == 0 and m.group(1): keys.append(m.group(1))
+    return set(keys)
+
+ALIAS_DO = {"walk": "idle", "run": "idle", "stand": "idle", "move": "idle", "wait": "idle", "speak": "talk",
+            "shout": "angry", "yell": "angry", "scream": "scared", "panic": "scared", "gasp": "shock", "surprised": "shock",
+            "smile": "idle", "happy": "cheer", "celebrate": "cheer", "sad": "cry", "lie": "sleep", "fly": "float",
+            "punch": "fist", "grab": "hold", "give": "present", "show": "present", "wave_left": "waveL", "hide": "sneak"}
+ALIAS_FACE = {"neutral": "meh", "mad": "angry", "surprised": "wow", "shock": "gasp", "shocked": "gasp", "fear": "scared", "afraid": "scared", "confused": "worried", "excited": "wow", "bored": "meh", "tired": "sleepy", "embarrassed": "sheepish", "think": "meh", "thinking": "meh"}
+
+def sanitize(shots):
+    """Unknown actions/faces would stop the whole render after the voice step (e.g. "do": "walk"):
+    map them to the closest one the engine has, and say so in the log."""
+    try:
+        acts = _js_keys("t_auto.js", "const DO = (A.DO =")
+        faces = _js_keys("t_people.js", "const EXPR =")
+    except Exception as e:
+        print("sanitize skipped:", e); return shots
+    if not acts: return shots
+    fixed = []
+    def fix(x, sid):
+        d = x.get("do")
+        if d is not None and d not in acts:
+            x["do"] = ALIAS_DO.get(d, "idle") if ALIAS_DO.get(d, "idle") in acts else "idle"; fixed.append(f"{sid}: do {d}->{x['do']}")
+            if d in ("walk", "run") and x.get("to") and not x.get("move"): x["move"] = d
+        f = x.get("face")
+        if faces and f is not None and f not in faces:
+            nf = ALIAS_FACE.get(f); nf = nf if nf in faces else ("meh" if "meh" in faces else next(iter(faces)))
+            x["face"] = nf; fixed.append(f"{sid}: face {f}->{nf}")
+        for t in x.get("then", []) or []: fix(t, sid)
+    for sh in shots:
+        for c in sh.get("cast", []) or []:
+            if isinstance(c, dict): fix(c, sh.get("id", "?"))
+    if fixed: print("sanitized:", "; ".join(fixed))
+    return shots
+
 def prepare(part, proj, fake=False):
     """Creates the project folder and writes story.json / shots.json; with fake=True also builds with fake timing."""
     if os.path.exists(proj): shutil.rmtree(proj)
@@ -41,7 +89,7 @@ def prepare(part, proj, fake=False):
         if p.get("speaker"):
             p.pop("pitch", None)
     json.dump(story, open(os.path.join(proj, "story.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
-    json.dump(part["shots"], open(os.path.join(proj, "shots.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    json.dump(sanitize(json.loads(json.dumps(part["shots"]))), open(os.path.join(proj, "shots.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     if fake:
         run([sys.executable, "tools/timeline.py", "--fake"], proj, "timeline (fake)")
         run([sys.executable, "tools/build.py"], proj, "build")

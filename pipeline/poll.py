@@ -263,6 +263,29 @@ def handle(u, st, me):
     except Exception as e:
         traceback.print_exc(); telegram.send(f"⚠️ Errore: {e}")
 
+def check_slots():
+    """Starts the render for the next fixed Telegram time ("slots") early enough: GitHub's own timer can run
+    hours late, the listener is always on. One start per slot (data/state.json "slot_runs")."""
+    import datetime as dt
+    from zoneinfo import ZoneInfo
+    cfg = C.config(); slots = cfg.get("slots", [])
+    if not slots: return
+    tz = ZoneInfo(cfg.get("slots_tz", "Europe/Rome")); now = dt.datetime.now(tz)
+    lead = dt.timedelta(minutes=cfg.get("render_lead_min", 140))
+    for hm in slots:
+        h, m = map(int, hm.split(":"))
+        t = now.replace(hour=h, minute=m, second=0, microsecond=0)
+        if not (t - lead <= now < t - dt.timedelta(minutes=20)): continue
+        key = t.strftime("%Y-%m-%d %H:%M")
+        st = C.fresh_state()
+        if key in st.get("slot_runs", {}): return
+        st.setdefault("slot_runs", {})[key] = C.now()
+        st["slot_runs"] = dict(sorted(st["slot_runs"].items())[-12:])
+        C.save_state(st); C.commit_state()
+        ok = C.dispatch("produce.yml", scheduled="true")
+        print(f"slot {key}: render started" if ok else f"slot {key}: dispatch failed", flush=True)
+        return
+
 def listen(minutes):
     """Answers every press within a few seconds for `minutes`, saving the state after each one."""
     me = str(os.environ["TELEGRAM_CHAT_ID"]).strip()
@@ -270,6 +293,8 @@ def listen(minutes):
     off = C.fresh_state().get("telegram_offset", 0)
     print(f"listening for {minutes} min from offset {off}", flush=True)
     while time.time() < end:
+        try: check_slots()
+        except Exception as e: print("slot check failed:", e, flush=True)
         try:
             ups = telegram.updates(off, wait=50)
         except Exception as e:
