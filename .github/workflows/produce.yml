@@ -87,7 +87,7 @@ jobs:
         run: |
           python - <<'EOF'
           from pipeline import telegram
-          telegram.send("⚠️ Il rendering del video non è riuscito. Riprovo con /nuovo; se ricapita, avvisa Claude.")
+          telegram.send("⚠️ Il rendering del video non è riuscito. Premi /nuovo per riprovare; se ricapita, avvisa Claude.")
           EOF
       - name: Save state
         if: always() && (steps.check.outputs.go == 'yes' || github.event_name == 'workflow_dispatch')
