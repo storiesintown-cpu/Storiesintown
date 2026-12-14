@@ -1,0 +1,1491 @@
+{
+  "id": "S0035",
+  "engine": "kit",
+  "rule": "In this town, anyone can cast a spell, but every spell costs you one word, and you can never say it again.",
+  "title": "In this town, every spell costs you one word forever",
+  "description": "Anyone here can cast a spell, but each one takes a word away for good. Grandpa had eleven left, so I cast my first.",
+  "hashtags": [
+    "#magic",
+    "#spells",
+    "#grandpa",
+    "#fantasy",
+    "#animation",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, Every Spell Costs You One Word",
+        "rule": "In this town, anyone can cast a spell, but every spell costs you one word, and you can never say it again.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "ezra": {
+            "build": "adult",
+            "shirt": "#6a4c93",
+            "front": "buttons",
+            "frontAcc": "#ffca3a",
+            "pants": "#495057",
+            "shoes": "#3d3d3d",
+            "skin": "#c68642",
+            "hair": "short",
+            "hairColor": "#e9ecef",
+            "faceStyle": {
+              "mustache": "#e9ecef",
+              "glasses": "#343a40"
+            }
+          },
+          "pepper": {
+            "kind": "dog",
+            "coat": "#3d3d3d",
+            "ears": "#1b1b1b",
+            "patch": "#f1f1f1"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "chief": {
+            "preset": "chief"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen twelve",
+            "1912"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "calm",
+        "voices": {
+          "ezra": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, anyone can cast a spell. But every spell costs you one word, and you can never say it again.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Make a cake fly? That's the word Tuesday. Turn your hair blue? There goes spoon.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Small spells cost small words. Big spells cost big ones.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen twelve, a wizard stopped a storm and lost the word yes. He got married by nodding.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "So people here talk carefully. The baker can't say bread. He points at it and says the brown one.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I've never cast one. I like my words. All of them.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "My grandpa Ezra is the opposite. He's been casting spells for sixty years. He has eleven words left.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Then one night, the old tree by our house caught fire. Grandpa's dog, Pepper, was asleep right under it.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "The fire chief was across town. The neighbour cast a spell and lost the word pancake. Nothing happened.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Grandpa stepped forward. He only needed one more spell. He only had eleven words.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Grandpa, no. Let me.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "You'd lose a good one, kid.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "ezra",
+            "emotion": "sad"
+          },
+          {
+            "text": "I didn't care. I closed my eyes and I cast my very first spell.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "The fire went out. Pepper licked my face. And one word floated out of my mouth like smoke.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "I tried to say it. Nothing came out.",
+            "mood": "hush",
+            "pause": 0.1,
+            "emotion": "sad"
+          },
+          {
+            "text": "Grandpa read it in the smoke and laughed.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Good one. Now you can never say it to me.",
+            "mood": "love",
+            "pause": 0.1,
+            "speaker": "ezra",
+            "emotion": "happy"
+          },
+          {
+            "text": "The word was goodbye. So I don't leave anymore. I just follow. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "extras": 4
+        },
+        {
+          "at": "anyone can cast a spell",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "happy",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "spell",
+              "on": "folk1",
+              "part": "hand",
+              "color": "#c77dff"
+            }
+          ]
+        },
+        {
+          "at": "every spell costs you",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "word",
+              "on": "folk1",
+              "text": "-1 WORD"
+            }
+          ]
+        },
+        {
+          "at": "never say it again",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "never",
+              "on": "folk1",
+              "part": "face"
+            }
+          ]
+        },
+        {
+          "at": "Make a cake fly",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "happy",
+              "do": "present",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "float",
+              "at": "fly",
+              "on": "prop:ck",
+              "amount": 2
+            },
+            {
+              "type": "twinkle",
+              "at": "fly",
+              "on": "prop:ck",
+              "color": "#c77dff"
+            }
+          ],
+          "props": [
+            {
+              "id": "ck",
+              "kind": "cake",
+              "at": [
+                1.5,
+                1
+              ],
+              "y": 1,
+              "key": true
+            }
+          ]
+        },
+        {
+          "at": "the word Tuesday",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "gasp",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "Tuesday",
+              "on": "folk2",
+              "text": "TUESDAY"
+            },
+            {
+              "type": "puff",
+              "at": "Tuesday",
+              "on": "folk2",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "Turn your hair blue",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "happy",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "blue",
+              "on": "folk3",
+              "part": "head",
+              "color": "#4cc9f0"
+            }
+          ]
+        },
+        {
+          "at": "There goes spoon",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "spoon",
+              "on": "folk3",
+              "text": "SPOON"
+            },
+            {
+              "type": "puff",
+              "at": "spoon",
+              "on": "folk3",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "Small spells cost",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk4",
+              "face": "smile",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "Small",
+              "on": "folk4",
+              "part": "hand",
+              "size": 0.5,
+              "color": "#c77dff"
+            }
+          ]
+        },
+        {
+          "at": "Big spells cost big ones",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "shout",
+              "do": "cheer",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "Big",
+              "on": "folk5",
+              "part": "hand",
+              "n": 40,
+              "color": "#c77dff"
+            },
+            {
+              "type": "flash",
+              "at": "big",
+              "amount": 0.5
+            }
+          ]
+        },
+        {
+          "at": "In nineteen twelve",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "determined",
+              "do": "pointUp",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "wizard",
+              "on": "folk6",
+              "part": "hand",
+              "color": "#c77dff"
+            }
+          ],
+          "sky": "dusk",
+          "look": "flashback"
+        },
+        {
+          "at": "lost the word yes",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "yes",
+              "on": "folk6",
+              "text": "YES"
+            },
+            {
+              "type": "puff",
+              "at": "yes",
+              "on": "folk6",
+              "part": "above"
+            }
+          ],
+          "sky": "dusk",
+          "look": "flashback"
+        },
+        {
+          "at": "He got married by nodding",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "happy",
+              "do": "nod",
+              "at": "left",
+              "look": "folk7"
+            },
+            {
+              "who": "folk7",
+              "face": "love",
+              "do": "idle",
+              "at": "right",
+              "look": "folk6"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "married",
+              "on": "folk7",
+              "part": "above"
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "So people here talk carefully",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk8",
+              "face": "worried",
+              "do": "talk",
+              "at": "left",
+              "look": "folk9"
+            },
+            {
+              "who": "folk9",
+              "face": "worried",
+              "do": "nod",
+              "at": "right",
+              "look": "folk8"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "The baker can't say bread",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "sheepish",
+              "do": "present",
+              "at": "counter",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "baker"
+            }
+          ]
+        },
+        {
+          "at": "He points at it",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "smile",
+              "do": "point",
+              "at": "counter",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "baker"
+            ]
+          },
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "brown",
+              "on": "baker",
+              "text": "THE BROWN ONE"
+            }
+          ]
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "I've never cast one",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "I like my words",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "hug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "All of them",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "My grandpa Ezra",
+          "place": "home",
+          "cast": [
+            {
+              "who": "ezra",
+              "face": "smile",
+              "do": "wave",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "He's been casting spells",
+          "place": "home",
+          "cast": [
+            {
+              "who": "ezra",
+              "face": "proud",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "spells",
+              "on": "ezra",
+              "part": "hand",
+              "color": "#c77dff"
+            }
+          ]
+        },
+        {
+          "at": "He has eleven words left",
+          "place": "home",
+          "cast": [
+            {
+              "who": "ezra",
+              "face": "smug",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "ezra"
+            ]
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "eleven",
+              "on": "ezra",
+              "text": "11 WORDS"
+            }
+          ]
+        },
+        {
+          "at": "Then one night",
+          "place": "home",
+          "cast": [
+            {
+              "who": "pepper",
+              "face": "sleepy",
+              "do": "idle",
+              "at": [
+                0,
+                1
+              ]
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "night",
+              "on": "pepper",
+              "part": "above"
+            }
+          ],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "tree",
+              "at": [
+                3,
+                -1
+              ]
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "caught fire",
+          "place": "home",
+          "cast": [
+            {
+              "who": "pepper",
+              "face": "sleepy",
+              "do": "idle",
+              "at": [
+                0,
+                1
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "prop:tr",
+              "size": 1.5
+            },
+            {
+              "type": "zzz",
+              "on": "pepper",
+              "part": "above"
+            }
+          ],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "tree",
+              "at": [
+                3,
+                -1
+              ]
+            }
+          ],
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "fire",
+              "s": "fire"
+            }
+          ]
+        },
+        {
+          "at": "Grandpa's dog, Pepper",
+          "place": "home",
+          "cast": [
+            {
+              "who": "pepper",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "pepper"
+            ]
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "pepper",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The fire chief was across town",
+          "place": "plazaSouth",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "determined",
+              "do": "idle",
+              "at": "farLeft",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "across",
+              "on": "chief"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The neighbour cast a spell",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "folk10",
+              "face": "determined",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "spell",
+              "on": "folk10",
+              "part": "hand",
+              "color": "#c77dff"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "lost the word pancake",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "folk10",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "pancake",
+              "on": "folk10",
+              "text": "PANCAKE"
+            },
+            {
+              "type": "puff",
+              "at": "pancake",
+              "on": "folk10",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Nothing happened",
+          "place": "home",
+          "cast": [
+            {
+              "who": "folk10",
+              "face": "meh",
+              "do": "shrug",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "prop:tr",
+              "size": 1.5
+            }
+          ],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "tree",
+              "at": [
+                3,
+                -1
+              ]
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Grandpa stepped forward",
+          "place": "home",
+          "cast": [
+            {
+              "who": "ezra",
+              "face": "determined",
+              "do": "fist",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "prop:tr",
+              "size": 1.5
+            }
+          ],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "tree",
+              "at": [
+                3,
+                -1
+              ]
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "He only needed one more spell",
+          "place": "home",
+          "cast": [
+            {
+              "who": "ezra",
+              "face": "determined",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "ezra"
+            ]
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "spell",
+              "on": "ezra",
+              "part": "hand",
+              "color": "#c77dff"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "He only had eleven words",
+          "place": "home",
+          "cast": [
+            {
+              "who": "ezra",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "ezra"
+            ]
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "eleven",
+              "on": "ezra",
+              "text": "11 WORDS"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Grandpa, no",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "You'd lose a good one",
+          "place": "home",
+          "cast": [
+            {
+              "who": "ezra",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "ezra"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I didn't care",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I closed my eyes",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "blink",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "eyes",
+              "on": "me",
+              "part": "hand",
+              "color": "#c77dff"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "my very first spell",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "shout",
+              "do": "present",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "spell",
+              "on": "me",
+              "part": "hand",
+              "n": 40,
+              "color": "#c77dff"
+            },
+            {
+              "type": "flash",
+              "at": "spell",
+              "amount": 0.6
+            },
+            {
+              "type": "fire",
+              "on": "prop:tr",
+              "size": 1.5,
+              "until": "spell"
+            }
+          ],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "tree",
+              "at": [
+                3,
+                -1
+              ]
+            }
+          ],
+          "sky": "night",
+          "whoosh": true
+        },
+        {
+          "at": "The fire went out",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "idle",
+              "at": "front"
+            },
+            {
+              "who": "ezra",
+              "face": "wow",
+              "do": "idle",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "out",
+              "on": "prop:tr"
+            }
+          ],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "tree",
+              "at": [
+                3,
+                -1
+              ]
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Pepper licked my face",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "laugh",
+              "do": "laugh",
+              "at": "left",
+              "look": "pepper"
+            },
+            {
+              "who": "pepper",
+              "face": "happy",
+              "do": "idle",
+              "at": "right",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "licked",
+              "on": "pepper",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "one word floated out",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "floated",
+              "on": "me",
+              "part": "face",
+              "color": "#e0c3fc"
+            },
+            {
+              "type": "bubble",
+              "at": "floated",
+              "on": "me",
+              "text": "???"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "I tried to say it",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Nothing came out",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Grandpa read it in the smoke",
+          "place": "home",
+          "cast": [
+            {
+              "who": "ezra",
+              "face": "laugh",
+              "do": "laugh",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "smoke",
+              "on": "ezra",
+              "part": "above",
+              "color": "#e0c3fc"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Good one",
+          "place": "home",
+          "cast": [
+            {
+              "who": "ezra",
+              "face": "happy",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "ezra"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Now you can never say it",
+          "place": "home",
+          "cast": [
+            {
+              "who": "ezra",
+              "face": "love",
+              "do": "hug",
+              "at": "left",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "hug",
+              "at": "right",
+              "look": "ezra"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "never",
+              "on": "ezra",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The word was goodbye",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "goodbye",
+              "on": "me",
+              "text": "GOODBYE"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "So I don't leave anymore",
+          "place": "living",
+          "cast": [
+            {
+              "who": "ezra",
+              "face": "happy",
+              "do": "sit",
+              "at": "sofa"
+            },
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "zoom"
+          },
+          "sky": "roomNight"
+        }
+      ]
+    }
+  ]
+}
