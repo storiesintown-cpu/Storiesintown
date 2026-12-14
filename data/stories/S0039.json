@@ -1,0 +1,4229 @@
+{
+  "id": "S0039",
+  "engine": "kit",
+  "rule": "In this town, everyone is born with one element, but once every hundred years a kid is born with none, and the Ash Witch comes back.",
+  "title": "In this town, everyone is born with an element. Except me.",
+  "description": "Fire, ice, wind or stone: everyone gets one, except one kid every hundred years. That kid was me, and the Ash Witch came back.",
+  "hashtags": [
+    "#elements",
+    "#witch",
+    "#superpowers",
+    "#fantasy",
+    "#chosenone",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, Everyone Is Born With an Element",
+        "rule": "In this town, everyone is born with one element, but once every hundred years a kid is born with none, and the Ash Witch comes back.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "nell": {
+            "build": "kid",
+            "shirt": "#7f5539",
+            "front": "stripes",
+            "frontAcc": "#ddb892",
+            "pants": "#3a5a40",
+            "shoes": "#ddb892",
+            "skin": "#8d5a3b",
+            "hair": "bun",
+            "hairColor": "#1f130c",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "witch": {
+            "build": "tall",
+            "shirt": "#2b2d42",
+            "front": "coat",
+            "frontAcc": "#495057",
+            "pants": "#1b1b1b",
+            "shoes": "#1b1b1b",
+            "skin": "#6c757d",
+            "hair": "long",
+            "hairColor": "#e9ecef",
+            "extras": [
+              "hood",
+              "cape"
+            ],
+            "faceStyle": {
+              "brow": "#111111"
+            }
+          },
+          "opalkid": {
+            "build": "kid",
+            "shirt": "#d4a373",
+            "front": "dress",
+            "frontAcc": "#fefae0",
+            "pants": "#d4a373",
+            "shoes": "#6b3e1f",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#6b3e1f"
+          },
+          "boy": {
+            "preset": "boy"
+          },
+          "theo": {
+            "preset": "theo"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "knight": {
+            "preset": "knight"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen twenty six",
+            "1926"
+          ],
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "calm",
+        "voices": {
+          "nell": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "witch": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-14Hz",
+            "rate": "-10%"
+          },
+          "opal": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "rosie": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+14Hz",
+            "rate": "+4%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, everyone is born with one element. Fire, ice, wind or stone.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Fire kids light the street lamps. Ice kids keep the fridges cold. Wind kids dry the laundry by running past it.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Stone kids just get very good at arm wrestling.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "But once every hundred years, a kid is born with nothing. No element at all.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "And that same year, the Ash Witch comes back.",
+            "mood": "night",
+            "pause": 0.1,
+            "emotion": "whisper"
+          },
+          {
+            "text": "Last time was nineteen twenty six. A girl with no element faced her alone. Nobody talks about how it ended.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? Guess what I was born with.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Nothing. I tried. I snapped my fingers for twelve years. Not even a spark.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "My best friend Nell is stone. She can punch through a wall. She has never once knocked on a door.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "You'll get something. Maybe you're a late bloomer.",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "nell",
+            "emotion": "happy"
+          },
+          {
+            "text": "I'm twelve, Nell. I bloomed. Into nothing.",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Then on my twelfth birthday, the sky over the plaza went grey. The lamps went out, one by one.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Ash started falling. Black ash, like snow that hated you.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "And out of the smoke stepped a woman made of cinders. Tall. Hood up. Eyes like two hot coals.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "The whole town froze. Every fire kid's hands went out at once.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "She looked across the plaza, past the mayor, past the knight, past Nell. Straight at me.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Found you.",
+            "mood": "night",
+            "pause": 0.1,
+            "speaker": "witch",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "extras": 4
+        },
+        {
+          "at": "everyone is born with one element",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "proud",
+              "do": "present",
+              "at": "left"
+            },
+            {
+              "who": "theo",
+              "face": "happy",
+              "do": "present",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "element",
+              "on": "folk1",
+              "part": "hand",
+              "size": 0.4
+            },
+            {
+              "type": "glow",
+              "at": "element",
+              "on": "theo",
+              "part": "hand",
+              "color": "#8ecae6"
+            }
+          ]
+        },
+        {
+          "at": "wind or stone",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "boy",
+              "face": "grin",
+              "do": "idle",
+              "at": "left"
+            },
+            {
+              "who": "nell",
+              "face": "determined",
+              "do": "fist",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "wind",
+              "on": "boy"
+            },
+            {
+              "type": "shake",
+              "at": "stone",
+              "amount": 0.5
+            }
+          ]
+        },
+        {
+          "at": "Fire kids light the street lamps",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "happy",
+              "do": "point",
+              "at": "left",
+              "look": "lp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "lamps",
+              "on": "prop:lp",
+              "size": 0.3
+            }
+          ],
+          "props": [
+            {
+              "id": "lp",
+              "kind": "lamp",
+              "at": [
+                2.5,
+                0
+              ]
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Ice kids keep the fridges cold",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "proud",
+              "do": "present",
+              "at": "fridge"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "cold",
+              "on": "theo",
+              "part": "hand",
+              "color": "#8ecae6"
+            }
+          ]
+        },
+        {
+          "at": "Wind kids dry the laundry",
+          "place": "home",
+          "cast": [
+            {
+              "who": "boy",
+              "face": "laugh",
+              "do": "idle",
+              "at": "farLeft",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "running",
+              "on": "boy"
+            }
+          ]
+        },
+        {
+          "at": "Stone kids just get",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nell",
+              "face": "determined",
+              "do": "fist",
+              "at": "left",
+              "look": "folk3"
+            },
+            {
+              "who": "folk3",
+              "face": "worried",
+              "do": "fist",
+              "at": "right",
+              "look": "nell"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "wrestling",
+              "amount": 0.6
+            }
+          ]
+        },
+        {
+          "at": "But once every hundred years",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "worried",
+              "do": "idle",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "a kid is born with nothing",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "worried",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "question",
+              "at": "nothing",
+              "on": "folk5"
+            }
+          ]
+        },
+        {
+          "at": "No element at all",
+          "place": "home",
+          "cast": [
+            {
+              "who": "folk4",
+              "face": "worried",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "element",
+              "on": "folk4",
+              "part": "hand",
+              "size": 0.3
+            }
+          ]
+        },
+        {
+          "at": "the Ash Witch comes back",
+          "place": "field",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "evil",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 1.4
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "Witch",
+              "on": "witch",
+              "part": "body",
+              "color": "#343a40"
+            }
+          ],
+          "whoosh": true,
+          "sky": "night"
+        },
+        {
+          "at": "Last time was nineteen",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "opalkid",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "faced her alone",
+          "place": "field",
+          "cast": [
+            {
+              "who": "opalkid",
+              "face": "scared",
+              "do": "fist",
+              "at": "left",
+              "look": "witch"
+            },
+            {
+              "who": "witch",
+              "face": "evil",
+              "do": "idle",
+              "at": "right",
+              "s": 1.4
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "Nobody talks about",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "worried",
+              "do": "talk",
+              "at": "left",
+              "look": "folk7"
+            },
+            {
+              "who": "folk7",
+              "face": "scared",
+              "do": "no",
+              "at": "right",
+              "look": "folk6"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Guess what I was born with",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Nothing. I tried",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "I snapped my fingers",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "present",
+              "at": "desk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "fingers",
+              "on": "me",
+              "part": "hand",
+              "size": 0.3
+            }
+          ],
+          "sfx": [
+            {
+              "at": "snapped",
+              "s": "click"
+            }
+          ]
+        },
+        {
+          "at": "Not even a spark",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "My best friend Nell",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nell",
+              "face": "grin",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "She can punch through a wall",
+          "place": "school",
+          "cast": [
+            {
+              "who": "nell",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "punch",
+              "amount": 0.7
+            },
+            {
+              "type": "puff",
+              "at": "wall",
+              "on": "nell",
+              "part": "hand"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "punch",
+              "s": "hit"
+            }
+          ]
+        },
+        {
+          "at": "She has never once knocked",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "nell",
+              "face": "smug",
+              "do": "hips",
+              "at": [
+                0,
+                3
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sfx": [
+            {
+              "at": "door",
+              "s": "slam"
+            }
+          ]
+        },
+        {
+          "at": "You'll get something",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nell",
+              "face": "happy",
+              "do": "talk",
+              "at": "left",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "at": "right",
+              "look": "nell"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "I'm twelve, Nell",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Into nothing",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Then on my twelfth birthday",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "present",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "birthday",
+              "on": "me"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "me"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "the sky over the plaza",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "dark",
+              "at": "grey",
+              "amount": 0.4,
+              "dur": 1
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "The lamps went out",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "scared",
+              "do": "idle",
+              "at": "left",
+              "look": "lp"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "out",
+              "on": "prop:lp"
+            }
+          ],
+          "props": [
+            {
+              "id": "lp",
+              "kind": "lamp",
+              "at": [
+                2.5,
+                0
+              ]
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "one by one",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Ash started falling",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "high"
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "Ash",
+              "on": [
+                0,
+                7,
+                0
+              ],
+              "color": "#343a40",
+              "size": 3
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "scared",
+            "do": "scared"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "like snow that hated you",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "on": "me",
+              "part": "above",
+              "color": "#343a40"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "out of the smoke stepped",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "evil",
+              "do": "idle",
+              "at": "back",
+              "look": "cam",
+              "s": 1.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "on": "witch",
+              "part": "body",
+              "color": "#343a40"
+            }
+          ],
+          "whoosh": true,
+          "sky": "night"
+        },
+        {
+          "at": "Tall. Hood up",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam",
+              "s": 1.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "on": "witch",
+              "part": "feet",
+              "color": "#343a40"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Eyes like two hot coals",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam",
+              "s": 1.5
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15,
+            "on": [
+              "witch"
+            ]
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "coals",
+              "on": "witch",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The whole town froze",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "evil",
+              "do": "idle",
+              "at": "back",
+              "s": 1.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "scared",
+            "do": "scared"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Every fire kid's hands",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "gasp",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "out",
+              "on": "folk1",
+              "part": "hand"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "She looked across the plaza",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "meh",
+              "do": "idle",
+              "look": "left",
+              "s": 1.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "past the mayor",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "mayor"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "past the knight",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": [
+              "knight"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "past Nell",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nell",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "nell"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Straight at me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Found you",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "evil",
+              "do": "point",
+              "look": "cam",
+              "s": 1.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "witch"
+            ],
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "witch",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Want part two",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "zoom"
+          },
+          "sky": "night"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, Everyone Is Born With an Element",
+        "rule": "In this town, everyone is born with one element, but once every hundred years a kid is born with none, and the Ash Witch comes back.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "nell": {
+            "build": "kid",
+            "shirt": "#7f5539",
+            "front": "stripes",
+            "frontAcc": "#ddb892",
+            "pants": "#3a5a40",
+            "shoes": "#ddb892",
+            "skin": "#8d5a3b",
+            "hair": "bun",
+            "hairColor": "#1f130c",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "witch": {
+            "build": "tall",
+            "shirt": "#2b2d42",
+            "front": "coat",
+            "frontAcc": "#495057",
+            "pants": "#1b1b1b",
+            "shoes": "#1b1b1b",
+            "skin": "#6c757d",
+            "hair": "long",
+            "hairColor": "#e9ecef",
+            "extras": [
+              "hood",
+              "cape"
+            ],
+            "faceStyle": {
+              "brow": "#111111"
+            }
+          },
+          "opalkid": {
+            "build": "kid",
+            "shirt": "#d4a373",
+            "front": "dress",
+            "frontAcc": "#fefae0",
+            "pants": "#d4a373",
+            "shoes": "#6b3e1f",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#6b3e1f"
+          },
+          "boy": {
+            "preset": "boy"
+          },
+          "theo": {
+            "preset": "theo"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "knight": {
+            "preset": "knight"
+          },
+          "opal": {
+            "build": "small",
+            "shirt": "#a98467",
+            "front": "buttons",
+            "frontAcc": "#f0ead2",
+            "pants": "#6c584c",
+            "shoes": "#3d3d3d",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e9ecef",
+            "faceStyle": {
+              "glasses": "#6c584c"
+            }
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen twenty six",
+            "1926"
+          ],
+          [
+            "Ninety eight",
+            "98"
+          ],
+          [
+            "part three",
+            "PART 3"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "calm",
+        "voices": {
+          "nell": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "witch": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-14Hz",
+            "rate": "-10%"
+          },
+          "opal": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "rosie": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+14Hz",
+            "rate": "+4%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, the Ash Witch came back, looked past everyone, and found me. The kid with no element.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "The town didn't let her take me. Not without a fight.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "The fire kids threw everything they had. She breathed it in like perfume and grew taller.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "The ice kids froze her feet. The ice turned to steam.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "The wind kids spun around her so fast the bakery lost its sign. She didn't even blink.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Then Nell ran at her, fists up, and hit her as hard as a mountain.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "The witch touched her forehead, and Nell fell asleep standing up. Ash in her hair.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Nell!",
+            "mood": "night",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "shout"
+          },
+          {
+            "text": "Bring me the empty one by midnight. Or none of them wake up.",
+            "mood": "night",
+            "pause": 0.1,
+            "speaker": "witch",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Then she was gone, and every kid who fought her was asleep in the plaza.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "So I ran. Not away. To the only person who'd been here last time.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Old Opal. Ninety eight years old. The girl from nineteen twenty six.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "You were the kid with no element. How did you beat her?",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "I didn't beat her. Having nothing isn't weakness, child. It's room. I just never had the nerve to fill it.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "opal",
+            "emotion": "sad"
+          },
+          {
+            "text": "Fill it with what?",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "surprised"
+          },
+          {
+            "text": "Before she could answer, the door blew open. Ash came pouring in.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Hello, Opal. Still hiding behind children?",
+            "mood": "night",
+            "pause": 0.1,
+            "speaker": "witch",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Want part three? Comment part three!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "evil",
+              "do": "point",
+              "look": "cam",
+              "s": 1.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "on": "witch",
+              "part": "body",
+              "color": "#343a40"
+            }
+          ],
+          "look": "flashback",
+          "sky": "night"
+        },
+        {
+          "at": "looked past everyone",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "meh",
+              "do": "idle",
+              "look": "left",
+              "s": 1.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "witch"
+            ]
+          },
+          "look": "flashback",
+          "sky": "night"
+        },
+        {
+          "at": "found me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 25
+          },
+          "look": "flashback",
+          "sky": "night"
+        },
+        {
+          "at": "The kid with no element",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "look": "flashback",
+          "sky": "night"
+        },
+        {
+          "at": "The town didn't let her",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nell",
+              "face": "determined",
+              "do": "fist",
+              "at": "farLeft"
+            },
+            {
+              "who": "boy",
+              "face": "determined",
+              "do": "fist",
+              "at": "center"
+            },
+            {
+              "who": "folk1",
+              "face": "angry",
+              "do": "fist",
+              "at": "farRight"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Not without a fight",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nell",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "nell"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "The fire kids threw",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "shout",
+              "do": "throw",
+              "at": "left",
+              "look": "witch"
+            },
+            {
+              "who": "folk8",
+              "face": "angry",
+              "do": "throw",
+              "at": "right",
+              "look": "witch"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "folk1",
+              "part": "hand",
+              "size": 0.6
+            },
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "folk8",
+              "part": "hand",
+              "size": 0.6
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "She breathed it in",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "smug",
+              "do": "idle",
+              "look": "cam",
+              "s": 1.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "witch"
+            ]
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "breathed",
+              "on": "witch",
+              "part": "face",
+              "color": "#ff7b00"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "grew taller",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "evil",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 1.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "grow",
+              "at": "taller",
+              "on": "witch",
+              "amount": 1.4
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The ice kids froze her feet",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "determined",
+              "do": "throw",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "ice",
+              "on": "theo",
+              "part": "hand",
+              "color": "#8ecae6"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The ice turned to steam",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam",
+              "s": 2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "steam",
+              "on": "witch",
+              "part": "feet",
+              "color": "#f1f1f1"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The wind kids spun around her",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "boy",
+              "face": "shout",
+              "do": "idle",
+              "at": "left"
+            },
+            {
+              "who": "witch",
+              "face": "meh",
+              "do": "idle",
+              "at": "right",
+              "s": 2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "spin",
+              "at": "spun",
+              "on": "boy",
+              "amount": 3
+            },
+            {
+              "type": "speed",
+              "at": "spun",
+              "on": "boy"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "the bakery lost its sign",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "folk9",
+              "face": "gasp",
+              "do": "shock",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "sign",
+              "amount": 0.6
+            },
+            {
+              "type": "puff",
+              "at": "sign",
+              "on": [
+                0,
+                4,
+                0
+              ],
+              "size": 1.5
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "She didn't even blink",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam",
+              "s": 2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "witch"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Then Nell ran at her",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nell",
+              "face": "shout",
+              "do": "fist",
+              "at": "farLeft",
+              "to": "left",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ran",
+              "on": "nell"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "hit her as hard as a mountain",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nell",
+              "face": "angry",
+              "do": "fist",
+              "at": "left",
+              "look": "witch"
+            },
+            {
+              "who": "witch",
+              "face": "meh",
+              "do": "idle",
+              "at": "right",
+              "s": 2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "hit",
+              "amount": 0.9
+            },
+            {
+              "type": "flash",
+              "at": "mountain",
+              "amount": 0.4
+            }
+          ],
+          "sfx": [
+            {
+              "at": "hit",
+              "s": "hit"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The witch touched her forehead",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "evil",
+              "do": "point",
+              "at": "left",
+              "look": "nell",
+              "s": 1.6
+            },
+            {
+              "who": "nell",
+              "face": "gasp",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Nell fell asleep standing up",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nell",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "nell"
+            ]
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "asleep",
+              "on": "nell",
+              "part": "above"
+            },
+            {
+              "type": "smoke",
+              "at": "Ash",
+              "on": "nell",
+              "part": "head",
+              "color": "#343a40"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Nell!",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "shout",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "nth": 1,
+          "sky": "night"
+        },
+        {
+          "at": "Bring me the empty one",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "evil",
+              "do": "point",
+              "look": "cam",
+              "s": 2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "witch"
+            ],
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "witch",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Or none of them wake up",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "evil",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Then she was gone",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "smug",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "gone",
+              "on": "witch"
+            },
+            {
+              "type": "smoke",
+              "at": "gone",
+              "on": "witch",
+              "part": "body",
+              "color": "#343a40"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "every kid who fought her",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nell",
+              "face": "sleepy",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "sleepy",
+            "do": "sleep"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "asleep in the plaza",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nell",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "nell"
+            ]
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "nell",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "So I ran",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "at": "farLeft",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ran",
+              "on": "me"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Not away",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "To the only person",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": [
+                0,
+                3
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sfx": [
+            {
+              "at": "person",
+              "s": "knock"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Old Opal",
+          "place": "living",
+          "cast": [
+            {
+              "who": "opal",
+              "face": "meh",
+              "do": "sit",
+              "at": "sofa"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "Ninety eight years old",
+          "place": "living",
+          "cast": [
+            {
+              "who": "opal",
+              "face": "smile",
+              "do": "sit",
+              "at": "sofa",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "opal"
+            ]
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "Ninety",
+              "on": "opal",
+              "text": "98"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "The girl from nineteen",
+          "place": "field",
+          "cast": [
+            {
+              "who": "opalkid",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "You were the kid",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "talk",
+              "at": "right",
+              "look": "opal"
+            },
+            {
+              "who": "opal",
+              "face": "meh",
+              "do": "sit",
+              "at": "sofa"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "How did you beat her",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "I didn't beat her",
+          "place": "living",
+          "cast": [
+            {
+              "who": "opal",
+              "face": "sad",
+              "do": "sit",
+              "at": "sofa",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "opal"
+            ]
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "Having nothing isn't weakness",
+          "place": "living",
+          "cast": [
+            {
+              "who": "opal",
+              "face": "smile",
+              "do": "sit",
+              "at": "sofa",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "It's room",
+          "place": "living",
+          "cast": [
+            {
+              "who": "opal",
+              "face": "smile",
+              "do": "sit",
+              "at": "sofa",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "opal"
+            ],
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "room",
+              "on": "opal",
+              "part": "above"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "I just never had the nerve",
+          "place": "living",
+          "cast": [
+            {
+              "who": "opal",
+              "face": "sad",
+              "do": "sit",
+              "at": "sofa",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "opal"
+            ]
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "Fill it with what",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "Before she could answer",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "right",
+              "look": "opal"
+            },
+            {
+              "who": "opal",
+              "face": "worried",
+              "do": "sit",
+              "at": "sofa"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "the door blew open",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "blew",
+              "amount": 0.8
+            },
+            {
+              "type": "flash",
+              "at": "open",
+              "amount": 0.4
+            }
+          ],
+          "sfx": [
+            {
+              "at": "blew",
+              "s": "slam"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "Ash came pouring in",
+          "place": "living",
+          "cast": [
+            {
+              "who": "opal",
+              "face": "scared",
+              "do": "sit",
+              "at": "sofa",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "Ash",
+              "on": [
+                0,
+                2,
+                2
+              ],
+              "color": "#343a40",
+              "size": 3
+            },
+            {
+              "type": "dark",
+              "at": "pouring",
+              "amount": 0.3,
+              "dur": 1
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "Hello, Opal",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "evil",
+              "do": "idle",
+              "at": [
+                0,
+                3
+              ],
+              "look": "cam",
+              "s": 1.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "on": "witch",
+              "part": "body",
+              "color": "#343a40"
+            }
+          ],
+          "whoosh": true,
+          "sky": "night"
+        },
+        {
+          "at": "Still hiding behind children",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "evil",
+              "do": "point",
+              "look": "cam",
+              "s": 1.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "witch"
+            ]
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "witch",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Want part three",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "zoom"
+          },
+          "sky": "night"
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, Everyone Is Born With an Element",
+        "rule": "In this town, everyone is born with one element, but once every hundred years a kid is born with none, and the Ash Witch comes back.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "nell": {
+            "build": "kid",
+            "shirt": "#7f5539",
+            "front": "stripes",
+            "frontAcc": "#ddb892",
+            "pants": "#3a5a40",
+            "shoes": "#ddb892",
+            "skin": "#8d5a3b",
+            "hair": "bun",
+            "hairColor": "#1f130c",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "witch": {
+            "build": "tall",
+            "shirt": "#2b2d42",
+            "front": "coat",
+            "frontAcc": "#495057",
+            "pants": "#1b1b1b",
+            "shoes": "#1b1b1b",
+            "skin": "#6c757d",
+            "hair": "long",
+            "hairColor": "#e9ecef",
+            "extras": [
+              "hood",
+              "cape"
+            ],
+            "faceStyle": {
+              "brow": "#111111"
+            }
+          },
+          "opalkid": {
+            "build": "kid",
+            "shirt": "#d4a373",
+            "front": "dress",
+            "frontAcc": "#fefae0",
+            "pants": "#d4a373",
+            "shoes": "#6b3e1f",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#6b3e1f"
+          },
+          "boy": {
+            "preset": "boy"
+          },
+          "theo": {
+            "preset": "theo"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "knight": {
+            "preset": "knight"
+          },
+          "opal": {
+            "build": "small",
+            "shirt": "#a98467",
+            "front": "buttons",
+            "frontAcc": "#f0ead2",
+            "pants": "#6c584c",
+            "shoes": "#3d3d3d",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e9ecef",
+            "faceStyle": {
+              "glasses": "#6c584c"
+            }
+          },
+          "rosie": {
+            "build": "kid",
+            "shirt": "#e9edc9",
+            "front": "dress",
+            "frontAcc": "#ccd5ae",
+            "pants": "#e9edc9",
+            "shoes": "#6b3e1f",
+            "skin": "#f1c27d",
+            "hair": "pony",
+            "hairColor": "#a0522d",
+            "faceStyle": {
+              "freckles": 1
+            }
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen twenty six",
+            "1926"
+          ],
+          [
+            "Ninety eight",
+            "98"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "calm",
+        "voices": {
+          "nell": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "witch": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-14Hz",
+            "rate": "-10%"
+          },
+          "opal": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "rosie": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+14Hz",
+            "rate": "+4%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, the Ash Witch put my friends to sleep and came for Opal. And for me.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "Opal stepped in front of me. Ninety eight years old, holding a broom like a sword.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Run, child. Fill it.",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "opal",
+            "emotion": "whisper"
+          },
+          {
+            "text": "So I ran. Back to the plaza. To every sleeping kid in town.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "I took Nell's hand, and her stone power slid into me like it had been looking for a home.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Then the fire kids. The ice kids. The wind kids. One hand at a time.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Most people can hold one element. I was empty. I had room for all of them.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "My hands glowed four colours. My feet cracked the stones. My hoodie caught fire, a little.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Then the Ash Witch came back for me, taller than the town hall.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Four little elements. Cute.",
+            "mood": "night",
+            "pause": 0.1,
+            "speaker": "witch",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Watch this.",
+            "mood": "night",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "proud"
+          },
+          {
+            "text": "She ate fire. She ate ice. She ate wind. But nobody had ever thrown all four at her at once.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "So I did. Fire, ice, wind and stone in one punch.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "The flash woke up the whole town. The witch cracked like an old plate. And all the ash fell away.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Inside her was a girl. Eight years old. Wearing a dress from a very old photo.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Opal dropped her broom.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Rosie?",
+            "mood": "love",
+            "pause": 0.1,
+            "speaker": "opal",
+            "emotion": "surprised"
+          },
+          {
+            "text": "Opal? Why are you so old?",
+            "mood": "love",
+            "pause": 0.1,
+            "speaker": "rosie",
+            "emotion": "scared"
+          },
+          {
+            "text": "The witch had taken her little sister in nineteen twenty six. Opal had been waiting ever since.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Now Opal walks Rosie to school every morning. Slowly. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nell",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": [
+              "nell"
+            ]
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "nell",
+              "part": "above"
+            }
+          ],
+          "look": "flashback",
+          "sky": "night"
+        },
+        {
+          "at": "put my friends to sleep",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -25,
+            "on": [
+              "theo"
+            ]
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "theo",
+              "part": "above"
+            }
+          ],
+          "look": "flashback",
+          "sky": "night"
+        },
+        {
+          "at": "came for Opal",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam",
+              "s": 1.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "witch"
+            ]
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "witch",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "look": "flashback",
+          "sky": "night"
+        },
+        {
+          "at": "And for me",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "look": "flashback",
+          "sky": "night"
+        },
+        {
+          "at": "Opal stepped in front of me",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "opal",
+              "face": "determined",
+              "do": "present",
+              "at": "left",
+              "look": "witch"
+            },
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "props": [
+            {
+              "id": "br",
+              "kind": "stick",
+              "hold": "opal"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Ninety eight years old",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "opal",
+              "face": "determined",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "opal"
+            ]
+          },
+          "props": [
+            {
+              "id": "br",
+              "kind": "stick",
+              "hold": "opal"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "holding a broom like a sword",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "opal",
+              "face": "angry",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "br",
+              "kind": "stick",
+              "hold": "opal"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Run, child",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "opal",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "opal"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "So I ran",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "at": "farLeft",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ran",
+              "on": "me"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Back to the plaza",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "sleepy",
+            "do": "sleep"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "To every sleeping kid",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "on": [
+              "theo"
+            ]
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "theo",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "I took Nell's hand",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "hold",
+              "at": "left",
+              "look": "nell"
+            },
+            {
+              "who": "nell",
+              "face": "sleepy",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "her stone power slid into me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "stone",
+              "on": "me",
+              "part": "body",
+              "color": "#b08968"
+            },
+            {
+              "type": "shake",
+              "at": "slid",
+              "amount": 0.4
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "like it had been looking",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "body",
+              "color": "#b08968"
+            },
+            {
+              "type": "hearts",
+              "at": "home",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Then the fire kids",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "hold",
+              "at": "left",
+              "look": "folk1"
+            },
+            {
+              "who": "folk1",
+              "face": "sleepy",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "me",
+              "part": "hand",
+              "size": 0.4
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The ice kids",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "hold",
+              "at": "left",
+              "look": "theo"
+            },
+            {
+              "who": "theo",
+              "face": "sleepy",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "ice",
+              "on": "me",
+              "part": "hand",
+              "color": "#8ecae6"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The wind kids",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "hold",
+              "at": "left",
+              "look": "boy"
+            },
+            {
+              "who": "boy",
+              "face": "sleepy",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "wind",
+              "on": "me"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "One hand at a time",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "me",
+              "part": "body",
+              "color": "#caf0f8"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Most people can hold one",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "smile",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "one",
+              "on": "folk2",
+              "part": "hand",
+              "color": "#8ecae6"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "I was empty",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I had room for all of them",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "cheer",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "room",
+              "on": "me",
+              "part": "body",
+              "color": "#ffffff"
+            },
+            {
+              "type": "glow",
+              "at": "all",
+              "on": "me",
+              "part": "body",
+              "color": "#ff7b00"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "My hands glowed four colours",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glowed",
+              "on": "me",
+              "part": "hand",
+              "color": "#8ecae6"
+            },
+            {
+              "type": "sparkle",
+              "at": "colours",
+              "on": "me",
+              "part": "hand",
+              "n": 30
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "My feet cracked the stones",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "angry"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "cracked",
+              "amount": 0.8
+            },
+            {
+              "type": "puff",
+              "at": "stones",
+              "on": "me",
+              "part": "feet"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "cracked",
+              "s": "crunch"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "My hoodie caught fire",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "me",
+              "part": "body",
+              "size": 0.3
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Then the Ash Witch came back",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "evil",
+              "do": "idle",
+              "at": "back",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "on": "witch",
+              "part": "body",
+              "color": "#343a40"
+            }
+          ],
+          "whoosh": true,
+          "sky": "night"
+        },
+        {
+          "at": "taller than the town hall",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "evil",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Four little elements",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "smug",
+              "do": "idle",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "witch"
+            ],
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "witch",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Cute",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15,
+            "on": [
+              "witch"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Watch this",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Watch",
+              "on": "me",
+              "part": "hand",
+              "color": "#ffffff"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "She ate fire",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "smug",
+              "do": "idle",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "witch",
+              "part": "face",
+              "size": 0.8
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "She ate ice",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "smug",
+              "do": "idle",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "ice",
+              "on": "witch",
+              "part": "face",
+              "color": "#8ecae6"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "She ate wind",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "grin",
+              "do": "idle",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "wind",
+              "on": "witch",
+              "part": "face",
+              "color": "#caf0f8"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "But nobody had ever thrown",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "me",
+              "part": "body",
+              "color": "#ffffff"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "So I did",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "shout",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Fire, ice, wind and stone",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "shout",
+              "do": "throw",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "Fire",
+              "on": "me",
+              "part": "hand",
+              "size": 0.5
+            },
+            {
+              "type": "glow",
+              "at": "ice",
+              "on": "me",
+              "part": "hand",
+              "color": "#8ecae6"
+            },
+            {
+              "type": "speed",
+              "at": "wind",
+              "on": "me"
+            },
+            {
+              "type": "flash",
+              "at": "punch",
+              "amount": 1
+            },
+            {
+              "type": "shake",
+              "at": "punch",
+              "amount": 1
+            }
+          ],
+          "whoosh": true,
+          "sfx": [
+            {
+              "at": "punch",
+              "s": "hit"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The flash woke up the whole town",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nell",
+              "face": "wow",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "wow",
+            "do": "shock"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "The witch cracked",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "cracked",
+              "amount": 0.7
+            },
+            {
+              "type": "sparkle",
+              "at": "plate",
+              "on": "witch",
+              "part": "body",
+              "color": "#ffffff"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "cracked",
+              "s": "crunch"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "all the ash fell away",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "witch",
+              "face": "scared",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "ash",
+              "on": "witch",
+              "part": "body",
+              "color": "#343a40"
+            },
+            {
+              "type": "vanish",
+              "at": "away",
+              "on": "witch"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Inside her was a girl",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rosie",
+              "face": "worried",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "appear",
+              "at": "girl",
+              "on": "rosie"
+            },
+            {
+              "type": "sparkle",
+              "at": "girl",
+              "on": "rosie",
+              "part": "body"
+            }
+          ],
+          "whoosh": true,
+          "sky": "night"
+        },
+        {
+          "at": "Eight years old",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rosie",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "rosie"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "a very old photo",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rosie",
+              "face": "smile",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "Opal dropped her broom",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "opal",
+              "face": "gasp",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "dropped",
+              "on": "prop:br"
+            }
+          ],
+          "props": [
+            {
+              "id": "br",
+              "kind": "stick",
+              "hold": "opal",
+              "vanish": "dropped"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "dropped",
+              "s": "clink"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Rosie?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "opal",
+              "face": "wow",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "opal"
+            ],
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Opal? Why are you so old",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rosie",
+              "face": "scared",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "rosie"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "The witch had taken her little sister",
+          "place": "field",
+          "cast": [
+            {
+              "who": "opalkid",
+              "face": "cry",
+              "do": "idle",
+              "at": "left"
+            },
+            {
+              "who": "rosie",
+              "face": "scared",
+              "do": "scared",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "Opal had been waiting",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "opal",
+              "face": "cry",
+              "do": "hug",
+              "at": "left",
+              "look": "rosie"
+            },
+            {
+              "who": "rosie",
+              "face": "happy",
+              "do": "hug",
+              "at": "right",
+              "look": "opal"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "waiting",
+              "on": "opal",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Now Opal walks Rosie",
+          "place": "school",
+          "cast": [
+            {
+              "who": "opal",
+              "face": "happy",
+              "do": "idle",
+              "at": "left",
+              "look": "rosie"
+            },
+            {
+              "who": "rosie",
+              "face": "laugh",
+              "do": "idle",
+              "at": "right",
+              "look": "opal"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "morning"
+        },
+        {
+          "at": "Slowly",
+          "place": "school",
+          "cast": [
+            {
+              "who": "opal",
+              "face": "smile",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "opal"
+            ]
+          },
+          "sky": "morning"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "zoom"
+          },
+          "sky": "morning"
+        }
+      ]
+    }
+  ]
+}
