@@ -1185,13 +1185,16 @@
             },
             {
               "who": "biscuit",
-              "at": "right",
+              "at": [
+                0,
+                4
+              ],
               "face": "sleepy"
             }
           ],
           "cam": {
             "size": "medium",
-            "angle": -15
+            "angle": -70
           }
         },
         {
