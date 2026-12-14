@@ -40,13 +40,11 @@ jobs:
           c = C.config(); s = C.state()   # state() drops stale waiting items
           busy = len(s.get("pending", [])) >= c.get("max_pending", 2)
           if os.environ.get("EVENT") == "schedule":   # backup timer: skip if the bot already started this slot
-              from pipeline.produce import next_slot
-              ns = next_slot(c)
-              if ns:
-                  k = dt.datetime.fromisoformat(ns).astimezone(ZoneInfo(c.get("slots_tz", "Europe/Rome"))).strftime("%Y-%m-%d %H:%M")
-                  busy = busy or k in s.get("slot_runs", {})
-              else:
-                  busy = True
+              tz = ZoneInfo(c.get("slots_tz", "Europe/Rome")); now = dt.datetime.now(tz); k = None
+              for hm in sorted(c.get("slots", [])):
+                  h, m = map(int, hm.split(":")); t = now.replace(hour=h, minute=m, second=0, microsecond=0)
+                  if now < t <= now + dt.timedelta(hours=4): k = t.strftime("%Y-%m-%d %H:%M"); break
+              busy = busy or k is None or k in s.get("slot_runs", {})
           print("go=" + ("no" if busy else "yes"))
           EOF
       - uses: actions/setup-node@v4
@@ -85,6 +83,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
+          pip install -q requests
           python - <<'EOF'
           from pipeline import telegram
           telegram.send("⚠️ Il rendering del video non è riuscito. Premi /nuovo per riprovare; se ricapita, avvisa Claude.")
