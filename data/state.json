@@ -132,18 +132,7 @@
       "discarded": false
     }
   },
-  "pending": [
-    {
-      "vid": "S0026_p1",
-      "story": "S0026",
-      "part": 1,
-      "seed": 0,
-      "message_id": 123,
-      "title": "In this town, your sword shows how brave you are",
-      "created": "2026-12-14T13:42:26+00:00",
-      "clean": true
-    }
-  ],
+  "pending": [],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
@@ -641,5 +630,8 @@
         }
       }
     }
-  ]
+  ],
+  "slot_runs": {
+    "2026-12-14 19:00": "2026-12-14T15:40:34+00:00"
+  }
 }
