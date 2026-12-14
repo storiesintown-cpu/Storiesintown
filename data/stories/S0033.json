@@ -1,0 +1,4228 @@
+{
+  "id": "S0033",
+  "engine": "kit",
+  "rule": "In this town, on your twelfth birthday, you duel the Mirror Knight, and he copies every move you make.",
+  "title": "In this town, the Mirror Knight copies every move you make",
+  "description": "On your twelfth birthday you duel a knight who copies everything you do, and nobody has ever won. My birthday is tomorrow.",
+  "hashtags": [
+    "#fantasy",
+    "#knight",
+    "#duel",
+    "#superpowers",
+    "#mirror",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, the Mirror Knight Copies Every Move",
+        "rule": "In this town, on your twelfth birthday, you duel the Mirror Knight, and he copies every move you make.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "mirror": {
+            "build": "tall",
+            "shirt": "#c9d1db",
+            "front": "armor",
+            "frontAcc": "#8d99ae",
+            "pants": "#5c677d",
+            "shoes": "#33415c",
+            "skin": "#dfe7ef",
+            "hair": "bald",
+            "hat": "knight",
+            "hatColor": "#adb5bd",
+            "extras": [
+              "cape"
+            ]
+          },
+          "ivy": {
+            "build": "kid",
+            "shirt": "#7b2cbf",
+            "front": "star",
+            "frontAcc": "#ffd166",
+            "pants": "#3c096c",
+            "shoes": "#ffd166",
+            "skin": "#8d5a3b",
+            "hair": "pony",
+            "hairColor": "#e85d04",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "inside": {
+            "build": "kid",
+            "shirt": "#c9d1db",
+            "front": "armor",
+            "frontAcc": "#8d99ae",
+            "pants": "#5c677d",
+            "shoes": "#33415c",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "teacher": {
+            "preset": "teacher"
+          },
+          "theo": {
+            "preset": "theo"
+          }
+        },
+        "captionMerge": [
+          [
+            "eighteen ninety",
+            "1890"
+          ],
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "mirror": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          },
+          "ivy": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "inside": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "+8Hz",
+            "rate": "+4%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, on your twelfth birthday, you duel the Mirror Knight. And he copies every move you make.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "You punch, he punches. You kick, he kicks. You sneeze, he sneezes, and somehow it hurts more.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Everybody here has one small power. The Mirror Knight copies that too.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "The baker threw fire. Got fire back. Lost his eyebrows.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "The teacher froze him with a stare. He froze her back. They stood there until dinner.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "And if you lose, he takes your power for a year. It goes into his sword.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "In eighteen ninety, one boy lasted a whole hour. That's the record. Nobody has ever won.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "So birthday parties here are short. Cake, presents, then everybody walks you to the plaza.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? My power is light. My hands glow. Like a lamp. A very nervous lamp.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "My best friend Ivy has fire. Real fire. She toasts bread with one finger.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Ivy turned twelve first. Last Tuesday.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Don't worry. I've got a plan.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "ivy",
+            "emotion": "proud"
+          },
+          {
+            "text": "Her plan was speed. She threw fire before he could move.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "He moved anyway. Same fire. Same speed. Same angry little face.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Ivy hit the ground. Her fire flew out of her hands and into his sword.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Ivy? Ivy, are you okay?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "scared"
+          },
+          {
+            "text": "I'm fine. I just feel... cold.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "ivy",
+            "emotion": "sad"
+          },
+          {
+            "text": "Then the Mirror Knight turned around. And pointed his sword right at me.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "My birthday is tomorrow.",
+            "mood": "night",
+            "pause": 0.1,
+            "emotion": "nervous"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "extras": 4
+        },
+        {
+          "at": "you duel the Mirror Knight",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "mirror",
+              "part": "body",
+              "color": "#e9ecef"
+            }
+          ],
+          "whoosh": true
+        },
+        {
+          "at": "he copies every move",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "determined",
+              "do": "fist",
+              "at": "left",
+              "look": "mirror"
+            },
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "fist",
+              "at": "right",
+              "look": "folk1"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "You punch, he punches",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "angry",
+              "do": "throw",
+              "at": "left",
+              "look": "mirror"
+            },
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "throw",
+              "at": "right",
+              "look": "folk1"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sfx": [
+            {
+              "at": "punches",
+              "s": "hit"
+            }
+          ]
+        },
+        {
+          "at": "You kick, he kicks",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "determined",
+              "do": "kick",
+              "at": "left",
+              "look": "mirror"
+            },
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "kick",
+              "at": "right",
+              "look": "folk2"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sfx": [
+            {
+              "at": "kicks",
+              "s": "kick"
+            }
+          ]
+        },
+        {
+          "at": "You sneeze",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "blink",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "folk2"
+            ]
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sneeze",
+              "on": "folk2",
+              "part": "face"
+            }
+          ]
+        },
+        {
+          "at": "somehow it hurts more",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "gasp",
+              "do": "fall",
+              "at": "left"
+            },
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "hurts",
+              "amount": 0.6
+            }
+          ]
+        },
+        {
+          "at": "Everybody here has one small power",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "happy",
+              "do": "float",
+              "at": "left",
+              "y": 2
+            },
+            {
+              "who": "folk4",
+              "face": "proud",
+              "do": "present",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "folk4",
+              "part": "hand",
+              "size": 0.5
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "smile",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "copies that too",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "mirror"
+            ],
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "mirror",
+              "part": "face",
+              "color": "#e9ecef"
+            }
+          ]
+        },
+        {
+          "at": "The baker threw fire",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "angry",
+              "do": "throw",
+              "at": "left",
+              "look": "mirror"
+            },
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "baker",
+              "part": "hand",
+              "size": 0.6
+            }
+          ]
+        },
+        {
+          "at": "Got fire back",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "throw",
+              "at": "right",
+              "look": "baker"
+            },
+            {
+              "who": "baker",
+              "face": "gasp",
+              "do": "shock",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "mirror",
+              "part": "hand",
+              "size": 0.6
+            }
+          ]
+        },
+        {
+          "at": "Lost his eyebrows",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "baker"
+            ]
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "on": "baker",
+              "part": "head"
+            }
+          ]
+        },
+        {
+          "at": "The teacher froze him",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "angry",
+              "do": "point",
+              "at": "board",
+              "look": "mirror"
+            },
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "stare",
+              "on": "teacher",
+              "part": "face",
+              "color": "#7ad7ff"
+            }
+          ]
+        },
+        {
+          "at": "He froze her back",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "angry",
+              "do": "point",
+              "at": "right",
+              "look": "teacher"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "mirror"
+            ]
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "froze",
+              "on": "mirror",
+              "part": "face",
+              "color": "#7ad7ff"
+            }
+          ]
+        },
+        {
+          "at": "They stood there until dinner",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "meh",
+              "do": "point",
+              "at": "board",
+              "look": "mirror"
+            },
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "point",
+              "at": "right",
+              "look": "teacher"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "sfx": [
+            {
+              "at": "dinner",
+              "s": "crickets"
+            }
+          ]
+        },
+        {
+          "at": "if you lose",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "evil",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "power",
+              "on": "prop:sw",
+              "color": "#ff7b00"
+            }
+          ],
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "mirror"
+            }
+          ]
+        },
+        {
+          "at": "It goes into his sword",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:sw",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "sword",
+              "on": "prop:sw",
+              "color": "#ff7b00"
+            }
+          ],
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "mirror"
+            }
+          ]
+        },
+        {
+          "at": "In eighteen ninety",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "determined",
+              "do": "fist",
+              "at": "left",
+              "look": "mirror"
+            },
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "fist",
+              "at": "right",
+              "look": "folk5"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "lasted a whole hour",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "hour",
+              "on": "folk5",
+              "part": "above"
+            }
+          ],
+          "look": "flashback",
+          "clock": [
+            1,
+            0
+          ]
+        },
+        {
+          "at": "Nobody has ever won",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "smug",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "mirror"
+            ],
+            "height": "low"
+          }
+        },
+        {
+          "at": "So birthday parties here",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "happy",
+              "do": "present",
+              "at": [
+                0,
+                3
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "parties",
+              "on": "theo"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "theo"
+            }
+          ]
+        },
+        {
+          "at": "Cake, presents",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "grin",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "theo"
+            ]
+          },
+          "props": [
+            {
+              "kind": "gift",
+              "hold": "theo"
+            }
+          ]
+        },
+        {
+          "at": "everybody walks you to the plaza",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "scared",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "worried",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "My power is light",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "light",
+              "on": "me",
+              "part": "hand",
+              "color": "#fff3b0"
+            }
+          ]
+        },
+        {
+          "at": "Like a lamp",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "present",
+              "at": "desk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "hand",
+              "color": "#fff3b0"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "A very nervous lamp",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "nervous",
+              "on": "me",
+              "part": "hand",
+              "color": "#fff3b0"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "My best friend Ivy",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "grin",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "ivy",
+              "part": "hand",
+              "size": 0.4
+            }
+          ]
+        },
+        {
+          "at": "Real fire",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "proud",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": [
+              "ivy"
+            ]
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "ivy",
+              "part": "hand",
+              "size": 0.5
+            }
+          ]
+        },
+        {
+          "at": "She toasts bread",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "smug",
+              "do": "hold",
+              "at": "table"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "finger",
+              "on": "ivy",
+              "part": "hand",
+              "size": 0.3
+            },
+            {
+              "type": "smoke",
+              "at": "bread",
+              "on": "prop:lf"
+            }
+          ],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "hold": "ivy"
+            }
+          ]
+        },
+        {
+          "at": "Ivy turned twelve first",
+          "place": "home",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "twelve",
+              "on": "ivy",
+              "text": "12"
+            }
+          ]
+        },
+        {
+          "at": "Don't worry",
+          "place": "home",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "proud",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "ivy"
+            ]
+          }
+        },
+        {
+          "at": "Her plan was speed",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "determined",
+              "do": "throw",
+              "at": "left",
+              "look": "mirror"
+            },
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "threw",
+              "on": "ivy",
+              "part": "hand",
+              "size": 0.6
+            },
+            {
+              "type": "speed",
+              "at": "speed",
+              "on": "ivy"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "worried",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "He moved anyway",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "throw",
+              "look": "ivy"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "moved",
+              "on": "mirror",
+              "part": "hand",
+              "size": 0.6
+            }
+          ]
+        },
+        {
+          "at": "Same fire",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "determined",
+              "do": "throw",
+              "at": "left",
+              "look": "mirror"
+            },
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "throw",
+              "at": "right",
+              "look": "ivy"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "ivy",
+              "part": "hand",
+              "size": 0.6
+            },
+            {
+              "type": "fire",
+              "on": "mirror",
+              "part": "hand",
+              "size": 0.6
+            },
+            {
+              "type": "flash",
+              "at": "speed",
+              "amount": 0.5
+            }
+          ]
+        },
+        {
+          "at": "Same angry little face",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "angry",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15,
+            "on": [
+              "mirror"
+            ]
+          }
+        },
+        {
+          "at": "Ivy hit the ground",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "gasp",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "ground",
+              "amount": 0.7
+            }
+          ]
+        },
+        {
+          "at": "Her fire flew out",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "sad",
+              "do": "sit",
+              "at": "left"
+            },
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "hold",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "ivy",
+              "part": "hand",
+              "size": 0.4,
+              "until": "into"
+            },
+            {
+              "type": "glow",
+              "at": "sword",
+              "on": "prop:sw",
+              "color": "#ff7b00"
+            }
+          ],
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "mirror"
+            }
+          ]
+        },
+        {
+          "at": "Ivy? Ivy, are you okay",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "at": "left",
+              "look": "ivy"
+            },
+            {
+              "who": "ivy",
+              "face": "sad",
+              "do": "sit",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "I'm fine",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "sad",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "ivy"
+            ]
+          }
+        },
+        {
+          "at": "I just feel",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "worried",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15,
+            "on": [
+              "ivy"
+            ]
+          }
+        },
+        {
+          "at": "Then the Mirror Knight turned",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "idle",
+              "look": "away",
+              "then": [
+                {
+                  "at": "around",
+                  "look": "cam",
+                  "face": "evil"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "around",
+              "on": "mirror",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "mirror"
+            }
+          ]
+        },
+        {
+          "at": "pointed his sword",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "evil",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:sw",
+              "color": "#ff7b00"
+            }
+          ],
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "mirror"
+            }
+          ],
+          "whoosh": true
+        },
+        {
+          "at": "right at me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "My birthday is tomorrow",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Want part two",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          },
+          "sky": "dusk"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, the Mirror Knight Copies Every Move",
+        "rule": "In this town, on your twelfth birthday, you duel the Mirror Knight, and he copies every move you make.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "mirror": {
+            "build": "tall",
+            "shirt": "#c9d1db",
+            "front": "armor",
+            "frontAcc": "#8d99ae",
+            "pants": "#5c677d",
+            "shoes": "#33415c",
+            "skin": "#dfe7ef",
+            "hair": "bald",
+            "hat": "knight",
+            "hatColor": "#adb5bd",
+            "extras": [
+              "cape"
+            ]
+          },
+          "ivy": {
+            "build": "kid",
+            "shirt": "#7b2cbf",
+            "front": "star",
+            "frontAcc": "#ffd166",
+            "pants": "#3c096c",
+            "shoes": "#ffd166",
+            "skin": "#8d5a3b",
+            "hair": "pony",
+            "hairColor": "#e85d04",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "inside": {
+            "build": "kid",
+            "shirt": "#c9d1db",
+            "front": "armor",
+            "frontAcc": "#8d99ae",
+            "pants": "#5c677d",
+            "shoes": "#33415c",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "teacher": {
+            "preset": "teacher"
+          },
+          "theo": {
+            "preset": "theo"
+          },
+          "pickle": {
+            "preset": "pickle"
+          }
+        },
+        "captionMerge": [
+          [
+            "eighteen ninety",
+            "1890"
+          ],
+          [
+            "part three",
+            "PART 3"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "mirror": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          },
+          "ivy": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "inside": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "+8Hz",
+            "rate": "+4%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, the Mirror Knight took my best friend's fire. And pointed his sword at me.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "I had one night to find a way to beat someone who copies everything.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Ivy, wrapped in three blankets and still shivering, made me a list.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Idea one. Go so fast he can't keep up.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "ivy",
+            "emotion": "excited"
+          },
+          {
+            "text": "I ran laps around the field until midnight. Then I remembered. Ivy tried that.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Idea two. Do something he can't see coming.",
+            "mood": "sneaky",
+            "pause": 0.1,
+            "speaker": "ivy",
+            "emotion": "whisper"
+          },
+          {
+            "text": "So I practised with my eyes closed all morning. I walked into the bakery. Twice.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Idea three was mine. Glow so bright he goes blind.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Then it was noon. The whole town packed into the plaza. Ivy in the front row, with a blanket.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "He stepped forward. I stepped forward. He raised his sword. So did I, with a baguette.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "I ran fast. He ran faster. I closed my eyes. He closed his eyes. We bonked heads in the middle.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "So I went with idea three. I glowed. Brighter than I ever had.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "He glowed back. The whole plaza turned white.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Nobody could see anything. The baker screamed. Somebody's dog barked at the sky.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Stop copying me.",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "angry"
+          },
+          {
+            "text": "Stop copying me.",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "mirror",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Then my light hit his helmet, and for one second, I could see inside.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "The face in there wasn't a monster. It was a kid. With glasses. And freckles.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "It was me.",
+            "mood": "night",
+            "pause": 0.1,
+            "emotion": "scared"
+          },
+          {
+            "text": "Want part three? Comment part three!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "evil",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:sw",
+              "color": "#ff7b00"
+            }
+          ],
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "mirror"
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "took my best friend's fire",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "sad",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "ivy"
+            ]
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "pointed his sword at me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "evil",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "mirror"
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "I had one night",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "someone who copies everything",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "think",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "question",
+              "at": "copies",
+              "on": "me"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Ivy, wrapped in three blankets",
+          "place": "living",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "sad",
+              "do": "sit",
+              "at": "sofa"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "shivering",
+              "on": "ivy",
+              "part": "head",
+              "color": "#dff6ff"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "made me a list",
+          "place": "living",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "determined",
+              "do": "present",
+              "at": "sofa",
+              "look": "cam"
+            },
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "farRight",
+              "look": "ivy"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "ivy",
+              "design": "messy"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "Idea one",
+          "place": "living",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "happy",
+              "do": "pointUp",
+              "at": "sofa",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "ivy"
+            ]
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "I ran laps",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "at": "left",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "laps",
+              "on": "me"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "until midnight",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "midnight",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Then I remembered",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Ivy tried that",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "determined",
+              "do": "throw",
+              "at": "left",
+              "look": "mirror"
+            },
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "throw",
+              "at": "right",
+              "look": "ivy"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "ivy",
+              "part": "hand",
+              "size": 0.5
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "Idea two",
+          "place": "living",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "smug",
+              "do": "sit",
+              "at": "sofa",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "ivy"
+            ]
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "So I practised",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "me",
+              "face": "blink",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "morning"
+        },
+        {
+          "at": "I walked into the bakery",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "bakery",
+              "amount": 0.5
+            }
+          ],
+          "sky": "morning",
+          "sfx": [
+            {
+              "at": "bakery",
+              "s": "slam"
+            }
+          ]
+        },
+        {
+          "at": "Twice",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "Twice",
+              "on": "me",
+              "part": "head"
+            }
+          ],
+          "sky": "morning"
+        },
+        {
+          "at": "Idea three was mine",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "morning"
+        },
+        {
+          "at": "Glow so bright",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Glow",
+              "on": "me",
+              "part": "hand",
+              "color": "#fff3b0"
+            }
+          ],
+          "sky": "morning"
+        },
+        {
+          "at": "Then it was noon",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "left",
+              "look": "mirror"
+            },
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "idle",
+              "at": "right",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "worried",
+            "do": "idle"
+          },
+          "clock": [
+            12,
+            0
+          ]
+        },
+        {
+          "at": "Ivy in the front row",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "worried",
+              "do": "sit",
+              "at": "front",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "on": [
+              "ivy"
+            ]
+          },
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "worried",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "He stepped forward",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "I stepped forward",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "He raised his sword",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "evil",
+              "do": "carry",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "mirror"
+            }
+          ]
+        },
+        {
+          "at": "So did I",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "carry",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "baguette",
+                  "face": "sheepish"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me"
+            }
+          ]
+        },
+        {
+          "at": "I ran fast",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "at": "farLeft",
+              "to": "left",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "fast",
+              "on": "me"
+            }
+          ]
+        },
+        {
+          "at": "He ran faster",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "idle",
+              "at": "farRight",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "faster",
+              "on": "mirror"
+            }
+          ]
+        },
+        {
+          "at": "I closed my eyes",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "blink",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "He closed his eyes",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "blink",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "mirror"
+            ]
+          }
+        },
+        {
+          "at": "We bonked heads",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "fall",
+              "at": "left"
+            },
+            {
+              "who": "mirror",
+              "face": "gasp",
+              "do": "fall",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "bonked",
+              "amount": 0.8
+            },
+            {
+              "type": "sparkle",
+              "at": "bonked",
+              "on": "me",
+              "part": "head"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "bonked",
+              "s": "hit"
+            }
+          ]
+        },
+        {
+          "at": "So I went with idea three",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "I glowed",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glowed",
+              "on": "me",
+              "part": "body",
+              "color": "#fff3b0"
+            }
+          ]
+        },
+        {
+          "at": "Brighter than I ever had",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "shout",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "body",
+              "color": "#fff3b0"
+            },
+            {
+              "type": "flash",
+              "at": "Brighter",
+              "amount": 0.4
+            }
+          ]
+        },
+        {
+          "at": "He glowed back",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glowed",
+              "on": "mirror",
+              "part": "body",
+              "color": "#fff3b0"
+            }
+          ]
+        },
+        {
+          "at": "The whole plaza turned white",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "shout",
+              "do": "present",
+              "at": "left"
+            },
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "present",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "body",
+              "color": "#fff3b0"
+            },
+            {
+              "type": "glow",
+              "on": "mirror",
+              "part": "body",
+              "color": "#fff3b0"
+            },
+            {
+              "type": "flash",
+              "at": "white",
+              "amount": 1
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "scared",
+            "do": "scared"
+          }
+        },
+        {
+          "at": "Nobody could see anything",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "scared",
+              "do": "scared",
+              "at": "left"
+            },
+            {
+              "who": "folk2",
+              "face": "blink",
+              "do": "scared",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "The baker screamed",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "shout",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "baker"
+            ]
+          }
+        },
+        {
+          "at": "Somebody's dog barked",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "pickle",
+              "face": "shout",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sfx": [
+            {
+              "at": "barked",
+              "s": "bark"
+            }
+          ]
+        },
+        {
+          "at": "Stop copying me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "shout",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "hand",
+              "color": "#fff3b0"
+            }
+          ]
+        },
+        {
+          "at": "Stop copying me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "evil",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "mirror"
+            ]
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "mirror",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "nth": 1
+        },
+        {
+          "at": "Then my light hit his helmet",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "gasp",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "mirror"
+            ]
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "helmet",
+              "on": "mirror",
+              "part": "face",
+              "color": "#fff3b0"
+            },
+            {
+              "type": "flash",
+              "at": "helmet",
+              "amount": 0.5
+            }
+          ]
+        },
+        {
+          "at": "I could see inside",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15,
+            "on": [
+              "mirror"
+            ],
+            "move": "push"
+          }
+        },
+        {
+          "at": "wasn't a monster",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -10,
+            "on": [
+              "inside"
+            ]
+          },
+          "whoosh": true
+        },
+        {
+          "at": "It was a kid",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "inside"
+            ]
+          }
+        },
+        {
+          "at": "With glasses",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "gasp",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15,
+            "on": [
+              "inside"
+            ]
+          }
+        },
+        {
+          "at": "It was me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Want part three",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 25,
+            "move": "zoom"
+          }
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, the Mirror Knight Copies Every Move",
+        "rule": "In this town, on your twelfth birthday, you duel the Mirror Knight, and he copies every move you make.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "mirror": {
+            "build": "tall",
+            "shirt": "#c9d1db",
+            "front": "armor",
+            "frontAcc": "#8d99ae",
+            "pants": "#5c677d",
+            "shoes": "#33415c",
+            "skin": "#dfe7ef",
+            "hair": "bald",
+            "hat": "knight",
+            "hatColor": "#adb5bd",
+            "extras": [
+              "cape"
+            ]
+          },
+          "ivy": {
+            "build": "kid",
+            "shirt": "#7b2cbf",
+            "front": "star",
+            "frontAcc": "#ffd166",
+            "pants": "#3c096c",
+            "shoes": "#ffd166",
+            "skin": "#8d5a3b",
+            "hair": "pony",
+            "hairColor": "#e85d04",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "inside": {
+            "build": "kid",
+            "shirt": "#c9d1db",
+            "front": "armor",
+            "frontAcc": "#8d99ae",
+            "pants": "#5c677d",
+            "shoes": "#33415c",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "teacher": {
+            "preset": "teacher"
+          },
+          "theo": {
+            "preset": "theo"
+          }
+        },
+        "captionMerge": [
+          [
+            "eighteen ninety",
+            "1890"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "mirror": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          },
+          "ivy": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "inside": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "+8Hz",
+            "rate": "+4%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, I fought the Mirror Knight. And inside his helmet was my own face.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "He lifted the helmet off. Same glasses. Same freckles. Same nervous little glow.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Who are you?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "scared"
+          },
+          {
+            "text": "Who are you?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "inside",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Then I got it. He isn't a knight. He's a mirror. Every kid who fights him is fighting themselves.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "So I did the one thing nobody had ever done in a duel. I dropped my baguette and turned my back on him.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Then I walked over to Ivy, and I gave her my light.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Wait. You can do that?",
+            "mood": "love",
+            "pause": 0.1,
+            "speaker": "ivy",
+            "emotion": "surprised"
+          },
+          {
+            "text": "I didn't know. I just held her hands and pushed. My glow went into her fingers.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "And the Mirror Knight copied me. He turned around and held out his sword to the crowd.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Every power he had ever taken flew out of it.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Ivy's fire. The baker's fire. Powers from eighteen ninety that nobody even remembered.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "The whole town cheered. And the baker finally got his eyebrows back.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "And the knight? Empty sword, empty armour. He started to fade.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Thanks. Nobody ever gave me anything.",
+            "mood": "night",
+            "pause": 0.1,
+            "speaker": "inside",
+            "emotion": "sad"
+          },
+          {
+            "text": "Then he was gone. No more duels. No more cold, powerless birthdays.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "Only one problem. I gave my light away. Now Ivy has fire and light, and I have nothing.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "She says I can borrow it at Christmas. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "shout",
+              "do": "present",
+              "at": "left"
+            },
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "present",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "body",
+              "color": "#fff3b0"
+            },
+            {
+              "type": "glow",
+              "on": "mirror",
+              "part": "body",
+              "color": "#fff3b0"
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "inside his helmet",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15,
+            "on": [
+              "inside"
+            ]
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "my own face",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 10,
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "He lifted the helmet off",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "off",
+              "on": "inside",
+              "part": "head",
+              "color": "#e9ecef"
+            }
+          ],
+          "whoosh": true
+        },
+        {
+          "at": "Same glasses",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15,
+            "on": [
+              "inside"
+            ]
+          }
+        },
+        {
+          "at": "Same freckles",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Same nervous little glow",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "worried",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glow",
+              "on": "inside",
+              "part": "hand",
+              "color": "#fff3b0"
+            }
+          ]
+        },
+        {
+          "at": "Who are you",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "at": "left",
+              "look": "inside"
+            },
+            {
+              "who": "inside",
+              "face": "meh",
+              "do": "idle",
+              "at": "right",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Who are you",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "evil",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "inside"
+            ]
+          },
+          "nth": 1
+        },
+        {
+          "at": "Then I got it",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          },
+          "fx": [
+            {
+              "type": "ring",
+              "at": "got",
+              "on": "me",
+              "part": "head"
+            }
+          ]
+        },
+        {
+          "at": "He isn't a knight",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "inside",
+              "part": "body",
+              "color": "#e9ecef"
+            }
+          ]
+        },
+        {
+          "at": "He's a mirror",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -10,
+            "on": [
+              "inside"
+            ]
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "mirror",
+              "on": "inside",
+              "part": "face",
+              "color": "#e9ecef"
+            }
+          ]
+        },
+        {
+          "at": "Every kid who fights him",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "determined",
+              "do": "fist",
+              "at": "left",
+              "look": "mirror"
+            },
+            {
+              "who": "mirror",
+              "face": "meh",
+              "do": "fist",
+              "at": "right",
+              "look": "theo"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "fighting themselves",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": [
+              "theo"
+            ]
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "So I did the one thing",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "nobody had ever done",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "meh",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "worried",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "I dropped my baguette",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "dropped",
+              "on": "prop:bg"
+            }
+          ],
+          "props": [
+            {
+              "id": "bg",
+              "kind": "loaf",
+              "hold": "me",
+              "vanish": "dropped"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "dropped",
+              "s": "womp"
+            }
+          ]
+        },
+        {
+          "at": "turned my back on him",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "at": "left",
+              "look": "away"
+            },
+            {
+              "who": "inside",
+              "face": "gasp",
+              "do": "idle",
+              "at": "right",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "back": true
+          }
+        },
+        {
+          "at": "Then I walked over to Ivy",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle",
+              "at": "farLeft",
+              "look": "ivy",
+              "to": "left",
+              "move": "walk"
+            },
+            {
+              "who": "ivy",
+              "face": "sad",
+              "do": "sit",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "I gave her my light",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "hold",
+              "at": "left",
+              "look": "ivy"
+            },
+            {
+              "who": "ivy",
+              "face": "sad",
+              "do": "sit",
+              "at": "right",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "light",
+              "on": "me",
+              "part": "hand",
+              "color": "#fff3b0"
+            }
+          ]
+        },
+        {
+          "at": "Wait. You can do that",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "wow",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "ivy"
+            ]
+          }
+        },
+        {
+          "at": "I didn't know",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "I just held her hands",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "hold",
+              "at": "left",
+              "look": "ivy"
+            },
+            {
+              "who": "ivy",
+              "face": "worried",
+              "do": "hold",
+              "at": "right",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "hands",
+              "on": "me",
+              "part": "hand",
+              "color": "#fff3b0"
+            }
+          ]
+        },
+        {
+          "at": "My glow went into her fingers",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "happy",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "ivy"
+            ]
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "fingers",
+              "on": "ivy",
+              "part": "hand",
+              "color": "#fff3b0"
+            },
+            {
+              "type": "sparkle",
+              "at": "fingers",
+              "on": "ivy",
+              "part": "hand"
+            }
+          ]
+        },
+        {
+          "at": "And the Mirror Knight copied me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "He turned around",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "smile",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "inside"
+            }
+          ]
+        },
+        {
+          "at": "held out his sword to the crowd",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "smile",
+              "do": "present",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "sword",
+              "on": "prop:sw",
+              "color": "#ff7b00"
+            }
+          ],
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "inside"
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "wow",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "Every power he had ever taken",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "smile",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:sw",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "prop:sw",
+              "color": "#ff7b00"
+            }
+          ],
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "inside"
+            }
+          ]
+        },
+        {
+          "at": "flew out of it",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "happy",
+              "do": "present",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "flew",
+              "on": "prop:sw",
+              "n": 40
+            },
+            {
+              "type": "flash",
+              "at": "flew",
+              "amount": 0.5
+            }
+          ],
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "inside"
+            }
+          ],
+          "whoosh": true
+        },
+        {
+          "at": "Ivy's fire",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "happy",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "ivy"
+            ]
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "ivy",
+              "part": "hand",
+              "size": 0.5
+            }
+          ]
+        },
+        {
+          "at": "The baker's fire",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "baker",
+              "part": "hand",
+              "size": 0.5
+            }
+          ]
+        },
+        {
+          "at": "Powers from eighteen ninety",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "wow",
+              "do": "float",
+              "y": 2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Powers",
+              "on": "folk5",
+              "part": "body",
+              "color": "#9bf6ff"
+            }
+          ]
+        },
+        {
+          "at": "nobody even remembered",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "happy",
+              "do": "float",
+              "look": "cam",
+              "y": 2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": [
+              "folk5"
+            ]
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "folk5",
+              "part": "body",
+              "color": "#9bf6ff"
+            }
+          ]
+        },
+        {
+          "at": "The whole town cheered",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "cheer",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "cheered",
+              "on": "me"
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "laugh",
+            "do": "cheer"
+          }
+        },
+        {
+          "at": "the baker finally got",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "proud",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "baker"
+            ]
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "eyebrows",
+              "on": "baker",
+              "part": "head"
+            }
+          ]
+        },
+        {
+          "at": "And the knight",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Empty sword",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "sad",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": [
+              "inside"
+            ]
+          },
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "inside"
+            }
+          ]
+        },
+        {
+          "at": "He started to fade",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "smile",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "fade",
+              "on": "inside",
+              "part": "body",
+              "color": "#ffffff"
+            }
+          ]
+        },
+        {
+          "at": "Thanks. Nobody ever",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "smile",
+              "do": "wave",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "inside"
+            ]
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "inside",
+              "part": "body",
+              "color": "#ffffff"
+            }
+          ]
+        },
+        {
+          "at": "Then he was gone",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "inside",
+              "face": "smile",
+              "do": "wave",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "gone",
+              "on": "inside"
+            }
+          ]
+        },
+        {
+          "at": "No more duels",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "dance",
+              "at": "left"
+            },
+            {
+              "who": "ivy",
+              "face": "laugh",
+              "do": "dance",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "happy",
+            "do": "dance"
+          }
+        },
+        {
+          "at": "No more cold",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "laugh",
+              "do": "present",
+              "at": [
+                0,
+                3
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "birthdays",
+              "on": "theo"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "theo"
+            }
+          ]
+        },
+        {
+          "at": "Only one problem",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "I gave my light away",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Now Ivy has fire and light",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "proud",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "on": [
+              "ivy"
+            ]
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "ivy",
+              "part": "hand",
+              "size": 0.4
+            },
+            {
+              "type": "glow",
+              "at": "light",
+              "on": "ivy",
+              "part": "hand",
+              "color": "#fff3b0"
+            }
+          ]
+        },
+        {
+          "at": "and I have nothing",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "She says I can borrow it",
+          "place": "home",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "grin",
+              "do": "present",
+              "at": "left",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "idle",
+              "at": "right",
+              "look": "ivy"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "borrow",
+              "on": "ivy",
+              "part": "hand",
+              "color": "#fff3b0"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          },
+          "sky": "dusk"
+        }
+      ]
+    }
+  ]
+}
