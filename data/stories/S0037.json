@@ -1,0 +1,1405 @@
+{
+  "id": "S0037",
+  "engine": "kit",
+  "rule": "In this town, at three in the morning the clock strikes thirteen, and whoever is awake gets one extra hour.",
+  "title": "In this town, the clock strikes thirteen at three in the morning",
+  "description": "Stay awake at 3 a.m. and you get an extra hour while the town is frozen. My sister didn't come back from hers.",
+  "hashtags": [
+    "#spooky",
+    "#clock",
+    "#midnight",
+    "#sister",
+    "#creepy",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, the Clock Strikes Thirteen at 3 A.M.",
+        "rule": "In this town, at three in the morning the clock strikes thirteen, and whoever is awake gets one extra hour.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "keeper": {
+            "build": "tall",
+            "shirt": "#6c757d",
+            "front": "coat",
+            "frontAcc": "#495057",
+            "pants": "#343a40",
+            "shoes": "#212529",
+            "skin": "#d8d8d8",
+            "hair": "long",
+            "hairColor": "#adb5bd",
+            "hat": "top",
+            "hatColor": "#212529",
+            "faceStyle": {
+              "brow": "#212529"
+            }
+          },
+          "wren": {
+            "build": "kid",
+            "shirt": "#cdb4db",
+            "front": "pajamas",
+            "frontAcc": "#ffffff",
+            "pants": "#cdb4db",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "freckles": 1
+            }
+          },
+          "wrencoat": {
+            "build": "kid",
+            "shirt": "#6c757d",
+            "front": "coat",
+            "frontAcc": "#495057",
+            "pants": "#343a40",
+            "shoes": "#212529",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "freckles": 1
+            }
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "pickle": {
+            "preset": "pickle"
+          }
+        },
+        "captionMerge": [
+          [
+            "nine o'clock",
+            "9:00"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "keeper": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, at three in the morning, the clock strikes thirteen. And whoever is awake gets one extra hour.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Everybody else freezes. In the middle of a snore. Of a sneeze. Of a step.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "The baker bakes in his. That's why his bread is ready at dawn.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Only one rule. When the hour ends, you must be back in your bed. Nobody says what happens if you aren't.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I'm a nine o'clock kid. I'd never stayed up for it.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "My sister Wren stays up every night. She loves the frozen town.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Then last week, Wren didn't come home from her extra hour.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Her bed was empty. The clock said three.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "So that night, I stayed awake. The clock struck thirteen, and the whole town froze.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "I ran through frozen streets. A dog frozen mid jump.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Then, in the plaza, someone moved. A tall man in a long grey coat, winding the clock backwards.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "You're new.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "keeper",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Where's my sister?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "angry"
+          },
+          {
+            "text": "She missed her bed. Now she works for me. She winds the clock.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "keeper",
+            "emotion": "creepy"
+          },
+          {
+            "text": "I looked up. Wren was on the tower in a grey coat, turning the hands.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Wren, it's me!",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "shout"
+          },
+          {
+            "text": "Ten minutes left. I climbed the tower and grabbed her hand.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "We ran. Down the stairs, across the plaza, home. Two minutes. One.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "We jumped into one bed together just as the clock struck four.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Wren's back. But now her coat is in my closet. Grey. My size. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "clock": [
+            3,
+            0
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "the clock strikes thirteen",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "worried",
+              "do": "idle",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "clock": [
+            3,
+            0
+          ],
+          "sfx": [
+            {
+              "at": "thirteen",
+              "s": "bell"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "whoever is awake",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "wow",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "hour",
+              "on": "folk1",
+              "part": "body",
+              "color": "#bde0fe"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Everybody else freezes",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "meh",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "ring",
+              "at": "freezes",
+              "on": "folk2",
+              "part": "body",
+              "color": "#bde0fe"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "In the middle of a snore",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "sleepy",
+              "do": "sleep",
+              "at": "bed"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "folk3",
+              "part": "above"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "Of a sneeze",
+          "place": "living",
+          "cast": [
+            {
+              "who": "folk4",
+              "face": "blink",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sneeze",
+              "on": "folk4",
+              "part": "face"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "Of a step",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "meh",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "The baker bakes in his",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "proud",
+              "do": "present",
+              "at": "counter"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "baker"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "bread is ready at dawn",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "happy",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "baker"
+            }
+          ],
+          "sky": "dawn"
+        },
+        {
+          "at": "Only one rule",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "worried",
+              "do": "idle",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "clock": [
+            3,
+            55
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "you must be back in your bed",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "sleepy",
+              "do": "sleep",
+              "at": "bed"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "Nobody says what happens",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "And me?",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "I'm a nine o'clock kid",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sleepy",
+              "do": "sleep",
+              "at": "bed"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "I'd never stayed up",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "My sister Wren",
+          "place": "living",
+          "cast": [
+            {
+              "who": "wren",
+              "face": "grin",
+              "do": "sit",
+              "at": "sofa"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "She loves the frozen town",
+          "place": "street",
+          "cast": [
+            {
+              "who": "wren",
+              "face": "happy",
+              "do": "dance",
+              "at": "left"
+            },
+            {
+              "who": "folk7",
+              "face": "meh",
+              "do": "sneak",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Then last week",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "door"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "didn't come home",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Her bed was empty",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "desk",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "back": true
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "The clock said three",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "meh",
+              "do": "idle",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "clock": [
+            3,
+            0
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "So that night, I stayed awake",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "at": "desk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "The clock struck thirteen",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "meh",
+              "do": "idle",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "thirteen",
+              "amount": 0.4
+            }
+          ],
+          "clock": [
+            3,
+            0
+          ],
+          "sfx": [
+            {
+              "at": "thirteen",
+              "s": "bell"
+            }
+          ],
+          "whoosh": true,
+          "sky": "night"
+        },
+        {
+          "at": "the whole town froze",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "meh",
+            "do": "idle"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I ran through frozen streets",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "farLeft",
+              "to": "right",
+              "move": "run"
+            },
+            {
+              "who": "folk8",
+              "face": "meh",
+              "do": "sneak",
+              "at": "back"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ran",
+              "on": "me"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "A dog frozen mid jump",
+          "place": "street",
+          "cast": [
+            {
+              "who": "pickle",
+              "face": "happy",
+              "do": "idle",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Then, in the plaza, someone moved",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "keeper",
+              "face": "meh",
+              "do": "idle",
+              "at": "back",
+              "look": "cam"
+            },
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "at": "frontLeft"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "whoosh": true,
+          "sky": "night"
+        },
+        {
+          "at": "A tall man in a long grey coat",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "keeper",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "winding the clock backwards",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "keeper",
+              "face": "meh",
+              "do": "present",
+              "at": [
+                0,
+                3
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "clock": [
+            2,
+            50
+          ],
+          "sfx": [
+            {
+              "at": "winding",
+              "s": "tick"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "You're new",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "keeper",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "keeper"
+            ],
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "new",
+              "on": "keeper",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Where's my sister",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "angry",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "She missed her bed",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "keeper",
+              "face": "smug",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "keeper"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Now she works for me",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "keeper",
+              "face": "evil",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "clock": [
+            2,
+            50
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "She winds the clock",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "keeper",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": [
+              "keeper"
+            ]
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I looked up",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "pointUp",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Wren was on the tower",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "wrencoat",
+              "face": "meh",
+              "do": "present",
+              "look": "away",
+              "y": 9
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low",
+            "on": [
+              "wrencoat"
+            ]
+          },
+          "clock": [
+            2,
+            45
+          ],
+          "whoosh": true,
+          "sky": "night"
+        },
+        {
+          "at": "turning the hands",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "wrencoat",
+              "face": "meh",
+              "do": "present",
+              "look": "cam",
+              "y": 9
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "wrencoat"
+            ]
+          },
+          "sfx": [
+            {
+              "at": "turning",
+              "s": "tick"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Wren, it's me",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "shout",
+              "do": "pointUp",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Ten minutes left",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "Ten",
+              "on": "me",
+              "text": "10 MIN"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "I climbed the tower",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "at": "left",
+              "look": "wrencoat",
+              "y": 9
+            },
+            {
+              "who": "wrencoat",
+              "face": "meh",
+              "do": "present",
+              "at": "right",
+              "y": 9
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "grabbed her hand",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "hold",
+              "at": "left",
+              "look": "wrencoat",
+              "y": 9
+            },
+            {
+              "who": "wrencoat",
+              "face": "gasp",
+              "do": "idle",
+              "at": "right",
+              "look": "me",
+              "y": 9
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "ring",
+              "at": "grabbed",
+              "on": "wrencoat",
+              "part": "body",
+              "color": "#bde0fe"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "We ran",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "left"
+            },
+            {
+              "who": "wrencoat",
+              "face": "scared",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ran",
+              "on": "me"
+            },
+            {
+              "type": "speed",
+              "at": "ran",
+              "on": "wrencoat"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "across the plaza, home",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "left"
+            },
+            {
+              "who": "wrencoat",
+              "face": "scared",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "home",
+              "on": "me"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Two minutes",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "Two",
+              "on": "me",
+              "text": "2 MIN"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "One",
+          "place": "home",
+          "cast": [
+            {
+              "who": "wrencoat",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": [
+              "wrencoat"
+            ]
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "One",
+              "on": "wrencoat",
+              "text": "1 MIN"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "We jumped into one bed",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "jump",
+              "at": "left"
+            },
+            {
+              "who": "wrencoat",
+              "face": "gasp",
+              "do": "jump",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "bed",
+              "amount": 0.5
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "as the clock struck four",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "meh",
+              "do": "idle",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "four",
+              "amount": 0.4
+            }
+          ],
+          "clock": [
+            4,
+            0
+          ],
+          "sfx": [
+            {
+              "at": "four",
+              "s": "bell"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Wren's back",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "wren",
+              "face": "happy",
+              "do": "wave",
+              "at": [
+                0,
+                3
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "back",
+              "on": "wren",
+              "part": "above"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "her coat is in my closet",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "desk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "Grey. My size",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.4
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "zoom"
+          },
+          "sky": "roomNight"
+        }
+      ]
+    }
+  ]
+}
