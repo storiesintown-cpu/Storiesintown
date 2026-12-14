@@ -1,0 +1,1517 @@
+{
+  "id": "S0034",
+  "engine": "kit",
+  "rule": "In this town, gravity switches off for one minute every day at noon.",
+  "title": "In this town, gravity switches off every day at noon",
+  "description": "Every day at noon, gravity takes a one-minute break. My little brother let go, and the minute was almost over.",
+  "hashtags": [
+    "#gravity",
+    "#surreal",
+    "#brothers",
+    "#floating",
+    "#animation",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, Gravity Switches Off Every Day at Noon",
+        "rule": "In this town, gravity switches off for one minute every day at noon.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "milo": {
+            "build": "small",
+            "shirt": "#06d6a0",
+            "front": "stripes",
+            "frontAcc": "#ffffff",
+            "pants": "#118ab2",
+            "shoes": "#ef476f",
+            "skin": "#f1c27d",
+            "hair": "curly",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "grandpa": {
+            "build": "adult",
+            "shirt": "#adc178",
+            "front": "buttons",
+            "frontAcc": "#6c584c",
+            "pants": "#6c584c",
+            "shoes": "#3d3d3d",
+            "skin": "#e0ac69",
+            "hair": "bald",
+            "faceStyle": {
+              "mustache": "#e9ecef",
+              "glasses": "#6c584c"
+            }
+          },
+          "teacher": {
+            "preset": "teacher"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "chief": {
+            "preset": "chief"
+          },
+          "pickle": {
+            "preset": "pickle"
+          }
+        },
+        "captionMerge": [
+          [
+            "eleven fifty nine",
+            "11:59"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "fun",
+        "voices": {
+          "milo": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "teacher": "en-US-AvaMultilingualNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, gravity switches off for one minute every day at noon.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "The bell rings, and everything that isn't tied down goes up.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Cakes. Dogs. Grandpas. The mayor's hat has been missing since March.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Then the minute ends, and everything comes back down. Fast.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "So at eleven fifty nine, the whole town grabs something. A lamp post. A bench. Each other.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "The baker nails his cakes to the counter. The teacher ties every kid to their desk.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Hold on tight, class.",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "teacher",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "And me? I love the minute. I let go on purpose. Best view in town.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "My little brother Milo is the opposite. He hates heights. He holds the bench with both hands and his teeth.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Then one Tuesday, the bell rang, and Milo sneezed.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "He let go. He went up. Fast. Higher than the water tower.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Milo, grab my hand!",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "shout"
+          },
+          {
+            "text": "I can't. I'm a balloon now.",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "milo",
+            "emotion": "scared"
+          },
+          {
+            "text": "The fire chief threw a ladder. The mayor threw his speech. The baker threw a cake. Milo ate the cake.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Ten seconds left. When the minute ends, he falls from the clouds.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "emotion": "nervous"
+          },
+          {
+            "text": "So I pushed off the bench as hard as I could and flew straight up after him.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "I caught his foot. Five seconds. Four. Three.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Got you.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "proud"
+          },
+          {
+            "text": "Then gravity came back on. We fell, screaming, right onto the baker's cakes. Which were nailed down.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Now Milo loves the minute, and I hold the bench. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "extras": 4
+        },
+        {
+          "at": "gravity switches off",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "wow",
+              "do": "float",
+              "at": "left",
+              "y": 3
+            },
+            {
+              "who": "folk2",
+              "face": "laugh",
+              "do": "float",
+              "at": "right",
+              "y": 2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "float",
+              "at": "off",
+              "on": "folk1",
+              "amount": 1
+            }
+          ],
+          "clock": [
+            12,
+            0
+          ]
+        },
+        {
+          "at": "every day at noon",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "happy",
+              "do": "float",
+              "look": "cam",
+              "y": 4
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "clock": [
+            12,
+            0
+          ],
+          "sfx": [
+            {
+              "at": "noon",
+              "s": "bell"
+            }
+          ]
+        },
+        {
+          "at": "The bell rings",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "folk4",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "clock": [
+            12,
+            0
+          ],
+          "sfx": [
+            {
+              "at": "bell",
+              "s": "bell"
+            }
+          ]
+        },
+        {
+          "at": "everything that isn't tied down",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "wow",
+              "do": "float",
+              "at": "left",
+              "y": 2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "float",
+              "at": "up",
+              "on": "prop:b1",
+              "amount": 3
+            },
+            {
+              "type": "float",
+              "at": "up",
+              "on": "folk5",
+              "amount": 2
+            }
+          ],
+          "props": [
+            {
+              "id": "b1",
+              "kind": "ball",
+              "at": [
+                2,
+                1
+              ],
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "at": "Cakes",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "gasp",
+              "do": "shock",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "float",
+              "at": "Cakes",
+              "on": "prop:c1",
+              "amount": 3
+            }
+          ],
+          "props": [
+            {
+              "id": "c1",
+              "kind": "cake",
+              "at": [
+                2,
+                1
+              ],
+              "y": 1,
+              "key": true
+            }
+          ]
+        },
+        {
+          "at": "Dogs",
+          "place": "street",
+          "cast": [
+            {
+              "who": "pickle",
+              "face": "wow",
+              "do": "idle",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "float",
+              "at": "Dogs",
+              "on": "pickle",
+              "amount": 2
+            }
+          ],
+          "sfx": [
+            {
+              "at": "Dogs",
+              "s": "yip"
+            }
+          ]
+        },
+        {
+          "at": "Grandpas",
+          "place": "street",
+          "cast": [
+            {
+              "who": "grandpa",
+              "face": "happy",
+              "do": "float",
+              "look": "cam",
+              "y": 2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "float",
+              "at": "Grandpas",
+              "on": "grandpa",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "at": "The mayor's hat",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "gasp",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "since March",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "mayor"
+            ]
+          }
+        },
+        {
+          "at": "Then the minute ends",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "scared",
+              "do": "float",
+              "look": "cam",
+              "y": 4
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "clock": [
+            12,
+            1
+          ]
+        },
+        {
+          "at": "comes back down",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "gasp",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "Fast",
+              "amount": 0.7
+            }
+          ],
+          "sfx": [
+            {
+              "at": "down",
+              "s": "womp"
+            }
+          ]
+        },
+        {
+          "at": "So at eleven fifty nine",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "idle",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "clock": [
+            11,
+            59
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "worried",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "A lamp post",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk7",
+              "face": "worried",
+              "do": "hug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "A bench",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk8",
+              "face": "worried",
+              "do": "sit",
+              "at": "bench",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Each other",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk9",
+              "face": "scared",
+              "do": "hug",
+              "at": "left",
+              "look": "folk10"
+            },
+            {
+              "who": "folk10",
+              "face": "scared",
+              "do": "hug",
+              "at": "right",
+              "look": "folk9"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "The baker nails his cakes",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "determined",
+              "do": "present",
+              "at": "counter"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "props": [
+            {
+              "id": "ck",
+              "kind": "cake",
+              "hold": "baker"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "nails",
+              "s": "knock"
+            },
+            {
+              "at": "counter",
+              "s": "knock"
+            }
+          ]
+        },
+        {
+          "at": "The teacher ties every kid",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "determined",
+              "do": "fist",
+              "at": "board"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 4,
+            "where": "front",
+            "face": "worried",
+            "do": "sit"
+          }
+        },
+        {
+          "at": "Hold on tight, class",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "meh",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "teacher"
+            ]
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "I love the minute",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "float",
+              "look": "cam",
+              "y": 3
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "love",
+              "on": "me",
+              "part": "body"
+            }
+          ]
+        },
+        {
+          "at": "I let go on purpose",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "laugh",
+              "do": "float",
+              "look": "cam",
+              "y": 4
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "float",
+              "at": "go",
+              "on": "me",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "at": "Best view in town",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "love",
+              "do": "float",
+              "look": "cam",
+              "y": 7
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "high",
+            "on": [
+              "me"
+            ]
+          }
+        },
+        {
+          "at": "My little brother Milo",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "milo",
+              "face": "worried",
+              "do": "sit",
+              "at": "bench",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "He hates heights",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "milo",
+              "face": "scared",
+              "do": "sit",
+              "at": "bench",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": [
+              "milo"
+            ]
+          }
+        },
+        {
+          "at": "He holds the bench",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "milo",
+              "face": "scared",
+              "do": "hold",
+              "at": "bench",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "teeth",
+                  "face": "grin"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Then one Tuesday",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "idle",
+              "at": "left"
+            },
+            {
+              "who": "milo",
+              "face": "worried",
+              "do": "hold",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "clock": [
+            12,
+            0
+          ],
+          "sfx": [
+            {
+              "at": "bell",
+              "s": "bell"
+            }
+          ]
+        },
+        {
+          "at": "Milo sneezed",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "milo",
+              "face": "blink",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "milo"
+            ]
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sneezed",
+              "on": "milo",
+              "part": "face"
+            }
+          ]
+        },
+        {
+          "at": "He let go",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "milo",
+              "face": "gasp",
+              "do": "float",
+              "look": "cam",
+              "y": 2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "float",
+              "at": "up",
+              "on": "milo",
+              "amount": 3
+            },
+            {
+              "type": "speed",
+              "at": "Fast",
+              "on": "milo"
+            }
+          ]
+        },
+        {
+          "at": "Higher than the water tower",
+          "place": "tower",
+          "cast": [
+            {
+              "who": "milo",
+              "face": "scared",
+              "do": "float",
+              "look": "cam",
+              "y": 11
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low",
+            "on": [
+              "milo"
+            ]
+          },
+          "whoosh": true
+        },
+        {
+          "at": "Milo, grab my hand",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "shout",
+              "do": "pointUp",
+              "at": "bench"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "I can't",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "milo",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam",
+              "y": 6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "milo"
+            ]
+          }
+        },
+        {
+          "at": "The fire chief threw",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "determined",
+              "do": "throw",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "ladder",
+              "at": [
+                2.5,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "at": "The mayor threw his speech",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "determined",
+              "do": "throw",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "mayor",
+              "design": "messy"
+            }
+          ]
+        },
+        {
+          "at": "The baker threw a cake",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "determined",
+              "do": "throw",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "ck",
+              "kind": "cake",
+              "hold": "baker"
+            }
+          ]
+        },
+        {
+          "at": "Milo ate the cake",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "milo",
+              "face": "happy",
+              "do": "present",
+              "look": "cam",
+              "y": 5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "milo"
+            ]
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "milo"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "ate",
+              "s": "chomp"
+            }
+          ]
+        },
+        {
+          "at": "Ten seconds left",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "hold",
+              "at": "bench",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "Ten",
+              "on": "me",
+              "count": [
+                10,
+                8
+              ],
+              "dur": 2
+            }
+          ]
+        },
+        {
+          "at": "he falls from the clouds",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "milo",
+              "face": "scared",
+              "do": "float",
+              "look": "cam",
+              "y": 9
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low",
+            "on": [
+              "milo"
+            ]
+          }
+        },
+        {
+          "at": "So I pushed off the bench",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "jump",
+              "at": "bench"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "float",
+              "at": "pushed",
+              "on": "me",
+              "amount": 4
+            },
+            {
+              "type": "speed",
+              "at": "pushed",
+              "on": "me"
+            }
+          ]
+        },
+        {
+          "at": "flew straight up after him",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "float",
+              "look": "cam",
+              "y": 6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low",
+            "on": [
+              "me"
+            ]
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "flew",
+              "on": "me"
+            }
+          ]
+        },
+        {
+          "at": "I caught his foot",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "float",
+              "at": "left",
+              "look": "milo",
+              "y": 8
+            },
+            {
+              "who": "milo",
+              "face": "scared",
+              "do": "float",
+              "at": "right",
+              "look": "me",
+              "y": 8
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "caught",
+              "on": "milo",
+              "part": "feet"
+            }
+          ]
+        },
+        {
+          "at": "Five seconds",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "float",
+              "look": "cam",
+              "y": 8
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "me"
+            ]
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "Five",
+              "on": "me",
+              "text": "5",
+              "until": "Four"
+            },
+            {
+              "type": "label",
+              "at": "Four",
+              "on": "me",
+              "text": "4",
+              "until": "Three"
+            },
+            {
+              "type": "label",
+              "at": "Three",
+              "on": "me",
+              "text": "3"
+            }
+          ]
+        },
+        {
+          "at": "Got you",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "hug",
+              "at": "left",
+              "look": "milo",
+              "y": 8
+            },
+            {
+              "who": "milo",
+              "face": "happy",
+              "do": "hug",
+              "at": "right",
+              "look": "me",
+              "y": 8
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "Got",
+              "on": "milo",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "Then gravity came back on",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "float",
+              "at": "left",
+              "y": 8
+            },
+            {
+              "who": "milo",
+              "face": "scared",
+              "do": "float",
+              "at": "right",
+              "y": 8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "on",
+              "amount": 0.4
+            }
+          ],
+          "clock": [
+            12,
+            1
+          ],
+          "whoosh": true
+        },
+        {
+          "at": "We fell, screaming",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "shout",
+              "do": "scared",
+              "at": "left",
+              "y": 3
+            },
+            {
+              "who": "milo",
+              "face": "shout",
+              "do": "scared",
+              "at": "right",
+              "y": 3
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "fell",
+              "on": "me"
+            },
+            {
+              "type": "speed",
+              "at": "fell",
+              "on": "milo"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "screaming",
+              "s": "slidewhistle"
+            }
+          ]
+        },
+        {
+          "at": "right onto the baker's cakes",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "fall",
+              "at": "frontRight"
+            },
+            {
+              "who": "milo",
+              "face": "gasp",
+              "do": "fall",
+              "at": "farRight"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "cakes",
+              "on": "me",
+              "part": "body"
+            },
+            {
+              "type": "shake",
+              "at": "cakes",
+              "amount": 0.8
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                0,
+                2
+              ]
+            }
+          ],
+          "sfx": [
+            {
+              "at": "cakes",
+              "s": "crunch"
+            }
+          ]
+        },
+        {
+          "at": "Which were nailed down",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "nailed",
+              "on": "me",
+              "part": "head"
+            }
+          ]
+        },
+        {
+          "at": "Now Milo loves the minute",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "milo",
+              "face": "laugh",
+              "do": "cheer",
+              "look": "cam",
+              "y": 4
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "I hold the bench",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "sit",
+              "at": "bench",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "zoom"
+          }
+        }
+      ]
+    }
+  ]
+}
