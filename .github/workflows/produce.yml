@@ -79,6 +79,16 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python -m pipeline.produce ${{ (github.event_name == 'schedule' || inputs.scheduled == 'true') && '--scheduled' || '--force' }} ${{ inputs.story && format('--story {0}', inputs.story) || '' }}
+      - name: Tell Telegram the render failed
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'EOF'
+          from pipeline import telegram
+          telegram.send("⚠️ Il rendering del video non è riuscito. Riprovo con /nuovo; se ricapita, avvisa Claude.")
+          EOF
       - name: Save state
         if: always() && (steps.check.outputs.go == 'yes' || github.event_name == 'workflow_dispatch')
         run: bash scripts/commit_state.sh
