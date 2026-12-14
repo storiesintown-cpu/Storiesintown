@@ -1,0 +1,1488 @@
+{
+  "id": "S0038",
+  "engine": "kit",
+  "rule": "In this town, curses are legal, and on your tenth birthday you get three.",
+  "title": "In this town, curses are legal and every kid gets three",
+  "description": "On your tenth birthday you get three legal curses. The school bully bought extra and came for mine.",
+  "hashtags": [
+    "#curses",
+    "#magic",
+    "#bully",
+    "#fantasy",
+    "#animation",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, Curses Are Legal and Every Kid Gets Three",
+        "rule": "In this town, curses are legal, and on your tenth birthday you get three.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "bram": {
+            "build": "kid",
+            "shirt": "#212529",
+            "front": "star",
+            "frontAcc": "#e63946",
+            "pants": "#495057",
+            "shoes": "#e63946",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#6b3e1f"
+          },
+          "g1": {
+            "build": "small",
+            "shirt": "#ffafcc",
+            "front": "buttons",
+            "frontAcc": "#ffffff",
+            "pants": "#6d6875",
+            "shoes": "#3d3d3d",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#d9d9d9",
+            "faceStyle": {
+              "glasses": "#6d6875"
+            }
+          },
+          "g2": {
+            "build": "small",
+            "shirt": "#a2d2ff",
+            "front": "buttons",
+            "frontAcc": "#ffffff",
+            "pants": "#4a4e69",
+            "shoes": "#3d3d3d",
+            "skin": "#8d5a3b",
+            "hair": "curly",
+            "hairColor": "#e9ecef",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "teacher": {
+            "preset": "teacher"
+          },
+          "theo": {
+            "preset": "theo"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen ninety",
+            "1990"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "fun",
+        "voices": {
+          "bram": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "+8Hz",
+            "rate": "+4%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, curses are legal. On your tenth birthday, you get three. Use them wisely.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "My neighbour cursed the mailman to walk backwards. The mailman cursed him to sneeze glitter.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen ninety, two grandmas used all six curses on each other. One still floats. The other one glows green.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "So people here are very, very polite. Nobody cuts in line. Ever.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "Then there's Bram, the school bully. He used all three curses before lunch on his tenth birthday.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "The teacher's hair is still on fire. Gently. She's used to it.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I turned ten on Monday. Three curses. I've used zero.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Then Bram cornered me behind the bakery.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Give me your curses, or else.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "bram",
+            "emotion": "angry"
+          },
+          {
+            "text": "Or else what? You're out.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "He just smiled. Turns out he'd bought curses from three other kids.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Curse one, my feet started dancing. Curse two, my hair turned pink. Curse three, I started to shrink.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Smaller. Smaller. Bram laughed so hard he cried.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "I had three curses of my own. I could make him float, glow, sneeze, anything.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "But I used my first curse on myself.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "emotion": "proud"
+          },
+          {
+            "text": "I cursed myself to be uncurseable.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "My feet stopped. My hair went back. I grew back to full size, and every curse bounced straight back at him.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Now Bram is pink, dancing, and the size of a loaf of bread.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Can we talk about this?",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "bram",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Sure. I've still got two curses. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "extras": 4
+        },
+        {
+          "at": "curses are legal",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "evil",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "curses",
+              "on": "folk1",
+              "part": "hand",
+              "color": "#7209b7"
+            }
+          ]
+        },
+        {
+          "at": "On your tenth birthday",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "happy",
+              "do": "present",
+              "at": [
+                0,
+                3
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "birthday",
+              "on": "theo"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "theo"
+            }
+          ]
+        },
+        {
+          "at": "you get three",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "grin",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "theo"
+            ]
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "three",
+              "on": "theo",
+              "text": "3 CURSES"
+            }
+          ]
+        },
+        {
+          "at": "Use them wisely",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "evil",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "theo"
+            ]
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "theo",
+              "text": "3 CURSES"
+            }
+          ]
+        },
+        {
+          "at": "My neighbour cursed the mailman",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "evil",
+              "do": "point",
+              "at": "left",
+              "look": "folk3"
+            },
+            {
+              "who": "folk3",
+              "face": "gasp",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "cursed",
+              "on": "folk2",
+              "part": "hand",
+              "color": "#7209b7"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "hold": "folk3",
+              "text": [
+                "MAIL"
+              ]
+            }
+          ]
+        },
+        {
+          "at": "walk backwards",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "worried",
+              "do": "idle",
+              "at": "farRight",
+              "look": "away",
+              "to": "right",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "back": true
+          }
+        },
+        {
+          "at": "The mailman cursed him",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "angry",
+              "do": "point",
+              "at": "right",
+              "look": "folk2"
+            },
+            {
+              "who": "folk2",
+              "face": "gasp",
+              "do": "idle",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "cursed",
+              "on": "folk3",
+              "part": "hand",
+              "color": "#7209b7"
+            }
+          ]
+        },
+        {
+          "at": "sneeze glitter",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "blink",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "folk2"
+            ]
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "glitter",
+              "on": "folk2",
+              "part": "face",
+              "n": 30
+            }
+          ]
+        },
+        {
+          "at": "In nineteen ninety",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "g1",
+              "face": "angry",
+              "do": "point",
+              "at": "left",
+              "look": "g2"
+            },
+            {
+              "who": "g2",
+              "face": "angry",
+              "do": "point",
+              "at": "right",
+              "look": "g1"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "curses",
+              "on": "g1",
+              "part": "hand",
+              "color": "#7209b7"
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "on each other",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "g2",
+              "face": "evil",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "g2"
+            ]
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "other",
+              "on": "g2",
+              "part": "hand",
+              "color": "#7209b7"
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "One still floats",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "g1",
+              "face": "meh",
+              "do": "float",
+              "look": "cam",
+              "y": 2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "The other one glows green",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "g2",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": [
+              "g2"
+            ]
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "green",
+              "on": "g2",
+              "part": "body",
+              "color": "#70e000"
+            }
+          ]
+        },
+        {
+          "at": "So people here are very",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "folk4",
+              "face": "smile",
+              "do": "bow",
+              "at": "left",
+              "look": "folk5"
+            },
+            {
+              "who": "folk5",
+              "face": "smile",
+              "do": "bow",
+              "at": "right",
+              "look": "folk4"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Nobody cuts in line",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "meh",
+              "do": "idle",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 6,
+            "where": "line",
+            "face": "smile",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "Then there's Bram",
+          "place": "school",
+          "cast": [
+            {
+              "who": "bram",
+              "face": "evil",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "whoosh": true
+        },
+        {
+          "at": "He used all three curses",
+          "place": "school",
+          "cast": [
+            {
+              "who": "bram",
+              "face": "evil",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "curses",
+              "on": "bram",
+              "part": "hand",
+              "color": "#7209b7"
+            }
+          ]
+        },
+        {
+          "at": "before lunch",
+          "place": "school",
+          "cast": [
+            {
+              "who": "bram",
+              "face": "smug",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "bram"
+            ]
+          }
+        },
+        {
+          "at": "The teacher's hair",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "meh",
+              "do": "idle",
+              "at": "board",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "teacher",
+              "part": "head",
+              "size": 0.5
+            }
+          ]
+        },
+        {
+          "at": "Gently",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "meh",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "teacher"
+            ]
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "teacher",
+              "part": "head",
+              "size": 0.5
+            }
+          ]
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "I turned ten on Monday",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "present",
+              "at": [
+                0,
+                3
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "ten",
+              "on": "me"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "me"
+            }
+          ]
+        },
+        {
+          "at": "Three curses",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "Three",
+              "on": "me",
+              "text": "3 CURSES"
+            }
+          ]
+        },
+        {
+          "at": "I've used zero",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "3 CURSES"
+            }
+          ]
+        },
+        {
+          "at": "Then Bram cornered me",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "left",
+              "look": "bram"
+            },
+            {
+              "who": "bram",
+              "face": "evil",
+              "do": "fist",
+              "at": "right",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Give me your curses",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "bram",
+              "face": "angry",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "bram"
+            ]
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Or else what",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "You're out",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "He just smiled",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "bram",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "bram"
+            ]
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "he'd bought curses",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "bram",
+              "face": "smug",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "bag",
+              "hold": "bram",
+              "text": [
+                "CURSES"
+              ]
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Curse one",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "bram",
+              "face": "evil",
+              "do": "point",
+              "at": "right",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "dance",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "feet",
+              "on": "me",
+              "part": "feet",
+              "color": "#7209b7"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Curse two",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "dance",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "pink",
+              "on": "me",
+              "part": "head",
+              "color": "#ff4fa3"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Curse three",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "head",
+              "color": "#ff4fa3"
+            },
+            {
+              "type": "shrink",
+              "at": "shrink",
+              "on": "me",
+              "amount": 0.6
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Smaller",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam",
+              "s": 0.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "high"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "head",
+              "color": "#ff4fa3"
+            },
+            {
+              "type": "shrink",
+              "at": "Smaller",
+              "on": "me",
+              "nth": 1,
+              "amount": 0.7
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Bram laughed so hard",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "bram",
+              "face": "laugh",
+              "do": "laugh",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "bram"
+            ]
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "I had three curses of my own",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam",
+              "s": 0.45
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "me"
+            ]
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "three",
+              "on": "me",
+              "text": "3 CURSES"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "I could make him float",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "bram",
+              "face": "gasp",
+              "do": "float",
+              "look": "cam",
+              "y": 2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "glow, sneeze, anything",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "bram",
+              "face": "blink",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": [
+              "bram"
+            ]
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glow",
+              "on": "bram",
+              "part": "face",
+              "color": "#70e000"
+            },
+            {
+              "type": "puff",
+              "at": "sneeze",
+              "on": "bram",
+              "part": "face"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "But I used my first curse",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "present",
+              "look": "cam",
+              "s": 0.45
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "on": [
+              "me"
+            ]
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "myself",
+              "on": "me",
+              "part": "body",
+              "color": "#7209b7",
+              "n": 30
+            }
+          ],
+          "whoosh": true,
+          "sky": "dusk"
+        },
+        {
+          "at": "I cursed myself",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "hips",
+              "look": "cam",
+              "s": 0.45
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "me"
+            ]
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "uncurseable",
+              "on": "me",
+              "part": "body",
+              "color": "#ffd60a"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "My feet stopped",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle",
+              "look": "cam",
+              "s": 0.45
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "on": [
+              "me"
+            ]
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "My hair went back",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle",
+              "look": "cam",
+              "s": 0.45
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "me"
+            ]
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "I grew back to full size",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "fist",
+              "look": "cam",
+              "s": 0.45
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "grow",
+              "at": "grew",
+              "on": "me",
+              "amount": 2.2
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "every curse bounced",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "hips",
+              "at": "left"
+            },
+            {
+              "who": "bram",
+              "face": "gasp",
+              "do": "shock",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "ring",
+              "at": "bounced",
+              "on": "me",
+              "part": "body",
+              "color": "#7209b7"
+            },
+            {
+              "type": "sparkle",
+              "at": "him",
+              "on": "bram",
+              "part": "body",
+              "color": "#7209b7"
+            },
+            {
+              "type": "flash",
+              "at": "back",
+              "amount": 0.5
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Now Bram is pink",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "bram",
+              "face": "gasp",
+              "do": "dance",
+              "look": "cam",
+              "s": 0.4
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "on": [
+              "bram"
+            ]
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "pink",
+              "on": "bram",
+              "part": "head",
+              "color": "#ff4fa3"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "the size of a loaf",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "bram",
+              "face": "sad",
+              "do": "dance",
+              "at": [
+                -1,
+                2
+              ],
+              "look": "cam",
+              "s": 0.4
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "bram",
+              "part": "head",
+              "color": "#ff4fa3"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "at": [
+                1,
+                2
+              ],
+              "key": true
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Can we talk about this",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "bram",
+              "face": "sheepish",
+              "do": "dance",
+              "look": "cam",
+              "s": 0.4
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "bram"
+            ]
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "bram",
+              "part": "head",
+              "color": "#ff4fa3"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Sure. I've still got two",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "two",
+              "on": "me",
+              "text": "2 CURSES"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "zoom"
+          },
+          "sky": "dusk"
+        }
+      ]
+    }
+  ]
+}
