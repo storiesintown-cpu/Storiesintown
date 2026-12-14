@@ -138,7 +138,19 @@
       "discarded": false
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "vid": "S0027_p2",
+      "story": "S0027",
+      "part": 2,
+      "seed": 0,
+      "message_id": null,
+      "title": "In this town, the Hollow King duels one kid every winter (Part 2/3)",
+      "created": "2026-12-14T19:46:38+00:00",
+      "clean": true,
+      "send_at": "2026-12-14T21:00:00+00:00"
+    }
+  ],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
@@ -146,7 +158,7 @@
     "2026-12-11": 3,
     "2026-12-12": 3,
     "2026-12-13": 3,
-    "2026-12-14": 2
+    "2026-12-14": 3
   },
   "telegram_offset": 444747986,
   "log": [
@@ -668,6 +680,11 @@
           "status": "SEND_TO_USER_INBOX"
         }
       }
+    },
+    {
+      "t": "2026-12-14T19:46:38+00:00",
+      "event": "produced",
+      "vid": "S0027_p2"
     }
   ],
   "slot_runs": {
