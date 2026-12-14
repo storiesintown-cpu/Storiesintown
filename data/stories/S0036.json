@@ -1,0 +1,2861 @@
+{
+  "id": "S0036",
+  "engine": "kit",
+  "rule": "In this town, every Friday at three, a portal opens in the school wall, and whatever walks out, the class has to fight.",
+  "title": "In this town, a portal opens in the school wall every Friday",
+  "description": "Every Friday, something walks out of the school wall and our class has to fight it. This week it was a dragon.",
+  "hashtags": [
+    "#dragon",
+    "#portal",
+    "#school",
+    "#fantasy",
+    "#monster",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 2,
+      "story": {
+        "title": "In This Town, a Portal Opens in the School Wall",
+        "rule": "In this town, every Friday at three, a portal opens in the school wall, and whatever walks out, the class has to fight.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "dragon": {
+            "build": "tall",
+            "shirt": "#2d6a4f",
+            "front": "armor",
+            "frontAcc": "#95d5b2",
+            "pants": "#1b4332",
+            "shoes": "#081c15",
+            "skin": "#52b788",
+            "hair": "spiky",
+            "hairColor": "#d00000",
+            "extras": [
+              "cape"
+            ],
+            "faceStyle": {
+              "brow": "#081c15"
+            }
+          },
+          "rocco": {
+            "build": "adult",
+            "shirt": "#e63946",
+            "front": "stripes",
+            "frontAcc": "#f1faee",
+            "pants": "#1d3557",
+            "shoes": "#f1faee",
+            "skin": "#e0ac69",
+            "hair": "spiky",
+            "hairColor": "#1b1b1b"
+          },
+          "teacher": {
+            "preset": "teacher"
+          },
+          "slime": {
+            "build": "round",
+            "shirt": "#80ed99",
+            "pants": "#57cc99",
+            "shoes": "#57cc99",
+            "skin": "#80ed99",
+            "hair": "bald"
+          },
+          "skeleton": {
+            "build": "tall",
+            "shirt": "#f8f9fa",
+            "front": "buttons",
+            "frontAcc": "#adb5bd",
+            "pants": "#e9ecef",
+            "shoes": "#dee2e6",
+            "skin": "#f8f9fa",
+            "hair": "bald",
+            "faceStyle": {
+              "brow": "#212529"
+            }
+          },
+          "knight": {
+            "preset": "knight"
+          },
+          "theo": {
+            "preset": "theo"
+          },
+          "girl": {
+            "preset": "girl"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen seventy",
+            "1970"
+          ],
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "teacher": "en-US-AvaMultilingualNeural",
+          "dragon": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-6Hz",
+            "rate": "-4%"
+          },
+          "mama": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, every Friday at three, a portal opens in the school wall. Whatever walks out, our class has to fight it.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Last week it was a slime the size of a sofa. Our teacher beat it with a ruler and a very loud voice.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Before that, a skeleton who wanted our lunch money. Before that, a knight made of spoons.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "That's why our gym class is sword class. And our school photo is everyone in armour.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Kids from other towns do spelling tests. We do shield tests.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Legend says in nineteen seventy, the portal opened and a whole marching band walked out. The class danced them back in.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I'm the smallest kid in class. My job is holding the door.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "My desk partner, Rocco, is the biggest. He once kicked a goblin into next Tuesday.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Then this Friday, the portal opened, and it didn't make the usual sound.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "It roared.",
+            "mood": "night",
+            "pause": 0.1,
+            "emotion": "whisper"
+          },
+          {
+            "text": "A dragon squeezed out of the wall. Green. Taller than the school. Breathing fire like it was angry about it.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Okay, class. Swords up.",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "teacher",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Rocco charged first. The dragon sneezed, and Rocco flew into the bakery.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Our teacher swung her ruler. The dragon ate the ruler.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Then the portal behind it started to close. With the dragon still on our side.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "You! Door kid! Hold that portal open!",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "teacher",
+            "emotion": "shout"
+          },
+          {
+            "text": "Me?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "surprised"
+          },
+          {
+            "text": "So I grabbed the edge of the portal. And it started pulling me in.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "extras": 4
+        },
+        {
+          "at": "a portal opens in the school wall",
+          "place": "school",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "gasp",
+              "do": "shock",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "ring",
+              "at": "portal",
+              "on": [
+                0,
+                2.5,
+                -1
+              ],
+              "color": "#9d4edd",
+              "size": 3
+            },
+            {
+              "type": "twinkle",
+              "at": "portal",
+              "on": [
+                0,
+                2.5,
+                -1
+              ],
+              "color": "#9d4edd",
+              "size": 2
+            }
+          ],
+          "sfx": [
+            {
+              "at": "portal",
+              "s": "whoosh"
+            }
+          ]
+        },
+        {
+          "at": "Whatever walks out",
+          "place": "school",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "determined",
+              "do": "present",
+              "at": "left"
+            },
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "rocco"
+            }
+          ]
+        },
+        {
+          "at": "our class has to fight it",
+          "place": "school",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "determined",
+              "do": "fist",
+              "at": "farLeft"
+            },
+            {
+              "who": "rocco",
+              "face": "grin",
+              "do": "fist",
+              "at": "center"
+            },
+            {
+              "who": "girl",
+              "face": "determined",
+              "do": "fist",
+              "at": "farRight"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Last week it was a slime",
+          "place": "school",
+          "cast": [
+            {
+              "who": "slime",
+              "face": "happy",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 1.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "the size of a sofa",
+          "place": "school",
+          "cast": [
+            {
+              "who": "slime",
+              "face": "grin",
+              "do": "idle",
+              "look": "cam",
+              "s": 1.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "slime"
+            ]
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "Our teacher beat it",
+          "place": "school",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "angry",
+              "do": "throw",
+              "at": "left",
+              "look": "slime"
+            },
+            {
+              "who": "slime",
+              "face": "gasp",
+              "do": "shock",
+              "at": "right",
+              "s": 1.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "stick",
+              "hold": "teacher"
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "a very loud voice",
+          "place": "school",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "shout",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "teacher"
+            ]
+          },
+          "fx": [
+            {
+              "type": "exclaim",
+              "at": "loud",
+              "on": "teacher"
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "Before that, a skeleton",
+          "place": "school",
+          "cast": [
+            {
+              "who": "skeleton",
+              "face": "evil",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "wanted our lunch money",
+          "place": "school",
+          "cast": [
+            {
+              "who": "skeleton",
+              "face": "smug",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "skeleton"
+            ]
+          },
+          "props": [
+            {
+              "kind": "bag",
+              "hold": "skeleton",
+              "text": [
+                "LUNCH"
+              ]
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "a knight made of spoons",
+          "place": "school",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "evil",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "spoons",
+              "on": "knight",
+              "part": "body",
+              "color": "#e9ecef"
+            }
+          ],
+          "look": "flashback",
+          "sfx": [
+            {
+              "at": "spoons",
+              "s": "clink"
+            }
+          ]
+        },
+        {
+          "at": "our gym class is sword class",
+          "place": "field",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "grin",
+              "do": "present",
+              "at": "left",
+              "look": "girl"
+            },
+            {
+              "who": "girl",
+              "face": "determined",
+              "do": "present",
+              "at": "right",
+              "look": "rocco"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "rocco"
+            },
+            {
+              "id": "sw2",
+              "kind": "sword",
+              "hold": "girl"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "sword",
+              "s": "clink"
+            }
+          ]
+        },
+        {
+          "at": "our school photo",
+          "place": "school",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "smile",
+              "do": "idle",
+              "at": "farLeft"
+            },
+            {
+              "who": "rocco",
+              "face": "grin",
+              "do": "hips",
+              "at": "center"
+            },
+            {
+              "who": "girl",
+              "face": "smile",
+              "do": "idle",
+              "at": "farRight"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "photo",
+              "amount": 0.6
+            }
+          ],
+          "sfx": [
+            {
+              "at": "photo",
+              "s": "click"
+            }
+          ]
+        },
+        {
+          "at": "Kids from other towns",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "meh",
+              "do": "drawDesk",
+              "at": "board"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "We do shield tests",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "shield",
+              "amount": 0.5
+            }
+          ],
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "me"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "tests",
+              "s": "hit"
+            }
+          ]
+        },
+        {
+          "at": "in nineteen seventy",
+          "place": "school",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "happy",
+              "do": "dance",
+              "at": "farLeft"
+            },
+            {
+              "who": "folk3",
+              "face": "laugh",
+              "do": "dance",
+              "at": "center"
+            },
+            {
+              "who": "folk4",
+              "face": "happy",
+              "do": "dance",
+              "at": "farRight"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "notes",
+              "on": "folk3",
+              "part": "above"
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "a whole marching band",
+          "place": "school",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "happy",
+              "do": "dance",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "notes",
+              "at": "band",
+              "on": "folk5",
+              "part": "above"
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "The class danced them back in",
+          "place": "school",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "laugh",
+              "do": "dance",
+              "at": "left"
+            },
+            {
+              "who": "girl",
+              "face": "happy",
+              "do": "dance",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "notes",
+              "on": "theo",
+              "part": "above"
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "And me?",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "I'm the smallest kid",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "idle",
+              "at": "left"
+            },
+            {
+              "who": "rocco",
+              "face": "grin",
+              "do": "hips",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "My job is holding the door",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "My desk partner, Rocco",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "grin",
+              "do": "hips",
+              "at": "board"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "He once kicked a goblin",
+          "place": "field",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "determined",
+              "do": "kick",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "goblin",
+              "on": [
+                3,
+                1,
+                0
+              ],
+              "size": 1.2
+            }
+          ],
+          "sfx": [
+            {
+              "at": "kicked",
+              "s": "kick"
+            }
+          ]
+        },
+        {
+          "at": "into next Tuesday",
+          "place": "field",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "smug",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "rocco"
+            ]
+          }
+        },
+        {
+          "at": "Then this Friday",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "front"
+            },
+            {
+              "who": "rocco",
+              "face": "grin",
+              "do": "present",
+              "at": "left"
+            },
+            {
+              "who": "teacher",
+              "face": "meh",
+              "do": "idle",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "ring",
+              "at": "opened",
+              "on": [
+                0,
+                2.5,
+                -1
+              ],
+              "color": "#9d4edd",
+              "size": 3
+            }
+          ],
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "rocco"
+            }
+          ]
+        },
+        {
+          "at": "it didn't make the usual sound",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "It roared",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          },
+          "sfx": [
+            {
+              "at": "roared",
+              "s": "roar"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "roared",
+              "amount": 0.8
+            }
+          ]
+        },
+        {
+          "at": "A dragon squeezed out",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "angry",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "squeezed",
+              "on": "dragon",
+              "part": "body"
+            },
+            {
+              "type": "twinkle",
+              "on": [
+                0,
+                2.5,
+                -1
+              ],
+              "color": "#9d4edd",
+              "size": 2
+            }
+          ],
+          "whoosh": true
+        },
+        {
+          "at": "Taller than the school",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "angry",
+              "do": "idle",
+              "at": "center",
+              "s": 3
+            },
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "at": [
+                -5,
+                4
+              ]
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "Breathing fire",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "shout",
+              "do": "angry",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "dragon",
+              "part": "face",
+              "size": 1.2
+            }
+          ],
+          "sfx": [
+            {
+              "at": "fire",
+              "s": "roar"
+            }
+          ]
+        },
+        {
+          "at": "angry about it",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "angry",
+              "do": "fist",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "dragon"
+            ],
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "on": "dragon",
+              "part": "head"
+            }
+          ]
+        },
+        {
+          "at": "Okay, class",
+          "place": "school",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "worried",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "teacher"
+            ]
+          },
+          "props": [
+            {
+              "kind": "stick",
+              "hold": "teacher"
+            }
+          ]
+        },
+        {
+          "at": "Rocco charged first",
+          "place": "school",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "shout",
+              "do": "present",
+              "at": "farLeft",
+              "to": "left",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "charged",
+              "on": "rocco"
+            }
+          ],
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "rocco"
+            }
+          ]
+        },
+        {
+          "at": "The dragon sneezed",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "blink",
+              "do": "idle",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "dragon"
+            ],
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sneezed",
+              "on": "dragon",
+              "part": "face",
+              "size": 2
+            }
+          ]
+        },
+        {
+          "at": "Rocco flew into the bakery",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "gasp",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "bakery",
+              "amount": 0.8
+            },
+            {
+              "type": "puff",
+              "at": "bakery",
+              "on": "rocco",
+              "part": "body"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "bakery",
+              "s": "slam"
+            }
+          ]
+        },
+        {
+          "at": "Our teacher swung her ruler",
+          "place": "school",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "angry",
+              "do": "throw",
+              "at": "left",
+              "look": "dragon"
+            },
+            {
+              "who": "dragon",
+              "face": "meh",
+              "do": "idle",
+              "at": "right",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "stick",
+              "hold": "teacher"
+            }
+          ]
+        },
+        {
+          "at": "The dragon ate the ruler",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "grin",
+              "do": "eat",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "dragon"
+            ],
+            "height": "low"
+          },
+          "sfx": [
+            {
+              "at": "ate",
+              "s": "chomp"
+            }
+          ]
+        },
+        {
+          "at": "Then the portal behind it",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "meh",
+              "do": "idle",
+              "at": "center",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "portal",
+              "on": [
+                0,
+                2.5,
+                -1
+              ],
+              "color": "#9d4edd",
+              "size": 2
+            },
+            {
+              "type": "ring",
+              "at": "close",
+              "on": [
+                0,
+                2.5,
+                -1
+              ],
+              "color": "#9d4edd",
+              "size": 2
+            }
+          ]
+        },
+        {
+          "at": "With the dragon still on our side",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "dragon"
+            ],
+            "height": "low"
+          }
+        },
+        {
+          "at": "You! Door kid",
+          "place": "school",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "shout",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "teacher"
+            ]
+          }
+        },
+        {
+          "at": "Me?",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "So I grabbed the edge",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "grabbed",
+              "on": "me",
+              "part": "hand",
+              "color": "#9d4edd"
+            }
+          ]
+        },
+        {
+          "at": "And it started pulling me in",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "pulling",
+              "on": "me"
+            },
+            {
+              "type": "ring",
+              "at": "pulling",
+              "on": "me",
+              "part": "body",
+              "color": "#9d4edd"
+            }
+          ],
+          "whoosh": true
+        },
+        {
+          "at": "Want part two",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "zoom"
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 2,
+      "story": {
+        "title": "In This Town, a Portal Opens in the School Wall",
+        "rule": "In this town, every Friday at three, a portal opens in the school wall, and whatever walks out, the class has to fight.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "dragon": {
+            "build": "tall",
+            "shirt": "#2d6a4f",
+            "front": "armor",
+            "frontAcc": "#95d5b2",
+            "pants": "#1b4332",
+            "shoes": "#081c15",
+            "skin": "#52b788",
+            "hair": "spiky",
+            "hairColor": "#d00000",
+            "extras": [
+              "cape"
+            ],
+            "faceStyle": {
+              "brow": "#081c15"
+            }
+          },
+          "rocco": {
+            "build": "adult",
+            "shirt": "#e63946",
+            "front": "stripes",
+            "frontAcc": "#f1faee",
+            "pants": "#1d3557",
+            "shoes": "#f1faee",
+            "skin": "#e0ac69",
+            "hair": "spiky",
+            "hairColor": "#1b1b1b"
+          },
+          "teacher": {
+            "preset": "teacher"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "chief": {
+            "preset": "chief"
+          },
+          "mama": {
+            "build": "tall",
+            "shirt": "#2d6a4f",
+            "front": "armor",
+            "frontAcc": "#95d5b2",
+            "pants": "#1b4332",
+            "shoes": "#081c15",
+            "skin": "#52b788",
+            "hair": "spiky",
+            "hairColor": "#d00000",
+            "extras": [
+              "cape"
+            ],
+            "faceStyle": {
+              "brow": "#081c15",
+              "glasses": "#111111"
+            },
+            "hat": "beret",
+            "hatColor": "#7b2cbf"
+          },
+          "d1": {
+            "build": "small",
+            "shirt": "#40916c",
+            "front": "armor",
+            "frontAcc": "#95d5b2",
+            "pants": "#1b4332",
+            "shoes": "#081c15",
+            "skin": "#74c69d",
+            "hair": "spiky",
+            "hairColor": "#d00000",
+            "faceStyle": {
+              "brow": "#081c15"
+            }
+          },
+          "d2": {
+            "build": "small",
+            "shirt": "#2d6a4f",
+            "front": "armor",
+            "frontAcc": "#95d5b2",
+            "pants": "#1b4332",
+            "shoes": "#081c15",
+            "skin": "#74c69d",
+            "hair": "spiky",
+            "hairColor": "#d00000",
+            "faceStyle": {
+              "brow": "#081c15"
+            }
+          },
+          "d3": {
+            "build": "small",
+            "shirt": "#1b4332",
+            "front": "armor",
+            "frontAcc": "#95d5b2",
+            "pants": "#1b4332",
+            "shoes": "#081c15",
+            "skin": "#74c69d",
+            "hair": "spiky",
+            "hairColor": "#d00000",
+            "faceStyle": {
+              "brow": "#081c15"
+            }
+          }
+        },
+        "captionMerge": [],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "teacher": "en-US-AvaMultilingualNeural",
+          "dragon": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-6Hz",
+            "rate": "-4%"
+          },
+          "mama": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, a dragon walked out of the school portal, and the portal started pulling me in.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "I held on. The teacher held my feet. Rocco, back from the bakery, held the teacher.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "The dragon looked at us. Then it did something no portal monster ever did. It sat down and cried.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Fire tears. Big ones. The bench caught fire.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "I want my mom.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "dragon",
+            "emotion": "sad"
+          },
+          {
+            "text": "Wait. You're a baby?",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "surprised"
+          },
+          {
+            "text": "Taller than the school, and he was a baby. He'd just wandered through the wrong door.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "The mayor wanted to fight him. The fire chief wanted to fight him. Rocco wanted to fight him, mostly for fun.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "So I made a plan. I held the portal open with one hand, and held his claw with the other.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Come on. I'll take you home.",
+            "mood": "love",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "happy"
+          },
+          {
+            "text": "We stepped through together.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "On the other side was a town. A town exactly like ours. Same plaza. Same bakery. Same school wall.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "And a class of very small dragons, holding very small swords, all pointing at me.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Mom!",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "dragon",
+            "emotion": "happy"
+          },
+          {
+            "text": "Okay, class. Swords up.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "mama",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Turns out, in their town, every Friday a portal opens, and whatever walks out, the class has to fight.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "This Friday, that was me.",
+            "mood": "night",
+            "pause": 0.1,
+            "emotion": "scared"
+          },
+          {
+            "text": "I ran back through just before it closed. Now every Friday, I hold the door from our side. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "angry",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": [
+                0,
+                2.5,
+                -1
+              ],
+              "color": "#9d4edd",
+              "size": 2
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "walked out of the school portal",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "dragon"
+            ],
+            "height": "low"
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "the portal started pulling me in",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "pulling",
+              "on": "me"
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "I held on",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "me",
+              "part": "hand",
+              "color": "#9d4edd"
+            }
+          ]
+        },
+        {
+          "at": "The teacher held my feet",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "hold",
+              "at": "left"
+            },
+            {
+              "who": "teacher",
+              "face": "determined",
+              "do": "hold",
+              "at": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Rocco, back from the bakery",
+          "place": "school",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "grin",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "on": [
+              "rocco"
+            ]
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "bakery",
+              "on": "rocco",
+              "part": "head"
+            }
+          ]
+        },
+        {
+          "at": "held the teacher",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "hold",
+              "at": "farLeft"
+            },
+            {
+              "who": "teacher",
+              "face": "determined",
+              "do": "hold",
+              "at": "center"
+            },
+            {
+              "who": "rocco",
+              "face": "determined",
+              "do": "hold",
+              "at": "farRight"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "The dragon looked at us",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "dragon"
+            ],
+            "height": "low"
+          }
+        },
+        {
+          "at": "Then it did something",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "worried",
+              "do": "idle",
+              "at": "center",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          }
+        },
+        {
+          "at": "It sat down and cried",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "cry",
+              "do": "sit",
+              "at": "center",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "whoosh": true
+        },
+        {
+          "at": "Fire tears",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "cry",
+              "do": "sit",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": [
+              "dragon"
+            ]
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "Fire",
+              "on": "dragon",
+              "part": "face",
+              "size": 0.6
+            }
+          ]
+        },
+        {
+          "at": "The bench caught fire",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "prop:bn",
+              "size": 1
+            }
+          ],
+          "props": [
+            {
+              "id": "bn",
+              "kind": "bench",
+              "at": [
+                2.5,
+                1
+              ],
+              "key": true
+            }
+          ]
+        },
+        {
+          "at": "I want my mom",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "cry",
+              "do": "cry",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "dragon"
+            ]
+          }
+        },
+        {
+          "at": "Wait. You're a baby",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          }
+        },
+        {
+          "at": "Taller than the school",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "sad",
+              "do": "sit",
+              "at": "center",
+              "s": 3
+            },
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": [
+                -5,
+                4
+              ]
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          }
+        },
+        {
+          "at": "and he was a baby",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "sad",
+              "do": "sit",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "dragon"
+            ]
+          }
+        },
+        {
+          "at": "the wrong door",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "sad",
+              "do": "sit",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "door",
+              "on": [
+                0,
+                2.5,
+                -1
+              ],
+              "color": "#9d4edd",
+              "size": 2
+            }
+          ]
+        },
+        {
+          "at": "The mayor wanted to fight",
+          "place": "school",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "angry",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "The fire chief wanted",
+          "place": "school",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "angry",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Rocco wanted to fight",
+          "place": "school",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "grin",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "id": "sw",
+              "kind": "sword",
+              "hold": "rocco"
+            }
+          ]
+        },
+        {
+          "at": "mostly for fun",
+          "place": "school",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "laugh",
+              "do": "laugh",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "rocco"
+            ]
+          }
+        },
+        {
+          "at": "So I made a plan",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "I held the portal open",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "hold",
+              "at": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "portal",
+              "on": "me",
+              "part": "hand",
+              "color": "#9d4edd"
+            },
+            {
+              "type": "ring",
+              "at": "open",
+              "on": [
+                0,
+                2.5,
+                -1
+              ],
+              "color": "#9d4edd",
+              "size": 3
+            }
+          ]
+        },
+        {
+          "at": "held his claw",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "hold",
+              "at": "left",
+              "look": "dragon"
+            },
+            {
+              "who": "dragon",
+              "face": "sad",
+              "do": "idle",
+              "at": "right",
+              "look": "me",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Come on",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "idle",
+              "look": "dragon"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "I'll take you home",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "smile",
+              "do": "idle",
+              "look": "cam",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": [
+              "dragon"
+            ],
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "home",
+              "on": "dragon",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "We stepped through together",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "at": "left",
+              "look": "away"
+            },
+            {
+              "who": "dragon",
+              "face": "smile",
+              "do": "idle",
+              "at": "right",
+              "look": "away",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "back": true
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "through",
+              "amount": 0.8
+            },
+            {
+              "type": "ring",
+              "at": "through",
+              "on": [
+                0,
+                2.5,
+                -1
+              ],
+              "color": "#9d4edd",
+              "size": 4
+            }
+          ],
+          "whoosh": true
+        },
+        {
+          "at": "On the other side was a town",
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push"
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "A town exactly like ours",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Same plaza",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Same bakery",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Same school wall",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "And a class of very small dragons",
+          "place": "school",
+          "cast": [
+            {
+              "who": "d1",
+              "face": "angry",
+              "do": "present",
+              "at": "farLeft"
+            },
+            {
+              "who": "d2",
+              "face": "evil",
+              "do": "present",
+              "at": "center"
+            },
+            {
+              "who": "d3",
+              "face": "angry",
+              "do": "present",
+              "at": "farRight"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "props": [
+            {
+              "id": "a",
+              "kind": "sword",
+              "hold": "d1"
+            },
+            {
+              "id": "b",
+              "kind": "sword",
+              "hold": "d2"
+            },
+            {
+              "id": "c",
+              "kind": "sword",
+              "hold": "d3"
+            }
+          ],
+          "whoosh": true,
+          "sky": "dusk"
+        },
+        {
+          "at": "holding very small swords",
+          "place": "school",
+          "cast": [
+            {
+              "who": "d2",
+              "face": "evil",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "d2"
+            ]
+          },
+          "props": [
+            {
+              "id": "b",
+              "kind": "sword",
+              "hold": "d2"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "all pointing at me",
+          "place": "school",
+          "cast": [
+            {
+              "who": "d1",
+              "face": "angry",
+              "do": "point",
+              "at": "farLeft",
+              "look": "me"
+            },
+            {
+              "who": "d2",
+              "face": "evil",
+              "do": "point",
+              "at": "center",
+              "look": "me"
+            },
+            {
+              "who": "d3",
+              "face": "angry",
+              "do": "point",
+              "at": "farRight",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Mom",
+          "place": "school",
+          "cast": [
+            {
+              "who": "dragon",
+              "face": "laugh",
+              "do": "cheer",
+              "at": [
+                -4.5,
+                0
+              ],
+              "s": 2.2
+            },
+            {
+              "who": "mama",
+              "face": "smile",
+              "do": "idle",
+              "at": [
+                4.5,
+                0
+              ],
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "Mom",
+              "on": "dragon",
+              "part": "above"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Okay, class",
+          "place": "school",
+          "cast": [
+            {
+              "who": "mama",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Swords up",
+          "place": "school",
+          "cast": [
+            {
+              "who": "mama",
+              "face": "evil",
+              "do": "point",
+              "look": "cam",
+              "s": 2.8
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "mama"
+            ],
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Swords",
+              "on": "mama",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Turns out, in their town",
+          "place": "school",
+          "cast": [
+            {
+              "who": "d1",
+              "face": "determined",
+              "do": "fist",
+              "at": "farLeft"
+            },
+            {
+              "who": "d2",
+              "face": "angry",
+              "do": "fist",
+              "at": "center"
+            },
+            {
+              "who": "d3",
+              "face": "determined",
+              "do": "fist",
+              "at": "farRight"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "a portal opens",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "ring",
+              "at": "portal",
+              "on": [
+                0,
+                2.5,
+                -1
+              ],
+              "color": "#9d4edd",
+              "size": 3
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "whatever walks out",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "This Friday, that was me",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "on": [
+              "me"
+            ],
+            "move": "push",
+            "speed": 1.6
+          },
+          "fx": [
+            {
+              "type": "exclaim",
+              "at": "me",
+              "on": "me"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "I ran back through",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "farRight",
+              "to": "left",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ran",
+              "on": "me"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "just before it closed",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "fall",
+              "at": "center"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "closed",
+              "amount": 0.6
+            },
+            {
+              "type": "ring",
+              "at": "closed",
+              "on": [
+                0,
+                2.5,
+                -1
+              ],
+              "color": "#9d4edd",
+              "size": 2
+            }
+          ],
+          "whoosh": true
+        },
+        {
+          "at": "Now every Friday",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "Friday",
+              "on": "me",
+              "part": "hand",
+              "color": "#9d4edd"
+            }
+          ],
+          "props": [
+            {
+              "kind": "shield",
+              "at": [
+                2,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "at": "I hold the door from our side",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "zoom"
+          }
+        }
+      ]
+    }
+  ]
+}
