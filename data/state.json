@@ -130,21 +130,15 @@
         1
       ],
       "discarded": false
+    },
+    "S0027": {
+      "published": [
+        1
+      ],
+      "discarded": false
     }
   },
-  "pending": [
-    {
-      "vid": "S0027_p1",
-      "story": "S0027",
-      "part": 1,
-      "seed": 0,
-      "message_id": null,
-      "title": "In this town, the Hollow King duels one kid every winter (Part 1/3)",
-      "created": "2026-12-14T16:24:19+00:00",
-      "clean": true,
-      "send_at": "2026-12-14T18:00:00+00:00"
-    }
-  ],
+  "pending": [],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
@@ -154,7 +148,7 @@
     "2026-12-13": 3,
     "2026-12-14": 2
   },
-  "telegram_offset": 444747985,
+  "telegram_offset": 444747986,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -646,6 +640,34 @@
       "t": "2026-12-14T16:24:19+00:00",
       "event": "produced",
       "vid": "S0027_p1"
+    },
+    {
+      "t": "2026-12-14T19:30:20+00:00",
+      "event": "published",
+      "vid": "S0027_p1",
+      "res": {
+        "youtube": {
+          "id": "vHac_Z6tpio",
+          "url": "https://youtube.com/shorts/vHac_Z6tpio",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18104863187428845",
+          "url": "https://www.instagram.com/reel/Dg8NISfBecA/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7719243873122093078",
+          "url": "",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX"
+        }
+      }
     }
   ],
   "slot_runs": {
