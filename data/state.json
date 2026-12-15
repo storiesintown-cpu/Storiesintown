@@ -138,20 +138,15 @@
         3
       ],
       "discarded": false
+    },
+    "S0028": {
+      "published": [
+        1
+      ],
+      "discarded": false
     }
   },
-  "pending": [
-    {
-      "vid": "S0028_p1",
-      "story": "S0028",
-      "part": 1,
-      "seed": 0,
-      "message_id": 143,
-      "title": "In this town, bumping into someone swaps your bodies",
-      "created": "2026-12-15T16:44:08+00:00",
-      "clean": true
-    }
-  ],
+  "pending": [],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
@@ -162,7 +157,7 @@
     "2026-12-14": 3,
     "2026-12-15": 2
   },
-  "telegram_offset": 444747988,
+  "telegram_offset": 444747989,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -748,6 +743,34 @@
       "t": "2026-12-15T16:44:08+00:00",
       "event": "produced",
       "vid": "S0028_p1"
+    },
+    {
+      "t": "2026-12-15T19:42:34+00:00",
+      "event": "published",
+      "vid": "S0028_p1",
+      "res": {
+        "youtube": {
+          "id": "5ET-SW0WpOE",
+          "url": "https://youtube.com/shorts/5ET-SW0WpOE",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18004287654103901",
+          "url": "https://www.instagram.com/reel/Dg-zBPAINwL/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7719617200163915798",
+          "url": "",
+          "mode": "inbox",
+          "status": "PROCESSING"
+        }
+      }
     }
   ],
   "slot_runs": {
