@@ -152,11 +152,10 @@
       "story": "S0029",
       "part": 1,
       "seed": 0,
-      "message_id": null,
+      "message_id": 148,
       "title": "In this town, your power rank floats over your head",
       "created": "2026-12-15T19:47:57+00:00",
-      "clean": true,
-      "send_at": "2026-12-15T21:00:00+00:00"
+      "clean": true
     }
   ],
   "produced": {
