@@ -145,11 +145,10 @@
       "story": "S0027",
       "part": 3,
       "seed": 0,
-      "message_id": null,
+      "message_id": 138,
       "title": "In this town, the Hollow King duels one kid every winter (Part 3/3)",
       "created": "2026-12-15T10:20:10+00:00",
-      "clean": true,
-      "send_at": "2026-12-15T12:00:00+00:00"
+      "clean": true
     }
   ],
   "produced": {
