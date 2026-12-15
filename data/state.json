@@ -146,11 +146,10 @@
       "story": "S0028",
       "part": 1,
       "seed": 0,
-      "message_id": null,
+      "message_id": 143,
       "title": "In this town, bumping into someone swaps your bodies",
       "created": "2026-12-15T16:44:08+00:00",
-      "clean": true,
-      "send_at": "2026-12-15T18:00:00+00:00"
+      "clean": true
     }
   ],
   "produced": {
