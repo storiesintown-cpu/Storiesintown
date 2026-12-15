@@ -146,7 +146,19 @@
       "discarded": false
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "vid": "S0029_p1",
+      "story": "S0029",
+      "part": 1,
+      "seed": 0,
+      "message_id": null,
+      "title": "In this town, your power rank floats over your head",
+      "created": "2026-12-15T19:47:57+00:00",
+      "clean": true,
+      "send_at": "2026-12-15T21:00:00+00:00"
+    }
+  ],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
@@ -155,7 +167,7 @@
     "2026-12-12": 3,
     "2026-12-13": 3,
     "2026-12-14": 3,
-    "2026-12-15": 2
+    "2026-12-15": 3
   },
   "telegram_offset": 444747989,
   "log": [
@@ -771,6 +783,11 @@
           "status": "PROCESSING"
         }
       }
+    },
+    {
+      "t": "2026-12-15T19:47:57+00:00",
+      "event": "produced",
+      "vid": "S0029_p1"
     }
   ],
   "slot_runs": {
