@@ -139,7 +139,19 @@
       "discarded": false
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "vid": "S0027_p3",
+      "story": "S0027",
+      "part": 3,
+      "seed": 0,
+      "message_id": null,
+      "title": "In this town, the Hollow King duels one kid every winter (Part 3/3)",
+      "created": "2026-12-15T10:20:10+00:00",
+      "clean": true,
+      "send_at": "2026-12-15T12:00:00+00:00"
+    }
+  ],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
@@ -147,7 +159,8 @@
     "2026-12-11": 3,
     "2026-12-12": 3,
     "2026-12-13": 3,
-    "2026-12-14": 3
+    "2026-12-14": 3,
+    "2026-12-15": 1
   },
   "telegram_offset": 444747987,
   "log": [
@@ -697,6 +710,11 @@
         },
         "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202612142152136702C24169090C92C884'}"
       }
+    },
+    {
+      "t": "2026-12-15T10:20:10+00:00",
+      "event": "produced",
+      "vid": "S0027_p3"
     }
   ],
   "slot_runs": {
