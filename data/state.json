@@ -140,7 +140,19 @@
       "discarded": false
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "vid": "S0028_p1",
+      "story": "S0028",
+      "part": 1,
+      "seed": 0,
+      "message_id": null,
+      "title": "In this town, bumping into someone swaps your bodies",
+      "created": "2026-12-15T16:44:08+00:00",
+      "clean": true,
+      "send_at": "2026-12-15T18:00:00+00:00"
+    }
+  ],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
@@ -149,7 +161,7 @@
     "2026-12-12": 3,
     "2026-12-13": 3,
     "2026-12-14": 3,
-    "2026-12-15": 1
+    "2026-12-15": 2
   },
   "telegram_offset": 444747988,
   "log": [
@@ -732,6 +744,11 @@
           "status": "PROCESSING"
         }
       }
+    },
+    {
+      "t": "2026-12-15T16:44:08+00:00",
+      "event": "produced",
+      "vid": "S0028_p1"
     }
   ],
   "slot_runs": {
