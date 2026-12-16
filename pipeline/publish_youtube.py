@@ -44,3 +44,24 @@ def comment(video_id, text):
     if r.status_code >= 400:
         raise RuntimeError(f"youtube comment {r.status_code}: {r.text[:200]}")
     return r.json()["id"]
+
+
+def set_thumbnail(video_id, jpg, wait_min=20):
+    """Custom cover for a Short: only after YouTube has finished processing (else it may not stick).
+    The channel must be verified (phone) for custom thumbnails."""
+    import time
+    tok = access_token(); end = time.time() + wait_min * 60
+    while time.time() < end:
+        j = requests.get("https://www.googleapis.com/youtube/v3/videos", timeout=60, headers={"Authorization": f"Bearer {tok}"},
+                         params={"part": "processingDetails", "id": video_id}).json()
+        st = ((j.get("items") or [{}])[0].get("processingDetails") or {}).get("processingStatus")
+        if st == "succeeded": break
+        if st in ("failed", "terminated"): raise RuntimeError(f"processing {st}")
+        time.sleep(30)
+    with open(jpg, "rb") as f:
+        r = requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set", timeout=120,
+                          params={"videoId": video_id, "uploadType": "media"},
+                          headers={"Authorization": f"Bearer {access_token()}", "Content-Type": "image/jpeg"}, data=f.read())
+    if r.status_code >= 400:
+        raise RuntimeError(f"thumbnail {r.status_code}: {r.text[:200]}")
+    return True

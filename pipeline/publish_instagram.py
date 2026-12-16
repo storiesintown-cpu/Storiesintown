@@ -22,9 +22,10 @@ def _check(r, what):
     return r.json()
 
 def _container(B, uid, tok, caption, ic):
-    return _check(requests.post(f"{B}/{uid}/media", timeout=60, data={
-        "media_type": "REELS", "upload_type": "resumable", "caption": caption[:2200],
-        "share_to_feed": str(ic.get("share_to_feed", True)).lower(), "access_token": tok}), "create container")
+    data = {"media_type": "REELS", "upload_type": "resumable", "caption": caption[:2200],
+            "share_to_feed": str(ic.get("share_to_feed", True)).lower(), "access_token": tok}
+    if ic.get("thumb_offset") is not None: data["thumb_offset"] = str(int(ic["thumb_offset"]))   # cover frame, ms
+    return _check(requests.post(f"{B}/{uid}/media", timeout=60, data=data), "create container")
 
 def _send(B, uid, tok, caption, ic, body, ver, how="file", url="", audio=None):
     """New container + upload; returns the container id.
@@ -34,6 +35,7 @@ def _send(B, uid, tok, caption, ic, body, ver, how="file", url="", audio=None):
         data = {"media_type": "REELS", "video_url": url, "caption": caption[:2200],
                 "share_to_feed": str(ic.get("share_to_feed", True)).lower(), "access_token": tok}
         if audio: data["audio_configuration"] = json.dumps(audio)  # a sound from Instagram's library on top of the video
+        if ic.get("thumb_offset") is not None: data["thumb_offset"] = str(int(ic["thumb_offset"]))   # cover frame, ms
         return _check(requests.post(f"{B}/{uid}/media", timeout=120, data=data), "create container")["id"]
     j = _container(B, uid, tok, caption, ic); cid = j["id"]
     uri = j.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{ver}/{cid}"
@@ -61,9 +63,10 @@ def _wait(B, cid, tok, minutes=20):
         time.sleep(10)
     return f"processing still not finished after {minutes} min: {last}"
 
-def upload(path, caption, cfg, audio=None, hosted=True):
+def upload(path, caption, cfg, audio=None, hosted=True, cover_s=None):
     tok, uid = os.environ["IG_ACCESS_TOKEN"].strip(), os.environ["IG_USER_ID"].strip()
-    ic = cfg.get("instagram", {}); B = base(cfg, tok)
+    ic = dict(cfg.get("instagram", {})); B = base(cfg, tok)
+    if cover_s is not None: ic["thumb_offset"] = int(cover_s * 1000)
     with open(path, "rb") as f:
         body = f.read()
     errors = []

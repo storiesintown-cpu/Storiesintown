@@ -22,10 +22,18 @@ def publish(item, st):
             print("youtube mix failed:", e); traceback.print_exc()
     ig_manual = None; tt_comment = None
     res, notes = {}, []
+    cover_s, cover_jpg = item.get("thumb_t"), None
+    try:
+        from . import thumbs
+        if cover_s is None: cover_s = thumbs.pick(yt_path)
+        cover_jpg = thumbs.frame(yt_path, cover_s, yt_path.replace(".mp4", "_cover.jpg"))
+    except Exception as e:
+        print("cover failed:", e); cover_s = None
     if plats.get("youtube"):
         try:
             from .publish_youtube import upload
             r = upload(yt_path, yt["title"], yt["description"], yt["tags"], cfg); res["youtube"] = r
+            if cover_jpg: yt_cover_later(r["id"], cover_jpg)
             try:
                 from .publish_youtube import comment
                 comment(r["id"], yt["comment"]); r["comment"] = True
@@ -42,19 +50,19 @@ def publish(item, st):
             audio = sounds.ig_config(path, sound) if ext else None
             if audio:
                 try:
-                    r = upload(path, ig["caption"], cfg, audio=audio); r["sound"] = {"title": sound.get("title"), **audio}
+                    r = upload(path, ig["caption"], cfg, audio=audio, cover_s=cover_s); r["sound"] = {"title": sound.get("title"), **audio}
                 except Exception as ae:  # the library sound can't be attached: publish with the music mixed in
                     print("instagram sound failed:", ae)
                     notes.append(f"🎵 Instagram: suono «{sound.get('title')}» non accettato ({str(ae)[:120]}), pubblicato con la musica nel video.")
                     try: C.store_video(yt_path)
                     except Exception: pass
-                    r = upload(yt_path, ig["caption"], cfg, hosted=True)
+                    r = upload(yt_path, ig["caption"], cfg, hosted=True, cover_s=cover_s)
             else:
                 hosted = True
                 if yt_path != path:   # the music-mixed copy must be public too, so Meta can fetch it if the direct upload fails
                     try: C.store_video(yt_path)
                     except Exception as he: hosted = False; print("mixed copy not hosted:", he)
-                r = upload(yt_path, ig["caption"], cfg, hosted=hosted)
+                r = upload(yt_path, ig["caption"], cfg, hosted=hosted, cover_s=cover_s)
             res["instagram"] = r
             if r.get("retried"): print("instagram needed:", r["retried"])
             try:
@@ -97,6 +105,18 @@ def publish(item, st):
     if tt_comment:
         notes.append("💬 TikTok: appena è pubblico, commenta con:\n" + tt_comment)
     return res, notes, tt["caption"]
+
+def yt_cover_later(video_id, jpg):
+    """YouTube takes a Short's cover only after processing (a few minutes): set it in the background."""
+    import threading
+    def go():
+        from .publish_youtube import set_thumbnail
+        try: set_thumbnail(video_id, jpg); print("youtube cover set", flush=True)
+        except Exception as e:
+            print("youtube cover:", e, flush=True)
+            hint = " Il canale deve essere verificato col telefono (youtube.com/verify) per usare le miniature." if "403" in str(e) else ""
+            telegram.send(f"🖼 YouTube: miniatura automatica non impostata ({str(e)[:120]}).{hint}")
+    threading.Thread(target=go, daemon=True).start()
 
 def ig_comment_later(media_id, text, cfg):
     """Instagram often rejects a hashtag-only comment posted seconds after the Reel (spam filter, subcode 1772107):

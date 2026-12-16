@@ -24,6 +24,9 @@ def send_video(path, caption, vid):
         return _call("sendVideo", files={"video": f}, chat_id=chat_id(), caption=caption[:1024],
                      supports_streaming=True, width=1080, height=1920, reply_markup=buttons(vid))
 
+def send_photo(path, caption):
+    with open(path, "rb") as f:
+        return _call("sendPhoto", files={"photo": f}, chat_id=chat_id(), caption=caption[:1000])
 def send(text): return _call("sendMessage", chat_id=chat_id(), text=text[:4000], disable_web_page_preview=True)
 def edit_caption(msg_id, text):
     try: _call("editMessageCaption", chat_id=chat_id(), message_id=msg_id, caption=text[:1024])

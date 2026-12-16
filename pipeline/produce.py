@@ -76,6 +76,10 @@ def send_bundle(b, job=None):
     from . import telegram
     path, vid = b["path"], b["vid"]
     msg = telegram.send_video(b["preview"], b["caption"], vid)
+    cover = path.replace(".mp4", "_cover.jpg")
+    if b.get("thumb_t") is not None and os.path.exists(cover):
+        try: telegram.send_photo(cover, f"🖼 Miniatura di {vid} (secondo {b['thumb_t']:.1f}). Va da sola su YouTube e Instagram; su TikTok sceglila come copertina.")
+        except Exception as e: print("cover not sent:", e)
     if b.get("clean") and job:
         try: demos(path, job)
         except Exception as ex: print("demos failed:", ex)
@@ -145,7 +149,12 @@ def run(local=False, force=False, story=None, scheduled=False):
                     else "nostra musica (nessun suono impostato per questa famiglia: /suoni)"))
         except Exception as ex:
             print("preview mix failed:", ex); preview = path
-    bundle = {"vid": vid, "story": job["story"], "part": job["part"], "path": path, "preview": preview,
+    thumb_t = None
+    try:
+        from . import thumbs
+        thumb_t = thumbs.pick(preview); thumbs.frame(preview, thumb_t, path.replace(".mp4", "_cover.jpg"))
+    except Exception as e: print("cover failed:", e)
+    bundle = {"vid": vid, "story": job["story"], "part": job["part"], "path": path, "preview": preview, "thumb_t": thumb_t,
               "caption": caption(job, 0) + note, "clean": clean, "send_at": send_at}
     msg = {"message_id": None}
     if send_at:  # scheduled run: the deliver job sends it at the fixed time
@@ -158,7 +167,7 @@ def run(local=False, force=False, story=None, scheduled=False):
     st.setdefault("pending", [])
     st["pending"].append({"vid": vid, "story": job["story"], "part": job["part"], "seed": 0,
                           "message_id": msg["message_id"], "title": title_for(job), "created": C.now(),
-                          "clean": clean, **({"send_at": send_at} if send_at else {})})
+                          "clean": clean, "thumb_t": thumb_t, **({"send_at": send_at} if send_at else {})})
     st["produced"][C.today()] = made_today + 1
     st.setdefault("log", []).append({"t": C.now(), "event": "produced", "vid": vid})
     C.save_state(st)

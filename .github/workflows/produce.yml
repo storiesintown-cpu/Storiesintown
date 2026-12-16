@@ -99,6 +99,7 @@ jobs:
           path: |
             out/outbox.json
             out/*.mp4
+            out/*.jpg
             out/*.txt
           if-no-files-found: ignore
           retention-days: 1
