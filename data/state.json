@@ -198,12 +198,11 @@
       "story": "S0030",
       "part": 1,
       "seed": 0,
-      "message_id": null,
+      "message_id": 155,
       "title": "In this town, touch the old crown and you become king (Part 1/2)",
       "created": "2026-12-16T10:39:23+00:00",
       "clean": true,
-      "thumb_t": 3.05,
-      "send_at": "2026-12-16T12:00:00+00:00"
+      "thumb_t": 3.05
     }
   ],
   "produced": {
