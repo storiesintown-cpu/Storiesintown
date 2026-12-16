@@ -159,7 +159,9 @@
       "discarded": false
     },
     "S0031": {
-      "published": [],
+      "published": [
+        1
+      ],
       "discarded": false
     },
     "S0032": {
@@ -195,20 +197,7 @@
       "discarded": false
     }
   },
-  "pending": [
-    {
-      "vid": "S0031_p1",
-      "story": "S0031",
-      "part": 1,
-      "seed": 0,
-      "message_id": null,
-      "title": "In this town, when the lamps go out, never look back",
-      "created": "2026-12-16T19:29:37+00:00",
-      "clean": true,
-      "thumb_t": 6.55,
-      "send_at": "2026-12-16T21:00:00+00:00"
-    }
-  ],
+  "pending": [],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
@@ -220,7 +209,7 @@
     "2026-12-15": 3,
     "2026-12-16": 3
   },
-  "telegram_offset": 444747993,
+  "telegram_offset": 444747994,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -937,6 +926,25 @@
           "mode": "inbox",
           "status": "PROCESSING"
         }
+      }
+    },
+    {
+      "t": "2026-12-16T23:40:32+00:00",
+      "event": "published",
+      "vid": "S0031_p1",
+      "res": {
+        "youtube": {
+          "id": "B5kxPuOMSJk",
+          "url": "https://youtube.com/shorts/B5kxPuOMSJk",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18646782985037610",
+          "url": "https://www.instagram.com/reel/DhBzc55zL4j/",
+          "comment": true
+        },
+        "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261216234032FEA1A83D19F2030D3C6A'}"
       }
     }
   ],
