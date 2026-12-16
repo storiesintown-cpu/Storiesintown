@@ -205,6 +205,18 @@
       "created": "2026-12-16T16:25:54+00:00",
       "clean": true,
       "thumb_t": 2.8
+    },
+    {
+      "vid": "S0031_p1",
+      "story": "S0031",
+      "part": 1,
+      "seed": 0,
+      "message_id": null,
+      "title": "In this town, when the lamps go out, never look back",
+      "created": "2026-12-16T19:29:37+00:00",
+      "clean": true,
+      "thumb_t": 6.55,
+      "send_at": "2026-12-16T21:00:00+00:00"
     }
   ],
   "produced": {
@@ -216,7 +228,7 @@
     "2026-12-13": 3,
     "2026-12-14": 3,
     "2026-12-15": 3,
-    "2026-12-16": 2
+    "2026-12-16": 3
   },
   "telegram_offset": 444747992,
   "log": [
@@ -903,6 +915,11 @@
       "t": "2026-12-16T16:25:54+00:00",
       "event": "produced",
       "vid": "S0030_p2"
+    },
+    {
+      "t": "2026-12-16T19:29:37+00:00",
+      "event": "produced",
+      "vid": "S0031_p1"
     }
   ],
   "slot_runs": {
