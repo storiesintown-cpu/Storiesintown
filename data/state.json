@@ -144,20 +144,15 @@
         1
       ],
       "discarded": false
+    },
+    "S0029": {
+      "published": [
+        1
+      ],
+      "discarded": false
     }
   },
-  "pending": [
-    {
-      "vid": "S0029_p1",
-      "story": "S0029",
-      "part": 1,
-      "seed": 0,
-      "message_id": 148,
-      "title": "In this town, your power rank floats over your head",
-      "created": "2026-12-15T19:47:57+00:00",
-      "clean": true
-    }
-  ],
+  "pending": [],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
@@ -168,7 +163,7 @@
     "2026-12-14": 3,
     "2026-12-15": 3
   },
-  "telegram_offset": 444747989,
+  "telegram_offset": 444747990,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -787,6 +782,34 @@
       "t": "2026-12-15T19:47:57+00:00",
       "event": "produced",
       "vid": "S0029_p1"
+    },
+    {
+      "t": "2026-12-16T00:53:59+00:00",
+      "event": "published",
+      "vid": "S0029_p1",
+      "res": {
+        "youtube": {
+          "id": "0LJ-G5Pol-g",
+          "url": "https://youtube.com/shorts/0LJ-G5Pol-g",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18114182152897590",
+          "url": "https://www.instagram.com/reel/Dg_WqsSTc07/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7719697280756107286",
+          "url": "",
+          "mode": "inbox",
+          "status": "PROCESSING"
+        }
+      }
     }
   ],
   "slot_runs": {
