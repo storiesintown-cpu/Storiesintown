@@ -153,7 +153,8 @@
     },
     "S0030": {
       "published": [
-        1
+        1,
+        2
       ],
       "discarded": false
     },
@@ -196,26 +197,16 @@
   },
   "pending": [
     {
-      "vid": "S0030_p2",
-      "story": "S0030",
-      "part": 2,
-      "seed": 0,
-      "message_id": 159,
-      "title": "In this town, touch the old crown and you become king (Part 2/2)",
-      "created": "2026-12-16T16:25:54+00:00",
-      "clean": true,
-      "thumb_t": 2.8
-    },
-    {
       "vid": "S0031_p1",
       "story": "S0031",
       "part": 1,
       "seed": 0,
-      "message_id": 163,
+      "message_id": null,
       "title": "In this town, when the lamps go out, never look back",
       "created": "2026-12-16T19:29:37+00:00",
       "clean": true,
-      "thumb_t": 6.55
+      "thumb_t": 6.55,
+      "send_at": "2026-12-16T21:00:00+00:00"
     }
   ],
   "produced": {
@@ -229,7 +220,7 @@
     "2026-12-15": 3,
     "2026-12-16": 3
   },
-  "telegram_offset": 444747992,
+  "telegram_offset": 444747993,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -919,6 +910,34 @@
       "t": "2026-12-16T19:29:37+00:00",
       "event": "produced",
       "vid": "S0031_p1"
+    },
+    {
+      "t": "2026-12-16T21:03:45+00:00",
+      "event": "published",
+      "vid": "S0030_p2",
+      "res": {
+        "youtube": {
+          "id": "m4GTpH60Yn8",
+          "url": "https://youtube.com/shorts/m4GTpH60Yn8",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "17948609571088448",
+          "url": "https://www.instagram.com/reel/DhBhGlizAAP/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7720009678885144598",
+          "url": "",
+          "mode": "inbox",
+          "status": "PROCESSING"
+        }
+      }
     }
   ],
   "slot_runs": {
