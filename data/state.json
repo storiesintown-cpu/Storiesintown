@@ -211,12 +211,11 @@
       "story": "S0031",
       "part": 1,
       "seed": 0,
-      "message_id": null,
+      "message_id": 163,
       "title": "In this town, when the lamps go out, never look back",
       "created": "2026-12-16T19:29:37+00:00",
       "clean": true,
-      "thumb_t": 6.55,
-      "send_at": "2026-12-16T21:00:00+00:00"
+      "thumb_t": 6.55
     }
   ],
   "produced": {
