@@ -152,7 +152,9 @@
       "discarded": false
     },
     "S0030": {
-      "published": [],
+      "published": [
+        1
+      ],
       "discarded": false
     },
     "S0031": {
@@ -192,20 +194,7 @@
       "discarded": false
     }
   },
-  "pending": [
-    {
-      "vid": "S0030_p1",
-      "story": "S0030",
-      "part": 1,
-      "seed": 0,
-      "message_id": null,
-      "title": "In this town, touch the old crown and you become king (Part 1/2)",
-      "created": "2026-12-16T10:39:23+00:00",
-      "clean": true,
-      "thumb_t": 3.05,
-      "send_at": "2026-12-16T12:00:00+00:00"
-    }
-  ],
+  "pending": [],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
@@ -217,7 +206,7 @@
     "2026-12-15": 3,
     "2026-12-16": 1
   },
-  "telegram_offset": 444747991,
+  "telegram_offset": 444747992,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -869,6 +858,34 @@
       "t": "2026-12-16T10:39:23+00:00",
       "event": "produced",
       "vid": "S0030_p1"
+    },
+    {
+      "t": "2026-12-16T13:20:25+00:00",
+      "event": "published",
+      "vid": "S0030_p1",
+      "res": {
+        "youtube": {
+          "id": "HbNNKH_lQeQ",
+          "url": "https://youtube.com/shorts/HbNNKH_lQeQ",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18193055767413875",
+          "url": "https://www.instagram.com/reel/DhAsHMHCoQn/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7719890155158898690",
+          "url": "",
+          "mode": "inbox",
+          "status": "PROCESSING"
+        }
+      }
     }
   ],
   "slot_runs": {
