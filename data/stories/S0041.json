@@ -1,0 +1,1494 @@
+{
+  "id": "S0041",
+  "engine": "kit",
+  "rule": "In this town, once a month the moon comes down, sits in the main square, and answers one question.",
+  "title": "In this town, the moon answers one question a month",
+  "description": "Once a month the moon sits in our square and answers one question. Nobody ever asked it one back, until me.",
+  "hashtags": [
+    "#moon",
+    "#surreal",
+    "#wholesome",
+    "#dreams",
+    "#animation",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, the Moon Answers One Question a Month",
+        "rule": "In this town, once a month the moon comes down, sits in the main square, and answers one question.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "moon": {
+            "build": "round",
+            "shirt": "#f1f3f5",
+            "front": "buttons",
+            "frontAcc": "#dee2e6",
+            "pants": "#e9ecef",
+            "shoes": "#ced4da",
+            "skin": "#f8f9fa",
+            "hair": "bald",
+            "hairColor": "#dee2e6",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "lu": {
+            "build": "adult",
+            "shirt": "#b197fc",
+            "front": "buttons",
+            "frontAcc": "#e5dbff",
+            "pants": "#5f3dc4",
+            "shoes": "#343a40",
+            "skin": "#c68642",
+            "hair": "bun",
+            "hairColor": "#e9ecef",
+            "faceStyle": {
+              "glasses": "#6741d9"
+            }
+          },
+          "pell": {
+            "build": "adult",
+            "shirt": "#63e6be",
+            "front": "dress",
+            "frontAcc": "#ffffff",
+            "pants": "#63e6be",
+            "shoes": "#087f5b",
+            "skin": "#f1c27d",
+            "hair": "curly",
+            "hairColor": "#c92a2a"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen fifty",
+            "1950"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "calm",
+        "voices": {
+          "lu": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "mayor": "en-AU-WilliamMultilingualNeural",
+          "moon": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "-10Hz",
+            "rate": "-14%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, once a month the moon comes down, sits in the main square, and answers one question. Just one.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Mrs. Pell asked where her lost ring was. The moon said, under the sofa. It was.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "The baker asked for the perfect bread recipe. The moon said, less salt. Sales doubled.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen fifty, a man asked the moon to stay forever. It said no. Politely.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "So the questions are chosen by a lottery. Everyone writes one on paper. The mayor draws one from a hat.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I've written the same question every month for four years.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Mine never gets picked. Grandma Lu says the moon likes patience.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "It's old. It's in no hurry.",
+            "mood": "love",
+            "pause": 0.1,
+            "speaker": "lu"
+          },
+          {
+            "text": "Then, last night, the mayor read the paper and squinted.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "This one is... for the moon itself?",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "mayor",
+            "emotion": "surprised"
+          },
+          {
+            "text": "It was mine. The whole town turned to look at me.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "I didn't ask a question about me.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "I'd asked: Moon, what do you want to know?",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "The square went quiet. Nobody had ever asked it anything back.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "The moon glowed brighter. Brighter. Then it spoke, slow and soft.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "What do your people dream about?",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "moon",
+            "emotion": "whisper"
+          },
+          {
+            "text": "So we told it. All night. The baker dreamed of flying. Grandma Lu dreamed of her husband's laugh. I dreamed of the moon.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "At sunrise it floated up, slower than ever, and the whole square glowed silver.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Now it comes down twice a month. Once for our questions. Once for our dreams. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "extras": 3
+        },
+        {
+          "at": "the moon comes down",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "moon",
+              "face": "smile",
+              "do": "float",
+              "at": "back",
+              "look": "cam",
+              "s": 3,
+              "y": 4
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            },
+            {
+              "type": "float",
+              "at": "down",
+              "on": "moon",
+              "amount": -3,
+              "dur": 1.5
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "sits in the main square",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "moon",
+              "face": "happy",
+              "do": "sit",
+              "at": "back",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            }
+          ],
+          "sky": "night",
+          "crowd": {
+            "n": 8,
+            "where": "front",
+            "face": "wow",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "answers one question",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "moon",
+              "face": "smile",
+              "do": "talk",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Just one",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "moon",
+              "face": "smug",
+              "do": "idle",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            },
+            {
+              "type": "label",
+              "at": "one",
+              "on": "moon",
+              "text": "1 QUESTION"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Mrs. Pell asked",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "pell",
+              "face": "worried",
+              "do": "talk",
+              "at": "frontLeft",
+              "look": "moon"
+            },
+            {
+              "who": "moon",
+              "face": "smile",
+              "do": "sit",
+              "at": "back",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "under the sofa",
+          "place": "living",
+          "cast": [
+            {
+              "who": "pell",
+              "face": "wow",
+              "do": "point",
+              "at": "left",
+              "look": "ring"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "sofa",
+              "on": "prop:ring"
+            }
+          ],
+          "props": [
+            {
+              "id": "ring",
+              "kind": "coin",
+              "at": [
+                1,
+                1.5
+              ],
+              "key": true
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "It was",
+          "place": "living",
+          "cast": [
+            {
+              "who": "pell",
+              "face": "happy",
+              "do": "cheer",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "was",
+              "on": "pell",
+              "part": "hand"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "The baker asked",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "meh",
+              "do": "think",
+              "at": "frontLeft",
+              "look": "cam"
+            },
+            {
+              "who": "moon",
+              "face": "smile",
+              "do": "sit",
+              "at": "back",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "less salt",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "moon",
+              "face": "smug",
+              "do": "talk",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Sales doubled",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "laugh",
+              "do": "cheer",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "doubled",
+              "on": "baker"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "line",
+            "face": "happy",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "In nineteen fifty",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "sad",
+              "do": "bow",
+              "at": "frontLeft",
+              "look": "moon"
+            },
+            {
+              "who": "moon",
+              "face": "smile",
+              "do": "sit",
+              "at": "back",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            }
+          ],
+          "sky": "night",
+          "look": "flashback"
+        },
+        {
+          "at": "It said no",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "moon",
+              "face": "meh",
+              "do": "no",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            }
+          ],
+          "sky": "night",
+          "look": "flashback"
+        },
+        {
+          "at": "Politely",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "moon",
+              "face": "smile",
+              "do": "bow",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 55
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            }
+          ],
+          "sky": "night",
+          "look": "flashback"
+        },
+        {
+          "at": "So the questions are chosen",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "proud",
+              "do": "present",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "crowd": {
+            "n": 8,
+            "where": "front",
+            "face": "happy",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "Everyone writes one",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk4",
+              "face": "meh",
+              "do": "drawDesk",
+              "at": "table",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "The mayor draws one",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "smile",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "mayor",
+              "design": "smiley"
+            }
+          ]
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "the same question every month",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "drawDesk",
+              "at": "desk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "for four years",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "four",
+              "on": "me",
+              "text": "4 YEARS"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "Mine never gets picked",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "idle",
+              "at": "frontLeft",
+              "look": "cam"
+            },
+            {
+              "who": "mayor",
+              "face": "smile",
+              "do": "present",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "mayor",
+              "design": "smiley"
+            }
+          ]
+        },
+        {
+          "at": "Grandma Lu says",
+          "place": "living",
+          "cast": [
+            {
+              "who": "lu",
+              "face": "smile",
+              "do": "sit",
+              "at": "sofa",
+              "look": "cam"
+            },
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "It's old",
+          "place": "living",
+          "cast": [
+            {
+              "who": "lu",
+              "face": "smile",
+              "do": "sit",
+              "at": "sofa",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "lu"
+            ]
+          }
+        },
+        {
+          "at": "Then, last night",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "smile",
+              "do": "present",
+              "at": "left",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "squinted",
+                  "face": "meh"
+                }
+              ]
+            },
+            {
+              "who": "moon",
+              "face": "smile",
+              "do": "sit",
+              "at": "back",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "mayor",
+              "design": "smiley"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "This one is",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "wow",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "for the moon itself",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "moon",
+              "face": "blink",
+              "do": "sit",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "It was mine",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night"
+        },
+        {
+          "at": "The whole town turned",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "on": "crowd"
+          },
+          "sky": "night",
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "wow",
+            "do": "look"
+          }
+        },
+        {
+          "at": "I didn't ask a question",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I'd asked",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "me",
+              "design": "smiley"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "what do you want to know",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "moon",
+              "face": "wow",
+              "do": "sit",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The square went quiet",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "moon",
+              "face": "wow",
+              "do": "sit",
+              "at": "back",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            }
+          ],
+          "sky": "night",
+          "crowd": {
+            "n": 8,
+            "where": "front",
+            "face": "wow",
+            "do": "idle"
+          },
+          "sfx": [
+            {
+              "at": "quiet",
+              "s": "crickets",
+              "gain": -6
+            }
+          ]
+        },
+        {
+          "at": "Nobody had ever asked",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "lu",
+              "face": "wow",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "The moon glowed brighter",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "moon",
+              "face": "wow",
+              "do": "sit",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glowed",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff",
+              "size": 1.5
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Brighter",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "moon",
+              "face": "love",
+              "do": "sit",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff",
+              "size": 2
+            },
+            {
+              "type": "flash",
+              "amount": 0.3
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Then it spoke",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "moon",
+              "face": "smile",
+              "do": "talk",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 55
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "What do your people dream",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "moon",
+              "face": "smile",
+              "do": "talk",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "So we told it",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "talk",
+              "at": "frontLeft",
+              "look": "moon"
+            },
+            {
+              "who": "moon",
+              "face": "happy",
+              "do": "sit",
+              "at": "back",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            }
+          ],
+          "sky": "night",
+          "crowd": {
+            "n": 6,
+            "where": "sides",
+            "face": "happy",
+            "do": "sit"
+          }
+        },
+        {
+          "at": "The baker dreamed of flying",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "laugh",
+              "do": "float",
+              "look": "cam",
+              "y": 2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "flying",
+              "on": "baker",
+              "part": "body"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Grandma Lu dreamed",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "lu",
+              "face": "love",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "laugh",
+              "on": "lu",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "I dreamed of the moon",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "love",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "moon",
+              "on": "me",
+              "part": "head"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "At sunrise it floated up",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "moon",
+              "face": "happy",
+              "do": "float",
+              "at": "back",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            },
+            {
+              "type": "float",
+              "at": "floated",
+              "on": "moon",
+              "amount": 6,
+              "dur": 3
+            }
+          ],
+          "sky": "dawn"
+        },
+        {
+          "at": "the whole square glowed silver",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "cheer",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "silver",
+              "on": [
+                0,
+                2,
+                0
+              ],
+              "color": "#e7f5ff",
+              "size": 3
+            }
+          ],
+          "sky": "dawn",
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "happy",
+            "do": "cheer"
+          }
+        },
+        {
+          "at": "Now it comes down twice",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "sit",
+              "at": "bench",
+              "look": "cam"
+            },
+            {
+              "who": "moon",
+              "face": "happy",
+              "do": "sit",
+              "at": "back",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Once for our questions",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "happy",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "mayor",
+              "design": "smiley"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Once for our dreams",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "moon",
+              "face": "love",
+              "do": "sit",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "moon",
+              "part": "body",
+              "color": "#e7f5ff"
+            },
+            {
+              "type": "zzz",
+              "at": "dreams",
+              "on": "moon",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "zoom"
+          },
+          "sky": "night"
+        }
+      ]
+    }
+  ]
+}
