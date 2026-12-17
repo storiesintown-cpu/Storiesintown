@@ -1,0 +1,1741 @@
+{
+  "id": "S0040",
+  "engine": "kit",
+  "rule": "In this town, on your eleventh birthday, the Egg Tree drops one egg into your hands, and whatever hatches is your partner for life.",
+  "title": "In this town, your birthday egg hatches your partner",
+  "description": "Every kid gets a birthday egg and whatever hatches is theirs for life. Mine hatched a knight the size of a teacup.",
+  "hashtags": [
+    "#magicegg",
+    "#knight",
+    "#fantasy",
+    "#bully",
+    "#animation",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, Your Birthday Egg Hatches Your Partner",
+        "rule": "In this town, on your eleventh birthday, the Egg Tree drops one egg into your hands, and whatever hatches is your partner for life.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "theo": {
+            "preset": "theo"
+          },
+          "mia": {
+            "preset": "girl"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "mayor2": {
+            "build": "round",
+            "shirt": "#3d2c1e",
+            "front": "suit",
+            "frontAcc": "#ffd166",
+            "pants": "#3d2c1e",
+            "shoes": "#111111",
+            "skin": "#e0ac69",
+            "hair": "short",
+            "hairColor": "#9e9e9e",
+            "hat": "top",
+            "hatColor": "#ffd166",
+            "extras": [
+              "sash"
+            ],
+            "faceStyle": {
+              "mustache": "#9e9e9e"
+            }
+          },
+          "wiz": {
+            "build": "small",
+            "shirt": "#7b2cbf",
+            "front": "coat",
+            "frontAcc": "#e0aaff",
+            "pants": "#3c096c",
+            "shoes": "#240046",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#f8f9fa",
+            "hat": "top",
+            "hatColor": "#5a189a"
+          },
+          "sprite": {
+            "build": "small",
+            "shirt": "#ffe066",
+            "front": "dress",
+            "frontAcc": "#fff3bf",
+            "pants": "#ffe066",
+            "shoes": "#fab005",
+            "skin": "#fff3bf",
+            "hair": "pony",
+            "hairColor": "#fab005",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "duke": {
+            "build": "kid",
+            "shirt": "#1d3557",
+            "front": "stripes",
+            "frontAcc": "#e63946",
+            "pants": "#212529",
+            "shoes": "#e63946",
+            "skin": "#c68642",
+            "hair": "spiky",
+            "hairColor": "#111111"
+          },
+          "blaze": {
+            "build": "small",
+            "shirt": "#d00000",
+            "front": "armor",
+            "frontAcc": "#ffba08",
+            "pants": "#9d0208",
+            "shoes": "#370617",
+            "skin": "#ff7b00",
+            "hair": "spiky",
+            "hairColor": "#ffba08",
+            "faceStyle": {
+              "brow": "#370617"
+            }
+          },
+          "crumb": {
+            "preset": "knight"
+          },
+          "pickle": {
+            "preset": "pickle"
+          },
+          "baker": {
+            "preset": "baker"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen seventy",
+            "1970"
+          ],
+          [
+            "forty",
+            "40"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "fun",
+        "voices": {
+          "crumb": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-6Hz",
+            "rate": "-4%"
+          },
+          "duke": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "+8Hz",
+            "rate": "+4%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, on your eleventh birthday, the Egg Tree drops one egg into your hands. Whatever hatches is your partner for life.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Theo's egg hatched a tiny wizard who does his homework. Wrong, but fast.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Mia's egg hatched a glowing sprite. She never needs a lamp again.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen seventy, the mayor's egg hatched another mayor. That's why we have two.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "And the bully, Duke? His egg hatched Blaze. A fire spirit with a temper. Blaze burns a hole in every lunch box. Every single one.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? Yesterday was my eleventh birthday. My egg was the smallest on the tree. It hatched a knight. About the size of a teacup.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Sir Crumb, at your service. Who do we fight?",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "crumb"
+          },
+          {
+            "text": "Nobody. We fight nobody.",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Sir Crumb fought everyone anyway. He challenged a dog. He challenged a lamp post. He lost to both.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Then Duke heard about him.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "A teacup knight? Blaze, toast him.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "duke",
+            "emotion": "excited"
+          },
+          {
+            "text": "Blaze threw a fireball. Sir Crumb raised his shield. The shield was a cookie.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "He went flying into the bakery. Straight into fresh bread.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Oh no. Crumb?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "scared"
+          },
+          {
+            "text": "Then the bakery started to shake. Sir Crumb walked out. Chewing. Growing. Every loaf he ate made him bigger.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Ten loaves later, he was taller than the bakery. Blaze looked up. Duke looked up. Blaze hid behind Duke.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Who do we fight?",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "crumb",
+            "emotion": "shout"
+          },
+          {
+            "text": "Nobody, it turns out. Duke ran. Blaze ran faster. Now Sir Crumb eats forty loaves a day. The baker loves me. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "extras": 4
+        },
+        {
+          "at": "the Egg Tree",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "wow",
+              "do": "point",
+              "at": "left",
+              "look": "eggtree"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "Egg",
+              "on": "prop:eggtree",
+              "color": "#fff3bf"
+            }
+          ],
+          "props": [
+            {
+              "id": "eggtree",
+              "kind": "tree",
+              "at": [
+                1.5,
+                -1
+              ],
+              "s": 1.6,
+              "key": true
+            }
+          ]
+        },
+        {
+          "at": "into your hands",
+          "place": "field",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "wow",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "theo"
+            ]
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "hands",
+              "on": "prop:e1",
+              "color": "#fff3bf"
+            }
+          ],
+          "props": [
+            {
+              "kind": "ball",
+              "color": "#fdfcdc",
+              "id": "e1",
+              "hold": "theo",
+              "dy": 0.2
+            }
+          ]
+        },
+        {
+          "at": "Whatever hatches",
+          "place": "field",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "gasp",
+              "do": "present",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "hatches",
+                  "face": "wow"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "hatches",
+              "on": "theo",
+              "part": "hand"
+            }
+          ]
+        },
+        {
+          "at": "partner for life",
+          "place": "field",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "happy",
+              "do": "cheer",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "wiz",
+              "face": "proud",
+              "do": "wave",
+              "at": "right",
+              "look": "cam",
+              "s": 0.45
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "partner",
+              "on": "theo",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "Theo's egg hatched",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "wiz",
+              "face": "determined",
+              "do": "drawDesk",
+              "at": "desk",
+              "look": "cam",
+              "s": 0.5
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Wrong, but fast",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "wiz",
+              "face": "grin",
+              "do": "drawDesk",
+              "at": "desk",
+              "look": "cam",
+              "s": 0.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "wiz"
+            ]
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "fast",
+              "on": "wiz"
+            }
+          ]
+        },
+        {
+          "at": "Mia's egg hatched",
+          "place": "street",
+          "cast": [
+            {
+              "who": "mia",
+              "face": "wow",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "sprite",
+              "face": "happy",
+              "do": "float",
+              "at": "right",
+              "look": "cam",
+              "s": 0.45,
+              "y": 1.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glowing",
+              "on": "sprite",
+              "part": "body",
+              "color": "#ffe066"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "never needs a lamp",
+          "place": "street",
+          "cast": [
+            {
+              "who": "mia",
+              "face": "smug",
+              "do": "hips",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "sprite",
+              "face": "happy",
+              "do": "float",
+              "at": "right",
+              "look": "cam",
+              "s": 0.45,
+              "y": 1.5
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "on": [
+              "mia"
+            ]
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "sprite",
+              "part": "body",
+              "color": "#ffe066"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "In nineteen seventy",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "happy",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "ball",
+              "color": "#fdfcdc",
+              "hold": "mayor",
+              "dy": 0.2
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "another mayor",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "gasp",
+              "do": "shock",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "mayor2",
+              "face": "proud",
+              "do": "wave",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "another",
+              "on": "mayor2",
+              "part": "body"
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "we have two",
+          "place": "office",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "meh",
+              "do": "hips",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "mayor2",
+              "face": "meh",
+              "do": "hips",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "And the bully, Duke",
+          "place": "school",
+          "cast": [
+            {
+              "who": "duke",
+              "face": "evil",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "whoosh": true
+        },
+        {
+          "at": "His egg hatched Blaze",
+          "place": "school",
+          "cast": [
+            {
+              "who": "duke",
+              "face": "smug",
+              "do": "point",
+              "at": "left",
+              "look": "blaze"
+            },
+            {
+              "who": "blaze",
+              "face": "angry",
+              "do": "fist",
+              "at": "right",
+              "look": "cam",
+              "s": 0.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "Blaze",
+              "on": "blaze",
+              "part": "head",
+              "size": 0.4
+            }
+          ]
+        },
+        {
+          "at": "with a temper",
+          "place": "school",
+          "cast": [
+            {
+              "who": "blaze",
+              "face": "angry",
+              "do": "angry",
+              "look": "cam",
+              "s": 0.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "blaze"
+            ]
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "blaze",
+              "part": "head",
+              "size": 0.4
+            }
+          ]
+        },
+        {
+          "at": "Blaze burns a hole",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "gasp",
+              "do": "shock",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "blaze",
+              "face": "evil",
+              "do": "point",
+              "at": "right",
+              "look": "theo",
+              "s": 0.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "burns",
+              "on": "prop:lunch",
+              "size": 0.3
+            }
+          ],
+          "props": [
+            {
+              "id": "lunch",
+              "kind": "bag",
+              "at": [
+                0,
+                2
+              ],
+              "text": [
+                "LUNCH"
+              ],
+              "key": true
+            }
+          ]
+        },
+        {
+          "at": "Every single one",
+          "place": "school",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "cry",
+              "do": "cry",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "on": "crowd"
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "on": [
+                0,
+                1,
+                0
+              ],
+              "part": "body"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "line",
+            "face": "cry",
+            "do": "cry"
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Yesterday was my eleventh",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "cheer",
+              "at": [
+                -1,
+                1
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "birthday",
+              "on": "me"
+            }
+          ],
+          "props": [
+            {
+              "kind": "tree",
+              "at": [
+                2.5,
+                -2
+              ],
+              "s": 1.6
+            }
+          ]
+        },
+        {
+          "at": "smallest on the tree",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "me"
+            ]
+          },
+          "props": [
+            {
+              "kind": "ball",
+              "color": "#fdfcdc",
+              "hold": "me",
+              "s": 0.4,
+              "dy": 0.2
+            }
+          ]
+        },
+        {
+          "at": "It hatched a knight",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "shock",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "crumb",
+              "face": "proud",
+              "do": "hips",
+              "at": "right",
+              "look": "cam",
+              "s": 0.35
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "knight",
+              "on": "crumb",
+              "part": "body"
+            }
+          ]
+        },
+        {
+          "at": "size of a teacup",
+          "place": "field",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "proud",
+              "do": "hips",
+              "look": "cam",
+              "s": 0.35
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": [
+              "crumb"
+            ]
+          }
+        },
+        {
+          "at": "Sir Crumb, at your",
+          "place": "field",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "proud",
+              "do": "bow",
+              "look": "cam",
+              "s": 0.35
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "on": [
+              "crumb"
+            ],
+            "height": "low"
+          }
+        },
+        {
+          "at": "Who do we fight",
+          "place": "field",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam",
+              "s": 0.35
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "crumb"
+            ],
+            "move": "push"
+          }
+        },
+        {
+          "at": "Nobody. We fight",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "no",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Sir Crumb fought everyone",
+          "place": "street",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "angry",
+              "do": "kick",
+              "at": "left",
+              "look": "cam",
+              "s": 0.35
+            },
+            {
+              "who": "folk2",
+              "face": "gasp",
+              "do": "shock",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "He challenged a dog",
+          "place": "street",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "determined",
+              "do": "point",
+              "at": "left",
+              "look": "pickle",
+              "s": 0.35
+            },
+            {
+              "who": "pickle",
+              "face": "happy",
+              "do": "idle",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sfx": [
+            {
+              "at": "dog",
+              "s": "bark",
+              "gain": -8
+            }
+          ]
+        },
+        {
+          "at": "a lamp post",
+          "place": "street",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "angry",
+              "do": "kick",
+              "at": [
+                -1,
+                1
+              ],
+              "look": "cam",
+              "s": 0.35
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "lamp",
+              "at": [
+                1.2,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "at": "He lost to both",
+          "place": "street",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "cry",
+              "do": "fall",
+              "look": "cam",
+              "s": 0.35
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": [
+              "crumb"
+            ]
+          }
+        },
+        {
+          "at": "Then Duke heard",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "duke",
+              "face": "evil",
+              "do": "rub",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "A teacup knight",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "duke",
+              "face": "laugh",
+              "do": "laugh",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "blaze",
+              "face": "evil",
+              "do": "fist",
+              "at": "right",
+              "look": "cam",
+              "s": 0.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "blaze",
+              "part": "head",
+              "size": 0.4
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Blaze, toast him",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "blaze",
+              "face": "evil",
+              "do": "point",
+              "look": "cam",
+              "s": 0.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "blaze"
+            ]
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "toast",
+              "on": "blaze",
+              "part": "hand",
+              "size": 0.4
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Blaze threw a fireball",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "scared",
+              "do": "scared",
+              "at": "left",
+              "look": "cam",
+              "s": 0.35
+            },
+            {
+              "who": "blaze",
+              "face": "evil",
+              "do": "throw",
+              "at": "right",
+              "look": "crumb",
+              "s": 0.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fireball",
+              "on": "blaze",
+              "part": "hand",
+              "size": 0.5
+            },
+            {
+              "type": "flash",
+              "at": "fireball",
+              "amount": 0.4
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Sir Crumb raised his shield",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "determined",
+              "do": "hold",
+              "look": "cam",
+              "s": 0.35
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "crumb"
+            ]
+          },
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "crumb",
+              "s": 0.4,
+              "color": "#c68b59"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "The shield was",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "sheepish",
+              "do": "hold",
+              "look": "cam",
+              "s": 0.35,
+              "then": [
+                {
+                  "at": "cookie",
+                  "face": "worried"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "on": [
+              "crumb"
+            ]
+          },
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "crumb",
+              "s": 0.4,
+              "color": "#c68b59"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "He went flying",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam",
+              "s": 0.35,
+              "y": 2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "spin",
+              "at": "flying",
+              "on": "crumb",
+              "amount": 2
+            },
+            {
+              "type": "shake",
+              "at": "bakery",
+              "amount": 0.5
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Straight into fresh bread",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "gasp",
+              "do": "fall",
+              "at": [
+                0,
+                2
+              ],
+              "look": "cam",
+              "s": 0.35
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "bread",
+              "on": "crumb",
+              "part": "body"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "at": [
+                1,
+                2.2
+              ]
+            },
+            {
+              "kind": "loaf",
+              "at": [
+                -1,
+                2.2
+              ]
+            }
+          ]
+        },
+        {
+          "at": "Oh no. Crumb",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Then the bakery started",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "scared",
+              "at": "frontLeft",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "shake",
+              "amount": 0.8
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Sir Crumb walked out",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "happy",
+              "do": "eat",
+              "at": "back",
+              "look": "cam",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Growing",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "happy",
+              "do": "eat",
+              "at": "center",
+              "look": "cam",
+              "s": 1.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "grow",
+              "at": "Growing",
+              "on": "crumb",
+              "amount": 1.6
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "crumb"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "made him bigger",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "proud",
+              "do": "eat",
+              "look": "cam",
+              "s": 2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "grow",
+              "at": "bigger",
+              "on": "crumb",
+              "amount": 1.3
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "crumb"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Ten loaves later",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "proud",
+              "do": "hips",
+              "at": "back",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Blaze looked up",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "blaze",
+              "face": "wow",
+              "do": "idle",
+              "look": "cam",
+              "s": 0.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "blaze"
+            ],
+            "height": "high"
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "blaze",
+              "part": "head",
+              "size": 0.4
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Duke looked up",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "duke",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "high"
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Blaze hid behind Duke",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "duke",
+              "face": "scared",
+              "do": "scared",
+              "at": "front",
+              "look": "cam"
+            },
+            {
+              "who": "blaze",
+              "face": "scared",
+              "do": "sneak",
+              "at": [
+                -1.6,
+                -1.2
+              ],
+              "look": "cam",
+              "s": 0.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Who do we fight",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "shout",
+              "do": "fist",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "fight",
+              "amount": 0.8
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Nobody, it turns out",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Duke ran",
+          "place": "street",
+          "cast": [
+            {
+              "who": "duke",
+              "face": "scared",
+              "do": "scared",
+              "at": "left",
+              "look": "cam",
+              "to": "offRight",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Blaze ran faster",
+          "place": "street",
+          "cast": [
+            {
+              "who": "blaze",
+              "face": "scared",
+              "do": "scared",
+              "at": "left",
+              "look": "cam",
+              "s": 0.6,
+              "to": "offRight",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "faster",
+              "on": "blaze"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Now Sir Crumb eats",
+          "place": "field",
+          "cast": [
+            {
+              "who": "crumb",
+              "face": "happy",
+              "do": "eat",
+              "at": "center",
+              "look": "cam",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "props": [
+            {
+              "kind": "loaf",
+              "at": [
+                -2,
+                2
+              ]
+            },
+            {
+              "kind": "loaf",
+              "at": [
+                2,
+                2
+              ]
+            },
+            {
+              "kind": "loaf",
+              "at": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "at": "The baker loves me",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "love",
+              "do": "cheer",
+              "at": "right",
+              "look": "cam"
+            },
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "loves",
+              "on": "baker",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "zoom"
+          }
+        }
+      ]
+    }
+  ]
+}
