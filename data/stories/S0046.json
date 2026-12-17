@@ -1,0 +1,1572 @@
+{
+  "id": "S0046",
+  "engine": "kit",
+  "rule": "In this town, on your tenth birthday the blacksmith forges you a shield, and it can block exactly one thing, forever.",
+  "title": "In this town, your shield blocks exactly one thing",
+  "description": "Every kid gets a shield that blocks one thing forever. Mine was blank, until the Iron Brute knocked on Grandma's door.",
+  "hashtags": [
+    "#shield",
+    "#fantasy",
+    "#courage",
+    "#grandma",
+    "#animation",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, Your Shield Blocks Exactly One Thing",
+        "rule": "In this town, on your tenth birthday the blacksmith forges you a shield, and it can block exactly one thing, forever.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "smith": {
+            "build": "round",
+            "shirt": "#6f4518",
+            "front": "apron",
+            "frontAcc": "#3d2c1e",
+            "pants": "#3d2c1e",
+            "shoes": "#111111",
+            "skin": "#8d5a3b",
+            "hair": "bald",
+            "hairColor": "#111111",
+            "faceStyle": {
+              "mustache": "#e9ecef"
+            }
+          },
+          "brute": {
+            "build": "tall",
+            "shirt": "#495057",
+            "front": "armor",
+            "frontAcc": "#212529",
+            "pants": "#343a40",
+            "shoes": "#111111",
+            "skin": "#868e96",
+            "hair": "bald",
+            "hairColor": "#212529",
+            "hat": "helmet",
+            "hatColor": "#343a40",
+            "faceStyle": {
+              "brow": "#111111"
+            }
+          },
+          "grandma": {
+            "build": "adult",
+            "shirt": "#e599f7",
+            "front": "buttons",
+            "frontAcc": "#ffffff",
+            "pants": "#862e9c",
+            "shoes": "#495057",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#f8f9fa",
+            "faceStyle": {
+              "glasses": "#495057",
+              "blush": 1
+            }
+          },
+          "gwen": {
+            "build": "kid",
+            "shirt": "#ffd43b",
+            "front": "dress",
+            "frontAcc": "#ffffff",
+            "pants": "#ffd43b",
+            "shoes": "#e67700",
+            "skin": "#e0ac69",
+            "hair": "pony",
+            "hairColor": "#7f5539"
+          },
+          "oldgwen": {
+            "build": "adult",
+            "shirt": "#ffd43b",
+            "front": "dress",
+            "frontAcc": "#ffffff",
+            "pants": "#ffd43b",
+            "shoes": "#e67700",
+            "skin": "#e0ac69",
+            "hair": "curly",
+            "hairColor": "#f1f3f5",
+            "faceStyle": {
+              "glasses": "#e67700"
+            }
+          },
+          "knight": {
+            "preset": "knight"
+          },
+          "theo": {
+            "preset": "theo"
+          },
+          "ivy": {
+            "preset": "girl"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen forty",
+            "1940"
+          ],
+          [
+            "ninety",
+            "90"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "calm",
+        "voices": {
+          "smith": "en-AU-WilliamMultilingualNeural",
+          "brute": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, on your tenth birthday, the blacksmith forges you a shield. It can block exactly one thing. Forever.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Theo's shield blocks bad dreams. He sleeps like a rock. Ivy's blocks homework. Nobody knows how she passes.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen forty, a girl got a shield that blocked goodbyes. She's ninety. Still at the same party.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? On my tenth birthday, the blacksmith handed me a shield with nothing on it. Blank.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Even I don't know what that one blocks.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "smith",
+            "emotion": "surprised"
+          },
+          {
+            "text": "Every winter, the Iron Brute marches into town, nine feet tall, and knocks down one door a night.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Nobody has ever stopped him. He just gets bored in spring and leaves.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "This year, he stopped at our door. Grandma's door.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "The knight ran in. Fire shield. The Brute doesn't use fire. One punch, and the knight was on the roof.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Theo tried his dream shield. Ivy tried her homework shield. They both went flying.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Then it was me. A blank shield. Ten years old. Shaking.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Move, small one.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "brute",
+            "emotion": "angry"
+          },
+          {
+            "text": "No. This is Grandma's house.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "scared"
+          },
+          {
+            "text": "He punched. I fell. I got up. He punched again. I fell. I got up.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Ten times. Twenty. My arms shook. But every time, I stood back up.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "And that's when I saw my shield. Words were glowing on it. Slowly. One letter at a time.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "It said: Giving up.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Why won't you stay down?",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "brute"
+          },
+          {
+            "text": "The Brute sat down in the road, tired for the first time ever. Grandma brought him soup. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "extras": 4
+        },
+        {
+          "at": "the blacksmith forges you a shield",
+          "place": "shopIn",
+          "cast": [
+            {
+              "who": "smith",
+              "face": "proud",
+              "do": "hold",
+              "at": "counter",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "forges",
+              "on": "prop:sh_smith",
+              "size": 0.3
+            }
+          ],
+          "props": [
+            {
+              "id": "sh_smith",
+              "kind": "shield",
+              "hold": "smith"
+            }
+          ]
+        },
+        {
+          "at": "It can block exactly one thing",
+          "place": "shopIn",
+          "cast": [
+            {
+              "who": "smith",
+              "face": "smile",
+              "do": "present",
+              "at": "counter",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "one",
+              "on": "smith",
+              "text": "1 THING"
+            }
+          ],
+          "props": [
+            {
+              "id": "sh_smith",
+              "kind": "shield",
+              "hold": "smith"
+            }
+          ]
+        },
+        {
+          "at": "Forever",
+          "place": "shopIn",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "wow",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "Forever",
+              "on": "prop:sh_theo"
+            }
+          ],
+          "props": [
+            {
+              "id": "sh_theo",
+              "kind": "shield",
+              "hold": "theo"
+            }
+          ]
+        },
+        {
+          "at": "Theo's shield blocks bad dreams",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "sleepy",
+              "do": "sleep",
+              "at": "bed",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "height": "high"
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "theo",
+              "part": "above"
+            }
+          ],
+          "props": [
+            {
+              "kind": "shield",
+              "at": [
+                2,
+                1.5
+              ]
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "He sleeps like a rock",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "smile",
+              "do": "sleep",
+              "at": "bed",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "high"
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "theo",
+              "part": "above"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "Ivy's blocks homework",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "smug",
+              "do": "present",
+              "at": "board",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "ring",
+              "at": "homework",
+              "on": "prop:sh_ivy"
+            }
+          ],
+          "props": [
+            {
+              "id": "sh_ivy",
+              "kind": "shield",
+              "hold": "ivy"
+            }
+          ]
+        },
+        {
+          "at": "how she passes",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "grin",
+              "do": "idle",
+              "at": "board",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": [
+              "ivy"
+            ]
+          }
+        },
+        {
+          "at": "In nineteen forty",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "gwen",
+              "face": "happy",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "forty",
+              "on": "prop:sh_gwen"
+            }
+          ],
+          "props": [
+            {
+              "id": "sh_gwen",
+              "kind": "shield",
+              "hold": "gwen"
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "blocked goodbyes",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "gwen",
+              "face": "smile",
+              "do": "no",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "She's ninety",
+          "place": "living",
+          "cast": [
+            {
+              "who": "oldgwen",
+              "face": "laugh",
+              "do": "dance",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "ninety",
+              "on": "oldgwen"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "Still at the same party",
+          "place": "living",
+          "cast": [
+            {
+              "who": "oldgwen",
+              "face": "happy",
+              "do": "dance",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "notes",
+              "on": "oldgwen",
+              "part": "above"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "the blacksmith handed me a shield",
+          "place": "shopIn",
+          "cast": [
+            {
+              "who": "smith",
+              "face": "smile",
+              "do": "idle",
+              "at": "counter",
+              "look": "cam"
+            },
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "hold",
+              "at": "left",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "Blank",
+                  "face": "meh"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "sh_me",
+              "kind": "shield",
+              "hold": "me"
+            }
+          ]
+        },
+        {
+          "at": "Even I don't know",
+          "place": "shopIn",
+          "cast": [
+            {
+              "who": "smith",
+              "face": "wow",
+              "do": "shrug",
+              "at": "counter",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "smith"
+            ]
+          }
+        },
+        {
+          "at": "Every winter, the Iron Brute",
+          "place": "street",
+          "cast": [
+            {
+              "who": "brute",
+              "face": "evil",
+              "do": "idle",
+              "at": "back",
+              "look": "cam",
+              "s": 2.4,
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "Brute",
+              "amount": 0.5
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "nine feet tall",
+          "place": "street",
+          "cast": [
+            {
+              "who": "brute",
+              "face": "evil",
+              "do": "fist",
+              "look": "cam",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "knocks down one door a night",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "brute",
+              "face": "angry",
+              "do": "kick",
+              "at": [
+                0,
+                2
+              ],
+              "look": "cam",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "door",
+              "amount": 0.8
+            }
+          ],
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "knocks",
+              "s": "slam"
+            }
+          ]
+        },
+        {
+          "at": "Nobody has ever stopped him",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "sad",
+              "do": "shrug",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "sad",
+            "do": "shrug"
+          }
+        },
+        {
+          "at": "gets bored in spring",
+          "place": "field",
+          "cast": [
+            {
+              "who": "brute",
+              "face": "meh",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 2.4,
+              "to": "offRight",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "sky": "morning"
+        },
+        {
+          "at": "he stopped at our door",
+          "place": "home",
+          "cast": [
+            {
+              "who": "brute",
+              "face": "evil",
+              "do": "idle",
+              "at": [
+                0,
+                2
+              ],
+              "look": "cam",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Grandma's door",
+          "place": "living",
+          "cast": [
+            {
+              "who": "grandma",
+              "face": "scared",
+              "do": "scared",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "The knight ran in",
+          "place": "home",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "determined",
+              "do": "hold",
+              "at": "left",
+              "look": "cam",
+              "to": "center",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "sh_knight",
+              "kind": "shield",
+              "hold": "knight"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Fire shield",
+          "place": "home",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "proud",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "Fire",
+              "on": "prop:sh_knight",
+              "size": 0.3
+            }
+          ],
+          "props": [
+            {
+              "id": "sh_knight",
+              "kind": "shield",
+              "hold": "knight"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The Brute doesn't use fire",
+          "place": "home",
+          "cast": [
+            {
+              "who": "brute",
+              "face": "smug",
+              "do": "idle",
+              "look": "cam",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "One punch",
+          "place": "home",
+          "cast": [
+            {
+              "who": "brute",
+              "face": "angry",
+              "do": "throw",
+              "look": "cam",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "punch",
+              "amount": 0.4
+            },
+            {
+              "type": "shake",
+              "at": "punch",
+              "amount": 0.8
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "the knight was on the roof",
+          "place": "home",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "cry",
+              "do": "sit",
+              "at": "back",
+              "look": "cam",
+              "y": 6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Theo tried his dream shield",
+          "place": "home",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "determined",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "props": [
+            {
+              "id": "sh_theo",
+              "kind": "shield",
+              "hold": "theo"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Ivy tried her homework shield",
+          "place": "home",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "determined",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "sh_ivy",
+              "kind": "shield",
+              "hold": "ivy"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "They both went flying",
+          "place": "street",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "scared",
+              "do": "scared",
+              "at": "left",
+              "look": "cam",
+              "y": 2
+            },
+            {
+              "who": "ivy",
+              "face": "scared",
+              "do": "scared",
+              "at": "right",
+              "look": "cam",
+              "y": 2.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "spin",
+              "at": "flying",
+              "on": "theo",
+              "amount": 2
+            },
+            {
+              "type": "spin",
+              "at": "flying",
+              "on": "ivy",
+              "amount": 2
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Then it was me",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "id": "sh_me",
+              "kind": "shield",
+              "hold": "me"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Ten years old. Shaking",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "props": [
+            {
+              "id": "sh_me",
+              "kind": "shield",
+              "hold": "me"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Move, small one",
+          "place": "home",
+          "cast": [
+            {
+              "who": "brute",
+              "face": "evil",
+              "do": "point",
+              "look": "cam",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "No. This is Grandma's",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "props": [
+            {
+              "id": "sh_me",
+              "kind": "shield",
+              "hold": "me"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "He punched. I fell",
+          "place": "home",
+          "cast": [
+            {
+              "who": "brute",
+              "face": "angry",
+              "do": "throw",
+              "at": [
+                3,
+                -2
+              ],
+              "look": "cam",
+              "s": 2.4
+            },
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "fall",
+              "at": [
+                -3,
+                2
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "punched",
+              "amount": 0.4
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "I got up",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "He punched again",
+          "place": "home",
+          "cast": [
+            {
+              "who": "brute",
+              "face": "angry",
+              "do": "throw",
+              "look": "cam",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "again",
+              "amount": 0.8
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "I fell. I got up",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "cry",
+              "do": "fall",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "got",
+                  "do": "idle",
+                  "face": "determined"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Ten times. Twenty",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "Ten",
+              "on": "me",
+              "count": [
+                10,
+                20
+              ],
+              "dur": 1,
+              "suffix": " TIMES"
+            }
+          ],
+          "props": [
+            {
+              "id": "sh_me",
+              "kind": "shield",
+              "hold": "me"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "My arms shook",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "cry",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "sh_me",
+              "kind": "shield",
+              "hold": "me"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "every time, I stood back up",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "that's when I saw my shield",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "shield",
+              "on": "prop:sh_me",
+              "color": "#ffd43b"
+            }
+          ],
+          "props": [
+            {
+              "id": "sh_me",
+              "kind": "shield",
+              "hold": "me"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Words were glowing on it",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "on": "prop:sh_me"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:sh_me",
+              "color": "#ffd43b"
+            },
+            {
+              "type": "twinkle",
+              "at": "glowing",
+              "on": "prop:sh_me"
+            }
+          ],
+          "props": [
+            {
+              "id": "sh_me",
+              "kind": "shield",
+              "hold": "me"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "One letter at a time",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:sh_me",
+              "color": "#ffd43b"
+            }
+          ],
+          "props": [
+            {
+              "id": "sh_me",
+              "kind": "shield",
+              "hold": "me"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "It said",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:sh_me",
+              "color": "#ffd43b"
+            },
+            {
+              "type": "label",
+              "at": "Giving",
+              "on": "prop:sh_me",
+              "text": "GIVING UP"
+            }
+          ],
+          "props": [
+            {
+              "id": "sh_me",
+              "kind": "shield",
+              "hold": "me"
+            }
+          ],
+          "sky": "night",
+          "whoosh": true
+        },
+        {
+          "at": "Why won't you stay down",
+          "place": "home",
+          "cast": [
+            {
+              "who": "brute",
+              "face": "wow",
+              "do": "idle",
+              "look": "cam",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "The Brute sat down in the road",
+          "place": "street",
+          "cast": [
+            {
+              "who": "brute",
+              "face": "sleepy",
+              "do": "sit",
+              "at": "center",
+              "look": "cam",
+              "s": 2.4
+            },
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "idle",
+              "at": [
+                -4,
+                3
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "tired for the first time",
+          "place": "street",
+          "cast": [
+            {
+              "who": "brute",
+              "face": "sleepy",
+              "do": "sit",
+              "look": "cam",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "tired",
+              "on": "brute",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Grandma brought him soup",
+          "place": "street",
+          "cast": [
+            {
+              "who": "grandma",
+              "face": "happy",
+              "do": "present",
+              "at": [
+                -3,
+                2
+              ],
+              "look": "cam"
+            },
+            {
+              "who": "brute",
+              "face": "happy",
+              "do": "sit",
+              "at": [
+                2,
+                -1
+              ],
+              "look": "cam",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "soup",
+              "on": "brute",
+              "part": "above"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cup",
+              "hold": "grandma"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "zoom"
+          },
+          "sky": "night"
+        }
+      ]
+    }
+  ]
+}
