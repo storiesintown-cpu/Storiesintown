@@ -880,8 +880,8 @@
             }
           ],
           "cam": {
-            "size": "medium",
-            "angle": 15
+            "size": "close",
+            "angle": -15
           },
           "fx": [
             {
