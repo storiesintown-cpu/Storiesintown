@@ -197,7 +197,20 @@
       "discarded": false
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "vid": "S0032_p1",
+      "story": "S0032",
+      "part": 1,
+      "seed": 0,
+      "message_id": null,
+      "title": "In this town, every wish gives someone else the opposite",
+      "created": "2026-12-17T10:52:59+00:00",
+      "clean": true,
+      "thumb_t": 5.8,
+      "send_at": "2026-12-17T12:00:00+00:00"
+    }
+  ],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
@@ -207,7 +220,8 @@
     "2026-12-13": 3,
     "2026-12-14": 3,
     "2026-12-15": 3,
-    "2026-12-16": 3
+    "2026-12-16": 3,
+    "2026-12-17": 1
   },
   "telegram_offset": 444747994,
   "log": [
@@ -946,6 +960,11 @@
         },
         "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261216234032FEA1A83D19F2030D3C6A'}"
       }
+    },
+    {
+      "t": "2026-12-17T10:52:59+00:00",
+      "event": "produced",
+      "vid": "S0032_p1"
     }
   ],
   "slot_runs": {
