@@ -203,12 +203,11 @@
       "story": "S0032",
       "part": 1,
       "seed": 0,
-      "message_id": null,
+      "message_id": 170,
       "title": "In this town, every wish gives someone else the opposite",
       "created": "2026-12-17T10:52:59+00:00",
       "clean": true,
-      "thumb_t": 5.8,
-      "send_at": "2026-12-17T12:00:00+00:00"
+      "thumb_t": 5.8
     }
   ],
   "produced": {
