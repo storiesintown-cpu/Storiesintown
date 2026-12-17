@@ -54,6 +54,25 @@
   const pine = (g, x, z, s, col, snow) => { const t = T.group(g, x, 0, z); box(t, 0.9 * s, 3 * s, 0.9 * s, M("#4a3222"), 0, 1.5 * s, 0, 0);
     for (let k = 0; k < 3; k++) { t.add(T.mesh(new THREE.ConeGeometry((3.4 - k * 0.9) * s, 3.6 * s, 7), M(col, { flat: true }), 0, (3.6 + k * 2.4) * s, 0)); if (snow) t.add(T.mesh(new THREE.ConeGeometry((2.2 - k * 0.6) * s, 1.4 * s, 7), M("#f4f8ff", { flat: true }), 0, (4.6 + k * 2.4) * s, 0)); } return t; };
 
+
+  // low details near the camera side (z 0..24) so the ground in front of the cast isn't empty; never tall enough to hide anyone
+  const GEO = { pebble: () => new THREE.DodecahedronGeometry(0.5, 0), blade: () => new THREE.ConeGeometry(0.12, 1, 4), flower: () => new THREE.SphereGeometry(0.22, 6, 4),
+    coin: () => new THREE.CylinderGeometry(0.4, 0.4, 0.1, 10), mound: () => new THREE.SphereGeometry(1, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), shard: () => new THREE.OctahedronGeometry(0.5, 0), pad: () => new THREE.CylinderGeometry(0.7, 0.7, 0.05, 10) };
+  function scatter(g, items, seed, n = 140, x0 = -26, x1 = 26, z0 = -4, z1 = 26) {
+    const r = T.rng(seed);
+    for (const it of items) {
+      const k = Math.round(n * it.w), im = new THREE.InstancedMesh(GEO[it.geo](), M(it.col, it.o || {}), k), m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), sc = new THREE.Vector3(), p = new THREE.Vector3();
+      for (let i = 0; i < k; i++) {
+        let x = x0 + r() * (x1 - x0), z = z0 + r() * (z1 - z0);
+        if (Math.abs(x) < 7 && z < 6) x += (x < 0 ? -7 : 7);   // keep the acting spot clear
+        const s = it.s[0] + r() * (it.s[1] - it.s[0]), sy = it.sy || 1;
+        e.set(it.tilt ? (r() - 0.5) * it.tilt : 0, r() * 6.28, it.tilt ? (r() - 0.5) * it.tilt : 0); q.setFromEuler(e);
+        sc.set(s, s * sy, s); p.set(x, (it.y || 0) + s * sy * (it.lift ?? 0.5), z); m4.compose(p, q, sc); im.setMatrixAt(i, m4);
+      }
+      im.instanceMatrix.needsUpdate = true; im.castShadow = false; im.receiveShadow = true; g.add(im);
+    }
+  }
+
   // ---------------------------------------------------------------- sets
   T.onBoot(() => {
     const lib = T.texLib;
@@ -94,6 +113,7 @@
       for (let k = 0; k < 14; k++) { const a = r() * Math.PI * 2, R = 15 + r() * 12; crystal(g, k % 2 ? "#7a5cff" : "#3fd0ff", Math.cos(a) * R, 0, Math.sin(a) * R - 6, 2 + r() * 4, (r() - 0.5) * 0.6); }
       const lava = T.mesh(T.plane(3, 40), M("#ff5a10", { e: "#ff4a00", ei: 2.2 }), 6, 0.05, -6, { cast: false }); lava.rotation.set(-Math.PI / 2, 0, 0.5); g.add(lava);
       lamp(g, "#ff7a30", 120, 6, 4, -6, 50); lamp(g, "#7a5cff", 90, -12, 8, -10, 50); lamp(g, "#ffd070", 140, 0, 14, -14, 60); lamp(g, "#8fa0ff", 70, 0, 10, 14, 60);
+      scatter(g, [{ geo: "pebble", col: "#4a4248", o: { flat: true }, w: 0.6, s: [0.4, 1.1] }, { geo: "coin", col: "#f2c230", o: { m: 0.8, r: 0.3 }, w: 0.3, s: [0.7, 1], lift: 0, y: 0.05 }, { geo: "shard", col: "#7a5cff", o: { e: "#7a5cff", ei: 1.2 }, w: 0.1, s: [0.4, 0.8], sy: 2, tilt: 0.6 }], 201);
       g.updateMatrixWorld(true);
     }
     // CASTLE COURTYARD: grass and stone path, high walls with towers, gate, flags of the kingdom, well
@@ -109,6 +129,7 @@
       box(keep, 8, 12, 1, M("#4a3020"), 0, 6, 8.1, 0);
       for (const [x, c] of [[-20, "#a3141e"], [-8, "#d4a017"], [8, "#a3141e"], [20, "#d4a017"]]) { box(g, 0.4, 22, 0.4, M("#3a2a1a"), x, 11, -38, 0); const f = T.mesh(T.plane(5, 3.2), M(c, { side: THREE.DoubleSide, r: 0.8 }), x + 2.6, 20, -38, { cast: false }); g.add(f); T.animate(f, (t, o) => { o.rotation.y = 0.25 * Math.sin(t * 2 + x); }); }
       const well = T.group(g, 14, 0, -10); well.add(T.mesh(T.cyl(2.4, 2.6, 2.4, 16), wm, 0, 1.2, 0)); box(well, 0.4, 5, 0.4, M("#5a3a20"), -2, 3.5, 0, 0); box(well, 0.4, 5, 0.4, M("#5a3a20"), 2, 3.5, 0, 0); well.add(T.mesh(new THREE.ConeGeometry(3.4, 2, 4), M("#8a3a20"), 0, 7, 0)); solid(g, well);
+      scatter(g, [{ geo: "blade", col: "#4a8a3a", w: 0.7, s: [0.5, 1.1], tilt: 0.5 }, { geo: "flower", col: "#ffd23f", w: 0.15, s: [0.8, 1.2], y: 0.4 }, { geo: "flower", col: "#ff6fae", w: 0.15, s: [0.8, 1.2], y: 0.4 }], 202, 260);
       g.updateMatrixWorld(true);
     }
     // VOLCANO: black rock plain, lava rivers, the cone smoking far away, ember particles
@@ -124,6 +145,7 @@
       const pts = new THREE.Points(pg, new THREE.PointsMaterial({ color: new THREE.Color(3, 1.2, 0.3), size: 0.3, transparent: true, depthWrite: false, blending: ADD })); pts.frustumCulled = false; g.add(pts);
       T.animate(pts, (t) => { seeds.forEach(([x, y, z, k], i) => { pos[i * 3] = x + 2 * T.wob(t, 0.2, k); pos[i * 3 + 1] = (y + t * 1.6) % 22; pos[i * 3 + 2] = z + 2 * T.wob(t, 0.2, k + 4); }); pg.attributes.position.needsUpdate = true; });
       lamp(g, "#ff6a20", 160, -10, 6, -12, 80); lamp(g, "#ff8a40", 120, 14, 8, 4, 60);
+      scatter(g, [{ geo: "pebble", col: "#2a2224", o: { flat: true }, w: 0.8, s: [0.4, 1.4] }, { geo: "shard", col: "#ff5a10", o: { e: "#ff4a00", ei: 2 }, w: 0.2, s: [0.2, 0.5] }], 203);
       g.updateMatrixWorld(true);
     }
     // ICE KINGDOM: snow, ice spikes, frozen lake, snowy pines, ice palace far away, aurora, falling snow
@@ -143,6 +165,7 @@
       const pg = new THREE.BufferGeometry(); pg.setAttribute("position", new THREE.BufferAttribute(pos, 3));
       const pts = new THREE.Points(pg, new THREE.PointsMaterial({ color: "#ffffff", size: 0.28, transparent: true, depthWrite: false })); pts.frustumCulled = false; g.add(pts);
       T.animate(pts, (t) => { seeds.forEach(([x, y, z, k], i) => { pos[i * 3] = x + 1.5 * T.wob(t, 0.3, k); pos[i * 3 + 1] = 30 - ((30 - y + t * 2.2) % 30); pos[i * 3 + 2] = z; }); pg.attributes.position.needsUpdate = true; });
+      scatter(g, [{ geo: "mound", col: "#f4f8ff", w: 0.6, s: [0.8, 1.8], sy: 0.4, lift: 0 }, { geo: "shard", col: "#bfe8ff", o: { e: "#9fd8ff", ei: 0.6 }, w: 0.4, s: [0.3, 0.7], sy: 2, tilt: 0.5 }], 204);
       g.updateMatrixWorld(true);
     }
     // SWAMP: murky water, dead trees, fog patches, a witch's hut on stilts, green wisps
@@ -155,6 +178,7 @@
       box(hut, 8, 6, 8, M("#5a4a30", { map: lib.planksTex("#5a4a30", 256) }), 0, 8, 0, 0.1); hut.add(T.mesh(new THREE.ConeGeometry(7, 6, 4), M("#3a4a2a"), 0, 14, 0)); box(hut, 1.6, 1.4, 0.2, M("#ffcc66", { e: "#ffb040", ei: 1.8 }), 1.8, 8.4, 4.05, 0); solid(g, hut);
       for (let k = 0; k < 12; k++) { const w = glow(g, "#7aff9a", (r() - 0.5) * 50, 2 + r() * 5, (r() - 0.5) * 40 - 8, 1.6, 1.8); const s = r() * 10; T.animate(w, (t, o) => { o.position.y = 3 + 1.2 * Math.sin(t * 0.8 + s); }); }
       lamp(g, "#9aff9a", 60, 0, 6, -10, 50);
+      scatter(g, [{ geo: "blade", col: "#5a6a3a", w: 0.7, s: [0.8, 1.6], sy: 2, tilt: 0.4 }, { geo: "pad", col: "#3a7a3a", w: 0.3, s: [0.8, 1.4], lift: 0, y: 0.06 }], 205, 220);
       g.updateMatrixWorld(true);
     }
     // SKY ISLANDS: floating rock islands with grass over a sea of clouds, waterfalls
@@ -168,6 +192,7 @@
       for (let k = 0; k < 40; k++) { const c = T.mesh(T.rbox(14 + r() * 16, 4 + r() * 4, 10 + r() * 10, 2, 2), M("#ffffff", { e: "#ffffff", ei: 0.3, r: 1 }), (r() - 0.5) * 220, -26 - r() * 10, (r() - 0.5) * 200 - 40, { cast: false }); g.add(c); }
       for (let k = 0; k < 6; k++) { const a = r() * Math.PI * 2; solid(g, pine(g, Math.cos(a) * 15, Math.sin(a) * 12 - 8, 0.9 + r() * 0.5, "#2a6a3a", false)); }
       const fall = T.mesh(T.plane(3, 30), M("#bfe8ff", { e: "#bfe8ff", ei: 0.6, t: true, op: 0.8 }), -21, -14, -4, { cast: false }); fall.rotation.y = Math.PI / 2; g.add(fall);
+      scatter(g, [{ geo: "blade", col: "#5a9a3a", w: 0.6, s: [0.5, 1], tilt: 0.5 }, { geo: "flower", col: "#ffffff", w: 0.2, s: [0.8, 1.2], y: 0.4 }, { geo: "flower", col: "#9b5cff", w: 0.2, s: [0.8, 1.2], y: 0.4 }], 206, 200, -16, 16, -6, 12);
       g.updateMatrixWorld(true);
     }
     // MARKET VILLAGE: cobbles, timber houses, stalls with awnings, lanterns at dusk, a fountain
@@ -188,6 +213,7 @@
       const fo = T.group(g, 0, 0, -26); fo.add(T.mesh(T.cyl(5, 5.4, 1.6, 24), M("#a89a86"), 0, 0.8, 0)); fo.add(T.mesh(T.cyl(4.4, 4.4, 0.2, 24), M("#6fc8ff", { r: 0.1, e: "#3fa0ff", ei: 0.3 }), 0, 1.5, 0)); fo.add(T.mesh(T.cyl(0.8, 1, 5, 12), M("#a89a86"), 0, 3, 0)); solid(g, fo);
       for (let k = 0; k < 10; k++) { const x = (k % 2 ? 1 : -1) * 11, z = -32 + k * 5; box(g, 0.25, 6, 0.25, M("#2b2b2b"), x, 3, z, 0); g.add(T.mesh(T.rbox(0.8, 1, 0.8, 0.1, 2), M("#ffd890", { e: "#ffb050", ei: 2 }), x, 6.4, z, { cast: false })); glow(g, "#ffb050", x, 6.4, z, 2.4); }
       lamp(g, "#ffb060", 90, 0, 8, -14, 50);
+      scatter(g, [{ geo: "pebble", col: "#8a7a66", o: { flat: true }, w: 1, s: [0.2, 0.4] }], 208, 60, -10, 10, 0, 20);
       g.updateMatrixWorld(true);
     }
     // TEMPLE RUINS: broken pillars, a glowing rune circle, a portal arch, vines, twilight
@@ -207,6 +233,7 @@
       T.animate(portal, (t, o) => { o.material.opacity = 0.8 + 0.2 * Math.sin(t * 3); });
       for (let k = 0; k < 20; k++) { const v = T.mesh(T.box(0.25, 3 + r() * 4, 0.25), M("#3a7a3a"), (r() - 0.5) * 30, 2, (r() - 0.5) * 20 - 8); v.rotation.z = (r() - 0.5) * 0.8; g.add(v); }
       lamp(g, "#9a6aff", 120, 0, 8, -18, 50); lamp(g, "#6ad0ff", 60, 0, 3, -6, 30);
+      scatter(g, [{ geo: "pebble", col: "#b8b0a0", o: { flat: true }, w: 0.6, s: [0.4, 1.2] }, { geo: "blade", col: "#5a7a3a", w: 0.4, s: [0.5, 1.1], tilt: 0.5 }], 207);
       g.updateMatrixWorld(true);
     }
   });
@@ -223,6 +250,8 @@
     const jaw = T.group(head, 0, -1.1, 1.2); box(jaw, 2.2, 0.5, 2.8, b2, 0, 0, 1.2, 0.2);
     for (const sx of [-1, 1]) { const h = T.mesh(new THREE.ConeGeometry(0.35, 2.2, 6), horn, sx * 0.9, 1.6, -1.2); h.rotation.x = -0.7; head.add(h); }
     eyes(head, o.eyes || "#ffd23f", 0, 0.5, 1.82, 0.4);
+    for (const sx of [-1, 1]) { head.add(T.mesh(T.box(0.25, 0.2, 0.1), M("#1a1a1a"), sx * 0.5, -0.2, 3.62)); for (let k = 0; k < 3; k++) { const tt = T.mesh(new THREE.ConeGeometry(0.12, 0.4, 4), horn, sx * (0.35 + k * 0.3), -1.0, 3.3 - k * 0.5); tt.rotation.x = Math.PI; head.add(tt); } }
+    const brow = box(head, 3.2, 0.35, 0.8, m, 0, 1.15, 1.3, 0.1); brow.rotation.x = 0.25;
     const wings = [];
     for (const sx of [-1, 1]) { const w = T.group(body, sx * 2.4, 1.8, 0.5); const mem = T.mesh(new THREE.ShapeGeometry(new THREE.Shape([new THREE.Vector2(0, 0), new THREE.Vector2(sx * 9, 3), new THREE.Vector2(sx * 8, -2), new THREE.Vector2(sx * 5, -3.5), new THREE.Vector2(sx * 2, -2.5)])), M(o.wing || "#6a2a2a", { side: THREE.DoubleSide, r: 0.8 }), 0, 0, 0); mem.rotation.x = -Math.PI / 2; w.add(mem); box(w, 9, 0.4, 0.4, m, sx * 4.5, 0, 0, 0.15).rotation.y = sx * -0.32; wings.push([w, sx]); }
     const tail = T.group(body, 0, 0, -4.5); for (let k = 0; k < 5; k++) box(tail, 2 - k * 0.3, 1.8 - k * 0.25, 2.6, m, 0, -k * 0.2, -1.3 - k * 2.3, 0.3);

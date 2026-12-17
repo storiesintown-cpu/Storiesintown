@@ -129,9 +129,10 @@ monsters and visitors nobody has beaten, dragons, curses, portals. About 30%: su
 (honesty, compliments, sleep, jobs) only as a rare change of pace. Big stakes, clear visual powers, a fight or a
 showdown in most stories, cliffhangers in series. Endings vary, the hero can lose.
 
-## The universe (recurring characters)
+## The universe and the long story
 
-Read `writer/universe.md` and `data/universe.json` before writing. Stories share one world: recurring characters keep
+Read `writer/saga.md` (the long plot, like a sitcom: every episode stands alone, one small saga detail at most, big
+turns only at milestones), `writer/universe.md` and `data/universe.json` (`saga` = where the long story is) before writing. Stories share one world: recurring characters keep
 their exact look (`spec` → the story's `cast`) and voice (`voice` → `voices`) and come back 4–10 stories after their
 last appearance; about half the stories use at least one of them. Add new characters worth bringing back to
 `data/universe.json`, and append one `log` line per recurring character after every story: `{"story": "S0040", "who": "val", "note": "lost the duel to the hero, swore revenge"}`.

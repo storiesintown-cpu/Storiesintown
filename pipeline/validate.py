@@ -1,3 +1,6 @@
+import re as _re
+_HOOK = _re.compile(r"^(in|at|on) (this|these) [a-z' -]{2,30}?,", _re.I)   # "In this town," / "In this kingdom," / "At this academy,"
+def _hook(t): return bool(_HOOK.match((t or "").strip()))
 """Check a story file against what the engine can render. Usage: python -m pipeline.validate [files...]"""
 import glob, os, re, sys
 from engine.render import STYLES, ACTIONS, EMOTIONS, MOODS
@@ -20,7 +23,7 @@ def check_kit(story, deep=False, fix=False):
     tags = story.get("hashtags", [])
     if not (3 <= len(tags) <= 8 and all(isinstance(t, str) and t.startswith("#") for t in tags)):
         err.append("hashtags: 3-8 topic tags starting with #")
-    if not story.get("rule", "").lower().startswith("in this town"): err.append("rule must start with 'In this town'")
+    if not _hook(story.get("rule", "")): err.append("rule must start with 'In this town, ...' (or 'In this kingdom, ...', 'At this academy, ...')")
     parts = story.get("parts", [])
     if len(parts) not in (1, 2, 3): err.append("a story has 1, 2 or 3 parts")
     for i, p in enumerate(parts, 1):
@@ -42,7 +45,7 @@ def check_kit(story, deep=False, fix=False):
             if who == "me" or not re.fullmatch(r"[a-z]{2}-[A-Z]{2}-\w+Neural", str(name)):
                 err.append(f"{tag}: voice for {who!r} must be an Edge voice like en-US-GuyNeural (and none for me)")
         if not 40 <= len(sh) <= 64: err.append(f"{tag}: {len(sh)} shots, need 42-56 (a cut every 1.2-1.6 s)")
-        if i == 1 and not paras[0].get("text", "").lower().startswith("in this town"):
+        if i == 1 and not _hook(paras[0].get("text", "")):
             err.append("part 1 must open with 'In this town, ...'")
         if i > 1 and not paras[0].get("text", "").lower().startswith("previously"):
             err.append(f"{tag}: must open with the recap 'Previously, in this town, ...'")
@@ -70,7 +73,7 @@ def check(story, deep=False, fix=False):
         err.append("hashtags: 3-8 topic tags starting with #")
     parts = story.get("parts", [])
     if len(parts) not in (1, 2, 3): err.append("a story has 1, 2 or 3 parts")
-    if not story.get("rule", "").lower().startswith("in this town"): err.append("rule must start with 'In this town'")
+    if not _hook(story.get("rule", "")): err.append("rule must start with 'In this town, ...' (or 'In this kingdom, ...', 'At this academy, ...')")
     for i, p in enumerate(parts, 1):
         tag = f"part {i}"
         if p.get("part") != i or p.get("parts") != len(parts): err.append(f"{tag}: part/parts numbering")
@@ -88,7 +91,7 @@ def check(story, deep=False, fix=False):
         if not 11 <= len(beats) <= 20: err.append(f"{tag}: 11-20 beats (has {len(beats)})")
         wc = words(p) + sum(len(x.split()) for x in p.get("recap", []))
         if not 100 <= wc <= 210: err.append(f"{tag}: spoken words should be 100-210, aim for 140-180 (has {wc})")
-        if i == 1 and not beats[0].get("line", "").lower().startswith("in this town"):
+        if i == 1 and not _hook(beats[0].get("line", "")):
             err.append("part 1 must open with 'In this town...'")
         for j, b in enumerate(beats, 1):
             bt = f"{tag} beat {j}"

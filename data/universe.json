@@ -264,7 +264,87 @@
     "fire",
     "beam purple"
    ]
+  },
+  "unwriter": {
+   "name": "The Unwriter",
+   "class": "?",
+   "rank": "?",
+   "who": "Wants to erase the Charter and every rule. Grey mask, never shown unmasked until Book 5. First appears only as a reflection (Book 3).",
+   "spec": {
+    "build": "tall",
+    "shirt": "#6a6e78",
+    "front": "coat",
+    "frontAcc": "#9aa0aa",
+    "pants": "#4a4e58",
+    "shoes": "#2a2a30",
+    "skin": "#c8ccd4",
+    "hair": "bald",
+    "hairColor": "#888888",
+    "hat": "hood",
+    "hatColor": "#5a5e68",
+    "extras": [
+     "mantle",
+     "mask"
+    ],
+    "capeColor": "#4a4e58",
+    "maskColor": "#d8dce4"
+   },
+   "voice": {
+    "name": "en-US-AndrewMultilingualNeural",
+    "rate": -14,
+    "pitch": -16
+   },
+   "powers": [
+    "dark",
+    "vanish",
+    "storm grey"
+   ]
+  },
+  "nonna": {
+   "name": "Nonna",
+   "class": "Rulewright's apprentice",
+   "rank": "S",
+   "who": "Hoodie's grandmother, vanished the year he was born. Only mentioned / heard until late in the saga. Wears the same round glasses.",
+   "spec": {
+    "build": "adult",
+    "shirt": "#7a4a8a",
+    "front": "dress",
+    "frontAcc": "#e2b33c",
+    "pants": "#5a3a6a",
+    "shoes": "#2a1a2a",
+    "skin": "#f1c27d",
+    "hair": "bun",
+    "hairColor": "#e8e8e8",
+    "extras": [
+     "mantle"
+    ],
+    "capeColor": "#e2b33c",
+    "faceStyle": {
+     "glasses": "#111111"
+    }
+   },
+   "voice": {
+    "name": "en-US-AvaMultilingualNeural",
+    "rate": -8,
+    "pitch": -4
+   },
+   "powers": [
+    "?"
+   ]
   }
  },
- "log": []
+ "log": [],
+ "saga": {
+  "title": "The Rules of Everything",
+  "book": 1,
+  "book_name": "The Invitation",
+  "episodes_in_book": 0,
+  "last_milestone": null,
+  "shown": [],
+  "open_threads": [
+   "magic leaking into the Town",
+   "the Seeing Lenses"
+  ],
+  "note": "Read writer/saga.md. After each story append to 'shown' {story, thread, detail}; set last_milestone when one is reached; move book when its last milestone is done."
+ }
 }

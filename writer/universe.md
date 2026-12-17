@@ -1,5 +1,7 @@
 # The Stories In Town universe
 
+The long plot that runs through the episodes is in `writer/saga.md`.
+
 One world, many stories. The hero (orange hoodie, glasses, the channel's face) lives in **the Town**. Past the hills
 there is a realm of magic, and stories travel between the two. Characters come back: a villain from a 3-part series can
 return ten stories later, a mentor can show up to help, a creature the hero hatched can grow up. Viewers who follow the
