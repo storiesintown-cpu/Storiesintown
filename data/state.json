@@ -165,7 +165,9 @@
       "discarded": false
     },
     "S0032": {
-      "published": [],
+      "published": [
+        1
+      ],
       "discarded": false
     },
     "S0033": {
@@ -197,19 +199,7 @@
       "discarded": false
     }
   },
-  "pending": [
-    {
-      "vid": "S0032_p1",
-      "story": "S0032",
-      "part": 1,
-      "seed": 0,
-      "message_id": 170,
-      "title": "In this town, every wish gives someone else the opposite",
-      "created": "2026-12-17T10:52:59+00:00",
-      "clean": true,
-      "thumb_t": 5.8
-    }
-  ],
+  "pending": [],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
@@ -222,7 +212,7 @@
     "2026-12-16": 3,
     "2026-12-17": 1
   },
-  "telegram_offset": 444747994,
+  "telegram_offset": 444747995,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -964,6 +954,34 @@
       "t": "2026-12-17T10:52:59+00:00",
       "event": "produced",
       "vid": "S0032_p1"
+    },
+    {
+      "t": "2026-12-17T14:09:35+00:00",
+      "event": "published",
+      "vid": "S0032_p1",
+      "res": {
+        "youtube": {
+          "id": "WHMwqM0hEZM",
+          "url": "https://youtube.com/shorts/WHMwqM0hEZM",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18583559029074065",
+          "url": "https://www.instagram.com/reel/DhDWg8widS9/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7720274039113369622",
+          "url": "",
+          "mode": "inbox",
+          "status": "PROCESSING"
+        }
+      }
     }
   ],
   "slot_runs": {
