@@ -265,6 +265,19 @@
         add(T.rbox(0.16, H * 0.5, 0.16, 0.05), s, 0, -H * 0.2, H / 2 + 0.1);
         const plume = add(T.rbox(0.3, 1.3, 0.5, 0.14), T.mat("#d62839", { r: 0.8 }), 0, 0.7, -0.35, -0.45);
         this.plume = plume;
+      } else if (kind === "wizard") {
+        const m = T.mat(spec.hatColor || "#3a2a8a", { r: 0.75 }), band = T.mat(spec.hatAcc || "#e2b33c", { r: 0.4, m: 0.5 });
+        add(T.cyl(H * 0.95, H * 0.95, 0.1, 28), m, 0, 0.02, 0);
+        const cone = add(new THREE.ConeGeometry(H * 0.55, H * 1.7, 24), m, 0, H * 0.85, -0.05, -0.18, 0, 0.12);
+        add(T.cyl(H * 0.56, H * 0.56, 0.22, 24), band, 0, 0.16, 0);
+        for (const [x, y] of [[0.15, 0.9], [-0.12, 1.3]]) add(T.sph(0.09, 8, 6), T.mat("#ffe680", { e: "#ffd23f", ei: 1.5 }), x * H, y * H, H * 0.36 - y * 0.12);
+      } else if (kind === "hood") {
+        const m = T.mat(spec.hatColor || spec.shirt || "#3a2a4a", { r: 0.85 });
+        add(T.rbox(H + 0.34, H * 0.42, H + 0.3, 0.18), m, 0, 0.06, -0.08);
+        add(T.rbox(0.2, H * 0.95, H + 0.3, 0.08), m, H / 2 + 0.15, -H * 0.42, -0.08);
+        add(T.rbox(0.2, H * 0.95, H + 0.3, 0.08), m, -H / 2 - 0.15, -H * 0.42, -0.08);
+        add(T.rbox(H + 0.34, H * 1.1, 0.22, 0.08), m, 0, -H * 0.4, -H / 2 - 0.2);
+        const tip = add(T.rbox(H * 0.5, H * 0.5, 0.5, 0.12), m, 0, 0.1, -H / 2 - 0.35, -0.6);
       } else if (kind === "crown") {
         const gold = T.mat("#f2c230", { r: 0.3, m: 0.7 });
         add(T.cyl(H * 0.5, H * 0.5, 0.36, 6, 1), gold, 0, 0.18, 0);
@@ -277,7 +290,16 @@
         if (e === "sash") { const m = T.mesh(T.rbox(0.42, b.torH * 1.45, 0.08, 0.03), T.mat("#c8202a", { r: 0.5 }), 0, b.torH / 2, b.torD / 2 + 0.05); m.rotation.z = 0.62; this.body.add(m); const m2 = T.mesh(T.rbox(0.18, b.torH * 1.45, 0.09, 0.03), T.mat("#f0c23a", { r: 0.4, m: 0.4 }), 0, b.torH / 2, b.torD / 2 + 0.06); m2.rotation.z = 0.62; this.body.add(m2); }
         if (e === "bowtie") { const m = T.mesh(T.rbox(0.7, 0.32, 0.12, 0.06), T.mat("#d02a3a", { r: 0.5 }), 0, b.torH - 0.12, b.torD / 2 + 0.06); this.body.add(m); }
         if (e === "hood") { const m = T.mesh(T.rbox(b.torW * 0.78, 0.7, 0.42, 0.18), T.mat(spec.shirt, { r: 0.7 }), 0, b.torH - 0.08, -b.torD / 2 - 0.14); m.rotation.x = -0.25; this.body.add(m); }
-        if (e === "cape") { const m = T.mesh(T.rbox(b.torW * 1.05, b.torH + b.legH * 0.7, 0.1, 0.04), T.mat("#c42032", { r: 0.8 }), 0, b.torH - (b.torH + b.legH * 0.7) / 2, -b.torD / 2 - 0.12); m.rotation.x = 0.06; this.body.add(m); this.cape = m; }
+        if (e === "cape") { const m = T.mesh(T.rbox(b.torW * 1.05, b.torH + b.legH * 0.7, 0.1, 0.04), T.mat(spec.capeColor || "#c42032", { r: 0.8 }), 0, b.torH - (b.torH + b.legH * 0.7) / 2, -b.torD / 2 - 0.12); m.rotation.x = 0.06; this.body.add(m); this.cape = m; }
+        if (e === "robe") { const m = T.mesh(T.rbox(b.torW + 0.25, b.legH * 0.92, b.torD + 0.3, 0.12), T.mat(spec.robeColor || spec.shirt, { r: 0.8 }), 0, -b.legH * 0.92 / 2 + 0.05, 0); this.body.add(m);
+          const t2 = T.mesh(T.rbox(b.torW + 0.3, 0.22, b.torD + 0.34, 0.06), T.mat(spec.robeAcc || "#e2b33c", { r: 0.4, m: 0.5 }), 0, -b.legH * 0.88 + 0.12, 0); this.body.add(t2); }
+        if (e === "mantle") { const L = b.torH + b.legH * 0.85, m = T.mesh(T.rbox(b.torW * 1.25, L, 0.12, 0.05), T.mat(spec.capeColor || "#5a1f8a", { r: 0.8 }), 0, b.torH - L / 2 + 0.1, -b.torD / 2 - 0.16); m.rotation.x = 0.08; this.body.add(m);
+          const col = T.mesh(T.rbox(b.torW * 1.3, 0.5, b.torD + 0.3, 0.1), T.mat(spec.capeAcc || spec.capeColor || "#5a1f8a", { r: 0.7 }), 0, b.torH - 0.05, -0.05); this.body.add(col); this.mantle = m; }
+        if (e === "pauldrons") for (const sx of [1, -1]) { const m = T.mesh(T.rbox(b.armW + 0.4, 0.55, (b.armD || b.armW) + 0.4, 0.18), T.mat(spec.metalColor || "#c9ced8", { r: 0.35, m: 0.6 }), sx * (b.torW / 2 + b.armW / 2 + 0.03), b.torH + 0.05, 0); this.body.add(m); }
+        if (e === "mask") { const m = T.mesh(T.rbox(this.b.head + 0.06, this.b.head * 0.26, 0.08, 0.03), T.mat(spec.maskColor || "#1a1a22", { r: 0.5 }), 0, this.b.head * 0.56, this.b.head / 2 + 0.03); this.neck.add(m); }
+        if (e === "goggles") { const H = this.b.head, gm = T.mat("#6b4a2a", { r: 0.6 }), lm = T.mat("#7fe0ff", { e: "#3fb8ff", ei: 0.6, r: 0.2 });
+          const band = T.mesh(T.rbox(H + 0.1, 0.16, H + 0.1, 0.05), gm, 0, H * 0.86, 0); this.neck.add(band);
+          for (const sx of [-1, 1]) { const r = T.mesh(new THREE.TorusGeometry(0.2, 0.06, 8, 16), T.mat("#d4a017", { m: 0.7, r: 0.3 }), sx * 0.26, H * 0.9, H / 2 + 0.06); this.neck.add(r); const l = T.mesh(T.cyl(0.17, 0.17, 0.06, 16), lm, sx * 0.26, H * 0.9, H / 2 + 0.06); l.rotation.x = Math.PI / 2; this.neck.add(l); } }
         if (e === "belt") { const m = T.mesh(T.rbox(b.torW + 0.06, 0.24, b.torD + 0.06, 0.06), T.mat("#3a2a1c", { r: 0.6 }), 0, 0.14, 0); this.body.add(m); }
         if (e === "chain") { const m = T.mesh(new THREE.TorusGeometry(0.62, 0.07, 6, 20), T.mat("#f2c230", { r: 0.3, m: 0.7 }), 0, b.torH - 0.45, b.torD / 2 + 0.02); m.rotation.x = 0.15; m.scale.set(1, 1.1, 1); this.body.add(m); }
       }

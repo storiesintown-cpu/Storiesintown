@@ -36,6 +36,12 @@
     classroom: { room: "class", at: [-3, 2.5], yaw: -6, range: [-35, 25], table: [0, 2.42, -1], desc: "classroom: chalkboard, desks" },
     living: { room: "living", at: [-2, 1.5], yaw: -4, range: [-35, 25], table: [-2, 1.82, -1.8], desc: "living room: sofa, TV, rug" },
     office: { room: "office", at: [0, 1.5], yaw: 0, range: [-35, 30], table: [0, 3.72, -3.5], desc: "the mayor's office: big desk, books" },
+    // fantasy sets (t_fantasy.js)
+    arena: { room: "arena", at: [0, 4], yaw: 0, range: [-80, 80], sky: "arena", desc: "magic arena: sand ring, crowd on the stands all around, glowing barrier, braziers" },
+    arenaGate: { room: "arena", at: [0, -14], yaw: 180, range: [130, 230], sky: "arena", desc: "arena looking at the big gate (where fighters come in)" },
+    hall: { room: "hall", at: [0, 2], yaw: 0, range: [-40, 40], sky: "hall", desc: "the academy's great hall: stone, tall glowing windows, house banners, long tables, floating candles" },
+    library: { room: "library", at: [0, 3], yaw: 0, range: [-40, 40], sky: "library", table: [0, 3.3, -3], desc: "the academy library: walls of books, round table with a globe and a glowing orb" },
+    forest: { room: "forest", at: [0, 0], yaw: 0, range: [-60, 60], sky: "forest", desc: "night forest clearing: stone circle, glowing mushrooms, fireflies, moonlight" },
   });
   const SPOTS = {
     plaza: { bench: [-18, 14.6, { seat: 1.45 }], bench2: [18, 14.6, { seat: 1.45 }] },
@@ -138,7 +144,8 @@
 
   // ================================================================ effects: names, and the sound each makes (tools/audio.py reads FX_SFX)
   A.FX_TYPES = ["sparkle", "twinkle", "puff", "smoke", "hearts", "confetti", "zzz", "notes", "fire", "glow", "ring", "flash", "dark", "shake",
-    "label", "bubble", "question", "exclaim", "grow", "shrink", "float", "spin", "vanish", "appear", "speed"];
+    "label", "bubble", "question", "exclaim", "grow", "shrink", "float", "spin", "vanish", "appear", "speed",
+    "lightning", "beam", "orb", "aura", "pillar", "shield", "portal", "storm"];
 
   // ================================================================ props
   const PROPS = (A.PROPS = {
@@ -260,7 +267,7 @@
   function compile(d, idx) {
     const pl = PLACES[d.place || "plaza"];
     if (!pl && d.tpl !== "custom") throw new Error(`shot ${d.id}: unknown place "${d.place}" (places: ${Object.keys(PLACES).join(", ")})`);
-    const def = { idx, at: d.at === undefined ? (idx === 0 ? 0 : null) : d.at, nth: d.nth || 0, lead: d.lead, shift: d.shift, data: d, place: pl, sky: d.sky || (pl && pl.room ? "room" : "day") };
+    const def = { idx, at: d.at === undefined ? (idx === 0 ? 0 : null) : d.at, nth: d.nth || 0, lead: d.lead, shift: d.shift, data: d, place: pl, sky: d.sky || (pl && pl.sky) || (pl && pl.room ? "room" : "day") };
     if (d.tpl === "custom") {
       const cu = (T.CUSTOM || {})[d.code || d.id];
       if (!cu) throw new Error(`shot ${d.id}: custom code "${d.code || d.id}" missing (assets/lib/custom.js)`);
@@ -901,6 +908,33 @@
         case "ring": FX.ring(t, f.t0, P, { r: 5 * (f.size || 1), life: 0.7, color: col || "#fff6c0" }); break;
         case "flash": c.post({ flash: (f.amount || 0.5) * (1 - T.prog(t, f.t0, f.t0 + 0.3)) * (t < f.t0 + 0.3 ? 1 : 0) }); break;
         case "dark": c.post({ dark: (f.amount || 0.7) * E.io(T.prog(t, f.t0, f.t0 + (f.dur || 0.5))) }); break;
+        // ---- magic (t_fantasy.js): "on" = who casts it (from the hand), "to" = who or where it hits
+        case "lightning": case "beam": if (on && FX.bolt) {
+          const k = E.out(T.prog(t, f.t0, f.t0 + 0.12)), A0 = f.on ? targetPos(s, f.on, f.part || "hand", t) : null;
+          const B0 = f.to ? targetPos(s, f.to, "body", t) : A0 ? [A0[0] + Math.sin(-s.place.yaw * DEG) * 0 + 8, A0[1], A0[2]] : P;
+          const A1 = A0 || [B0[0] + 1.5, B0[1] + 26, B0[2] - 2];
+          const Bk = [A1[0] + (B0[0] - A1[0]) * k, A1[1] + (B0[1] - A1[1]) * k, A1[2] + (B0[2] - A1[2]) * k];
+          if (f.type === "lightning") FX.bolt(t, A1, Bk, { color: col || "#9fd8ff", size: f.size || 1, n: A0 ? 9 : 14, jit: A0 ? 0.9 : 2.2 }); else FX.beam(t, A1, Bk, { color: col || "#ff9f43", size: f.size || 1 });
+          if (lightSlot < 2) c.point(lightSlot++, Bk, col || (f.type === "lightning" ? "#9fd8ff" : "#ff9f43"), 60 * (f.light ?? 1), 30);
+          if (f.to && k >= 1) FX.burst(t, f.t0 + 0.12, B0, { n: 10, speed: 5, up: 2, life: 0.5, size: 0.7, seed: f.seed, color: col || "#ffffff" });
+        } break;
+        case "orb": if (on) { const k = E.out(T.prog(t, f.t0, f.t0 + 0.5)), Pp = targetPos(s, f.on, f.part || "hand", t), pulse = 0.9 + 0.1 * Math.sin(t * 9);
+          FX.sprite("glow", Pp, 3.8 * (f.size || 1) * k * pulse, 1, 0, col || "#b07bff"); FX.sprite("glow", Pp, 1.6 * (f.size || 1) * k, 1, 0, "#ffffff");
+          FX.twinkle(t, Pp, { n: 8, r: 1.2 * (f.size || 1), h: 1.2, size: 0.35, seed: f.seed, op: k, color: col || "#d9c2ff" });
+          if (lightSlot < 2) c.point(lightSlot++, Pp, col || "#b07bff", 30 * k * (f.light ?? 1), 14); } break;
+        case "aura": if (on) { const k = T.prog(t, f.t0, f.t0 + 0.4), B = targetPos(s, f.on, "body", t), cc = col || "#ffd23f";
+          FX.sprite("glow", [B[0], B[1] + 0.5, B[2]], 6.5 * (f.size || 1), 0.55 * k, 0, cc);
+          for (let q = 0; q < 16; q++) { const ph = ((t * 0.9 + T.hash(f.seed, q)) % 1), a = T.hash(q, f.seed) * 6.28, rr = 1.4 * (f.size || 1);
+            FX.sprite("star", [B[0] + Math.cos(a) * rr, B[1] - 2.2 + ph * 6, B[2] + Math.sin(a) * rr], 0.5 * (1 - ph) + 0.15, k * Math.sin(Math.PI * ph), 0, cc); }
+          if (lightSlot < 2) c.point(lightSlot++, B, cc, 22 * k * (f.light ?? 1), 12); } break;
+        case "pillar": if (on && FX.column) { const k = E.out(T.prog(t, f.t0, f.t0 + 0.35)), Pp = targetPos(s, f.on, "feet", t); FX.column(t, Pp, { color: col || "#ff7a1a", k, h: 22 * (f.size || 1), r: 1.6 * (f.size || 1), seed: f.seed });
+          if (lightSlot < 2) c.point(lightSlot++, [Pp[0], 4, Pp[2]], col || "#ff7a1a", 90 * k * (f.light ?? 1), 40); c.shake && c.shake(0.08 * (1 - T.prog(t, f.t0, f.t0 + 0.6))); } break;
+        case "shield": if (on && FX.dome) { const k = E.pop(T.prog(t, f.t0, f.t0 + 0.4)), B = targetPos(s, f.on, "body", t); FX.dome(t, [B[0], B[1] - 1.2, B[2]], { r: 3.6 * (f.size || 1), k, color: col || "#7fd8ff" }); } break;
+        case "portal": if (on) { const k = E.out(T.prog(t, f.t0, f.t0 + 0.6)), Pp = P, cc = col || "#9b5cff";
+          for (let q = 0; q < 28; q++) { const a = q / 28 * 6.28 + t * 2.2, R = 3.2 * (f.size || 1) * k; FX.sprite("star", [Pp[0] + Math.cos(a) * R, Pp[1] + Math.sin(a) * R * 1.3, Pp[2]], 0.9, 0.9, 0, cc); }
+          FX.sprite("glow", Pp, 7 * (f.size || 1) * k, 0.8, 0, cc);
+          if (lightSlot < 2) c.point(lightSlot++, Pp, cc, 40 * k, 20); } break;
+        case "storm": if (on && FX.bolt) { const B = P, seg2 = Math.floor((t - f.t0) * 2.5); if (((t - f.t0) * 2.5) % 1 < 0.35) { const ox = (T.hash(seg2, f.seed) - 0.5) * 24; FX.bolt(t, [B[0] + ox, 40, B[2] - 10], [B[0] + ox * 0.6, 0.5, B[2] - 6], { color: col || "#c9d8ff", n: 14, jit: 2.6, w: 0.25 }); c.post({ flash: 0.12 }); } } break;
         case "speed": if (on) FX.trail(t, P, [Math.sin(-s.place.yaw * DEG), 0, Math.cos(-s.place.yaw * DEG)], { n: 6, seed: f.seed }); break;
         case "label": case "bubble": case "question": case "exclaim": {
           const vis = (f.tVis ? t < f.tVis : on) && t >= f.t0;

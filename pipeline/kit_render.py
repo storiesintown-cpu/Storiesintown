@@ -57,6 +57,13 @@ def sanitize(shots):
         print("sanitize skipped:", e); return shots
     if not acts: return shots
     fixed = []
+    try: places = _js_keys("t_auto.js", "const PLACES = (A.PLACES =")
+    except Exception: places = set()
+    for sh in shots:
+        pl = sh.get("place")
+        if places and pl and pl not in places:
+            sh["place"] = "arena" if "arena" in pl.lower() else "hall" if "hall" in pl.lower() or "academy" in pl.lower() else "forest" if "forest" in pl.lower() or "wood" in pl.lower() else "library" if "librar" in pl.lower() else "plaza"
+            fixed.append(f"{sh.get('id', '?')}: place {pl}->{sh['place']}")
     def fix(x, sid):
         d = x.get("do")
         if d is not None and d not in acts:

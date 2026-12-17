@@ -129,6 +129,30 @@ monsters and visitors nobody has beaten, dragons, curses, portals. About 30%: su
 (honesty, compliments, sleep, jobs) only as a rare change of pace. Big stakes, clear visual powers, a fight or a
 showdown in most stories, cliffhangers in series. Endings vary, the hero can lose.
 
+## Fantasy sets, costumes and magic (use them: this is what the audience reacts to)
+
+Places beyond the town (`"place"` in a shot):
+- `arena`: magic tournament arena, sand ring, a crowd on the stands all around, glowing barrier, braziers. `arenaGate`: the same arena looking at the big gate fighters come through.
+- `hall`: the magic academy's great hall: stone walls, tall glowing windows, four house banners, long tables, floating candles.
+- `library`: the academy library: walls of books, a round table with a globe and a glowing orb.
+- `forest`: night forest clearing: stone circle, glowing mushrooms, fireflies, moonlight.
+Mix them with the town: a story can start in town (the rule) and move to the academy or the arena (the showdown).
+
+Costumes (in the story's `cast`): `"hat": "wizard"` (pointy hat; `hatColor`, `hatAcc`) or `"hat": "hood"`; `"extras"`: `"robe"` (long robe; `robeColor`, `robeAcc`), `"mantle"` (long cape with a collar; `capeColor`), `"cape"` (short cape; `capeColor`), `"pauldrons"` (metal shoulders; `metalColor`), `"mask"` (band over the eyes; `maskColor`), `"goggles"`. With `"front": "armor"` (+ `frontAcc`) for fighters. The hero keeps his orange hoodie and glasses: he can add goggles or a cape for a story, never lose the hoodie.
+
+Magic effects (in a shot's `"fx"`, with `"at"` = the phrase when it starts, optional `"until"`, `"color"`, `"size"`):
+- `"lightning"`: bolt from `"on"` (the caster's hand) to `"to"` (who is hit); without `"on"` it strikes `"to"` from the sky.
+- `"beam"`: straight energy beam from `"on"` to `"to"`.
+- `"orb"`: glowing ball charging in `"on"`'s hand.
+- `"aura"`: power glow and rising sparks around `"on"` (power-ups, rank reveals).
+- `"pillar"`: column of fire/light rising from `"on"`'s feet (big reveals, summons).
+- `"shield"`: see-through hexagon dome around `"on"`.
+- `"portal"`: swirling ring of light at `"on"` or the centre.
+- `"storm"`: lightning strikes in the background.
+Use one or two strong effects per showdown shot, pick colours by character (the villain's always the same colour). Keep faces visible: a beam or bolt goes between two people shown side by side (`medium` or `full`).
+
+Story shapes that work (write your own, never copy anyone's): a magic academy where first-years get a power/rank and the hero's is "useless" until the final duel; an arena tournament with a crowd and a champion nobody beats; a shadow or reflection with a life of its own; a hero vs villain showdown in front of everyone; a forbidden book or door in the library; a forest trial at night.
+
 ## Music
 
 Set `"music"` in each part's story to the family that fits the whole story (the platforms then put a viral sound of that family under the voice): `"tense"` (scary, anxious, the viewer
