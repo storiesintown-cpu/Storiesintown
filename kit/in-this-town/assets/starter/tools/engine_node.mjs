@@ -36,7 +36,7 @@ export async function loadEngine() {
   };
   sandbox.window = sandbox; sandbox.self = sandbox; sandbox.globalThis = sandbox;
   vm.createContext(sandbox);
-  const files = ["three.min.js", "cues.js", "story_data.js", "t_core.js", "t_people.js", "t_world.js", "t_fantasy.js", "t_doodle.js", "t_fx.js"];
+  const files = ["three.min.js", "cues.js", "story_data.js", "t_core.js", "t_people.js", "t_world.js", "t_fantasy.js", "t_realm.js", "t_doodle.js", "t_fx.js"];
   if (fs.existsSync(path.join(LIB, "custom.js"))) files.push("custom.js");
   files.push("t_auto.js");
   for (const f of files) {

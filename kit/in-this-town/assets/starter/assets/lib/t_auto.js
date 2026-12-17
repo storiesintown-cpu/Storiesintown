@@ -41,6 +41,15 @@
     arenaGate: { room: "arena", at: [0, -14], yaw: 180, range: [130, 230], sky: "arena", desc: "arena looking at the big gate (where fighters come in)" },
     hall: { room: "hall", at: [0, 2], yaw: 0, range: [-40, 40], sky: "hall", desc: "the academy's great hall: stone, tall glowing windows, house banners, long tables, floating candles" },
     library: { room: "library", at: [0, 3], yaw: 0, range: [-40, 40], sky: "library", table: [0, 3.3, -3], desc: "the academy library: walls of books, round table with a globe and a glowing orb" },
+    throne: { room: "throne", at: [0, 4], yaw: 0, range: [-40, 40], sky: "throne", desc: "castle throne room: red carpet, golden throne on steps, pillars, braziers, rose window" },
+    cave: { room: "cave", at: [0, 0], yaw: 0, range: [-60, 60], sky: "cave", desc: "dragon cave: piles of gold, glowing crystals, a lava crack" },
+    castle: { room: "castle", at: [0, 0], yaw: 0, range: [-60, 60], sky: "castle", desc: "castle courtyard: high walls, towers with blue roofs, the keep, kingdom flags, a well" },
+    volcano: { room: "volcano", at: [0, 0], yaw: 0, range: [-60, 60], sky: "volcano", desc: "volcano plain: black rocks, lava rivers, the smoking volcano far away, embers" },
+    ice: { room: "ice", at: [0, 0], yaw: 0, range: [-60, 60], sky: "ice", desc: "ice kingdom at night: snow, ice spikes, frozen lake, snowy pines, ice palace far away, aurora, falling snow" },
+    swamp: { room: "swamp", at: [0, 0], yaw: 0, range: [-60, 60], sky: "swamp", desc: "swamp: murky pools, dead trees, a witch's hut on stilts, green wisps" },
+    skyland: { room: "skyland", at: [0, 0], yaw: 0, range: [-60, 60], sky: "skyland", desc: "sky islands: floating rocks with grass over a sea of clouds" },
+    market: { room: "market", at: [0, -6], yaw: 0, range: [-40, 40], sky: "market", desc: "fantasy market village at dusk: timber houses, stalls with awnings, lanterns, a fountain" },
+    ruins: { room: "ruins", at: [0, -2], yaw: 0, range: [-50, 50], sky: "ruins", desc: "temple ruins at twilight: broken pillars, a glowing rune circle, a portal in a stone arch" },
     forest: { room: "forest", at: [0, 0], yaw: 0, range: [-60, 60], sky: "forest", desc: "night forest clearing: stone circle, glowing mushrooms, fireflies, moonlight" },
   });
   const SPOTS = {
@@ -226,6 +235,10 @@
       for (let i = 0; i < 7; i++) g.add(T.mesh(T.sph(0.22, 10, 8), W().lampMat, -4.5 + i * 1.5, 9.4, -2.4, { cast: false }));
       if (o.text) { const sg = T.sign(o.text, 7, 1.4, { bg: "#ffe14d", fg: "#2a1a10", radius: 30 }); sg.position.set(0, 11.2, -2.6); g.add(sg); }
     },
+    // fantasy creatures (t_realm.js); options: color, color2, eyes, fly, run, howl, smash, hop, shake
+    dragon: (g, o) => T.CREATURES.dragon(g, o), wolf: (g, o) => T.CREATURES.wolf(g, o), phoenix: (g, o) => T.CREATURES.phoenix(g, o),
+    unicorn: (g, o) => T.CREATURES.unicorn(g, o), golem: (g, o) => T.CREATURES.golem(g, o), slime: (g, o) => T.CREATURES.slime(g, o),
+    owl: (g, o) => T.CREATURES.owl(g, o), spider: (g, o) => T.CREATURES.spider(g, o), egg: (g, o) => T.CREATURES.egg(g, o), griffin: (g, o) => T.CREATURES.griffin(g, o),
     drawing: (g, o) => { const p = T.DOODLE.single(o.design || "smiley", o.w || 3, o.h || 3, (o.w || 3) * 0.5); g.add(p.root); g.userData.puppet = p; },
     paper: (g, o) => {
       const sh = new T.DOODLE.Sheet(o.design || "smiley", { w: o.w || 3, h: o.h || 3 }); sh.set(1, 0); sh.mesh.position.y = (o.h || 3) / 2; g.add(sh.mesh); g.userData.sheet = sh;
@@ -360,6 +373,7 @@
     s.props = {};
     for (const [i, p] of (d.props || []).entries()) {
       const id = p.id || p.kind + i;
+      if (p.key === undefined && T.CREATURES && T.CREATURES[p.kind]) p.key = true;   // creatures are in the picture by default
       if (!PROPS[p.kind]) throw new Error(`shot ${s.id}: unknown prop "${p.kind}" (props: ${Object.keys(PROPS).join(", ")})`);
       const holder = T.group(g);
       PROPS[p.kind](holder, p);

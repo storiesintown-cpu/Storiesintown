@@ -1,0 +1,301 @@
+/* "In This Town" engine, the realm beyond the town: more fantasy sets (throne room, dragon cave, castle courtyard, volcano,
+   ice kingdom, swamp, sky islands, market village, temple ruins) and fantasy creatures as props (dragon, wolf, phoenix,
+   unicorn, golem, slime, owl, spider, egg, griffin). Sets sit at x 3000..3800; creatures animate from time alone. */
+(function () {
+  const T = window.TOWN;
+  const M = (c, o) => T.mat(c, o);
+  const box = (p, w, h, d, mat, x, y, z, r = 0.1) => { const m = T.mesh(r > 0 ? T.rbox(w, h, d, r, 2) : T.box(w, h, d), mat, x, y, z); p.add(m); return m; };
+  const W = () => T.WORLD;
+  const ADD = THREE.AdditiveBlending;
+
+  Object.assign(T.SKIES, {
+    throne: { sat: 1.25, top: "#0b0f24", mid: "#1c2450", bot: "#2a2040", fog: "#2a1a1a", fogN: 120, fogF: 600, hemi: ["#ffcf95", "#3a2020", 0.8], sun: ["#ffd29a", 1.3], sunDir: [0.3, 0.8, 0.5], fill: 0.35, exp: 1.15, stars: 0, moon: 0, win: 1, lamps: 1, clouds: 0 },
+    cave: { sat: 1.25, top: "#05060c", mid: "#0c1020", bot: "#141020", fog: "#140c10", fogN: 40, fogF: 260, hemi: ["#8fa0d0", "#201010", 0.45], sun: ["#ffb060", 0.8], sunDir: [0.3, 0.9, 0.4], fill: 0.25, exp: 1.35, stars: 0, moon: 0, win: 0, lamps: 0, clouds: 0 },
+    castle: { sat: 1.2, top: "#3a7be0", mid: "#b5d8ff", bot: "#e8f0ff", fog: "#d8e6f5", fogN: 160, fogF: 700, hemi: ["#e8f2ff", "#6a7a4a", 1.05], sun: ["#fff0d2", 2.8], sunDir: [0.55, 0.85, 0.4], fill: 0.45, exp: 1.0, stars: 0, moon: 0, win: 0, lamps: 0, clouds: 1 },
+    volcano: { sat: 1.3, top: "#1a0606", mid: "#6a1a0a", bot: "#ff6a20", fog: "#5a1a0a", fogN: 60, fogF: 360, hemi: ["#ff9a60", "#2a0a06", 0.8], sun: ["#ff8040", 1.8], sunDir: [-0.3, 0.6, 0.6], fill: 0.3, exp: 1.1, stars: 0, moon: 0, win: 0, lamps: 0, clouds: 0 },
+    ice: { sat: 1.15, top: "#06122e", mid: "#1d3d7a", bot: "#7fb0e0", fog: "#9fc0e8", fogN: 90, fogF: 480, hemi: ["#cfe6ff", "#8aa8d0", 1.0], sun: ["#cfe0ff", 1.8], sunDir: [-0.4, 0.7, 0.5], fill: 0.45, exp: 1.1, stars: 1, moon: 1, win: 0, lamps: 0, clouds: 0 },
+    swamp: { sat: 1.1, top: "#10180e", mid: "#2a3a22", bot: "#4a5a3a", fog: "#3a4a30", fogN: 25, fogF: 160, hemi: ["#b0c890", "#1a2010", 0.75], sun: ["#d0e0a0", 1.1], sunDir: [0.3, 0.8, 0.5], fill: 0.3, exp: 1.15, stars: 0, moon: 0, win: 0, lamps: 0, clouds: 0 },
+    skyland: { sat: 1.2, top: "#2a6ad8", mid: "#9fd0ff", bot: "#ffffff", fog: "#e8f4ff", fogN: 200, fogF: 900, hemi: ["#f0f8ff", "#9ab0d0", 1.1], sun: ["#fff4dc", 2.6], sunDir: [0.5, 0.8, 0.3], fill: 0.5, exp: 1.0, stars: 0, moon: 0, win: 0, lamps: 0, clouds: 1 },
+    market: { sat: 1.25, top: "#2b3a7a", mid: "#ff9a6a", bot: "#ffb48a", fog: "#e8957a", fogN: 90, fogF: 460, hemi: ["#ffd8b0", "#5a4a30", 1.0], sun: ["#ffc890", 2.2], sunDir: [0.6, 0.45, 0.4], fill: 0.4, exp: 1.05, stars: 0, moon: 0, win: 1, lamps: 1, clouds: 0 },
+    ruins: { sat: 1.2, top: "#2a1a4a", mid: "#7a5aa0", bot: "#d0a0c0", fog: "#8a6a9a", fogN: 80, fogF: 420, hemi: ["#e0d0ff", "#4a4030", 0.9], sun: ["#ffd0e0", 1.8], sunDir: [-0.5, 0.6, 0.4], fill: 0.35, exp: 1.1, stars: 1, moon: 1, win: 0, lamps: 0, clouds: 0 },
+  });
+
+  // ---------------------------------------------------------------- helpers
+  const anims = []; T.animate = (o, fn) => { anims.push([o, fn]); return o; };
+  T.onFrame((c, ph) => { if (ph !== "pre") return; for (const [o, fn] of anims) { let v = true; for (let x = o; x; x = x.parent) if (x.visible === false) { v = false; break; } if (v || !o.parent) fn(c.T, o); } });
+  function glowTex(inner, outer) {
+    const c = T.canvas(128, 128), g = c.getContext("2d"), r = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+    r.addColorStop(0, inner); r.addColorStop(0.35, outer); r.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = r; g.fillRect(0, 0, 128, 128); return T.tex(c);
+  }
+  const glows = {};
+  const glow = (p, col, x, y, z, s, k = 2) => {
+    if (!glows[col]) { const c = new THREE.Color(col); glows[col] = glowTex("rgba(255,255,255,1)", `rgba(${(c.r * 255) | 0},${(c.g * 255) | 0},${(c.b * 255) | 0},0.55)`); }
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: glows[col], transparent: true, depthWrite: false, blending: ADD, color: new THREE.Color(k, k, k) }));
+    sp.position.set(x, y, z); sp.scale.set(s, s, 1); p.add(sp); return sp;
+  };
+  const lamp = (g, color, I, x, y, z, dist = 60) => { const l = new THREE.PointLight(color, I, dist, 1.6); l.position.set(x, y, z); g.add(l); return l; };
+  function set(name, X, size) { const g = T.group(T.scene, X, 0, 0); T.reg(g); g.userData.size = size; g.userData.furniture = []; W().rooms[name] = g; return g; }
+  const solid = (g, o) => { g.updateMatrixWorld(true); g.userData.furniture.push(new THREE.Box3().setFromObject(o)); return o; };
+  function stoneTex(base, line, rep, seed = 7) {
+    const size = 512, c = T.canvas(size, size), g = c.getContext("2d"), r = T.rng(seed), bh = size / 8;
+    for (let y = 0; y < 8; y++) { const off = (y % 2) * size / 8; for (let x = -1; x < 5; x++) { const col = new THREE.Color(base).multiplyScalar(0.85 + r() * 0.3); g.fillStyle = "#" + col.getHexString(); g.fillRect(x * size / 4 + off, y * bh, size / 4, bh); } }
+    g.strokeStyle = line; g.lineWidth = 4;
+    for (let y = 0; y <= 8; y++) { g.beginPath(); g.moveTo(0, y * bh); g.lineTo(size, y * bh); g.stroke(); }
+    for (let y = 0; y < 8; y++) { const off = (y % 2) * size / 8; for (let x = -1; x < 5; x++) { g.beginPath(); g.moveTo(x * size / 4 + off, y * bh); g.lineTo(x * size / 4 + off, (y + 1) * bh); g.stroke(); } }
+    return T.tex(c, { repeat: rep });
+  }
+  const ground = (g, tex, size = 200) => { const f = T.mesh(T.plane(size, size), M("#ffffff", { map: tex, r: 1 }), 0, 0, 0, { cast: false }); f.rotation.x = -Math.PI / 2; g.add(f); return f; };
+  const rock = (g, col, x, z, s, r) => { const m = T.mesh(new THREE.DodecahedronGeometry(s, 0), M(col, { r: 0.95, flat: true }), x, s * 0.55, z); m.rotation.set(r() * 3, r() * 3, r() * 3); g.add(m); return m; };
+  const crystal = (g, col, x, y, z, h, tilt = 0) => { const m = T.mesh(new THREE.OctahedronGeometry(1, 0), M(col, { e: col, ei: 1.4, r: 0.2 }), x, y + h * 0.5, z, { cast: false }); m.scale.set(h * 0.28, h, h * 0.28); m.rotation.z = tilt; g.add(m); return m; };
+  const tower = (g, x, z, r, h, wall, roof) => { const t = T.group(g, x, 0, z); t.add(T.mesh(T.cyl(r, r * 1.05, h, 16), wall, 0, h / 2, 0)); t.add(T.mesh(new THREE.ConeGeometry(r * 1.25, r * 2.2, 16), roof, 0, h + r * 1.1, 0));
+    for (let k = 0; k < 8; k++) { const a = k / 8 * Math.PI * 2; box(t, 0.8, 1.2, 0.8, wall, Math.cos(a) * r, h + 0.3, Math.sin(a) * r, 0); } return t; };
+  const deadTree = (g, col, x, z, s, r) => { const t = T.group(g, x, 0, z); box(t, 1.0 * s, 10 * s, 1.0 * s, M(col), 0, 5 * s, 0, 0.1);
+    for (let k = 0; k < 4; k++) { const b = box(t, 0.5 * s, 4 * s, 0.5 * s, M(col), 0, (6 + k * 1.2) * s, 0, 0.05); b.rotation.z = (k % 2 ? 1 : -1) * (0.7 + r() * 0.3); b.rotation.y = r() * 3; b.position.x = (k % 2 ? -1 : 1) * 1.2 * s; } return t; };
+  const pine = (g, x, z, s, col, snow) => { const t = T.group(g, x, 0, z); box(t, 0.9 * s, 3 * s, 0.9 * s, M("#4a3222"), 0, 1.5 * s, 0, 0);
+    for (let k = 0; k < 3; k++) { t.add(T.mesh(new THREE.ConeGeometry((3.4 - k * 0.9) * s, 3.6 * s, 7), M(col, { flat: true }), 0, (3.6 + k * 2.4) * s, 0)); if (snow) t.add(T.mesh(new THREE.ConeGeometry((2.2 - k * 0.6) * s, 1.4 * s, 7), M("#f4f8ff", { flat: true }), 0, (4.6 + k * 2.4) * s, 0)); } return t; };
+
+  // ---------------------------------------------------------------- sets
+  T.onBoot(() => {
+    const lib = T.texLib;
+    // THRONE ROOM: red carpet, stone pillars, throne on steps, braziers, banners, stained-glass window
+    {
+      const w = 40, d = 40, h = 30, g = set("throne", 3000, [w, d, h]);
+      const fl = T.mesh(T.plane(w, d + 30), M("#ffffff", { map: lib.tilesTex("#bfb3a0", "#7a6e5e", 128, 128, 512, [6, 8], 4, 0.06), r: 0.45 }), 0, 0, 15, { cast: false }); fl.rotation.x = -Math.PI / 2; g.add(fl);
+      const wm = M("#ffffff", { map: stoneTex("#a89a86", "#6a5e4e", [6, 4], 3), r: 0.9 });
+      box(g, w, h, 0.8, wm, 0, h / 2, -d / 2, 0); box(g, 0.8, h, d + 24, wm, -w / 2, h / 2, 12, 0); box(g, 0.8, h, d + 24, wm, w / 2, h / 2, 12, 0);
+      const carpet = T.mesh(T.plane(6, d + 26), M("#a3141e", { r: 0.9 }), 0, 0.03, 12, { cast: false }); carpet.rotation.x = -Math.PI / 2; g.add(carpet);
+      for (const sx of [-1, 1]) { const e = T.mesh(T.plane(0.5, d + 26), M("#d4a017", { r: 0.4, m: 0.5 }), sx * 3.1, 0.04, 12, { cast: false }); e.rotation.x = -Math.PI / 2; g.add(e); }
+      for (let k = 0; k < 3; k++) solid(g, box(g, 14 - k * 3, 0.8, 5 - k * 0.9, M("#9a8c78", { r: 0.7 }), 0, 0.4 + k * 0.8, -d / 2 + 4.5 - k * 0.2, 0.05));
+      const tg = T.group(g, 0, 2.4, -d / 2 + 4); const gold = M("#e2b33c", { r: 0.3, m: 0.8 }), vel = M("#7a1020", { r: 0.8 });
+      box(tg, 5, 1.4, 3.6, gold, 0, 0.7, 0, 0.1); box(tg, 4.2, 0.4, 3, vel, 0, 1.5, 0.2, 0.1); box(tg, 5, 8, 0.8, gold, 0, 4.5, -1.5, 0.15); box(tg, 4, 6.4, 0.3, vel, 0, 4.4, -1.05, 0.1);
+      for (const sx of [-1, 1]) { box(tg, 0.8, 3, 3.6, gold, sx * 2.6, 2, 0, 0.1); tg.add(T.mesh(T.sph(0.55, 12, 8), gold, sx * 2.1, 9, -1.5)); }
+      solid(g, tg);
+      const pm = M("#ffffff", { map: stoneTex("#c8bca8", "#8a7e6a", [1, 4], 5), r: 0.8 });
+      for (const sx of [-1, 1]) for (let k = 0; k < 4; k++) { const z = -d / 2 + 8 + k * 9; solid(g, box(g, 2.6, h, 2.6, pm, sx * 11, h / 2, z, 0.1));
+        box(g, 3.4, 0.8, 3.4, M("#8a7e6a"), sx * 11, 0.4, z, 0.1); if (k < 3) { box(g, 3.4, 9, 0.2, M(k % 2 ? "#1b3f8e" : "#a3141e", { r: 0.85 }), sx * 11, 17, z + 1.45, 0);
+          const br = T.group(g, sx * 8.6, 0, z + 4.5); box(br, 0.5, 3.4, 0.5, M("#2b2b2b", { m: 0.6 }), 0, 1.7, 0, 0); box(br, 1.6, 0.7, 1.6, M("#3b3b3b", { m: 0.6 }), 0, 3.6, 0, 0.1); glow(br, "#ff8a2a", 0, 4.8, 0, 3.2); } }
+      const win = T.mesh(new THREE.CircleGeometry(5, 32), M("#ffffff", { e: "#ffffff", ei: 1.4, map: (() => { const c = T.canvas(256, 256), x = c.getContext("2d"); const cols = ["#ff4d6d", "#3fa7ff", "#ffd23f", "#4cd17a", "#a66bff"];
+        for (let k = 0; k < 12; k++) { x.fillStyle = cols[k % 5]; x.beginPath(); x.moveTo(128, 128); x.arc(128, 128, 128, k / 12 * 6.28, (k + 1) / 12 * 6.28); x.fill(); } x.strokeStyle = "#222"; x.lineWidth = 8; for (let k = 0; k < 12; k++) { x.beginPath(); x.moveTo(128, 128); x.lineTo(128 + 128 * Math.cos(k / 12 * 6.28), 128 + 128 * Math.sin(k / 12 * 6.28)); x.stroke(); }
+        x.beginPath(); x.arc(128, 128, 40, 0, 7); x.fillStyle = "#ffd23f"; x.fill(); x.stroke(); return T.tex(c); })() }), 0, 21, -d / 2 + 0.5, { cast: false }); g.add(win);
+      lamp(g, "#ffb060", 200, 0, 18, -6, 70); lamp(g, "#ffb060", 90, 0, 10, 12, 50);
+      g.updateMatrixWorld(true);
+    }
+    // DRAGON CAVE: rocky cavern, piles of gold, glowing crystals, lava crack
+    {
+      const g = set("cave", 3100, [60, 50, 36]);
+      ground(g, lib.noiseTex("#3a3236", ["#2a2428", "#4a4044", "#30282c"], 700, 512, [10, 10], 23), 160);
+      const r = T.rng(51), rm = ["#4a4248", "#3a3438", "#57505a"];
+      for (let k = 0; k < 60; k++) { const a = r() * Math.PI * 2, R = 26 + r() * 10, x = Math.cos(a) * R, z = Math.sin(a) * R - 6; if (z > 0 && Math.abs(x) < 30) continue; solid(g, rock(g, rm[k % 3], x, z, 5 + r() * 6, r)); }
+      for (let k = 0; k < 22; k++) { const m = T.mesh(new THREE.ConeGeometry(1 + r() * 1.5, 6 + r() * 8, 6), M("#3a3438", { flat: true }), (r() - 0.5) * 50, 34 - r() * 4, (r() - 0.5) * 40 - 6); m.rotation.x = Math.PI; g.add(m); }
+      const roof = T.mesh(T.plane(160, 160), M("#2a2428", { side: THREE.DoubleSide }), 0, 36, 0, { cast: false }); roof.rotation.x = Math.PI / 2; g.add(roof);
+      const gold = M("#f2c230", { r: 0.25, m: 0.85, e: "#a06a00", ei: 0.25 });
+      for (const [x, z, s] of [[-12, -16, 5], [10, -18, 6], [0, -22, 7], [-18, -6, 3.5], [17, -8, 4]]) { const pile = T.mesh(new THREE.SphereGeometry(s, 16, 8, 0, Math.PI * 2, 0, Math.PI / 2), gold, x, 0, z); pile.scale.y = 0.5; g.add(pile); solid(g, pile);
+        for (let k = 0; k < 10; k++) { const c = T.mesh(T.cyl(0.5, 0.5, 0.12, 14), gold, x + (r() - 0.5) * s * 1.4, s * 0.42 * r() + 0.1, z + (r() - 0.5) * s); c.rotation.set(r() * 3, 0, r() * 3); g.add(c); } }
+      for (let k = 0; k < 14; k++) { const a = r() * Math.PI * 2, R = 15 + r() * 12; crystal(g, k % 2 ? "#7a5cff" : "#3fd0ff", Math.cos(a) * R, 0, Math.sin(a) * R - 6, 2 + r() * 4, (r() - 0.5) * 0.6); }
+      const lava = T.mesh(T.plane(3, 40), M("#ff5a10", { e: "#ff4a00", ei: 2.2 }), 6, 0.05, -6, { cast: false }); lava.rotation.set(-Math.PI / 2, 0, 0.5); g.add(lava);
+      lamp(g, "#ff7a30", 120, 6, 4, -6, 50); lamp(g, "#7a5cff", 90, -12, 8, -10, 50); lamp(g, "#ffd070", 140, 0, 14, -14, 60); lamp(g, "#8fa0ff", 70, 0, 10, 14, 60);
+      g.updateMatrixWorld(true);
+    }
+    // CASTLE COURTYARD: grass and stone path, high walls with towers, gate, flags of the kingdom, well
+    {
+      const g = set("castle", 3200, [90, 80, 60]);
+      ground(g, lib.noiseTex("#6a9a4a", ["#5a8a3a", "#7aaa5a"], 700, 512, [16, 16], 31), 220);
+      const path = T.mesh(T.plane(8, 120), M("#ffffff", { map: lib.tilesTex("#b0a898", "#7a7268", 96, 96, 512, [2, 20], 6, 0.08), r: 0.9 }), 0, 0.03, 0, { cast: false }); path.rotation.x = -Math.PI / 2; g.add(path);
+      const wm = M("#ffffff", { map: stoneTex("#b8ae9c", "#7e7464", [8, 2], 9), r: 0.9 }), roof = M("#2e4fa8", { r: 0.6 });
+      box(g, 90, 16, 3, wm, 0, 8, -40, 0); for (let k = 0; k < 22; k++) box(g, 2, 2, 3, wm, -42 + k * 4, 17, -40, 0);
+      for (const sx of [-1, 1]) { box(g, 3, 16, 70, wm, sx * 44, 8, -5, 0); }
+      for (const [x, z] of [[-44, -40], [44, -40], [-44, 30], [44, 30]]) tower(g, x, z, 5, 24, wm, roof);
+      const keep = T.group(g, 0, 0, -58); box(keep, 30, 34, 16, wm, 0, 17, 0, 0); tower(keep, -15, 4, 4.5, 40, wm, roof); tower(keep, 15, 4, 4.5, 40, wm, roof);
+      box(keep, 8, 12, 1, M("#4a3020"), 0, 6, 8.1, 0);
+      for (const [x, c] of [[-20, "#a3141e"], [-8, "#d4a017"], [8, "#a3141e"], [20, "#d4a017"]]) { box(g, 0.4, 22, 0.4, M("#3a2a1a"), x, 11, -38, 0); const f = T.mesh(T.plane(5, 3.2), M(c, { side: THREE.DoubleSide, r: 0.8 }), x + 2.6, 20, -38, { cast: false }); g.add(f); T.animate(f, (t, o) => { o.rotation.y = 0.25 * Math.sin(t * 2 + x); }); }
+      const well = T.group(g, 14, 0, -10); well.add(T.mesh(T.cyl(2.4, 2.6, 2.4, 16), wm, 0, 1.2, 0)); box(well, 0.4, 5, 0.4, M("#5a3a20"), -2, 3.5, 0, 0); box(well, 0.4, 5, 0.4, M("#5a3a20"), 2, 3.5, 0, 0); well.add(T.mesh(new THREE.ConeGeometry(3.4, 2, 4), M("#8a3a20"), 0, 7, 0)); solid(g, well);
+      g.updateMatrixWorld(true);
+    }
+    // VOLCANO: black rock plain, lava rivers, the cone smoking far away, ember particles
+    {
+      const g = set("volcano", 3300, [90, 80, 60]);
+      ground(g, lib.noiseTex("#2a2224", ["#1a1416", "#3a2e2e", "#221a1c"], 900, 512, [16, 16], 41), 260);
+      for (const [x, z, w, rot] of [[-30, -40, 4, 0.3], [30, -36, 3, -0.6], [0, -50, 6, 1.4]]) { const l = T.mesh(T.plane(w, 90), M("#ff5a10", { e: "#ff4a00", ei: 2.4 }), x, 0.06, z, { cast: false }); l.rotation.set(-Math.PI / 2, 0, rot); g.add(l); }
+      const cone = T.mesh(new THREE.ConeGeometry(60, 70, 10, 1, true), M("#2a2020", { flat: true }), 0, 30, -150); g.add(cone);
+      const cap = T.mesh(T.cyl(9, 9, 2, 10), M("#ff6a10", { e: "#ff5a00", ei: 3 }), 0, 64, -150, { cast: false }); g.add(cap); glow(g, "#ff6a20", 0, 70, -150, 60, 1.6);
+      const r = T.rng(71); for (let k = 0; k < 40; k++) { const a = r() * Math.PI * 2, R = 20 + r() * 40, x = Math.cos(a) * R, z = Math.sin(a) * R - 10; if (z > 12 && Math.abs(x) < 16) continue; solid(g, rock(g, k % 2 ? "#2e2628" : "#3a3032", x, z, 2 + r() * 5, r)); }
+      const N = 120, pos = new Float32Array(N * 3), seeds = []; for (let k = 0; k < N; k++) seeds.push([(r() - 0.5) * 70, r() * 20, (r() - 0.5) * 60 - 10, r() * 10]);
+      const pg = new THREE.BufferGeometry(); pg.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+      const pts = new THREE.Points(pg, new THREE.PointsMaterial({ color: new THREE.Color(3, 1.2, 0.3), size: 0.3, transparent: true, depthWrite: false, blending: ADD })); pts.frustumCulled = false; g.add(pts);
+      T.animate(pts, (t) => { seeds.forEach(([x, y, z, k], i) => { pos[i * 3] = x + 2 * T.wob(t, 0.2, k); pos[i * 3 + 1] = (y + t * 1.6) % 22; pos[i * 3 + 2] = z + 2 * T.wob(t, 0.2, k + 4); }); pg.attributes.position.needsUpdate = true; });
+      lamp(g, "#ff6a20", 160, -10, 6, -12, 80); lamp(g, "#ff8a40", 120, 14, 8, 4, 60);
+      g.updateMatrixWorld(true);
+    }
+    // ICE KINGDOM: snow, ice spikes, frozen lake, snowy pines, ice palace far away, aurora, falling snow
+    {
+      const g = set("ice", 3400, [90, 80, 60]);
+      ground(g, lib.noiseTex("#eef4ff", ["#dce8f8", "#ffffff", "#cfdcef"], 600, 512, [16, 16], 81), 260);
+      const lake = T.mesh(new THREE.CircleGeometry(14, 40), M("#9fd0f0", { r: 0.08, m: 0.2 }), -6, 0.05, -16, { cast: false }); lake.rotation.x = -Math.PI / 2; g.add(lake);
+      const r = T.rng(91);
+      for (let k = 0; k < 30; k++) { const a = r() * Math.PI * 2, R = 24 + r() * 30, x = Math.cos(a) * R, z = Math.sin(a) * R - 10; if (z > 12 && Math.abs(x) < 16) continue; solid(g, pine(g, x, z, 1 + r() * 0.8, "#1f4a3a", true)); }
+      for (let k = 0; k < 16; k++) { const a = r() * Math.PI * 2, R = 16 + r() * 10; crystal(g, "#bfe8ff", Math.cos(a) * R, 0, Math.sin(a) * R - 10, 3 + r() * 6, (r() - 0.5) * 0.4); }
+      const pal = T.group(g, 0, 0, -120); const im = M("#cfeaff", { e: "#6fb0ff", ei: 0.5, r: 0.15, m: 0.1 });
+      box(pal, 40, 26, 12, im, 0, 13, 0, 0); for (const [x, hh] of [[-22, 50], [22, 50], [-10, 62], [10, 62], [0, 78]]) { pal.add(T.mesh(T.cyl(4, 4.4, hh, 8), im, x, hh / 2, 4)); pal.add(T.mesh(new THREE.ConeGeometry(5, 12, 8), im, x, hh + 6, 4)); }
+      const ac = T.canvas(512, 128), ax = ac.getContext("2d"), gr = ax.createLinearGradient(0, 0, 0, 128); gr.addColorStop(0, "rgba(80,255,180,0)"); gr.addColorStop(0.6, "rgba(80,255,180,0.8)"); gr.addColorStop(1, "rgba(140,90,255,0)"); ax.fillStyle = gr; ax.fillRect(0, 0, 512, 128);
+      const aur = T.mesh(T.plane(320, 70), new THREE.MeshBasicMaterial({ map: T.tex(ac), transparent: true, depthWrite: false, blending: ADD, color: new THREE.Color(1.3, 1.3, 1.3), side: THREE.DoubleSide, fog: false }), 0, 110, -220, { cast: false, recv: false }); g.add(aur);
+      T.animate(aur, (t, o) => { o.position.x = 20 * Math.sin(t * 0.1); o.material.opacity = 0.7 + 0.3 * Math.sin(t * 0.5); });
+      const N = 260, pos = new Float32Array(N * 3), seeds = []; for (let k = 0; k < N; k++) seeds.push([(r() - 0.5) * 70, r() * 30, (r() - 0.5) * 60, r() * 10]);
+      const pg = new THREE.BufferGeometry(); pg.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+      const pts = new THREE.Points(pg, new THREE.PointsMaterial({ color: "#ffffff", size: 0.28, transparent: true, depthWrite: false })); pts.frustumCulled = false; g.add(pts);
+      T.animate(pts, (t) => { seeds.forEach(([x, y, z, k], i) => { pos[i * 3] = x + 1.5 * T.wob(t, 0.3, k); pos[i * 3 + 1] = 30 - ((30 - y + t * 2.2) % 30); pos[i * 3 + 2] = z; }); pg.attributes.position.needsUpdate = true; });
+      g.updateMatrixWorld(true);
+    }
+    // SWAMP: murky water, dead trees, fog patches, a witch's hut on stilts, green wisps
+    {
+      const g = set("swamp", 3500, [80, 70, 50]);
+      ground(g, lib.noiseTex("#3a4a2a", ["#2a3a1e", "#4a5a34", "#30402a"], 800, 512, [14, 14], 101), 220);
+      for (const [x, z, s] of [[-8, -12, 10], [14, -20, 12], [-20, 4, 7]]) { const p = T.mesh(new THREE.CircleGeometry(s, 32), M("#2a3a2a", { r: 0.15, m: 0.1 }), x, 0.05, z, { cast: false }); p.rotation.x = -Math.PI / 2; g.add(p); }
+      const r = T.rng(111); for (let k = 0; k < 24; k++) { const a = r() * Math.PI * 2, R = 18 + r() * 30, x = Math.cos(a) * R, z = Math.sin(a) * R - 8; if (z > 12 && Math.abs(x) < 14) continue; solid(g, deadTree(g, "#3a3024", x, z, 1 + r() * 0.8, r)); }
+      const hut = T.group(g, 10, 0, -22); for (const [x, z] of [[-3, -3], [3, -3], [-3, 3], [3, 3]]) box(hut, 0.5, 5, 0.5, M("#4a3a28"), x, 2.5, z, 0);
+      box(hut, 8, 6, 8, M("#5a4a30", { map: lib.planksTex("#5a4a30", 256) }), 0, 8, 0, 0.1); hut.add(T.mesh(new THREE.ConeGeometry(7, 6, 4), M("#3a4a2a"), 0, 14, 0)); box(hut, 1.6, 1.4, 0.2, M("#ffcc66", { e: "#ffb040", ei: 1.8 }), 1.8, 8.4, 4.05, 0); solid(g, hut);
+      for (let k = 0; k < 12; k++) { const w = glow(g, "#7aff9a", (r() - 0.5) * 50, 2 + r() * 5, (r() - 0.5) * 40 - 8, 1.6, 1.8); const s = r() * 10; T.animate(w, (t, o) => { o.position.y = 3 + 1.2 * Math.sin(t * 0.8 + s); }); }
+      lamp(g, "#9aff9a", 60, 0, 6, -10, 50);
+      g.updateMatrixWorld(true);
+    }
+    // SKY ISLANDS: floating rock islands with grass over a sea of clouds, waterfalls
+    {
+      const g = set("skyland", 3600, [80, 70, 60]);
+      const top = T.mesh(new THREE.CylinderGeometry(22, 22, 2, 12), M("#6aaa4a", { flat: true }), 0, -1, -4); g.add(top);
+      const under = T.mesh(new THREE.ConeGeometry(22, 26, 12), M("#8a7a6a", { flat: true }), 0, -15, -4); under.rotation.x = Math.PI; g.add(under);
+      const r = T.rng(121);
+      for (const [x, y, z, s] of [[-50, 8, -60, 9], [45, 14, -70, 12], [-25, 24, -110, 14], [30, -6, -40, 6], [70, 30, -140, 18]]) { const t2 = T.mesh(new THREE.CylinderGeometry(s, s, 1.4, 10), M("#6aaa4a", { flat: true }), x, y, z); g.add(t2);
+        const u = T.mesh(new THREE.ConeGeometry(s, s * 1.4, 10), M("#8a7a6a", { flat: true }), x, y - s * 0.75, z); u.rotation.x = Math.PI; g.add(u); T.animate(t2, (t, o) => { o.position.y = y + 0.8 * Math.sin(t * 0.4 + x); u.position.y = o.position.y - s * 0.75; }); }
+      for (let k = 0; k < 40; k++) { const c = T.mesh(T.rbox(14 + r() * 16, 4 + r() * 4, 10 + r() * 10, 2, 2), M("#ffffff", { e: "#ffffff", ei: 0.3, r: 1 }), (r() - 0.5) * 220, -26 - r() * 10, (r() - 0.5) * 200 - 40, { cast: false }); g.add(c); }
+      for (let k = 0; k < 6; k++) { const a = r() * Math.PI * 2; solid(g, pine(g, Math.cos(a) * 15, Math.sin(a) * 12 - 8, 0.9 + r() * 0.5, "#2a6a3a", false)); }
+      const fall = T.mesh(T.plane(3, 30), M("#bfe8ff", { e: "#bfe8ff", ei: 0.6, t: true, op: 0.8 }), -21, -14, -4, { cast: false }); fall.rotation.y = Math.PI / 2; g.add(fall);
+      g.updateMatrixWorld(true);
+    }
+    // MARKET VILLAGE: cobbles, timber houses, stalls with awnings, lanterns at dusk, a fountain
+    {
+      const g = set("market", 3700, [80, 70, 50]);
+      ground(g, lib.tilesTex("#9a8a76", "#5a4e42", 64, 64, 512, [12, 12], 3, 0.1), 220);
+      const r = T.rng(131), cols = ["#e6d2a8", "#d8c098", "#f0dcc0"], roofs = ["#8a3a20", "#6a2a1a", "#3a4a6a"];
+      for (let k = 0; k < 10; k++) { const side = k % 2 ? 1 : -1, z = -30 + Math.floor(k / 2) * 12, x = side * (16 + r() * 2), h = 10 + r() * 6;
+        const hg = T.group(g, x, 0, z); box(hg, 10, h, 10, M(cols[k % 3], { r: 0.9 }), 0, h / 2, 0, 0.1);
+        for (const yy of [h * 0.3, h * 0.7]) box(hg, 10.2, 0.4, 10.2, M("#4a3020"), 0, yy, 0, 0);
+        const rf = T.mesh(new THREE.ConeGeometry(8.2, 6, 4), M(roofs[k % 3], { flat: true }), 0, h + 3, 0); rf.rotation.y = Math.PI / 4; hg.add(rf);
+        box(hg, 1.8, 1.6, 0.2, M("#ffd890", { e: "#ffb050", ei: 1.6 }), -side * 2, h * 0.5, side * -5.1 * 0 + 5.05, 0); solid(g, hg); }
+      const aw = ["#c0392b", "#2e86de", "#27ae60", "#f39c12"];
+      for (let k = 0; k < 4; k++) { const sx = k % 2 ? 1 : -1, z = -14 + Math.floor(k / 2) * 12, st = T.group(g, sx * 8, 0, z);
+        box(st, 6, 3, 3, M("#6b4326"), 0, 1.5, 0, 0.05); for (const xx of [-2.8, 2.8]) box(st, 0.3, 6, 0.3, M("#4a2c18"), xx, 3, 1.4, 0);
+        const a = T.mesh(T.box(6.4, 0.2, 4), M(aw[k], { r: 0.8 }), 0, 6.2, 0.6); a.rotation.x = 0.25; st.add(a);
+        for (let q = 0; q < 6; q++) st.add(T.mesh(T.sph(0.45, 10, 8), M(["#e63946", "#ffd23f", "#4cd17a", "#ff8a3d"][q % 4]), -2 + q * 0.8, 3.4, 0)); solid(g, st); }
+      const fo = T.group(g, 0, 0, -26); fo.add(T.mesh(T.cyl(5, 5.4, 1.6, 24), M("#a89a86"), 0, 0.8, 0)); fo.add(T.mesh(T.cyl(4.4, 4.4, 0.2, 24), M("#6fc8ff", { r: 0.1, e: "#3fa0ff", ei: 0.3 }), 0, 1.5, 0)); fo.add(T.mesh(T.cyl(0.8, 1, 5, 12), M("#a89a86"), 0, 3, 0)); solid(g, fo);
+      for (let k = 0; k < 10; k++) { const x = (k % 2 ? 1 : -1) * 11, z = -32 + k * 5; box(g, 0.25, 6, 0.25, M("#2b2b2b"), x, 3, z, 0); g.add(T.mesh(T.rbox(0.8, 1, 0.8, 0.1, 2), M("#ffd890", { e: "#ffb050", ei: 2 }), x, 6.4, z, { cast: false })); glow(g, "#ffb050", x, 6.4, z, 2.4); }
+      lamp(g, "#ffb060", 90, 0, 8, -14, 50);
+      g.updateMatrixWorld(true);
+    }
+    // TEMPLE RUINS: broken pillars, a glowing rune circle, a portal arch, vines, twilight
+    {
+      const g = set("ruins", 3800, [80, 70, 50]);
+      ground(g, lib.noiseTex("#6a7a5a", ["#5a6a4a", "#7a8a6a", "#4a5a3a"], 700, 512, [14, 14], 141), 220);
+      const plat = T.mesh(T.cyl(18, 19, 1.2, 24), M("#ffffff", { map: lib.tilesTex("#b8b0a0", "#7a7264", 96, 96, 512, [6, 6], 4, 0.1), r: 0.9 }), 0, 0.6, -6); g.add(plat);
+      const rc = T.canvas(512, 512), rx = rc.getContext("2d"); rx.strokeStyle = "#ffffff"; rx.lineWidth = 10; rx.beginPath(); rx.arc(256, 256, 230, 0, 7); rx.stroke(); rx.beginPath(); rx.arc(256, 256, 180, 0, 7); rx.stroke();
+      for (let k = 0; k < 6; k++) { const a = k / 6 * 6.28; rx.beginPath(); rx.moveTo(256 + 230 * Math.cos(a), 256 + 230 * Math.sin(a)); rx.lineTo(256 + 230 * Math.cos(a + 2.09), 256 + 230 * Math.sin(a + 2.09)); rx.stroke(); }
+      const rune = T.mesh(T.plane(20, 20), new THREE.MeshBasicMaterial({ map: T.tex(rc), transparent: true, depthWrite: false, blending: ADD, color: new THREE.Color(0.8, 1.6, 2.4) }), 0, 1.25, -6, { cast: false, recv: false }); rune.rotation.x = -Math.PI / 2; g.add(rune);
+      T.animate(rune, (t, o) => { o.rotation.z = t * 0.15; o.material.opacity = 0.75 + 0.25 * Math.sin(t * 2); });
+      const pm = M("#c8c0b0", { r: 0.9 }), r = T.rng(151);
+      for (let k = 0; k < 10; k++) { const a = k / 10 * Math.PI * 2, x = Math.cos(a) * 15, z = Math.sin(a) * 15 - 6; if (z > 6) continue; const hh = k % 3 === 0 ? 4 + r() * 4 : 14; solid(g, box(g, 2.2, hh, 2.2, pm, x, 1.2 + hh / 2, z, 0.1)); if (hh > 10) box(g, 3, 1, 3, pm, x, 1.2 + hh + 0.5, z, 0.1); }
+      const arch = T.group(g, 0, 1.2, -20); box(arch, 2.4, 16, 2.4, pm, -7, 8, 0, 0.1); box(arch, 2.4, 16, 2.4, pm, 7, 8, 0, 0.1); box(arch, 17, 2.4, 2.6, pm, 0, 17, 0, 0.1); solid(g, arch);
+      const pc = T.canvas(256, 256), px = pc.getContext("2d"), pgr = px.createRadialGradient(128, 128, 10, 128, 128, 128); pgr.addColorStop(0, "rgba(255,255,255,1)"); pgr.addColorStop(0.4, "rgba(160,90,255,0.9)"); pgr.addColorStop(1, "rgba(40,0,90,0.2)"); px.fillStyle = pgr; px.fillRect(0, 0, 256, 256);
+      const portal = T.mesh(T.plane(11.6, 14.6), new THREE.MeshBasicMaterial({ map: T.tex(pc), transparent: true, depthWrite: false, blending: ADD, color: new THREE.Color(1.6, 1.6, 1.6) }), 0, 8.5, 0, { cast: false, recv: false }); arch.add(portal);
+      T.animate(portal, (t, o) => { o.material.opacity = 0.8 + 0.2 * Math.sin(t * 3); });
+      for (let k = 0; k < 20; k++) { const v = T.mesh(T.box(0.25, 3 + r() * 4, 0.25), M("#3a7a3a"), (r() - 0.5) * 30, 2, (r() - 0.5) * 20 - 8); v.rotation.z = (r() - 0.5) * 0.8; g.add(v); }
+      lamp(g, "#9a6aff", 120, 0, 8, -18, 50); lamp(g, "#6ad0ff", 60, 0, 3, -6, 30);
+      g.updateMatrixWorld(true);
+    }
+  });
+
+  // ---------------------------------------------------------------- creatures (props): built at the origin, facing +z, animated from time
+  const C = (T.CREATURES = {});
+  const eyes = (p, col, x, y, z, s = 0.25, k = 2) => { for (const sx of [-1, 1]) { p.add(T.mesh(T.box(s, s, 0.1), M(col, { e: col, ei: k }), x + sx * s * 1.4, y, z, { cast: false })); } };
+  C.dragon = (g, o) => {
+    const col = o.color || "#2e8b57", belly = o.color2 || "#e8c46a", m = M(col, { r: 0.55 }), b2 = M(belly, { r: 0.7 }), horn = M("#f4ecd8", { r: 0.5 });
+    const body = T.group(g, 0, 5, 0);
+    box(body, 5, 4.2, 9, m, 0, 0, 0, 0.6); box(body, 4.2, 1.2, 7, b2, 0, -1.9, 0.4, 0.4);
+    const neck = T.group(body, 0, 1.4, 4); box(neck, 2.2, 2.2, 4.5, m, 0, 1.2, 1.8, 0.4); neck.rotation.x = -0.5;
+    const head = T.group(neck, 0, 2.6, 4.4); box(head, 3, 2.4, 3.6, m, 0, 0, 0, 0.4); box(head, 2.4, 1.2, 2.4, m, 0, -0.5, 2.4, 0.3);
+    const jaw = T.group(head, 0, -1.1, 1.2); box(jaw, 2.2, 0.5, 2.8, b2, 0, 0, 1.2, 0.2);
+    for (const sx of [-1, 1]) { const h = T.mesh(new THREE.ConeGeometry(0.35, 2.2, 6), horn, sx * 0.9, 1.6, -1.2); h.rotation.x = -0.7; head.add(h); }
+    eyes(head, o.eyes || "#ffd23f", 0, 0.5, 1.82, 0.4);
+    const wings = [];
+    for (const sx of [-1, 1]) { const w = T.group(body, sx * 2.4, 1.8, 0.5); const mem = T.mesh(new THREE.ShapeGeometry(new THREE.Shape([new THREE.Vector2(0, 0), new THREE.Vector2(sx * 9, 3), new THREE.Vector2(sx * 8, -2), new THREE.Vector2(sx * 5, -3.5), new THREE.Vector2(sx * 2, -2.5)])), M(o.wing || "#6a2a2a", { side: THREE.DoubleSide, r: 0.8 }), 0, 0, 0); mem.rotation.x = -Math.PI / 2; w.add(mem); box(w, 9, 0.4, 0.4, m, sx * 4.5, 0, 0, 0.15).rotation.y = sx * -0.32; wings.push([w, sx]); }
+    const tail = T.group(body, 0, 0, -4.5); for (let k = 0; k < 5; k++) box(tail, 2 - k * 0.3, 1.8 - k * 0.25, 2.6, m, 0, -k * 0.2, -1.3 - k * 2.3, 0.3);
+    for (const [sx, sz] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) box(body, 1.4, 4, 1.6, m, sx * 2.2, -3.4, sz * 2.8, 0.3);
+    for (let k = 0; k < 6; k++) { const s = T.mesh(new THREE.ConeGeometry(0.4, 1.2, 4), horn, 0, 2.6, 3 - k * 1.6); body.add(s); }
+    T.animate(g, (t) => { const f = Math.sin(t * (o.fly ? 6 : 1.6)); for (const [w, sx] of wings) w.rotation.z = sx * (o.fly ? 0.6 * f + 0.2 : 0.55 + 0.1 * f); body.position.y = 5 + (o.fly ? 1.2 * Math.sin(t * 6 - 0.6) : 0.15 * Math.sin(t * 1.6));
+      neck.rotation.y = 0.15 * Math.sin(t * 0.7); jaw.rotation.x = Math.max(0, Math.sin(t * 1.1)) * 0.25; tail.rotation.y = 0.3 * Math.sin(t * 1.3); });
+  };
+  C.wolf = (g, o) => {
+    const col = o.color || "#5a5a6a", m = M(col, { r: 0.8 }), body = T.group(g, 0, 2.6, 0);
+    box(body, 2.2, 2, 4.6, m, 0, 0, 0, 0.3); const head = T.group(body, 0, 1, 2.6); box(head, 1.8, 1.7, 1.8, m, 0, 0, 0, 0.3); box(head, 1, 0.8, 1.3, m, 0, -0.35, 1.2, 0.2); box(head, 0.4, 0.3, 0.2, M("#111"), 0, -0.1, 1.9, 0.05);
+    for (const sx of [-1, 1]) { const e = T.mesh(new THREE.ConeGeometry(0.35, 0.9, 4), m, sx * 0.55, 1.2, -0.2); head.add(e); }
+    eyes(head, o.eyes || "#ffd23f", 0, 0.25, 0.92, 0.22, 2.4);
+    const legs = []; for (const [sx, sz] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) { const l = T.group(body, sx * 0.7, -0.6, sz * 1.6); box(l, 0.6, 2.2, 0.6, m, 0, -1, 0, 0.15); legs.push([l, sx * sz]); }
+    const tail = T.group(body, 0, 0.4, -2.3); box(tail, 0.6, 0.6, 2.2, m, 0, 0.3, -1, 0.2); tail.rotation.x = 0.6;
+    T.animate(g, (t) => { const run = o.run ? 1 : 0; for (const [l, k] of legs) l.rotation.x = (run ? 0.7 : 0.05) * Math.sin(t * (run ? 12 : 2) * (k > 0 ? 1 : -1)); body.position.y = 2.6 + (run ? 0.25 * Math.abs(Math.sin(t * 12)) : 0.05 * Math.sin(t * 2)); tail.rotation.y = 0.4 * Math.sin(t * 4); head.rotation.x = o.howl ? -0.8 : 0; });
+  };
+  C.phoenix = (g, o) => {
+    const col = o.color || "#ff6a10", m = M(col, { e: col, ei: 1.2, r: 0.5 }), body = T.group(g, 0, 6, 0);
+    box(body, 1.6, 1.6, 3, m, 0, 0, 0, 0.5); const head = box(body, 1.2, 1.2, 1.2, m, 0, 0.8, 1.6, 0.4); head.add(T.mesh(new THREE.ConeGeometry(0.3, 0.9, 4), M("#ffd23f"), 0, -0.1, 0.9)).rotation.x = Math.PI / 2;
+    eyes(head, "#ffffff", 0, 0.2, 0.62, 0.16, 3);
+    const wings = []; for (const sx of [-1, 1]) { const w = T.group(body, sx * 0.8, 0.3, 0); for (let k = 0; k < 4; k++) box(w, 1.6, 0.25, 1.4 - k * 0.2, M(k % 2 ? "#ffd23f" : col, { e: k % 2 ? "#ffb000" : col, ei: 1.5 }), sx * (0.9 + k * 1.4), 0, -k * 0.3, 0.1); wings.push([w, sx]); }
+    const tail = T.group(body, 0, 0, -1.6); for (let k = 0; k < 3; k++) { const f = box(tail, 0.4, 0.2, 3.5, M("#ffd23f", { e: "#ff9000", ei: 1.8 }), (k - 1) * 0.5, 0, -1.6, 0.05); f.rotation.y = (k - 1) * 0.3; }
+    glow(body, col, 0, 0, 0, 9, 1.6);
+    T.animate(g, (t) => { for (const [w, sx] of wings) w.rotation.z = sx * 0.7 * Math.sin(t * 5); body.position.y = 6 + 0.8 * Math.sin(t * 5 - 0.5); tail.rotation.x = 0.2 * Math.sin(t * 3); });
+  };
+  C.unicorn = (g, o) => {
+    const col = o.color || "#ffffff", m = M(col, { r: 0.6 }), mane = M(o.mane || "#ff8fd8", { r: 0.7 }), body = T.group(g, 0, 3.6, 0);
+    box(body, 2.4, 2.4, 5, m, 0, 0, 0, 0.5); const neck = T.group(body, 0, 1, 2.2); box(neck, 1.4, 3, 1.6, m, 0, 1.3, 0.3, 0.3); neck.rotation.x = 0.35;
+    const head = T.group(neck, 0, 2.8, 0.6); box(head, 1.4, 1.4, 2.6, m, 0, 0, 0.6, 0.3); const horn = T.mesh(new THREE.ConeGeometry(0.25, 2.2, 8), M("#ffe680", { e: "#ffd23f", ei: 1.6 }), 0, 1.4, 0.6); horn.rotation.x = 0.4; head.add(horn); glow(head, "#ffe680", 0, 2.2, 1, 2.2);
+    eyes(head, "#5a3aa0", 0, 0.3, 1.92, 0.2, 0.4);
+    box(neck, 0.4, 3.2, 1.6, mane, 0, 1.4, -0.6, 0.15); const tail = box(body, 0.5, 2.8, 0.6, mane, 0, -0.4, -2.8, 0.2); tail.rotation.x = -0.4;
+    const legs = []; for (const [sx, sz] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) { const l = T.group(body, sx * 0.8, -1, sz * 1.8); box(l, 0.6, 2.8, 0.6, m, 0, -1.3, 0, 0.15); box(l, 0.7, 0.4, 0.7, M("#d4a017", { m: 0.6 }), 0, -2.6, 0, 0.1); legs.push([l, sx * sz]); }
+    T.animate(g, (t) => { for (const [l, k] of legs) l.rotation.x = (o.run ? 0.6 : 0.04) * Math.sin(t * (o.run ? 10 : 1.5) * (k > 0 ? 1 : -1)); neck.rotation.x = 0.35 + 0.06 * Math.sin(t * 1.2); });
+  };
+  C.golem = (g, o) => {
+    const col = o.color || "#7a7468", rune = o.rune || "#3fd0ff", m = M(col, { r: 0.95, flat: true }), rm = M(rune, { e: rune, ei: 2 });
+    const body = T.group(g, 0, 0, 0); box(body, 6, 6, 4, m, 0, 9, 0, 0.4); box(body, 4, 1, 0.2, rm, 0, 9.5, 2.05, 0);
+    const head = box(body, 3, 2.6, 2.8, m, 0, 13.4, 0.3, 0.3); eyes(head, rune, 0, 0.2, 1.42, 0.45, 2.4);
+    const arms = []; for (const sx of [-1, 1]) { const a = T.group(body, sx * 4, 11.2, 0); box(a, 2.2, 7, 2.2, m, 0, -3.2, 0, 0.3); box(a, 2.8, 2.4, 2.8, m, 0, -7.2, 0, 0.3); arms.push([a, sx]); }
+    for (const sx of [-1, 1]) box(body, 2.4, 6, 2.6, m, sx * 1.6, 3, 0, 0.3);
+    T.animate(g, (t) => { for (const [a, sx] of arms) a.rotation.x = (o.smash ? -1.2 * Math.max(0, Math.sin(t * 2)) : 0.06 * Math.sin(t * 1.2 + sx)); body.position.y = 0.1 * Math.sin(t * 1.2); });
+  };
+  C.slime = (g, o) => {
+    const col = o.color || "#4cd17a", mm = new THREE.MeshStandardMaterial({ color: col, roughness: 0.15, transparent: true, opacity: 0.82, emissive: new THREE.Color(col), emissiveIntensity: 0.25 });
+    const b = T.mesh(T.rbox(3, 2.6, 3, 0.9, 3), mm, 0, 1.3, 0); g.add(b); const face = T.group(b, 0, 0.2, 1.52);
+    for (const sx of [-1, 1]) face.add(T.mesh(T.box(0.35, 0.55, 0.05), M("#111"), sx * 0.55, 0.2, 0));
+    T.animate(g, (t) => { const k = Math.abs(Math.sin(t * 3)); b.scale.set(1 + 0.12 * (1 - k), 0.85 + 0.25 * k, 1 + 0.12 * (1 - k)); b.position.y = 1.3 * b.scale.y + (o.hop ? 2 * k : 0); });
+  };
+  C.owl = (g, o) => {
+    const col = o.color || "#8a6a4a", m = M(col, { r: 0.8 }), body = T.group(g, 0, 0, 0);
+    box(body, 1.4, 1.8, 1.2, m, 0, 0.9, 0, 0.4); const head = box(body, 1.4, 1.1, 1.2, m, 0, 2.2, 0, 0.35);
+    for (const sx of [-1, 1]) { head.add(T.mesh(T.cyl(0.3, 0.3, 0.1, 14), M("#fff6d0"), sx * 0.33, 0.05, 0.62)).rotation.x = Math.PI / 2; head.add(T.mesh(T.cyl(0.14, 0.14, 0.12, 12), M("#ffb000", { e: "#ff9000", ei: 0.8 }), sx * 0.33, 0.05, 0.66)).rotation.x = Math.PI / 2; head.add(T.mesh(new THREE.ConeGeometry(0.15, 0.4, 4), m, sx * 0.5, 0.65, 0)); }
+    T.animate(g, (t) => { head.rotation.y = 0.5 * Math.sin(t * 0.7); });
+  };
+  C.spider = (g, o) => {
+    const col = o.color || "#2a2030", m = M(col, { r: 0.7 }), body = T.group(g, 0, 2.4, 0);
+    box(body, 3.4, 2.4, 3.6, m, 0, 0, -1.6, 0.8); box(body, 2.2, 1.6, 2, m, 0, -0.1, 1.2, 0.5); eyes(body, o.eyes || "#ff3030", 0, 0.1, 2.22, 0.24, 2.6); eyes(body, o.eyes || "#ff3030", 0, 0.5, 2.15, 0.16, 2.6);
+    const legs = []; for (let k = 0; k < 4; k++) for (const sx of [-1, 1]) { const l = T.group(body, sx * 1.1, 0, 1 - k * 0.7); const a = box(l, 3, 0.35, 0.35, m, sx * 1.4, 0.6, 0, 0.1); a.rotation.z = sx * -0.5; const b = box(l, 0.35, 3, 0.35, m, sx * 2.9, -0.6, 0, 0.1); b.rotation.z = sx * 0.25; l.rotation.y = sx * (k - 1.5) * 0.35; legs.push([l, k, sx]); }
+    T.animate(g, (t) => { for (const [l, k, sx] of legs) l.rotation.x = 0.15 * Math.sin(t * 8 + k * 1.5 + sx); });
+  };
+  C.egg = (g, o) => {
+    const col = o.color || "#9b5cff", m = M(col, { e: col, ei: 0.6, r: 0.3 }), e = T.mesh(T.sph(1.2, 24, 18), m, 0, 1.6, 0); e.scale.y = 1.35; g.add(e);
+    for (let k = 0; k < 5; k++) { const s = T.mesh(T.sph(0.22, 8, 6), M("#ffe680", { e: "#ffd23f", ei: 1.2 }), Math.cos(k * 1.3) * 1.05, 1 + k * 0.3, Math.sin(k * 1.3) * 1.05); g.add(s); }
+    glow(g, col, 0, 1.6, 0, 6, 1.4);
+    T.animate(g, (t) => { e.rotation.z = o.shake ? 0.12 * Math.sin(t * 18) * (Math.sin(t * 1.5) > 0.3 ? 1 : 0) : 0.03 * Math.sin(t * 1.4); });
+  };
+  C.griffin = (g, o) => {
+    const fur = M(o.color || "#c89a5a", { r: 0.8 }), fea = M(o.color2 || "#f4ecd8", { r: 0.8 }), body = T.group(g, 0, 3.6, 0);
+    box(body, 2.6, 2.4, 5, fur, 0, 0, 0, 0.5); const head = T.group(body, 0, 1.6, 2.8); box(head, 1.8, 1.8, 1.8, fea, 0, 0, 0, 0.4); const bk = T.mesh(new THREE.ConeGeometry(0.4, 1.2, 4), M("#ffb000"), 0, -0.2, 1.3); bk.rotation.x = Math.PI / 2 + 0.4; head.add(bk);
+    eyes(head, "#111111", 0, 0.3, 0.92, 0.2, 0);
+    const wings = []; for (const sx of [-1, 1]) { const w = T.group(body, sx * 1.3, 1, 0.4); for (let k = 0; k < 4; k++) box(w, 1.6, 0.25, 2.4 - k * 0.3, fea, sx * (0.9 + k * 1.4), 0, -k * 0.2, 0.1); wings.push([w, sx]); }
+    for (const [sx, sz] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) box(body, 0.6, 2.6, 0.6, sz > 0 ? fea : fur, sx * 0.8, -2, sz * 1.8, 0.15);
+    T.animate(g, (t) => { for (const [w, sx] of wings) w.rotation.z = sx * (o.fly ? 0.7 * Math.sin(t * 5) : 0.2 + 0.05 * Math.sin(t)); body.position.y = 3.6 + (o.fly ? 1 * Math.sin(t * 5 - 0.5) + 3 : 0); });
+  };
+})();
