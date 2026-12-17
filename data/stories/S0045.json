@@ -1,0 +1,4303 @@
+{
+  "id": "S0045",
+  "engine": "kit",
+  "rule": "In this town, on your thirteenth birthday you get a key, and every key opens one door in town to somewhere else.",
+  "title": "In this town, every key opens a door to somewhere else",
+  "description": "Every kid gets a key that opens one door to somewhere else. Mine opened at midnight, and something with my face walked out.",
+  "hashtags": [
+    "#portal",
+    "#doppelganger",
+    "#fantasy",
+    "#mystery",
+    "#animation",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, Every Key Opens a Door to Somewhere Else",
+        "rule": "In this town, on your thirteenth birthday you get a key, and every key opens one door in town to somewhere else.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "pip": {
+            "build": "kid",
+            "shirt": "#ff70a6",
+            "front": "stripes",
+            "frontAcc": "#ffd6e7",
+            "pants": "#3a0ca3",
+            "shoes": "#ffffff",
+            "skin": "#8d5a3b",
+            "hair": "curly",
+            "hairColor": "#e76f51",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "other": {
+            "build": "kid",
+            "shirt": "#6c757d",
+            "front": "hoodie",
+            "frontAcc": "#adb5bd",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#d8dde2",
+            "hair": "messy",
+            "hairColor": "#495057",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "kid2": {
+            "build": "kid",
+            "shirt": "#2b9348",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#7f5539",
+            "faceStyle": {
+              "glasses": "#1971c2"
+            }
+          },
+          "nan": {
+            "build": "adult",
+            "shirt": "#868e96",
+            "frontAcc": "#ced4da",
+            "pants": "#495057",
+            "shoes": "#343a40",
+            "skin": "#ced4da",
+            "hairColor": "#6c757d",
+            "front": "coat",
+            "hair": "bun",
+            "extras": [
+              "hood"
+            ]
+          },
+          "g1": {
+            "build": "adult",
+            "shirt": "#868e96",
+            "frontAcc": "#ced4da",
+            "pants": "#495057",
+            "shoes": "#343a40",
+            "skin": "#ced4da",
+            "hairColor": "#6c757d",
+            "front": "suit",
+            "hair": "short"
+          },
+          "g2": {
+            "build": "adult",
+            "shirt": "#868e96",
+            "frontAcc": "#ced4da",
+            "pants": "#495057",
+            "shoes": "#343a40",
+            "skin": "#ced4da",
+            "hairColor": "#6c757d",
+            "front": "dress",
+            "hair": "long"
+          },
+          "g3": {
+            "build": "kid",
+            "shirt": "#868e96",
+            "frontAcc": "#ced4da",
+            "pants": "#495057",
+            "shoes": "#343a40",
+            "skin": "#ced4da",
+            "hairColor": "#6c757d",
+            "front": "buttons",
+            "hair": "spiky"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "ivy": {
+            "preset": "girl"
+          },
+          "boy": {
+            "preset": "boy"
+          },
+          "mayor": {
+            "preset": "mayor"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen sixty",
+            "1960"
+          ],
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "pip": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+12Hz",
+            "rate": "+4%"
+          },
+          "other": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "-6%"
+          },
+          "nan": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, on your thirteenth birthday, you get a key. And every key opens one door in town to somewhere else.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "The baker's key opens his oven to a room made of cake. He's never sad.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Ivy's key opens the school wall to a field of gold. She paid for the new gym.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen sixty, one key opened the town hall to a place full of fog. The man who walked in never walked out.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "So the rule is simple. Never use your key after midnight. Doors open both ways after midnight.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? Last week I turned thirteen. I got the oldest key in town. Rusty. Heavy. And it opened nothing.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Not the bakery. Not the school. Not even our fridge. My best friend Pip tried every door with me.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Maybe it opens a very small door.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "pip"
+          },
+          {
+            "text": "Maybe it's just broken.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "sad"
+          },
+          {
+            "text": "Then, last night, I couldn't sleep. The town hall clock struck midnight.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "And the key in my pocket got warm. Then hot. Then it started to glow.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "It pulled me down the street, all the way to the town hall door. I knew the rule. I put it in anyway.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Click. The door opened onto our town. Same houses. Same plaza. But dark, and silent, and grey.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "And then someone walked out of the town hall. Grey hoodie. Glasses. My face.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Thanks for the key.",
+            "mood": "night",
+            "pause": 0.1,
+            "speaker": "other",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "extras": 4
+        },
+        {
+          "at": "you get a key",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "boy",
+              "face": "happy",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "key",
+              "on": "boy",
+              "part": "hand",
+              "color": "#ffb347"
+            },
+            {
+              "type": "confetti",
+              "at": "you",
+              "on": "boy"
+            }
+          ]
+        },
+        {
+          "at": "every key opens one door",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "smile",
+              "do": "present",
+              "at": "door",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "folk1",
+              "part": "hand",
+              "color": "#ffb347"
+            },
+            {
+              "type": "ring",
+              "at": "door",
+              "on": [
+                0,
+                2,
+                0
+              ],
+              "color": "#ffd166"
+            }
+          ]
+        },
+        {
+          "at": "to somewhere else",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "wow",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "somewhere",
+              "on": "folk1",
+              "part": "body"
+            }
+          ]
+        },
+        {
+          "at": "The baker's key opens his oven",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "smile",
+              "do": "present",
+              "at": "oven",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "key",
+              "on": "baker",
+              "part": "hand",
+              "color": "#ffb347"
+            }
+          ]
+        },
+        {
+          "at": "a room made of cake",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "love",
+              "do": "cheer",
+              "at": "counter",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                -1.8,
+                2.5
+              ]
+            },
+            {
+              "kind": "cake",
+              "at": [
+                1.8,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "at": "He's never sad",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "happy",
+              "do": "eat",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "baker",
+              "s": 0.6
+            }
+          ]
+        },
+        {
+          "at": "Ivy's key opens the school wall",
+          "place": "school",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "smile",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "ivy",
+              "part": "hand",
+              "color": "#ffb347"
+            },
+            {
+              "type": "ring",
+              "at": "wall",
+              "on": [
+                0,
+                2,
+                0
+              ],
+              "color": "#ffd166"
+            }
+          ]
+        },
+        {
+          "at": "a field of gold",
+          "place": "field",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "laugh",
+              "do": "cheer",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "gold",
+              "on": [
+                0,
+                1,
+                1
+              ],
+              "color": "#ffd166",
+              "size": 2
+            }
+          ],
+          "props": [
+            {
+              "kind": "gold",
+              "at": [
+                -2,
+                1
+              ]
+            },
+            {
+              "kind": "gold",
+              "at": [
+                2,
+                1
+              ]
+            },
+            {
+              "kind": "gold",
+              "at": [
+                0,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "at": "She paid for the new gym",
+          "place": "school",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "smug",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "bag",
+              "hold": "ivy",
+              "text": [
+                "GYM"
+              ]
+            }
+          ]
+        },
+        {
+          "at": "In nineteen sixty",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "smile",
+              "do": "present",
+              "at": [
+                0,
+                1.2
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "folk3",
+              "part": "hand",
+              "color": "#ffb347"
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "a place full of fog",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "wow",
+              "do": "idle",
+              "at": [
+                0,
+                1.2
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "fog",
+              "on": [
+                0,
+                1,
+                -1
+              ],
+              "size": 2
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "never walked out",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk4",
+              "face": "cry",
+              "do": "cry",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "on": [
+                1,
+                1,
+                -1
+              ],
+              "size": 2
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "So the rule is simple",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "worried",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          }
+        },
+        {
+          "at": "after midnight",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "worried",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "sky": "night",
+          "clock": [
+            12,
+            0
+          ]
+        },
+        {
+          "at": "Doors open both ways",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "scared",
+              "do": "scared",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "ways",
+              "on": [
+                0,
+                1,
+                -1
+              ],
+              "size": 1.5
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "Last week I turned thirteen",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "cheer",
+              "at": "table",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "thirteen",
+              "on": "me"
+            }
+          ]
+        },
+        {
+          "at": "the oldest key in town",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "key",
+              "on": "me",
+              "part": "hand",
+              "color": "#b08968"
+            }
+          ]
+        },
+        {
+          "at": "Rusty. Heavy",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "hand",
+              "color": "#b08968"
+            }
+          ]
+        },
+        {
+          "at": "And it opened nothing",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "shrug",
+              "at": "door",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "hand",
+              "color": "#b08968"
+            }
+          ]
+        },
+        {
+          "at": "Not the bakery",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "present",
+              "at": "door",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "hand",
+              "color": "#b08968"
+            }
+          ]
+        },
+        {
+          "at": "Not the school",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "present",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "pip",
+              "face": "worried",
+              "do": "idle",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Not even our fridge",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "present",
+              "at": "fridge",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "My best friend Pip",
+          "place": "street",
+          "cast": [
+            {
+              "who": "pip",
+              "face": "grin",
+              "do": "wave",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "whoosh": true
+        },
+        {
+          "at": "Maybe it opens a very small",
+          "place": "street",
+          "cast": [
+            {
+              "who": "pip",
+              "face": "meh",
+              "do": "think",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Maybe it's just broken",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "I couldn't sleep",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "at": [
+                1.5,
+                1.5
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "The town hall clock struck",
+          "place": "plazaEast",
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "sky": "night",
+          "clock": [
+            12,
+            0
+          ],
+          "sfx": [
+            {
+              "at": "struck",
+              "s": "bell"
+            }
+          ]
+        },
+        {
+          "at": "the key in my pocket got warm",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "idle",
+              "at": "bed",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "warm",
+              "on": "me",
+              "part": "body",
+              "color": "#ffb347"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "Then hot",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "hot",
+              "on": "me",
+              "part": "hand",
+              "size": 0.3
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "it started to glow",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glow",
+              "on": "me",
+              "part": "hand",
+              "color": "#ffb347"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "It pulled me down the street",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "hold",
+              "at": "left",
+              "look": "cam",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "hand",
+              "color": "#ffb347"
+            },
+            {
+              "type": "speed",
+              "at": "pulled",
+              "on": "me"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "to the town hall door",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "hold",
+              "at": [
+                0,
+                1.2
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "hand",
+              "color": "#ffb347"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "I knew the rule",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I put it in anyway",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "present",
+              "at": [
+                0,
+                1.2
+              ],
+              "look": "cam",
+              "then": [
+                {
+                  "at": "Click",
+                  "face": "gasp",
+                  "do": "shock"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "hand",
+              "color": "#ffb347"
+            },
+            {
+              "type": "ring",
+              "at": "Click",
+              "on": [
+                0,
+                2,
+                0
+              ],
+              "color": "#ffd166"
+            },
+            {
+              "type": "flash",
+              "at": "Click",
+              "amount": 0.4
+            }
+          ],
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "Click",
+              "s": "click"
+            }
+          ]
+        },
+        {
+          "at": "The door opened onto our town",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "g1",
+              "face": "meh",
+              "do": "idle",
+              "at": "center",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Same plaza",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "g2",
+              "face": "meh",
+              "do": "idle",
+              "at": "center",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "back": true
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "But dark, and silent",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "g1",
+              "face": "meh",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "g2",
+              "face": "meh",
+              "do": "idle",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "sfx": [
+            {
+              "at": "silent",
+              "s": "crickets",
+              "gain": -6
+            }
+          ]
+        },
+        {
+          "at": "someone walked out of the town hall",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "other",
+              "face": "meh",
+              "do": "idle",
+              "at": [
+                0,
+                1.2
+              ],
+              "look": "cam",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Grey hoodie. Glasses",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "other",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "My face",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "whoosh": true
+        },
+        {
+          "at": "Thanks for the key",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "other",
+              "face": "evil",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "key",
+              "on": "other",
+              "part": "hand",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Want part two",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "zoom"
+          },
+          "sky": "night"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, Every Key Opens a Door to Somewhere Else",
+        "rule": "In this town, on your thirteenth birthday you get a key, and every key opens one door in town to somewhere else.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "pip": {
+            "build": "kid",
+            "shirt": "#ff70a6",
+            "front": "stripes",
+            "frontAcc": "#ffd6e7",
+            "pants": "#3a0ca3",
+            "shoes": "#ffffff",
+            "skin": "#8d5a3b",
+            "hair": "curly",
+            "hairColor": "#e76f51",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "other": {
+            "build": "kid",
+            "shirt": "#6c757d",
+            "front": "hoodie",
+            "frontAcc": "#adb5bd",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#d8dde2",
+            "hair": "messy",
+            "hairColor": "#495057",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "kid2": {
+            "build": "kid",
+            "shirt": "#2b9348",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#7f5539",
+            "faceStyle": {
+              "glasses": "#1971c2"
+            }
+          },
+          "nan": {
+            "build": "adult",
+            "shirt": "#868e96",
+            "frontAcc": "#ced4da",
+            "pants": "#495057",
+            "shoes": "#343a40",
+            "skin": "#ced4da",
+            "hairColor": "#6c757d",
+            "front": "coat",
+            "hair": "bun",
+            "extras": [
+              "hood"
+            ]
+          },
+          "g1": {
+            "build": "adult",
+            "shirt": "#868e96",
+            "frontAcc": "#ced4da",
+            "pants": "#495057",
+            "shoes": "#343a40",
+            "skin": "#ced4da",
+            "hairColor": "#6c757d",
+            "front": "suit",
+            "hair": "short"
+          },
+          "g2": {
+            "build": "adult",
+            "shirt": "#868e96",
+            "frontAcc": "#ced4da",
+            "pants": "#495057",
+            "shoes": "#343a40",
+            "skin": "#ced4da",
+            "hairColor": "#6c757d",
+            "front": "dress",
+            "hair": "long"
+          },
+          "g3": {
+            "build": "kid",
+            "shirt": "#868e96",
+            "frontAcc": "#ced4da",
+            "pants": "#495057",
+            "shoes": "#343a40",
+            "skin": "#ced4da",
+            "hairColor": "#6c757d",
+            "front": "buttons",
+            "hair": "spiky"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "ivy": {
+            "preset": "girl"
+          },
+          "boy": {
+            "preset": "boy"
+          },
+          "mayor": {
+            "preset": "mayor"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen sixty",
+            "1960"
+          ],
+          [
+            "part three",
+            "PART 3"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "pip": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+12Hz",
+            "rate": "+4%"
+          },
+          "other": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "-6%"
+          },
+          "nan": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, my rusty key opened the town hall at midnight, and a grey copy of me walked out.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "He took the key out of my hand. Then he pushed me through the door. Click.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "I was in the Grey Town. No color. No sound. Grey people standing still in the plaza, staring at nothing.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Hello? Can anyone hear me?",
+            "mood": "night",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "scared"
+          },
+          {
+            "text": "Nobody moved. Except one. An old woman, grey from head to toe, with a lamp that glowed orange.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "You're the one with the color. Hurry.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "nan",
+            "emotion": "whisper"
+          },
+          {
+            "text": "She said my copy would live my life. Eat my dinner. Sit next to Pip. And the longer he stayed, the greyer I'd get.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "I looked at my hands. They were already fading.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Back home, Pip noticed first. The new me didn't laugh at her jokes. He didn't blink. He never slept.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "You're not him. Where is he?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "pip",
+            "emotion": "angry"
+          },
+          {
+            "text": "The copy just smiled. Then he went to the town hall, every night, and opened the door wider.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Grey people started walking through. One at a time. Into my town.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "On my side, the Lampkeeper gave me her lamp. One flame. Enough to open the door once, from this side.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Only if someone calls your name from the other side.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "nan"
+          },
+          {
+            "text": "So I stood at the door, half grey, waiting for someone to call my name. Then a voice did. I opened it.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "It wasn't Pip. It was the copy. Holding Pip by the hand. And she was turning grey.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Want part three? Comment part three!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "present",
+              "at": [
+                0,
+                1.2
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "hand",
+              "color": "#ffb347"
+            },
+            {
+              "type": "ring",
+              "on": [
+                0,
+                2,
+                0
+              ],
+              "color": "#ffd166"
+            }
+          ],
+          "sky": "night",
+          "look": "flashback"
+        },
+        {
+          "at": "at midnight",
+          "place": "plazaEast",
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "sky": "night",
+          "clock": [
+            12,
+            0
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "a grey copy of me walked out",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "other",
+              "face": "evil",
+              "do": "idle",
+              "at": [
+                0,
+                1.2
+              ],
+              "look": "cam",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night",
+          "look": "flashback"
+        },
+        {
+          "at": "He took the key",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "other",
+              "face": "evil",
+              "do": "present",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "key",
+              "on": "other",
+              "part": "hand",
+              "color": "#ffb347"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "he pushed me through the door",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "fall",
+              "at": [
+                0,
+                1.2
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "pushed",
+              "amount": 0.4
+            },
+            {
+              "type": "ring",
+              "at": "Click",
+              "on": [
+                0,
+                2,
+                0
+              ],
+              "color": "#ffd166"
+            }
+          ],
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "Click",
+              "s": "click"
+            }
+          ]
+        },
+        {
+          "at": "I was in the Grey Town",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            },
+            {
+              "who": "g1",
+              "face": "meh",
+              "do": "idle",
+              "at": "farLeft",
+              "look": "away"
+            },
+            {
+              "who": "g2",
+              "face": "meh",
+              "do": "idle",
+              "at": "farRight",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "No color. No sound",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "g1",
+              "face": "meh",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "sfx": [
+            {
+              "at": "sound",
+              "s": "crickets",
+              "gain": -6
+            }
+          ]
+        },
+        {
+          "at": "Grey people standing still",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "g1",
+              "face": "meh",
+              "do": "idle",
+              "at": "farLeft",
+              "look": "cam"
+            },
+            {
+              "who": "g3",
+              "face": "meh",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            },
+            {
+              "who": "g2",
+              "face": "meh",
+              "do": "idle",
+              "at": "farRight",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "staring at nothing",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "g3",
+              "face": "meh",
+              "do": "idle",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Hello? Can anyone",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Nobody moved",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            },
+            {
+              "who": "g1",
+              "face": "meh",
+              "do": "idle",
+              "at": "farLeft",
+              "look": "cam"
+            },
+            {
+              "who": "g2",
+              "face": "meh",
+              "do": "idle",
+              "at": "farRight",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "An old woman",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nan",
+              "face": "smile",
+              "do": "idle",
+              "at": "back",
+              "look": "cam",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "nan",
+              "part": "hand",
+              "size": 0.3
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "with a lamp that glowed",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nan",
+              "face": "smile",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "nan",
+              "part": "hand",
+              "size": 0.3
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "You're the one with the color",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nan",
+              "face": "wow",
+              "do": "point",
+              "at": "right",
+              "look": "me",
+              "then": [
+                {
+                  "at": "Hurry",
+                  "face": "worried"
+                }
+              ]
+            },
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "nan",
+              "part": "hand",
+              "size": 0.3
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "She said my copy would live",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "other",
+              "face": "meh",
+              "do": "eat",
+              "at": "table",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "Eat my dinner",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "other",
+              "face": "evil",
+              "do": "eat",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "apple",
+              "hold": "other"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "Sit next to Pip",
+          "place": "school",
+          "cast": [
+            {
+              "who": "pip",
+              "face": "smile",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "other",
+              "face": "meh",
+              "do": "idle",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          }
+        },
+        {
+          "at": "the greyer I'd get",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "greyer",
+              "on": "me",
+              "part": "body",
+              "color": "#adb5bd"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "I looked at my hands",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "body",
+              "color": "#adb5bd"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "already fading",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "body",
+              "color": "#adb5bd"
+            },
+            {
+              "type": "shrink",
+              "at": "fading",
+              "on": "me",
+              "amount": 0.9
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Back home, Pip noticed",
+          "place": "school",
+          "cast": [
+            {
+              "who": "pip",
+              "face": "worried",
+              "do": "look",
+              "at": "left",
+              "look": "other"
+            },
+            {
+              "who": "other",
+              "face": "meh",
+              "do": "idle",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "didn't laugh at her jokes",
+          "place": "school",
+          "cast": [
+            {
+              "who": "pip",
+              "face": "laugh",
+              "do": "laugh",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "other",
+              "face": "meh",
+              "do": "idle",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "He didn't blink",
+          "place": "school",
+          "cast": [
+            {
+              "who": "other",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -20
+          }
+        },
+        {
+          "at": "He never slept",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "other",
+              "face": "meh",
+              "do": "idle",
+              "at": [
+                1.5,
+                1.5
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "You're not him",
+          "place": "street",
+          "cast": [
+            {
+              "who": "pip",
+              "face": "angry",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Where is he",
+          "place": "street",
+          "cast": [
+            {
+              "who": "pip",
+              "face": "shout",
+              "do": "angry",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "other",
+              "face": "meh",
+              "do": "idle",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "The copy just smiled",
+          "place": "street",
+          "cast": [
+            {
+              "who": "other",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "he went to the town hall",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "other",
+              "face": "evil",
+              "do": "present",
+              "at": [
+                0,
+                1.2
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "other",
+              "part": "hand",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "opened the door wider",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "other",
+              "face": "evil",
+              "do": "present",
+              "at": [
+                0,
+                1.2
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "ring",
+              "at": "wider",
+              "on": [
+                0,
+                2,
+                0
+              ],
+              "color": "#adb5bd"
+            },
+            {
+              "type": "smoke",
+              "at": "wider",
+              "on": [
+                0,
+                1,
+                -1
+              ],
+              "size": 1.5
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Grey people started walking",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "g1",
+              "face": "meh",
+              "do": "idle",
+              "at": [
+                0,
+                1.2
+              ],
+              "look": "cam",
+              "to": "front",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Into my town",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "g1",
+              "face": "meh",
+              "do": "idle",
+              "at": "farLeft",
+              "look": "cam"
+            },
+            {
+              "who": "g2",
+              "face": "meh",
+              "do": "idle",
+              "at": "farRight",
+              "look": "cam"
+            },
+            {
+              "who": "folk1",
+              "face": "scared",
+              "do": "scared",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "On my side, the Lampkeeper",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nan",
+              "face": "smile",
+              "do": "present",
+              "at": "right",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "nan",
+              "part": "hand",
+              "size": 0.3
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "One flame",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "flame",
+              "on": "me",
+              "part": "hand",
+              "size": 0.3
+            },
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "body",
+              "color": "#adb5bd"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Enough to open the door",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "hand",
+              "size": 0.3
+            },
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "body",
+              "color": "#adb5bd"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Only if someone calls",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nan",
+              "face": "worried",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "nan",
+              "part": "hand",
+              "size": 0.3
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "So I stood at the door",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "hold",
+              "at": [
+                0,
+                1.2
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "hand",
+              "size": 0.3
+            },
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "body",
+              "color": "#adb5bd"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "half grey, waiting",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "body",
+              "color": "#adb5bd"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Then a voice did",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "look",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "back": true
+          },
+          "fx": [
+            {
+              "type": "exclaim",
+              "at": "voice",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "I opened it",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "present",
+              "at": [
+                0,
+                1.2
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "ring",
+              "at": "opened",
+              "on": [
+                0,
+                2,
+                0
+              ],
+              "color": "#ffb347"
+            },
+            {
+              "type": "flash",
+              "at": "opened",
+              "amount": 0.4
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "It wasn't Pip",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "It was the copy",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "other",
+              "face": "evil",
+              "do": "idle",
+              "at": [
+                0,
+                1.2
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "other",
+              "part": "hand",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Holding Pip by the hand",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "other",
+              "face": "evil",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "pip",
+              "face": "scared",
+              "do": "scared",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "she was turning grey",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "pip",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "grey",
+              "on": "pip",
+              "part": "body",
+              "color": "#adb5bd"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Want part three",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "zoom"
+          },
+          "sky": "dusk"
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "parts": 3,
+      "story": {
+        "title": "In This Town, Every Key Opens a Door to Somewhere Else",
+        "rule": "In this town, on your thirteenth birthday you get a key, and every key opens one door in town to somewhere else.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "pip": {
+            "build": "kid",
+            "shirt": "#ff70a6",
+            "front": "stripes",
+            "frontAcc": "#ffd6e7",
+            "pants": "#3a0ca3",
+            "shoes": "#ffffff",
+            "skin": "#8d5a3b",
+            "hair": "curly",
+            "hairColor": "#e76f51",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "other": {
+            "build": "kid",
+            "shirt": "#6c757d",
+            "front": "hoodie",
+            "frontAcc": "#adb5bd",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#d8dde2",
+            "hair": "messy",
+            "hairColor": "#495057",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "kid2": {
+            "build": "kid",
+            "shirt": "#2b9348",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#7f5539",
+            "faceStyle": {
+              "glasses": "#1971c2"
+            }
+          },
+          "nan": {
+            "build": "adult",
+            "shirt": "#868e96",
+            "frontAcc": "#ced4da",
+            "pants": "#495057",
+            "shoes": "#343a40",
+            "skin": "#ced4da",
+            "hairColor": "#6c757d",
+            "front": "coat",
+            "hair": "bun",
+            "extras": [
+              "hood"
+            ]
+          },
+          "g1": {
+            "build": "adult",
+            "shirt": "#868e96",
+            "frontAcc": "#ced4da",
+            "pants": "#495057",
+            "shoes": "#343a40",
+            "skin": "#ced4da",
+            "hairColor": "#6c757d",
+            "front": "suit",
+            "hair": "short"
+          },
+          "g2": {
+            "build": "adult",
+            "shirt": "#868e96",
+            "frontAcc": "#ced4da",
+            "pants": "#495057",
+            "shoes": "#343a40",
+            "skin": "#ced4da",
+            "hairColor": "#6c757d",
+            "front": "dress",
+            "hair": "long"
+          },
+          "g3": {
+            "build": "kid",
+            "shirt": "#868e96",
+            "frontAcc": "#ced4da",
+            "pants": "#495057",
+            "shoes": "#343a40",
+            "skin": "#ced4da",
+            "hairColor": "#6c757d",
+            "front": "buttons",
+            "hair": "spiky"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "ivy": {
+            "preset": "girl"
+          },
+          "boy": {
+            "preset": "boy"
+          },
+          "mayor": {
+            "preset": "mayor"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen sixty",
+            "1960"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "pip": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+12Hz",
+            "rate": "+4%"
+          },
+          "other": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "-6%"
+          },
+          "nan": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, a grey copy stole my life, and now he was dragging my best friend into the Grey Town.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "Let her go.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "angry"
+          },
+          {
+            "text": "Why? Your town is so loud. So bright. I'm making it quiet.",
+            "mood": "night",
+            "pause": 0.1,
+            "speaker": "other",
+            "emotion": "creepy"
+          },
+          {
+            "text": "He raised the key. It glowed red. Every grey person in the plaza turned toward us.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "I had one thing. The Lampkeeper's flame. One flame, one door, once.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "The copy lunged. I ducked. He grabbed the lamp. We spun, we fell, the flame went wild.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Fire hit the grey people. And they didn't burn. They glowed. Orange. Red. Blue. Their colors came back.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Color is louder than grey. Keep going.",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "nan",
+            "emotion": "excited"
+          },
+          {
+            "text": "So I swung the lamp in a circle. Color everywhere. The whole Grey Town lit up like a birthday.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "The copy screamed and covered his face. And then Pip did the bravest thing I've ever seen.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "She hugged him.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "You're just scared of noise. It's fine.",
+            "mood": "love",
+            "pause": 0.1,
+            "speaker": "pip"
+          },
+          {
+            "text": "His grey cracked like an eggshell. Under it, color. Green hoodie. Different glasses. Not me at all. Just a kid who'd been grey too long.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "We walked back through the door together, all three of us. I turned the key one last time. Click.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Now the Grey Town is called Second Town. They visit every Sunday. They're terrible at jokes but excellent at listening.",
+            "mood": "love",
+            "pause": 0.1
+          },
+          {
+            "text": "And my key? It opens one more door now. Pip's fridge. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "other",
+              "face": "evil",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "pip",
+              "face": "scared",
+              "do": "scared",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "dusk",
+          "look": "flashback"
+        },
+        {
+          "at": "stole my life",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "other",
+              "face": "evil",
+              "do": "eat",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "look": "flashback"
+        },
+        {
+          "at": "dragging my best friend",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "pip",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "pip",
+              "part": "body",
+              "color": "#adb5bd"
+            }
+          ],
+          "sky": "dusk",
+          "look": "flashback"
+        },
+        {
+          "at": "Let her go",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "angry",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "hand",
+              "size": 0.3
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Why? Your town",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "other",
+              "face": "evil",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "I'm making it quiet",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "other",
+              "face": "smug",
+              "do": "hips",
+              "at": "right",
+              "look": "cam"
+            },
+            {
+              "who": "pip",
+              "face": "scared",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "pip",
+              "part": "body",
+              "color": "#adb5bd"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "He raised the key",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "other",
+              "face": "evil",
+              "do": "pointUp",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "key",
+              "on": "other",
+              "part": "hand",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "It glowed red",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "other",
+              "face": "evil",
+              "do": "pointUp",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "red",
+              "on": "other",
+              "part": "hand",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "glow",
+              "at": "red",
+              "on": "other",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Every grey person",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "g1",
+              "face": "evil",
+              "do": "idle",
+              "at": "farLeft",
+              "look": "cam"
+            },
+            {
+              "who": "g3",
+              "face": "evil",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            },
+            {
+              "who": "g2",
+              "face": "evil",
+              "do": "idle",
+              "at": "farRight",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "I had one thing",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "hand",
+              "size": 0.3
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "One flame, one door",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "hand",
+              "size": 0.3
+            },
+            {
+              "type": "label",
+              "at": "once",
+              "on": "me",
+              "text": "1 FLAME"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "The copy lunged",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "other",
+              "face": "angry",
+              "do": "idle",
+              "at": "right",
+              "look": "cam",
+              "to": "center",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "lunged",
+              "on": "other"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "I ducked",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "sneak",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "other",
+              "face": "angry",
+              "do": "throw",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "He grabbed the lamp",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "other",
+              "face": "angry",
+              "do": "hold",
+              "at": "right",
+              "look": "cam"
+            },
+            {
+              "who": "me",
+              "face": "angry",
+              "do": "hold",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "other",
+              "part": "hand",
+              "size": 0.3
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "We spun",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "fall",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "other",
+              "face": "angry",
+              "do": "fall",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "spin",
+              "at": "spun",
+              "on": "me",
+              "amount": 1
+            },
+            {
+              "type": "spin",
+              "at": "spun",
+              "on": "other",
+              "amount": 1
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "the flame went wild",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "wild",
+              "on": [
+                0,
+                1,
+                0
+              ],
+              "size": 1.5
+            },
+            {
+              "type": "flash",
+              "at": "wild",
+              "amount": 0.5
+            },
+            {
+              "type": "shake",
+              "at": "wild",
+              "amount": 0.8
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Fire hit the grey people",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "g1",
+              "face": "scared",
+              "do": "scared",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "g2",
+              "face": "scared",
+              "do": "scared",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "Fire",
+              "on": "g1",
+              "part": "body",
+              "size": 0.5
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "They glowed. Orange",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "g1",
+              "face": "wow",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Orange",
+              "on": "g1",
+              "part": "body",
+              "color": "#ff922b"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Red. Blue",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "g2",
+              "face": "wow",
+              "do": "cheer",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "g3",
+              "face": "laugh",
+              "do": "jump",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Red",
+              "on": "g2",
+              "part": "body",
+              "color": "#fa5252"
+            },
+            {
+              "type": "glow",
+              "at": "Blue",
+              "on": "g3",
+              "part": "body",
+              "color": "#339af0"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Their colors came back",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "cheer",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "on": "crowd"
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "colors",
+              "on": "me",
+              "part": "body"
+            }
+          ],
+          "sky": "dusk",
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "happy",
+            "do": "cheer"
+          }
+        },
+        {
+          "at": "Color is louder than grey",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nan",
+              "face": "laugh",
+              "do": "cheer",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "nan",
+              "part": "hand",
+              "size": 0.3
+            },
+            {
+              "type": "glow",
+              "on": "nan",
+              "part": "body",
+              "color": "#ffd43b"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Keep going",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nan",
+              "face": "happy",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "nan",
+              "part": "body",
+              "color": "#ffd43b"
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "So I swung the lamp",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "hold",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "hand",
+              "size": 0.3
+            },
+            {
+              "type": "spin",
+              "at": "circle",
+              "on": "me",
+              "amount": 1
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Color everywhere",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "laugh",
+              "do": "cheer",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "Color",
+              "on": "me"
+            }
+          ],
+          "sky": "dusk",
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "laugh",
+            "do": "cheer"
+          }
+        },
+        {
+          "at": "lit up like a birthday",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "cheer",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "lit",
+              "on": "me",
+              "part": "body"
+            },
+            {
+              "type": "confetti",
+              "at": "birthday",
+              "on": "me"
+            }
+          ],
+          "sky": "day"
+        },
+        {
+          "at": "The copy screamed",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "other",
+              "face": "shout",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "day"
+        },
+        {
+          "at": "covered his face",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "other",
+              "face": "cry",
+              "do": "facepalm",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "day"
+        },
+        {
+          "at": "Pip did the bravest thing",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "pip",
+              "face": "determined",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "day",
+          "whoosh": true
+        },
+        {
+          "at": "She hugged him",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "pip",
+              "face": "smile",
+              "do": "hug",
+              "at": "left",
+              "look": "other"
+            },
+            {
+              "who": "other",
+              "face": "cry",
+              "do": "idle",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "day"
+        },
+        {
+          "at": "You're just scared of noise",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "pip",
+              "face": "smile",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "day"
+        },
+        {
+          "at": "It's fine",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "other",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "day"
+        },
+        {
+          "at": "His grey cracked",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "other",
+              "face": "wow",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "cracked",
+              "on": "other",
+              "part": "body"
+            },
+            {
+              "type": "flash",
+              "at": "eggshell",
+              "amount": 0.4
+            }
+          ],
+          "sky": "day"
+        },
+        {
+          "at": "Under it, color",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "kid2",
+              "face": "wow",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "appear",
+              "at": "Under",
+              "on": "kid2"
+            },
+            {
+              "type": "sparkle",
+              "at": "color",
+              "on": "kid2",
+              "part": "body"
+            }
+          ],
+          "sky": "day"
+        },
+        {
+          "at": "Green hoodie",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "kid2",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "day"
+        },
+        {
+          "at": "Not me at all",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "day"
+        },
+        {
+          "at": "Just a kid",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "kid2",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "long",
+                  "face": "smile"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "day"
+        },
+        {
+          "at": "We walked back through the door",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "idle",
+              "at": "front",
+              "look": "cam",
+              "move": "walk"
+            },
+            {
+              "who": "pip",
+              "face": "happy",
+              "do": "idle",
+              "at": "left",
+              "look": "cam",
+              "move": "walk"
+            },
+            {
+              "who": "kid2",
+              "face": "smile",
+              "do": "idle",
+              "at": "right",
+              "look": "cam",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          }
+        },
+        {
+          "at": "all three of us",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "cheer",
+              "at": "farLeft",
+              "look": "cam"
+            },
+            {
+              "who": "pip",
+              "face": "laugh",
+              "do": "cheer",
+              "at": "center",
+              "look": "cam"
+            },
+            {
+              "who": "kid2",
+              "face": "smile",
+              "do": "wave",
+              "at": "farRight",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "I turned the key one last time",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smile",
+              "do": "present",
+              "at": [
+                0,
+                1.2
+              ],
+              "look": "cam",
+              "then": [
+                {
+                  "at": "Click",
+                  "face": "proud",
+                  "do": "hips"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "key",
+              "on": "me",
+              "part": "hand",
+              "color": "#ffb347"
+            },
+            {
+              "type": "ring",
+              "at": "Click",
+              "on": [
+                0,
+                2,
+                0
+              ],
+              "color": "#ffd166"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "Click",
+              "s": "click"
+            }
+          ]
+        },
+        {
+          "at": "Now the Grey Town is called",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "kid2",
+              "face": "happy",
+              "do": "wave",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "nan",
+              "face": "smile",
+              "do": "idle",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                0,
+                -2
+              ],
+              "text": [
+                "SECOND TOWN",
+                "THIS WAY"
+              ]
+            }
+          ]
+        },
+        {
+          "at": "They visit every Sunday",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "kid2",
+              "face": "happy",
+              "do": "sit",
+              "at": "bench",
+              "look": "cam"
+            },
+            {
+              "who": "pip",
+              "face": "laugh",
+              "do": "sit",
+              "at": "bench2",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          }
+        },
+        {
+          "at": "terrible at jokes",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "kid2",
+              "face": "meh",
+              "do": "sit",
+              "at": "bench",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "excellent at listening",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "nan",
+              "face": "smile",
+              "do": "nod",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "And my key",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "key",
+              "on": "me",
+              "part": "hand",
+              "color": "#ffb347"
+            }
+          ]
+        },
+        {
+          "at": "Pip's fridge",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "pip",
+              "face": "laugh",
+              "do": "cheer",
+              "at": "fridge",
+              "look": "cam"
+            },
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "present",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "me",
+              "part": "hand",
+              "color": "#ffb347"
+            }
+          ]
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "zoom"
+          }
+        }
+      ]
+    }
+  ]
+}
