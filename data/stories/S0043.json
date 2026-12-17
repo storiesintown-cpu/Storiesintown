@@ -1,0 +1,1546 @@
+{
+  "id": "S0043",
+  "engine": "kit",
+  "rule": "In this town, on your twelfth birthday, the first words you say in the morning become your superpower.",
+  "title": "In this town, your first words become your superpower",
+  "description": "On your twelfth birthday, whatever you say first becomes your power. I hit snooze and said five more minutes.",
+  "hashtags": [
+    "#superpowers",
+    "#timetravel",
+    "#duel",
+    "#fantasy",
+    "#animation",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, Your First Words Become Your Superpower",
+        "rule": "In this town, on your twelfth birthday, the first words you say in the morning become your superpower.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "theo": {
+            "preset": "theo"
+          },
+          "cousin": {
+            "preset": "boy"
+          },
+          "ivy": {
+            "preset": "girl"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "rocco": {
+            "build": "adult",
+            "shirt": "#e63946",
+            "front": "stripes",
+            "frontAcc": "#ffffff",
+            "shortSleeves": true,
+            "pants": "#1d3557",
+            "shoes": "#111111",
+            "skin": "#8d5a3b",
+            "hair": "short",
+            "hairColor": "#111111",
+            "extras": [
+              "belt"
+            ],
+            "faceStyle": {
+              "brow": "#111111"
+            }
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen eighty one",
+            "1981"
+          ],
+          [
+            "twelve year old",
+            "12 year old"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "fun",
+        "voices": {
+          "rocco": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "+4Hz",
+            "rate": "+2%"
+          },
+          "baker": "en-AU-WilliamMultilingualNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, on your twelfth birthday, the first words you say in the morning become your superpower.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "My cousin woke up and yelled, I'm on fire. Now he shoots fire. Mostly at breakfast.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "Ivy said, I could eat a horse. Now she's the strongest girl in town. She lifts cars for fun.",
+            "mood": "playful",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen eighty one, the mayor woke up and said, where am I? He's been invisible ever since. Great mayor, though.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "So every twelve year old in town sleeps with a note next to the bed. Say something cool.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I forgot the note. My alarm rang. I hit it and said...",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Five more minutes.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "sad"
+          },
+          {
+            "text": "My power? I can rewind time. Five minutes.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Everyone laughed. Then came the Birthday Duel. Every new twelve year old fights the town champion, Rocco. Class S. Never lost.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Five minutes? I need five seconds.",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "rocco"
+          },
+          {
+            "text": "Round one. He punched me into the bakery. Rewind. Round one again. I ducked. He kicked me into the bakery. Rewind. I ducked and jumped. He threw the bench. Bakery.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Again? Seriously?",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "baker",
+            "emotion": "angry"
+          },
+          {
+            "text": "Rewind. Rewind. Rewind. Eleven tries. I learned every punch, every kick. On try twelve, I knew everything he'd do before he did it. Duck. Jump. Step left.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "Rocco missed so many times, he got dizzy and sat down.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "How do you know my moves?",
+            "mood": "chaos",
+            "pause": 0.1,
+            "speaker": "rocco",
+            "emotion": "surprised"
+          },
+          {
+            "text": "We've done this before. Eleven times.",
+            "mood": "playful",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "proud"
+          },
+          {
+            "text": "I won. My rank went straight to Class S. The baker sent me a bill for eleven windows. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "extras": 4
+        },
+        {
+          "at": "the first words you say",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "sleepy",
+              "do": "sleep",
+              "at": "bed",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "say",
+                  "do": "stretch",
+                  "face": "talk"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "become your superpower",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "wow",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "superpower",
+              "on": "theo",
+              "part": "body"
+            }
+          ]
+        },
+        {
+          "at": "My cousin woke up",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "cousin",
+              "face": "shout",
+              "do": "cheer",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "cousin",
+              "part": "head",
+              "size": 0.4
+            }
+          ]
+        },
+        {
+          "at": "Now he shoots fire",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "cousin",
+              "face": "grin",
+              "do": "throw",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "shoots",
+              "on": "cousin",
+              "part": "hand",
+              "size": 0.5
+            }
+          ]
+        },
+        {
+          "at": "Mostly at breakfast",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk4",
+              "face": "meh",
+              "do": "present",
+              "at": "table",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "breakfast",
+              "on": "prop:toast"
+            }
+          ],
+          "props": [
+            {
+              "id": "toast",
+              "kind": "loaf",
+              "hold": "folk4"
+            }
+          ]
+        },
+        {
+          "at": "Ivy said",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "sleepy",
+              "do": "stretch",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "the strongest girl in town",
+          "place": "street",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "proud",
+              "do": "carry",
+              "at": "front",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "props": [
+            {
+              "kind": "car",
+              "at": "center",
+              "y": 3.2,
+              "s": 0.8
+            }
+          ]
+        },
+        {
+          "at": "She lifts cars for fun",
+          "place": "street",
+          "cast": [
+            {
+              "who": "ivy",
+              "face": "grin",
+              "do": "carry",
+              "at": "front",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "car",
+              "at": "center",
+              "y": 3.2,
+              "s": 0.8
+            }
+          ]
+        },
+        {
+          "at": "In nineteen eighty one",
+          "place": "office",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "sleepy",
+              "do": "stretch",
+              "at": "desk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "where am I",
+          "place": "office",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "worried",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "He's been invisible",
+          "place": "office",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "invisible",
+              "on": "mayor"
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "Great mayor, though",
+          "place": "office",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "happy",
+              "do": "clap",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "mayor",
+              "on": [
+                1.5,
+                3,
+                0
+              ],
+              "text": "THANK YOU"
+            }
+          ]
+        },
+        {
+          "at": "So every twelve year old",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "sleepy",
+              "do": "sleep",
+              "at": "bed",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "height": "high"
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "theo",
+              "part": "above"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "with a note",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "sleepy",
+              "do": "sleep",
+              "at": "bed",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "on": "prop:note"
+          },
+          "props": [
+            {
+              "id": "note",
+              "kind": "paper",
+              "at": "desk",
+              "design": "smiley",
+              "key": true
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "Say something cool",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "sleepy",
+              "do": "sleep",
+              "at": "bed",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "high"
+          },
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "Say",
+              "on": "theo",
+              "text": "SAY SOMETHING COOL"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "I forgot the note",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sleepy",
+              "do": "sleep",
+              "at": "bed",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "My alarm rang",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sleepy",
+              "do": "sleep",
+              "at": "bed",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "high"
+          },
+          "fx": [
+            {
+              "type": "exclaim",
+              "at": "rang",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "rang",
+              "s": "bell"
+            }
+          ]
+        },
+        {
+          "at": "Five more minutes",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sleepy",
+              "do": "sleep",
+              "at": "bed",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "high"
+          }
+        },
+        {
+          "at": "My power?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "CLASS F"
+            }
+          ]
+        },
+        {
+          "at": "I can rewind time",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "wow",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "ring",
+              "at": "rewind",
+              "on": "me",
+              "part": "body",
+              "color": "#4dabf7"
+            }
+          ]
+        },
+        {
+          "at": "Five minutes",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "Five",
+              "on": "me",
+              "text": "5:00"
+            }
+          ]
+        },
+        {
+          "at": "Everyone laughed",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sad",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "on": "crowd"
+          },
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "laugh",
+            "do": "laugh"
+          }
+        },
+        {
+          "at": "Then came the Birthday Duel",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "on": "crowd"
+          },
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                3,
+                -1
+              ],
+              "text": [
+                "BIRTHDAY",
+                "DUEL"
+              ]
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "sides",
+            "face": "wow",
+            "do": "cheer"
+          },
+          "whoosh": true
+        },
+        {
+          "at": "Every new twelve year old fights",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "fist",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "rocco",
+              "face": "evil",
+              "do": "hips",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "rocco",
+              "text": "CLASS S"
+            }
+          ]
+        },
+        {
+          "at": "Class S",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "evil",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "Class",
+              "on": "rocco",
+              "text": "CLASS S"
+            }
+          ]
+        },
+        {
+          "at": "Never lost",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "smug",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "lost",
+              "on": "rocco",
+              "text": "0 LOSSES"
+            }
+          ]
+        },
+        {
+          "at": "Five minutes? I need",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "laugh",
+              "do": "laugh",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "rocco",
+              "text": "CLASS S"
+            }
+          ]
+        },
+        {
+          "at": "Round one",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "rocco",
+              "face": "evil",
+              "do": "fist",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sfx": [
+            {
+              "at": "Round",
+              "s": "bell"
+            }
+          ]
+        },
+        {
+          "at": "He punched me into the bakery",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam",
+              "y": 2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "spin",
+              "at": "punched",
+              "on": "me",
+              "amount": 2
+            },
+            {
+              "type": "shake",
+              "at": "bakery",
+              "amount": 0.8
+            }
+          ]
+        },
+        {
+          "at": "Rewind. Round one again",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "Rewind",
+              "amount": 0.5
+            },
+            {
+              "type": "spin",
+              "at": "Rewind",
+              "on": "me",
+              "amount": 1,
+              "dur": 0.5
+            }
+          ],
+          "sfx": [
+            {
+              "at": "Rewind",
+              "s": "scratch",
+              "gain": -6
+            }
+          ]
+        },
+        {
+          "at": "I ducked",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "sneak",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "rocco",
+              "face": "angry",
+              "do": "throw",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "He kicked me into the bakery",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "evil",
+              "do": "kick",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "bakery",
+              "amount": 0.8
+            }
+          ]
+        },
+        {
+          "at": "Rewind. I ducked and jumped",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "jump",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "Rewind",
+              "amount": 0.5
+            },
+            {
+              "type": "spin",
+              "at": "Rewind",
+              "on": "me",
+              "amount": 1,
+              "dur": 0.5
+            }
+          ],
+          "sfx": [
+            {
+              "at": "Rewind",
+              "s": "scratch",
+              "gain": -6
+            }
+          ]
+        },
+        {
+          "at": "He threw the bench",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "angry",
+              "do": "throw",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "threw",
+              "on": "rocco"
+            }
+          ]
+        },
+        {
+          "at": "Bakery",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "me",
+              "face": "cry",
+              "do": "fall",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "Bakery",
+              "amount": 0.8
+            }
+          ]
+        },
+        {
+          "at": "Again? Seriously",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "angry",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          }
+        },
+        {
+          "at": "Rewind. Rewind. Rewind",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "Rewind",
+              "amount": 0.5
+            },
+            {
+              "type": "spin",
+              "at": "Rewind",
+              "on": "me",
+              "amount": 1,
+              "dur": 0.5
+            },
+            {
+              "type": "label",
+              "at": "Rewind",
+              "on": "me",
+              "count": [
+                3,
+                11
+              ],
+              "dur": 1.5,
+              "suffix": " TRIES"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "Rewind",
+              "s": "scratch",
+              "gain": -6
+            }
+          ]
+        },
+        {
+          "at": "Eleven tries",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "Eleven",
+              "on": "me",
+              "text": "11 TRIES"
+            }
+          ]
+        },
+        {
+          "at": "I learned every punch",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "think",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "rocco",
+              "face": "angry",
+              "do": "kick",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          }
+        },
+        {
+          "at": "On try twelve",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "twelve",
+              "on": "me",
+              "text": "TRY 12"
+            }
+          ],
+          "whoosh": true
+        },
+        {
+          "at": "before he did it",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "angry",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "Duck",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "sneak",
+              "at": "left",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "Jump",
+                  "do": "jump"
+                }
+              ]
+            },
+            {
+              "who": "rocco",
+              "face": "angry",
+              "do": "throw",
+              "at": "right",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "Jump",
+                  "do": "kick"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "Duck",
+              "on": "rocco"
+            }
+          ]
+        },
+        {
+          "at": "Step left",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "idle",
+              "at": "left",
+              "look": "cam",
+              "then": [
+                {
+                  "at": "left",
+                  "to": "farLeft",
+                  "move": "walk"
+                }
+              ]
+            },
+            {
+              "who": "rocco",
+              "face": "gasp",
+              "do": "fall",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          }
+        },
+        {
+          "at": "Rocco missed so many times",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "worried",
+              "do": "throw",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "spin",
+              "at": "missed",
+              "on": "rocco",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "at": "he got dizzy and sat down",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "sleepy",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "dizzy",
+              "on": "rocco",
+              "part": "head"
+            }
+          ]
+        },
+        {
+          "at": "How do you know my moves",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rocco",
+              "face": "wow",
+              "do": "sit",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "on": "rocco",
+              "part": "head"
+            }
+          ]
+        },
+        {
+          "at": "We've done this before",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "smug",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          }
+        },
+        {
+          "at": "I won",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "laugh",
+              "do": "cheer",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "on": "crowd"
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "won",
+              "on": "me"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "happy",
+            "do": "cheer"
+          }
+        },
+        {
+          "at": "My rank went straight",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "proud",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "CLASS F",
+              "until": "straight"
+            },
+            {
+              "type": "label",
+              "at": "straight",
+              "on": "me",
+              "text": "CLASS S"
+            }
+          ]
+        },
+        {
+          "at": "The baker sent me a bill",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "angry",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "props": [
+            {
+              "kind": "priceTag",
+              "hold": "baker",
+              "text": [
+                "11 WINDOWS"
+              ]
+            }
+          ]
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "zoom"
+          }
+        }
+      ]
+    }
+  ]
+}
