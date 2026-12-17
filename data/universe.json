@@ -1,0 +1,270 @@
+{
+ "about": "Recurring characters of the Stories In Town universe. Read writer/universe.md. Copy spec/voice exactly into a story's cast/voices (the key is the character id to use in the story). Append to log after every story.",
+ "characters": {
+  "val": {
+   "name": "Val the Mage",
+   "class": "Mage",
+   "rank": "A",
+   "who": "Brightspire's youngest master mage: brilliant, proud, hates losing, secretly kind. Can be rival, mentor or villain depending on the story.",
+   "spec": {
+    "build": "tall",
+    "shirt": "#3b2a8a",
+    "front": "suit",
+    "frontAcc": "#e2b33c",
+    "pants": "#2b1f6a",
+    "shoes": "#1a1430",
+    "skin": "#f1c27d",
+    "hair": "long",
+    "hairColor": "#e8e8f0",
+    "hat": "wizard",
+    "hatColor": "#3b2a8a",
+    "hatAcc": "#e2b33c",
+    "extras": [
+     "robe",
+     "mantle"
+    ],
+    "robeColor": "#3b2a8a",
+    "robeAcc": "#e2b33c",
+    "capeColor": "#5a3ac0",
+    "faceStyle": {
+     "glasses": "#e2b33c"
+    }
+   },
+   "voice": {
+    "name": "en-AU-WilliamMultilingualNeural",
+    "rate": 0,
+    "pitch": -4
+   },
+   "powers": [
+    "orb (purple #9b5cff)",
+    "beam (purple)",
+    "portal",
+    "shield"
+   ]
+  },
+  "quill": {
+   "name": "Headmaster Quill",
+   "class": "Mage",
+   "rank": "S",
+   "who": "Old headmaster of Brightspire Academy. Speaks slowly, knows everything, rarely fights; when he does, the hall shakes.",
+   "spec": {
+    "build": "adult",
+    "shirt": "#6b4326",
+    "front": "buttons",
+    "frontAcc": "#e2b33c",
+    "pants": "#4a2c18",
+    "shoes": "#2a1a10",
+    "skin": "#e0ac69",
+    "hair": "bald",
+    "hairColor": "#d8d8d8",
+    "hat": "wizard",
+    "hatColor": "#6b1f1f",
+    "hatAcc": "#e2b33c",
+    "extras": [
+     "robe",
+     "mantle"
+    ],
+    "robeColor": "#6b1f1f",
+    "capeColor": "#8a2a2a",
+    "faceStyle": {
+     "mustache": "#e8e8e8",
+     "glasses": "#222222"
+    }
+   },
+   "voice": {
+    "name": "en-US-AndrewMultilingualNeural",
+    "rate": -10,
+    "pitch": -12
+   },
+   "powers": [
+    "aura gold",
+    "pillar gold",
+    "storm"
+   ]
+  },
+  "nyx": {
+   "name": "Nyx",
+   "class": "Shadow walker",
+   "rank": "B",
+   "who": "Masked thief from nowhere, steals powers and secrets. Recurring villain: always escapes at the end.",
+   "spec": {
+    "build": "adult",
+    "shirt": "#1e1a2a",
+    "front": "armor",
+    "frontAcc": "#9b5cff",
+    "pants": "#141020",
+    "shoes": "#0a0810",
+    "skin": "#c68642",
+    "hair": "short",
+    "hairColor": "#111111",
+    "hat": "hood",
+    "hatColor": "#1e1a2a",
+    "extras": [
+     "mantle",
+     "mask"
+    ],
+    "capeColor": "#2a1a40",
+    "maskColor": "#9b5cff"
+   },
+   "voice": {
+    "name": "en-US-AvaMultilingualNeural",
+    "rate": -4,
+    "pitch": -6
+   },
+   "powers": [
+    "aura purple #9b5cff",
+    "vanish/appear",
+    "dark",
+    "lightning purple"
+   ]
+  },
+  "brann": {
+   "name": "Captain Brann",
+   "class": "Knight",
+   "rank": "A",
+   "who": "Captain of Aurel's royal guard. Loud, loyal, terrible at magic, unbeatable with a shield.",
+   "spec": {
+    "build": "adult",
+    "shirt": "#c9ced8",
+    "front": "armor",
+    "frontAcc": "#a3141e",
+    "pants": "#7a808a",
+    "shoes": "#3a3a3a",
+    "skin": "#8d5524",
+    "hair": "short",
+    "hairColor": "#3b2414",
+    "hat": "knight",
+    "extras": [
+     "pauldrons",
+     "cape"
+    ],
+    "capeColor": "#a3141e",
+    "metal": true,
+    "faceStyle": {
+     "mustache": "#3b2414"
+    }
+   },
+   "voice": {
+    "name": "en-US-AndrewMultilingualNeural",
+    "rate": 4,
+    "pitch": -6
+   },
+   "powers": [
+    "aura gold",
+    "shield",
+    "props sword + shield"
+   ]
+  },
+  "mira": {
+   "name": "Mira",
+   "class": "Healer",
+   "rank": "C",
+   "who": "The hero's classmate and best friend at the academy. Heals anything except her own nerves.",
+   "spec": {
+    "build": "kid",
+    "shirt": "#f4f4f4",
+    "front": "dress",
+    "frontAcc": "#4cd17a",
+    "pants": "#2e8b57",
+    "shoes": "#ffffff",
+    "skin": "#ffdbac",
+    "hair": "pony",
+    "hairColor": "#c0392b",
+    "extras": [
+     "cape"
+    ],
+    "capeColor": "#4cd17a"
+   },
+   "voice": {
+    "name": "en-US-EmmaMultilingualNeural",
+    "rate": 6,
+    "pitch": 8
+   },
+   "powers": [
+    "aura green #4cd17a",
+    "sparkle green",
+    "shield green"
+   ]
+  },
+  "rook": {
+   "name": "Rook",
+   "class": "Pyromancer",
+   "rank": "B",
+   "who": "The hero's rival: show-off, rich family, fire powers. Starts mean, slowly becomes an unwilling ally.",
+   "spec": {
+    "build": "kid",
+    "shirt": "#c0392b",
+    "front": "star",
+    "frontAcc": "#ffd23f",
+    "pants": "#1a1a1a",
+    "shoes": "#c0392b",
+    "skin": "#f1c27d",
+    "hair": "spiky",
+    "hairColor": "#ffb000",
+    "extras": [
+     "mantle"
+    ],
+    "capeColor": "#8a1a10"
+   },
+   "voice": {
+    "name": "en-US-AndrewMultilingualNeural",
+    "rate": 8,
+    "pitch": 4
+   },
+   "powers": [
+    "fire",
+    "pillar orange",
+    "beam orange #ff7a1a"
+   ]
+  },
+  "frostqueen": {
+   "name": "The Frost Queen",
+   "class": "Frost mage",
+   "rank": "S",
+   "who": "Ruler of Frostmere. Cold, fair, never lies. Freezes whatever she cannot trust.",
+   "spec": {
+    "build": "tall",
+    "shirt": "#e8f4ff",
+    "front": "dress",
+    "frontAcc": "#7fd8ff",
+    "pants": "#bfe8ff",
+    "shoes": "#ffffff",
+    "skin": "#f6e0d0",
+    "hair": "long",
+    "hairColor": "#ffffff",
+    "hat": "crown",
+    "extras": [
+     "mantle"
+    ],
+    "capeColor": "#7fb0e0"
+   },
+   "voice": {
+    "name": "en-US-AvaMultilingualNeural",
+    "rate": -8,
+    "pitch": -2
+   },
+   "powers": [
+    "beam ice-blue #bfe8ff",
+    "shield light blue",
+    "storm"
+   ]
+  },
+  "ember": {
+   "name": "Ember",
+   "class": "Dragon",
+   "rank": "?",
+   "who": "A dragon that hatched from a purple egg the hero found. Small and clumsy at first, bigger every time it comes back. Prop: egg (color #9b5cff) then dragon (color #9b5cff, color2 #ffd27a), size s grows 0.4 -> 1.2 over its appearances.",
+   "prop": {
+    "kind": "dragon",
+    "color": "#9b5cff",
+    "color2": "#ffd27a",
+    "eyes": "#ffd23f"
+   },
+   "powers": [
+    "fire",
+    "beam purple"
+   ]
+  }
+ },
+ "log": []
+}

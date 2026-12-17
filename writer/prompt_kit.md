@@ -129,9 +129,17 @@ monsters and visitors nobody has beaten, dragons, curses, portals. About 30%: su
 (honesty, compliments, sleep, jobs) only as a rare change of pace. Big stakes, clear visual powers, a fight or a
 showdown in most stories, cliffhangers in series. Endings vary, the hero can lose.
 
+## The universe (recurring characters)
+
+Read `writer/universe.md` and `data/universe.json` before writing. Stories share one world: recurring characters keep
+their exact look (`spec` → the story's `cast`) and voice (`voice` → `voices`) and come back 4–10 stories after their
+last appearance; about half the stories use at least one of them. Add new characters worth bringing back to
+`data/universe.json`, and append one `log` line per recurring character after every story: `{"story": "S0040", "who": "val", "note": "lost the duel to the hero, swore revenge"}`.
+
 ## Fantasy sets, costumes and magic (use them: this is what the audience reacts to)
 
-Places beyond the town (`"place"` in a shot):
+Places beyond the town (`"place"` in a shot; their names in the stories are in `writer/universe.md`):
+- `throne` (castle throne room), `castle` (castle courtyard, towers, flags), `market` (fantasy market village at dusk), `cave` (dragon cave with gold and crystals), `volcano`, `ice` (ice kingdom, aurora, falling snow), `swamp` (witch's hut, wisps), `skyland` (floating islands over clouds), `ruins` (temple ruins, rune circle, portal arch).
 - `arena`: magic tournament arena, sand ring, a crowd on the stands all around, glowing barrier, braziers. `arenaGate`: the same arena looking at the big gate fighters come through.
 - `hall`: the magic academy's great hall: stone walls, tall glowing windows, four house banners, long tables, floating candles.
 - `library`: the academy library: walls of books, a round table with a globe and a glowing orb.
@@ -139,6 +147,9 @@ Places beyond the town (`"place"` in a shot):
 Mix them with the town: a story can start in town (the rule) and move to the academy or the arena (the showdown).
 
 Costumes (in the story's `cast`): `"hat": "wizard"` (pointy hat; `hatColor`, `hatAcc`) or `"hat": "hood"`; `"extras"`: `"robe"` (long robe; `robeColor`, `robeAcc`), `"mantle"` (long cape with a collar; `capeColor`), `"cape"` (short cape; `capeColor`), `"pauldrons"` (metal shoulders; `metalColor`), `"mask"` (band over the eyes; `maskColor`), `"goggles"`. With `"front": "armor"` (+ `frontAcc`) for fighters. The hero keeps his orange hoodie and glasses: he can add goggles or a cape for a story, never lose the hoodie.
+
+Creatures (in a shot's `"props"`, e.g. `{"id": "drake", "kind": "dragon", "at": [0, -14], "ry": 0, "s": 1, "color": "#2e8b57"}`; they are framed with the cast automatically; `"s"` scales them, `"ry"` turns them, an `"appear"`/`"vanish"` phrase makes them pop in/out; effects can target them with `"on": "prop:drake"`):
+`dragon` (options `color`, `color2`, `eyes`, `fly`), `wolf` (`color`, `eyes`, `run`, `howl`), `phoenix` (`color`), `unicorn` (`color`, `mane`, `run`), `golem` (`color`, `rune`, `smash`), `slime` (`color`, `hop`), `owl`, `spider` (`color`, `eyes`), `egg` (`color`, `shake`), `griffin` (`color`, `color2`, `fly`). Big ones (dragon, golem) stand 10–16 behind the cast (`"at": [0, -14]`) so everyone fits.
 
 Magic effects (in a shot's `"fx"`, with `"at"` = the phrase when it starts, optional `"until"`, `"color"`, `"size"`):
 - `"lightning"`: bolt from `"on"` (the caster's hand) to `"to"` (who is hit); without `"on"` it strikes `"to"` from the sky.
