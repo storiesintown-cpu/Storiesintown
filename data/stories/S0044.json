@@ -1,0 +1,1426 @@
+{
+  "id": "S0044",
+  "engine": "kit",
+  "rule": "In this town, the scarecrow in the old field takes one step closer to town every time someone tells a lie.",
+  "title": "In this town, every lie brings the scarecrow one step closer",
+  "description": "Every lie in town moves the scarecrow one step closer. This week it moved every night, and I followed the lie home.",
+  "hashtags": [
+    "#scarecrow",
+    "#spooky",
+    "#lies",
+    "#horror",
+    "#animation",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In This Town, Every Lie Brings the Scarecrow Closer",
+        "rule": "In this town, the scarecrow in the old field takes one step closer to town every time someone tells a lie.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "crow": {
+            "build": "tall",
+            "shirt": "#8d6e63",
+            "front": "buttons",
+            "frontAcc": "#d4a373",
+            "pants": "#6d4c41",
+            "shoes": "#3e2723",
+            "skin": "#e9c46a",
+            "hair": "messy",
+            "hairColor": "#d4a373",
+            "hat": "top",
+            "hatColor": "#3e2723",
+            "faceStyle": {
+              "brow": "#3e2723"
+            }
+          },
+          "ott": {
+            "build": "adult",
+            "shirt": "#4a6fa5",
+            "front": "pajamas",
+            "frontAcc": "#dbe4ee",
+            "pants": "#4a6fa5",
+            "shoes": "#6c757d",
+            "skin": "#f1c27d",
+            "hair": "bald",
+            "hairColor": "#dee2e6",
+            "faceStyle": {
+              "mustache": "#dee2e6",
+              "glasses": "#343a40"
+            }
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "theo": {
+            "preset": "theo"
+          },
+          "girl": {
+            "preset": "girl"
+          },
+          "boy": {
+            "preset": "boy"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen seventy two",
+            "1972"
+          ],
+          [
+            "Nine hundred",
+            "900"
+          ],
+          [
+            "Six hundred",
+            "600"
+          ],
+          [
+            "Two hundred",
+            "200"
+          ],
+          [
+            "Fifty",
+            "50"
+          ],
+          [
+            "Twenty",
+            "20"
+          ],
+          [
+            "Ten",
+            "10"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "ott": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "mayor": "en-US-AndrewMultilingualNeural"
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, the scarecrow in the old field takes one step closer to town every time someone tells a lie.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Tell your mom you brushed your teeth? One step. Tell your friend you love the haircut? One step.",
+            "mood": "sneaky",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen seventy two, the whole town lied about a surprise party. The scarecrow ended up in the bakery. Nobody ate bread for a month.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "So we keep a counter on the town hall. How many steps it is from the gate.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Most years, it's about a thousand. People here are very, very honest.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I'm the town's worst liar. Grandpa Ott says it's a gift.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Honest kids sleep well. Remember that.",
+            "mood": "love",
+            "pause": 0.1,
+            "speaker": "ott"
+          },
+          {
+            "text": "Then, last week, the counter started dropping. Fast. Nine hundred. Six hundred. Two hundred.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Who is lying this much?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "mayor",
+            "emotion": "angry"
+          },
+          {
+            "text": "Nobody knew. So the town did the only thing it could. Everyone stopped talking.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Total silence. And still, every night, the counter dropped. Fifty. Twenty. Ten.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "So I followed the sound. Late at night. Down the street, past the bakery, to my own house.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "To Grandpa Ott's room. He was asleep. Talking in his sleep.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "I'm not scared of anything.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "ott",
+            "emotion": "whisper"
+          },
+          {
+            "text": "One step. Every night, in his dreams, Grandpa told the same lie.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Grandpa. Wake up. Please.",
+            "mood": "night",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "scared"
+          },
+          {
+            "text": "He didn't. And then I heard it. A knock. On our front door.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "I didn't open it. I just whispered the first thing I could think of.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Nobody's home.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "whisper"
+          },
+          {
+            "text": "The knocking stopped. Then the doorknob turned. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "extras": 2
+        },
+        {
+          "at": "the scarecrow in the old field",
+          "place": "field",
+          "cast": [
+            {
+              "who": "crow",
+              "face": "meh",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 1.3
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "one step closer",
+          "place": "field",
+          "cast": [
+            {
+              "who": "crow",
+              "face": "evil",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "s": 1.3,
+              "to": "front",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "low",
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "step",
+              "on": "crow",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "every time someone tells a lie",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "sheepish",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "exclaim",
+              "at": "lie",
+              "on": "folk1",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "Tell your mom",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "theo",
+              "face": "grin",
+              "do": "talk",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "folk4",
+              "face": "smile",
+              "do": "hips",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "One step",
+          "place": "field",
+          "cast": [
+            {
+              "who": "crow",
+              "face": "evil",
+              "do": "idle",
+              "at": "back",
+              "look": "cam",
+              "s": 1.3,
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Tell your friend",
+          "place": "street",
+          "cast": [
+            {
+              "who": "girl",
+              "face": "grin",
+              "do": "talk",
+              "at": "left",
+              "look": "boy"
+            },
+            {
+              "who": "boy",
+              "face": "proud",
+              "do": "hips",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          }
+        },
+        {
+          "at": "One step",
+          "place": "field",
+          "cast": [
+            {
+              "who": "crow",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam",
+              "s": 1.3
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "crow",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "In nineteen seventy two",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "happy",
+              "do": "present",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "folk2"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "grin",
+            "do": "idle"
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "surprise party",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "grin",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "party",
+              "on": "folk2"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "folk2"
+            }
+          ],
+          "look": "flashback"
+        },
+        {
+          "at": "The scarecrow ended up",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "crow",
+              "face": "evil",
+              "do": "idle",
+              "at": "counter",
+              "look": "cam",
+              "s": 1.3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "Nobody ate bread",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "face": "cry",
+              "do": "cry",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "look": "flashback"
+        },
+        {
+          "at": "So we keep a counter",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "worried",
+              "do": "point",
+              "at": "left",
+              "look": "board"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "board",
+              "kind": "sign",
+              "at": [
+                0,
+                1
+              ],
+              "text": [
+                "STEPS AWAY",
+                "1,000"
+              ],
+              "key": true
+            }
+          ]
+        },
+        {
+          "at": "How many steps",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "worried",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "on": "prop:board"
+          },
+          "props": [
+            {
+              "id": "board",
+              "kind": "sign",
+              "at": [
+                0,
+                1
+              ],
+              "text": [
+                "STEPS AWAY",
+                "1,000"
+              ],
+              "key": true
+            }
+          ]
+        },
+        {
+          "at": "Most years",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "smile",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "thousand",
+              "on": "mayor",
+              "text": "1,000 STEPS"
+            }
+          ]
+        },
+        {
+          "at": "very, very honest",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "smile",
+              "do": "bow",
+              "at": "left",
+              "look": "folk4"
+            },
+            {
+              "who": "folk4",
+              "face": "smile",
+              "do": "bow",
+              "at": "right",
+              "look": "folk3"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "the town's worst liar",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "liar",
+              "on": "me",
+              "text": "WORST LIAR"
+            }
+          ]
+        },
+        {
+          "at": "Grandpa Ott says",
+          "place": "living",
+          "cast": [
+            {
+              "who": "ott",
+              "face": "smile",
+              "do": "sit",
+              "at": "sofa",
+              "look": "cam"
+            },
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          }
+        },
+        {
+          "at": "Honest kids sleep well",
+          "place": "living",
+          "cast": [
+            {
+              "who": "ott",
+              "face": "smile",
+              "do": "sit",
+              "at": "sofa",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "ott"
+            ]
+          }
+        },
+        {
+          "at": "the counter started dropping",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "gasp",
+              "do": "shock",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "props": [
+            {
+              "id": "board",
+              "kind": "sign",
+              "at": [
+                0,
+                1
+              ],
+              "text": [
+                "STEPS AWAY",
+                "900"
+              ],
+              "key": true
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Nine hundred",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "scared",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "on": "prop:board"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "Nine",
+              "on": "prop:board",
+              "count": [
+                900,
+                200
+              ],
+              "dur": 2.5,
+              "suffix": " STEPS"
+            }
+          ],
+          "props": [
+            {
+              "id": "board",
+              "kind": "sign",
+              "at": [
+                0,
+                1
+              ],
+              "text": [
+                "STEPS AWAY",
+                ""
+              ],
+              "key": true
+            }
+          ],
+          "sky": "dusk"
+        },
+        {
+          "at": "Who is lying this much",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "angry",
+              "do": "angry",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "dusk"
+        },
+        {
+          "at": "Nobody knew",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "worried",
+              "do": "shrug",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "sky": "dusk",
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "worried",
+            "do": "shrug"
+          }
+        },
+        {
+          "at": "Everyone stopped talking",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "meh",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "meh",
+            "do": "idle"
+          },
+          "sfx": [
+            {
+              "at": "talking",
+              "s": "crickets",
+              "gain": -6
+            }
+          ]
+        },
+        {
+          "at": "Total silence",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "every night, the counter dropped",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "scared",
+              "do": "scared",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "on": "prop:board"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "Fifty",
+              "on": "prop:board",
+              "count": [
+                50,
+                20
+              ],
+              "dur": 1,
+              "suffix": " STEPS"
+            }
+          ],
+          "props": [
+            {
+              "id": "board",
+              "kind": "sign",
+              "at": [
+                0,
+                1
+              ],
+              "text": [
+                "STEPS AWAY",
+                ""
+              ],
+              "key": true
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Twenty. Ten",
+          "place": "street",
+          "cast": [
+            {
+              "who": "crow",
+              "face": "evil",
+              "do": "idle",
+              "at": "back",
+              "look": "cam",
+              "s": 1.3
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "crow",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "So I followed the sound",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "sneak",
+              "at": "left",
+              "look": "cam",
+              "to": "right",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "past the bakery",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "sneak",
+              "at": "left",
+              "look": "cam",
+              "to": "right",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "to my own house",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "To Grandpa Ott's room",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "ott",
+              "face": "sleepy",
+              "do": "sleep",
+              "at": "bed",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "height": "high"
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "Talking in his sleep",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "ott",
+              "face": "sleepy",
+              "do": "sleep",
+              "at": "bed",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "high"
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "ott",
+              "part": "above"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "I'm not scared",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "ott",
+              "face": "talk",
+              "do": "sleep",
+              "at": "bed",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "high"
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "One step",
+          "place": "street",
+          "cast": [
+            {
+              "who": "crow",
+              "face": "evil",
+              "do": "idle",
+              "at": "back",
+              "look": "cam",
+              "s": 1.3,
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "crow",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Every night, in his dreams",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "ott",
+              "face": "sleepy",
+              "do": "sleep",
+              "at": "bed",
+              "look": "cam"
+            },
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "the same lie",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "Grandpa. Wake up",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "talk",
+              "at": "left",
+              "look": "ott"
+            },
+            {
+              "who": "ott",
+              "face": "sleepy",
+              "do": "sleep",
+              "at": "bed",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "He didn't",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "ott",
+              "face": "sleepy",
+              "do": "sleep",
+              "at": "bed",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "height": "high"
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "ott",
+              "part": "above"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "And then I heard it",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "look",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "exclaim",
+              "at": "heard",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "sky": "roomNight"
+        },
+        {
+          "at": "A knock",
+          "place": "home",
+          "cast": [
+            {
+              "who": "crow",
+              "face": "evil",
+              "do": "idle",
+              "at": "door",
+              "look": "cam",
+              "s": 1.3
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "crow",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "knock",
+              "s": "knock"
+            }
+          ]
+        },
+        {
+          "at": "On our front door",
+          "place": "home",
+          "cast": [
+            {
+              "who": "crow",
+              "face": "evil",
+              "do": "idle",
+              "at": "door",
+              "look": "cam",
+              "s": 1.3
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "crow",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "I didn't open it",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "I just whispered",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "Nobody's home",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "roomNight"
+        },
+        {
+          "at": "The knocking stopped",
+          "place": "home",
+          "cast": [
+            {
+              "who": "crow",
+              "face": "meh",
+              "do": "idle",
+              "at": "door",
+              "look": "cam",
+              "s": 1.3
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "stopped",
+              "s": "crickets",
+              "gain": -6
+            }
+          ]
+        },
+        {
+          "at": "the doorknob turned",
+          "place": "home",
+          "cast": [
+            {
+              "who": "crow",
+              "face": "evil",
+              "do": "idle",
+              "at": "door",
+              "look": "cam",
+              "s": 1.3
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "turned",
+              "on": "crow",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "dark",
+              "at": "turned",
+              "dur": 0.6
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "zoom"
+          },
+          "sky": "roomNight"
+        }
+      ]
+    }
+  ]
+}
