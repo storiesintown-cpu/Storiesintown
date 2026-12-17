@@ -172,7 +172,8 @@
     },
     "S0033": {
       "published": [
-        1
+        1,
+        2
       ],
       "discarded": false
     },
@@ -226,7 +227,7 @@
     "2026-12-16": 3,
     "2026-12-17": 3
   },
-  "telegram_offset": 444747996,
+  "telegram_offset": 444747997,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -1034,6 +1035,29 @@
       "t": "2026-12-17T19:30:22+00:00",
       "event": "produced",
       "vid": "S0033_p2"
+    },
+    {
+      "t": "2026-12-17T21:29:22+00:00",
+      "event": "published",
+      "vid": "S0033_p2",
+      "res": {
+        "youtube": {
+          "id": "JQlEDJQpzN8",
+          "url": "https://youtube.com/shorts/JQlEDJQpzN8",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "17950023129365707",
+          "url": "https://www.instagram.com/reel/DhEJNeeq3Pr/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202612172129213B7D4952546C4C0487BE'}"
+      }
     }
   ],
   "slot_runs": {
