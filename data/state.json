@@ -171,7 +171,9 @@
       "discarded": false
     },
     "S0033": {
-      "published": [],
+      "published": [
+        1
+      ],
       "discarded": false
     },
     "S0034": {
@@ -199,19 +201,7 @@
       "discarded": false
     }
   },
-  "pending": [
-    {
-      "vid": "S0033_p1",
-      "story": "S0033",
-      "part": 1,
-      "seed": 0,
-      "message_id": 176,
-      "title": "In this town, the Mirror Knight copies every move you make (Part 1/3)",
-      "created": "2026-12-17T16:25:50+00:00",
-      "clean": true,
-      "thumb_t": 13.3
-    }
-  ],
+  "pending": [],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
@@ -224,7 +214,7 @@
     "2026-12-16": 3,
     "2026-12-17": 2
   },
-  "telegram_offset": 444747995,
+  "telegram_offset": 444747996,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -999,6 +989,34 @@
       "t": "2026-12-17T16:25:50+00:00",
       "event": "produced",
       "vid": "S0033_p1"
+    },
+    {
+      "t": "2026-12-17T19:23:02+00:00",
+      "event": "published",
+      "vid": "S0033_p1",
+      "res": {
+        "youtube": {
+          "id": "jh74G7PhOew",
+          "url": "https://youtube.com/shorts/jh74G7PhOew",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18044549825851872",
+          "url": "https://www.instagram.com/reel/DhD6X7UBiZo/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7720354648858691606",
+          "url": "",
+          "mode": "inbox",
+          "status": "PROCESSING"
+        }
+      }
     }
   ],
   "slot_runs": {
