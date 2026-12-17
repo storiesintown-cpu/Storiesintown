@@ -205,12 +205,11 @@
       "story": "S0033",
       "part": 1,
       "seed": 0,
-      "message_id": null,
+      "message_id": 176,
       "title": "In this town, the Mirror Knight copies every move you make (Part 1/3)",
       "created": "2026-12-17T16:25:50+00:00",
       "clean": true,
-      "thumb_t": 13.3,
-      "send_at": "2026-12-17T18:00:00+00:00"
+      "thumb_t": 13.3
     }
   ],
   "produced": {
