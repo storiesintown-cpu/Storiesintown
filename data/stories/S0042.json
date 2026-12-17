@@ -1,0 +1,2650 @@
+{
+  "id": "S0042",
+  "engine": "kit",
+  "rule": "In this town, every year on the longest night, the Stone Giant walks down from the hills and asks one riddle. Answer wrong, and he takes every light in town.",
+  "title": "In this town, the Stone Giant asks one riddle a year",
+  "description": "Every year a giant comes down from the hills with one riddle, and a wrong answer costs the town its light. This year he skipped my genius sister and picked me.",
+  "hashtags": [
+    "#giant",
+    "#riddle",
+    "#fantasy",
+    "#monster",
+    "#animation",
+    "#story"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 2,
+      "story": {
+        "title": "In This Town, the Stone Giant Asks One Riddle a Year",
+        "rule": "In this town, every year on the longest night, the Stone Giant walks down from the hills and asks one riddle. Answer wrong, and he takes every light in town.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "giant": {
+            "build": "tall",
+            "shirt": "#6c757d",
+            "front": "armor",
+            "frontAcc": "#495057",
+            "pants": "#495057",
+            "shoes": "#343a40",
+            "skin": "#adb5bd",
+            "hair": "bald",
+            "hairColor": "#495057",
+            "faceStyle": {
+              "brow": "#212529"
+            }
+          },
+          "wren": {
+            "build": "kid",
+            "shirt": "#2a9d8f",
+            "front": "star",
+            "frontAcc": "#e9c46a",
+            "pants": "#264653",
+            "shoes": "#e9c46a",
+            "skin": "#f1c27d",
+            "hair": "pony",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "knight": {
+            "preset": "knight"
+          },
+          "chief": {
+            "preset": "chief"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "teacher": {
+            "preset": "teacher"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen ninety nine",
+            "1999"
+          ],
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "giant": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          },
+          "wren": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "In this town, every year on the longest night, the Stone Giant walks down from the hills and asks one riddle.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "Answer right, and he leaves. Answer wrong, and he takes every light in town. For a whole year.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "In nineteen ninety nine, the mayor answered wrong. The town spent a year eating dinner in the dark. Somebody ate a candle.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "So everyone trains. The teacher teaches riddles instead of math. The knight practices answering with his sword.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "Because some people don't answer. They fight. Nobody has ever won a fight against the Giant.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "And me? I'm terrible at riddles. Ask me what has keys but no locks, and I'll say my mom.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "My sister Wren is the opposite. Nine years old, solves every riddle in two seconds. She's never wrong.",
+            "mood": "light",
+            "pause": 0.1
+          },
+          {
+            "text": "A piano. Obviously. Try harder.",
+            "mood": "light",
+            "pause": 0.1,
+            "speaker": "wren",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "This year, the longest night came. Every lamp in town was lit. The ground started to shake.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "The Giant stepped over the school like it was a fence. His eyes glowed red.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Who answers for the town?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "giant"
+          },
+          {
+            "text": "Everyone pointed at Wren. Wren stepped forward. Proud. Ready.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "But the Giant didn't look at her. He leaned down. Past her. To me.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Not her. The one who is never right.",
+            "mood": "night",
+            "pause": 0.1,
+            "speaker": "giant",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Wait. Me?",
+            "mood": "night",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "scared"
+          },
+          {
+            "text": "The whole town went silent. Wren grabbed my hand. And the Giant asked his riddle.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "extras": 3
+        },
+        {
+          "at": "the Stone Giant walks down",
+          "place": "field",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "idle",
+              "at": "back",
+              "look": "cam",
+              "s": 3.5,
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "asks one riddle",
+          "place": "field",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "talk",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "question",
+              "at": "riddle",
+              "on": "giant",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Answer right",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "happy",
+              "do": "cheer",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Answer wrong",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "scared",
+              "do": "scared",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "dark",
+              "at": "light",
+              "dur": 0.8
+            }
+          ],
+          "props": [
+            {
+              "kind": "lamp",
+              "at": [
+                -2.5,
+                -1
+              ]
+            },
+            {
+              "kind": "lamp",
+              "at": [
+                2.5,
+                -1
+              ]
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "For a whole year",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "cry",
+              "do": "cry",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "year",
+              "on": "folk2",
+              "text": "365 DAYS"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "In nineteen ninety nine",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "sheepish",
+              "do": "talk",
+              "at": [
+                -4,
+                3
+              ],
+              "look": "giant"
+            },
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "idle",
+              "at": [
+                2,
+                -3
+              ],
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night",
+          "look": "flashback"
+        },
+        {
+          "at": "answered wrong",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "sad",
+              "do": "cry",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night",
+          "look": "flashback"
+        },
+        {
+          "at": "eating dinner in the dark",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk3",
+              "face": "meh",
+              "do": "eat",
+              "at": [
+                -2,
+                0.5
+              ],
+              "look": "cam"
+            },
+            {
+              "who": "folk4",
+              "face": "worried",
+              "do": "eat",
+              "at": [
+                2,
+                0.5
+              ],
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "roomNight",
+          "look": "flashback"
+        },
+        {
+          "at": "Somebody ate a candle",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk4",
+              "face": "blink",
+              "do": "eat",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "look": "flashback"
+        },
+        {
+          "at": "So everyone trains",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "determined",
+              "do": "fist",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "determined",
+            "do": "fist"
+          }
+        },
+        {
+          "at": "The teacher teaches riddles",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "proud",
+              "do": "talk",
+              "at": "board",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "question",
+              "at": "riddles",
+              "on": "teacher",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "instead of math",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "smug",
+              "do": "hips",
+              "at": "board",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "teacher"
+            ]
+          }
+        },
+        {
+          "at": "The knight practices",
+          "place": "field",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "determined",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "hold": "knight"
+            }
+          ]
+        },
+        {
+          "at": "with his sword",
+          "place": "field",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "proud",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "sword",
+              "hold": "knight"
+            }
+          ]
+        },
+        {
+          "at": "Because some people don't answer",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "angry",
+              "do": "present",
+              "at": [
+                -4,
+                3
+              ],
+              "look": "giant"
+            },
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "idle",
+              "at": [
+                2,
+                -3
+              ],
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sword",
+              "hold": "folk5"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Nobody has ever won",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk5",
+              "face": "cry",
+              "do": "fall",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "won",
+              "amount": 0.6
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "And me?",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "move": "zoom"
+          }
+        },
+        {
+          "at": "I'm terrible at riddles",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "think",
+              "at": "board",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "question",
+              "at": "riddles",
+              "on": "me",
+              "part": "above"
+            }
+          ]
+        },
+        {
+          "at": "what has keys but no locks",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "teacher",
+              "face": "smile",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          }
+        },
+        {
+          "at": "I'll say my mom",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          }
+        },
+        {
+          "at": "My sister Wren",
+          "place": "living",
+          "cast": [
+            {
+              "who": "wren",
+              "face": "proud",
+              "do": "hips",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "whoosh": true
+        },
+        {
+          "at": "solves every riddle",
+          "place": "living",
+          "cast": [
+            {
+              "who": "wren",
+              "face": "smug",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "seconds",
+              "on": "wren",
+              "part": "head"
+            }
+          ]
+        },
+        {
+          "at": "She's never wrong",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "wren",
+              "face": "smug",
+              "do": "hips",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "wrong",
+              "on": "wren",
+              "text": "0 WRONG"
+            }
+          ]
+        },
+        {
+          "at": "A piano. Obviously",
+          "place": "living",
+          "cast": [
+            {
+              "who": "wren",
+              "face": "meh",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "wren"
+            ]
+          }
+        },
+        {
+          "at": "Try harder",
+          "place": "living",
+          "cast": [
+            {
+              "who": "wren",
+              "face": "smug",
+              "do": "point",
+              "at": "right",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          }
+        },
+        {
+          "at": "the longest night came",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk6",
+              "face": "worried",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "lamp",
+              "at": [
+                -2.5,
+                -1
+              ]
+            },
+            {
+              "kind": "lamp",
+              "at": [
+                2.5,
+                -1
+              ]
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Every lamp in town was lit",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "worried",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "sky": "night",
+          "clock": [
+            11,
+            59
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "worried",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "The ground started to shake",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "wren",
+              "face": "gasp",
+              "do": "shock",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "shake",
+              "amount": 0.8
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The Giant stepped over",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "idle",
+              "at": "back",
+              "look": "cam",
+              "s": 3.5,
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "shake",
+              "at": "school",
+              "amount": 0.8
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "His eyes glowed red",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glowed",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Who answers for the town",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "talk",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Everyone pointed at Wren",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "wren",
+              "face": "proud",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "on": "crowd"
+          },
+          "sky": "night",
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "happy",
+            "do": "point"
+          }
+        },
+        {
+          "at": "Wren stepped forward",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "wren",
+              "face": "determined",
+              "do": "idle",
+              "at": "center",
+              "look": "cam",
+              "to": "front",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Proud. Ready",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "wren",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "But the Giant didn't look",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "meh",
+              "do": "idle",
+              "look": "left",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "He leaned down",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "bow",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "To me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "whoosh": true
+        },
+        {
+          "at": "Not her",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "point",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "the one who is never right",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Wait. Me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "The whole town went silent",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "on": "crowd"
+          },
+          "sky": "night",
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "scared",
+            "do": "idle"
+          },
+          "sfx": [
+            {
+              "at": "silent",
+              "s": "crickets",
+              "gain": -6
+            }
+          ]
+        },
+        {
+          "at": "Wren grabbed my hand",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "wren",
+              "face": "worried",
+              "do": "hug",
+              "at": "left",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "the Giant asked his riddle",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "talk",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "height": "low",
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "question",
+              "at": "riddle",
+              "on": "giant",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Want part two",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "zoom"
+          },
+          "sky": "night"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 2,
+      "story": {
+        "title": "In This Town, the Stone Giant Asks One Riddle a Year",
+        "rule": "In this town, every year on the longest night, the Stone Giant walks down from the hills and asks one riddle. Answer wrong, and he takes every light in town.",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "giant": {
+            "build": "tall",
+            "shirt": "#6c757d",
+            "front": "armor",
+            "frontAcc": "#495057",
+            "pants": "#495057",
+            "shoes": "#343a40",
+            "skin": "#adb5bd",
+            "hair": "bald",
+            "hairColor": "#495057",
+            "faceStyle": {
+              "brow": "#212529"
+            }
+          },
+          "wren": {
+            "build": "kid",
+            "shirt": "#2a9d8f",
+            "front": "star",
+            "frontAcc": "#e9c46a",
+            "pants": "#264653",
+            "shoes": "#e9c46a",
+            "skin": "#f1c27d",
+            "hair": "pony",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "knight": {
+            "preset": "knight"
+          },
+          "chief": {
+            "preset": "chief"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "teacher": {
+            "preset": "teacher"
+          }
+        },
+        "captionMerge": [
+          [
+            "nineteen ninety nine",
+            "1999"
+          ]
+        ],
+        "tail": 0.9,
+        "music": "tense",
+        "voices": {
+          "giant": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          },
+          "wren": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          }
+        },
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, the Stone Giant came for his riddle, skipped my genius sister, and picked me.",
+            "mood": "flashback",
+            "pause": 0.1
+          },
+          {
+            "text": "What gets bigger the more you take away?",
+            "mood": "night",
+            "pause": 0.1,
+            "speaker": "giant",
+            "emotion": "creepy"
+          },
+          {
+            "text": "My mind went blank. Totally blank. I heard myself say...",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "Uh... my mom's patience?",
+            "mood": "trouble",
+            "pause": 0.1,
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Wrong. The first lamp went out. Then the next. Then the whole street.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "The knight charged with his sword. The Giant flicked him into the bakery.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "The fire chief threw fire. The Giant ate it. Then burped smoke.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "The mayor offered him a medal. He ate that too.",
+            "mood": "chaos",
+            "pause": 0.1
+          },
+          {
+            "text": "Then the last light in town went out. Pitch black. Only the Giant's red eyes.",
+            "mood": "night",
+            "pause": 0.1
+          },
+          {
+            "text": "A hole. The answer is a hole.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "wren",
+            "emotion": "whisper"
+          },
+          {
+            "text": "Wren knew it, of course. But he only takes answers from the one he picked.",
+            "mood": "trouble",
+            "pause": 0.1
+          },
+          {
+            "text": "So I thought about it. A hole gets bigger when you take away. So does the dark. The more light he took, the bigger his dark got.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "So I did the one thing nobody had tried. I didn't answer. I asked him one back.",
+            "mood": "wonder",
+            "pause": 0.1
+          },
+          {
+            "text": "What do you need all our light for?",
+            "mood": "wonder",
+            "pause": 0.1,
+            "speaker": "me"
+          },
+          {
+            "text": "The Giant stopped. Nobody had ever asked. His red eyes flickered. Then he whispered.",
+            "mood": "hush",
+            "pause": 0.1
+          },
+          {
+            "text": "It's dark in the hills. I'm scared of the dark.",
+            "mood": "hush",
+            "pause": 0.1,
+            "speaker": "giant",
+            "emotion": "sad"
+          },
+          {
+            "text": "Now the Stone Giant lives behind the school, next to the brightest lamp in town. Every night, I turn it on for him. Wren still does the riddles. Follow for more towns.",
+            "mood": "ending",
+            "pause": 0.1
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "idle",
+              "at": "back",
+              "look": "cam",
+              "s": 3.5,
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night",
+          "look": "flashback"
+        },
+        {
+          "at": "skipped my genius sister",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "wren",
+              "face": "sad",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "night",
+          "look": "flashback"
+        },
+        {
+          "at": "and picked me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "gasp",
+              "do": "shock",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night",
+          "look": "flashback"
+        },
+        {
+          "at": "What gets bigger",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "talk",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "question",
+              "at": "bigger",
+              "on": "giant",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "the more you take away",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "point",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "My mind went blank",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "worried",
+              "do": "think",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "question",
+              "at": "blank",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Totally blank",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Uh... my mom's",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "sheepish",
+              "do": "shrug",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Wrong",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "shout",
+              "do": "angry",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "shake",
+              "at": "Wrong",
+              "amount": 0.8
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "lamp went out",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk1",
+              "face": "scared",
+              "do": "scared",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "dark",
+              "at": "out",
+              "dur": 0.6
+            }
+          ],
+          "props": [
+            {
+              "kind": "lamp",
+              "at": [
+                2,
+                -1
+              ]
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Then the whole street",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk2",
+              "face": "gasp",
+              "do": "shock",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "dark",
+              "at": "street",
+              "dur": 1
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The knight charged",
+          "place": "field",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "angry",
+              "do": "hold",
+              "at": "left",
+              "look": "cam",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "charged",
+              "on": "knight"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sword",
+              "hold": "knight"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "flicked him into the bakery",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "knight",
+              "face": "scared",
+              "do": "fall",
+              "look": "cam",
+              "y": 2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "spin",
+              "at": "flicked",
+              "on": "knight",
+              "amount": 2
+            },
+            {
+              "type": "shake",
+              "at": "bakery",
+              "amount": 0.6
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The fire chief threw fire",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "chief",
+              "face": "angry",
+              "do": "throw",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "chief",
+              "part": "hand",
+              "size": 0.5
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The Giant ate it",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "smug",
+              "do": "eat",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "fire",
+              "at": "ate",
+              "on": "giant",
+              "part": "face",
+              "size": 0.4
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "burped smoke",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "smug",
+              "do": "idle",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "smoke",
+              "at": "smoke",
+              "on": "giant",
+              "part": "head"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The mayor offered him a medal",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "face": "sheepish",
+              "do": "present",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "coin",
+              "hold": "mayor",
+              "color": "#ffd166"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "He ate that too",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "smug",
+              "do": "eat",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "the last light in town went out",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "dark",
+              "at": "out",
+              "dur": 1.2
+            }
+          ],
+          "sky": "night",
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "scared",
+            "do": "scared"
+          }
+        },
+        {
+          "at": "Pitch black",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "scared",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "dark",
+              "dur": 0.5
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Only the Giant's red eyes",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "idle",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 20,
+            "height": "low",
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "A hole. The answer",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "wren",
+              "face": "worried",
+              "do": "idle",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Wren knew it",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "wren",
+              "face": "worried",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            },
+            {
+              "who": "me",
+              "face": "scared",
+              "do": "idle",
+              "at": "right",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "he only takes answers",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "evil",
+              "do": "no",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "So I thought about it",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "think",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "A hole gets bigger",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "meh",
+              "do": "think",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "question",
+              "at": "hole",
+              "on": "me",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "So does the dark",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "meh",
+              "do": "idle",
+              "at": "back",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            },
+            {
+              "type": "dark",
+              "at": "dark",
+              "dur": 0.5
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "The more light he took",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "So I did the one thing",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "fist",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I didn't answer",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "no",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I asked him one back",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "point",
+              "at": [
+                -4,
+                3
+              ],
+              "look": "giant"
+            },
+            {
+              "who": "giant",
+              "face": "blink",
+              "do": "idle",
+              "at": [
+                2,
+                -3
+              ],
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "What do you need",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "face": "determined",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "night"
+        },
+        {
+          "at": "The Giant stopped",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "blink",
+              "do": "idle",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Nobody had ever asked",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "wren",
+              "face": "wow",
+              "do": "idle",
+              "at": "center",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "on": "crowd"
+          },
+          "sky": "night",
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "wow",
+            "do": "idle"
+          }
+        },
+        {
+          "at": "His red eyes flickered",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "meh",
+              "do": "idle",
+              "look": "cam",
+              "s": 3.5,
+              "then": [
+                {
+                  "at": "flickered",
+                  "face": "sad"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "giant",
+              "part": "face",
+              "color": "#ff2e2e"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Then he whispered",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "sad",
+              "do": "sit",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night"
+        },
+        {
+          "at": "It's dark in the hills",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "sad",
+              "do": "sit",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night"
+        },
+        {
+          "at": "I'm scared of the dark",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "cry",
+              "do": "cry",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night"
+        },
+        {
+          "at": "Now the Stone Giant lives",
+          "place": "school",
+          "cast": [
+            {
+              "who": "giant",
+              "face": "happy",
+              "do": "sit",
+              "at": "back",
+              "look": "cam",
+              "s": 3.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:biglamp",
+              "color": "#ffe066",
+              "size": 2
+            }
+          ],
+          "props": [
+            {
+              "id": "biglamp",
+              "kind": "lamp",
+              "at": [
+                3.5,
+                1
+              ],
+              "s": 1.6
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "the brightest lamp",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "idle",
+              "at": "left",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:biglamp",
+              "color": "#ffe066",
+              "size": 2
+            }
+          ],
+          "props": [
+            {
+              "id": "biglamp",
+              "kind": "lamp",
+              "at": [
+                1.5,
+                0
+              ],
+              "s": 1.3,
+              "key": true
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Every night, I turn it on",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "happy",
+              "do": "present",
+              "at": "left",
+              "look": "biglamp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "on",
+              "on": "prop:biglamp",
+              "color": "#ffe066",
+              "size": 2
+            }
+          ],
+          "props": [
+            {
+              "id": "biglamp",
+              "kind": "lamp",
+              "at": [
+                1.5,
+                0
+              ],
+              "s": 1.3
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Wren still does the riddles",
+          "place": "school",
+          "cast": [
+            {
+              "who": "wren",
+              "face": "smug",
+              "do": "hips",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "question",
+              "at": "riddles",
+              "on": "wren",
+              "part": "above"
+            }
+          ],
+          "sky": "night"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "zoom"
+          },
+          "sky": "night"
+        }
+      ]
+    }
+  ]
+}
