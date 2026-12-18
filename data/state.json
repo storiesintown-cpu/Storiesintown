@@ -209,12 +209,11 @@
       "story": "S0034",
       "part": 1,
       "seed": 0,
-      "message_id": null,
+      "message_id": 191,
       "title": "In this town, gravity switches off every day at noon",
       "created": "2026-12-18T17:01:34+00:00",
       "clean": true,
-      "thumb_t": 4.8,
-      "send_at": "2026-12-18T18:00:00+00:00"
+      "thumb_t": 4.8
     }
   ],
   "produced": {
