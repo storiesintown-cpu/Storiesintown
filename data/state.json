@@ -202,7 +202,20 @@
       "discarded": false
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "vid": "S0033_p3",
+      "story": "S0033",
+      "part": 3,
+      "seed": 0,
+      "message_id": null,
+      "title": "In this town, the Mirror Knight copies every move you make (Part 3/3)",
+      "created": "2026-12-18T10:53:35+00:00",
+      "clean": true,
+      "thumb_t": 2.3,
+      "send_at": "2026-12-18T12:00:00+00:00"
+    }
+  ],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
@@ -213,7 +226,8 @@
     "2026-12-14": 3,
     "2026-12-15": 3,
     "2026-12-16": 3,
-    "2026-12-17": 3
+    "2026-12-17": 3,
+    "2026-12-18": 1
   },
   "telegram_offset": 444747997,
   "log": [
@@ -1046,6 +1060,11 @@
         },
         "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202612172129213B7D4952546C4C0487BE'}"
       }
+    },
+    {
+      "t": "2026-12-18T10:53:35+00:00",
+      "event": "produced",
+      "vid": "S0033_p3"
     }
   ],
   "slot_runs": {
