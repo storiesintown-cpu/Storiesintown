@@ -211,11 +211,12 @@
       "story": "S0035",
       "part": 1,
       "seed": 0,
-      "message_id": 195,
+      "message_id": null,
       "title": "In this town, every spell costs you one word forever",
       "created": "2026-12-18T19:34:07+00:00",
       "clean": true,
-      "thumb_t": 7.55
+      "thumb_t": 7.55,
+      "send_at": "2026-12-18T21:00:00+00:00"
     }
   ],
   "produced": {
