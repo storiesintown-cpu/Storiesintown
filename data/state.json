@@ -216,12 +216,11 @@
       "story": "S0037",
       "part": 1,
       "seed": 0,
-      "message_id": null,
+      "message_id": 210,
       "title": "In this town, the clock strikes thirteen at three in the morning",
       "created": "2026-12-19T20:01:15+00:00",
       "clean": true,
-      "thumb_t": 12.05,
-      "send_at": "2026-12-19T21:00:00+00:00"
+      "thumb_t": 12.05
     }
   ],
   "produced": {
