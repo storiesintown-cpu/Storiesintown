@@ -202,7 +202,7 @@
     }
     T.post = new THREE.ShaderMaterial({
       depthTest: false, depthWrite: false, toneMapped: false,
-      uniforms: { src: { value: T.rt.texture }, exposure: { value: 1 }, sepia: { value: 0 }, sat: { value: 1.08 }, vig: { value: 0.22 }, flash: { value: 0 }, dark: { value: 0 }, grain: { value: 0 }, seed: { value: 0 }, tint: { value: new THREE.Color(1, 1, 1) }, bloomTex: { value: null }, bloom: { value: 0 }, fx: { value: T.HQ ? 1 : 0 }, aoT: { value: null }, aoAmt: { value: 0.8 }, spx: { value: new THREE.Vector2(0.5 / (T.W * SS), 0.5 / (T.H * SS)) }, bars: { value: 0 }, glitch: { value: 0 }, look: { value: (typeof window !== "undefined" && window.__LOOK !== undefined) ? window.__LOOK : 1 } },
+      uniforms: { src: { value: T.rt.texture }, exposure: { value: 1 }, sepia: { value: 0 }, sat: { value: 1.08 }, vig: { value: 0.22 }, flash: { value: 0 }, dark: { value: 0 }, grain: { value: 0 }, seed: { value: 0 }, tint: { value: new THREE.Color(1, 1, 1) }, bloomTex: { value: null }, bloom: { value: 0 }, fx: { value: T.HQ ? 1 : 0 }, aoT: { value: null }, aoAmt: { value: 1.0 }, spx: { value: new THREE.Vector2(0.5 / (T.W * SS), 0.5 / (T.H * SS)) }, bars: { value: 0 }, glitch: { value: 0 }, look: { value: (typeof window !== "undefined" && window.__LOOK !== undefined) ? window.__LOOK : 1 } },
       vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }",
       fragmentShader: `uniform sampler2D src; uniform sampler2D bloomTex, aoT; uniform float fx, aoAmt; uniform vec2 spx; uniform float exposure, sepia, sat, vig, flash, dark, grain, seed, look, bloom, bars, glitch; uniform vec3 tint; varying vec2 vUv;
         vec3 fit(vec3 v){ vec3 a = v*(v+0.0245786)-0.000090537; vec3 b = v*(0.983729*v+0.4329510)+0.238081; return a/b; }
@@ -268,7 +268,7 @@
       T.aoA = new THREE.WebGLRenderTarget(Math.round(T.W / 2), Math.round(T.H / 2), { type: THREE.HalfFloatType });
       T.aoB = new THREE.WebGLRenderTarget(Math.round(T.W / 2), Math.round(T.H / 2), { type: THREE.HalfFloatType });
       T.aoMat = new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, vertexShader: vs2,
-        uniforms: { dep: { value: T.rt.depthTexture }, pInv: { value: new THREE.Matrix4() }, proj: { value: new THREE.Matrix4() }, rad: { value: 1.1 }, res: { value: new THREE.Vector2(T.W / 2, T.H / 2) } },
+        uniforms: { dep: { value: T.rt.depthTexture }, pInv: { value: new THREE.Matrix4() }, proj: { value: new THREE.Matrix4() }, rad: { value: 1.5 }, res: { value: new THREE.Vector2(T.W / 2, T.H / 2) } },
         fragmentShader: `uniform sampler2D dep; uniform mat4 pInv, proj; uniform float rad; uniform vec2 res; varying vec2 vUv;
           vec3 vpos(vec2 uv){ float d = texture2D(dep, uv).x; vec4 p = pInv * vec4(uv*2.0-1.0, d*2.0-1.0, 1.0); return p.xyz/p.w; }
           float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233))) * 43758.5453); }
@@ -278,7 +278,7 @@
             for (int i = 0; i < 14; i++) { float fi = float(i); float r = rpx * (fi + 0.5) / 14.0; float a = a0 + fi * 2.39996;
               vec2 o = vec2(cos(a), sin(a)) * r * vec2(res.y/res.x, 1.0); vec3 q = vpos(vUv + o) - p; float l = length(q);
               occ += max(0.0, dot(n, q / max(l, 1e-4)) - 0.08) * smoothstep(rad * 2.2, rad * 0.4, l); }
-            gl_FragColor = vec4(vec3(clamp(1.0 - occ / 14.0 * 2.2, 0.0, 1.0)), 1.0); }` });
+            gl_FragColor = vec4(vec3(clamp(1.0 - occ / 14.0 * 3.4, 0.0, 1.0)), 1.0); }` });
       T.post.uniforms.aoT.value = T.aoA.texture;
       T.aoPass = () => {
         const R = T.R, q = T.bloomQuad, w = 1 / T.aoA.width, hh = 1 / T.aoA.height;

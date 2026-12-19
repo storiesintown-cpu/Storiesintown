@@ -58,7 +58,8 @@ window.CMP = {
       spot: { pos: T.spot.position.toArray(), target: T.spot.target.position.toArray(), color: c(T.spot.color), i: T.spot.intensity, angle: T.spot.angle, pen: T.spot.penumbra, dist: T.spot.distance },
       points: T.points.map((p) => ({ pos: p.getWorldPosition(new THREE.Vector3()).toArray(), color: c(p.color), i: p.intensity, dist: p.distance })),
       post: { exposure: T.post.uniforms.exposure.value, sat: T.post.uniforms.sat.value, vig: T.post.uniforms.vig.value, tint: c(T.post.uniforms.tint.value),
-              flash: T.post.uniforms.flash.value, dark: T.post.uniforms.dark.value, sepia: T.post.uniforms.sepia.value },
+              flash: T.post.uniforms.flash.value, dark: T.post.uniforms.dark.value, sepia: T.post.uniforms.sepia.value,
+              bars: T.post.uniforms.bars ? T.post.uniforms.bars.value : 0, bloom: T.post.uniforms.bloom ? T.post.uniforms.bloom.value : 0 },
       cam: { pos: T.cam.getWorldPosition(new THREE.Vector3()).toArray(), quat: T.cam.getWorldQuaternion(new THREE.Quaternion()).toArray() } };
     const buf = await new GLTFExporter().parseAsync(T.scene, { binary: true, onlyVisible: true, maxTextureSize: 2048 });
     T.scene.remove(T.cam); hide.forEach((o, i) => (o.visible = was[i]));
