@@ -192,12 +192,19 @@
     T.points = [0, 1, 2].map(() => { const p = new THREE.PointLight("#ffcc88", 0, 30, 1.6); scene.add(p); return p; });
     scene.fog = new THREE.Fog("#cfe9ff", 120, 520);
     // post: scene -> MSAA target -> tone map + grade -> screen
-    T.rt = T.HEADLESS ? { texture: null } : new THREE.WebGLRenderTarget(T.W, T.H, { samples: 4, type: THREE.HalfFloatType });
+    // TOWN_FX = 1 (set before boot): 1.5x supersampled frame + ambient occlusion + finer shadows. Off = the approved look.
+    T.HQ = !T.HEADLESS && typeof window !== "undefined" && !!window.TOWN_FX;
+    const SS = T.HQ ? 1.5 : 1;
+    T.rt = T.HEADLESS ? { texture: null } : new THREE.WebGLRenderTarget(Math.round(T.W * SS), Math.round(T.H * SS), { samples: 4, type: THREE.HalfFloatType });
+    if (T.HQ) {
+      T.rt.depthTexture = new THREE.DepthTexture(T.rt.width, T.rt.height, THREE.FloatType);
+      sun.shadow.mapSize.set(4096, 4096); sun.shadow.radius = 4; T.spot.shadow.mapSize.set(2048, 2048);
+    }
     T.post = new THREE.ShaderMaterial({
       depthTest: false, depthWrite: false, toneMapped: false,
-      uniforms: { src: { value: T.rt.texture }, exposure: { value: 1 }, sepia: { value: 0 }, sat: { value: 1.08 }, vig: { value: 0.22 }, flash: { value: 0 }, dark: { value: 0 }, grain: { value: 0 }, seed: { value: 0 }, tint: { value: new THREE.Color(1, 1, 1) }, bloomTex: { value: null }, bloom: { value: 0 }, bars: { value: 0 }, glitch: { value: 0 }, look: { value: (typeof window !== "undefined" && window.__LOOK !== undefined) ? window.__LOOK : 1 } },
+      uniforms: { src: { value: T.rt.texture }, exposure: { value: 1 }, sepia: { value: 0 }, sat: { value: 1.08 }, vig: { value: 0.22 }, flash: { value: 0 }, dark: { value: 0 }, grain: { value: 0 }, seed: { value: 0 }, tint: { value: new THREE.Color(1, 1, 1) }, bloomTex: { value: null }, bloom: { value: 0 }, fx: { value: T.HQ ? 1 : 0 }, aoT: { value: null }, aoAmt: { value: 0.8 }, spx: { value: new THREE.Vector2(0.5 / (T.W * SS), 0.5 / (T.H * SS)) }, bars: { value: 0 }, glitch: { value: 0 }, look: { value: (typeof window !== "undefined" && window.__LOOK !== undefined) ? window.__LOOK : 1 } },
       vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }",
-      fragmentShader: `uniform sampler2D src; uniform sampler2D bloomTex; uniform float exposure, sepia, sat, vig, flash, dark, grain, seed, look, bloom, bars, glitch; uniform vec3 tint; varying vec2 vUv;
+      fragmentShader: `uniform sampler2D src; uniform sampler2D bloomTex, aoT; uniform float fx, aoAmt; uniform vec2 spx; uniform float exposure, sepia, sat, vig, flash, dark, grain, seed, look, bloom, bars, glitch; uniform vec3 tint; varying vec2 vUv;
         vec3 fit(vec3 v){ vec3 a = v*(v+0.0245786)-0.000090537; vec3 b = v*(0.983729*v+0.4329510)+0.238081; return a/b; }
         vec3 aces(vec3 c){ const mat3 I = mat3(vec3(0.59719,0.07600,0.02840), vec3(0.35458,0.90834,0.13383), vec3(0.04823,0.01566,0.83777));
           const mat3 O = mat3(vec3(1.60475,-0.10208,-0.00327), vec3(-0.53108,1.10813,-0.07276), vec3(-0.07367,-0.00605,1.07602));
@@ -208,10 +215,11 @@
           vec2 uv = vUv;
           if (glitch > 0.0) { float band = floor(vUv.y * 24.0 + seed * 7.0); float r = fract(sin(band * 91.7 + seed * 13.1) * 43758.5);
             if (r < glitch * 0.6) uv.x += (fract(r * 17.3) - 0.5) * 0.18 * glitch; }
-          vec3 c0 = texture2D(src, uv).rgb;
+          vec3 c0 = fx > 0.5 ? (texture2D(src, uv + spx*vec2(-1.0,-1.0)).rgb + texture2D(src, uv + spx*vec2(1.0,-1.0)).rgb + texture2D(src, uv + spx*vec2(-1.0,1.0)).rgb + texture2D(src, uv + spx*vec2(1.0,1.0)).rgb) * 0.25 : texture2D(src, uv).rgb;
           if (glitch > 0.0) { c0.r = texture2D(src, uv + vec2(0.012 * glitch, 0.0)).r; c0.b = texture2D(src, uv - vec2(0.012 * glitch, 0.0)).b; }
           vec3 nb = (texture2D(src, vUv+vec2(px.x,0.0)).rgb + texture2D(src, vUv-vec2(px.x,0.0)).rgb + texture2D(src, vUv+vec2(0.0,px.y)).rgb + texture2D(src, vUv-vec2(0.0,px.y)).rgb) * 0.25;
           vec3 c = max(c0 + (c0 - nb) * 0.45 * look, vec3(0.0)) * tint;   // crisper block edges (survives the platforms' compression)
+          if (fx > 0.5) c *= mix(1.0, texture2D(aoT, vUv).r, aoAmt);      // TOWN_FX: contact shadows in corners and under people
           if (bloom > 0.0) c += texture2D(bloomTex, vUv).rgb * bloom;      // glow around bright lights, magic and fire
           c = aces(c); c = oetf(c);
           float l = dot(c, vec3(0.299,0.587,0.114)); c = mix(vec3(l), c, sat);
@@ -253,6 +261,32 @@
           T.bloomBlur.uniforms.src.value = T.bloomA.texture; T.bloomBlur.uniforms.dir.value.set(bw2 * r, 0); R.setRenderTarget(T.bloomB); R.render(T.bloomScene, T.postCam);
           T.bloomBlur.uniforms.src.value = T.bloomB.texture; T.bloomBlur.uniforms.dir.value.set(0, bh2 * r); R.setRenderTarget(T.bloomA); R.render(T.bloomScene, T.postCam);
         }
+      };
+    }
+    if (T.HQ) {  // ambient occlusion from the depth buffer, half size, blurred
+      const vs2 = "varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }";
+      T.aoA = new THREE.WebGLRenderTarget(Math.round(T.W / 2), Math.round(T.H / 2), { type: THREE.HalfFloatType });
+      T.aoB = new THREE.WebGLRenderTarget(Math.round(T.W / 2), Math.round(T.H / 2), { type: THREE.HalfFloatType });
+      T.aoMat = new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, vertexShader: vs2,
+        uniforms: { dep: { value: T.rt.depthTexture }, pInv: { value: new THREE.Matrix4() }, proj: { value: new THREE.Matrix4() }, rad: { value: 1.1 }, res: { value: new THREE.Vector2(T.W / 2, T.H / 2) } },
+        fragmentShader: `uniform sampler2D dep; uniform mat4 pInv, proj; uniform float rad; uniform vec2 res; varying vec2 vUv;
+          vec3 vpos(vec2 uv){ float d = texture2D(dep, uv).x; vec4 p = pInv * vec4(uv*2.0-1.0, d*2.0-1.0, 1.0); return p.xyz/p.w; }
+          float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233))) * 43758.5453); }
+          void main(){ if (texture2D(dep, vUv).x >= 0.9999) { gl_FragColor = vec4(1.0); return; }
+            vec3 p = vpos(vUv); vec3 n = normalize(cross(dFdx(p), dFdy(p)));
+            float rpx = clamp(rad * proj[1][1] * 0.5 / -p.z, 0.004, 0.08); float a0 = h(vUv*res) * 6.2832; float occ = 0.0;
+            for (int i = 0; i < 14; i++) { float fi = float(i); float r = rpx * (fi + 0.5) / 14.0; float a = a0 + fi * 2.39996;
+              vec2 o = vec2(cos(a), sin(a)) * r * vec2(res.y/res.x, 1.0); vec3 q = vpos(vUv + o) - p; float l = length(q);
+              occ += max(0.0, dot(n, q / max(l, 1e-4)) - 0.08) * smoothstep(rad * 2.2, rad * 0.4, l); }
+            gl_FragColor = vec4(vec3(clamp(1.0 - occ / 14.0 * 2.2, 0.0, 1.0)), 1.0); }` });
+      T.post.uniforms.aoT.value = T.aoA.texture;
+      T.aoPass = () => {
+        const R = T.R, q = T.bloomQuad, w = 1 / T.aoA.width, hh = 1 / T.aoA.height;
+        T.aoMat.uniforms.pInv.value.copy(T.cam.projectionMatrixInverse); T.aoMat.uniforms.proj.value.copy(T.cam.projectionMatrix);
+        q.material = T.aoMat; R.setRenderTarget(T.aoA); R.render(T.bloomScene, T.postCam);
+        q.material = T.bloomBlur;
+        T.bloomBlur.uniforms.src.value = T.aoA.texture; T.bloomBlur.uniforms.dir.value.set(w, 0); R.setRenderTarget(T.aoB); R.render(T.bloomScene, T.postCam);
+        T.bloomBlur.uniforms.src.value = T.aoB.texture; T.bloomBlur.uniforms.dir.value.set(0, hh); R.setRenderTarget(T.aoA); R.render(T.bloomScene, T.postCam);
       };
     }
     T.postScene = new THREE.Scene();
@@ -428,6 +462,7 @@
     if (T.HEADLESS) { T.scene.updateMatrixWorld(true); T.cam.updateMatrixWorld(true); return; }
     T.R.setRenderTarget(T.rt);
     T.R.render(T.scene, T.cam);
+    if (T.aoPass) T.aoPass();
     if (T.bloomPass && T.post.uniforms.bloom.value > 0) T.bloomPass();
     T.R.setRenderTarget(null);
     T.R.render(T.postScene, T.postCam);

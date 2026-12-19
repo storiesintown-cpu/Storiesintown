@@ -1,0 +1,51 @@
+name: render-compare
+# Same moments of one story rendered three ways (current / Three.js FX / Blender EEVEE), sheets sent to Telegram.
+on:
+  workflow_dispatch:
+    inputs:
+      story: { description: "id della storia", default: "S0000" }
+      part: { description: "parte", default: "1" }
+      engine: { description: "motore Blender: EEVEE o CYCLES", default: "EEVEE" }
+      telegram: { description: "invia su Telegram (si/no)", default: "si" }
+concurrency:
+  group: render-compare
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/blender
+            ~/.cache/puppeteer
+          key: blender-4.2.5-v1
+      - name: Tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fontconfig xvfb libgl1-mesa-dri libegl1 libglx-mesa0 libxi6 libxxf86vm1 libxfixes3 libxrender1 libsm6 libxkbcommon0 libxkbcommon-x11-0 > /dev/null
+          pip install -q -r requirements.txt
+          mkdir -p ~/.fonts && curl -sL -o ~/.fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf && fc-cache -f > /dev/null
+          if [ ! -x ~/blender/blender ]; then
+            curl -sL https://download.blender.org/release/Blender4.2/blender-4.2.5-linux-x64.tar.xz | tar -xJ -C ~ && mv ~/blender-4.2.5-linux-x64 ~/blender
+          fi
+          ~/blender/blender --version | head -1
+      - name: Compare
+        env:
+          BLENDER: /home/runner/blender/blender
+          TELEGRAM_BOT_TOKEN: ${{ inputs.telegram == 'si' && secrets.TELEGRAM_BOT_TOKEN || '' }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m pipeline.render_compare ${{ inputs.story }} --part ${{ inputs.part }} --engine ${{ inputs.engine }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: compare
+          path: |
+            out/cmp/*.png
+            out/cmp/*.jpg
+            out/cmp/*.json
