@@ -220,6 +220,18 @@
       "created": "2026-12-19T16:56:03+00:00",
       "clean": true,
       "thumb_t": 9.3
+    },
+    {
+      "vid": "S0037_p1",
+      "story": "S0037",
+      "part": 1,
+      "seed": 0,
+      "message_id": null,
+      "title": "In this town, the clock strikes thirteen at three in the morning",
+      "created": "2026-12-19T20:01:15+00:00",
+      "clean": true,
+      "thumb_t": 12.05,
+      "send_at": "2026-12-19T21:00:00+00:00"
     }
   ],
   "produced": {
@@ -234,7 +246,7 @@
     "2026-12-16": 3,
     "2026-12-17": 3,
     "2026-12-18": 3,
-    "2026-12-19": 2
+    "2026-12-19": 3
   },
   "telegram_offset": 444748001,
   "log": [
@@ -1204,6 +1216,11 @@
       "t": "2026-12-19T16:56:03+00:00",
       "event": "produced",
       "vid": "S0036_p2"
+    },
+    {
+      "t": "2026-12-19T20:01:15+00:00",
+      "event": "produced",
+      "vid": "S0037_p1"
     }
   ],
   "slot_runs": {
