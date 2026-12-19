@@ -192,7 +192,8 @@
     },
     "S0036": {
       "published": [
-        1
+        1,
+        2
       ],
       "discarded": false
     },
@@ -210,17 +211,6 @@
     }
   },
   "pending": [
-    {
-      "vid": "S0036_p2",
-      "story": "S0036",
-      "part": 2,
-      "seed": 0,
-      "message_id": 205,
-      "title": "In this town, a portal opens in the school wall every Friday (Part 2/2)",
-      "created": "2026-12-19T16:56:03+00:00",
-      "clean": true,
-      "thumb_t": 9.3
-    },
     {
       "vid": "S0037_p1",
       "story": "S0037",
@@ -248,7 +238,7 @@
     "2026-12-18": 3,
     "2026-12-19": 3
   },
-  "telegram_offset": 444748001,
+  "telegram_offset": 444748002,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -1221,6 +1211,34 @@
       "t": "2026-12-19T20:01:15+00:00",
       "event": "produced",
       "vid": "S0037_p1"
+    },
+    {
+      "t": "2026-12-19T20:13:42+00:00",
+      "event": "published",
+      "vid": "S0036_p2",
+      "res": {
+        "youtube": {
+          "id": "2gFcE59YcVw",
+          "url": "https://youtube.com/shorts/2gFcE59YcVw",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "17888284269526531",
+          "url": "https://www.instagram.com/reel/DhJKEZshr_r/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7721110533625530390",
+          "url": "",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX"
+        }
+      }
     }
   ],
   "slot_runs": {
