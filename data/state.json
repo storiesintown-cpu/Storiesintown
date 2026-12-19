@@ -213,12 +213,11 @@
       "story": "S0036",
       "part": 1,
       "seed": 0,
-      "message_id": null,
+      "message_id": 200,
       "title": "In this town, a portal opens in the school wall every Friday (Part 1/2)",
       "created": "2026-12-19T11:01:55+00:00",
       "clean": true,
-      "thumb_t": 4.55,
-      "send_at": "2026-12-19T12:00:00+00:00"
+      "thumb_t": 4.55
     }
   ],
   "produced": {
