@@ -221,6 +221,17 @@
       "created": "2026-12-19T20:01:15+00:00",
       "clean": true,
       "thumb_t": 12.05
+    },
+    {
+      "vid": "S0000_p1",
+      "story": "S0000",
+      "part": 1,
+      "seed": 0,
+      "message_id": 213,
+      "title": "Hi, I'm Hoodie. Welcome to the Rules of Everything",
+      "created": "2026-12-19T22:28:34+00:00",
+      "clean": true,
+      "thumb_t": 8.55
     }
   ],
   "produced": {
@@ -235,7 +246,7 @@
     "2026-12-16": 3,
     "2026-12-17": 3,
     "2026-12-18": 3,
-    "2026-12-19": 3
+    "2026-12-19": 4
   },
   "telegram_offset": 444748002,
   "log": [
@@ -1238,6 +1249,11 @@
           "status": "SEND_TO_USER_INBOX"
         }
       }
+    },
+    {
+      "t": "2026-12-19T22:28:34+00:00",
+      "event": "produced",
+      "vid": "S0000_p1"
     }
   ],
   "slot_runs": {
