@@ -127,7 +127,7 @@ if info.get("fog"):
     bpy.context.view_layer.use_pass_mist = True
     world.mist_settings.start = info["fog"]["near"]; world.mist_settings.depth = max(1, info["fog"]["far"] - info["fog"]["near"]); world.mist_settings.falloff = "LINEAR"
     fm = CN.new("CompositorNodeMixRGB"); fm.inputs[2].default_value = (*rgb(info["fog"]["color"]), 1)
-    fk = CN.new("CompositorNodeMath"); fk.operation = "MULTIPLY"; fk.inputs[1].default_value = 0.8
+    fk = CN.new("CompositorNodeMath"); fk.operation = "MULTIPLY"; fk.inputs[1].default_value = 0.55
     CL.new(rl.outputs["Mist"], fk.inputs[0]); CL.new(fk.outputs[0], fm.inputs[0]); CL.new(last, fm.inputs[1]); last = fm.outputs[0]
 gl = CN.new("CompositorNodeGlare")
 for t in ("BLOOM", "FOG_GLOW"):
@@ -135,21 +135,9 @@ for t in ("BLOOM", "FOG_GLOW"):
     except Exception: pass
 setattrs(gl, quality="HIGH", threshold=0.8, mix=-0.6 + 0.3 * min(1.0, info["post"].get("bloom", 0.5)), size=8)
 CL.new(last, gl.inputs["Image"]); last = gl.outputs["Image"]
-# the film's grade on top: saturation, vignette, cinema bars
+# the film's saturation (vignette and cinema bars are added by pipeline/render_compare.py, same formula as the film)
 hs = CN.new("CompositorNodeHueSat"); hs.inputs["Saturation"].default_value = 1.0 + (info["post"]["sat"] - 1.0) * 2 + 0.08
 CL.new(last, hs.inputs["Image"]); last = hs.outputs["Image"]
-vg = CN.new("CompositorNodeEllipseMask"); setattrs(vg, width=0.95, height=0.78)
-vb = CN.new("CompositorNodeBlur"); setattrs(vb, filter_type="FAST_GAUSS", size_x=260, size_y=260, use_relative=False)
-CL.new(vg.outputs["Mask"], vb.inputs["Image"])
-vm = CN.new("CompositorNodeMixRGB"); vm.blend_type = "MULTIPLY"; vm.inputs[0].default_value = min(1.0, info["post"]["vig"] * 2.2)
-vr = CN.new("CompositorNodeMapRange"); vr.inputs["To Min"].default_value = 0.35
-CL.new(vb.outputs["Image"], vr.inputs["Value"]); CL.new(last, vm.inputs[1]); CL.new(vr.outputs["Value"], vm.inputs[2]); last = vm.outputs[0]
-bars = info["post"].get("bars", 0)
-if bars > 0:
-    bx = CN.new("CompositorNodeBoxMask"); setattrs(bx, x=0.5, y=0.5, width=1.0, height=1.0 - 2 * bars)
-    bm = CN.new("CompositorNodeMixRGB"); bm.inputs[2].default_value = (0, 0, 0, 1)
-    inv = CN.new("CompositorNodeInvert"); CL.new(bx.outputs["Mask"], inv.inputs["Color"])
-    CL.new(inv.outputs["Color"], bm.inputs[0]); CL.new(last, bm.inputs[1]); last = bm.outputs[0]
 CL.new(last, comp.inputs["Image"])
 
 sc.render.image_settings.file_format = "PNG"; sc.render.filepath = OUT

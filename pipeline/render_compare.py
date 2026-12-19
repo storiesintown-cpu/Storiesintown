@@ -24,6 +24,19 @@ def moments(proj, n):
     return [round((pick[i]["start"] + pick[i]["end"]) / 2, 2) for i in idx]
 
 
+def film_grade(png, info):
+    """The film's vignette and cinema bars (same formula as the post shader) on a Blender still."""
+    import numpy as np
+    im = np.asarray(Image.open(png).convert("RGB")).astype(np.float32) / 255
+    h, w = im.shape[:2]
+    y, x = np.mgrid[0:h, 0:w]; u = (x + 0.5) / w - 0.5; v = 1 - (y + 0.5) / h - 0.5
+    r = np.sqrt((u * 0.62) ** 2 + v ** 2); t = np.clip((r - 0.18) / (0.62 - 0.18), 0, 1); t = t * t * (3 - 2 * t)
+    im *= (1 - info["post"]["vig"] * t)[..., None]
+    b = info["post"].get("bars", 0)
+    if b > 0: im[: int(round(b * h))] = 0; im[h - int(round(b * h)):] = 0
+    Image.fromarray((np.clip(im, 0, 1) * 255).astype("uint8")).save(png)
+
+
 def sheet(paths, labels, out):
     ims = [Image.open(p).convert("RGB").resize((540, 960)) for p in paths]
     W = 540 * len(ims) + 10 * (len(ims) - 1)
@@ -71,6 +84,8 @@ def main():
         print(out[-2500:])
         if not os.path.exists(png):
             Image.new("RGB", (1080, 1920), "#300").save(png)
+        else:
+            film_grade(png, json.load(open(os.path.join(proj, "cmp", f"C_{i}.json"))))
         sec = float(m.group(1)) if m else time.time() - t0
         eng = m.group(2) if m else "Blender (errore)"
         cap = (f"🎬 {title} · momento {i + 1}/{len(times)} ({t:.1f}s)\n"
