@@ -26,7 +26,7 @@ sb.window = sb; sb.self = sb; sb.globalThis = sb; vm.createContext(sb);
 vm.runInContext(fs.readFileSync(path.join(ROOT, "assets/lib/three.min.js"), "utf8"), sb);
 const names = Object.keys(sb.THREE).filter((k) => /^[A-Za-z_$][\w$]*$/.test(k) && k !== "default");
 fs.writeFileSync(path.join(fx, "three_shim.mjs"), `const T = window.THREE;\nexport const { ${names.join(", ")} } = T;\nexport default T;\n`);
-const jsm = path.join(path.dirname(require.resolve("three/package.json")), "examples", "jsm");
+const jsm = path.join(ROOT, "node_modules", "three", "examples", "jsm");
 fs.cpSync(jsm, path.join(fx, "jsm"), { recursive: true });
 
 // 2) the comparison page: the film's libraries, one canvas, the exporter

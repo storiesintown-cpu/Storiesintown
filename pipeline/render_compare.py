@@ -56,7 +56,7 @@ def main():
     times = moments(proj, a.moments)
     end = json.load(open(os.path.join(proj, "shots_times.json"), encoding="utf-8"))[-1]["end"]
     print("moments:", times, "film length", end)
-    subprocess.run(["npm", "i", "--no-save", "--no-audit", "--no-fund", "puppeteer@23", "three@0.159.0"], cwd=proj, check=True)
+    subprocess.run(["npm", "i", "--no-save", "--no-audit", "--no-fund", "puppeteer@24", "three@0.159.0"], cwd=proj, check=True)
     subprocess.run(["node", "tools/compare.mjs", "--times", ",".join(map(str, times)), "--out", "cmp"], cwd=proj, check=True, timeout=3600)
     tb = json.load(open(os.path.join(proj, "cmp", "timing_browser.json")))
     frames = end * C.config().get("kit", {}).get("fps", 30)
