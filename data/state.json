@@ -198,7 +198,9 @@
       "discarded": false
     },
     "S0037": {
-      "published": [],
+      "published": [
+        1
+      ],
       "discarded": false
     },
     "S0038": {
@@ -211,17 +213,6 @@
     }
   },
   "pending": [
-    {
-      "vid": "S0037_p1",
-      "story": "S0037",
-      "part": 1,
-      "seed": 0,
-      "message_id": 210,
-      "title": "In this town, the clock strikes thirteen at three in the morning",
-      "created": "2026-12-19T20:01:15+00:00",
-      "clean": true,
-      "thumb_t": 12.05
-    },
     {
       "vid": "S0000_p1",
       "story": "S0000",
@@ -248,7 +239,7 @@
     "2026-12-18": 3,
     "2026-12-19": 4
   },
-  "telegram_offset": 444748002,
+  "telegram_offset": 444748003,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -1254,6 +1245,25 @@
       "t": "2026-12-19T22:28:34+00:00",
       "event": "produced",
       "vid": "S0000_p1"
+    },
+    {
+      "t": "2026-12-19T23:13:58+00:00",
+      "event": "published",
+      "vid": "S0037_p1",
+      "res": {
+        "youtube": {
+          "id": "x0nRn8xf5rw",
+          "url": "https://youtube.com/shorts/x0nRn8xf5rw",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "17879421720639420",
+          "url": "https://www.instagram.com/reel/DhJezs7s7GS/",
+          "comment": true
+        },
+        "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261219231358FEA1A83D19F203323C19'}"
+      }
     }
   ],
   "slot_runs": {
