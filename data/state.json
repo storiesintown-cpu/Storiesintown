@@ -191,7 +191,9 @@
       "discarded": false
     },
     "S0036": {
-      "published": [],
+      "published": [
+        1
+      ],
       "discarded": false
     },
     "S0037": {
@@ -234,7 +236,7 @@
     "2026-12-18": 3,
     "2026-12-19": 1
   },
-  "telegram_offset": 444748000,
+  "telegram_offset": 444748001,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -1169,6 +1171,34 @@
       "t": "2026-12-19T11:01:55+00:00",
       "event": "produced",
       "vid": "S0036_p1"
+    },
+    {
+      "t": "2026-12-19T13:25:43+00:00",
+      "event": "published",
+      "vid": "S0036_p1",
+      "res": {
+        "youtube": {
+          "id": "ucoaugm06-Q",
+          "url": "https://youtube.com/shorts/ucoaugm06-Q",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18662840128051434",
+          "url": "https://www.instagram.com/reel/DhIbVT1KT23/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7721005072175695894",
+          "url": "",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX"
+        }
+      }
     }
   ],
   "slot_runs": {
