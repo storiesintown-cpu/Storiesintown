@@ -7,6 +7,8 @@ on:
       part: { description: "parte", default: "1" }
       engine: { description: "motore Blender: EEVEE o CYCLES", default: "EEVEE" }
       telegram: { description: "invia su Telegram (si/no)", default: "si" }
+permissions:
+  contents: write
 concurrency:
   group: render-compare
 jobs:
@@ -49,3 +51,11 @@ jobs:
             out/cmp/*.png
             out/cmp/*.jpg
             out/cmp/*.json
+      - name: Sheets to branch render-compare-out
+        if: always()
+        run: |
+          mkdir -p /tmp/o && cp out/cmp/*.jpg out/cmp/*.json /tmp/o/ 2>/dev/null || true
+          cd /tmp/o && git init -q && git checkout -q -b render-compare-out
+          git config user.name "in-this-town-bot" && git config user.email "bot@users.noreply.github.com"
+          git add -A && git commit -q -m "render compare ${{ inputs.story }}" || exit 0
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" render-compare-out
