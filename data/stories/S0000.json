@@ -1,0 +1,948 @@
+{
+ "id": "S0000",
+ "engine": "kit",
+ "pilot": true,
+ "rule": "In this world, every rule was written in one book.",
+ "title": "Hi, I'm Hoodie. Welcome to the Rules of Everything",
+ "description": "Dragons on gold, dancing kings, a thief stealing the rules of the world, and one kid in an orange hoodie who can read them.",
+ "hashtags": [
+  "#fantasy",
+  "#animation",
+  "#story",
+  "#dragon",
+  "#magic"
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "parts": 1,
+   "story": {
+    "title": "Hi, I'm Hoodie",
+    "rule": "In this world, every rule was written in one book.",
+    "cast": {
+     "me": {
+      "build": "kid",
+      "shirt": "#f77f00",
+      "front": "hoodie",
+      "frontAcc": "#ffffff",
+      "pants": "#343a40",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "messy",
+      "hairColor": "#3b2414",
+      "faceStyle": {
+       "glasses": "#111111",
+       "freckles": 1
+      }
+     },
+     "val": {
+      "build": "tall",
+      "shirt": "#3b2a8a",
+      "front": "suit",
+      "frontAcc": "#e2b33c",
+      "pants": "#2b1f6a",
+      "shoes": "#1a1430",
+      "skin": "#f1c27d",
+      "hair": "long",
+      "hairColor": "#e8e8f0",
+      "hat": "wizard",
+      "hatColor": "#3b2a8a",
+      "hatAcc": "#e2b33c",
+      "extras": [
+       "robe",
+       "mantle"
+      ],
+      "robeColor": "#3b2a8a",
+      "robeAcc": "#e2b33c",
+      "capeColor": "#5a3ac0",
+      "faceStyle": {
+       "glasses": "#e2b33c"
+      }
+     },
+     "rook": {
+      "build": "kid",
+      "shirt": "#c0392b",
+      "front": "star",
+      "frontAcc": "#ffd23f",
+      "pants": "#1a1a1a",
+      "shoes": "#c0392b",
+      "skin": "#f1c27d",
+      "hair": "spiky",
+      "hairColor": "#ffb000",
+      "extras": [
+       "mantle"
+      ],
+      "capeColor": "#8a1a10"
+     },
+     "nyx": {
+      "build": "adult",
+      "shirt": "#1e1a2a",
+      "front": "armor",
+      "frontAcc": "#9b5cff",
+      "pants": "#141020",
+      "shoes": "#0a0810",
+      "skin": "#c68642",
+      "hair": "short",
+      "hairColor": "#111111",
+      "hat": "hood",
+      "hatColor": "#1e1a2a",
+      "extras": [
+       "mantle",
+       "mask"
+      ],
+      "capeColor": "#2a1a40",
+      "maskColor": "#9b5cff"
+     },
+     "mira": {
+      "build": "kid",
+      "shirt": "#f4f4f4",
+      "front": "dress",
+      "frontAcc": "#4cd17a",
+      "pants": "#2e8b57",
+      "shoes": "#ffffff",
+      "skin": "#ffdbac",
+      "hair": "pony",
+      "hairColor": "#c0392b",
+      "extras": [
+       "cape"
+      ],
+      "capeColor": "#4cd17a"
+     },
+     "king": {
+      "build": "adult",
+      "shirt": "#7a1020",
+      "front": "suit",
+      "frontAcc": "#e2b33c",
+      "pants": "#4a0a14",
+      "shoes": "#2a1a10",
+      "skin": "#f1c27d",
+      "hair": "short",
+      "hairColor": "#d8d8d8",
+      "hat": "crown",
+      "extras": [
+       "mantle"
+      ],
+      "capeColor": "#a3141e",
+      "faceStyle": {
+       "beard": "#d8d8d8"
+      }
+     }
+    },
+    "voices": {
+     "val": {
+      "name": "en-AU-WilliamMultilingualNeural",
+      "rate": 0,
+      "pitch": -4
+     },
+     "rook": {
+      "name": "en-US-AndrewMultilingualNeural",
+      "rate": 8,
+      "pitch": 4
+     },
+     "nyx": {
+      "name": "en-US-AvaMultilingualNeural",
+      "rate": -4,
+      "pitch": -6
+     }
+    },
+    "music": "tense",
+    "tail": 1.2,
+    "paragraphs": [
+     {
+      "text": "Hi. I'm Hoodie.",
+      "pause": 0.25,
+      "mood": "playful"
+     },
+     {
+      "text": "And this is not a normal world.",
+      "pause": 0.1,
+      "mood": "playful"
+     },
+     {
+      "text": "Here, dragons sleep on mountains of gold.",
+      "pause": 0.1,
+      "mood": "playful"
+     },
+     {
+      "text": "Kings dance, because a page told them to.",
+      "pause": 0.1,
+      "mood": "playful"
+     },
+     {
+      "text": "Mages duel in front of a roaring crowd.",
+      "pause": 0.1,
+      "mood": "playful"
+     },
+     {
+      "text": "And somewhere, a masked thief is stealing the rules of everything.",
+      "pause": 0.1,
+      "mood": "hush"
+     },
+     {
+      "text": "Every rule. One by one.",
+      "pause": 0.1,
+      "speaker": "nyx",
+      "emotion": "creepy",
+      "mood": "hush"
+     },
+     {
+      "text": "Because every rule of this world was written in one book.",
+      "pause": 0.1,
+      "mood": "hush"
+     },
+     {
+      "text": "And it's tearing apart.",
+      "pause": 0.35,
+      "mood": "hush"
+     },
+     {
+      "text": "Which explains why my town is a little weird.",
+      "pause": 0.1,
+      "mood": "playful"
+     },
+     {
+      "text": "In my town, rules fall from the sky.",
+      "pause": 0.1,
+      "mood": "playful"
+     },
+     {
+      "text": "And my glasses? They can read them.",
+      "pause": 0.1,
+      "mood": "playful"
+     },
+     {
+      "text": "So a magic academy invited me. Rank F.",
+      "pause": 0.1,
+      "mood": "playful"
+     },
+     {
+      "text": "Rank F? He has no power at all!",
+      "pause": 0.1,
+      "speaker": "rook",
+      "emotion": "excited",
+      "mood": "playful"
+     },
+     {
+      "text": "Adorable.",
+      "pause": 0.1,
+      "speaker": "val",
+      "emotion": "deadpan",
+      "mood": "playful"
+     },
+     {
+      "text": "Every episode, a new rule. A new problem. And one more piece of the truth.",
+      "pause": 0.1,
+      "mood": "playful"
+     },
+     {
+      "text": "I'm Hoodie. Follow me, because this is only the beginning.",
+      "pause": 0.1,
+      "mood": "playful"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "place": "arena",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "smile",
+       "do": "wave",
+       "look": "cam"
+      }
+     ],
+     "crowd": {
+      "n": 10,
+      "where": "behind",
+      "face": "wow",
+      "do": "cheer"
+     },
+     "cam": {
+      "size": "medium",
+      "move": "push",
+      "speed": 1.2
+     },
+     "fx": [
+      {
+       "type": "aura",
+       "on": "me",
+       "color": "#ffd23f",
+       "size": 0.8
+      }
+     ]
+    },
+    {
+     "at": "And this",
+     "place": "skyland",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "wow",
+       "do": "pointUp",
+       "look": "right"
+      }
+     ],
+     "props": [
+      {
+       "id": "d",
+       "kind": "dragon",
+       "at": [
+        5,
+        -14
+       ],
+       "ry": -70,
+       "s": 0.9,
+       "fly": true,
+       "color": "#b3202a",
+       "color2": "#ffd27a",
+       "wing": "#5a1010"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": -20,
+      "move": "push"
+     },
+     "whoosh": true
+    },
+    {
+     "at": "dragons",
+     "place": "cave",
+     "look": "epic",
+     "cast": [],
+     "props": [
+      {
+       "id": "d",
+       "kind": "dragon",
+       "at": [
+        0,
+        -8
+       ],
+       "ry": -60,
+       "s": 1.0,
+       "color": "#2e8b57"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 35,
+      "move": "orbit"
+     }
+    },
+    {
+     "at": "gold",
+     "place": "cave",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "wow",
+       "do": "shock"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "move": "push"
+     }
+    },
+    {
+     "at": "Kings",
+     "place": "throne",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "king",
+       "at": "center",
+       "face": "worried",
+       "do": "dance"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 10
+     }
+    },
+    {
+     "at": "page told",
+     "place": "throne",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "king",
+       "at": "center",
+       "face": "sheepish",
+       "do": "dance"
+      }
+     ],
+     "fx": [
+      {
+       "type": "sparkle",
+       "on": "king",
+       "color": "#ffd23f"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -25
+     }
+    },
+    {
+     "at": "Mages duel",
+     "place": "arena",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "val",
+       "at": "left",
+       "face": "determined",
+       "do": "point",
+       "look": "rook"
+      },
+      {
+       "who": "rook",
+       "at": "right",
+       "face": "angry",
+       "do": "fist",
+       "look": "val"
+      }
+     ],
+     "fx": [
+      {
+       "type": "beam",
+       "on": "val",
+       "to": "rook",
+       "color": "#9b5cff"
+      },
+      {
+       "type": "pillar",
+       "on": "rook",
+       "color": "#ff7a1a",
+       "size": 0.7
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 0
+     }
+    },
+    {
+     "at": "roaring crowd",
+     "place": "arena",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "wow",
+       "do": "cheer"
+      }
+     ],
+     "crowd": {
+      "n": 12,
+      "where": "around",
+      "face": "wow",
+      "do": "cheer"
+     },
+     "cam": {
+      "size": "wide",
+      "angle": 20,
+      "move": "pull"
+     }
+    },
+    {
+     "at": "somewhere",
+     "place": "library",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "nyx",
+       "at": "center",
+       "face": "evil",
+       "do": "sneak",
+       "look": "right"
+      }
+     ],
+     "props": [
+      {
+       "id": "b",
+       "kind": "book",
+       "hold": "nyx"
+      }
+     ],
+     "fx": [
+      {
+       "type": "aura",
+       "on": "nyx",
+       "color": "#9b5cff"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -20
+     }
+    },
+    {
+     "at": "rules of everything",
+     "place": "library",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "nyx",
+       "at": "center",
+       "face": "evil",
+       "do": "idle"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "move": "push"
+     },
+     "fx": [
+      {
+       "type": "orb",
+       "on": "nyx",
+       "color": "#9b5cff"
+      }
+     ]
+    },
+    {
+     "at": "Every rule",
+     "place": "library",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "nyx",
+       "at": "center",
+       "face": "smug",
+       "do": "talk"
+      }
+     ],
+     "cam": {
+      "size": "xclose",
+      "move": "push"
+     }
+    },
+    {
+     "at": "Because every",
+     "place": "ruins",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "me",
+       "at": "front",
+       "face": "worried",
+       "do": "look",
+       "look": "away"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 0,
+      "move": "push"
+     },
+     "fx": [
+      {
+       "type": "portal",
+       "on": "me",
+       "size": 0.7
+      }
+     ]
+    },
+    {
+     "at": "one book",
+     "place": "ruins",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "scared",
+       "do": "look",
+       "look": "away"
+      }
+     ],
+     "fx": [
+      {
+       "type": "storm"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 25
+     }
+    },
+    {
+     "at": "tearing apart",
+     "place": "ruins",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "scared",
+       "do": "shock"
+      }
+     ],
+     "fx": [
+      {
+       "type": "storm"
+      },
+      {
+       "type": "glitch",
+       "at": "tearing",
+       "until": "apart",
+       "amount": 1.2
+      },
+      {
+       "type": "flash",
+       "at": "apart"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "move": "shake"
+     }
+    },
+    {
+     "at": "Which explains",
+     "place": "plaza",
+     "extras": 4,
+     "cam": {
+      "size": "xwide",
+      "move": "push",
+      "speed": 1.6
+     },
+     "whoosh": true,
+     "fx": [
+      {
+       "type": "glitch",
+       "at": "Which",
+       "until": "explains",
+       "amount": 0.6
+      }
+     ]
+    },
+    {
+     "at": "a little weird",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "sheepish",
+       "do": "shrug"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 15
+     }
+    },
+    {
+     "at": "rules fall",
+     "place": "plazaEast",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "wow",
+       "do": "pointUp"
+      }
+     ],
+     "props": [
+      {
+       "id": "pg",
+       "kind": "paper",
+       "at": [
+        1.2,
+        0.6
+       ],
+       "y": 6,
+       "appear": "fall"
+      }
+     ],
+     "fx": [
+      {
+       "type": "sparkle",
+       "on": "prop:pg",
+       "color": "#ffd23f"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": -15
+     }
+    },
+    {
+     "at": "my glasses",
+     "place": "plazaEast",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "smug",
+       "do": "idle"
+      }
+     ],
+     "fx": [
+      {
+       "type": "sparkle",
+       "on": "me",
+       "color": "#7fd8ff"
+      },
+      {
+       "type": "aura",
+       "on": "me",
+       "color": "#7fd8ff",
+       "size": 0.6
+      }
+     ],
+     "cam": {
+      "size": "xclose",
+      "move": "push"
+     }
+    },
+    {
+     "at": "magic academy",
+     "place": "hall",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "happy",
+       "do": "wave"
+      }
+     ],
+     "crowd": {
+      "n": 8,
+      "where": "sides",
+      "face": "meh",
+      "do": "idle"
+     },
+     "cam": {
+      "size": "wide",
+      "angle": 0,
+      "move": "push"
+     }
+    },
+    {
+     "at": "Rank F",
+     "place": "hall",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "sheepish",
+       "do": "shrug"
+      }
+     ],
+     "fx": [
+      {
+       "type": "label",
+       "on": "me",
+       "text": "RANK F"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 10
+     }
+    },
+    {
+     "at": "no power",
+     "place": "hall",
+     "cast": [
+      {
+       "who": "rook",
+       "at": "left",
+       "face": "laugh",
+       "do": "laugh",
+       "look": "me"
+      },
+      {
+       "who": "me",
+       "at": "right",
+       "face": "sheepish",
+       "do": "idle",
+       "look": "rook"
+      }
+     ],
+     "crowd": {
+      "n": 6,
+      "where": "behind",
+      "face": "laugh",
+      "do": "laugh"
+     },
+     "cam": {
+      "size": "full",
+      "angle": -15
+     }
+    },
+    {
+     "at": "Adorable",
+     "place": "hall",
+     "cast": [
+      {
+       "who": "val",
+       "at": "center",
+       "face": "smug",
+       "do": "hips"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "move": "push"
+     }
+    },
+    {
+     "at": "Every episode",
+     "place": "ice",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "wow",
+       "do": "look",
+       "look": "right"
+      }
+     ],
+     "props": [
+      {
+       "id": "u",
+       "kind": "unicorn",
+       "at": [
+        4,
+        -6
+       ],
+       "ry": -40
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 20
+     }
+    },
+    {
+     "at": "new problem",
+     "place": "volcano",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "scared",
+       "do": "scared"
+      }
+     ],
+     "props": [
+      {
+       "id": "gl",
+       "kind": "golem",
+       "at": [
+        3,
+        -12
+       ],
+       "rune": "#ff6a10",
+       "color": "#3a3032",
+       "smash": true
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": -10
+     }
+    },
+    {
+     "at": "piece of the truth",
+     "place": "market",
+     "cast": [
+      {
+       "who": "me",
+       "at": "left",
+       "face": "wow",
+       "do": "hold"
+      },
+      {
+       "who": "mira",
+       "at": "right",
+       "face": "happy",
+       "do": "clap"
+      }
+     ],
+     "props": [
+      {
+       "id": "e",
+       "kind": "egg",
+       "at": [
+        0,
+        1.2
+       ],
+       "shake": true
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 0
+     }
+    },
+    {
+     "at": "I'm Hoodie",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "grin",
+       "do": "point",
+       "look": "cam"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "move": "push"
+     }
+    },
+    {
+     "at": "only the beginning",
+     "place": "arena",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "determined",
+       "do": "fist"
+      }
+     ],
+     "crowd": {
+      "n": 12,
+      "where": "around",
+      "face": "wow",
+      "do": "cheer"
+     },
+     "fx": [
+      {
+       "type": "aura",
+       "on": "me",
+       "color": "#ffd23f"
+      },
+      {
+       "type": "sparkle",
+       "on": "me",
+       "color": "#ffd23f"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "move": "pull"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -34,6 +34,7 @@ def ready(story):
             pass
     if C.config().get("kit_only", True) and story.get("engine") != "kit":
         return False
+    if story.get("pilot"): return True   # special episode, written by hand, outside the length rules
     from .validate import check
     return not check(story)
 
@@ -43,6 +44,7 @@ def next_job(st=None, sts=None, only=None):
     busy = {p["vid"] for p in st.get("pending", [])}
     for sid, story in sts.items():
         if only and sid != only: continue
+        if story.get("pilot") and only != sid: continue   # the pilot is produced only on request (/nuovo S0000)
         ss = story_status(st, sid)
         if ss["discarded"]: continue
         n = len(story["parts"])
@@ -61,7 +63,7 @@ def queued_videos(st=None, sts=None):
     total = 0
     for sid, story in sts.items():
         ss = story_status(st, sid)
-        if not ss["discarded"]:
+        if not ss["discarded"] and not story.get("pilot"):
             total += len(story["parts"]) - len(ss["published"])
     return total
 

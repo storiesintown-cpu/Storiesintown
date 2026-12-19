@@ -154,7 +154,7 @@
   // ================================================================ effects: names, and the sound each makes (tools/audio.py reads FX_SFX)
   A.FX_TYPES = ["sparkle", "twinkle", "puff", "smoke", "hearts", "confetti", "zzz", "notes", "fire", "glow", "ring", "flash", "dark", "shake",
     "label", "bubble", "question", "exclaim", "grow", "shrink", "float", "spin", "vanish", "appear", "speed",
-    "lightning", "beam", "orb", "aura", "pillar", "shield", "portal", "storm"];
+    "lightning", "beam", "orb", "aura", "pillar", "shield", "portal", "storm", "glitch"];
 
   // ================================================================ props
   const PROPS = (A.PROPS = {
@@ -948,6 +948,7 @@
           for (let q = 0; q < 28; q++) { const a = q / 28 * 6.28 + t * 2.2, R = 3.2 * (f.size || 1) * k; FX.sprite("star", [Pp[0] + Math.cos(a) * R, Pp[1] + Math.sin(a) * R * 1.3, Pp[2]], 0.9, 0.9, 0, cc); }
           FX.sprite("glow", Pp, 7 * (f.size || 1) * k, 0.8, 0, cc);
           if (lightSlot < 2) c.point(lightSlot++, Pp, cc, 40 * k, 20); } break;
+        case "glitch": if (on) { const k = 1 - T.prog(t, f.t0, f.t1 ?? f.t0 + 0.8); c.post({ glitch: (f.amount || 1) * (0.4 + 0.6 * Math.abs(Math.sin(t * 37))) * k }); c.shake && c.shake(0.12 * k); } break;
         case "storm": if (on && FX.bolt) { const B = P, seg2 = Math.floor((t - f.t0) * 2.5); if (((t - f.t0) * 2.5) % 1 < 0.35) { const ox = (T.hash(seg2, f.seed) - 0.5) * 24; FX.bolt(t, [B[0] + ox, 40, B[2] - 10], [B[0] + ox * 0.6, 0.5, B[2] - 6], { color: col || "#c9d8ff", n: 14, jit: 2.6, w: 0.25 }); c.post({ flash: 0.12 }); } } break;
         case "speed": if (on) FX.trail(t, P, [Math.sin(-s.place.yaw * DEG), 0, Math.cos(-s.place.yaw * DEG)], { n: 6, seed: f.seed }); break;
         case "label": case "bubble": case "question": case "exclaim": {
@@ -1015,6 +1016,7 @@
     lights(c);
     const d = s.data;
     if (d.look === "flashback") c.post({ sepia: 0.85, grain: 0.05, vig: 0.42 });
+    if (d.look === "epic") c.post({ bars: 0.085, sat: 1.22, vig: 0.55, grain: 0.035, bloom: 0.9 });   // cinematic: bars, deep vignette, strong glow
     if (d.post) c.post(d.post);
     const fp = s.cast.length ? posAt(s.cast[0], c.T).p : A.toWorld(s.place, [0, 0]);
     c.focus(fp[0], fp[1], Math.min(60, Math.max(14, s.solved.d * 0.9)));
