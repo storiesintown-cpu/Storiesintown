@@ -91,7 +91,7 @@ def main():
         cap = (f"🎬 {title} · momento {i + 1}/{len(times)} ({t:.1f}s)\n"
                f"A attuale: {tb[f'A_{i}']:.1f}s/frame · B potenziato: {tb[f'B_{i}']:.1f}s/frame · C {eng}: {sec:.0f}s/frame\n"
                f"Video intero ({frames:.0f} frame): A ≈{frames * tb[f'A_{i}'] / 60:.0f} min · B ≈{frames * tb[f'B_{i}'] / 60:.0f} min · "
-               f"C ≈{frames * sec / 3600:.1f} h su 1 server, ≈{frames * sec / 600 / 60:.0f} min su 10 in parallelo")
+               f"C ≈{frames * sec / 3600:.1f} h su 1 server, ≈{frames * sec / 36000:.1f} h su 10 in parallelo, ≈{frames * sec / 72000:.1f} h su 20")
         out_jpg = os.path.join(proj, "cmp", f"sheet_{i}.jpg")
         sheet([os.path.join(proj, "cmp", f"{x}_{i}.png") for x in "ABC"], ["A · ATTUALE", "B · THREE.JS +", f"C · BLENDER"], out_jpg)
         print(cap)
