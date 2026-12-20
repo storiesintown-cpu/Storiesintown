@@ -137,6 +137,20 @@ their exact look (`spec` → the story's `cast`) and voice (`voice` → `voices`
 last appearance; about half the stories use at least one of them. Add new characters worth bringing back to
 `data/universe.json`, and append one `log` line per recurring character after every story: `{"story": "S0040", "who": "val", "note": "lost the duel to the hero, swore revenge"}`.
 
+**Medieval world.** Every story in the universe sets `"era": "medieval"` in its `"story"` block: the town outside
+(plaza, streets, houses) is then drawn as a medieval village (stone, timber, cobbles, wooden signs "ACADEMY",
+"GUILD HALL", torches, a castle on the hill). Interiors and realm places are already medieval. Never cars, phones or
+modern signs in the universe.
+
+**The name gag.** The hero's real name is never heard. When a story wants it (not every episode: at most one per
+story, as a payoff), he starts to say it and a sound drowns it: put `"cover": {"word": "<a fake name in the line>",
+"sfx": "explosion|roar|thunder|bell|horn|crowd|sneeze", "text": "BOOM!"}` on that paragraph. The word is muted, the sound
+plays on it and the captions show `text`. Make something happen in the shot on that word (fx at `"at": "<text>"`,
+e.g. `"shake"`, `"flash"`, a creature roaring), so the interruption is visible. Everyone calls him Hoodie.
+
+**Villain voice.** A villain's entry in `"voices"` can add `"fx": "villain"` (darker, doubled an octave down, a cold
+echo): use it for Nyx and the Unwriter, with `"emotion": "creepy"` on their lines.
+
 ## Fantasy sets, costumes and magic (use them: this is what the audience reacts to)
 
 Places beyond the town (`"place"` in a shot; their names in the stories are in `writer/universe.md`):
@@ -165,7 +179,7 @@ Magic effects (in a shot's `"fx"`, with `"at"` = the phrase when it starts, opti
 - `"impact"`: THE HIT. Impact frame (two-tone negative with speed lines for two flickers), white flash, a short freeze (hit-stop), sparks, shockwave and camera kick on `"on"`. Use it once or twice per fight, on the word of the hit, together with `"do": "hurt"` (then `"fall"`) on the one who is hit.
 - `"shockwave"`: a ring of force on the ground around `"on"` (landing, power release, aftermath).
 
-FIGHTS (duels, battles): build them as a fast sequence, a cut on every beat: charge (close on each fighter, `"do": "cast"`, `orb` in the hand) → clash (two-shot, `clash`) → one wins the push (`"win"`) → the hit (`beam` or `lightning` + `impact`, the other `hurt`) → aftermath (wide, `shockwave`, crowd reacting). Casters use `"do": "cast"` (arms forward; effects leave from the right hand) or `"castUp"` (both arms up: storms, pillars). Every spell has its sound already.
+FIGHTS (duels, battles): build them as a fast sequence, a cut on every beat: charge (close on each fighter, `"do": "cast"`, `orb` in the hand) → clash (two-shot, `clash`) → one wins the push (`"win"`) → the hit (`beam` or `lightning` + `impact`, the other `hurt`) → the result, in its own wide shot right after: the loser is thrown back (`"do": "knockback"`: flies back in an arc and lands) while the winner holds the pose → aftermath (`shockwave`, crowd reacting, a line). The viewer must always see who hit whom and how it ended. Casters use `"do": "cast"` (arms forward; effects leave from the right hand) or `"castUp"` (both arms up: storms, pillars). Every spell has its sound already.
 Use one or two strong effects per showdown shot, pick colours by character (the villain's always the same colour). Keep faces visible: a beam or bolt goes between two people shown side by side (`medium` or `full`).
 
 Story shapes that work (write your own, never copy anyone's): a magic academy where first-years get a power/rank and the hero's is "useless" until the final duel; an arena tournament with a crowd and a champion nobody beats; a shadow or reflection with a life of its own; a hero vs villain showdown in front of everyone; a forbidden book or door in the library; a forest trial at night.
@@ -187,7 +201,7 @@ Series parts get a "PART x/y" label on screen automatically: don't add it yourse
 
 ## Allowed actions and faces (the render stops on anything else)
 
-- `do` must be one of: angry, bow, carry, cast, castUp, cheer, clap, cry, dance, draw, drawDesk, eat, facepalm, fall, fist, float, hips, hold, hug, hurt, idle, jump, kick, laugh, look, no, nod, point, pointL, pointUp, present, rub, scared, shock, shrug, sit, sleep, sneak, stretch, talk, think, throw, wave, waveL.
+- `do` must be one of: knockback (thrown back by a hit and lands),  angry, bow, carry, cast, castUp, cheer, clap, cry, dance, draw, drawDesk, eat, facepalm, fall, fist, float, hips, hold, hug, hurt, idle, jump, kick, laugh, look, no, nod, point, pointL, pointUp, present, rub, scared, shock, shrug, sit, sleep, sneak, stretch, talk, think, throw, wave, waveL.
 - `face` must be one of: angry, blink, cry, determined, evil, gasp, grin, happy, laugh, love, meh, proud, sad, scared, sheepish, shout, sleepy, smile, smug, talk, tongue, worried, wow.
 - Walking is not an action: keep `do` (e.g. "idle", "talk", "carry") and use `"to": "<mark>"` with `"move": "walk"` (or "run", "sneak").
 

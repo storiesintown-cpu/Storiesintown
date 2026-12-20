@@ -117,7 +117,10 @@
     // spell casting: arms forward with a short wind-up, braced lean (the effect comes out of the right hand)
     cast: (ta, t) => { const k = E.out(Math.min(1, ta / 0.22)); return { armR: [1.25 + 0.3 * k, 0.1], armL: [1.05 + 0.3 * k, 0.28], lean: [0.12 * k, 0], bob: 0.02 * Math.sin(t * 30) }; },
     castUp: (ta) => { const k = E.out(Math.min(1, ta / 0.25)); return { armR: [2.2 + 0.7 * k, 0.15], armL: [2.2 + 0.7 * k, 0.15], lean: [-0.06 * k, 0] }; },
-    hurt: (ta) => { const k = T.bump(ta, 0, 0.45); return { armL: [0.6, 0.9], armR: [0.6, 0.9], lean: [-0.35 * k, 0], jump: 0.5 * T.bump(ta, 0, 0.3), head: [-0.25 * k, 0, 0.15 * k] }; },
+    hurt: (ta) => { const k = T.bump(ta, 0, 0.45); return { armL: [0.6, 0.9], armR: [0.6, 0.9], lean: [-0.35 * k, 0], jump: 0.5 * T.bump(ta, 0, 0.3), head: [-0.25 * k, 0, 0.15 * k], _back: 1.2 * E.out(Math.min(1, ta / 0.35)) }; },
+    // thrown back by a hit: flies ~5 back in an arc, lands flat and stays down
+    knockback: (ta) => { const f = Math.min(1, ta / 0.55), land = T.prog(ta, 0.45, 0.65);
+      return { armL: [2.2, 0.9], armR: [2.2, 0.9], legL: [0.5, 0], legR: [-0.3, 0], head: [-0.4, 0, 0], _back: 7 * E.out(f), jump: 2.6 * Math.sin(Math.PI * f) * (1 - land), _fall: E.out(Math.min(1, ta / 0.5)) }; },
     pointL: () => PO.point("L"),
     pointUp: () => ({ armR: [2.95, 0.12] }),
     shrug: () => PO.shrug(),
@@ -393,7 +396,7 @@
       if (A.FX_TYPES.indexOf(f.type) < 0) throw new Error(`shot ${s.id}: unknown effect "${f.type}" (effects: ${A.FX_TYPES.join(", ")})`);
       return Object.assign({}, f, { t0: w(f.at, f.nth, "effect"), t1: f.until ? w(f.until, f.untilNth, "effect until") : s.end + 1, seed: 7 + i * 31 + s.idx * 3 });
     });
-    for (const f of s.fx) if (f.type === "impact" && f.hold !== 0) T.WARPS.push([f.t0, f.hold ?? 0.14]);   // hit-stop
+    for (const f of s.fx) if (f.type === "impact" && f.hold !== 0) T.WARPS.push([f.t0, f.hold ?? 0.3]);   // hit-stop
     // labels and bubbles need textures
     for (const f of s.fx) {
       if (f.type === "label" && Array.isArray(f.count)) {
@@ -542,6 +545,7 @@
         if (mv) { P.walk = ph; P.run = mv.move === "run"; if (mv.move === "sneak") Object.assign(P, DO.sneak()); }
         if (pose._lie) { P.rx = -Math.PI / 2; P.y = (P.y || 0) + 0.7 * sc + (cs.spot.lie || 0); P.face = st.face === "smile" ? "sleepy" : st.face; P.still = true; }
         if (pose._fall) { P.rx = -1.45 * pose._fall; P.y = (P.y || 0) + 0.2 * pose._fall; }
+        if (pose._back) { P.x -= Math.sin(ry) * pose._back; P.z -= Math.cos(ry) * pose._back; }   // pushed away from where they face
         if (pose._sit) {
           let seat = cs.spot.seat;
           if (seat === undefined) for (const pr of Object.values(s.props)) if ((pr.p.kind === "chair" || pr.p.kind === "bench") && Math.hypot(pr.base.x - p[0], pr.base.z - p[1]) < 1.4) seat = (pr.p.kind === "chair" ? 2.15 : 1.45) * pr.base.s;
@@ -966,10 +970,10 @@
           if (lightSlot < 2) c.point(lightSlot++, M0, "#ffffff", 40 * k, 24); } break;
         // the hit: impact frame (two-tone negative + speed lines), white flash, hit-stop, shockwave, sparks, camera kick
         case "impact": { const dt = (T.realTime ?? t) - f.t0, B0 = f.on ? targetPos(s, f.on, "body", f.t0) : P, cc = col || "#ff3b5c";
-          if (dt >= 0 && dt < 0.75) {
+          if (dt >= 0 && dt < 1.0) {
             const v = new THREE.Vector3(B0[0], B0[1], B0[2]).project(T.cam); T.post.uniforms.impactPos.value.set(v.x * 0.5 + 0.5, v.y * 0.5 + 0.5); T.post.uniforms.impactCol.value.set(cc);
             // the flicker, ~2 frames each: negative, coloured, flash, negative, white-ink, coloured, back to normal
-            const SEQ = [[0.067, 1], [0.133, 2], [0.167, 0, 0.8], [0.233, 1], [0.3, 3], [0.367, 2]];
+            const SEQ = [[0.13, 1], [0.27, 2], [0.33, 0, 0.8], [0.47, 1], [0.6, 3], [0.73, 2]];   // ~4 frames each: readable
             let mode = 0, fl = 0; for (const [end, m, flv] of SEQ) if (dt < end) { mode = m; fl = flv || 0; break; }
             T.post.uniforms.impactMode.value = mode || 1;
             c.post({ impact: mode ? (f.amount ?? 1) : 0, flash: fl });
