@@ -233,7 +233,7 @@ for n in list(VN): VN.remove(n)
 vo = VN.new("ShaderNodeOutputMaterial"); pv = VN.new("ShaderNodeVolumePrincipled")
 pv.inputs["Color"].default_value = (0.012, 0.011, 0.01, 1); pv.inputs["Density"].default_value = 18
 af = VN.new("ShaderNodeAttribute"); af.attribute_name = "flame"
-mul = VN.new("ShaderNodeMath"); mul.operation = "MULTIPLY"; mul.inputs[1].default_value = 40
+mul = VN.new("ShaderNodeMath"); mul.operation = "MULTIPLY"; mul.inputs[1].default_value = 18
 VL.new(af.outputs["Fac"], mul.inputs[0]); VL.new(mul.outputs[0], pv.inputs["Blackbody Intensity"])
 pv.inputs["Temperature"].default_value = 1550
 VL.new(pv.outputs[0], vo.inputs["Volume"]); dom.data.materials.append(vm)
