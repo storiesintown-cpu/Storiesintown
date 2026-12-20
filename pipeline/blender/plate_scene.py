@@ -184,7 +184,7 @@ for f, fuel, dens in ((FC - 27, 0, 0), (FC - 24, 2.5, 1.0), (FC - 15, 2.5, 1.0),
 src.hide_render = True
 vm = bpy.data.materials.new("fire"); vm.use_nodes = True; vn = vm.node_tree; VN, VL = vn.nodes, vn.links
 for n in list(VN): VN.remove(n)
-vo = VN.new("ShaderNodeOutputMaterial"); pv = VN.new("ShaderNodePrincipledVolume")
+vo = VN.new("ShaderNodeOutputMaterial"); pv = VN.new("ShaderNodeVolumePrincipled")
 pv.inputs["Color"].default_value = (0.09, 0.08, 0.075, 1); pv.inputs["Density"].default_value = 7
 af = VN.new("ShaderNodeAttribute"); af.attribute_name = "flame"
 mul = VN.new("ShaderNodeMath"); mul.operation = "MULTIPLY"; mul.inputs[1].default_value = 14

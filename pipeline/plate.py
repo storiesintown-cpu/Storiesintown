@@ -71,7 +71,7 @@ def assets(dst):
 
 
 def blender(args, cwd=None, timeout=5 * 3600):
-    cmd = ["xvfb-run", "-a", BLENDER] + args
+    cmd = ["xvfb-run", "-a", BLENDER, "--python-exit-code", "1"] + args
     print("$", " ".join(cmd), flush=True)
     subprocess.run(cmd, cwd=cwd or C.ROOT, check=True, timeout=timeout)
 
