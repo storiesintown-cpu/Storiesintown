@@ -483,7 +483,7 @@
     T.moon.position.copy(T.cam.position).add(md);
     T.clouds.position.set(T.cam.position.x * 0.9, 0, T.cam.position.z * 0.9);
     if (T.HEADLESS) { T.scene.updateMatrixWorld(true); T.cam.updateMatrixWorld(true); return; }
-    if (T.PLATE_GREEN && t < T.PLATE) { T.R.setRenderTarget(null); T.R.setClearColor(0x00ff00, 1); T.R.clear(); return; }
+    if (T.PLATE_GREEN && time < T.PLATE) { T.R.setRenderTarget(null); T.R.setClearColor(0x00ff00, 1); T.R.clear(); return; }
     T.R.setRenderTarget(T.rt);
     T.R.render(T.scene, T.cam);
     if (T.aoPass) T.aoPass();
