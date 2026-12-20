@@ -23,6 +23,15 @@ def save(path, obj):
 def config(): return load(os.path.join(ROOT, "config.json"), {})
 def state():
     s = load(os.path.join(DATA, "state.json"), {})
+    # self-heal: a text merge of state.json can leave top-level keys nested inside "stories": lift them back up
+    sts = s.get("stories", {})
+    for k in [k for k in list(sts) if not (k.startswith("S") and isinstance(sts[k], dict) and ("published" in sts[k] or "discarded" in sts[k]))]:
+        v = sts.pop(k)
+        if k == "pending" and isinstance(v, list):
+            have = {q.get("vid") for q in s.get("pending", [])}; s.setdefault("pending", []).extend(q for q in v if q.get("vid") not in have)
+        elif isinstance(v, dict) and isinstance(s.get(k), dict):
+            for kk, vv in v.items(): s[k].setdefault(kk, vv)
+        elif k not in s: s[k] = v
     # self-heal: a part already published/discarded can't still be waiting (a concurrent save may have put it back)
     done = {f"{sid}_p{n}" for sid, x in s.get("stories", {}).items() for n in x.get("published", [])}
     gone = {sid for sid, x in s.get("stories", {}).items() if x.get("discarded")}
