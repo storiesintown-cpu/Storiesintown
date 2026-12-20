@@ -97,19 +97,25 @@ def by_low(lo, hi):
 
 
 # ---------------------------------------------------------------- terrain: ridged mountains on both sides of a wide valley
-size, res = 2600.0, 600
-bpy.ops.mesh.primitive_grid_add(x_subdivisions=res, y_subdivisions=res, size=size, location=(0, 0, 0))
+size, res = 3600.0, 700
+bpy.ops.mesh.primitive_grid_add(x_subdivisions=res, y_subdivisions=res, size=size, location=(0, 1300, 0))
 terrain = bpy.context.active_object; terrain.name = "terrain"
 me = terrain.data
 co = [0.0] * (len(me.vertices) * 3); me.vertices.foreach_get("co", co)
-random.seed(7)
+for i in range(0, len(co), 3): co[i + 1] += 1300           # grid verts are local: move them to world Y
+# a green valley under the flight, a snowy range 1.5-3 km behind the actor; peaks scaled to PEAK metres
+PEAK = meta.get("peak", 560.0)
+ridges = []
 for i in range(0, len(co), 3):
     x, y = co[i], co[i + 1]
-    d = abs(y - 520.0)                       # the valley runs along X, well behind the actor
-    ridge = noise.ridged_multi_fractal(Vector((x / 620, y / 620, 0.3)), 0.9, 2.1, 5, 1.0, 2.2, noise_basis="PERLIN_ORIGINAL")
-    hills = noise.fractal(Vector((x / 240, y / 240, 1.7)), 0.8, 2.0, 4, noise_basis="PERLIN_ORIGINAL")
-    t = min(1.0, max(0.0, (d - 120) / 800)); t = t * t * (3 - 2 * t)
-    co[i + 2] = 15 * hills + t * (120 + 380 * ridge)
+    ridges.append(noise.ridged_multi_fractal(Vector((x / 650, y / 650, 0.3)), 0.9, 2.1, 5, 1.0, 2.2, noise_basis="PERLIN_ORIGINAL"))
+rmax = max(ridges) or 1.0
+for k, i in enumerate(range(0, len(co), 3)):
+    x, y = co[i], co[i + 1]
+    hills = noise.fractal(Vector((x / 260, y / 260, 1.7)), 0.8, 2.0, 4, noise_basis="PERLIN_ORIGINAL")
+    t = min(1.0, max(0.0, (y - 1000) / 700)); t = t * t * (3 - 2 * t)
+    co[i + 2] = 22 * hills + t * (140 + (PEAK - 140) * ridges[k] / rmax)
+for i in range(0, len(co), 3): co[i + 1] -= 1300
 me.vertices.foreach_set("co", co); me.update()
 for p in me.polygons: p.use_smooth = True
 sub = terrain.modifiers.new("smooth", "SUBSURF"); sub.levels = 0; sub.render_levels = 1
@@ -149,7 +155,7 @@ cam.parent = rig
 cam.rotation_mode = "QUATERNION"
 CAM_BACK = meta.get("cam_back", 1.9)  # wider than the film's close-up, so the landscape reads
 head = Vector((0, 0, 1.6)); cam.location = head + (v3(cr["pos"]) - head) * CAM_BACK
-cam.rotation_quaternion = Quaternion((1, 0, 0), math.radians(90 + meta.get("cam_tilt", 4))) @ Quaternion((w, x, y, z))
+cam.rotation_quaternion = Quaternion((1, 0, 0), math.radians(90 + meta.get("cam_tilt", 8))) @ Quaternion((w, x, y, z))
 cam.data.sensor_fit = "VERTICAL"; cam.data.angle_y = math.radians(cr["fov"]); cam.data.clip_start = 0.05; cam.data.clip_end = 6000
 for f in range(1, N + 1, 3):  # small handheld shake, more right before the hit
     k = 1 + 3 * max(0, (f - (FC - 15)) / 15)
@@ -173,7 +179,7 @@ rot = want - sun_az if "hdri_rot" not in meta or meta.get("hdri_auto", True) els
 print("HDRI sun at u=%.3f, rotating %.1f deg" % (u, math.degrees(rot)))
 mp.inputs["Rotation"].default_value = (0, 0, rot)
 bg = Nw["Background"]; Lw.new(env.outputs["Color"], bg.inputs["Color"]); bg.inputs["Strength"].default_value = 1.0
-world.mist_settings.start = 120; world.mist_settings.depth = 1800; world.mist_settings.falloff = "QUADRATIC"
+world.mist_settings.start = 200; world.mist_settings.depth = 3800; world.mist_settings.falloff = "QUADRATIC"
 
 # ---------------------------------------------------------------- explosion: fire and smoke right on the flight path
 P = Vector((2.0, 12.0, ALT + 0.5))   # behind the actor, on his path: it grows in the background, then swallows the camera
@@ -201,9 +207,9 @@ for f, h in ((1, True), (FC - 27, True), (FC - 26, False)):  # the empty domain 
 vm = bpy.data.materials.new("fire"); vm.use_nodes = True; vn = vm.node_tree; VN, VL = vn.nodes, vn.links
 for n in list(VN): VN.remove(n)
 vo = VN.new("ShaderNodeOutputMaterial"); pv = VN.new("ShaderNodeVolumePrincipled")
-pv.inputs["Color"].default_value = (0.09, 0.08, 0.075, 1); pv.inputs["Density"].default_value = 7
+pv.inputs["Color"].default_value = (0.06, 0.055, 0.05, 1); pv.inputs["Density"].default_value = 8
 af = VN.new("ShaderNodeAttribute"); af.attribute_name = "flame"
-mul = VN.new("ShaderNodeMath"); mul.operation = "MULTIPLY"; mul.inputs[1].default_value = 14
+mul = VN.new("ShaderNodeMath"); mul.operation = "MULTIPLY"; mul.inputs[1].default_value = 4
 VL.new(af.outputs["Fac"], mul.inputs[0]); VL.new(mul.outputs[0], pv.inputs["Blackbody Intensity"])
 pv.inputs["Temperature"].default_value = 1650
 VL.new(pv.outputs[0], vo.inputs["Volume"]); dom.data.materials.append(vm)
@@ -217,7 +223,7 @@ for k, v in dict(denoiser="OPENIMAGEDENOISE", max_bounces=6, volume_bounces=1, v
     except Exception as e: print("skip", k, e)
 sc.render.use_motion_blur = True; sc.render.motion_blur_shutter = 0.5
 sc.render.use_persistent_data = True
-sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"; sc.view_settings.exposure = 0.45
+sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"; sc.view_settings.exposure = 0.2
 bpy.context.view_layer.use_pass_mist = True
 # compositor: aerial haze from the mist pass, tinted like the horizon
 sc.use_nodes = True; ct = sc.node_tree

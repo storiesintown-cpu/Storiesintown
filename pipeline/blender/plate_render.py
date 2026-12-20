@@ -11,7 +11,7 @@ from mathutils import Matrix
 
 argv = sys.argv[sys.argv.index("--") + 1:]
 JOB = argv[0]
-FRAMES = [int(x) for x in argv[1].split(",")] if "," in argv[1] else list(range(int(argv[1]), int(argv[2]) + 1))
+FRAMES = [int(x) for x in argv[1].split(",") if x] if "," in argv[1] else list(range(int(argv[1]), int(argv[2]) + 1))
 if len(argv) > 3: bpy.context.scene.cycles.samples = int(argv[3])
 sc = bpy.context.scene
 rig = bpy.data.objects["rig"]

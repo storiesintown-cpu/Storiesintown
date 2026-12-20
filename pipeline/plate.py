@@ -16,6 +16,7 @@ JOB = os.path.join(C.OUT, "plate_job")
 BLENDER = os.environ.get("BLENDER", "blender")
 BL = os.path.join(C.ROOT, "pipeline", "blender")
 PH = "https://api.polyhaven.com"
+HDRI_PREF = ["alps_field"]  # sunny alpine valley, partly cloudy
 UA = {"User-Agent": "stories-in-town-plate/1.0"}
 
 # Poly Haven CC0 textures: first id that exists wins, else the most downloaded one with these tags
@@ -51,7 +52,7 @@ def assets(dst):
         return not strict or any(x in c for x in ("partly cloudy", "clear", "high contrast"))
     cands = [(v.get("download_count", 0), k) for k, v in hd.items() if ok(v, True)] or \
             [(v.get("download_count", 0), k) for k, v in hd.items() if ok(v, False)]
-    hid = sorted(cands, reverse=True)[0][1] if cands else "kloofendal_48d_partly_cloudy_puresky"
+    hid = next((h for h in HDRI_PREF if h in hd), None) or (sorted(cands, reverse=True)[0][1] if cands else "kloofendal_48d_partly_cloudy_puresky")
     files = ph(f"/files/{hid}")["hdri"]
     res = next(r for r in ("8k", "4k", "2k") if r in files)
     print("HDRI:", hid, res); dl(files[res]["hdr"]["url"], os.path.join(dst, "hdri.hdr"))
@@ -102,8 +103,9 @@ def prep(sid, part_no):
 def render(chunk, of, samples=None, test=False):
     n = json.load(open(os.path.join(JOB, "meta.json")))["frames"]
     per = -(-n // of); f0 = chunk * per; f1 = min(n, f0 + per) - 1
-    if f0 > f1 and not test: print("nothing to do"); return
-    rng = [f"0,{n // 2},{max(0, n - 9)}", "-"] if test else [str(f0), str(f1)]
+    if chunk >= n and not test: print("nothing to do"); return
+    mine = [f for f in range(n) if f % of == chunk]  # interleaved: the slow explosion frames are shared by all servers
+    rng = [f"0,{n // 2},{max(0, n - 9)}", "-"] if test else [",".join(map(str, mine)) + ",", "-"]
     args = ["-b", os.path.join(JOB, "scene.blend"), "-P", os.path.join(BL, "plate_render.py"), "--", JOB] + rng
     if samples: args.append(str(samples))
     blender(args)
