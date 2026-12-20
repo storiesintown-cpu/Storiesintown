@@ -211,7 +211,8 @@
     },
     "S0039": {
       "published": [
-        1
+        1,
+        2
       ],
       "discarded": false
     }
@@ -230,18 +231,6 @@
       "impacts": null
     },
     {
-      "vid": "S0039_p2",
-      "story": "S0039",
-      "part": 2,
-      "seed": 0,
-      "message_id": 254,
-      "title": "In this town, everyone is born with an element. Except me. (Part 2/3)",
-      "created": "2026-12-20T19:43:06+00:00",
-      "clean": true,
-      "thumb_t": 2.3,
-      "impacts": null
-    },
-    {
       "vid": "S0000_p1",
       "story": "S0000",
       "part": 1,
@@ -255,21 +244,21 @@
     }
   ],
   "produced": {
-    "2026-12-17": 3,
-    "2026-12-13": 3,
-    "2026-12-18": 3,
     "2026-12-09": 4,
+    "2026-12-17": 3,
+    "2026-12-18": 3,
+    "2026-12-16": 3,
     "2026-12-15": 3,
     "2026-12-19": 4,
-    "2026-12-20": 7,
-    "2026-12-16": 3,
-    "2026-12-11": 3,
-    "2026-12-08": 2,
     "2026-12-14": 3,
+    "2026-12-08": 2,
     "2026-12-10": 4,
-    "2026-12-12": 3
+    "2026-12-12": 3,
+    "2026-12-13": 3,
+    "2026-12-20": 7,
+    "2026-12-11": 3
   },
-  "telegram_offset": 444748007,
+  "telegram_offset": 444748008,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -1395,6 +1384,33 @@
       "t": "2026-12-20T21:07:16+00:00",
       "event": "produced",
       "vid": "S0000_p1"
+    },
+    {
+      "t": "2026-12-20T21:53:29+00:00",
+      "event": "published",
+      "vid": "S0039_p2",
+      "res": {
+        "youtube": {
+          "id": "AoOUb2AzsWk",
+          "url": "https://youtube.com/shorts/AoOUb2AzsWk",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18009321498001153",
+          "url": "https://www.instagram.com/reel/DhL6RopR82T/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7721507157342128150",
+          "url": "",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX"
+        }
+      }
     }
   ],
   "slot_runs": {
