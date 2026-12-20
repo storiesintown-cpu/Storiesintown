@@ -968,8 +968,11 @@
         case "impact": { const dt = (T.realTime ?? t) - f.t0, B0 = f.on ? targetPos(s, f.on, "body", f.t0) : P, cc = col || "#ff3b5c";
           if (dt >= 0 && dt < 0.75) {
             const v = new THREE.Vector3(B0[0], B0[1], B0[2]).project(T.cam); T.post.uniforms.impactPos.value.set(v.x * 0.5 + 0.5, v.y * 0.5 + 0.5); T.post.uniforms.impactCol.value.set(cc);
-            const imp = dt < 0.05 ? 1 : dt < 0.09 ? 0 : dt < 0.14 ? 1 : 0;   // negative, normal, negative: the classic double hit
-            c.post({ impact: imp * (f.amount ?? 1), flash: dt >= 0.14 && dt < 0.2 ? 0.7 : 0 });
+            // the flicker, ~2 frames each: negative, coloured, flash, negative, white-ink, coloured, back to normal
+            const SEQ = [[0.067, 1], [0.133, 2], [0.167, 0, 0.8], [0.233, 1], [0.3, 3], [0.367, 2]];
+            let mode = 0, fl = 0; for (const [end, m, flv] of SEQ) if (dt < end) { mode = m; fl = flv || 0; break; }
+            T.post.uniforms.impactMode.value = mode || 1;
+            c.post({ impact: mode ? (f.amount ?? 1) : 0, flash: fl });
             c.shake && c.shake(0.35 * (1 - T.prog(dt, 0.1, 0.6)));
             FX.burst(t, f.t0, B0, { n: 22, speed: 12, up: 4, life: 0.55, size: 0.8, seed: f.seed, color: cc }); FX.burst(t, f.t0, B0, { n: 10, speed: 6, up: 2, life: 0.5, size: 1.2, seed: f.seed + 3, color: "#ffffff" });
             const k = T.prog(dt, 0.0, 0.6); FX.ring(t, f.t0 + 0.05, [B0[0], 0.3, B0[2]], { r: 16, flat: true, life: 0.6, color: cc }); FX.ring(t, f.t0, B0, { r: 7, life: 0.35, color: "#ffffff" });

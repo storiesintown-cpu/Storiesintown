@@ -202,9 +202,9 @@
     }
     T.post = new THREE.ShaderMaterial({
       depthTest: false, depthWrite: false, toneMapped: false,
-      uniforms: { src: { value: T.rt.texture }, exposure: { value: 1 }, sepia: { value: 0 }, sat: { value: 1.08 }, vig: { value: 0.22 }, flash: { value: 0 }, dark: { value: 0 }, grain: { value: 0 }, seed: { value: 0 }, tint: { value: new THREE.Color(1, 1, 1) }, bloomTex: { value: null }, bloom: { value: 0 }, fx: { value: T.HQ ? 1 : 0 }, aoT: { value: null }, aoAmt: { value: 1.0 }, spx: { value: new THREE.Vector2(0.5 / (T.W * SS), 0.5 / (T.H * SS)) }, bars: { value: 0 }, glitch: { value: 0 }, impact: { value: 0 }, impactPos: { value: new THREE.Vector2(0.5, 0.5) }, impactCol: { value: new THREE.Color(1, 0.2, 0.3) }, look: { value: (typeof window !== "undefined" && window.__LOOK !== undefined) ? window.__LOOK : 1 } },
+      uniforms: { src: { value: T.rt.texture }, exposure: { value: 1 }, sepia: { value: 0 }, sat: { value: 1.08 }, vig: { value: 0.22 }, flash: { value: 0 }, dark: { value: 0 }, grain: { value: 0 }, seed: { value: 0 }, tint: { value: new THREE.Color(1, 1, 1) }, bloomTex: { value: null }, bloom: { value: 0 }, fx: { value: T.HQ ? 1 : 0 }, aoT: { value: null }, aoAmt: { value: 1.0 }, spx: { value: new THREE.Vector2(0.5 / (T.W * SS), 0.5 / (T.H * SS)) }, bars: { value: 0 }, glitch: { value: 0 }, impact: { value: 0 }, impactMode: { value: 1 }, impactPos: { value: new THREE.Vector2(0.5, 0.5) }, impactCol: { value: new THREE.Color(1, 0.2, 0.3) }, look: { value: (typeof window !== "undefined" && window.__LOOK !== undefined) ? window.__LOOK : 1 } },
       vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }",
-      fragmentShader: `uniform sampler2D src; uniform sampler2D bloomTex, aoT; uniform float fx, aoAmt; uniform vec2 spx; uniform float exposure, sepia, sat, vig, flash, dark, grain, seed, look, bloom, bars, glitch, impact; uniform vec2 impactPos; uniform vec3 impactCol; uniform vec3 tint; varying vec2 vUv;
+      fragmentShader: `uniform sampler2D src; uniform sampler2D bloomTex, aoT; uniform float fx, aoAmt; uniform vec2 spx; uniform float exposure, sepia, sat, vig, flash, dark, grain, seed, look, bloom, bars, glitch, impact, impactMode; uniform vec2 impactPos; uniform vec3 impactCol; uniform vec3 tint; varying vec2 vUv;
         vec3 fit(vec3 v){ vec3 a = v*(v+0.0245786)-0.000090537; vec3 b = v*(0.983729*v+0.4329510)+0.238081; return a/b; }
         vec3 aces(vec3 c){ const mat3 I = mat3(vec3(0.59719,0.07600,0.02840), vec3(0.35458,0.90834,0.13383), vec3(0.04823,0.01566,0.83777));
           const mat3 O = mat3(vec3(1.60475,-0.10208,-0.00327), vec3(-0.53108,1.10813,-0.07276), vec3(-0.07367,-0.00605,1.07602));
@@ -234,8 +234,12 @@
           if (impact > 0.0) {   // impact frame: the picture turns into a stark two-tone negative with speed lines from the hit
             float L = dot(c, vec3(0.299,0.587,0.114));
             float ink = step(0.42, L);
-            vec3 neg = mix(vec3(1.0), vec3(0.02), ink);                 // bright things go black, dark things go white
+            vec3 neg = mix(vec3(1.0), vec3(0.02), ink);                 // mode 1: bright things go black, dark things go white
             neg = mix(neg, impactCol, step(0.9, L) * 0.85);            // the hottest light stays coloured
+            if (impactMode > 1.5) neg = mix(impactCol * 0.18, min(impactCol * 1.6 + 0.25, vec3(1.0)), 1.0 - ink);   // mode 2: saturated two-tone in the spell's colour
+            if (impactMode > 2.5) neg = mix(vec3(1.0), impactCol * 0.35, ink);                                     // mode 3: white with coloured ink
+            float hatch = step(0.5, fract((vUv.x + vUv.y) * 140.0)) * step(0.55, L) * step(L, 0.8);               // rough ink hatching in the mid tones
+            neg = mix(neg, vec3(0.0), hatch * 0.35 * step(impactMode, 1.5));
             vec2 d = (vUv - impactPos) * vec2(0.5625, 1.0); float r = length(d), a = atan(d.y, d.x);
             float lines = step(0.82, fract(a * 9.0 + h(vec2(floor(a * 18.0), seed)) * 3.0)) * smoothstep(0.08, 0.35, r);
             neg = mix(neg, vec3(0.0), lines * (1.0 - ink) * 0.9);

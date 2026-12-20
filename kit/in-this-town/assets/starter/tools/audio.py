@@ -409,6 +409,9 @@ def impact_duck(N, times, floor_db=-26.0, voice=False):
     impact frame) for ~0.4 s, then everything fades back in over 0.5 s. The voice only dips a little."""
     g = np.ones(N, np.float32); fl = 10 ** ((-6.0 if voice else floor_db) / 20)
     for t in times:
+        if not voice:   # dead air right before the hit: everything but the voice cuts out for a breath
+            p0, p1 = int(max(0, t - 0.14) * SR), int(max(0, t - 0.01) * SR)
+            g[p0:p1] = np.minimum(g[p0:p1], 10 ** (-40 / 20))
         a, b, c = int((t + 0.06) * SR), int((t + 0.45) * SR), int((t + 0.95) * SR)
         if a >= N: continue
         g[a:min(b, N)] = np.minimum(g[a:min(b, N)], fl)
@@ -420,7 +423,7 @@ def impact_layer(N, times):
     """The sounds of the hit itself, never ducked: suck-in, the hit, the boom and the ear ring."""
     x = np.zeros((N, 2), np.float32)
     for t in times:
-        S.put(x, S.suck() * 10 ** (-12 / 20), t - 0.35)
+        S.put(x, S.suck(0.3) * 10 ** (-12 / 20), t - 0.44)
         S.put(x, S.impact() * 10 ** (-2 / 20), t)
         S.put(x, S.blast(1.6) * 10 ** (-6 / 20), t + 0.01)
         S.put(x, S.ring() * 10 ** (-18 / 20), t + 0.08)
