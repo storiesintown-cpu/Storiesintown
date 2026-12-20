@@ -1,0 +1,38 @@
+"""JSON-aware merge of data/state.json (a text merge can nest keys or drop entries).
+usage: merge_state.py MINE THEIRS OUT  — MINE = this run's state, THEIRS = what is on the remote now."""
+import json, sys
+
+mine, theirs = (json.load(open(p)) for p in sys.argv[1:3])
+out = dict(theirs)
+st = {}
+for src in (theirs.get("stories", {}), mine.get("stories", {})):
+    for sid, x in src.items():
+        if not isinstance(x, dict): continue
+        y = st.setdefault(sid, {"published": [], "discarded": False})
+        y["published"] = sorted(set(y.get("published", [])) | set(x.get("published", [])))
+        y["discarded"] = bool(y.get("discarded") or x.get("discarded"))
+        for k, v in x.items():
+            if k not in ("published", "discarded"): y[k] = v
+out["stories"] = st
+done = {f"{sid}_p{n}" for sid, x in st.items() for n in x["published"]} | {f"{sid}_p{n}" for sid, x in st.items() if x["discarded"] for n in range(1, 9)}
+# a video that one side removed from the waiting list (published, discarded, redone) stays removed;
+# a new one that only this run added is kept; for the same video, the entry with more data wins
+tv = {q["vid"]: q for q in theirs.get("pending", [])}; mv = {q["vid"]: q for q in mine.get("pending", [])}
+base_removed = set(json.loads(sys.argv[4]) if len(sys.argv) > 4 else [])
+pend = []
+for vid in list(tv) + [v for v in mv if v not in tv]:
+    if vid in done or vid in base_removed: continue
+    a, b = tv.get(vid), mv.get(vid)
+    pend.append(a if b is None else b if a is None else (b if (b.get("message_id") and not a.get("message_id")) else a))
+out["pending"] = pend
+out["produced"] = {d: max(theirs.get("produced", {}).get(d, 0), mine.get("produced", {}).get(d, 0)) for d in set(theirs.get("produced", {})) | set(mine.get("produced", {}))}
+out["telegram_offset"] = max(theirs.get("telegram_offset", 0) or 0, mine.get("telegram_offset", 0) or 0)
+out["slot_runs"] = dict(sorted({**theirs.get("slot_runs", {}), **mine.get("slot_runs", {})}.items())[-12:])
+seen, log = set(), []
+for e in theirs.get("log", []) + mine.get("log", []):
+    k = json.dumps(e, sort_keys=True)
+    if k not in seen: seen.add(k); log.append(e)
+out["log"] = log[-400:]
+for k, v in mine.items():
+    if k not in out: out[k] = v
+json.dump(out, open(sys.argv[3], "w"), indent=2, ensure_ascii=False)

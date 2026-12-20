@@ -7,20 +7,7 @@
       "discarded": false
     }
   },
-  "pending": [
-    {
-      "vid": "S0038_p1",
-      "story": "S0038",
-      "part": 1,
-      "seed": 0,
-      "message_id": null,
-      "title": "In this town, curses are legal and every kid gets three",
-      "created": "2026-12-20T10:29:58+00:00",
-      "clean": true,
-      "thumb_t": 4.3,
-      "send_at": "2026-12-20T12:00:00+00:00"
-    }
-  ],
+  "pending": [],
   "produced": {
     "2026-12-08": 2,
     "2026-12-09": 4,
