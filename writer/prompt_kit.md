@@ -161,6 +161,11 @@ Magic effects (in a shot's `"fx"`, with `"at"` = the phrase when it starts, opti
 - `"shield"`: see-through hexagon dome around `"on"`.
 - `"portal"`: swirling ring of light at `"on"` or the centre.
 - `"storm"`: lightning strikes in the background.
+- `"clash"`: two spells meet in the middle and push (`"on"` vs `"to"`, `"color"` and `"color2"`, `"win": "on"|"to"` makes the meeting point slide toward the loser). Put the two fighters at `farLeft` and `farRight` so the beams have room.
+- `"impact"`: THE HIT. Impact frame (two-tone negative with speed lines for two flickers), white flash, a short freeze (hit-stop), sparks, shockwave and camera kick on `"on"`. Use it once or twice per fight, on the word of the hit, together with `"do": "hurt"` (then `"fall"`) on the one who is hit.
+- `"shockwave"`: a ring of force on the ground around `"on"` (landing, power release, aftermath).
+
+FIGHTS (duels, battles): build them as a fast sequence, a cut on every beat: charge (close on each fighter, `"do": "cast"`, `orb` in the hand) → clash (two-shot, `clash`) → one wins the push (`"win"`) → the hit (`beam` or `lightning` + `impact`, the other `hurt`) → aftermath (wide, `shockwave`, crowd reacting). Casters use `"do": "cast"` (arms forward; effects leave from the right hand) or `"castUp"` (both arms up: storms, pillars). Every spell has its sound already.
 Use one or two strong effects per showdown shot, pick colours by character (the villain's always the same colour). Keep faces visible: a beam or bolt goes between two people shown side by side (`medium` or `full`).
 
 Story shapes that work (write your own, never copy anyone's): a magic academy where first-years get a power/rank and the hero's is "useless" until the final duel; an arena tournament with a crowd and a champion nobody beats; a shadow or reflection with a life of its own; a hero vs villain showdown in front of everyone; a forbidden book or door in the library; a forest trial at night.
@@ -182,7 +187,7 @@ Series parts get a "PART x/y" label on screen automatically: don't add it yourse
 
 ## Allowed actions and faces (the render stops on anything else)
 
-- `do` must be one of: angry, bow, carry, cheer, clap, cry, dance, draw, drawDesk, eat, facepalm, fall, fist, float, hips, hold, hug, idle, jump, kick, laugh, look, no, nod, point, pointL, pointUp, present, rub, scared, shock, shrug, sit, sleep, sneak, stretch, talk, think, throw, wave, waveL.
+- `do` must be one of: angry, bow, carry, cast, castUp, cheer, clap, cry, dance, draw, drawDesk, eat, facepalm, fall, fist, float, hips, hold, hug, hurt, idle, jump, kick, laugh, look, no, nod, point, pointL, pointUp, present, rub, scared, shock, shrug, sit, sleep, sneak, stretch, talk, think, throw, wave, waveL.
 - `face` must be one of: angry, blink, cry, determined, evil, gasp, grin, happy, laugh, love, meh, proud, sad, scared, sheepish, shout, sleepy, smile, smug, talk, tongue, worried, wow.
 - Walking is not an action: keep `do` (e.g. "idle", "talk", "carry") and use `"to": "<mark>"` with `"move": "walk"` (or "run", "sneak").
 

@@ -92,25 +92,51 @@
     T.onFrame((c, ph) => { if (ph !== "pre") return; nS = nT = nD = 0; for (const a of [segs, tubes, domes]) for (const m of a) m.visible = false; });
     const hdr = (col, k) => new THREE.Color(col).multiplyScalar(k);
     const V = (a) => new THREE.Vector3(a[0], a[1], a[2]);
-    const seg = (A, B, w, col, op) => { if (nS >= segs.length) return; const m = segs[nS++], a = V(A), b = V(B), L = a.distanceTo(b);
-      m.visible = true; m.position.copy(a).add(b).multiplyScalar(0.5); m.lookAt(b); m.scale.set(w, w, L); m.material.color.copy(hdr(col, 3)); m.material.opacity = op; };
+    // ribbons: camera-facing quads with a soft core, flowing energy along the length (additive, HDR -> bloom)
+    const ribMat = () => new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: add, side: THREE.DoubleSide,
+      uniforms: { col: { value: new THREE.Color() }, core: { value: 1 }, time: { value: 0 }, flow: { value: 1 }, op: { value: 1 } },
+      vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }",
+      fragmentShader: `uniform vec3 col; uniform float core, time, flow, op; varying vec2 vUv;
+        float n(float x){ return fract(sin(x * 12.9898) * 43758.5453); }
+        void main(){ float y = abs(vUv.y - 0.5) * 2.0;
+          float wob = 0.12 * sin(vUv.x * 40.0 - time * 30.0 * flow) + 0.08 * sin(vUv.x * 93.0 + time * 51.0);
+          float yy = clamp(y + wob * (1.0 - y), 0.0, 1.0);
+          float halo = exp(-yy * yy * 6.0), hot = exp(-yy * yy * 140.0) * core;
+          float streak = 0.75 + 0.25 * sin(vUv.x * 60.0 - time * 45.0 * flow);
+          float ends = smoothstep(0.0, 0.04, vUv.x) * smoothstep(1.0, 0.96, vUv.x);
+          vec3 c = col * halo * streak * 1.25 + mix(col, vec3(1.0), 0.6) * hot * 1.8;
+          gl_FragColor = vec4(c * ends * op, 1.0); }` });
+    const ribs = []; for (let i = 0; i < 70; i++) { const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.BufferAttribute(new Float32Array(12), 3)); g.setAttribute("uv", new THREE.BufferAttribute(new Float32Array([0, 0, 1, 0, 1, 1, 0, 1]), 2)); g.setIndex([0, 1, 2, 0, 2, 3]);
+      const m = new THREE.Mesh(g, ribMat()); m.visible = false; m.frustumCulled = false; m.renderOrder = 5; T.scene.add(m); ribs.push(m); }
+    let nR = 0; T.onFrame((c, ph) => { if (ph === "pre") { nR = 0; for (const m of ribs) m.visible = false; } });
+    const _a = new THREE.Vector3(), _b = new THREE.Vector3(), _d = new THREE.Vector3(), _v = new THREE.Vector3(), _s = new THREE.Vector3();
+    const ribbon = (A, B, w, col, T0, o = {}) => {
+      if (nR >= ribs.length) return; const m = ribs[nR++]; _a.set(A[0], A[1], A[2]); _b.set(B[0], B[1], B[2]);
+      _d.subVectors(_b, _a); _v.subVectors(T.cam.position, _a.clone().add(_b).multiplyScalar(0.5)); _s.crossVectors(_d, _v).normalize().multiplyScalar(w / 2);
+      const P = m.geometry.attributes.position.array;
+      P.set([_a.x - _s.x, _a.y - _s.y, _a.z - _s.z, _b.x - _s.x, _b.y - _s.y, _b.z - _s.z, _b.x + _s.x, _b.y + _s.y, _b.z + _s.z, _a.x + _s.x, _a.y + _s.y, _a.z + _s.z]);
+      m.geometry.attributes.position.needsUpdate = true; m.geometry.computeBoundingSphere();
+      const u = m.material.uniforms; u.col.value.copy(hdr(col, o.k || 1.7)); u.core.value = o.core ?? 1; u.time.value = T0; u.flow.value = o.flow ?? 1; u.op.value = o.op ?? 1; m.visible = true;
+    };
+    FX.ribbon = ribbon;
     // a jagged bolt from A to B; the zig-zag changes every 1/15 s
     FX.bolt = (T0, A, B, o = {}) => {
-      const n = o.n || 9, jit = o.jit ?? 0.9, k = Math.floor(T0 * 15), col = o.color || "#9fd8ff", op = o.op ?? 1, branches = o.branches ?? 2;
+      const n = o.n || 9, jit = o.jit ?? 0.9, k = Math.floor(T0 * 15), col = o.color || "#9fd8ff", op = o.op ?? 1, branches = o.branches ?? 2, w = o.w || 0.5;
       const pts = [A]; const d = [B[0] - A[0], B[1] - A[1], B[2] - A[2]];
       for (let i = 1; i < n; i++) { const f = i / n, j = jit * Math.sin(Math.PI * f); pts.push([A[0] + d[0] * f + (T.hash(k, i) - 0.5) * 2 * j, A[1] + d[1] * f + (T.hash(k, i + 30) - 0.5) * 2 * j, A[2] + d[2] * f + (T.hash(k, i + 60) - 0.5) * 2 * j]); }
       pts.push(B);
-      for (let i = 0; i < pts.length - 1; i++) { seg(pts[i], pts[i + 1], (o.w || 0.16), "#ffffff", op); seg(pts[i], pts[i + 1], (o.w || 0.16) * 3.2, col, op * 0.45); }
+      for (let i = 0; i < pts.length - 1; i++) ribbon(pts[i], pts[i + 1], w, col, T0, { op, flow: 0 });
       for (let b = 0; b < branches; b++) { const i = 2 + Math.floor(T.hash(k, b + 90) * (n - 3)), P = pts[i], L = 1.2 + T.hash(k, b + 95) * 1.6;
-        const Q = [P[0] + (T.hash(k, b + 100) - 0.5) * 2 * L, P[1] + (T.hash(k, b + 110) - 0.3) * L, P[2] + (T.hash(k, b + 120) - 0.5) * 2 * L]; seg(P, Q, (o.w || 0.16) * 0.7, col, op * 0.8); }
-      FX.sprite("glow", B, 2.2 * (o.size || 1), op, 0, col); FX.sprite("glow", A, 1.4 * (o.size || 1), op, 0, col);
+        const Q = [P[0] + (T.hash(k, b + 100) - 0.5) * 2 * L, P[1] + (T.hash(k, b + 110) - 0.3) * L, P[2] + (T.hash(k, b + 120) - 0.5) * 2 * L]; ribbon(P, Q, w * 0.6, col, T0, { op: op * 0.8, flow: 0 }); }
+      FX.sprite("glow", B, 2.6 * (o.size || 1), op, 0, col); FX.sprite("glow", A, 1.6 * (o.size || 1), op, 0, col);
     };
-    // a straight glowing beam from A to B (core + halo)
+    // a beam from A to B: soft ribbon (wide halo + white core), a spiral of sparks around it, hot spots at both ends
     FX.beam = (T0, A, B, o = {}) => {
-      if (nT + 2 > tubes.length) return; const a = V(A), b = V(B), L = a.distanceTo(b), col = o.color || "#ff9f43", w = (o.w || 0.35) * (1 + 0.08 * Math.sin(T0 * 40));
-      for (const [k, ww, c2, op] of [[0, w, "#ffffff", 1], [1, w * 2.6, col, 0.5]]) { const m = tubes[nT++]; m.visible = true; m.position.copy(a).add(b).multiplyScalar(0.5);
-        m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.clone().sub(a).normalize()); m.scale.set(ww, L, ww); m.material.color.copy(hdr(c2, 2.5)); m.material.opacity = op * (o.op ?? 1); }
-      FX.sprite("glow", B, 3 * (o.size || 1), o.op ?? 1, 0, col); FX.sprite("glow", A, 1.8 * (o.size || 1), o.op ?? 1, 0, col);
+      const col = o.color || "#ff9f43", w = (o.w || 1.1) * (o.size || 1) * (1 + 0.1 * Math.sin(T0 * 40));
+      ribbon(A, B, w * 2.2, col, T0, { op: 0.55 * (o.op ?? 1), core: 0 }); ribbon(A, B, w, col, T0, { op: o.op ?? 1 });
+      const d = [B[0] - A[0], B[1] - A[1], B[2] - A[2]];
+      for (let k = 0; k < 10; k++) { const f = ((T0 * 2.5 + k / 10) % 1), a = f * 25 + k; FX.sprite("star", [A[0] + d[0] * f + Math.cos(a) * w * 0.7, A[1] + d[1] * f + Math.sin(a) * w * 0.7, A[2] + d[2] * f], 0.45, (o.op ?? 1) * (1 - f * 0.5), 0, col); }
+      FX.sprite("glow", B, 3.4 * (o.size || 1), o.op ?? 1, 0, col); FX.sprite("glow", A, 2.0 * (o.size || 1), o.op ?? 1, 0, col);
     };
     // a column of light/fire from the ground at P
     FX.column = (T0, P, o = {}) => {
@@ -161,7 +187,7 @@
       // gate with portcullis at the back (the gap in the crowd) and braziers by the wall
       box(g, 10, 9, 2, M("#5a4632", { r: 0.9 }), 0, 4.5, -31.8, 0.1);
       for (let k = 0; k < 6; k++) box(g, 0.4, 8, 0.4, M("#2b2b2b", { m: 0.6, r: 0.4 }), -3.75 + k * 1.5, 4, -30.9, 0);
-      for (const a of [0.55, 1.2, 1.95, 2.6, 3.55, 4.2, 5.2, 5.95]) {
+      for (const a of [3.4, 3.95, 5.45, 6.0]) {
         const R = 29, x = Math.cos(a) * R, z = Math.sin(a) * R, b = T.group(g, x, 0, z);
         box(b, 0.5, 3.2, 0.5, M("#3a3a3a", { m: 0.5 }), 0, 1.6, 0, 0); box(b, 1.6, 0.8, 1.6, M("#4a4a4a", { m: 0.6 }), 0, 3.4, 0, 0.1);
         const f = glowSprite(b, fire, 0, 4.6, 0, 3.2); flames.push([f, 3.2, a * 7]);

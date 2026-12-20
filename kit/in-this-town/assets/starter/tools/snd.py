@@ -356,3 +356,49 @@ def hit(low=40):
     t = tt(1.2)
     y = kick(1.2, 90, 36) * 1.0 + 0.6 * brass([low + 12, low + 15, low + 19, low + 24], 1.2) + 0.3 * cymbal(1.2)
     return nrm(y)
+
+
+# ---------------------------------------------------------------- magic and fights
+def charge(d=0.7, f0=110, f1=880):
+    """Energy gathering in a hand: rising hum + shimmering noise."""
+    t = tt(d); f = f0 * (f1 / f0) ** (t / d); ph = 2 * np.pi * np.cumsum(f) / SR
+    hum = np.sin(ph) + 0.4 * np.sin(2 * ph) + 0.2 * np.sin(3.01 * ph)
+    sh = filt(noise(d), "bandpass", [2500, 9000]) * (t / d) ** 2
+    return nrm((hum * 0.6 + sh * 0.5) * np.minimum(1, t / 0.05) * np.clip((d - t) / 0.04, 0, 1), 0.8)
+
+
+def zap(d=0.45):
+    """Electric crackle: bursts of filtered noise with a buzzing carrier."""
+    t = tt(d); buzz = np.sign(np.sin(2 * np.pi * 95 * t)) * 0.3
+    n = filt(noise(d), "highpass", 1800); gate = (rng.random(len(t)) < 0.002).astype(np.float32)
+    gate = lfilter([1.0], [1.0, -0.995], gate); crack = n * np.clip(gate * 4, 0, 1)
+    return nrm((crack + buzz * filt(noise(d), "lowpass", 3000)) * np.exp(-t * 4) , 0.9)
+
+
+def beam(d=1.0):
+    """A sustained energy beam: thick saw drone + roaring noise."""
+    t = tt(d); ph = 2 * np.pi * 70 * t + 0.6 * np.sin(2 * np.pi * 6 * t)
+    saw = 2 * ((ph / (2 * np.pi)) % 1) - 1
+    roar = filt(noise(d), "bandpass", [300, 4000])
+    env = np.minimum(1, t / 0.04) * np.clip((d - t) / 0.15, 0, 1)
+    return nrm((filt(saw.astype(np.float32), "lowpass", 1800) * 0.7 + roar * 0.6) * env, 0.85)
+
+
+def blast(d=1.1):
+    """Explosion / magic hit: sub drop + noise burst with a long tail."""
+    t = tt(d); sub = np.sin(2 * np.pi * (60 * np.exp(-t * 3) + 28) * t) * np.exp(-t * 3.2)
+    n = filt(noise(d), "lowpass", 2600) * np.exp(-t * 5) + filt(noise(d), "highpass", 3000) * np.exp(-t * 18) * 0.6
+    return nrm(sub * 1.2 + n, 1.0)
+
+
+def impact(d=0.6):
+    """The impact-frame hit: hard transient, sub thump, bright crack, short reverse-swell before it."""
+    t = tt(d); thump = np.sin(2 * np.pi * (90 * np.exp(-t * 18) + 35) * t) * np.exp(-t * 7)
+    crack = filt(noise(d), "highpass", 2200) * np.exp(-t * 35)
+    return nrm(thump * 1.3 + crack * 0.9, 1.0)
+
+
+def shimmer(d=1.2):
+    """Shield / portal hum: detuned bell partials slowly beating."""
+    t = tt(d); x = sum(np.sin(2 * np.pi * f * t + k) for k, f in enumerate([523, 529, 784, 791, 1046]))
+    return nrm(x * np.minimum(1, t / 0.2) * np.clip((d - t) / 0.3, 0, 1), 0.6)

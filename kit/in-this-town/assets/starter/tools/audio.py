@@ -246,6 +246,7 @@ SFX = {
     "rise": lambda: S.rise(0.9, 300, 3500), "slidewhistle": lambda: S.slidewhistle(0.6, 84, 72), "slideup": lambda: S.slidewhistle(0.6, 72, 86),
     "heart": lambda: S.heart(), "question": lambda: S.question(), "hit": lambda: S.hit(40), "kick": lambda: S.kick(0.6, 80, 40), "clap": lambda: S.clap(),
     "splash": lambda: S.whoosh(0.4, 800, 6000) + 0.5 * S.pop(0.12),
+    "charge": lambda: S.charge(), "zap": lambda: S.zap(), "beam": lambda: S.beam(), "blast": lambda: S.blast(), "impact": lambda: S.impact(), "shimmer": lambda: S.shimmer(),
 }
 # effect type -> [(sound, gain dB, offset s)]
 FX_SFX = {
@@ -255,6 +256,11 @@ FX_SFX = {
     "label": [("pop", -9, 0.0)], "bubble": [("pop", -10, 0.0)], "question": [("question", -10, 0.02)], "exclaim": [("pop", -9, 0.0), ("ding", -15, 0.03)],
     "grow": [("boing", -10, 0.0)], "shrink": [("slidewhistle", -11, 0.0)], "float": [("rise", -13, 0.0)], "spin": [("whoosh", -12, 0.0)],
     "vanish": [("pop", -9, 0.0), ("whoosh", -14, 0.02)], "appear": [("pop", -8, 0.0), ("sparkle", -13, 0.03)], "speed": [("whoosh", -12, 0.0)],
+    # magic and fights
+    "orb": [("charge", -12, 0.0)], "beam": [("whoosh", -12, -0.05), ("beam", -11, 0.0), ("blast", -10, 0.12)], "lightning": [("zap", -9, 0.0), ("blast", -13, 0.1)],
+    "aura": [("rise", -15, 0.0), ("shimmer", -17, 0.05)], "pillar": [("fire", -11, 0.0), ("blast", -9, 0.0)], "shield": [("shimmer", -12, 0.0)],
+    "portal": [("shimmer", -12, 0.0), ("rise", -16, 0.0)], "storm": [("zap", -14, 0.0), ("blast", -16, 0.2)], "glitch": [("scratch", -14, 0.0), ("hit", -12, 0.05)],
+    "clash": [("beam", -11, 0.0), ("zap", -12, 0.1), ("blast", -9, 0.0)], "impact": [("impact", -5, 0.0), ("blast", -9, 0.02)], "shockwave": [("blast", -10, 0.0), ("whoosh", -13, 0.0)],
 }
 # action -> sound when a cast member starts it
 DO_SFX = {"shock": [("pop", -13, 0.0)], "cheer": [("pop", -14, 0.0)], "jump": [("boing", -12, 0.05)], "fall": [("womp", -12, 0.0), ("knock", -12, 0.3)],

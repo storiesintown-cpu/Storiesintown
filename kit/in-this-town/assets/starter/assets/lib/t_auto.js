@@ -114,6 +114,10 @@
     shock: (ta) => Object.assign(PO.shock(), { lean: [-0.14 * E.out(Math.min(1, ta / 0.2)), 0], jump: 0.4 * T.bump(ta, 0, 0.28) }),
     scared: (ta, t) => ({ armL: [0.95, 0.38], armR: [0.95, 0.38], lean: [-0.16, 0], bob: 0.035 * Math.sin(t * 44) }),
     point: () => PO.point("R"),
+    // spell casting: arms forward with a short wind-up, braced lean (the effect comes out of the right hand)
+    cast: (ta, t) => { const k = E.out(Math.min(1, ta / 0.22)); return { armR: [1.25 + 0.3 * k, 0.1], armL: [1.05 + 0.3 * k, 0.28], lean: [0.12 * k, 0], bob: 0.02 * Math.sin(t * 30) }; },
+    castUp: (ta) => { const k = E.out(Math.min(1, ta / 0.25)); return { armR: [2.2 + 0.7 * k, 0.15], armL: [2.2 + 0.7 * k, 0.15], lean: [-0.06 * k, 0] }; },
+    hurt: (ta) => { const k = T.bump(ta, 0, 0.45); return { armL: [0.6, 0.9], armR: [0.6, 0.9], lean: [-0.35 * k, 0], jump: 0.5 * T.bump(ta, 0, 0.3), head: [-0.25 * k, 0, 0.15 * k] }; },
     pointL: () => PO.point("L"),
     pointUp: () => ({ armR: [2.95, 0.12] }),
     shrug: () => PO.shrug(),
@@ -154,7 +158,7 @@
   // ================================================================ effects: names, and the sound each makes (tools/audio.py reads FX_SFX)
   A.FX_TYPES = ["sparkle", "twinkle", "puff", "smoke", "hearts", "confetti", "zzz", "notes", "fire", "glow", "ring", "flash", "dark", "shake",
     "label", "bubble", "question", "exclaim", "grow", "shrink", "float", "spin", "vanish", "appear", "speed",
-    "lightning", "beam", "orb", "aura", "pillar", "shield", "portal", "storm", "glitch"];
+    "lightning", "beam", "orb", "aura", "pillar", "shield", "portal", "storm", "glitch", "clash", "impact", "shockwave"];
 
   // ================================================================ props
   const PROPS = (A.PROPS = {
@@ -389,6 +393,7 @@
       if (A.FX_TYPES.indexOf(f.type) < 0) throw new Error(`shot ${s.id}: unknown effect "${f.type}" (effects: ${A.FX_TYPES.join(", ")})`);
       return Object.assign({}, f, { t0: w(f.at, f.nth, "effect"), t1: f.until ? w(f.until, f.untilNth, "effect until") : s.end + 1, seed: 7 + i * 31 + s.idx * 3 });
     });
+    for (const f of s.fx) if (f.type === "impact" && f.hold !== 0) T.WARPS.push([f.t0, f.hold ?? 0.14]);   // hit-stop
     // labels and bubbles need textures
     for (const f of s.fx) {
       if (f.type === "label" && Array.isArray(f.count)) {
@@ -933,9 +938,9 @@
           if (f.to && k >= 1) FX.burst(t, f.t0 + 0.12, B0, { n: 10, speed: 5, up: 2, life: 0.5, size: 0.7, seed: f.seed, color: col || "#ffffff" });
         } break;
         case "orb": if (on) { const k = E.out(T.prog(t, f.t0, f.t0 + 0.5)), Pp = targetPos(s, f.on, f.part || "hand", t), pulse = 0.9 + 0.1 * Math.sin(t * 9);
-          FX.sprite("glow", Pp, 3.8 * (f.size || 1) * k * pulse, 1, 0, col || "#b07bff"); FX.sprite("glow", Pp, 1.6 * (f.size || 1) * k, 1, 0, "#ffffff");
+          FX.sprite("glow", Pp, 2.2 * (f.size || 1) * k * pulse, 0.9, 0, col || "#b07bff"); FX.sprite("glow", Pp, 0.8 * (f.size || 1) * k, 1, 0, "#ffffff");
           FX.twinkle(t, Pp, { n: 8, r: 1.2 * (f.size || 1), h: 1.2, size: 0.35, seed: f.seed, op: k, color: col || "#d9c2ff" });
-          if (lightSlot < 2) c.point(lightSlot++, Pp, col || "#b07bff", 30 * k * (f.light ?? 1), 14); } break;
+          if (lightSlot < 2) c.point(lightSlot++, Pp, col || "#b07bff", 12 * k * (f.light ?? 1), 10); } break;
         case "aura": if (on) { const k = T.prog(t, f.t0, f.t0 + 0.4), B = targetPos(s, f.on, "body", t), cc = col || "#ffd23f";
           FX.sprite("glow", [B[0], B[1] + 0.5, B[2]], 6.5 * (f.size || 1), 0.55 * k, 0, cc);
           for (let q = 0; q < 16; q++) { const ph = ((t * 0.9 + T.hash(f.seed, q)) % 1), a = T.hash(q, f.seed) * 6.28, rr = 1.4 * (f.size || 1);
@@ -949,6 +954,28 @@
           FX.sprite("glow", Pp, 7 * (f.size || 1) * k, 0.8, 0, cc);
           if (lightSlot < 2) c.point(lightSlot++, Pp, cc, 40 * k, 20); } break;
         case "glitch": if (on) { const k = 1 - T.prog(t, f.t0, f.t1 ?? f.t0 + 0.8); c.post({ glitch: (f.amount || 1) * (0.4 + 0.6 * Math.abs(Math.sin(t * 37))) * k }); c.shake && c.shake(0.12 * k); } break;
+        // two spells meet in the middle and push against each other: "on" vs "to"; the meeting point wobbles toward the loser ("win": "on"|"to")
+        case "clash": if (on && FX.beam) { const k = E.out(T.prog(t, f.t0, f.t0 + 0.25)), A1 = targetPos(s, f.on, "hand", t), B1 = targetPos(s, f.to, "hand", t);
+          const push = f.win === "on" ? 0.18 * T.prog(t, f.t0, f.t1) : f.win === "to" ? -0.18 * T.prog(t, f.t0, f.t1) : 0, m = 0.5 + push + 0.06 * Math.sin(t * 7);
+          const M0 = [A1[0] + (B1[0] - A1[0]) * m, A1[1] + (B1[1] - A1[1]) * m + 0.15 * Math.sin(t * 13), A1[2] + (B1[2] - A1[2]) * m];
+          const Ak = [A1[0] + (M0[0] - A1[0]) * k, A1[1] + (M0[1] - A1[1]) * k, A1[2] + (M0[2] - A1[2]) * k], Bk = [B1[0] + (M0[0] - B1[0]) * k, B1[1] + (M0[1] - B1[1]) * k, B1[2] + (M0[2] - B1[2]) * k];
+          const ca = col || "#9b5cff", cb = f.color2 || "#ff7a1a";
+          FX.beam(t, A1, Ak, { color: ca, size: f.size || 1 }); FX.beam(t, B1, Bk, { color: cb, size: f.size || 1 });
+          if (k >= 1) { FX.sprite("glow", M0, 2.6 * (f.size || 1) * (0.85 + 0.15 * Math.sin(t * 31)), 0.9, 0, "#ffffff"); FX.sprite("glow", M0, 4.2 * (f.size || 1), 0.5, 0, Math.floor(t * 12) % 2 ? ca : cb); FX.burst(t, f.t0 + 0.25 + Math.floor((t - f.t0) * 6) / 6, M0, { n: 12, speed: 7, up: 2, life: 0.35, size: 0.5, seed: f.seed + Math.floor((t - f.t0) * 6), color: Math.floor(t * 12) % 2 ? ca : cb });
+            c.shake && c.shake(0.05); }
+          if (lightSlot < 2) c.point(lightSlot++, M0, "#ffffff", 40 * k, 24); } break;
+        // the hit: impact frame (two-tone negative + speed lines), white flash, hit-stop, shockwave, sparks, camera kick
+        case "impact": { const dt = (T.realTime ?? t) - f.t0, B0 = f.on ? targetPos(s, f.on, "body", f.t0) : P, cc = col || "#ff3b5c";
+          if (dt >= 0 && dt < 0.75) {
+            const v = new THREE.Vector3(B0[0], B0[1], B0[2]).project(T.cam); T.post.uniforms.impactPos.value.set(v.x * 0.5 + 0.5, v.y * 0.5 + 0.5); T.post.uniforms.impactCol.value.set(cc);
+            const imp = dt < 0.05 ? 1 : dt < 0.09 ? 0 : dt < 0.14 ? 1 : 0;   // negative, normal, negative: the classic double hit
+            c.post({ impact: imp * (f.amount ?? 1), flash: dt >= 0.14 && dt < 0.2 ? 0.7 : 0 });
+            c.shake && c.shake(0.35 * (1 - T.prog(dt, 0.1, 0.6)));
+            FX.burst(t, f.t0, B0, { n: 22, speed: 12, up: 4, life: 0.55, size: 0.8, seed: f.seed, color: cc }); FX.burst(t, f.t0, B0, { n: 10, speed: 6, up: 2, life: 0.5, size: 1.2, seed: f.seed + 3, color: "#ffffff" });
+            const k = T.prog(dt, 0.0, 0.6); FX.ring(t, f.t0 + 0.05, [B0[0], 0.3, B0[2]], { r: 16, flat: true, life: 0.6, color: cc }); FX.ring(t, f.t0, B0, { r: 7, life: 0.35, color: "#ffffff" });
+            if (lightSlot < 2) c.point(lightSlot++, B0, cc, 120 * (1 - k), 40);
+          } } break;
+        case "shockwave": { const k = T.prog(t, f.t0, f.t0 + 0.7); if (k > 0 && k < 1) { const B0 = f.on ? targetPos(s, f.on, "feet", f.t0) : P; FX.ring(t, f.t0, [B0[0], 0.3, B0[2]], { r: 20 * (f.size || 1), flat: true, life: 0.7, color: col || "#ffffff" }); FX.sprite("glow", [B0[0], 1.5, B0[2]], 9 * (1 - k) * (f.size || 1), 1 - k, 0, col || "#ffffff"); c.shake && c.shake(0.15 * (1 - k)); } } break;
         case "storm": if (on && FX.bolt) { const B = P, seg2 = Math.floor((t - f.t0) * 2.5); if (((t - f.t0) * 2.5) % 1 < 0.35) { const ox = (T.hash(seg2, f.seed) - 0.5) * 24; FX.bolt(t, [B[0] + ox, 40, B[2] - 10], [B[0] + ox * 0.6, 0.5, B[2] - 6], { color: col || "#c9d8ff", n: 14, jit: 2.6, w: 0.25 }); c.post({ flash: 0.12 }); } } break;
         case "speed": if (on) FX.trail(t, P, [Math.sin(-s.place.yaw * DEG), 0, Math.cos(-s.place.yaw * DEG)], { n: 6, seed: f.seed }); break;
         case "label": case "bubble": case "question": case "exclaim": {
