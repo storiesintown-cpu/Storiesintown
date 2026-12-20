@@ -5,9 +5,226 @@
         1
       ],
       "discarded": false
+    },
+    "S0002": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0003": {
+      "published": [
+        1,
+        2,
+        3
+      ],
+      "discarded": false
+    },
+    "S0004": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0005": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0006": {
+      "published": [
+        1,
+        2
+      ],
+      "discarded": false
+    },
+    "S0007": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0008": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0009": {
+      "published": [
+        1,
+        2,
+        3
+      ],
+      "discarded": false
+    },
+    "S0010": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0011": {
+      "published": [],
+      "discarded": false
+    },
+    "S0012": {
+      "published": [],
+      "discarded": false
+    },
+    "S0013": {
+      "published": [],
+      "discarded": false
+    },
+    "S0014": {
+      "published": [],
+      "discarded": false
+    },
+    "S0015": {
+      "published": [],
+      "discarded": false
+    },
+    "S0016": {
+      "published": [],
+      "discarded": false
+    },
+    "S0017": {
+      "published": [],
+      "discarded": false
+    },
+    "S0018": {
+      "published": [],
+      "discarded": false
+    },
+    "S0019": {
+      "published": [],
+      "discarded": false
+    },
+    "S0020": {
+      "published": [],
+      "discarded": false
+    },
+    "S0021": {
+      "published": [],
+      "discarded": false
+    },
+    "S0022": {
+      "published": [],
+      "discarded": false
+    },
+    "S0023": {
+      "published": [],
+      "discarded": false
+    },
+    "S0024": {
+      "published": [],
+      "discarded": false
+    },
+    "S0025": {
+      "published": [],
+      "discarded": false
+    },
+    "S0026": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0027": {
+      "published": [
+        1,
+        2,
+        3
+      ],
+      "discarded": false
+    },
+    "S0028": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0029": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0030": {
+      "published": [
+        1,
+        2
+      ],
+      "discarded": false
+    },
+    "S0031": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0032": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0033": {
+      "published": [
+        1,
+        2,
+        3
+      ],
+      "discarded": false
+    },
+    "S0034": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0035": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0036": {
+      "published": [
+        1,
+        2
+      ],
+      "discarded": false
+    },
+    "S0037": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0038": {
+      "published": [],
+      "discarded": false
+    },
+    "S0039": {
+      "published": [],
+      "discarded": false
     }
   },
   "pending": [
+    {
+      "vid": "S0038_p1",
+      "story": "S0038",
+      "part": 1,
+      "seed": 0,
+      "message_id": 232,
+      "title": "In this town, curses are legal and every kid gets three",
+      "created": "2026-12-20T12:45:27+00:00",
+      "clean": true,
+      "thumb_t": 4.3,
+      "impacts": null
+    },
     {
       "vid": "SF001_p1",
       "story": "SF001",
