@@ -17,7 +17,7 @@ meta = json.load(open(os.path.join(JOB, "meta.json")))
 A = os.path.join(JOB, "assets")
 N, FPS = meta["frames"], meta["fps"]
 SPEED = 62.0             # m/s sideways
-ALT = 170.0              # flight height above the valley floor
+ALT = 230.0              # flight height above the valley floor
 FC = max(10, N - 6)      # frame the rock reaches the fireball (Blender frames are 1..N)
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -105,13 +105,14 @@ co = [0.0] * (len(me.vertices) * 3); me.vertices.foreach_get("co", co)
 random.seed(7)
 for i in range(0, len(co), 3):
     x, y = co[i], co[i + 1]
-    d = abs(y - 260.0)                       # the valley runs along X, a bit behind the actor
-    ridge = noise.ridged_multi_fractal(Vector((x / 620, y / 620, 0.3)), 0.9, 2.1, 7, 1.0, 2.2, noise_basis="PERLIN_ORIGINAL")
-    hills = noise.fractal(Vector((x / 240, y / 240, 1.7)), 0.8, 2.0, 5, noise_basis="PERLIN_ORIGINAL")
-    t = min(1.0, max(0.0, (d - 90) / 650)); t = t * t * (3 - 2 * t)
-    co[i + 2] = 18 * hills + t * (180 + 330 * ridge) + 0.0004 * d * d * 0.15
+    d = abs(y - 520.0)                       # the valley runs along X, well behind the actor
+    ridge = noise.ridged_multi_fractal(Vector((x / 620, y / 620, 0.3)), 0.9, 2.1, 5, 1.0, 2.2, noise_basis="PERLIN_ORIGINAL")
+    hills = noise.fractal(Vector((x / 240, y / 240, 1.7)), 0.8, 2.0, 4, noise_basis="PERLIN_ORIGINAL")
+    t = min(1.0, max(0.0, (d - 120) / 800)); t = t * t * (3 - 2 * t)
+    co[i + 2] = 15 * hills + t * (120 + 380 * ridge)
 me.vertices.foreach_set("co", co); me.update()
 for p in me.polygons: p.use_smooth = True
+sub = terrain.modifiers.new("smooth", "SUBSURF"); sub.levels = 0; sub.render_levels = 1
 terrain.data.materials.append(pbr_mix("terrain", [("grass", 6.0, None), ("rock", 9.0, by_low(25, 90)), ("snow", 5.0, by_height(330, 420, True))]))
 
 # ---------------------------------------------------------------- the flying rock and the rig
@@ -145,9 +146,10 @@ cam = bpy.data.objects.new("cam", bpy.data.cameras.new("cam")); sc.collection.ob
 cr = meta["cam"]
 x, y, z, w = cr["quat"]
 cam.parent = rig
+cam.rotation_mode = "QUATERNION"
 CAM_BACK = meta.get("cam_back", 1.9)  # wider than the film's close-up, so the landscape reads
 head = Vector((0, 0, 1.6)); cam.location = head + (v3(cr["pos"]) - head) * CAM_BACK
-cam.rotation_mode = "QUATERNION"; cam.rotation_quaternion = Quaternion((1, 0, 0), math.radians(90)) @ Quaternion((w, x, y, z))
+cam.rotation_quaternion = Quaternion((1, 0, 0), math.radians(90 + meta.get("cam_tilt", 4))) @ Quaternion((w, x, y, z))
 cam.data.sensor_fit = "VERTICAL"; cam.data.angle_y = math.radians(cr["fov"]); cam.data.clip_start = 0.05; cam.data.clip_end = 6000
 for f in range(1, N + 1, 3):  # small handheld shake, more right before the hit
     k = 1 + 3 * max(0, (f - (FC - 15)) / 15)
@@ -159,28 +161,38 @@ world = bpy.data.worlds.new("w"); sc.world = world; world.use_nodes = True
 nt = world.node_tree; Nw, Lw = nt.nodes, nt.links
 env = Nw.new("ShaderNodeTexEnvironment"); env.image = bpy.data.images.load(os.path.join(A, "hdri.hdr"))
 mp = Nw.new("ShaderNodeMapping"); tc = Nw.new("ShaderNodeTexCoord"); Lw.new(tc.outputs["Generated"], mp.inputs["Vector"]); Lw.new(mp.outputs[0], env.inputs["Vector"])
-mp.inputs["Rotation"].default_value = (0, 0, math.radians(meta.get("hdri_rot", 200)))
+# find the sun in the HDRI (brightest pixel of a small copy) and turn it behind the camera, a little to the left
+small = env.image.copy(); small.scale(256, 128); px = list(small.pixels)
+best = max(range(256 * 128), key=lambda i: px[4 * i] + px[4 * i + 1] + px[4 * i + 2])
+u = (best % 256 + 0.5) / 256                         # 0..1 across the panorama
+sun_az = (u - 0.5) * 2 * math.pi                     # Blender equirect: u = atan2(y, -x) / 2pi + 0.5
+# the mapping rotation adds to that angle; the camera looks along +Y, so "behind the camera, a bit to its left" is
+# the direction (-0.4, -1, 0): atan2(-1, 0.4) = -68 deg
+want = math.radians(meta.get("sun_from", -68))
+rot = want - sun_az if "hdri_rot" not in meta or meta.get("hdri_auto", True) else math.radians(meta["hdri_rot"])
+print("HDRI sun at u=%.3f, rotating %.1f deg" % (u, math.degrees(rot)))
+mp.inputs["Rotation"].default_value = (0, 0, rot)
 bg = Nw["Background"]; Lw.new(env.outputs["Color"], bg.inputs["Color"]); bg.inputs["Strength"].default_value = 1.0
 world.mist_settings.start = 120; world.mist_settings.depth = 1800; world.mist_settings.falloff = "QUADRATIC"
 
 # ---------------------------------------------------------------- explosion: fire and smoke right on the flight path
-P = Vector((6.0, 2.0, ALT + 0.5))
-bpy.ops.mesh.primitive_cube_add(size=1, location=P)
-dom = bpy.context.active_object; dom.name = "explosion"; dom.scale = (44, 44, 36)
+P = Vector((2.0, 12.0, ALT + 0.5))   # behind the actor, on his path: it grows in the background, then swallows the camera
+bpy.ops.mesh.primitive_cube_add(size=1, location=P + Vector((0, -10, 6)))
+dom = bpy.context.active_object; dom.name = "explosion"; dom.scale = (70, 76, 56)
 md = dom.modifiers.new("Fluid", "FLUID"); md.fluid_type = "DOMAIN"; ds = md.domain_settings
-ds.domain_type = "GAS"; ds.resolution_max = 110; ds.use_adaptive_domain = False
+ds.domain_type = "GAS"; ds.resolution_max = 128; ds.use_adaptive_domain = False
 ds.cache_directory = "//cache_exp"; ds.cache_type = "ALL"; ds.cache_data_format = "OPENVDB"
 ds.cache_frame_start = max(1, FC - 26); ds.cache_frame_end = N
 for k, v in dict(vorticity=0.35, flame_vorticity=0.8, burning_rate=0.55, flame_smoke=1.4, alpha=0.6, beta=1.4,
                  use_dissolve_smoke=True, dissolve_speed=45, time_scale=1.0).items():
     try: setattr(ds, k, v)
     except Exception as e: print("skip", k, e)
-bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=3, radius=2.2, location=P + Vector((3, 0, -1)))
+bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=3, radius=3.0, location=P)
 src = bpy.context.active_object; src.name = "burst"
 mf = src.modifiers.new("Fluid", "FLUID"); mf.fluid_type = "FLOW"; fs = mf.flow_settings
-fs.flow_type = "BOTH"; fs.flow_behavior = "INFLOW"; fs.surface_distance = 1.6; fs.use_initial_velocity = True; fs.velocity_normal = 14
+fs.flow_type = "BOTH"; fs.flow_behavior = "INFLOW"; fs.surface_distance = 1.6; fs.use_initial_velocity = True; fs.velocity_normal = 26
 fs.temperature = 2.5
-for f, fuel, dens in ((FC - 27, 0, 0), (FC - 24, 2.5, 1.0), (FC - 15, 2.5, 1.0), (FC - 12, 0, 0)):
+for f, fuel, dens in ((FC - 27, 0, 0), (FC - 25, 3.0, 1.2), (FC - 6, 3.0, 1.2), (FC - 3, 0, 0)):
     fs.fuel_amount = fuel; fs.density = dens
     fs.keyframe_insert("fuel_amount", frame=f); fs.keyframe_insert("density", frame=f)
 src.hide_render = True
@@ -205,7 +217,7 @@ for k, v in dict(denoiser="OPENIMAGEDENOISE", max_bounces=6, volume_bounces=1, v
     except Exception as e: print("skip", k, e)
 sc.render.use_motion_blur = True; sc.render.motion_blur_shutter = 0.5
 sc.render.use_persistent_data = True
-sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"
+sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"; sc.view_settings.exposure = 0.45
 bpy.context.view_layer.use_pass_mist = True
 # compositor: aerial haze from the mist pass, tinted like the horizon
 sc.use_nodes = True; ct = sc.node_tree
