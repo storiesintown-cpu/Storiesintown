@@ -442,7 +442,8 @@
   T._frameHooks = [];
   T.onFrame = (fn) => T._frameHooks.push(fn);
   T.WARPS = [];   // hit-stops: [t0, hold] -> the scene freezes for "hold" s at t0, then carries on (the sound doesn't)
-  T.warp = (t) => { let o = 0; for (const [t0, h] of T.WARPS) { if (t >= t0 + h) o += h; else if (t > t0) o += t - t0; } return t - o; };
+  // the freeze is caught up over the next 0.35 s (a quick burst of slow-to-fast motion), so nothing ends up late
+  T.warp = (t) => { for (const [t0, h] of T.WARPS) { const cu = 0.35; if (t > t0 && t < t0 + h) return t0; if (t >= t0 + h && t < t0 + h + cu) return t0 + (t - t0 - h) * (h + cu) / cu; } return t; };
   T.frame = (time) => {
     if (!T.booted) return;
     T.realTime = time; time = T.WARPS.length ? T.warp(time) : time;
