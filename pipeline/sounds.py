@@ -106,14 +106,20 @@ def _theme_wav(fam, seconds, sid):
     return out
 
 
-def mix(video, out, music, ratio_db=None, trim_db=0.0):
+def mix(video, out, music, ratio_db=None, trim_db=0.0, impacts=None):
     """Video + music under the voice: music levelled to (voice - ratio) LUFS, ducked while someone speaks,
     looped/cut to the video's length with a short fade-out."""
     ratio_db = load()["ratio_db"] if ratio_db is None else ratio_db
     v, m = lufs(video) or -16.0, lufs(music) or -14.0
     gain = (v - ratio_db) - m + float(trim_db or 0)
     dur = duration(video)
-    fc = (f"[1:a]aloop=loop=-1:size=2e9,atrim=0:{dur:.2f},volume={gain:.2f}dB,afade=t=out:st={max(0, dur - 1.2):.2f}:d=1.2,"
+    duck = ""
+    try:   # impact frames: the music drops out after each hit and comes back (same curve as the kit's effects)
+        if impacts is None: impacts = json.load(open(video + ".impacts.json"))
+        for t in impacts:
+            duck += f",volume='if(between(t,{t + 0.06:.3f},{t + 0.45:.3f}),0.05,if(between(t,{t + 0.45:.3f},{t + 0.95:.3f}),0.05+0.95*(t-{t + 0.45:.3f})/0.5,1))':eval=frame"
+    except Exception: pass
+    fc = (f"[1:a]aloop=loop=-1:size=2e9,atrim=0:{dur:.2f},volume={gain:.2f}dB{duck},afade=t=out:st={max(0, dur - 1.2):.2f}:d=1.2,"
           f"aformat=channel_layouts=stereo[m];"
           f"[0:a]aformat=channel_layouts=stereo,asplit=2[v1][v2];"
           f"[m][v1]sidechaincompress=threshold=0.04:ratio=4:attack=15:release=350:makeup=1[md];"
@@ -124,13 +130,13 @@ def mix(video, out, music, ratio_db=None, trim_db=0.0):
     return out
 
 
-def youtube_version(video, meta, part_no, out=None):
+def youtube_version(video, meta, part_no, out=None, impacts=None):
     """The video with its family's music for YouTube (and for the Telegram preview)."""
     fam, e = pick(meta, part_no)
     out = out or video.replace(".mp4", "_yt.mp4")
     if e and e.get("mp3") and os.path.exists(os.path.join(C.ROOT, e["mp3"])):
-        return mix(video, out, os.path.join(C.ROOT, e["mp3"]), trim_db=e.get("trim_db", 0)), fam, e
-    return mix(video, out, _theme_wav(fam, duration(video), meta.get("id", ""))), fam, None
+        return mix(video, out, os.path.join(C.ROOT, e["mp3"]), trim_db=e.get("trim_db", 0), impacts=impacts), fam, e
+    return mix(video, out, _theme_wav(fam, duration(video), meta.get("id", "")), impacts=impacts), fam, None
 
 
 # ------------------------------------------------------------------ Instagram

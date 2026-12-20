@@ -3,7 +3,7 @@
 Runs a few times a day (GitHub Actions). Respects videos_per_day and max_pending.
 `python -m pipeline.produce --local` renders without Telegram/GitHub (for testing).
 """
-import argparse, os, sys
+import argparse, json, os, sys
 from engine.render import render_part
 from . import common as C, planner, writer, captions
 
@@ -149,6 +149,9 @@ def run(local=False, force=False, story=None, scheduled=False):
                     else "nostra musica (nessun suono impostato per questa famiglia: /suoni)"))
         except Exception as ex:
             print("preview mix failed:", ex); preview = path
+    impacts = None
+    try: impacts = json.load(open(path + ".impacts.json")) or None
+    except Exception: pass
     thumb_t = None
     try:
         from . import thumbs
@@ -167,7 +170,7 @@ def run(local=False, force=False, story=None, scheduled=False):
     st.setdefault("pending", [])
     st["pending"].append({"vid": vid, "story": job["story"], "part": job["part"], "seed": 0,
                           "message_id": msg["message_id"], "title": title_for(job), "created": C.now(),
-                          "clean": clean, "thumb_t": thumb_t, **({"send_at": send_at} if send_at else {})})
+                          "clean": clean, "thumb_t": thumb_t, "impacts": impacts, **({"send_at": send_at} if send_at else {})})
     st["produced"][C.today()] = made_today + 1
     st.setdefault("log", []).append({"t": C.now(), "event": "produced", "vid": vid})
     C.save_state(st)

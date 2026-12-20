@@ -17,7 +17,7 @@ def publish(item, st):
     if ext:
         from . import sounds
         try:
-            yt_path, fam, sound = sounds.youtube_version(path, meta, pn)
+            yt_path, fam, sound = sounds.youtube_version(path, meta, pn, impacts=item.get("impacts"))
         except Exception as e:
             print("youtube mix failed:", e); traceback.print_exc()
     ig_manual = None; tt_comment = None

@@ -1,0 +1,361 @@
+{
+ "id": "SF001",
+ "engine": "kit",
+ "pilot": true,
+ "rule": "In this arena, every duel ends with one hit.",
+ "title": "Val vs Nyx (fight test)",
+ "description": "Fight test: charge, clash, impact frame.",
+ "hashtags": [
+  "#fantasy",
+  "#animation",
+  "#magic"
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "parts": 1,
+   "story": {
+    "title": "Val vs Nyx",
+    "rule": "In this arena, every duel ends with one hit.",
+    "cast": {
+     "val": {
+      "build": "tall",
+      "shirt": "#3b2a8a",
+      "front": "suit",
+      "frontAcc": "#e2b33c",
+      "pants": "#2b1f6a",
+      "shoes": "#1a1430",
+      "skin": "#f1c27d",
+      "hair": "long",
+      "hairColor": "#e8e8f0",
+      "hat": "wizard",
+      "hatColor": "#3b2a8a",
+      "hatAcc": "#e2b33c",
+      "extras": [
+       "robe",
+       "mantle"
+      ],
+      "robeColor": "#3b2a8a",
+      "robeAcc": "#e2b33c",
+      "capeColor": "#5a3ac0",
+      "faceStyle": {
+       "glasses": "#e2b33c"
+      }
+     },
+     "nyx": {
+      "build": "adult",
+      "shirt": "#1e1a2a",
+      "front": "armor",
+      "frontAcc": "#9b5cff",
+      "pants": "#141020",
+      "shoes": "#0a0810",
+      "skin": "#c68642",
+      "hair": "short",
+      "hairColor": "#111111",
+      "hat": "hood",
+      "hatColor": "#1e1a2a",
+      "extras": [
+       "mantle",
+       "mask"
+      ],
+      "capeColor": "#2a1a40",
+      "maskColor": "#9b5cff"
+     }
+    },
+    "voices": {
+     "val": {
+      "name": "en-AU-WilliamMultilingualNeural",
+      "rate": 0,
+      "pitch": -4
+     },
+     "nyx": {
+      "name": "en-US-AvaMultilingualNeural",
+      "rate": -4,
+      "pitch": -6
+     }
+    },
+    "music": "tense",
+    "tail": 1.0,
+    "paragraphs": [
+     {
+      "text": "Final round. Val against Nyx.",
+      "mood": "hush",
+      "pause": 0.15
+     },
+     {
+      "text": "Give me the page, little mage.",
+      "speaker": "nyx",
+      "emotion": "creepy",
+      "mood": "hush"
+     },
+     {
+      "text": "Come and take it.",
+      "speaker": "val",
+      "emotion": "angry",
+      "mood": "hush"
+     },
+     {
+      "text": "Light against shadow. The whole arena holds its breath.",
+      "mood": "hush"
+     },
+     {
+      "text": "Then, one hit.",
+      "mood": "hush",
+      "pause": 0.5
+     },
+     {
+      "text": "Silence.",
+      "mood": "hush",
+      "pause": 0.3
+     }
+    ]
+   },
+   "shots": [
+    {
+     "place": "arena",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "val",
+       "at": "farLeft",
+       "face": "determined",
+       "do": "idle",
+       "look": "nyx"
+      },
+      {
+       "who": "nyx",
+       "at": "farRight",
+       "face": "evil",
+       "do": "hips",
+       "look": "val"
+      }
+     ],
+     "crowd": {
+      "n": 12,
+      "where": "around",
+      "face": "wow",
+      "do": "cheer"
+     },
+     "cam": {
+      "size": "wide",
+      "move": "push",
+      "speed": 1.4
+     }
+    },
+    {
+     "at": "Give me",
+     "place": "arena",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "nyx",
+       "at": "center",
+       "face": "evil",
+       "do": "cast",
+       "look": "left"
+      }
+     ],
+     "fx": [
+      {
+       "type": "orb",
+       "on": "nyx",
+       "color": "#ff3b8b",
+       "size": 1.2
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": 30,
+      "move": "push"
+     }
+    },
+    {
+     "at": "Come and",
+     "place": "arena",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "val",
+       "at": "center",
+       "face": "angry",
+       "do": "cast",
+       "look": "right"
+      }
+     ],
+     "fx": [
+      {
+       "type": "orb",
+       "on": "val",
+       "color": "#7fd8ff",
+       "size": 1.2
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "angle": -30,
+      "move": "push"
+     }
+    },
+    {
+     "at": "Light against",
+     "place": "arena",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "val",
+       "at": "farLeft",
+       "face": "shout",
+       "do": "cast",
+       "look": "nyx"
+      },
+      {
+       "who": "nyx",
+       "at": "farRight",
+       "face": "angry",
+       "do": "cast",
+       "look": "val"
+      }
+     ],
+     "fx": [
+      {
+       "type": "clash",
+       "on": "val",
+       "to": "nyx",
+       "color": "#7fd8ff",
+       "color2": "#ff3b8b"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 0
+     }
+    },
+    {
+     "at": "holds its breath",
+     "place": "arena",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "val",
+       "at": "farLeft",
+       "face": "shout",
+       "do": "cast",
+       "look": "nyx"
+      },
+      {
+       "who": "nyx",
+       "at": "farRight",
+       "face": "worried",
+       "do": "cast",
+       "look": "val"
+      }
+     ],
+     "fx": [
+      {
+       "type": "clash",
+       "on": "val",
+       "to": "nyx",
+       "color": "#7fd8ff",
+       "color2": "#ff3b8b",
+       "win": "on"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -25,
+      "move": "push"
+     }
+    },
+    {
+     "at": "Then",
+     "place": "arena",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "val",
+       "at": "farLeft",
+       "face": "shout",
+       "do": "cast",
+       "look": "nyx"
+      },
+      {
+       "who": "nyx",
+       "at": "farRight",
+       "face": "scared",
+       "do": "cast",
+       "look": "val",
+       "then": [
+        {
+         "at": "hit",
+         "do": "hurt",
+         "face": "scared"
+        }
+       ]
+      }
+     ],
+     "fx": [
+      {
+       "type": "lightning",
+       "at": "one",
+       "on": "val",
+       "to": "nyx",
+       "color": "#7fd8ff"
+      },
+      {
+       "type": "impact",
+       "at": "hit",
+       "on": "nyx",
+       "color": "#7fd8ff"
+      }
+     ],
+     "cam": {
+      "size": "full",
+      "angle": 12
+     }
+    },
+    {
+     "at": "Silence",
+     "place": "arena",
+     "look": "epic",
+     "cast": [
+      {
+       "who": "nyx",
+       "at": "center",
+       "face": "sleepy",
+       "do": "fall"
+      },
+      {
+       "who": "val",
+       "at": "backLeft",
+       "face": "proud",
+       "do": "hips",
+       "look": "nyx"
+      }
+     ],
+     "crowd": {
+      "n": 12,
+      "where": "around",
+      "face": "wow",
+      "do": "idle"
+     },
+     "fx": [
+      {
+       "type": "shockwave",
+       "on": "nyx",
+       "color": "#7fd8ff"
+      },
+      {
+       "type": "smoke",
+       "on": "nyx"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "angle": 20,
+      "move": "pull"
+     }
+    }
+   ]
+  }
+ ]
+}

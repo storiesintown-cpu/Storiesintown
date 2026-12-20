@@ -260,7 +260,7 @@ FX_SFX = {
     "orb": [("charge", -12, 0.0)], "beam": [("whoosh", -12, -0.05), ("beam", -11, 0.0), ("blast", -10, 0.12)], "lightning": [("zap", -9, 0.0), ("blast", -13, 0.1)],
     "aura": [("rise", -15, 0.0), ("shimmer", -17, 0.05)], "pillar": [("fire", -11, 0.0), ("blast", -9, 0.0)], "shield": [("shimmer", -12, 0.0)],
     "portal": [("shimmer", -12, 0.0), ("rise", -16, 0.0)], "storm": [("zap", -14, 0.0), ("blast", -16, 0.2)], "glitch": [("scratch", -14, 0.0), ("hit", -12, 0.05)],
-    "clash": [("beam", -11, 0.0), ("zap", -12, 0.1), ("blast", -9, 0.0)], "impact": [("impact", -5, 0.0), ("blast", -9, 0.02)], "shockwave": [("blast", -10, 0.0), ("whoosh", -13, 0.0)],
+    "clash": [("beam", -11, 0.0), ("zap", -12, 0.1), ("blast", -9, 0.0)], "shockwave": [("blast", -10, 0.0), ("whoosh", -13, 0.0)],
 }
 # action -> sound when a cast member starts it
 DO_SFX = {"shock": [("pop", -13, 0.0)], "cheer": [("pop", -14, 0.0)], "jump": [("boing", -12, 0.05)], "fall": [("womp", -12, 0.0), ("knock", -12, 0.3)],
@@ -297,9 +297,12 @@ def real(name):
     return _REAL["cache"][p]
 
 
+IMPACTS = []   # hit times of "impact" effects: the whole mix ducks around them (see impact_layer)
+
+
 def build_sfx(TL, N, shots, find, W, END):
     x = np.zeros((N, 2), np.float32)
-    events = []
+    events = []; IMPACTS.clear()
     put = lambda name, t, g=-10.0, pan=0.0: events.append((t, name, g, pan))
     put("whoosh", 0.05, -14)
     for s in shots:
@@ -318,6 +321,8 @@ def build_sfx(TL, N, shots, find, W, END):
             t = at(f.get("at"), f.get("nth"))
             if t is None:
                 continue
+            if f.get("type") == "impact":
+                IMPACTS.append(t); continue
             for name, g, off in FX_SFX.get(f.get("type"), []):
                 put(name, t + off, g)
         for c in s.get("cast", []):
@@ -399,6 +404,29 @@ def limiter(x, ceil_db=-1.5, look_ms=5.0, rel_ms=140.0):
     return x * gain[:, None], gain
 
 
+def impact_duck(N, times, floor_db=-26.0, voice=False):
+    """Gain curve around each hit: normal until the hit, then a drop to near silence (the "deaf" moment of an
+    impact frame) for ~0.4 s, then everything fades back in over 0.5 s. The voice only dips a little."""
+    g = np.ones(N, np.float32); fl = 10 ** ((-6.0 if voice else floor_db) / 20)
+    for t in times:
+        a, b, c = int((t + 0.06) * SR), int((t + 0.45) * SR), int((t + 0.95) * SR)
+        if a >= N: continue
+        g[a:min(b, N)] = np.minimum(g[a:min(b, N)], fl)
+        if b < N: g[b:min(c, N)] = np.minimum(g[b:min(c, N)], np.linspace(fl, 1, c - b)[: min(c, N) - b])
+    return g
+
+
+def impact_layer(N, times):
+    """The sounds of the hit itself, never ducked: suck-in, the hit, the boom and the ear ring."""
+    x = np.zeros((N, 2), np.float32)
+    for t in times:
+        S.put(x, S.suck() * 10 ** (-12 / 20), t - 0.35)
+        S.put(x, S.impact() * 10 ** (-2 / 20), t)
+        S.put(x, S.blast(1.6) * 10 ** (-6 / 20), t + 0.01)
+        S.put(x, S.ring() * 10 ** (-18 / 20), t + 0.08)
+    return x
+
+
 def mix(voice, music, sfx):
     Lv, _ = lufs_arr(voice)
     Lm, _ = lufs_arr(music) if np.abs(music).max() > 0 else (-70.0, 0)   # no music: the platforms add a sound later
@@ -414,6 +442,9 @@ def mix(voice, music, sfx):
         prev = a * prev + (1 - a) * v; out[i] = prev
     sc = np.interp(np.arange(len(voice)), np.arange(len(out)) * blk, out).astype(np.float32)
     mixed = voice + music * gm * (10 ** (-4.0 * sc / 20))[:, None] + sfx * gs
+    if IMPACTS:   # impact frames: everything drops out after the hit, the hit itself stays on top
+        n = len(mixed)
+        mixed = voice * impact_duck(n, IMPACTS, voice=True)[:, None] + (mixed - voice) * impact_duck(n, IMPACTS)[:, None] + impact_layer(n, IMPACTS) * gs * 1.6
     gain_db = -14.0 - lufs_arr(mixed)[0]
     for it in range(6):
         lim, curve = limiter(mixed * 10 ** (gain_db / 20))
@@ -467,6 +498,7 @@ def main():
     print("music:", ", ".join(f"{a:.1f}-{b:.1f} {name}" for name, a, b in secs))
     print(f"effects: {n} sounds")
     out = mix(v, m, x)
+    json.dump({"impacts": IMPACTS}, open(os.path.join(OUT, "impacts.json"), "w"))   # the platform music ducks there too
     sf.write(os.path.join(OUT, "mix.wav"), out[: int(END * SR)], SR, subtype="PCM_24")
     print("wrote audio/mix.wav", round(END, 2), "s. Next: render, then python tools/finish.py")
 

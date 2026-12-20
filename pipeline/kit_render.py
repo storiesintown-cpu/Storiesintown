@@ -180,6 +180,11 @@ def sound(proj, part, out_path, real=None):
     if os.path.exists(out_path): os.remove(out_path)
     run([sys.executable, "tools/finish.py", "renders/film.mp4", os.path.abspath(out_path)], proj, "finish")
     deliver(out_path, part)
+    try:   # hit times for the platform music (sounds.mix ducks it there)
+        imp = json.load(open(os.path.join(proj, "audio", "impacts.json"))).get("impacts", [])
+        sp = float(C.config().get("kit", {}).get("final_speed", 1.0))
+        json.dump([round(t / sp, 3) for t in imp], open(out_path + ".impacts.json", "w"))
+    except Exception: pass
     notes(out_path)
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out_path],
                                capture_output=True, text=True).stdout.strip() or 0)

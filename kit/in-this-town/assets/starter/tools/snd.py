@@ -402,3 +402,16 @@ def shimmer(d=1.2):
     """Shield / portal hum: detuned bell partials slowly beating."""
     t = tt(d); x = sum(np.sin(2 * np.pi * f * t + k) for k, f in enumerate([523, 529, 784, 791, 1046]))
     return nrm(x * np.minimum(1, t / 0.2) * np.clip((d - t) / 0.3, 0, 1), 0.6)
+
+
+def suck(d=0.35):
+    """Reverse swell into the hit: noise and a falling-to-rising tone that cut off at the end."""
+    t = tt(d); k = (t / d) ** 3
+    n = filt(noise(d), "bandpass", [800, 9000]) * k
+    tone = np.sin(2 * np.pi * np.cumsum(200 + 1800 * k) / SR) * k * 0.4
+    return nrm(n + tone, 0.9)
+
+
+def ring(d=1.2, f=3400):
+    """The ear-ringing whine after a huge hit."""
+    t = tt(d); return nrm(np.sin(2 * np.pi * f * t) * np.minimum(1, t / 0.02) * np.exp(-t * 2.2), 0.35)
