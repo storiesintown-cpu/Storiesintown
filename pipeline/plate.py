@@ -128,11 +128,12 @@ def assemble(sid, part_no):
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     flash = max(0, (n - 6) / fps)
     look = meta.get("look", {})
-    vf = [f"fade=t=out:st={flash:.3f}:d={6 / fps:.3f}:color=white"]
-    if look.get("vig"): vf.insert(0, f"vignette=angle={0.35 + look['vig']:.2f}")
-    if look.get("bars"):
+    vf = []
+    if look.get("vig"): vf.append(f"vignette=angle={0.25 + 0.6 * look['vig']:.2f}")
+    vf.append(f"fade=t=out:st={flash:.3f}:d={6 / fps:.3f}:color=white")
+    if look.get("bars"):  # after the flash, so the cinema bars stay black
         b = int(round(look["bars"] * 1920))
-        vf.insert(1, f"drawbox=x=0:y=0:w=iw:h={b}:color=black:t=fill,drawbox=x=0:y=ih-{b}:w=iw:h={b}:color=black:t=fill")
+        vf.append(f"drawbox=x=0:y=0:w=iw:h={b}:color=black:t=fill,drawbox=x=0:y=ih-{b}:w=iw:h={b}:color=black:t=fill")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(fps), "-i", os.path.join(JOB, "frames", "f_%04d.png"),
                     "-vf", ",".join(vf), "-c:v", "libx264", "-preset", "slow", "-crf", "14", "-pix_fmt", "yuv420p", dst], check=True)
     print("plate:", dst, os.path.getsize(dst) // 1024, "KB")
