@@ -104,11 +104,6 @@
       "pause": 0.5
      },
      {
-      "text": "Nyx flies across the arena.",
-      "mood": "hush",
-      "pause": 0.2
-     },
-     {
       "text": "Silence.",
       "mood": "hush",
       "pause": 0.3
@@ -316,39 +311,6 @@
      "cam": {
       "size": "full",
       "angle": 12
-     }
-    },
-    {
-     "at": "Nyx flies",
-     "place": "arena",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "nyx",
-       "at": "center",
-       "face": "scared",
-       "do": "knockback",
-       "look": "left"
-      },
-      {
-       "who": "val",
-       "at": "farLeft",
-       "face": "shout",
-       "do": "cast",
-       "look": "nyx"
-      }
-     ],
-     "fx": [
-      {
-       "type": "shockwave",
-       "on": "nyx",
-       "color": "#7fd8ff",
-       "size": 0.6
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 5
      }
     },
     {
