@@ -7,21 +7,35 @@
       "discarded": false
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "vid": "S0002_p1",
+      "story": "S0002",
+      "part": 1,
+      "seed": 0,
+      "message_id": null,
+      "title": "In this town, every lie puts a cloud over your head",
+      "created": "2026-12-20T11:58:57+00:00",
+      "clean": true,
+      "thumb_t": 13.3,
+      "impacts": null,
+      "send_at": "2026-12-20T12:00:00+00:00"
+    }
+  ],
   "produced": {
-    "2026-12-08": 2,
-    "2026-12-09": 4,
-    "2026-12-10": 4,
-    "2026-12-11": 3,
-    "2026-12-12": 3,
     "2026-12-13": 3,
     "2026-12-14": 3,
     "2026-12-15": 3,
-    "2026-12-16": 3,
     "2026-12-17": 3,
+    "2026-12-20": 2,
+    "2026-12-10": 4,
+    "2026-12-16": 3,
+    "2026-12-08": 2,
+    "2026-12-12": 3,
     "2026-12-18": 3,
-    "2026-12-19": 4,
-    "2026-12-20": 1
+    "2026-12-09": 4,
+    "2026-12-11": 3,
+    "2026-12-19": 4
   },
   "telegram_offset": 444748003,
   "log": [
@@ -1048,6 +1062,11 @@
         },
         "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261219231358FEA1A83D19F203323C19'}"
       }
+    },
+    {
+      "t": "2026-12-20T11:58:57+00:00",
+      "event": "produced",
+      "vid": "S0002_p1"
     }
   ],
   "slot_runs": {
