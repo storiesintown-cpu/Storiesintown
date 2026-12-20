@@ -212,20 +212,7 @@
       "discarded": false
     }
   },
-  "pending": [
-    {
-      "vid": "SF001_p1",
-      "story": "SF001",
-      "part": 1,
-      "seed": 0,
-      "message_id": 228,
-      "title": "Val vs Nyx (fight test)",
-      "created": "2026-12-20T12:16:39+00:00",
-      "clean": true,
-      "thumb_t": 1.8,
-      "impacts": null
-    }
-  ],
+  "pending": [],
   "produced": {
     "2026-12-14": 3,
     "2026-12-08": 2,
