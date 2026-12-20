@@ -579,17 +579,9 @@
      "cast": [
       {
        "who": "rook",
-       "at": "right",
-       "face": "scared",
-       "do": "knockback",
-       "look": "left"
-      },
-      {
-       "who": "val",
-       "at": "farLeft",
-       "face": "proud",
-       "do": "hips",
-       "look": "rook"
+       "at": "center",
+       "face": "sleepy",
+       "do": "fall"
       }
      ],
      "crowd": {
@@ -607,7 +599,8 @@
      ],
      "cam": {
       "size": "wide",
-      "angle": 10
+      "angle": 15,
+      "move": "pull"
      }
     },
     {
