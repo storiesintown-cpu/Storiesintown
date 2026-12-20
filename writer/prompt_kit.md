@@ -144,7 +144,7 @@ modern signs in the universe.
 
 **The name gag.** The hero's real name is never heard. When a story wants it (not every episode: at most one per
 story, as a payoff), he starts to say it and a sound drowns it: put `"cover": {"word": "<a fake name in the line>",
-"sfx": "explosion|roar|thunder|bell|horn|crowd|sneeze", "text": "BOOM!"}` on that paragraph. The word is muted, the sound
+"sfx": "explosion|roar|thunder|bell|horn|crowd|sneeze|impact" (impact = no extra sound: put an `"impact"` fx on that word and its impact frame drowns it), "text": "BOOM!"}` on that paragraph. The word is muted, the sound
 plays on it and the captions show `text`. Make something happen in the shot on that word (fx at `"at": "<text>"`,
 e.g. `"shake"`, `"flash"`, a creature roaring), so the interruption is visible. Everyone calls him Hoodie.
 

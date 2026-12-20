@@ -263,7 +263,8 @@ SFX = {
 # a covered word ("cover" on a paragraph): the sound that drowns it, loud and right on the word
 COVER_SFX = {"explosion": [("impact", 2, -0.02), ("blast", 0, 0.0), ("crunch", -6, 0.05)], "roar": [("roar", 4, -0.05), ("hit", -2, -0.05)],
              "thunder": [("zap", -2, -0.03), ("blast", 2, 0.0)], "bell": [("bell", 4, -0.04), ("bell", 0, 0.25)], "horn": [("honk", 4, -0.04)],
-             "crowd": [("crowd", 4, -0.05), ("clap", -2, 0.0)], "sneeze": [("pop", 2, -0.02), ("whoosh", 0, 0.0)]}
+             "crowd": [("crowd", 4, -0.05), ("clap", -2, 0.0)], "sneeze": [("pop", 2, -0.02), ("whoosh", 0, 0.0)],
+             "impact": []}   # "impact": the shot's impact frame on that word makes the sound
 # effect type -> [(sound, gain dB, offset s)]
 FX_SFX = {
     "sparkle": [("sparkle", -9, -0.02), ("pop", -12, 0.0)], "twinkle": [("sparkle", -17, 0.0)], "puff": [("whoosh", -13, -0.03), ("pop", -14, 0.02)],
