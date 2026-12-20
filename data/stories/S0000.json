@@ -239,7 +239,13 @@
       "pause": 0.1,
       "mood": "playful"
      }
-    ]
+    ],
+    "plate": {
+     "shots": 2,
+     "file": "assets/plates/S0000.mp4",
+     "who": "me",
+     "hdri_rot": 200
+    }
    },
    "shots": [
     {

@@ -95,6 +95,12 @@ def prepare(part, proj, fake=False):
     for p in story["paragraphs"]:  # every character now has its own natural voice: no robotic pitch-shift on top
         if p.get("speaker"):
             p.pop("pitch", None)
+    pl = story.get("plate")  # Blender plate for the first shots (pipeline/plate.py): green key only if the video exists
+    if pl:
+        exists = bool(pl.get("file")) and os.path.exists(os.path.join(C.ROOT, pl["file"]))
+        if os.environ.get("PLATE_EXPORT"): pl["green"] = False
+        elif exists: pl["green"] = True
+        else: story.pop("plate")
     json.dump(story, open(os.path.join(proj, "story.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     json.dump(sanitize(json.loads(json.dumps(part["shots"]))), open(os.path.join(proj, "shots.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     if fake:
@@ -132,19 +138,40 @@ def film(part, out_path, voice="am_michael", fps=None):
         print(f"--- reusing the rendered film of {vid}", flush=True)
         return proj
     prepare(part, proj)
-    run([sys.executable, "tools/voice.py", "--engine", cfg.get("voice_engine", "local"), "--voice", cfg.get("voice", voice),
-         "--edge-voice", cfg.get("edge_voice", "en-US-BrianMultilingualNeural"), f"--rate={cfg.get('voice_rate', '+15%')}",
-         f"--pitch={cfg.get('voice_pitch', '+8Hz')}", "--speed", str(cfg.get("kokoro_speed", 1.0))], proj, "voice")
-    run([sys.executable, "tools/timeline.py"], proj, "timeline")
-    run([sys.executable, "tools/build.py"], proj, "build")
-    left = autofix(proj)  # layout errors (people inside furniture, hidden faces...): fix what can be fixed automatically
+    left = stage(part, proj, voice)
     lp = out_path + ".layout.txt"
     if os.path.exists(lp): os.remove(lp)
     if left: open(lp, "w", encoding="utf-8").write("\n".join(left))
     run(HF + ["render", "--quality", cfg.get("quality", "looks"), "--fps", str(fps), "--output", "renders/film.mp4"],
         proj, "render", timeout=4 * 3600)
+    plate_composite(proj, fps)
     C.store_film(vid, key, proj)
     return proj
+
+def stage(part, proj, voice="am_michael"):
+    """Voice, timing, build and automatic layout fixes of a prepared project (everything before the render)."""
+    cfg = C.config().get("kit", {})
+    run([sys.executable, "tools/voice.py", "--engine", cfg.get("voice_engine", "local"), "--voice", cfg.get("voice", voice),
+         "--edge-voice", cfg.get("edge_voice", "en-US-BrianMultilingualNeural"), f"--rate={cfg.get('voice_rate', '+15%')}",
+         f"--pitch={cfg.get('voice_pitch', '+8Hz')}", "--speed", str(cfg.get("kokoro_speed", 1.0))], proj, "voice")
+    run([sys.executable, "tools/timeline.py"], proj, "timeline")
+    run([sys.executable, "tools/build.py"], proj, "build")
+    return autofix(proj)  # layout errors (people inside furniture, hidden faces...): fix what can be fixed automatically
+
+def plate_composite(proj, fps=30):
+    """Puts the Blender plate under the green part of the rendered film (captions stay on top)."""
+    st = json.load(open(os.path.join(proj, "story.json"), encoding="utf-8"))
+    pl = st.get("plate")
+    if not pl or not pl.get("green"): return
+    until = json.load(open(os.path.join(proj, "shots_times.json"), encoding="utf-8"))[pl["shots"]]["start"]
+    film, out = os.path.join(proj, "renders", "film.mp4"), os.path.join(proj, "renders", "film_plate.mp4")
+    fc = (f"[1:v]scale=1080:1920,fps={fps},tpad=stop_mode=clone:stop_duration=3,trim=0:{until:.4f},setpts=PTS-STARTPTS[p];"
+          f"[0:v]split[a][b];[a]trim=0:{until:.4f},setpts=PTS-STARTPTS,colorkey=0x00ff00:0.32:0.08[k];[p][k]overlay=format=auto[first];"
+          f"[b]trim=start={until:.4f},setpts=PTS-STARTPTS[rest];[first][rest]concat=n=2:v=1:a=0,format=yuv420p[v]")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", film, "-i", os.path.join(C.ROOT, pl["file"]), "-filter_complex", fc,
+                    "-map", "[v]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", out], check=True)
+    os.replace(out, film)
+    print(f"--- plate {pl['file']} keyed in for the first {until:.2f} s", flush=True)
 
 def sound(proj, part, out_path, real=None):
     """Voice + music + effects on the rendered film, final pass; returns the duration."""

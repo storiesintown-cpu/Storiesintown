@@ -1,0 +1,103 @@
+name: plate
+# Photoreal Blender plate for the first shots of a story (pipeline/plate.py): prep -> 20 parallel Cycles renders -> video.
+on:
+  workflow_dispatch:
+    inputs:
+      story: { description: "id della storia", default: "S0000" }
+      chunks: { description: "server in parallelo", default: "20" }
+      samples: { description: "campioni Cycles (vuoto = 40)", default: "" }
+      test: { description: "prova: solo 3 frame, niente video (si/no)", default: "no" }
+permissions:
+  contents: write
+concurrency:
+  group: plate
+env:
+  BLENDER: /home/runner/blender/blender
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    outputs:
+      chunks: ${{ steps.m.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/cache@v4
+        with: { path: ~/piper, key: piper-v1 }
+      - uses: actions/cache@v4
+        with: { path: "~/blender\n~/.cache/puppeteer", key: blender-4.2.5-v1 }
+      - name: Tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fontconfig xvfb libgl1-mesa-dri libegl1 libglx-mesa0 libxi6 libxxf86vm1 libxfixes3 libxrender1 libsm6 libxkbcommon0 libxkbcommon-x11-0 > /dev/null
+          pip install -q -r requirements.txt
+          mkdir -p ~/.fonts && curl -sL -o ~/.fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf && fc-cache -f > /dev/null
+          bash scripts/install_piper.sh
+          if [ ! -x ~/blender/blender ]; then curl -sL https://download.blender.org/release/Blender4.2/blender-4.2.5-linux-x64.tar.xz | tar -xJ -C ~ && mv ~/blender-4.2.5-linux-x64 ~/blender; fi
+      - name: Prep (voice, actor export, Poly Haven, scene, explosion bake)
+        run: python -m pipeline.plate prep ${{ inputs.story }}
+      - id: m
+        run: python -c "import json;n=1 if '${{ inputs.test }}'=='si' else int('${{ inputs.chunks }}');print('chunks='+json.dumps(list(range(n))))" >> $GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v4
+        with: { name: plate-job, path: out/plate_job, retention-days: 3 }
+  render:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJson(needs.prep.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache@v4
+        with: { path: "~/blender\n~/.cache/puppeteer", key: blender-4.2.5-v1 }
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libgl1-mesa-dri libegl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libsm6 libxkbcommon0 > /dev/null
+          pip install -q requests
+          if [ ! -x ~/blender/blender ]; then curl -sL https://download.blender.org/release/Blender4.2/blender-4.2.5-linux-x64.tar.xz | tar -xJ -C ~ && mv ~/blender-4.2.5-linux-x64 ~/blender; fi
+      - uses: actions/download-artifact@v4
+        with: { name: plate-job, path: out/plate_job }
+      - name: Render chunk ${{ matrix.chunk }}
+        run: python -m pipeline.plate render --chunk ${{ matrix.chunk }} --of ${{ inputs.chunks }} ${{ inputs.test == 'si' && '--test' || '' }} ${{ inputs.samples && format('--samples {0}', inputs.samples) || '' }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "frames-${{ matrix.chunk }}", path: out/plate_job/frames, retention-days: 3, if-no-files-found: ignore }
+  assemble:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && pip install -q requests
+      - uses: actions/download-artifact@v4
+        with: { name: plate-job, path: out/plate_job }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "frames-*", path: out/plate_job/frames, merge-multiple: true }
+      - name: Assemble
+        if: inputs.test != 'si'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m pipeline.plate assemble ${{ inputs.story }}
+      - name: Commit the plate
+        if: inputs.test != 'si'
+        run: |
+          git config user.name "in-this-town-bot" && git config user.email "bot@users.noreply.github.com"
+          git add assets/plates
+          git diff --cached --quiet && exit 0
+          git commit -m "bot: Blender plate ${{ inputs.story }} [skip ci]"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; sleep 5; done; exit 1
+      - name: Stills to branch render-compare-out
+        run: |
+          mkdir -p /tmp/o && ls out/plate_job/frames | head -200 | awk 'NR==1 || NR%40==0' | while read f; do cp out/plate_job/frames/$f /tmp/o/; done
+          cp out/plate_job/frames/$(ls out/plate_job/frames | tail -9 | head -1) /tmp/o/ 2>/dev/null || true
+          cp out/plate_job/meta.json out/plate_job/assets/credits.json /tmp/o/ 2>/dev/null || true
+          cd /tmp/o && git init -q && git checkout -q -b render-compare-out && git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add -A && git commit -q -m "plate stills" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" render-compare-out

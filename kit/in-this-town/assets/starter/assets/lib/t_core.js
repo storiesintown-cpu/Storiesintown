@@ -299,6 +299,10 @@
     } catch (e) { console.warn("font", e); }
     for (const fn of T._builders) fn(T);
     T._resolveShots();
+    // story.plate = {shots: n}: the first n shots are a pre-rendered video (Blender plate, assets/plates). With plate.green the
+    // film draws pure green there, so pipeline/kit_render.py keys the plate in under the captions.
+    const pl = typeof window !== "undefined" && window.STORY && window.STORY.plate;
+    if (pl && pl.shots && T.SHOTS[pl.shots]) { T.PLATE = T.SHOTS[pl.shots].start; T.PLATE_GREEN = !!pl.green; }
     for (const s of T.SHOTS) {
       s.group = T.group(scene); s.group.visible = false;
       if (s.build) s.build(s.group, s);
@@ -460,6 +464,7 @@
     T.moon.position.copy(T.cam.position).add(md);
     T.clouds.position.set(T.cam.position.x * 0.9, 0, T.cam.position.z * 0.9);
     if (T.HEADLESS) { T.scene.updateMatrixWorld(true); T.cam.updateMatrixWorld(true); return; }
+    if (T.PLATE_GREEN && t < T.PLATE) { T.R.setRenderTarget(null); T.R.setClearColor(0x00ff00, 1); T.R.clear(); return; }
     T.R.setRenderTarget(T.rt);
     T.R.render(T.scene, T.cam);
     if (T.aoPass) T.aoPass();
