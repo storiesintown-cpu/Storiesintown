@@ -30,6 +30,7 @@ def has_rubberband():
 
 
 # ---------------------------------------------------------------- 1 voice
+BLASTS = []   # explosion hits from covers: dead air just before, everything else pulled down while the blast roars
 COVER = [None]   # the sounds over covered words, mixed on top after the effects are levelled
 VOICE_FX = {}   # speaker -> "villain" (story.json "voices": {"nyx": {..., "fx": "villain"}}): darker, doubled an octave down, a cold echo
 
@@ -262,7 +263,8 @@ SFX = {
 }
 # a covered word ("cover" on a paragraph): the sound that drowns it, loud and right on the word
 # (sound, gain dB, offset s[, "e" = from the end of the covered word instead of its start])
-COVER_SFX = {"explosion": [("suck", -6, -0.05), ("explosion", 3, -0.06, "e"), ("crunch", -8, 0.1, "e")], "roar": [("roar", 4, -0.05), ("hit", -2, -0.05)],
+# "cut" = from the next cut after the word: a Blender plate's blast hits 0.2 s before its last frame
+COVER_SFX = {"explosion": [("impact", 5, -0.2, "cut"), ("explosion", 6, -0.2, "cut"), ("crunch", -6, 0.05, "cut")], "roar": [("roar", 4, -0.05), ("hit", -2, -0.05)],
              "thunder": [("zap", -2, -0.03), ("blast", 2, 0.0)], "bell": [("bell", 4, -0.04), ("bell", 0, 0.25)], "horn": [("honk", 4, -0.04)],
              "crowd": [("crowd", 4, -0.05), ("clap", -2, 0.0)], "sneeze": [("pop", 2, -0.02), ("whoosh", 0, 0.0)],
              "impact": []}   # "impact": the shot's impact frame on that word makes the sound
@@ -466,6 +468,13 @@ def mix(voice, music, sfx):
     if IMPACTS:   # impact frames: everything drops out after the hit, the hit itself stays on top
         n = len(mixed)
         mixed = voice * impact_duck(n, IMPACTS, voice=True)[:, None] + (mixed - voice) * impact_duck(n, IMPACTS)[:, None] + impact_layer(n, IMPACTS) * gs * 1.6
+    if BLASTS:
+        n = len(mixed); tt_ = np.arange(n) / SR; g = np.ones(n, np.float32)
+        for t in BLASTS:
+            g = np.minimum(g, np.where((tt_ > t - 0.2) & (tt_ < t - 0.005), 10 ** (-40 / 20), 1.0))
+            post = np.interp(tt_, [t - 0.005, t, t + 1.2, t + 2.2], [1.0, 10 ** (-18 / 20), 10 ** (-18 / 20), 1.0], left=1.0, right=1.0)
+            g = np.minimum(g, post.astype(np.float32))
+        mixed = voice + (mixed - voice) * g[:, None]
     if COVER[0] is not None and len(COVER[0]) == len(mixed):
         mixed = mixed + COVER[0] * (gs if gs > 0 else 1.0) * 1.5
     gain_db = -14.0 - lufs_arr(mixed)[0]
@@ -525,15 +534,18 @@ def main():
         m, secs = build_music_theme(TL, N, END, story)
     sf.write(os.path.join(OUT, "music.wav"), m, SR, subtype="FLOAT")
     x, n = build_sfx(TL, N, shots, find, W, END)
-    COVER[0] = np.zeros((N, 2), np.float32)
+    COVER[0] = np.zeros((N, 2), np.float32); BLASTS.clear()
     for c in TL.get("covers", []):
+        cut = min([sh["_start"] for sh in shots if sh.get("_start", 0) > c["s"]] or [c["e"]])
         for name, g, off, *anc in COVER_SFX.get(c.get("sfx"), COVER_SFX["explosion"]):
-            S.put(COVER[0], SFX[name]() * 10 ** ((g - 10) / 20), max(0.0, (c["e"] if anc == ["e"] else c["s"]) + off)); n += 1
+            base = {"e": c["e"], "cut": cut}.get(anc[0] if anc else "", c["s"])
+            S.put(COVER[0], SFX[name]() * 10 ** ((g - 10) / 20), max(0.0, base + off)); n += 1
+            if name == "explosion": BLASTS.append(round(max(0.0, base + off), 3))
     sf.write(os.path.join(OUT, "sfx.wav"), x, SR, subtype="FLOAT")
     print("music:", ", ".join(f"{a:.1f}-{b:.1f} {name}" for name, a, b in secs))
     print(f"effects: {n} sounds")
     out = mix(v, m, x)
-    json.dump({"impacts": IMPACTS}, open(os.path.join(OUT, "impacts.json"), "w"))   # the platform music ducks there too
+    json.dump({"impacts": IMPACTS + BLASTS}, open(os.path.join(OUT, "impacts.json"), "w"))   # the platform music ducks there too
     sf.write(os.path.join(OUT, "mix.wav"), out[: int(END * SR)], SR, subtype="PCM_24")
     print("wrote audio/mix.wav", round(END, 2), "s. Next: render, then python tools/finish.py")
 

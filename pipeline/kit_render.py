@@ -87,9 +87,9 @@ def prepare(part, proj, fake=False):
     story = json.loads(json.dumps(part["story"]))
     cfg = C.config().get("kit", {})
     if "max_pause" in cfg:  # fast pacing: almost no gap between paragraphs
-        for p in story["paragraphs"]:
-            p["pause"] = min(p.get("pause", 0.3), cfg["max_pause"])
-        story["tail"] = cfg.get("tail", story.get("tail", 1.5))
+        for p in story["paragraphs"]:   # "keep_pause": a beat the story needs (e.g. after an explosion)
+            if not p.get("keep_pause"): p["pause"] = min(p.get("pause", 0.3), cfg["max_pause"])
+        if not story.get("keep_tail"): story["tail"] = cfg.get("tail", story.get("tail", 1.5))
     if external(part):  # the video carries voice + effects only; the sound is added per platform
         story["music"] = "none"
     for p in story["paragraphs"]:  # every character now has its own natural voice: no robotic pitch-shift on top

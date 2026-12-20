@@ -151,7 +151,6 @@
     "paragraphs": [
      {
       "text": "Hi! My name is Leonardo.",
-      "pause": 0.05,
       "mood": "playful",
       "emotion": "excited",
       "cover": {
@@ -162,9 +161,10 @@
      },
      {
       "text": "Ahem! But you can call me... Hoodie.",
-      "pause": 0.3,
+      "pause": 1.25,
       "mood": "playful",
-      "emotion": "deadpan"
+      "emotion": "deadpan",
+      "keep_pause": true
      },
      {
       "text": "And this is not a normal world.",
@@ -275,7 +275,8 @@
      "who": "me",
      "hdri_rot": 200
     },
-    "era": "medieval"
+    "era": "medieval",
+    "keep_tail": true
    },
    "shots": [
     {
@@ -318,10 +319,15 @@
       {
        "who": "me",
        "at": "center",
-       "face": "worried",
-       "do": "cough",
+       "face": "shock",
+       "do": "idle",
        "look": "cam",
        "then": [
+        {
+         "at": "Ahem",
+         "do": "cough",
+         "face": "worried"
+        },
         {
          "at": "call",
          "do": "point",
@@ -332,15 +338,24 @@
      ],
      "fx": [
       {
+       "type": "flash",
+       "color": "#ffffff"
+      },
+      {
+       "type": "shake"
+      },
+      {
        "type": "smoke",
        "on": "me",
-       "color": "#555555"
+       "color": "#444444"
       }
      ],
      "cam": {
       "size": "close",
       "angle": 10
-     }
+     },
+     "lead": 0.0,
+     "shift": -1.2
     },
     {
      "at": "And this",
