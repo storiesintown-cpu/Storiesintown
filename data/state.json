@@ -5,36 +5,228 @@
         1
       ],
       "discarded": false
+    },
+    "S0002": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0003": {
+      "published": [
+        1,
+        2,
+        3
+      ],
+      "discarded": false
+    },
+    "S0004": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0005": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0006": {
+      "published": [
+        1,
+        2
+      ],
+      "discarded": false
+    },
+    "S0007": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0008": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0009": {
+      "published": [
+        1,
+        2,
+        3
+      ],
+      "discarded": false
+    },
+    "S0010": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0011": {
+      "published": [],
+      "discarded": false
+    },
+    "S0012": {
+      "published": [],
+      "discarded": false
+    },
+    "S0013": {
+      "published": [],
+      "discarded": false
+    },
+    "S0014": {
+      "published": [],
+      "discarded": false
+    },
+    "S0015": {
+      "published": [],
+      "discarded": false
+    },
+    "S0016": {
+      "published": [],
+      "discarded": false
+    },
+    "S0017": {
+      "published": [],
+      "discarded": false
+    },
+    "S0018": {
+      "published": [],
+      "discarded": false
+    },
+    "S0019": {
+      "published": [],
+      "discarded": false
+    },
+    "S0020": {
+      "published": [],
+      "discarded": false
+    },
+    "S0021": {
+      "published": [],
+      "discarded": false
+    },
+    "S0022": {
+      "published": [],
+      "discarded": false
+    },
+    "S0023": {
+      "published": [],
+      "discarded": false
+    },
+    "S0024": {
+      "published": [],
+      "discarded": false
+    },
+    "S0025": {
+      "published": [],
+      "discarded": false
+    },
+    "S0026": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0027": {
+      "published": [
+        1,
+        2,
+        3
+      ],
+      "discarded": false
+    },
+    "S0028": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0029": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0030": {
+      "published": [
+        1,
+        2
+      ],
+      "discarded": false
+    },
+    "S0031": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0032": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0033": {
+      "published": [
+        1,
+        2,
+        3
+      ],
+      "discarded": false
+    },
+    "S0034": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0035": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0036": {
+      "published": [
+        1,
+        2
+      ],
+      "discarded": false
+    },
+    "S0037": {
+      "published": [
+        1
+      ],
+      "discarded": false
+    },
+    "S0038": {
+      "published": [],
+      "discarded": false
+    },
+    "S0039": {
+      "published": [],
+      "discarded": false
     }
   },
-  "pending": [
-    {
-      "vid": "S0002_p1",
-      "story": "S0002",
-      "part": 1,
-      "seed": 0,
-      "message_id": 224,
-      "title": "In this town, every lie puts a cloud over your head",
-      "created": "2026-12-20T11:58:57+00:00",
-      "clean": true,
-      "thumb_t": 13.3,
-      "impacts": null
-    }
-  ],
+  "pending": [],
   "produced": {
-    "2026-12-20": 2,
-    "2026-12-13": 3,
     "2026-12-10": 4,
-    "2026-12-18": 3,
+    "2026-12-19": 4,
+    "2026-12-12": 3,
     "2026-12-11": 3,
-    "2026-12-14": 3,
-    "2026-12-16": 3,
     "2026-12-15": 3,
     "2026-12-08": 2,
     "2026-12-17": 3,
-    "2026-12-19": 4,
-    "2026-12-12": 3,
-    "2026-12-09": 4
+    "2026-12-20": 2,
+    "2026-12-16": 3,
+    "2026-12-18": 3,
+    "2026-12-13": 3,
+    "2026-12-09": 4,
+    "2026-12-14": 3
   },
   "telegram_offset": 444748003,
   "log": [
