@@ -108,8 +108,9 @@
    },
    "voice": {
     "name": "en-US-AvaMultilingualNeural",
-    "rate": -4,
-    "pitch": -6
+    "rate": -10,
+    "pitch": -4,
+    "fx": "villain"
    },
    "powers": [
     "aura purple #9b5cff",
@@ -292,7 +293,8 @@
    "voice": {
     "name": "en-US-AndrewMultilingualNeural",
     "rate": -14,
-    "pitch": -16
+    "pitch": -16,
+    "fx": "villain"
    },
    "powers": [
     "dark",

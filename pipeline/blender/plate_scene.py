@@ -238,6 +238,112 @@ VL.new(af.outputs["Fac"], mul.inputs[0]); VL.new(mul.outputs[0], pv.inputs["Blac
 pv.inputs["Temperature"].default_value = 1550
 VL.new(pv.outputs[0], vo.inputs["Volume"]); dom.data.materials.append(vm)
 
+# ---------------------------------------------------------------- chaos: the realm is falling apart around the flight
+# burning debris tumbling past, meteors streaking down the sky, distant blasts flashing on the peaks, embers whipping by.
+CH = random.Random(23)
+T_END = (N + 1) / FPS
+
+
+def emission_mat(name, rgb, strength):
+    m = bpy.data.materials.new(name); m.use_nodes = True; nt_ = m.node_tree
+    for n in list(nt_.nodes): nt_.nodes.remove(n)
+    o = nt_.nodes.new("ShaderNodeOutputMaterial"); e = nt_.nodes.new("ShaderNodeEmission")
+    e.inputs["Color"].default_value = (*rgb, 1); e.inputs["Strength"].default_value = strength
+    nt_.links.new(e.outputs[0], o.inputs["Surface"]); return m, e
+
+
+def lumpy(name, r, sub=2, amt=0.35, seed=0):
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=sub, radius=r, location=(0, 0, 0))
+    ob = bpy.context.active_object; ob.name = name
+    bm = bmesh.new(); bm.from_mesh(ob.data)
+    for v in bm.verts:
+        q = v.co.copy(); q *= 1 + amt * noise.fractal(q * (2.0 / r) + Vector((seed, seed * 0.3, 0)), 0.7, 2.0, 3); v.co = q
+    bm.to_mesh(ob.data); bm.free()
+    return ob
+
+
+def fly(ob, p0, vel, spin, f0=1, f1=N + 1):
+    """Straight line + steady spin, keyed at both ends with linear interpolation."""
+    for f in (f0, f1):
+        t = (f - f0) / FPS
+        ob.location = p0 + vel * t
+        ob.rotation_euler = (spin[0] * t, spin[1] * t, spin[2] * t)
+        ob.keyframe_insert("location", frame=f); ob.keyframe_insert("rotation_euler", frame=f)
+    for fc in ob.animation_data.action.fcurves:
+        for k in fc.keyframe_points: k.interpolation = "LINEAR"
+
+
+def rig_at(f):
+    return Vector((x0 + SPEED * (f - 1) / FPS, 0, ALT))
+
+
+lava_m, _ = emission_mat("lava", (1.0, 0.32, 0.05), 6.0)
+debris_mat = pbr_mix("debris_m", [("rock", 2.0, None)])
+# 1) debris: rocks of all sizes tumbling across and past the flight, some of them on fire
+for k in range(int(meta.get("debris", 46))):
+    f_mid = CH.uniform(1, N)
+    side = CH.choice([-1, 1])
+    near = k % 3 == 0
+    off = Vector((CH.uniform(-25, 40), CH.uniform(6, 22) if near else CH.uniform(25, 240), CH.uniform(-28, 30)))
+    p_mid = rig_at(f_mid) + off
+    vel = Vector((SPEED * CH.uniform(-0.25, 0.55), side * CH.uniform(2, 14), CH.uniform(-22, 6)))
+    p0 = p_mid - vel * ((f_mid - 1) / FPS)
+    r = CH.uniform(0.25, 0.9) if near else CH.uniform(0.8, 5.5)
+    ob = lumpy(f"debris{k}", r, 2, 0.4, k)
+    ob.data.materials.append(debris_mat)
+    if k % 4 == 0:   # burning: a glowing core shell slightly inside, so the cracks glow
+        ob.data.materials.append(lava_m)
+        for i, poly in enumerate(ob.data.polygons): poly.material_index = 1 if (i * 7 + k) % 5 == 0 else 0
+    fly(ob, p0, vel, (CH.uniform(-3, 3), CH.uniform(-3, 3), CH.uniform(-3, 3)))
+# 2) meteors: fireballs with long glowing tails, streaking down behind the mountains
+for k in range(int(meta.get("meteors", 9))):
+    f0 = int(CH.uniform(1, max(2, N - 12)))
+    dist = CH.uniform(500, 1800)
+    start = rig_at(f0) + Vector((CH.uniform(-700, 900), dist, CH.uniform(350, 700)))
+    vel = Vector((CH.uniform(-140, 140), CH.uniform(-60, 60), -CH.uniform(260, 420)))
+    head, _ = emission_mat(f"meteor{k}", (1.0, 0.55, 0.18), 40.0)
+    tailm, _ = emission_mat(f"tail{k}", (1.0, 0.3, 0.06), 9.0)
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=CH.uniform(5, 12), location=(0, 0, 0)); hd = bpy.context.active_object; hd.data.materials.append(head)
+    bpy.ops.mesh.primitive_cone_add(radius1=1.0, radius2=0.0, depth=1.0, location=(0, 0, 0)); tl = bpy.context.active_object; tl.data.materials.append(tailm)
+    L = CH.uniform(120, 260)
+    tl.scale = (hd.dimensions.x * 0.45, hd.dimensions.x * 0.45, L); tl.parent = hd
+    d = (-vel).normalized(); tl.location = d * (L / 2); tl.rotation_mode = "QUATERNION"; tl.rotation_quaternion = Vector((0, 0, -1)).rotation_difference(-d)
+    for f, h in ((1, True), (f0, False)): hd.hide_render = h; hd.keyframe_insert("hide_render", frame=f); tl.hide_render = h; tl.keyframe_insert("hide_render", frame=f)
+    fly(hd, start - vel * ((f0 - 1) / FPS), vel, (0, 0, 0))
+# 3) distant blasts: flashes that bloom on the peaks and light the clouds
+for k in range(int(meta.get("blasts", 4))):
+    fb = int(CH.uniform(4, max(5, N - 10)))
+    pos = rig_at(fb) + Vector((CH.uniform(-500, 600), CH.uniform(700, 1700), CH.uniform(80, 260)))
+    m, em = emission_mat(f"blast{k}", (1.0, 0.6, 0.25), 0.0)
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=3, radius=1.0, location=pos); b = bpy.context.active_object; b.data.materials.append(m)
+    for f, sz, st in ((fb - 1, 0.1, 0.0), (fb, 20, 80.0), (fb + 4, 55, 30.0), (fb + 12, 85, 0.0)):
+        b.scale = (sz, sz, sz); b.keyframe_insert("scale", frame=max(1, f)); em.inputs["Strength"].default_value = st; em.inputs["Strength"].keyframe_insert("default_value", frame=max(1, f))
+    lt = bpy.data.lights.new(f"blastL{k}", "POINT"); lo = bpy.data.objects.new(f"blastL{k}", lt); sc.collection.objects.link(lo); lo.location = pos
+    lt.color = (1.0, 0.6, 0.3); lt.shadow_soft_size = 40
+    for f, e in ((fb - 1, 0), (fb, 4e8), (fb + 6, 1e8), (fb + 14, 0)):
+        lt.energy = e; lt.keyframe_insert("energy", frame=max(1, f))
+# 4) embers: hundreds of tiny sparks whipping past the camera (motion blur turns them into streaks)
+ember_m, _ = emission_mat("ember", (1.0, 0.45, 0.1), 25.0)
+bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=0.05, location=(0, 0, 0)); proto = bpy.context.active_object; proto.data.materials.append(ember_m)
+for k in range(int(meta.get("embers", 160))):
+    ob = proto.copy(); ob.data = proto.data; sc.collection.objects.link(ob)
+    f_mid = CH.uniform(1, N)
+    p_mid = rig_at(f_mid) + Vector((CH.uniform(-14, 20), CH.uniform(-6, 30), CH.uniform(-6, 10)))
+    vel = Vector((SPEED * CH.uniform(-0.6, 0.2), CH.uniform(-6, 6), CH.uniform(-4, 14)))
+    s_ = CH.uniform(0.6, 2.2); ob.scale = (s_, s_, s_)
+    fly(ob, p_mid - vel * ((f_mid - 1) / FPS), vel, (0, 0, 0))
+proto.hide_render = True
+# 5) the sky darkens toward red and the camera shakes harder: something is very wrong with this world
+for f in range(1, N + 1, 2):
+    k = 2.2 + 3 * max(0, (f - (FC - 15)) / 15)
+    cam.delta_location = (0.05 * k * noise.noise(Vector((f * 0.41, 3, 0))), 0, 0.05 * k * noise.noise(Vector((5, f * 0.37, 0))))
+    cam.delta_rotation_euler = (0.004 * k * noise.noise(Vector((f * 0.29, 7, 1))), 0.006 * k * noise.noise(Vector((2, f * 0.33, 4))), 0)
+    cam.keyframe_insert("delta_location", frame=f); cam.keyframe_insert("delta_rotation_euler", frame=f)
+tint = Nw.new("ShaderNodeMixRGB"); tint.blend_type = "MULTIPLY"; tint.inputs[2].default_value = (1.0, 0.62, 0.5, 1)
+Lw.new(env.outputs["Color"], tint.inputs[1]); Lw.new(tint.outputs[0], bg.inputs["Color"])
+for f, v in ((1, 0.25), (N, 0.6)):
+    tint.inputs[0].default_value = v; tint.inputs[0].keyframe_insert("default_value", frame=f)
+
 # ---------------------------------------------------------------- render settings (Cycles, CPU)
 sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = 32; sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.006
 sc.cycles.use_denoising = True

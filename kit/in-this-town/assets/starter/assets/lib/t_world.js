@@ -125,7 +125,13 @@
   };
 
   // ---------------------------------------------------------------- the town
+  // story.json "era": "medieval" (the realm's stories): the same town map, rebuilt as a medieval village (stone, timber, cobbles,
+  // wooden signs, torches, a castle on the hill). Interiors and the realm sets are already medieval.
+  const MED = () => !!(window.STORY && window.STORY.era === "medieval");
+  const MED_LABEL = { "SCHOOL": "ACADEMY", "TOWN HALL": "GUILD HALL", "BAKERY": "BAKERY", "PAPER": "SCROLLS", "JEWELS": "GEMS" };
   T.onBoot(() => {
+    const sign0 = T.sign;
+    if (MED()) T.sign = (lines, w, h, o = {}) => sign0(lines.map((l) => MED_LABEL[l] || l), w, h, Object.assign({}, o, { bg: "#5a3b22", fg: "#f3dfae", border: "#2e1d10", borderW: 16, radius: 10 }));
     const town = (W.town = T.group(T.scene));
     T.reg(town);
     const grass = M("#6cc24a", { r: 0.95, map: noiseTex("#6cc24a", ["#5aae3c", "#7fd25a", "#62b844"], 600, 512, [60, 60], 3) });
@@ -243,8 +249,91 @@
     W.bench(town, -18, 14, 0); W.bench(town, 18, 14, 0); W.bench(town, -22, -6, Math.PI / 2);
     // distant hills
     for (let i = 0; i < 16; i++) { const a = (i / 16) * Math.PI * 2, r = 230 + (i % 3) * 30; const m = T.mesh(T.sph(1, 20, 10), M(["#5aa848", "#4f9a40", "#64b24f"][i % 3], { r: 1 }), Math.cos(a) * r, -6, Math.sin(a) * r, { cast: false }); m.scale.set(60 + (i % 4) * 14, 30 + (i % 5) * 7, 50); town.add(m); }
+    T.sign = sign0;
+    if (MED()) medievalize(town, ground);
     T.shadowAll(town, true, true); ground.castShadow = false;
   });
+
+  function medievalize(town, ground) {
+    const r = T.rng(77), hex = (m) => (m && m.color ? "#" + m.color.getHexString() : "");
+    const cobble = M("#8a8478", { r: 0.95, map: tilesTex("#8a8478", "#5e594f", 40, 34, 512, [3, 60], 11, 0.16) });
+    const cobbleWide = M("#8a8478", { r: 0.95, map: tilesTex("#8a8478", "#5e594f", 40, 34, 512, [36, 3], 12, 0.16) });
+    const flag = M("#b4a58a", { r: 0.95, map: tilesTex("#b4a58a", "#7d725e", 96, 72, 512, [6, 5], 13, 0.12) });
+    const stone = M("#a39a8c", { r: 0.95, map: tilesTex("#a39a8c", "#6f675b", 120, 56, 512, [4, 2], 14, 0.14) });
+    const stoneDark = M("#6f675b", { r: 0.95, map: tilesTex("#6f675b", "#4a443b", 120, 56, 512, [4, 1], 15, 0.14) });
+    const plaster = ["#efe3c8", "#e8d8b4", "#f3e9d2", "#e2cfa6"], timber = M("#4a2f1b", { r: 0.85 });
+    const wood = M("#6b4226", { r: 0.8 }), darkWood = M("#3e2714", { r: 0.85 });
+    const thatch = M("#a88446", { r: 1, map: noiseTex("#a88446", ["#94733a", "#b89656", "#7e6230"], 900, 256, [3, 3], 16), flat: true });
+    const tiles = ["#8a3a26", "#6e4a3a", "#4c4c58", "#7a2e22"];
+    const swap = { "#4f535c": cobble, "#cfcac0": cobble, "#e7d3ad": flag, "#b5523b": stoneDark, "#7a5a8a": darkWood, "#e3cfa9": stone, "#f1e2c6": stone,
+      "#f4f1ea": stone, "#9a8f86": stoneDark, "#ece6da": stone, "#3d5a80": M("#4c4c58", { r: 0.8, flat: true }), "#ffd7a8": M("#efe3c8", { r: 0.9 }), "#bfe3f5": M("#e8d8b4", { r: 0.92 }), "#f5e6bf": M("#efe3c8", { r: 0.92 }), "#2f6fa0": M("#6e4a3a", { r: 0.8, flat: true }), "#a07a2f": M("#8a3a26", { r: 0.8, flat: true }), "#b8452e": M("#8a3a26", { r: 0.8, flat: true }),
+      "#2e6fd6": wood, "#2c3e50": wood, "#6b3a1f": wood, "#8a4b2a": wood, "#2c2f38": darkWood, "#8c8c94": stoneDark, "#b9b2a6": stoneDark,
+      "#8a2a2f": darkWood, "#555555": darkWood, "#c9a227": M("#8a6a2a", { r: 0.5, m: 0.5 }) };
+    town.traverse((o) => {
+      if (!o.isMesh || o === ground) return;
+      const h = hex(o.material);
+      if (h === "#f2e6b8") { o.visible = false; return; }                     // lane markings
+      if (o.material.map && o.geometry.type === "PlaneGeometry" && o.position.y < 0.06) {
+        const pw = o.geometry.parameters.width, ph = o.geometry.parameters.height;
+        if (pw === 58) o.material = flag; else if (pw > ph * 3) o.material = cobbleWide; else if (pw <= 12) o.material = cobble;
+        return;
+      }
+      if (o.material.map) return;                                               // signs, textured walls
+      if (h === "#ffffff") { o.material = timber; return; }                    // window and door frames, fences: dark timber
+      if (swap[h]) o.material = swap[h];
+    });
+    W.school.children[0].material = stone;                                     // the academy's big wall
+    W.water.visible = false;                                                    // no water tower: a well instead
+    { const wl = T.group(town, 52, 0, -64); for (let k = 0; k < 10; k++) { const a = k / 10 * 6.28; box(wl, 1.6, 2.2, 1.0, stone, Math.cos(a) * 2.6, 1.1, Math.sin(a) * 2.6, 0.1).rotation.y = -a; }
+      for (const sx of [-2.8, 2.8]) box(wl, 0.4, 5, 0.4, wood, sx, 2.5, 0, 0.05); roofGable(wl, 6.4, 3, 1.6, "#6e4a3a", 0, 5, 0); }
+    // houses: plaster with dark timber frames, thatch or tile roofs
+    W.houses.forEach((hs, i) => {
+      hs.traverse((o) => { if (!o.isMesh) return; const p = o.geometry.parameters || {};
+        if (p.width === 12 && p.height === 8) o.material = M(plaster[i % 4], { r: 0.92 });
+        else if (o.geometry.type === "ExtrudeGeometry" || o.geometry.type === "ConeGeometry") o.material = i % 3 === 0 ? thatch : M(tiles[i % 4], { r: 0.8, flat: true }); });
+      for (const [fz, ry] of [[5.52, 0], [-5.52, Math.PI]]) {
+        const f = T.group(hs, 0, 0, fz); f.rotation.y = ry;
+        for (const x of [-5.9, -2.9, 2.9, 5.9]) box(f, 0.45, 8, 0.2, timber, x, 4, 0, 0);
+        for (const y of [0.9, 4.2, 7.8]) box(f, 12.2, 0.45, 0.2, timber, 0, y, 0, 0);
+        for (const sx of [-1, 1]) { const d = box(f, 0.35, 4.6, 0.18, timber, sx * 4.4, 6.0, 0.02, 0); d.rotation.z = sx * 0.62; }
+      }
+      for (const fx of [6.02, -6.02]) for (const z of [-5.3, 0, 5.3]) box(hs, 0.2, 8, 0.45, timber, fx, 4, z, 0);
+    });
+    // torches in place of street lamps
+    for (const l of W.lamps) l.traverse((o) => { if (o.isMesh && o.material === W.lampMat) { o.material = M("#ff9a3a", { e: "#ff7a1a", ei: 2.4 }); o.scale.set(0.9, 1.2, 0.9); } });
+    // banners on the guild hall and the academy
+    const banner = (parent, x, y, z, ry, col) => { const g = T.group(parent, x, y, z); g.rotation.y = ry; box(g, 3, 7, 0.15, M(col, { r: 0.9 }), 0, -3.5, 0, 0); box(g, 3.6, 0.3, 0.3, darkWood, 0, 0, 0, 0); const e = T.mesh(new THREE.ConeGeometry(1.5, 1.4, 3), M(col, { r: 0.9 }), 0, -7.6, 0); e.rotation.z = Math.PI; e.scale.z = 0.1; g.add(e); return g; };
+    for (const x of [-20, 14]) banner(W.school, x, 18.5, 10.3, 0, "#7a1f2a");
+    for (const z of [-11, 11]) banner(W.hall, -10.4, 12.5, z, -Math.PI / 2, "#23395b");
+    // battlements on the academy and the guild hall
+    for (let x = -28; x <= 28; x += 3.5) box(W.school, 1.8, 1.8, 1.8, stone, x, 21.9, 9.4, 0.05);
+    for (let z = -13; z <= 13; z += 3.5) box(W.hall, 1.6, 1.6, 1.6, stone, -9.6, 14.6, z, 0.05);
+    // the castle on the hill to the north, a stone wall around the village and watchtowers
+    const castle = T.group(town, -20, 0, -175);
+    const hill = T.mesh(T.sph(1, 24, 12), M("#5a8a3e", { r: 1 }), 0, -18, 0, { cast: false }); hill.scale.set(80, 40, 50); castle.add(hill);
+    box(castle, 40, 30, 22, stone, 0, 33, 0, 0.3);
+    for (const [x, z, hh] of [[-22, -12, 48], [22, -12, 48], [-22, 12, 40], [22, 12, 40], [0, -4, 62]]) {
+      castle.add(T.mesh(T.cyl(5, 5.6, hh, 12), stone, x, 18 + hh / 2, z));
+      const cap = T.mesh(new THREE.ConeGeometry(6.6, 12, 12), M("#4c4c58", { r: 0.8, flat: true }), x, 18 + hh + 6, z); castle.add(cap);
+      box(castle, 0.3, 6, 0.3, darkWood, x, 18 + hh + 15, z, 0); box(castle, 3.4, 2, 0.15, M("#a3141e"), x + 1.8, 18 + hh + 16.5, z, 0);
+    }
+    for (let k = 0; k < 9; k++) box(castle, 2.6, 2.6, 2.6, stone, -18 + k * 4.5, 49.5, 11, 0.05);
+    const wallRing = [[-110, -95], [110, -95], [130, 60], [80, 190], [-80, 190], [-130, 60]];
+    for (let k = 0; k < wallRing.length; k++) {
+      const [x0, z0] = wallRing[k], [x1, z1] = wallRing[(k + 1) % wallRing.length], len = Math.hypot(x1 - x0, z1 - z0), ang = Math.atan2(z1 - z0, x1 - x0);
+      const seg = box(town, len, 12, 3, stone, (x0 + x1) / 2, 6, (z0 + z1) / 2, 0.1); seg.rotation.y = -ang;
+      const tw = T.mesh(T.cyl(5, 5.5, 20, 10), stone, x0, 10, z0); town.add(tw);
+      town.add(T.mesh(new THREE.ConeGeometry(6.4, 8, 10), M("#6e4a3a", { r: 0.8, flat: true }), x0, 24, z0));
+    }
+    // market stalls and carts around the square
+    const stall = (x, z, ry, col) => { const g = T.group(town, x, 0, z); g.rotation.y = ry; box(g, 6, 2.6, 3, wood, 0, 1.3, 0, 0.08);
+      for (const [sx, sz] of [[-2.8, -1.4], [2.8, -1.4], [-2.8, 1.4], [2.8, 1.4]]) box(g, 0.3, 5.6, 0.3, darkWood, sx, 2.8, sz, 0);
+      const aw = T.mesh(T.box(6.8, 0.2, 3.8), new THREE.MeshStandardMaterial({ map: T.texLib.stripesTex(col, "#f3e9d2", 8), roughness: 0.9 }), 0, 5.8, 0.3); aw.rotation.x = 0.18; g.add(aw);
+      for (let k = 0; k < 5; k++) g.add(T.mesh(T.sph(0.45, 8, 6), M(["#d84a2a", "#e8b030", "#6aa83a"][k % 3]), -2 + k, 2.9, 0.4)); return g; };
+    stall(-22, 8, Math.PI / 2, "#a3141e"); stall(22, 8, -Math.PI / 2, "#23395b"); stall(-14, 22, Math.PI, "#2e7d32");
+    for (const [x, z, ry] of [[14, 23, 0.4], [-26, -14, 1.2]]) { const c = T.group(town, x, 0, z); c.rotation.y = ry; box(c, 5, 1.6, 3, wood, 0, 2, 0, 0.08); for (const sx of [-1.6, 1.6]) { const wh = T.mesh(T.cyl(1.3, 1.3, 0.3, 12), darkWood, sx, 1.3, 1.7); wh.rotation.x = Math.PI / 2; c.add(wh); } box(c, 0.25, 0.25, 4, darkWood, 0, 1.6, -3, 0); }
+    W.medieval = true;
+  }
   W.setClock = (h, m) => { for (const c of W.clocks || []) { c.hr.rotation.z = -((h % 12) + m / 60) * Math.PI / 6; c.mn.rotation.z = -m * Math.PI / 30; } };
 
   // ---------------------------------------------------------------- rooms (each far from the town, shown by the shots that use them)
