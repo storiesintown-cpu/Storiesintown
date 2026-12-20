@@ -117,7 +117,7 @@ def mix(video, out, music, ratio_db=None, trim_db=0.0, impacts=None):
     try:   # impact frames: the music drops out after each hit and comes back (same curve as the kit's effects)
         if impacts is None: impacts = json.load(open(video + ".impacts.json"))
         for t in impacts:
-            duck += f",volume='if(between(t,{t + 0.06:.3f},{t + 0.45:.3f}),0.05,if(between(t,{t + 0.45:.3f},{t + 0.95:.3f}),0.05+0.95*(t-{t + 0.45:.3f})/0.5,1))':eval=frame"
+            duck += f",volume='if(between(t,{t + 0.06:.3f},{t + 0.8:.3f}),0.05,if(between(t,{t + 0.8:.3f},{t + 1.4:.3f}),0.05+0.95*(t-{t + 0.8:.3f})/0.6,1))':eval=frame"
     except Exception: pass
     fc = (f"[1:a]aloop=loop=-1:size=2e9,atrim=0:{dur:.2f},volume={gain:.2f}dB{duck},afade=t=out:st={max(0, dur - 1.2):.2f}:d=1.2,"
           f"aformat=channel_layouts=stereo[m];"
