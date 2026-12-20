@@ -3,7 +3,7 @@
  "engine": "kit",
  "pilot": true,
  "rule": "In this world, every rule was written in one book.",
- "title": "My name is... BOOM! Welcome to the Rules of Everything",
+ "title": "Hi, I'm Hoodie. Welcome to the Rules of Everything",
  "description": "Dragons on gold, dancing kings, a thief stealing the rules of the world, and one kid in an orange hoodie who can read them.",
  "hashtags": [
   "#fantasy",
@@ -17,7 +17,7 @@
    "part": 1,
    "parts": 1,
    "story": {
-    "title": "My name is... BOOM!",
+    "title": "Hi, I'm Hoodie",
     "rule": "In this world, every rule was written in one book.",
     "cast": {
      "me": {
@@ -141,30 +141,17 @@
      },
      "nyx": {
       "name": "en-US-AvaMultilingualNeural",
-      "rate": -10,
-      "pitch": -4,
-      "fx": "villain"
+      "rate": -4,
+      "pitch": -6
      }
     },
     "music": "tense",
     "tail": 1.2,
     "paragraphs": [
      {
-      "text": "Hi! My name is Leonardo.",
-      "pause": 0.35,
-      "mood": "playful",
-      "emotion": "excited",
-      "cover": {
-       "word": "Leonardo",
-       "sfx": "explosion",
-       "text": "BOOM!"
-      }
-     },
-     {
-      "text": "Yeah. Nobody ever hears it.",
+      "text": "Hi. I'm Hoodie.",
       "pause": 0.25,
-      "mood": "playful",
-      "emotion": "deadpan"
+      "mood": "playful"
      },
      {
       "text": "And this is not a normal world.",
@@ -197,7 +184,7 @@
       "mood": "hush"
      },
      {
-      "text": "Every rule... will be mine. One by one.",
+      "text": "Every rule. One by one.",
       "pause": 0.1,
       "speaker": "nyx",
       "emotion": "creepy",
@@ -253,28 +240,17 @@
       "mood": "playful"
      },
      {
-      "text": "So follow me. Because this is only the beginning.",
-      "pause": 0.3,
+      "text": "I'm Hoodie. Follow me, because this is only the beginning.",
+      "pause": 0.1,
       "mood": "playful"
-     },
-     {
-      "text": "Oh, and my name is Leonardo.",
-      "pause": 0.3,
-      "mood": "playful",
-      "cover": {
-       "word": "Leonardo",
-       "sfx": "roar",
-       "text": "ROAR!"
-      }
      }
     ],
     "plate": {
-     "shots": 1,
+     "shots": 2,
      "file": "assets/plates/S0000.mp4",
      "who": "me",
      "hdri_rot": 200
-    },
-    "era": "medieval"
+    }
    },
    "shots": [
     {
@@ -308,31 +284,6 @@
        "size": 0.8
       }
      ]
-    },
-    {
-     "at": "Nobody ever",
-     "place": "skyland",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "smug",
-       "do": "shrug",
-       "look": "cam"
-      }
-     ],
-     "fx": [
-      {
-       "type": "smoke",
-       "on": "me",
-       "color": "#555555"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 10
-     }
     },
     {
      "at": "And this",
@@ -628,17 +579,9 @@
      "cast": [
       {
        "who": "rook",
-       "at": "right",
-       "face": "scared",
-       "do": "knockback",
-       "look": "left"
-      },
-      {
-       "who": "val",
-       "at": "farLeft",
-       "face": "proud",
-       "do": "hips",
-       "look": "rook"
+       "at": "center",
+       "face": "sleepy",
+       "do": "fall"
       }
      ],
      "crowd": {
@@ -656,7 +599,8 @@
      ],
      "cam": {
       "size": "wide",
-      "angle": 10
+      "angle": 15,
+      "move": "pull"
      }
     },
     {
@@ -1095,7 +1039,7 @@
      }
     },
     {
-     "at": "So follow me",
+     "at": "I'm Hoodie",
      "place": "plaza",
      "cast": [
       {
@@ -1112,7 +1056,7 @@
      }
     },
     {
-     "at": "Because this",
+     "at": "only the beginning",
      "place": "arena",
      "look": "epic",
      "cast": [
@@ -1144,57 +1088,6 @@
      "cam": {
       "size": "wide",
       "move": "pull"
-     }
-    },
-    {
-     "at": "Oh, and",
-     "place": "skyland",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "front",
-       "face": "grin",
-       "do": "wave",
-       "look": "cam",
-       "then": [
-        {
-         "at": "ROAR",
-         "face": "scared",
-         "do": "scared"
-        }
-       ]
-      }
-     ],
-     "props": [
-      {
-       "id": "d",
-       "kind": "dragon",
-       "at": [
-        3,
-        -10
-       ],
-       "ry": 0,
-       "s": 0.9,
-       "roar": true,
-       "color": "#b3202a",
-       "color2": "#ffd27a"
-      }
-     ],
-     "fx": [
-      {
-       "type": "shake",
-       "at": "ROAR"
-      },
-      {
-       "type": "flash",
-       "at": "ROAR",
-       "color": "#ffb060"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 6
      }
     }
    ]

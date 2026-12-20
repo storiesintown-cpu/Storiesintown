@@ -204,7 +204,9 @@
       "discarded": false
     },
     "S0038": {
-      "published": [],
+      "published": [
+        1
+      ],
       "discarded": false
     },
     "S0039": {
@@ -213,18 +215,6 @@
     }
   },
   "pending": [
-    {
-      "vid": "S0038_p1",
-      "story": "S0038",
-      "part": 1,
-      "seed": 0,
-      "message_id": 232,
-      "title": "In this town, curses are legal and every kid gets three",
-      "created": "2026-12-20T12:45:27+00:00",
-      "clean": true,
-      "thumb_t": 4.3,
-      "impacts": null
-    },
     {
       "vid": "SF001_p1",
       "story": "SF001",
@@ -251,21 +241,21 @@
     }
   ],
   "produced": {
-    "2026-12-16": 3,
-    "2026-12-15": 3,
-    "2026-12-12": 3,
-    "2026-12-20": 3,
-    "2026-12-09": 4,
     "2026-12-08": 2,
     "2026-12-19": 4,
-    "2026-12-14": 3,
-    "2026-12-11": 3,
+    "2026-12-12": 3,
     "2026-12-17": 3,
-    "2026-12-18": 3,
     "2026-12-10": 4,
-    "2026-12-13": 3
+    "2026-12-18": 3,
+    "2026-12-15": 3,
+    "2026-12-11": 3,
+    "2026-12-20": 3,
+    "2026-12-09": 4,
+    "2026-12-13": 3,
+    "2026-12-16": 3,
+    "2026-12-14": 3
   },
-  "telegram_offset": 444748005,
+  "telegram_offset": 444748006,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -1315,6 +1305,34 @@
       "t": "2026-12-20T13:44:54+00:00",
       "event": "produced",
       "vid": "S0000_p1"
+    },
+    {
+      "t": "2026-12-20T14:02:10+00:00",
+      "event": "published",
+      "vid": "S0038_p1",
+      "res": {
+        "youtube": {
+          "id": "okht7uOQdus",
+          "url": "https://youtube.com/shorts/okht7uOQdus",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18111706145355872",
+          "url": "https://www.instagram.com/reel/DhLEJqtTSjd/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7721385222612944918",
+          "url": "",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX"
+        }
+      }
     }
   ],
   "slot_runs": {

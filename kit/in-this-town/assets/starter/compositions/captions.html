@@ -8,7 +8,6 @@
       text-shadow: 0 9px 0 rgba(0, 0, 0, 0.55); transform-origin: 50% 70%; }
     #cap .w.on { color: #ff4fd8; }
     #cap.voice .w.on { color: #ffe14d; }
-    #cap .w.cov, #cap .w.cov.on { color: #ff3b2f; font-size: 1.25em; letter-spacing: 2px; }
   </style>
   <div id="root" data-composition-id="caps" data-width="1080" data-height="1920">
     <div id="cap" data-layout-allow-overflow></div>
@@ -29,8 +28,6 @@
         if (hit) { const last = W[i + hit[0] - 1]; toks.push({ s: W[i][0], e: last[1], t: hit[1] + last[2].replace(/[a-z0-9']+/gi, ""), take: W[i][3] }); i += hit[0] - 1; }
         else toks.push({ s: W[i][0], e: W[i][1], t: W[i][2], take: W[i][3] });
       }
-      const COV = ((window.CUES && window.CUES.covers) || []).map((c) => c.s);
-      toks.forEach((tk) => { tk.cov = COV.some((s) => Math.abs(s - tk.s) < 0.002); });
       const groups = [];
       let cur = [];
       toks.forEach((tk, i) => {
@@ -49,7 +46,7 @@
         if (gi !== shown) {
           shown = gi;
           if (gi < 0) cap.innerHTML = "";
-          else { const g = groups[gi]; cap.className = VOICE.has(g[0].take) ? "voice" : ""; cap.innerHTML = g.map((x) => `<span class="w${x.cov ? " cov" : ""}">${x.cov ? x.t : x.t.replace(/[,.:]$/, "")}</span>`).join(" "); }
+          else { const g = groups[gi]; cap.className = VOICE.has(g[0].take) ? "voice" : ""; cap.innerHTML = g.map((x) => `<span class="w">${x.t.replace(/[,.:]$/, "")}</span>`).join(" "); }
         }
         if (gi < 0) return;
         const g = groups[gi], spans = cap.children;

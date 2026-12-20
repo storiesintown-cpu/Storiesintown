@@ -30,10 +30,6 @@ def has_rubberband():
 
 
 # ---------------------------------------------------------------- 1 voice
-COVER = [None]   # the sounds over covered words, mixed on top after the effects are levelled
-VOICE_FX = {}   # speaker -> "villain" (story.json "voices": {"nyx": {..., "fx": "villain"}}): darker, doubled an octave down, a cold echo
-
-
 def build_voice(TL, N):
     v = np.zeros((N, 2), np.float32)
     rb = None
@@ -46,14 +42,6 @@ def build_voice(TL, N):
             out = os.path.join(OUT, tk["pid"] + "_pitch.wav")
             af = f"rubberband=pitch={ratio:.4f}:transients=crisp" if rb else f"asetrate={int(44100 * ratio)},aresample=44100,atempo={1 / ratio:.5f}"
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-af", af, "-ar", str(SR), "-ac", "2", out], check=True)
-            src = out
-        if VOICE_FX.get(tk.get("speaker")) == "villain":
-            out = os.path.join(OUT, tk["pid"] + "_villain.wav")
-            low = "rubberband=pitch=0.5" if (rb if rb is not None else has_rubberband()) else "asetrate=22050,aresample=44100,atempo=2.0"
-            fc = (f"[0:a]asplit=2[a][b];[b]{low},volume=0.42,lowpass=f=900[l];[a]equalizer=f=180:t=q:w=1:g=3,equalizer=f=3200:t=q:w=1.5:g=2[h];"
-                  f"[h][l]amix=inputs=2:normalize=0,acompressor=threshold=0.12:ratio=3:attack=5:release=120,"
-                  f"aecho=0.85:0.5:38|74:0.22|0.12,highpass=f=60")
-            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-filter_complex", fc, "-ar", str(SR), "-ac", "2", out], check=True)
             src = out
         a = decode(src)[: int(tk["keep"] * SR)]
         fi = int(0.006 * SR); a[:fi] *= np.linspace(0, 1, fi)[:, None]
@@ -260,10 +248,6 @@ SFX = {
     "splash": lambda: S.whoosh(0.4, 800, 6000) + 0.5 * S.pop(0.12),
     "charge": lambda: S.charge(), "zap": lambda: S.zap(), "beam": lambda: S.beam(), "blast": lambda: S.blast(), "impact": lambda: S.impact(), "shimmer": lambda: S.shimmer(),
 }
-# a covered word ("cover" on a paragraph): the sound that drowns it, loud and right on the word
-COVER_SFX = {"explosion": [("impact", 2, -0.02), ("blast", 0, 0.0), ("crunch", -6, 0.05)], "roar": [("roar", 4, -0.05), ("hit", -2, -0.05)],
-             "thunder": [("zap", -2, -0.03), ("blast", 2, 0.0)], "bell": [("bell", 4, -0.04), ("bell", 0, 0.25)], "horn": [("honk", 4, -0.04)],
-             "crowd": [("crowd", 4, -0.05), ("clap", -2, 0.0)], "sneeze": [("pop", 2, -0.02), ("whoosh", 0, 0.0)]}
 # effect type -> [(sound, gain dB, offset s)]
 FX_SFX = {
     "sparkle": [("sparkle", -9, -0.02), ("pop", -12, 0.0)], "twinkle": [("sparkle", -17, 0.0)], "puff": [("whoosh", -13, -0.03), ("pop", -14, 0.02)],
@@ -428,7 +412,7 @@ def impact_duck(N, times, floor_db=-26.0, voice=False):
         if not voice:   # dead air right before the hit: everything but the voice cuts out for a breath
             p0, p1 = int(max(0, t - 0.14) * SR), int(max(0, t - 0.01) * SR)
             g[p0:p1] = np.minimum(g[p0:p1], 10 ** (-40 / 20))
-        a, b, c = int((t + 0.06) * SR), int((t + 0.8) * SR), int((t + 1.4) * SR)
+        a, b, c = int((t + 0.06) * SR), int((t + 0.45) * SR), int((t + 0.95) * SR)
         if a >= N: continue
         g[a:min(b, N)] = np.minimum(g[a:min(b, N)], fl)
         if b < N: g[b:min(c, N)] = np.minimum(g[b:min(c, N)], np.linspace(fl, 1, c - b)[: min(c, N) - b])
@@ -464,8 +448,6 @@ def mix(voice, music, sfx):
     if IMPACTS:   # impact frames: everything drops out after the hit, the hit itself stays on top
         n = len(mixed)
         mixed = voice * impact_duck(n, IMPACTS, voice=True)[:, None] + (mixed - voice) * impact_duck(n, IMPACTS)[:, None] + impact_layer(n, IMPACTS) * gs * 1.6
-    if COVER[0] is not None and len(COVER[0]) == len(mixed):
-        mixed = mixed + COVER[0] * (gs if gs > 0 else 1.0) * 1.5
     gain_db = -14.0 - lufs_arr(mixed)[0]
     for it in range(6):
         lim, curve = limiter(mixed * 10 ** (gain_db / 20))
@@ -506,15 +488,8 @@ def main():
             s["_start"] = 0.0 if i == 0 else W[cur][0] - s.get("lead", 0.1) + s.get("shift", 0)
     for i, s in enumerate(shots):
         s["_end"] = shots[i + 1]["_start"] if i + 1 < len(shots) else END
+    v = build_voice(TL, N); sf.write(os.path.join(OUT, "voice.wav"), v, SR, subtype="FLOAT")
     story = json.load(open(os.path.join(ROOT, "story.json"), encoding="utf-8"))
-    VOICE_FX.update({k: v.get("fx") for k, v in (story.get("voices") or {}).items() if isinstance(v, dict) and v.get("fx")})
-    v = build_voice(TL, N)
-    for c in TL.get("covers", []):   # the covered word is never heard: the voice drops out under the sound
-        i0, i1 = int(max(0, c["s"] - 0.03) * SR), int(min(END, c["e"] + 0.07) * SR); f = int(0.012 * SR)
-        g = np.ones(N, np.float32); g[i0:i1] = 0.0
-        g[max(0, i0 - f):i0] = np.linspace(1, 0, i0 - max(0, i0 - f)); g[i1:i1 + f] = np.linspace(0, 1, len(g[i1:i1 + f]))
-        v *= g[:, None]
-    sf.write(os.path.join(OUT, "voice.wav"), v, SR, subtype="FLOAT")
     if story.get("music") == "none":  # music added later (viral sounds on Instagram / YouTube mix)
         m, secs = np.zeros((N, 2), np.float32), []
     elif story.get("music") == "moods":  # the kit's original score that follows each paragraph's mood
@@ -522,12 +497,7 @@ def main():
     else:
         m, secs = build_music_theme(TL, N, END, story)
     sf.write(os.path.join(OUT, "music.wav"), m, SR, subtype="FLOAT")
-    x, n = build_sfx(TL, N, shots, find, W, END)
-    COVER[0] = np.zeros((N, 2), np.float32)
-    for c in TL.get("covers", []):
-        for name, g, off in COVER_SFX.get(c.get("sfx"), COVER_SFX["explosion"]):
-            S.put(COVER[0], SFX[name]() * 10 ** ((g - 10) / 20), max(0.0, c["s"] + off)); n += 1
-    sf.write(os.path.join(OUT, "sfx.wav"), x, SR, subtype="FLOAT")
+    x, n = build_sfx(TL, N, shots, find, W, END); sf.write(os.path.join(OUT, "sfx.wav"), x, SR, subtype="FLOAT")
     print("music:", ", ".join(f"{a:.1f}-{b:.1f} {name}" for name, a, b in secs))
     print(f"effects: {n} sounds")
     out = mix(v, m, x)

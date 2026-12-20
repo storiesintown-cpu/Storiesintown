@@ -1,6 +1,5 @@
 """JSON-aware merge of data/state.json (a text merge can nest keys or drop entries).
-usage: merge_state.py MINE THEIRS OUT [BASE]  — MINE = this run's state, THEIRS = what is on the remote now,
-BASE = the state this run started from (a video in BASE that either side removed stays removed)."""
+usage: merge_state.py MINE THEIRS OUT  — MINE = this run's state, THEIRS = what is on the remote now."""
 import json, sys
 
 mine, theirs = (json.load(open(p)) for p in sys.argv[1:3])
@@ -19,13 +18,10 @@ done = {f"{sid}_p{n}" for sid, x in st.items() for n in x["published"]} | {f"{si
 # a video that one side removed from the waiting list (published, discarded, redone) stays removed;
 # a new one that only this run added is kept; for the same video, the entry with more data wins
 tv = {q["vid"]: q for q in theirs.get("pending", [])}; mv = {q["vid"]: q for q in mine.get("pending", [])}
-base = set()
-if len(sys.argv) > 4:
-    try: base = {q["vid"] for q in json.load(open(sys.argv[4])).get("pending", [])}
-    except Exception: base = set()
+base_removed = set(json.loads(sys.argv[4]) if len(sys.argv) > 4 else [])
 pend = []
 for vid in list(tv) + [v for v in mv if v not in tv]:
-    if vid in done or (vid in base and (vid not in tv or vid not in mv)): continue
+    if vid in done or vid in base_removed: continue
     a, b = tv.get(vid), mv.get(vid)
     pend.append(a if b is None else b if a is None else (b if (b.get("message_id") and not a.get("message_id")) else a))
 out["pending"] = pend

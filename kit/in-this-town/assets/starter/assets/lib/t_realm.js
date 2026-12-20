@@ -220,18 +220,18 @@
     {
       const g = set("ruins", 3800, [80, 70, 50]);
       ground(g, lib.noiseTex("#6a7a5a", ["#5a6a4a", "#7a8a6a", "#4a5a3a"], 700, 512, [14, 14], 141), 220);
-      const plat = T.mesh(T.cyl(18, 19, 1.2, 24), M("#ffffff", { map: lib.tilesTex("#b8b0a0", "#7a7264", 96, 96, 512, [6, 6], 4, 0.1), r: 0.9 }), 0, -0.55, -6); g.add(plat);
+      const plat = T.mesh(T.cyl(18, 19, 1.2, 24), M("#ffffff", { map: lib.tilesTex("#b8b0a0", "#7a7264", 96, 96, 512, [6, 6], 4, 0.1), r: 0.9 }), 0, 0.6, -6); g.add(plat);
       const rc = T.canvas(512, 512), rx = rc.getContext("2d"); rx.strokeStyle = "#ffffff"; rx.lineWidth = 10; rx.beginPath(); rx.arc(256, 256, 230, 0, 7); rx.stroke(); rx.beginPath(); rx.arc(256, 256, 180, 0, 7); rx.stroke();
       for (let k = 0; k < 6; k++) { const a = k / 6 * 6.28; rx.beginPath(); rx.moveTo(256 + 230 * Math.cos(a), 256 + 230 * Math.sin(a)); rx.lineTo(256 + 230 * Math.cos(a + 2.09), 256 + 230 * Math.sin(a + 2.09)); rx.stroke(); }
-      const rune = T.mesh(T.plane(20, 20), new THREE.MeshBasicMaterial({ map: T.tex(rc), transparent: true, depthWrite: false, blending: ADD, color: new THREE.Color(0.8, 1.6, 2.4) }), 0, 0.1, -6, { cast: false, recv: false }); rune.rotation.x = -Math.PI / 2; g.add(rune);
+      const rune = T.mesh(T.plane(20, 20), new THREE.MeshBasicMaterial({ map: T.tex(rc), transparent: true, depthWrite: false, blending: ADD, color: new THREE.Color(0.8, 1.6, 2.4) }), 0, 1.25, -6, { cast: false, recv: false }); rune.rotation.x = -Math.PI / 2; g.add(rune);
       T.animate(rune, (t, o) => { o.rotation.z = t * 0.15; o.material.opacity = 0.75 + 0.25 * Math.sin(t * 2); });
       const pm = M("#c8c0b0", { r: 0.9 }), r = T.rng(151);
-      for (let k = 0; k < 10; k++) { const a = k / 10 * Math.PI * 2, x = Math.cos(a) * 15, z = Math.sin(a) * 15 - 6; if (z > 6) continue; const hh = k % 3 === 0 ? 4 + r() * 4 : 14; solid(g, box(g, 2.2, hh, 2.2, pm, x, 0.05 + hh / 2, z, 0.1)); if (hh > 10) box(g, 3, 1, 3, pm, x, 0.05 + hh + 0.5, z, 0.1); }
-      const arch = T.group(g, 0, 0.05, -20); box(arch, 2.4, 16, 2.4, pm, -7, 8, 0, 0.1); box(arch, 2.4, 16, 2.4, pm, 7, 8, 0, 0.1); box(arch, 17, 2.4, 2.6, pm, 0, 17, 0, 0.1); solid(g, arch);
+      for (let k = 0; k < 10; k++) { const a = k / 10 * Math.PI * 2, x = Math.cos(a) * 15, z = Math.sin(a) * 15 - 6; if (z > 6) continue; const hh = k % 3 === 0 ? 4 + r() * 4 : 14; solid(g, box(g, 2.2, hh, 2.2, pm, x, 1.2 + hh / 2, z, 0.1)); if (hh > 10) box(g, 3, 1, 3, pm, x, 1.2 + hh + 0.5, z, 0.1); }
+      const arch = T.group(g, 0, 1.2, -20); box(arch, 2.4, 16, 2.4, pm, -7, 8, 0, 0.1); box(arch, 2.4, 16, 2.4, pm, 7, 8, 0, 0.1); box(arch, 17, 2.4, 2.6, pm, 0, 17, 0, 0.1); solid(g, arch);
       const pc = T.canvas(256, 256), px = pc.getContext("2d"), pgr = px.createRadialGradient(128, 128, 10, 128, 128, 128); pgr.addColorStop(0, "rgba(255,255,255,1)"); pgr.addColorStop(0.4, "rgba(160,90,255,0.9)"); pgr.addColorStop(1, "rgba(40,0,90,0.2)"); px.fillStyle = pgr; px.fillRect(0, 0, 256, 256);
       const portal = T.mesh(T.plane(11.6, 14.6), new THREE.MeshBasicMaterial({ map: T.tex(pc), transparent: true, depthWrite: false, blending: ADD, color: new THREE.Color(1.6, 1.6, 1.6) }), 0, 8.5, 0, { cast: false, recv: false }); arch.add(portal);
       T.animate(portal, (t, o) => { o.material.opacity = 0.8 + 0.2 * Math.sin(t * 3); });
-      for (let k = 0; k < 20; k++) { const v = T.mesh(T.box(0.25, 3 + r() * 4, 0.25), M("#3a7a3a"), (r() - 0.5) * 30, 1.5, (r() - 0.5) * 20 - 8); v.rotation.z = (r() - 0.5) * 0.8; g.add(v); }
+      for (let k = 0; k < 20; k++) { const v = T.mesh(T.box(0.25, 3 + r() * 4, 0.25), M("#3a7a3a"), (r() - 0.5) * 30, 2, (r() - 0.5) * 20 - 8); v.rotation.z = (r() - 0.5) * 0.8; g.add(v); }
       lamp(g, "#9a6aff", 120, 0, 8, -18, 50); lamp(g, "#6ad0ff", 60, 0, 3, -6, 30);
       scatter(g, [{ geo: "pebble", col: "#b8b0a0", o: { flat: true }, w: 0.6, s: [0.4, 1.2] }, { geo: "blade", col: "#5a7a3a", w: 0.4, s: [0.5, 1.1], tilt: 0.5 }], 207);
       g.updateMatrixWorld(true);
