@@ -151,7 +151,7 @@
     "paragraphs": [
      {
       "text": "Hi! My name is Leonardo.",
-      "pause": 0.35,
+      "pause": 0.05,
       "mood": "playful",
       "emotion": "excited",
       "cover": {
@@ -161,7 +161,7 @@
       }
      },
      {
-      "text": "Ahem. But you can call me... Hoodie.",
+      "text": "Ahem! But you can call me... Hoodie.",
       "pause": 0.3,
       "mood": "playful",
       "emotion": "deadpan"
@@ -311,16 +311,23 @@
      ]
     },
     {
-     "at": "But you",
+     "at": "Ahem",
      "place": "skyland",
      "look": "epic",
      "cast": [
       {
        "who": "me",
        "at": "center",
-       "face": "grin",
-       "do": "point",
-       "look": "cam"
+       "face": "worried",
+       "do": "cough",
+       "look": "cam",
+       "then": [
+        {
+         "at": "call",
+         "do": "point",
+         "face": "grin"
+        }
+       ]
       }
      ],
      "fx": [

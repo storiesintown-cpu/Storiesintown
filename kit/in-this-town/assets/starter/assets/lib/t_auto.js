@@ -128,6 +128,8 @@
     fist: (ta, t) => ({ armR: [2.85 + 0.12 * Math.sin(t * 9), 0.15] }),
     think: () => ({ armL: [-0.15, 0.42], armR: [1.05, -0.5], head: [-0.18, 0.22, 0.16] }),
     facepalm: () => ({ armR: [2.5, -0.4], head: [0.32, 0, 0] }),
+    cough: (ta) => { const b = Math.max(0, Math.sin(ta * 13)) * Math.exp(-ta * 1.4);   // fist to the mouth, two little jerks
+      return { armR: [1.9, -0.6], armL: [0.15, 0.1], head: [0.22 + 0.2 * b, 0, 0], jump: -0.05 * b }; },
     cry: (ta, t) => ({ head: [0.28, 0, 0], armL: [0.3, 0.1], armR: [0.3, 0.1], bob: 0.03 * Math.sin(t * 22) }),
     laugh: (ta, t) => ({ lean: [-0.1, 0], bob: 0.07 * Math.abs(Math.sin(t * 11)), armL: [0.45, 0.35], armR: [0.45, 0.35], head: [-0.16, 0, 0] }),
     jump: (ta) => ({ jump: 1.2 * Math.abs(Math.sin(ta * 4.4)), armL: [0.3, 2.4], armR: [0.3, 2.4] }),

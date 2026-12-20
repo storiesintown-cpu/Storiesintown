@@ -201,7 +201,7 @@ Series parts get a "PART x/y" label on screen automatically: don't add it yourse
 
 ## Allowed actions and faces (the render stops on anything else)
 
-- `do` must be one of: knockback (thrown back by a hit and lands),  angry, bow, carry, cast, castUp, cheer, clap, cry, dance, draw, drawDesk, eat, facepalm, fall, fist, float, hips, hold, hug, hurt, idle, jump, kick, laugh, look, no, nod, point, pointL, pointUp, present, rub, scared, shock, shrug, sit, sleep, sneak, stretch, talk, think, throw, wave, waveL.
+- `do` must be one of: knockback (thrown back by a hit and lands), cough (fist to the mouth: "Ahem."),  angry, bow, carry, cast, castUp, cheer, clap, cry, dance, draw, drawDesk, eat, facepalm, fall, fist, float, hips, hold, hug, hurt, idle, jump, kick, laugh, look, no, nod, point, pointL, pointUp, present, rub, scared, shock, shrug, sit, sleep, sneak, stretch, talk, think, throw, wave, waveL.
 - `face` must be one of: angry, blink, cry, determined, evil, gasp, grin, happy, laugh, love, meh, proud, sad, scared, sheepish, shout, sleepy, smile, smug, talk, tongue, worried, wow.
 - Walking is not an action: keep `do` (e.g. "idle", "talk", "carry") and use `"to": "<mark>"` with `"move": "walk"` (or "run", "sneak").
 

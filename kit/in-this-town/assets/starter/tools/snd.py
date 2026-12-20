@@ -391,6 +391,18 @@ def blast(d=1.1):
     return nrm(sub * 1.2 + n, 1.0)
 
 
+def explosion(d=3.2):
+    """A real explosion: sharp crack, deep falling boom, long rolling rumble and crackling debris."""
+    t = tt(d)
+    crack = filt(noise(d), "highpass", 1800) * np.exp(-t * 28) * 0.8
+    boom = np.sin(2 * np.pi * (75 * np.exp(-t * 2.2) + 26) * t) * np.exp(-t * 1.6) * 1.1
+    body = filt(noise(d), "lowpass", 900) * (1 - np.exp(-t * 60)) * np.exp(-t * 1.9) * 1.2
+    rumble = filt(filt(noise(d), "lowpass", 220), "lowpass", 220) * np.exp(-t * 0.9) * 2.2
+    deb = filt(noise(d) * (rng.random(len(t)) > 0.996), "highpass", 2500) * np.exp(-t * 1.2) * 6
+    x = crack + boom + body + rumble + deb
+    return np.tanh(x * 1.4) / np.tanh(1.4)
+
+
 def impact(d=0.6):
     """The impact-frame hit: hard transient, sub thump, bright crack, short reverse-swell before it."""
     t = tt(d); thump = np.sin(2 * np.pi * (90 * np.exp(-t * 18) + 35) * t) * np.exp(-t * 7)

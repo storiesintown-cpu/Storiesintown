@@ -258,10 +258,11 @@ SFX = {
     "rise": lambda: S.rise(0.9, 300, 3500), "slidewhistle": lambda: S.slidewhistle(0.6, 84, 72), "slideup": lambda: S.slidewhistle(0.6, 72, 86),
     "heart": lambda: S.heart(), "question": lambda: S.question(), "hit": lambda: S.hit(40), "kick": lambda: S.kick(0.6, 80, 40), "clap": lambda: S.clap(),
     "splash": lambda: S.whoosh(0.4, 800, 6000) + 0.5 * S.pop(0.12),
-    "charge": lambda: S.charge(), "zap": lambda: S.zap(), "beam": lambda: S.beam(), "blast": lambda: S.blast(), "impact": lambda: S.impact(), "shimmer": lambda: S.shimmer(),
+    "charge": lambda: S.charge(), "zap": lambda: S.zap(), "beam": lambda: S.beam(), "blast": lambda: S.blast(), "impact": lambda: S.impact(), "explosion": lambda: S.explosion(), "suck": lambda: S.suck(), "shimmer": lambda: S.shimmer(),
 }
 # a covered word ("cover" on a paragraph): the sound that drowns it, loud and right on the word
-COVER_SFX = {"explosion": [("impact", 2, -0.02), ("blast", 0, 0.0), ("crunch", -6, 0.05)], "roar": [("roar", 4, -0.05), ("hit", -2, -0.05)],
+# (sound, gain dB, offset s[, "e" = from the end of the covered word instead of its start])
+COVER_SFX = {"explosion": [("suck", -6, -0.05), ("explosion", 3, -0.06, "e"), ("crunch", -8, 0.1, "e")], "roar": [("roar", 4, -0.05), ("hit", -2, -0.05)],
              "thunder": [("zap", -2, -0.03), ("blast", 2, 0.0)], "bell": [("bell", 4, -0.04), ("bell", 0, 0.25)], "horn": [("honk", 4, -0.04)],
              "crowd": [("crowd", 4, -0.05), ("clap", -2, 0.0)], "sneeze": [("pop", 2, -0.02), ("whoosh", 0, 0.0)],
              "impact": []}   # "impact": the shot's impact frame on that word makes the sound
@@ -526,8 +527,8 @@ def main():
     x, n = build_sfx(TL, N, shots, find, W, END)
     COVER[0] = np.zeros((N, 2), np.float32)
     for c in TL.get("covers", []):
-        for name, g, off in COVER_SFX.get(c.get("sfx"), COVER_SFX["explosion"]):
-            S.put(COVER[0], SFX[name]() * 10 ** ((g - 10) / 20), max(0.0, c["s"] + off)); n += 1
+        for name, g, off, *anc in COVER_SFX.get(c.get("sfx"), COVER_SFX["explosion"]):
+            S.put(COVER[0], SFX[name]() * 10 ** ((g - 10) / 20), max(0.0, (c["e"] if anc == ["e"] else c["s"]) + off)); n += 1
     sf.write(os.path.join(OUT, "sfx.wav"), x, SR, subtype="FLOAT")
     print("music:", ", ".join(f"{a:.1f}-{b:.1f} {name}" for name, a, b in secs))
     print(f"effects: {n} sounds")
