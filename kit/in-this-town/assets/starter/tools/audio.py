@@ -412,7 +412,7 @@ def impact_duck(N, times, floor_db=-26.0, voice=False):
         if not voice:   # dead air right before the hit: everything but the voice cuts out for a breath
             p0, p1 = int(max(0, t - 0.14) * SR), int(max(0, t - 0.01) * SR)
             g[p0:p1] = np.minimum(g[p0:p1], 10 ** (-40 / 20))
-        a, b, c = int((t + 0.06) * SR), int((t + 0.45) * SR), int((t + 0.95) * SR)
+        a, b, c = int((t + 0.06) * SR), int((t + 0.8) * SR), int((t + 1.4) * SR)
         if a >= N: continue
         g[a:min(b, N)] = np.minimum(g[a:min(b, N)], fl)
         if b < N: g[b:min(c, N)] = np.minimum(g[b:min(c, N)], np.linspace(fl, 1, c - b)[: min(c, N) - b])
