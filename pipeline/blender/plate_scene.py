@@ -144,7 +144,9 @@ rock.data.materials.append(pbr_mix("rock_m", [("rock", 1.2, None)]))
 cam = bpy.data.objects.new("cam", bpy.data.cameras.new("cam")); sc.collection.objects.link(cam); sc.camera = cam
 cr = meta["cam"]
 x, y, z, w = cr["quat"]
-cam.parent = rig; cam.location = v3(cr["pos"])
+cam.parent = rig
+CAM_BACK = meta.get("cam_back", 1.9)  # wider than the film's close-up, so the landscape reads
+head = Vector((0, 0, 1.6)); cam.location = head + (v3(cr["pos"]) - head) * CAM_BACK
 cam.rotation_mode = "QUATERNION"; cam.rotation_quaternion = Quaternion((1, 0, 0), math.radians(90)) @ Quaternion((w, x, y, z))
 cam.data.sensor_fit = "VERTICAL"; cam.data.angle_y = math.radians(cr["fov"]); cam.data.clip_start = 0.05; cam.data.clip_end = 6000
 for f in range(1, N + 1, 3):  # small handheld shake, more right before the hit
@@ -182,6 +184,8 @@ for f, fuel, dens in ((FC - 27, 0, 0), (FC - 24, 2.5, 1.0), (FC - 15, 2.5, 1.0),
     fs.fuel_amount = fuel; fs.density = dens
     fs.keyframe_insert("fuel_amount", frame=f); fs.keyframe_insert("density", frame=f)
 src.hide_render = True
+for f, h in ((1, True), (FC - 27, True), (FC - 26, False)):  # the empty domain must not veil the shot before the blast
+    dom.hide_render = h; dom.keyframe_insert("hide_render", frame=f)
 vm = bpy.data.materials.new("fire"); vm.use_nodes = True; vn = vm.node_tree; VN, VL = vn.nodes, vn.links
 for n in list(VN): VN.remove(n)
 vo = VN.new("ShaderNodeOutputMaterial"); pv = VN.new("ShaderNodeVolumePrincipled")
@@ -193,9 +197,9 @@ pv.inputs["Temperature"].default_value = 1650
 VL.new(pv.outputs[0], vo.inputs["Volume"]); dom.data.materials.append(vm)
 
 # ---------------------------------------------------------------- render settings (Cycles, CPU)
-sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = 40; sc.cycles.use_adaptive_sampling = True
+sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = 32; sc.cycles.use_adaptive_sampling = True
 sc.cycles.use_denoising = True
-for k, v in dict(denoiser="OPENIMAGEDENOISE", max_bounces=6, volume_bounces=1, volume_step_rate=2.0, caustics_reflective=False,
+for k, v in dict(denoiser="OPENIMAGEDENOISE", max_bounces=6, volume_bounces=1, volume_step_rate=3.0, caustics_reflective=False,
                  caustics_refractive=False, blur_glossy=1.0).items():
     try: setattr(sc.cycles, k, v)
     except Exception as e: print("skip", k, e)
@@ -208,7 +212,7 @@ sc.use_nodes = True; ct = sc.node_tree
 for n in list(ct.nodes): ct.nodes.remove(n)
 rl = ct.nodes.new("CompositorNodeRLayers"); comp = ct.nodes.new("CompositorNodeComposite")
 hz = ct.nodes.new("CompositorNodeMixRGB"); hz.inputs[2].default_value = (0.62, 0.72, 0.86, 1)
-k = ct.nodes.new("CompositorNodeMath"); k.operation = "MULTIPLY"; k.inputs[1].default_value = 0.55
+k = ct.nodes.new("CompositorNodeMath"); k.operation = "MULTIPLY"; k.inputs[1].default_value = 0.3
 ct.links.new(rl.outputs["Mist"], k.inputs[0]); ct.links.new(k.outputs[0], hz.inputs[0]); ct.links.new(rl.outputs["Image"], hz.inputs[1])
 gl = ct.nodes.new("CompositorNodeGlare")
 for t in ("BLOOM", "FOG_GLOW"):

@@ -44,9 +44,13 @@ def dl(url, dst):
 def assets(dst):
     os.makedirs(dst, exist_ok=True)
     hd = ph("/assets?t=hdris")
-    cands = [(v.get("download_count", 0), k) for k, v in hd.items()
-             if any("mountain" in t.lower() for t in v.get("tags", []) + v.get("categories", []))
-             and "outdoor" in v.get("categories", []) and "night" not in v.get("categories", [])]
+    def ok(v, strict):
+        c = [x.lower() for x in v.get("categories", [])]; t = [x.lower() for x in v.get("tags", [])] + c
+        if not any("mountain" in x for x in t) or "outdoor" not in c: return False
+        if any(x in c for x in ("night", "sunrise-sunset", "overcast", "low contrast")): return False
+        return not strict or any(x in c for x in ("partly cloudy", "clear", "high contrast"))
+    cands = [(v.get("download_count", 0), k) for k, v in hd.items() if ok(v, True)] or \
+            [(v.get("download_count", 0), k) for k, v in hd.items() if ok(v, False)]
     hid = sorted(cands, reverse=True)[0][1] if cands else "kloofendal_48d_partly_cloudy_puresky"
     files = ph(f"/files/{hid}")["hdri"]
     res = next(r for r in ("8k", "4k", "2k") if r in files)
@@ -89,7 +93,7 @@ def prep(sid, part_no):
     subprocess.run(["node", "tools/plate_export.mjs", "--who", pl.get("who", "me"), "--out", "plate"], cwd=proj, check=True, timeout=3600)
     shutil.move(os.path.join(proj, "plate"), os.path.join(JOB, "plate"))
     meta = json.load(open(os.path.join(JOB, "plate", "meta.json")))
-    meta["hdri_rot"] = pl.get("hdri_rot", 200)
+    meta["hdri_rot"] = pl.get("hdri_rot", 200); meta["cam_back"] = pl.get("cam_back", 1.9)
     json.dump(meta, open(os.path.join(JOB, "meta.json"), "w"), indent=1)
     assets(os.path.join(JOB, "assets"))
     blender(["-b", "--factory-startup", "-P", os.path.join(BL, "plate_scene.py"), "--", JOB])
