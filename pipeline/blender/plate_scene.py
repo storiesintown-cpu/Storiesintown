@@ -88,11 +88,16 @@ def by_height(lo, hi, flat_only=False):
     return f
 
 
-def by_low(lo, hi):
-    f0 = by_height(lo, hi, True)
+def steep_or_high(lo, hi):
+    """Rock: on steep slopes anywhere, and everywhere above lo..hi metres."""
+    f0 = by_height(lo, hi)
     def f(nt, geo):
-        s = f0(nt, geo); inv = nt.nodes.new("ShaderNodeMath"); inv.operation = "SUBTRACT"; inv.inputs[0].default_value = 1
-        nt.links.new(s, inv.inputs[1]); return inv.outputs[0]
+        N_, L_ = nt.nodes, nt.links
+        h = f0(nt, geo)
+        sn = N_.new("ShaderNodeSeparateXYZ"); L_.new(geo.outputs["Normal"], sn.inputs[0])
+        st = N_.new("ShaderNodeMapRange"); st.inputs["From Min"].default_value = 0.82; st.inputs["From Max"].default_value = 0.62
+        L_.new(sn.outputs["Z"], st.inputs["Value"])
+        mx = N_.new("ShaderNodeMath"); mx.operation = "MAXIMUM"; L_.new(h, mx.inputs[0]); L_.new(st.outputs["Result"], mx.inputs[1]); return mx.outputs[0]
     return f
 
 
@@ -119,7 +124,7 @@ for i in range(0, len(co), 3): co[i + 1] -= 1300
 me.vertices.foreach_set("co", co); me.update()
 for p in me.polygons: p.use_smooth = True
 sub = terrain.modifiers.new("smooth", "SUBSURF"); sub.levels = 0; sub.render_levels = 1
-terrain.data.materials.append(pbr_mix("terrain", [("grass", 6.0, None), ("rock", 9.0, by_low(25, 90)), ("snow", 5.0, by_height(330, 420, True))]))
+terrain.data.materials.append(pbr_mix("terrain", [("grass", 40.0, None), ("rock", 60.0, steep_or_high(150, 280)), ("snow", 45.0, by_height(380, 470, True))]))
 
 # ---------------------------------------------------------------- the flying rock and the rig
 rig = bpy.data.objects.new("rig", None); sc.collection.objects.link(rig)
@@ -146,6 +151,25 @@ bm.to_mesh(rock.data); bm.free()
 for p in rock.data.polygons: p.use_smooth = True
 rock.location = (0, 0, -0.02); rock.parent = rig
 rock.data.materials.append(pbr_mix("rock_m", [("rock", 1.2, None)]))
+
+# rock spires close to the flight path: they rush past (motion blur) and sell the speed
+spire_mat = pbr_mix("spire_m", [("rock", 6.0, None)])
+rnd = random.Random(11)
+x_start, x_end = x0 - 60, x0 + SPEED * N / FPS + 60
+for k in range(14):
+    sx = x_start + (x_end - x_start) * (k + rnd.random() * 0.6) / 14
+    sy = rnd.choice([rnd.uniform(28, 70), rnd.uniform(90, 220)])
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=4, radius=1.0, location=(sx, sy, 0))
+    sp = bpy.context.active_object; sp.name = f"spire{k}"
+    bm = bmesh.new(); bm.from_mesh(sp.data)
+    for v in bm.verts:
+        q = v.co.copy(); q *= 1 + 0.3 * noise.fractal(q * 2.2 + Vector((k, 0, 0)), 0.7, 2.0, 4); v.co = q
+    bm.to_mesh(sp.data); bm.free()
+    for p in sp.data.polygons: p.use_smooth = True
+    top = ALT + rnd.uniform(-25, 35)
+    sp.scale = (rnd.uniform(9, 18), rnd.uniform(9, 18), (top + 10) / 2); sp.location.z = (top - 10) / 2
+    sp.rotation_euler = (rnd.uniform(-0.08, 0.08), rnd.uniform(-0.08, 0.08), rnd.uniform(0, 6.3))
+    sp.data.materials.append(spire_mat)
 
 # camera: the film's framing of the actor, held for the whole flight
 cam = bpy.data.objects.new("cam", bpy.data.cameras.new("cam")); sc.collection.objects.link(cam); sc.camera = cam
@@ -207,15 +231,15 @@ for f, h in ((1, True), (FC - 27, True), (FC - 26, False)):  # the empty domain 
 vm = bpy.data.materials.new("fire"); vm.use_nodes = True; vn = vm.node_tree; VN, VL = vn.nodes, vn.links
 for n in list(VN): VN.remove(n)
 vo = VN.new("ShaderNodeOutputMaterial"); pv = VN.new("ShaderNodeVolumePrincipled")
-pv.inputs["Color"].default_value = (0.06, 0.055, 0.05, 1); pv.inputs["Density"].default_value = 8
+pv.inputs["Color"].default_value = (0.025, 0.022, 0.02, 1); pv.inputs["Density"].default_value = 10
 af = VN.new("ShaderNodeAttribute"); af.attribute_name = "flame"
-mul = VN.new("ShaderNodeMath"); mul.operation = "MULTIPLY"; mul.inputs[1].default_value = 4
+mul = VN.new("ShaderNodeMath"); mul.operation = "MULTIPLY"; mul.inputs[1].default_value = 9
 VL.new(af.outputs["Fac"], mul.inputs[0]); VL.new(mul.outputs[0], pv.inputs["Blackbody Intensity"])
-pv.inputs["Temperature"].default_value = 1650
+pv.inputs["Temperature"].default_value = 1350
 VL.new(pv.outputs[0], vo.inputs["Volume"]); dom.data.materials.append(vm)
 
 # ---------------------------------------------------------------- render settings (Cycles, CPU)
-sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = 32; sc.cycles.use_adaptive_sampling = True
+sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = 32; sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.006
 sc.cycles.use_denoising = True
 for k, v in dict(denoiser="OPENIMAGEDENOISE", max_bounces=6, volume_bounces=1, volume_step_rate=3.0, caustics_reflective=False,
                  caustics_refractive=False, blur_glossy=1.0).items():
@@ -224,14 +248,17 @@ for k, v in dict(denoiser="OPENIMAGEDENOISE", max_bounces=6, volume_bounces=1, v
 sc.render.use_motion_blur = True; sc.render.motion_blur_shutter = 0.5
 sc.render.use_persistent_data = True
 sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"; sc.view_settings.exposure = 0.2
-bpy.context.view_layer.use_pass_mist = True
+bpy.context.view_layer.use_pass_mist = True; bpy.context.view_layer.use_pass_z = True
 # compositor: aerial haze from the mist pass, tinted like the horizon
 sc.use_nodes = True; ct = sc.node_tree
 for n in list(ct.nodes): ct.nodes.remove(n)
 rl = ct.nodes.new("CompositorNodeRLayers"); comp = ct.nodes.new("CompositorNodeComposite")
 hz = ct.nodes.new("CompositorNodeMixRGB"); hz.inputs[2].default_value = (0.62, 0.72, 0.86, 1)
 k = ct.nodes.new("CompositorNodeMath"); k.operation = "MULTIPLY"; k.inputs[1].default_value = 0.3
-ct.links.new(rl.outputs["Mist"], k.inputs[0]); ct.links.new(k.outputs[0], hz.inputs[0]); ct.links.new(rl.outputs["Image"], hz.inputs[1])
+zl = ct.nodes.new("CompositorNodeMath"); zl.operation = "LESS_THAN"; zl.inputs[1].default_value = 20000
+ct.links.new(rl.outputs["Depth"], zl.inputs[0])
+k2 = ct.nodes.new("CompositorNodeMath"); k2.operation = "MULTIPLY"; ct.links.new(rl.outputs["Mist"], k2.inputs[0]); ct.links.new(zl.outputs[0], k2.inputs[1])
+ct.links.new(k2.outputs[0], k.inputs[0]); ct.links.new(k.outputs[0], hz.inputs[0]); ct.links.new(rl.outputs["Image"], hz.inputs[1])
 gl = ct.nodes.new("CompositorNodeGlare")
 for t in ("BLOOM", "FOG_GLOW"):
     try: gl.glare_type = t; break
