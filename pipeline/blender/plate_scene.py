@@ -156,9 +156,9 @@ rock.data.materials.append(pbr_mix("rock_m", [("rock", 1.2, None)]))
 spire_mat = pbr_mix("spire_m", [("rock", 6.0, None)])
 rnd = random.Random(11)
 x_start, x_end = x0 - 60, x0 + SPEED * N / FPS + 60
-for k in range(14):
-    sx = x_start + (x_end - x_start) * (k + rnd.random() * 0.6) / 14
-    sy = rnd.choice([rnd.uniform(28, 70), rnd.uniform(90, 220)])
+for k in range(8):
+    sx = x_start + (x_end - x_start) * (k + rnd.random() * 0.6) / 8
+    sy = rnd.choice([rnd.uniform(75, 130), rnd.uniform(180, 380)])
     bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=4, radius=1.0, location=(sx, sy, 0))
     sp = bpy.context.active_object; sp.name = f"spire{k}"
     bm = bmesh.new(); bm.from_mesh(sp.data)
@@ -166,7 +166,7 @@ for k in range(14):
         q = v.co.copy(); q *= 1 + 0.3 * noise.fractal(q * 2.2 + Vector((k, 0, 0)), 0.7, 2.0, 4); v.co = q
     bm.to_mesh(sp.data); bm.free()
     for p in sp.data.polygons: p.use_smooth = True
-    top = ALT + rnd.uniform(-25, 35)
+    top = ALT + rnd.uniform(-60, 10)
     sp.scale = (rnd.uniform(9, 18), rnd.uniform(9, 18), (top + 10) / 2); sp.location.z = (top - 10) / 2
     sp.rotation_euler = (rnd.uniform(-0.08, 0.08), rnd.uniform(-0.08, 0.08), rnd.uniform(0, 6.3))
     sp.data.materials.append(spire_mat)
@@ -231,11 +231,11 @@ for f, h in ((1, True), (FC - 27, True), (FC - 26, False)):  # the empty domain 
 vm = bpy.data.materials.new("fire"); vm.use_nodes = True; vn = vm.node_tree; VN, VL = vn.nodes, vn.links
 for n in list(VN): VN.remove(n)
 vo = VN.new("ShaderNodeOutputMaterial"); pv = VN.new("ShaderNodeVolumePrincipled")
-pv.inputs["Color"].default_value = (0.025, 0.022, 0.02, 1); pv.inputs["Density"].default_value = 10
+pv.inputs["Color"].default_value = (0.012, 0.011, 0.01, 1); pv.inputs["Density"].default_value = 18
 af = VN.new("ShaderNodeAttribute"); af.attribute_name = "flame"
-mul = VN.new("ShaderNodeMath"); mul.operation = "MULTIPLY"; mul.inputs[1].default_value = 9
+mul = VN.new("ShaderNodeMath"); mul.operation = "MULTIPLY"; mul.inputs[1].default_value = 40
 VL.new(af.outputs["Fac"], mul.inputs[0]); VL.new(mul.outputs[0], pv.inputs["Blackbody Intensity"])
-pv.inputs["Temperature"].default_value = 1350
+pv.inputs["Temperature"].default_value = 1550
 VL.new(pv.outputs[0], vo.inputs["Volume"]); dom.data.materials.append(vm)
 
 # ---------------------------------------------------------------- render settings (Cycles, CPU)
@@ -246,7 +246,7 @@ for k, v in dict(denoiser="OPENIMAGEDENOISE", max_bounces=6, volume_bounces=1, v
     try: setattr(sc.cycles, k, v)
     except Exception as e: print("skip", k, e)
 sc.render.use_motion_blur = True; sc.render.motion_blur_shutter = 0.5
-sc.render.use_persistent_data = True
+sc.render.use_persistent_data = False  # True mixes up the per-frame actor textures
 sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"; sc.view_settings.exposure = 0.2
 bpy.context.view_layer.use_pass_mist = True; bpy.context.view_layer.use_pass_z = True
 # compositor: aerial haze from the mist pass, tinted like the horizon

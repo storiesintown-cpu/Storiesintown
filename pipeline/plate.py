@@ -16,7 +16,7 @@ JOB = os.path.join(C.OUT, "plate_job")
 BLENDER = os.environ.get("BLENDER", "blender")
 BL = os.path.join(C.ROOT, "pipeline", "blender")
 PH = "https://api.polyhaven.com"
-HDRI_PREF = ["alps_field"]  # sunny alpine valley, partly cloudy
+HDRI_PREF = ["kloofendal_48d_partly_cloudy_puresky", "kloppenheim_06_puresky", "qwantani_puresky"]  # sky only: no land above our mountains
 UA = {"User-Agent": "stories-in-town-plate/1.0"}
 
 # Poly Haven CC0 textures: first id that exists wins, else the most downloaded one with these tags
