@@ -335,18 +335,34 @@
    ]
   }
  },
- "log": [],
+ "log": [
+  {
+   "story": "S0048",
+   "who": "quill",
+   "note": "first on screen at the candle ceremony; told the story of his own white flame; looked at Hoodie's glasses: \"Rank F. And such interesting glasses.\""
+  },
+  {
+   "story": "S0048",
+   "who": "mira",
+   "note": "met Hoodie on the first night (\"Do you also feel sick?\"), got a blue flame, rank C"
+  }
+ ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 1,
+  "episodes_in_book": 2,
   "last_milestone": null,
   "shown": [
    {
     "story": "S0047",
     "thread": "the Seeing Lenses",
     "detail": "Through his glasses Hoodie sees the town rule written in glowing letters across the sky, plus a tiny extra line nobody else can read (every sneeze brings you down)."
+   },
+   {
+    "story": "S0048",
+    "thread": "the invitation",
+    "detail": "A letter with no stamp and no sender chases Hoodie around the Town; at Brightspire his rank candle gives him a grey flame, rank F, and Quill notices his glasses."
    }
   ],
   "open_threads": [

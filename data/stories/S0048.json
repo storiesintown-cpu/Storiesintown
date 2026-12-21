@@ -1,0 +1,2921 @@
+{
+  "id": "S0048",
+  "engine": "kit",
+  "rule": "At this academy, on your first night, a candle floats down over your head, and its flame shows your rank.",
+  "title": "At this academy, a candle decides your rank",
+  "description": "Gold flame, rank A. Green flame, pity. My candle went out and took every light in the Great Hall with it.",
+  "hashtags": [
+    "#magicacademy",
+    "#rank",
+    "#candle",
+    "#firstday",
+    "#fantasy",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 2,
+      "story": {
+        "title": "At this academy, a candle decides your rank",
+        "rule": "At this academy, on your first night, a candle floats down over your head, and its flame shows your rank.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "quill": {
+            "build": "adult",
+            "shirt": "#6b4326",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#4a2c18",
+            "shoes": "#2a1a10",
+            "skin": "#e0ac69",
+            "hair": "bald",
+            "hairColor": "#d8d8d8",
+            "hat": "wizard",
+            "hatColor": "#6b1f1f",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#6b1f1f",
+            "capeColor": "#8a2a2a",
+            "faceStyle": {
+              "mustache": "#e8e8e8",
+              "glasses": "#222222"
+            }
+          },
+          "mira": {
+            "build": "kid",
+            "shirt": "#f4f4f4",
+            "front": "dress",
+            "frontAcc": "#4cd17a",
+            "pants": "#2e8b57",
+            "shoes": "#ffffff",
+            "skin": "#ffdbac",
+            "hair": "pony",
+            "hairColor": "#c0392b",
+            "extras": [
+              "cape"
+            ],
+            "capeColor": "#4cd17a"
+          },
+          "bram": {
+            "build": "kid",
+            "shirt": "#1d3557",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#14213d",
+            "shoes": "#111111",
+            "skin": "#e0ac69",
+            "hair": "short",
+            "hairColor": "#d9a441",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#1d3557"
+          },
+          "cinda": {
+            "build": "kid",
+            "shirt": "#e85d04",
+            "front": "dress",
+            "frontAcc": "#ffba08",
+            "pants": "#9d0208",
+            "shoes": "#3a0a0a",
+            "skin": "#8d5524",
+            "hair": "curly",
+            "hairColor": "#1a0f0a",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#9d0208"
+          },
+          "pref1": {
+            "build": "adult",
+            "shirt": "#2d6a4f",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#1b4332",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#222222",
+            "hat": "wizard",
+            "hatColor": "#2d6a4f",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#2d6a4f"
+          },
+          "pref2": {
+            "build": "adult",
+            "shirt": "#2d6a4f",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#1b4332",
+            "shoes": "#111111",
+            "skin": "#c68642",
+            "hair": "bun",
+            "hairColor": "#6b3e26",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#2d6a4f"
+          },
+          "young": {
+            "build": "kid",
+            "shirt": "#6b1f1f",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#4a2c18",
+            "shoes": "#2a1a10",
+            "skin": "#e0ac69",
+            "hair": "short",
+            "hairColor": "#6b4326",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#6b1f1f"
+          }
+        },
+        "voices": {
+          "quill": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": -10,
+            "pitch": -12
+          },
+          "mira": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "rate": 6,
+            "pitch": 8
+          },
+          "bram": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "+14Hz",
+            "rate": "+6%"
+          }
+        },
+        "music": "calm",
+        "tail": 1.2,
+        "paragraphs": [
+          {
+            "text": "At this academy, on your first night, a candle floats down over your head, and its flame shows your rank.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Gold flame? Rank A. Blue flame? Rank C. A tiny green one? Rank E, and a lot of pity.",
+            "mood": "playful"
+          },
+          {
+            "text": "Two hundred years ago, one candle burned white and set the ceiling on fire. That kid became Headmaster Quill.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So first-years practise looking humble. Nobody wants to be the one who brags and gets a green flame.",
+            "mood": "playful"
+          },
+          {
+            "text": "And me? I'm not even supposed to be here.",
+            "mood": "light"
+          },
+          {
+            "text": "Last week, a letter chased me around my town. No stamp. No sender. Just my name, and the word Brightspire.",
+            "mood": "wonder"
+          },
+          {
+            "text": "So here I am, in the Great Hall, between a hundred kids in robes. I'm in a hoodie.",
+            "mood": "light"
+          },
+          {
+            "text": "Hi. I'm Mira. Do you also feel sick?",
+            "mood": "light",
+            "speaker": "mira",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Only since I got here.",
+            "mood": "light",
+            "speaker": "me"
+          },
+          {
+            "text": "The candles came down one by one. A tall boy got gold. The hall cheered like he'd won a war.",
+            "mood": "playful"
+          },
+          {
+            "text": "Mira got blue. She almost fainted from relief.",
+            "mood": "playful"
+          },
+          {
+            "text": "Blue! I'm blue! Is blue good?",
+            "mood": "playful",
+            "speaker": "mira",
+            "emotion": "excited"
+          },
+          {
+            "text": "Then the last candle floated down. Over me.",
+            "mood": "hush"
+          },
+          {
+            "text": "Let us see, young man.",
+            "mood": "hush",
+            "speaker": "quill"
+          },
+          {
+            "text": "It hovered. It flickered. The whole hall leaned in.",
+            "mood": "hush"
+          },
+          {
+            "text": "Then the candle over my head went out. And every candle in the Great Hall went out with it.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Pitch darkness. A hundred kids screaming at once.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending"
+          }
+        ],
+        "captionMerge": [
+          [
+            "Two hundred",
+            "200"
+          ]
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "extras": 4,
+          "id": "s01"
+        },
+        {
+          "at": "on your first night",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "push"
+          },
+          "crowd": {
+            "n": 10,
+            "where": "sides",
+            "face": "wow",
+            "do": "idle"
+          },
+          "id": "s02"
+        },
+        {
+          "at": "a candle floats",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "wow",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "candle",
+              "on": "folk1",
+              "part": "above",
+              "color": "#ffd23f",
+              "size": 0.45
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "height": "low"
+          },
+          "id": "s03"
+        },
+        {
+          "at": "its flame",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "folk1",
+              "part": "above",
+              "color": "#ffd23f",
+              "size": 0.45
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s04"
+        },
+        {
+          "at": "Gold flame",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "bram",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "bram",
+              "part": "above",
+              "color": "#ffd23f",
+              "size": 0.45
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s05"
+        },
+        {
+          "at": "Rank A",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "bram",
+              "at": "center",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "bram",
+              "part": "above",
+              "color": "#ffd23f",
+              "size": 0.45
+            },
+            {
+              "type": "label",
+              "at": "Rank",
+              "on": "bram",
+              "text": "RANK A"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -10,
+            "move": "push"
+          },
+          "id": "s06"
+        },
+        {
+          "at": "Blue flame",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "center",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "folk2",
+              "part": "above",
+              "color": "#4aa8ff",
+              "size": 0.45
+            },
+            {
+              "type": "label",
+              "at": "Rank",
+              "on": "folk2",
+              "text": "RANK C"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s07"
+        },
+        {
+          "at": "A tiny green",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "sad",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "folk3",
+              "part": "above",
+              "color": "#4cd17a",
+              "size": 0.25
+            },
+            {
+              "type": "label",
+              "at": "Rank",
+              "on": "folk3",
+              "text": "RANK E"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s08"
+        },
+        {
+          "at": "a lot of pity",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "cry",
+              "do": "cry"
+            },
+            {
+              "who": "folk4",
+              "at": "right",
+              "face": "sad",
+              "do": "talk",
+              "look": "folk3"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10
+          },
+          "id": "s09"
+        },
+        {
+          "at": "Two hundred years",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "young",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "white",
+              "on": "young",
+              "part": "above",
+              "color": "#ffffff",
+              "size": 0.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 10,
+            "height": "low"
+          },
+          "look": "flashback",
+          "id": "s10"
+        },
+        {
+          "at": "set the ceiling",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "young",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "young",
+              "part": "above",
+              "color": "#ffffff",
+              "size": 0.6
+            },
+            {
+              "type": "fire",
+              "at": "ceiling",
+              "on": [
+                0,
+                9,
+                -2
+              ],
+              "size": 2.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "look": "flashback",
+          "id": "s11"
+        },
+        {
+          "at": "That kid became",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "center",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "aura",
+              "at": "Quill",
+              "on": "quill",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s12"
+        },
+        {
+          "at": "So first-years",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "left",
+              "face": "sheepish",
+              "do": "bow"
+            },
+            {
+              "who": "folk6",
+              "at": "right",
+              "face": "sheepish",
+              "do": "bow"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s13"
+        },
+        {
+          "at": "Nobody wants",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "center",
+              "face": "worried",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s14"
+        },
+        {
+          "at": "brags",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk7",
+              "at": "center",
+              "face": "smug",
+              "do": "hips",
+              "then": [
+                {
+                  "at": "green",
+                  "face": "sad",
+                  "do": "shrug"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "green",
+              "on": "folk7",
+              "part": "above",
+              "color": "#4cd17a",
+              "size": 0.25
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s15"
+        },
+        {
+          "at": "And me",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 10,
+            "where": "sides",
+            "face": "wow",
+            "do": "idle"
+          },
+          "id": "s16"
+        },
+        {
+          "at": "not even supposed",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s17"
+        },
+        {
+          "at": "Last week",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "idle",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "props": [
+            {
+              "id": "let",
+              "kind": "paper",
+              "at": [
+                -3.5,
+                0.5
+              ],
+              "y": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "chased",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "move": "follow"
+          },
+          "id": "s18"
+        },
+        {
+          "at": "No stamp",
+          "place": "street",
+          "cast": [],
+          "props": [
+            {
+              "id": "let",
+              "kind": "paper",
+              "at": [
+                0,
+                1
+              ],
+              "y": 1.4,
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "stamp",
+              "on": "prop:let",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:let"
+          },
+          "id": "s19"
+        },
+        {
+          "at": "No sender",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s20"
+        },
+        {
+          "at": "Just my name",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "me",
+              "dy": -0.3
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "name",
+              "on": "me",
+              "part": "hand",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s21"
+        },
+        {
+          "at": "Brightspire",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "look"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -10,
+            "move": "pull"
+          },
+          "whoosh": true,
+          "id": "s22"
+        },
+        {
+          "at": "So here I am",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "meh",
+            "do": "idle"
+          },
+          "id": "s23"
+        },
+        {
+          "at": "kids in robes",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk8",
+              "at": "front",
+              "face": "meh",
+              "do": "idle",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "left",
+              "face": "sheepish",
+              "do": "idle"
+            },
+            {
+              "who": "folk9",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s24"
+        },
+        {
+          "at": "I'm in a hoodie",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "id": "s25"
+        },
+        {
+          "at": "Hi I'm Mira",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "left",
+              "face": "worried",
+              "do": "wave",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "smile",
+              "do": "idle",
+              "look": "mira"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s26"
+        },
+        {
+          "at": "Do you also",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "worried",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -10,
+            "move": "push"
+          },
+          "id": "s27"
+        },
+        {
+          "at": "Only since",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "shrug",
+              "look": "mira"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 25
+          },
+          "id": "s28"
+        },
+        {
+          "at": "The candles came",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "candles",
+              "on": [
+                0,
+                6,
+                0
+              ],
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "crowd": {
+            "n": 10,
+            "where": "sides",
+            "face": "wow",
+            "do": "idle"
+          },
+          "id": "s29"
+        },
+        {
+          "at": "A tall boy",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "bram",
+              "at": "center",
+              "face": "proud",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "gold",
+              "on": "bram",
+              "part": "above",
+              "color": "#ffd23f",
+              "size": 0.45
+            },
+            {
+              "type": "label",
+              "at": "gold",
+              "on": "bram",
+              "text": "RANK A"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s30"
+        },
+        {
+          "at": "The hall cheered",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "bram",
+              "at": "center",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "cheered"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "happy",
+            "do": "cheer"
+          },
+          "id": "s31"
+        },
+        {
+          "at": "won a war",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "bram",
+              "at": "center",
+              "face": "smug",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s32"
+        },
+        {
+          "at": "Mira got blue",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "blue",
+              "on": "mira",
+              "part": "above",
+              "color": "#4aa8ff",
+              "size": 0.45
+            },
+            {
+              "type": "label",
+              "at": "blue",
+              "on": "mira",
+              "text": "RANK C"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s33"
+        },
+        {
+          "at": "almost fainted",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "happy",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s34"
+        },
+        {
+          "at": "Blue I'm blue",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "laugh",
+              "do": "jump"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "mira",
+              "part": "above",
+              "color": "#4aa8ff",
+              "size": 0.45
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0
+          },
+          "id": "s35"
+        },
+        {
+          "at": "Is blue good",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "left",
+              "face": "worried",
+              "do": "shrug",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "smile",
+              "do": "nod",
+              "look": "mira"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25
+          },
+          "id": "s36"
+        },
+        {
+          "at": "Then the last candle",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "candle",
+              "on": "me",
+              "part": "above",
+              "color": "#ffffff",
+              "size": 0.3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s37"
+        },
+        {
+          "at": "Over me",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "above",
+              "color": "#ffffff",
+              "size": 0.3
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s38"
+        },
+        {
+          "at": "Let us see",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "center",
+              "face": "smile",
+              "do": "talk",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s39"
+        },
+        {
+          "at": "It hovered",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "above",
+              "color": "#ffffff",
+              "size": 0.25
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s40"
+        },
+        {
+          "at": "It flickered",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "flickered",
+              "on": "me",
+              "part": "above",
+              "color": "#ffffff"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s41"
+        },
+        {
+          "at": "leaned in",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "push"
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "wow",
+            "do": "look"
+          },
+          "id": "s42"
+        },
+        {
+          "at": "went out",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "out",
+              "on": "me",
+              "part": "above",
+              "color": "#444444"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s43"
+        },
+        {
+          "at": "every candle",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "fx": [
+            {
+              "type": "dark",
+              "at": "every",
+              "dur": 1.4
+            },
+            {
+              "type": "shake",
+              "at": "out"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "scared",
+            "do": "shock"
+          },
+          "id": "s44"
+        },
+        {
+          "at": "Pitch darkness",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared"
+            },
+            {
+              "who": "mira",
+              "at": "right",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "fx": [
+            {
+              "type": "dark",
+              "at": "Pitch",
+              "dur": 1.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s45"
+        },
+        {
+          "at": "screaming",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "screaming"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "move": "shake"
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "scared",
+            "do": "scared"
+          },
+          "id": "s46"
+        },
+        {
+          "at": "Want part two",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s47"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 2,
+      "story": {
+        "title": "At this academy, a candle decides your rank",
+        "rule": "At this academy, on your first night, a candle floats down over your head, and its flame shows your rank.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "quill": {
+            "build": "adult",
+            "shirt": "#6b4326",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#4a2c18",
+            "shoes": "#2a1a10",
+            "skin": "#e0ac69",
+            "hair": "bald",
+            "hairColor": "#d8d8d8",
+            "hat": "wizard",
+            "hatColor": "#6b1f1f",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#6b1f1f",
+            "capeColor": "#8a2a2a",
+            "faceStyle": {
+              "mustache": "#e8e8e8",
+              "glasses": "#222222"
+            }
+          },
+          "mira": {
+            "build": "kid",
+            "shirt": "#f4f4f4",
+            "front": "dress",
+            "frontAcc": "#4cd17a",
+            "pants": "#2e8b57",
+            "shoes": "#ffffff",
+            "skin": "#ffdbac",
+            "hair": "pony",
+            "hairColor": "#c0392b",
+            "extras": [
+              "cape"
+            ],
+            "capeColor": "#4cd17a"
+          },
+          "bram": {
+            "build": "kid",
+            "shirt": "#1d3557",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#14213d",
+            "shoes": "#111111",
+            "skin": "#e0ac69",
+            "hair": "short",
+            "hairColor": "#d9a441",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#1d3557"
+          },
+          "cinda": {
+            "build": "kid",
+            "shirt": "#e85d04",
+            "front": "dress",
+            "frontAcc": "#ffba08",
+            "pants": "#9d0208",
+            "shoes": "#3a0a0a",
+            "skin": "#8d5524",
+            "hair": "curly",
+            "hairColor": "#1a0f0a",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#9d0208"
+          },
+          "pref1": {
+            "build": "adult",
+            "shirt": "#2d6a4f",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#1b4332",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#222222",
+            "hat": "wizard",
+            "hatColor": "#2d6a4f",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#2d6a4f"
+          },
+          "pref2": {
+            "build": "adult",
+            "shirt": "#2d6a4f",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#1b4332",
+            "shoes": "#111111",
+            "skin": "#c68642",
+            "hair": "bun",
+            "hairColor": "#6b3e26",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#2d6a4f"
+          },
+          "young": {
+            "build": "kid",
+            "shirt": "#6b1f1f",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#4a2c18",
+            "shoes": "#2a1a10",
+            "skin": "#e0ac69",
+            "hair": "short",
+            "hairColor": "#6b4326",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#6b1f1f"
+          }
+        },
+        "voices": {
+          "quill": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": -10,
+            "pitch": -12
+          },
+          "mira": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "rate": 6,
+            "pitch": 8
+          },
+          "bram": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "+14Hz",
+            "rate": "+6%"
+          }
+        },
+        "music": "calm",
+        "tail": 1.2,
+        "paragraphs": [
+          {
+            "text": "Previously, at this academy, my rank candle went out, and it took every light in the Great Hall with it.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So now a hundred first-years were stuck in the dark. And they knew whose fault it was.",
+            "mood": "trouble"
+          },
+          {
+            "text": "It's the hoodie kid! He broke the candles!",
+            "mood": "trouble",
+            "speaker": "bram",
+            "emotion": "angry"
+          },
+          {
+            "text": "The prefects tried a spell. Their light died in their hands.",
+            "mood": "trouble"
+          },
+          {
+            "text": "A fire girl tried to light the candles. Her flames went grey and fell like ash.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Even Headmaster Quill raised his hands. A golden glow. Then nothing.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Curious. Very curious.",
+            "mood": "hush",
+            "speaker": "quill",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Then I saw it. Through my glasses, on the dead candle above me, tiny glowing letters.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Everyone else saw plain wax. I read the words out loud.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Light only for the one who asks.",
+            "mood": "wonder",
+            "speaker": "me",
+            "emotion": "whisper"
+          },
+          {
+            "text": "Asks? Asks what? The others ordered their candles. They demanded. Nobody had asked.",
+            "mood": "light"
+          },
+          {
+            "text": "So I cleared my throat and looked up.",
+            "mood": "hush"
+          },
+          {
+            "text": "Excuse me. Could you please light up?",
+            "mood": "hush",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Silence. Then a tiny flame. Then the next candle. Then the next. The whole hall blazed gold.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Every single kid cheered. Then they all looked at my candle.",
+            "mood": "playful"
+          },
+          {
+            "text": "A tiny grey flame. Rank F. The lowest rank there is.",
+            "mood": "playful"
+          },
+          {
+            "text": "At least you're polite.",
+            "mood": "playful",
+            "speaker": "mira",
+            "emotion": "happy"
+          },
+          {
+            "text": "Quill looked at me for a long time. Then he looked at my glasses.",
+            "mood": "hush"
+          },
+          {
+            "text": "Rank F. And such interesting glasses.",
+            "mood": "hush",
+            "speaker": "quill"
+          },
+          {
+            "text": "Follow for more towns. And say please to your candles.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "above",
+              "color": "#ffffff",
+              "size": 0.3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "went out",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "out",
+              "on": "me",
+              "part": "above",
+              "color": "#444444"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "every light",
+          "place": "hall",
+          "cast": [],
+          "fx": [
+            {
+              "type": "dark",
+              "at": "every",
+              "dur": 1.0
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "look": "flashback",
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "scared",
+            "do": "shock"
+          },
+          "id": "s03"
+        },
+        {
+          "at": "So now",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "dark",
+              "at": "dark",
+              "dur": 0.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "scared",
+            "do": "scared"
+          },
+          "id": "s04"
+        },
+        {
+          "at": "whose fault",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "angry",
+            "do": "point"
+          },
+          "id": "s05"
+        },
+        {
+          "at": "It's the hoodie kid",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "bram",
+              "at": "center",
+              "face": "angry",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s06"
+        },
+        {
+          "at": "He broke",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s07"
+        },
+        {
+          "at": "The prefects",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "pref1",
+              "at": "left",
+              "face": "determined",
+              "do": "cast"
+            },
+            {
+              "who": "pref2",
+              "at": "right",
+              "face": "determined",
+              "do": "cast"
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "spell",
+              "on": "pref1",
+              "color": "#ffffff"
+            },
+            {
+              "type": "orb",
+              "at": "spell",
+              "on": "pref2",
+              "color": "#ffffff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s08"
+        },
+        {
+          "at": "Their light died",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "pref1",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "died",
+              "on": "pref1",
+              "part": "hand",
+              "color": "#555555"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s09"
+        },
+        {
+          "at": "A fire girl",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "cinda",
+              "at": "center",
+              "face": "determined",
+              "do": "cast"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "light",
+              "on": "cinda",
+              "part": "hand"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s10"
+        },
+        {
+          "at": "went grey",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "cinda",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "grey",
+              "on": "cinda",
+              "part": "hand",
+              "color": "#a0a0a0"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s11"
+        },
+        {
+          "at": "fell like ash",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "cinda",
+              "at": "center",
+              "face": "sad",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "ash",
+              "on": "cinda",
+              "part": "feet",
+              "color": "#a0a0a0"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "id": "s12"
+        },
+        {
+          "at": "Even Headmaster",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "center",
+              "face": "determined",
+              "do": "castUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "aura",
+              "at": "raised",
+              "on": "quill",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s13"
+        },
+        {
+          "at": "A golden glow",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "center",
+              "face": "determined",
+              "do": "castUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "pillar",
+              "at": "golden",
+              "on": "quill",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s14"
+        },
+        {
+          "at": "Then nothing",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "nothing",
+              "on": "quill",
+              "part": "hand",
+              "color": "#a0a0a0"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s15"
+        },
+        {
+          "at": "Curious",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "center",
+              "face": "meh",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s16"
+        },
+        {
+          "at": "Then I saw it",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "saw",
+              "on": "me",
+              "part": "face",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s17"
+        },
+        {
+          "at": "on the dead candle",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "glowing letters",
+              "on": "me",
+              "text": "LIGHT ONLY FOR THE ONE WHO ASKS"
+            },
+            {
+              "type": "twinkle",
+              "at": "glowing",
+              "on": "me",
+              "part": "above",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "height": "low"
+          },
+          "id": "s18"
+        },
+        {
+          "at": "Everyone else saw",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "left",
+              "face": "meh",
+              "do": "shrug"
+            },
+            {
+              "who": "bram",
+              "at": "right",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s19"
+        },
+        {
+          "at": "I read the words",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10
+          },
+          "id": "s20"
+        },
+        {
+          "at": "Light only for",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Light",
+              "on": "me",
+              "part": "face",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s21"
+        },
+        {
+          "at": "Asks",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s22"
+        },
+        {
+          "at": "The others ordered",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "pref1",
+              "at": "left",
+              "face": "angry",
+              "do": "point"
+            },
+            {
+              "who": "pref2",
+              "at": "right",
+              "face": "angry",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s23"
+        },
+        {
+          "at": "They demanded",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "cinda",
+              "at": "center",
+              "face": "shout",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s24"
+        },
+        {
+          "at": "Nobody had asked",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "id": "s25"
+        },
+        {
+          "at": "cleared my throat",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "cough"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "id": "s26"
+        },
+        {
+          "at": "looked up",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "look"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "high"
+          },
+          "id": "s27"
+        },
+        {
+          "at": "Excuse me",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -10,
+            "move": "push"
+          },
+          "id": "s28"
+        },
+        {
+          "at": "Could you please",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15
+          },
+          "id": "s29"
+        },
+        {
+          "at": "Silence",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "meh",
+            "do": "idle"
+          },
+          "id": "s30"
+        },
+        {
+          "at": "a tiny flame",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "tiny",
+              "on": "me",
+              "part": "above",
+              "color": "#a0a0a0",
+              "size": 0.25
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s31"
+        },
+        {
+          "at": "the next candle",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "next",
+              "on": "mira",
+              "part": "above",
+              "color": "#4aa8ff",
+              "size": 0.45
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s32"
+        },
+        {
+          "at": "Then the next",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "bram",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "next",
+              "on": "bram",
+              "part": "above",
+              "color": "#ffd23f",
+              "size": 0.45
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "nth": 0,
+          "id": "s33"
+        },
+        {
+          "at": "blazed gold",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "blazed",
+              "on": [
+                0,
+                6,
+                0
+              ],
+              "color": "#ffd23f"
+            },
+            {
+              "type": "flash",
+              "at": "blazed"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "whoosh": true,
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "wow",
+            "do": "cheer"
+          },
+          "id": "s34"
+        },
+        {
+          "at": "Every single kid",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "cheered"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "happy",
+            "do": "cheer"
+          },
+          "id": "s35"
+        },
+        {
+          "at": "looked at my candle",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "meh",
+            "do": "idle"
+          },
+          "id": "s36"
+        },
+        {
+          "at": "A tiny grey flame",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "above",
+              "color": "#a0a0a0",
+              "size": 0.25
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 10,
+            "move": "push"
+          },
+          "id": "s37"
+        },
+        {
+          "at": "Rank F",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "above",
+              "color": "#a0a0a0",
+              "size": 0.25
+            },
+            {
+              "type": "label",
+              "at": "Rank",
+              "on": "me",
+              "text": "RANK F"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s38"
+        },
+        {
+          "at": "The lowest rank",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "bram",
+              "at": "center",
+              "face": "laugh",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "laugh",
+            "do": "laugh"
+          },
+          "id": "s39"
+        },
+        {
+          "at": "At least you're polite",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "left",
+              "face": "happy",
+              "do": "talk",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "mira"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s40"
+        },
+        {
+          "at": "Quill looked at me",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "left",
+              "face": "meh",
+              "do": "idle",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "worried",
+              "do": "idle",
+              "look": "quill"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s41"
+        },
+        {
+          "at": "at my glasses",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "glasses",
+              "on": "me",
+              "part": "face",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s42"
+        },
+        {
+          "at": "Rank F And such",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "center",
+              "face": "smile",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s43"
+        },
+        {
+          "at": "interesting glasses",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "center",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -10
+          },
+          "id": "s44"
+        },
+        {
+          "at": "Follow for more",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s45"
+        },
+        {
+          "at": "say please",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "bow"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "me",
+              "part": "above",
+              "color": "#a0a0a0",
+              "size": 0.25
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s46"
+        }
+      ]
+    }
+  ]
+}
