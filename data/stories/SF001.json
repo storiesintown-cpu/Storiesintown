@@ -20,24 +20,24 @@
     "cast": {
      "val": {
       "build": "tall",
-      "shirt": "#3b2a8a",
+      "shirt": "#1f7a8c",
       "front": "suit",
       "frontAcc": "#e2b33c",
-      "pants": "#2b1f6a",
-      "shoes": "#1a1430",
+      "pants": "#145566",
+      "shoes": "#0e2a33",
       "skin": "#f1c27d",
-      "hair": "long",
-      "hairColor": "#e8e8f0",
+      "hair": "fringe",
+      "hairColor": "#9fd0ff",
       "hat": "wizard",
-      "hatColor": "#3b2a8a",
+      "hatColor": "#1f7a8c",
       "hatAcc": "#e2b33c",
       "extras": [
        "robe",
        "mantle"
       ],
-      "robeColor": "#3b2a8a",
+      "robeColor": "#1f7a8c",
       "robeAcc": "#e2b33c",
-      "capeColor": "#5a3ac0",
+      "capeColor": "#3fb7c9",
       "faceStyle": {
        "glasses": "#e2b33c"
       }

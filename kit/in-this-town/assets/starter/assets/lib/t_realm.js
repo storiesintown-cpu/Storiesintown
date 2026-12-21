@@ -294,7 +294,7 @@
   };
   C.phoenix = (g, o) => {
     const col = o.color || "#ff6a10", m = M(col, { e: col, ei: 1.2, r: 0.5 }), body = T.group(g, 0, 6, 0);
-    box(body, 1.6, 1.6, 3, m, 0, 0, 0, 0.5); const head = box(body, 1.2, 1.2, 1.2, m, 0, 0.8, 1.6, 0.4); head.add(T.mesh(new THREE.ConeGeometry(0.3, 0.9, 4), M("#ffd23f"), 0, -0.1, 0.9)).rotation.x = Math.PI / 2;
+    box(body, 1.6, 1.6, 3, m, 0, 0, 0, 0.5); const head = box(body, 1.2, 1.2, 1.2, m, 0, 0.8, 1.6, 0.4); { const bk = T.mesh(new THREE.ConeGeometry(0.3, 0.9, 4), M("#ffd23f"), 0, -0.1, 0.9); bk.rotation.x = Math.PI / 2; head.add(bk); }
     eyes(head, "#ffffff", 0, 0.2, 0.62, 0.16, 3);
     const wings = []; for (const sx of [-1, 1]) { const w = T.group(body, sx * 0.8, 0.3, 0); for (let k = 0; k < 4; k++) box(w, 1.6, 0.25, 1.4 - k * 0.2, M(k % 2 ? "#ffd23f" : col, { e: k % 2 ? "#ffb000" : col, ei: 1.5 }), sx * (0.9 + k * 1.4), 0, -k * 0.3, 0.1); wings.push([w, sx]); }
     const tail = T.group(body, 0, 0, -1.6); for (let k = 0; k < 3; k++) { const f = box(tail, 0.4, 0.2, 3.5, M("#ffd23f", { e: "#ff9000", ei: 1.8 }), (k - 1) * 0.5, 0, -1.6, 0.05); f.rotation.y = (k - 1) * 0.3; }
@@ -324,11 +324,26 @@
     for (const sx of [-1, 1]) face.add(T.mesh(T.box(0.35, 0.55, 0.05), M("#111"), sx * 0.55, 0.2, 0));
     T.animate(g, (t) => { const k = Math.abs(Math.sin(t * 3)); b.scale.set(1 + 0.12 * (1 - k), 0.85 + 0.25 * k, 1 + 0.12 * (1 - k)); b.position.y = 1.3 * b.scale.y + (o.hop ? 2 * k : 0); });
   };
-  C.owl = (g, o) => {
-    const col = o.color || "#8a6a4a", m = M(col, { r: 0.8 }), body = T.group(g, 0, 0, 0);
-    box(body, 1.4, 1.8, 1.2, m, 0, 0.9, 0, 0.4); const head = box(body, 1.4, 1.1, 1.2, m, 0, 2.2, 0, 0.35);
-    for (const sx of [-1, 1]) { head.add(T.mesh(T.cyl(0.3, 0.3, 0.1, 14), M("#fff6d0"), sx * 0.33, 0.05, 0.62)).rotation.x = Math.PI / 2; head.add(T.mesh(T.cyl(0.14, 0.14, 0.12, 12), M("#ffb000", { e: "#ff9000", ei: 0.8 }), sx * 0.33, 0.05, 0.66)).rotation.x = Math.PI / 2; head.add(T.mesh(new THREE.ConeGeometry(0.15, 0.4, 4), m, sx * 0.5, 0.65, 0)); }
-    T.animate(g, (t) => { head.rotation.y = 0.5 * Math.sin(t * 0.7); });
+  C.owl = (g, o) => {   // round body, big flat face disc with two huge eyes, ear tufts, folded wings, feet on the ground
+    const col = o.color || "#8a6a4a", m = M(col, { r: 0.8 }), dark = M(o.color2 || "#5a4030", { r: 0.85 }), light = M("#e8d8b8", { r: 0.9 });
+    const body = T.group(g, 0, 0, 0);
+    const torso = T.mesh(T.sph(1, 14, 10), m, 0, 1.25, 0); torso.scale.set(1.0, 1.25, 0.9); body.add(torso);
+    const chest = T.mesh(T.sph(1, 12, 8), light, 0, 1.1, 0.42); chest.scale.set(0.7, 0.9, 0.55); body.add(chest);
+    for (let k = 0; k < 3; k++) for (const sx of [-1, 0, 1]) { const v = T.mesh(new THREE.ConeGeometry(0.07, 0.16, 3), dark, sx * 0.22 + (k % 2) * 0.11, 1.45 - k * 0.3, 0.92); v.rotation.x = Math.PI; body.add(v); }
+    for (const sx of [-1, 1]) { const w = T.mesh(T.sph(1, 10, 8), dark, sx * 0.88, 1.2, -0.05); w.scale.set(0.28, 0.95, 0.7); w.rotation.z = sx * 0.12; body.add(w);
+      for (const k of [-1, 0, 1]) body.add(T.mesh(T.box(0.1, 0.22, 0.3), M("#d8a020"), sx * 0.3 + k * 0.1, 0.08, 0.5)); }
+    const head = T.group(body, 0, 2.55, 0);
+    const hd = T.mesh(T.sph(1, 14, 10), m, 0, 0, 0); hd.scale.set(0.95, 0.8, 0.85); head.add(hd);
+    const face = T.mesh(T.sph(1, 14, 10), light, 0, -0.02, 0.45); face.scale.set(0.82, 0.62, 0.42); head.add(face);
+    for (const sx of [-1, 1]) {
+      const ring = T.mesh(T.cyl(0.33, 0.33, 0.08, 18), M("#5a4030"), sx * 0.36, 0.05, 0.84); ring.rotation.x = Math.PI / 2; head.add(ring);
+      const iris = T.mesh(T.cyl(0.26, 0.26, 0.1, 18), M("#ffb000", { e: "#ff9000", ei: 0.7 }), sx * 0.36, 0.05, 0.88); iris.rotation.x = Math.PI / 2; head.add(iris);
+      const pup = T.mesh(T.cyl(0.13, 0.13, 0.1, 14), M("#111111"), sx * 0.36, 0.05, 0.93); pup.rotation.x = Math.PI / 2; head.add(pup);
+      head.add(T.mesh(T.sph(0.04, 6, 4), M("#ffffff", { e: "#ffffff", ei: 1 }), sx * 0.36 + 0.06, 0.12, 0.99));
+      const tuft = T.mesh(new THREE.ConeGeometry(0.2, 0.6, 4), dark, sx * 0.6, 0.7, 0.05); tuft.rotation.z = -sx * 0.45; head.add(tuft);
+    }
+    const beak = T.mesh(new THREE.ConeGeometry(0.11, 0.3, 4), M("#d8a020"), 0, -0.22, 0.95); beak.rotation.x = Math.PI * 0.62; head.add(beak);
+    T.animate(g, (t) => { const k = t % 6; head.rotation.y = k < 4 ? 0 : 0.6 * Math.sin((k - 4) * Math.PI); head.rotation.z = 0.06 * Math.sin(t * 1.3); body.position.y = 0.03 * Math.sin(t * 2); });
   };
   C.spider = (g, o) => {
     const col = o.color || "#2a2030", m = M(col, { r: 0.7 }), body = T.group(g, 0, 2.4, 0);
