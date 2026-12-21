@@ -423,7 +423,7 @@
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 6,
+  "episodes_in_book": 7,
   "last_milestone": null,
   "shown": [
    {
@@ -440,11 +440,19 @@
     "story": "S0051",
     "thread": "Val the Mage",
     "detail": "Hoodie reads the hidden second line of the duel rule on the arena barrier (hat in the sand = one point) and scores the first point ever on Val; Val remembers."
+   },
+   {
+    "story": "S0053",
+    "thread": "Nonna",
+    "detail": "Nonna's bread recipe card (from her old drawer) has a silver line only the lenses can read (\"think of them, not of the bread\") and a tiny drawing of round glasses; Mum says the bread tastes like Nonna's. Nonna only mentioned."
    }
   ],
   "open_threads": [
    "magic leaking into the Town",
-   "the Seeing Lenses"
+   "the Seeing Lenses",
+   "Val remembers the lost point",
+   "Nonna's recipe card and the drawing of glasses",
+   "Quill noticed the glasses"
   ],
   "note": "Read writer/saga.md. After each story append to 'shown' {story, thread, detail}; set last_milestone when one is reached; move book when its last milestone is done."
  }

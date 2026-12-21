@@ -1,0 +1,1432 @@
+{
+  "id": "S0053",
+  "engine": "kit",
+  "rule": "In this town, bread only rises if you bake it for someone you love.",
+  "title": "In this town, bread only rises for someone you love",
+  "description": "Bake for yourself and you get a flat brick. I baked for my mum with my grandmother's recipe, and it had a line only my glasses could read.",
+  "hashtags": [
+    "#baking",
+    "#bread",
+    "#grandma",
+    "#birthday",
+    "#wholesome",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In this town, bread only rises for someone you love",
+        "rule": "In this town, bread only rises if you bake it for someone you love.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "mum": {
+            "build": "adult",
+            "shirt": "#4a7ab0",
+            "front": "dress",
+            "frontAcc": "#ffffff",
+            "pants": "#2a4a70",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#5a3a1a",
+            "faceStyle": {
+              "blush": 1
+            }
+          }
+        },
+        "voices": {
+          "baker": {
+            "name": "en-AU-WilliamMultilingualNeural"
+          },
+          "mum": {
+            "name": "en-US-EmmaMultilingualNeural"
+          }
+        },
+        "music": "calm",
+        "tail": 1.2,
+        "paragraphs": [
+          {
+            "text": "In this town, bread only rises if you bake it for someone you love.",
+            "mood": "love"
+          },
+          {
+            "text": "For your mum? Fluffy. Your best friend? Golden. Yourself? A sad, flat brick.",
+            "mood": "playful"
+          },
+          {
+            "text": "Once, a baker baked for the whole town at once. They had to build the bakery around the loaf.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So nobody here lies about their feelings. The bread will tell.",
+            "mood": "playful"
+          },
+          {
+            "text": "And me? I've never baked anything. I once burned water.",
+            "mood": "light"
+          },
+          {
+            "text": "On Sunday it was Mum's birthday. In Nonna's old drawer, I found her recipe card. Flour, water, salt, and one line I couldn't read.",
+            "mood": "wonder"
+          },
+          {
+            "text": "I tried anyway. First loaf: flat. Second loaf: flatter. Third loaf caught fire.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Why won't you rise?",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "sad"
+          },
+          {
+            "text": "The baker next door leaned over the fence.",
+            "mood": "light"
+          },
+          {
+            "text": "Who are you baking it for, kid?",
+            "mood": "light",
+            "speaker": "baker"
+          },
+          {
+            "text": "My mum. Obviously.",
+            "mood": "light",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Then stop staring at the card.",
+            "mood": "light",
+            "speaker": "baker",
+            "emotion": "happy"
+          },
+          {
+            "text": "That's when the card started to glow. Through my glasses, the line I couldn't read appeared, in curly silver letters.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Knead it while you think of them. Not of the bread.",
+            "mood": "wonder",
+            "emotion": "whisper"
+          },
+          {
+            "text": "So I thought of my mum. Her terrible singing. How she hums while she reads.",
+            "mood": "love"
+          },
+          {
+            "text": "And the dough began to rise. And rise. Hearts floated out of the oven.",
+            "mood": "love"
+          },
+          {
+            "text": "Mum took one bite and went very quiet.",
+            "mood": "love"
+          },
+          {
+            "text": "It tastes like Nonna's.",
+            "mood": "love",
+            "speaker": "mum",
+            "emotion": "sad"
+          },
+          {
+            "text": "Later, at the bottom of the card, in the same silver ink, I found a tiny drawing. Round glasses. Like mine.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Follow for more towns. And call your grandma.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "extras": 4,
+          "id": "s01"
+        },
+        {
+          "at": "bread only rises",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "happy",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "s": 1,
+              "at": [
+                1.4,
+                0.6
+              ],
+              "y": 1.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "grow",
+              "at": "rises",
+              "on": "prop:lf",
+              "amount": 1.6,
+              "dur": 1
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "id": "s02"
+        },
+        {
+          "at": "someone you love",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "counter",
+              "face": "love",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "love",
+              "on": "baker"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s03"
+        },
+        {
+          "at": "For your mum",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "table",
+              "face": "happy",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "s": 1,
+              "at": [
+                1.3,
+                0.8
+              ],
+              "y": 1.1
+            }
+          ],
+          "fx": [
+            {
+              "type": "grow",
+              "at": "mum",
+              "on": "prop:lf",
+              "amount": 1.6,
+              "dur": 0.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s04"
+        },
+        {
+          "at": "Fluffy",
+          "place": "kitchen",
+          "cast": [],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "s": 1.6,
+              "at": [
+                0,
+                1
+              ],
+              "y": 1,
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "Fluffy",
+              "on": "prop:lf",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:lf"
+          },
+          "id": "s05"
+        },
+        {
+          "at": "Your best friend",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "left",
+              "face": "happy",
+              "do": "present",
+              "look": "folk3"
+            },
+            {
+              "who": "folk3",
+              "at": "right",
+              "face": "love",
+              "do": "clap",
+              "look": "folk2"
+            }
+          ],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "s": 1.3,
+              "at": [
+                0,
+                1.2
+              ],
+              "y": 1.1
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Golden",
+              "on": "prop:lf",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s06"
+        },
+        {
+          "at": "Yourself",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "sad",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s07"
+        },
+        {
+          "at": "flat brick",
+          "place": "kitchen",
+          "cast": [],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "s": 0.8,
+              "at": [
+                0,
+                1
+              ],
+              "y": 1,
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "shrink",
+              "at": "flat",
+              "on": "prop:lf",
+              "amount": 0.5,
+              "dur": 0.5
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "on": "prop:lf"
+          },
+          "sfx": [
+            {
+              "at": "brick",
+              "s": "womp"
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "Once a baker",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "farLeft",
+              "face": "proud",
+              "do": "hips",
+              "then": [
+                {
+                  "at": "whole",
+                  "face": "wow",
+                  "do": "present"
+                }
+              ]
+            }
+          ],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "s": 4,
+              "at": [
+                4,
+                -7
+              ]
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "look": "flashback",
+          "id": "s09"
+        },
+        {
+          "at": "build the bakery around",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "left",
+              "face": "determined",
+              "do": "carry"
+            },
+            {
+              "who": "folk6",
+              "at": "right",
+              "face": "happy",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "ladder",
+              "at": [
+                0,
+                -1
+              ]
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "look": "flashback",
+          "id": "s10"
+        },
+        {
+          "at": "So nobody here lies",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk7",
+              "at": "center",
+              "face": "sheepish",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "s": 0.7,
+              "at": [
+                1.2,
+                0.8
+              ],
+              "y": 1.1
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s11"
+        },
+        {
+          "at": "The bread will tell",
+          "place": "plaza",
+          "cast": [],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "s": 0.7,
+              "at": [
+                0,
+                1
+              ],
+              "y": 1,
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "exclaim",
+              "at": "tell",
+              "on": "prop:lf"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 10,
+            "move": "push",
+            "on": "prop:lf"
+          },
+          "id": "s12"
+        },
+        {
+          "at": "And me",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "id": "s13"
+        },
+        {
+          "at": "burned water",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "table",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "id": "cp",
+              "kind": "cup",
+              "at": [
+                2,
+                0
+              ],
+              "y": 1.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "burned",
+              "on": "prop:cp",
+              "color": "#555555"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s14"
+        },
+        {
+          "at": "Mum's birthday",
+          "place": "living",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "sofa",
+              "face": "happy",
+              "do": "sit"
+            }
+          ],
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "birthday"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s15"
+        },
+        {
+          "at": "Nonna's old drawer",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "desk",
+              "face": "wow",
+              "do": "hold"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "drawer",
+              "on": "me",
+              "part": "hand",
+              "color": "#dfe8ff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s16"
+        },
+        {
+          "at": "her recipe card",
+          "place": "bedroom",
+          "cast": [],
+          "props": [
+            {
+              "id": "card",
+              "kind": "paper",
+              "at": [
+                0,
+                1
+              ],
+              "y": 1,
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "card",
+              "on": "prop:card",
+              "color": "#dfe8ff"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:card"
+          },
+          "id": "s17"
+        },
+        {
+          "at": "one line I couldn't",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s18"
+        },
+        {
+          "at": "I tried anyway",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "table",
+              "face": "determined",
+              "do": "rub"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s19"
+        },
+        {
+          "at": "First loaf flat",
+          "place": "kitchen",
+          "cast": [],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "s": 0.6,
+              "at": [
+                0,
+                1
+              ],
+              "y": 1,
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "on": "prop:lf"
+          },
+          "sfx": [
+            {
+              "at": "flat",
+              "s": "womp"
+            }
+          ],
+          "id": "s20"
+        },
+        {
+          "at": "Second loaf flatter",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "table",
+              "face": "sad",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s21"
+        },
+        {
+          "at": "Third loaf caught fire",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "table",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": [
+                2.2,
+                1.4,
+                -1
+              ],
+              "size": 1.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "id": "s22"
+        },
+        {
+          "at": "Why won't you rise",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s23"
+        },
+        {
+          "at": "The baker next door",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s24"
+        },
+        {
+          "at": "Who are you baking",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "smile",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "id": "s25"
+        },
+        {
+          "at": "My mum Obviously",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s26"
+        },
+        {
+          "at": "Then stop staring",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "smug",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s27"
+        },
+        {
+          "at": "the card started to glow",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "me",
+              "dy": -0.3
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glow",
+              "on": "me",
+              "part": "hand",
+              "color": "#dfe8ff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s28"
+        },
+        {
+          "at": "Through my glasses",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glasses",
+              "on": "me",
+              "part": "face",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s29"
+        },
+        {
+          "at": "curly silver letters",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "silver",
+              "on": "me",
+              "part": "above",
+              "color": "#dfe8ff"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s30"
+        },
+        {
+          "at": "Knead it while",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "wow",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Knead",
+              "on": [
+                0,
+                5.2,
+                -1
+              ],
+              "text": "THINK OF THEM, NOT OF THE BREAD"
+            },
+            {
+              "type": "sparkle",
+              "at": "think",
+              "on": [
+                0,
+                5.2,
+                -1
+              ],
+              "color": "#dfe8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "id": "s31"
+        },
+        {
+          "at": "Not of the bread",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s32"
+        },
+        {
+          "at": "So I thought of my mum",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "table",
+              "face": "love",
+              "do": "rub"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "mum",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s33"
+        },
+        {
+          "at": "terrible singing",
+          "place": "living",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "center",
+              "face": "laugh",
+              "do": "dance"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "singing",
+              "on": "mum"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10
+          },
+          "look": "flashback",
+          "id": "s34"
+        },
+        {
+          "at": "hums while she reads",
+          "place": "living",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "sofa",
+              "face": "smile",
+              "do": "sit"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "hums",
+              "on": "mum"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "look": "flashback",
+          "id": "s35"
+        },
+        {
+          "at": "the dough began to rise",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "s": 0.8,
+              "at": [
+                1.6,
+                -0.6
+              ],
+              "y": 1.3
+            }
+          ],
+          "fx": [
+            {
+              "type": "grow",
+              "at": "rise",
+              "on": "prop:lf",
+              "amount": 2,
+              "dur": 1.5
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s36"
+        },
+        {
+          "at": "And rise",
+          "place": "kitchen",
+          "cast": [],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "s": 1.6,
+              "at": [
+                0,
+                1
+              ],
+              "y": 1,
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "grow",
+              "at": "rise",
+              "on": "prop:lf",
+              "amount": 1.5,
+              "dur": 1
+            },
+            {
+              "type": "sparkle",
+              "at": "rise",
+              "on": "prop:lf",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "height": "low",
+            "on": "prop:lf"
+          },
+          "id": "s37"
+        },
+        {
+          "at": "Hearts floated",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "Hearts",
+              "on": "me",
+              "n": 20
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s38"
+        },
+        {
+          "at": "Mum took one bite",
+          "place": "living",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "left",
+              "face": "happy",
+              "do": "eat"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "worried",
+              "do": "idle",
+              "look": "mum"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s39"
+        },
+        {
+          "at": "very quiet",
+          "place": "living",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "center",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s40"
+        },
+        {
+          "at": "It tastes like",
+          "place": "living",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "center",
+              "face": "love",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "Nonna's",
+              "on": "mum"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -10
+          },
+          "id": "s41"
+        },
+        {
+          "at": "Later",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "desk",
+              "face": "meh",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "sky": "roomNight",
+          "id": "s42"
+        },
+        {
+          "at": "in the same silver ink",
+          "place": "bedroom",
+          "cast": [],
+          "props": [
+            {
+              "id": "card",
+              "kind": "paper",
+              "at": [
+                0,
+                1
+              ],
+              "y": 1,
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "silver",
+              "on": "prop:card",
+              "color": "#dfe8ff"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "move": "push",
+            "on": "prop:card"
+          },
+          "sky": "roomNight",
+          "id": "s43"
+        },
+        {
+          "at": "a tiny drawing",
+          "place": "bedroom",
+          "cast": [],
+          "props": [
+            {
+              "id": "card",
+              "kind": "paper",
+              "at": [
+                0,
+                1
+              ],
+              "y": 1,
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "drawing",
+              "on": "prop:card",
+              "text": "O-O"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "on": "prop:card"
+          },
+          "sky": "roomNight",
+          "id": "s44"
+        },
+        {
+          "at": "Round glasses",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Round",
+              "on": "me",
+              "part": "face",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "roomNight",
+          "id": "s45"
+        },
+        {
+          "at": "Like mine",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "id": "s46"
+        },
+        {
+          "at": "Follow for more",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s47"
+        },
+        {
+          "at": "call your grandma",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "grandma",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s48"
+        }
+      ]
+    }
+  ]
+}
