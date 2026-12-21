@@ -216,6 +216,12 @@
         3
       ],
       "discarded": false
+    },
+    "S0040": {
+      "published": [
+        1
+      ],
+      "discarded": false
     }
   },
   "pending": [
@@ -244,18 +250,6 @@
       "impacts": null
     },
     {
-      "vid": "S0040_p1",
-      "story": "S0040",
-      "part": 1,
-      "seed": 0,
-      "message_id": 270,
-      "title": "In this town, your birthday egg hatches your partner",
-      "created": "2026-12-21T16:35:20+00:00",
-      "clean": true,
-      "thumb_t": 6.55,
-      "impacts": null
-    },
-    {
       "vid": "S0041_p1",
       "story": "S0041",
       "part": 1,
@@ -270,22 +264,22 @@
     }
   ],
   "produced": {
-    "2026-12-08": 2,
-    "2026-12-18": 3,
-    "2026-12-17": 3,
-    "2026-12-09": 4,
-    "2026-12-13": 3,
-    "2026-12-15": 3,
-    "2026-12-16": 3,
-    "2026-12-10": 4,
-    "2026-12-19": 4,
-    "2026-12-11": 3,
     "2026-12-21": 3,
+    "2026-12-17": 3,
+    "2026-12-11": 3,
+    "2026-12-10": 4,
+    "2026-12-15": 3,
     "2026-12-14": 3,
+    "2026-12-09": 4,
+    "2026-12-16": 3,
+    "2026-12-13": 3,
+    "2026-12-18": 3,
+    "2026-12-08": 2,
+    "2026-12-19": 4,
     "2026-12-12": 3,
     "2026-12-20": 8
   },
-  "telegram_offset": 444748009,
+  "telegram_offset": 444748010,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -1486,6 +1480,34 @@
       "t": "2026-12-21T19:34:15+00:00",
       "event": "produced",
       "vid": "S0041_p1"
+    },
+    {
+      "t": "2026-12-21T20:50:53+00:00",
+      "event": "published",
+      "vid": "S0040_p1",
+      "res": {
+        "youtube": {
+          "id": "9fDiRlLovZU",
+          "url": "https://youtube.com/shorts/9fDiRlLovZU",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18350324572273413",
+          "url": "https://www.instagram.com/reel/DhOXuofB7p7/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7721861842389338134",
+          "url": "",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX"
+        }
+      }
     }
   ],
   "slot_runs": {
