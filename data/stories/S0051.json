@@ -1,0 +1,4207 @@
+{
+  "id": "S0051",
+  "engine": "kit",
+  "rule": "At this academy, every first-year must duel a master once, and the whole school bets on how many seconds you last.",
+  "title": "At this academy, they bet on how fast you lose",
+  "description": "The record is four seconds. I'm rank F, I drew Val, and the betting board gave me a question mark.",
+  "hashtags": [
+    "#duel",
+    "#arena",
+    "#magicacademy",
+    "#rankF",
+    "#fantasy",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 3,
+      "story": {
+        "title": "At this academy, they bet on how fast you lose",
+        "rule": "At this academy, every first-year must duel a master once, and the whole school bets on how many seconds you last.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "val": {
+            "build": "tall",
+            "shirt": "#1f7a8c",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#145566",
+            "shoes": "#0e2a33",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#9fd0ff",
+            "hat": "wizard",
+            "hatColor": "#1f7a8c",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#1f7a8c",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#3fb7c9",
+            "faceStyle": {
+              "glasses": "#e2b33c"
+            }
+          },
+          "valnh": {
+            "build": "tall",
+            "shirt": "#1f7a8c",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#145566",
+            "shoes": "#0e2a33",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#9fd0ff",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#1f7a8c",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#3fb7c9",
+            "faceStyle": {
+              "glasses": "#e2b33c"
+            }
+          },
+          "rook": {
+            "build": "kid",
+            "shirt": "#c0392b",
+            "front": "star",
+            "frontAcc": "#ffd23f",
+            "pants": "#1a1a1a",
+            "shoes": "#c0392b",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#ffb000",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#8a1a10"
+          },
+          "storm": {
+            "build": "tall",
+            "shirt": "#3a4a6a",
+            "front": "coat",
+            "frontAcc": "#c0c8d8",
+            "pants": "#2a3450",
+            "shoes": "#1a1a2a",
+            "skin": "#8d5524",
+            "hair": "long",
+            "hairColor": "#d8dde8",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#5a6a9a"
+          },
+          "healer": {
+            "build": "adult",
+            "shirt": "#f4f4f4",
+            "front": "apron",
+            "frontAcc": "#4cd17a",
+            "pants": "#e8e8e8",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#3b2414",
+            "extras": [
+              "cape"
+            ],
+            "capeColor": "#4cd17a"
+          }
+        },
+        "voices": {
+          "val": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "rate": 0,
+            "pitch": -4
+          },
+          "rook": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 8,
+            "pitch": 4
+          },
+          "healer": {
+            "name": "en-US-AvaMultilingualNeural"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "paragraphs": [
+          {
+            "text": "At this academy, every first-year must duel a master once, and the whole school bets on how many seconds you last.",
+            "mood": "trouble"
+          },
+          {
+            "text": "A rank A kid? Maybe a minute. Rank C? Twenty seconds. Rank E? Bring a pillow.",
+            "mood": "playful"
+          },
+          {
+            "text": "The record is four seconds. Then the kid woke up in the infirmary, asking what year it was.",
+            "mood": "playful"
+          },
+          {
+            "text": "So the arena sells snacks, the healers stand ready, and the betting board never sleeps.",
+            "mood": "playful"
+          },
+          {
+            "text": "And me? Rank F. The board didn't even give me seconds. It gave me a question mark.",
+            "mood": "light"
+          },
+          {
+            "text": "Ha! I bet my whole allowance on zero.",
+            "mood": "light",
+            "speaker": "rook",
+            "emotion": "excited"
+          },
+          {
+            "text": "That's Rook. Fire mage, rich family, and his own fan club of three.",
+            "mood": "light"
+          },
+          {
+            "text": "Rook went first. He drew a master of storms.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Fire against lightning. The crowd screamed. Rook lasted nine seconds. A good number. He bowed like he'd won.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Nine! Beat that, glasses.",
+            "mood": "chaos",
+            "speaker": "rook",
+            "emotion": "proud"
+          },
+          {
+            "text": "Then the draw for my duel. The names spun in the air. And stopped on the worst one.",
+            "mood": "hush"
+          },
+          {
+            "text": "Val. The youngest master in Brightspire history. Undefeated. Unimpressed.",
+            "mood": "hush"
+          },
+          {
+            "text": "Oh, the hoodie. This will be quick.",
+            "mood": "hush",
+            "speaker": "val",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "The whole arena laughed. The betting board crashed.",
+            "mood": "playful"
+          },
+          {
+            "text": "I walked into the sand ring. Val raised one hand. The air turned blue and cold.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Can we talk about this?",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Val didn't answer. Val just smiled. And the first spell came straight at my face.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending"
+          }
+        ],
+        "captionMerge": [
+          [
+            "Twenty seconds",
+            "20 seconds"
+          ],
+          [
+            "four seconds",
+            "4 seconds"
+          ],
+          [
+            "nine seconds",
+            "9 seconds"
+          ]
+        ]
+      },
+      "shots": [
+        {
+          "place": "arena",
+          "look": "epic",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.4
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "wow",
+            "do": "cheer"
+          },
+          "id": "s01"
+        },
+        {
+          "at": "every first-year",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "scared",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "wow",
+            "do": "cheer"
+          },
+          "id": "s02"
+        },
+        {
+          "at": "duel a master",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "storm",
+              "at": "center",
+              "face": "evil",
+              "do": "cast"
+            }
+          ],
+          "fx": [
+            {
+              "type": "aura",
+              "at": "master",
+              "on": "storm",
+              "color": "#9ab8ff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s03"
+        },
+        {
+          "at": "the whole school bets",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "left",
+              "face": "grin",
+              "do": "point",
+              "look": "right"
+            },
+            {
+              "who": "folk3",
+              "at": "right",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "props": [
+            {
+              "kind": "chalkboard",
+              "at": [
+                0,
+                -1.5
+              ],
+              "text": [
+                "BETS",
+                "SECONDS?"
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s04"
+        },
+        {
+          "at": "how many seconds",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "bd",
+              "kind": "chalkboard",
+              "at": [
+                0,
+                0.5
+              ],
+              "text": [
+                "SECONDS",
+                "12 - 7 - 3"
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:bd"
+          },
+          "id": "s05"
+        },
+        {
+          "at": "A rank A kid",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "rank",
+              "on": "folk4",
+              "text": "RANK A"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s06"
+        },
+        {
+          "at": "Maybe a minute",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "determined",
+              "do": "cast"
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "minute",
+              "on": "folk4",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s07"
+        },
+        {
+          "at": "Rank C",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "center",
+              "face": "scared",
+              "do": "hurt"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Rank",
+              "on": "folk5",
+              "text": "RANK C"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s08"
+        },
+        {
+          "at": "Bring a pillow",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "center",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "pillow",
+              "on": "folk6"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10,
+            "height": "high"
+          },
+          "id": "s09"
+        },
+        {
+          "at": "The record is four",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk7",
+              "at": "center",
+              "face": "scared",
+              "do": "knockback"
+            }
+          ],
+          "fx": [
+            {
+              "type": "flash",
+              "at": "four"
+            },
+            {
+              "type": "label",
+              "at": "four",
+              "on": "folk7",
+              "text": "4 SEC"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "id": "s10"
+        },
+        {
+          "at": "woke up in the infirmary",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "folk7",
+              "at": "bed",
+              "face": "sleepy",
+              "do": "sleep",
+              "then": [
+                {
+                  "at": "asking",
+                  "face": "worried"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 10
+          },
+          "sky": "roomNight",
+          "id": "s11"
+        },
+        {
+          "at": "So the arena sells snacks",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk8",
+              "at": "center",
+              "face": "happy",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                2.4,
+                1.4
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s12"
+        },
+        {
+          "at": "the healers stand ready",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "healer",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "aura",
+              "at": "healers",
+              "on": "healer",
+              "color": "#4cd17a"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s13"
+        },
+        {
+          "at": "the betting board never",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "bd",
+              "kind": "chalkboard",
+              "at": [
+                0,
+                0.5
+              ],
+              "text": [
+                "BETS OPEN",
+                "DAY AND NIGHT"
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "on": "prop:bd"
+          },
+          "id": "s14"
+        },
+        {
+          "at": "And me",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Rank",
+              "on": "me",
+              "text": "RANK F"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "id": "s15"
+        },
+        {
+          "at": "The board didn't",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s16"
+        },
+        {
+          "at": "a question mark",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "kind": "chalkboard",
+              "at": [
+                2.6,
+                -1.5
+              ],
+              "text": [
+                "HOODIE",
+                "?"
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "question",
+              "at": "question",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s17"
+        },
+        {
+          "at": "Ha I bet",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "laugh",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "id": "s18"
+        },
+        {
+          "at": "on zero",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "laugh",
+              "do": "laugh"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "at": [
+                2.2,
+                1.6
+              ],
+              "text": "ROOK"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "zero",
+              "on": "rook",
+              "text": "0"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s19"
+        },
+        {
+          "at": "That's Rook",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "Fire",
+              "on": "rook",
+              "part": "hand"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10
+          },
+          "id": "s20"
+        },
+        {
+          "at": "fan club of three",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk9",
+              "at": "farLeft",
+              "face": "happy",
+              "do": "cheer"
+            },
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "smug",
+              "do": "idle"
+            },
+            {
+              "who": "folk10",
+              "at": "farRight",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s21"
+        },
+        {
+          "at": "Rook went first",
+          "place": "arenaGate",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "back",
+              "face": "proud",
+              "do": "idle",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "wow",
+            "do": "cheer"
+          },
+          "id": "s22"
+        },
+        {
+          "at": "master of storms",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "storm",
+              "at": "center",
+              "face": "evil",
+              "do": "castUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "storm",
+              "at": "storms"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s23"
+        },
+        {
+          "at": "Fire against lightning",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "storm",
+              "at": "farLeft",
+              "face": "evil",
+              "do": "cast",
+              "look": "rook"
+            },
+            {
+              "who": "rook",
+              "at": "farRight",
+              "face": "angry",
+              "do": "cast",
+              "look": "storm"
+            }
+          ],
+          "fx": [
+            {
+              "type": "clash",
+              "at": "Fire",
+              "on": "storm",
+              "to": "rook",
+              "color": "#9ab8ff",
+              "color2": "#ff7a1a",
+              "win": "on"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s24"
+        },
+        {
+          "at": "The crowd screamed",
+          "place": "arena",
+          "look": "epic",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "shout",
+            "do": "cheer"
+          },
+          "id": "s25"
+        },
+        {
+          "at": "Rook lasted nine",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "storm",
+              "at": "farLeft",
+              "face": "evil",
+              "do": "cast",
+              "look": "rook"
+            },
+            {
+              "who": "rook",
+              "at": "farRight",
+              "face": "scared",
+              "do": "scared",
+              "look": "storm",
+              "then": [
+                {
+                  "at": "nine",
+                  "do": "hurt"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "beam",
+              "at": "lasted",
+              "on": "storm",
+              "to": [
+                3.9,
+                2.4,
+                0
+              ],
+              "color": "#9ab8ff"
+            },
+            {
+              "type": "impact",
+              "at": "nine",
+              "on": "rook",
+              "color": "#9ab8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 10
+          },
+          "id": "s26"
+        },
+        {
+          "at": "A good number",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "sheepish",
+              "do": "knockback"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "number",
+              "on": "rook",
+              "text": "9 SEC"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "id": "s27"
+        },
+        {
+          "at": "He bowed",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "proud",
+              "do": "bow"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "wow",
+            "do": "cheer"
+          },
+          "id": "s28"
+        },
+        {
+          "at": "Nine Beat that",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "smug",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s29"
+        },
+        {
+          "at": "the draw for my duel",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "wow",
+            "do": "cheer"
+          },
+          "id": "s30"
+        },
+        {
+          "at": "names spun",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "spun",
+              "on": [
+                0,
+                6.5,
+                -6
+              ],
+              "color": "#ffd23f"
+            },
+            {
+              "type": "label",
+              "at": "spun",
+              "on": [
+                0,
+                6.5,
+                -6
+              ],
+              "text": "? ? ?"
+            },
+            {
+              "type": "spin",
+              "at": "spun",
+              "on": [
+                0,
+                6.5,
+                -6
+              ],
+              "amount": 3
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "id": "s31"
+        },
+        {
+          "at": "stopped on the worst",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "worst",
+              "on": [
+                0,
+                5,
+                -3
+              ],
+              "text": "VAL"
+            },
+            {
+              "type": "flash",
+              "at": "worst"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "whoosh": true,
+          "id": "s32"
+        },
+        {
+          "at": "Val The youngest",
+          "place": "arenaGate",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "back",
+              "face": "smug",
+              "do": "idle",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "aura",
+              "at": "youngest",
+              "on": "val",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low"
+          },
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "wow",
+            "do": "cheer"
+          },
+          "id": "s33"
+        },
+        {
+          "at": "Undefeated",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "cast"
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "Undefeated",
+              "on": "val",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s34"
+        },
+        {
+          "at": "Unimpressed",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15
+          },
+          "id": "s35"
+        },
+        {
+          "at": "Oh the hoodie",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s36"
+        },
+        {
+          "at": "This will be quick",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -10,
+            "move": "push"
+          },
+          "id": "s37"
+        },
+        {
+          "at": "The whole arena laughed",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "laugh",
+            "do": "laugh"
+          },
+          "id": "s38"
+        },
+        {
+          "at": "betting board crashed",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "bd",
+              "kind": "chalkboard",
+              "at": [
+                0,
+                0.5
+              ],
+              "text": [
+                "HOODIE",
+                "0.1 SEC"
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "crashed"
+            },
+            {
+              "type": "puff",
+              "at": "crashed",
+              "on": "prop:bd"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "move": "shake",
+            "on": "prop:bd"
+          },
+          "id": "s39"
+        },
+        {
+          "at": "I walked into",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farRight",
+              "face": "worried",
+              "do": "idle",
+              "to": "left",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "follow"
+          },
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "wow",
+            "do": "cheer"
+          },
+          "id": "s40"
+        },
+        {
+          "at": "Val raised one hand",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farRight",
+              "face": "worried",
+              "do": "idle",
+              "look": "val"
+            },
+            {
+              "who": "val",
+              "at": "farLeft",
+              "face": "smug",
+              "do": "cast",
+              "look": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "hand",
+              "on": "val",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s41"
+        },
+        {
+          "at": "blue and cold",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "cast"
+            }
+          ],
+          "fx": [
+            {
+              "type": "aura",
+              "at": "blue",
+              "on": "val",
+              "color": "#7fd8ff"
+            },
+            {
+              "type": "twinkle",
+              "at": "cold",
+              "on": "val",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s42"
+        },
+        {
+          "at": "Can we talk",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s43"
+        },
+        {
+          "at": "Val didn't answer",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "answer",
+              "on": "val",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "id": "s44"
+        },
+        {
+          "at": "just smiled",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s45"
+        },
+        {
+          "at": "the first spell",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farRight",
+              "face": "scared",
+              "do": "scared",
+              "look": "val"
+            },
+            {
+              "who": "val",
+              "at": "farLeft",
+              "face": "evil",
+              "do": "cast",
+              "look": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "beam",
+              "at": "spell",
+              "on": "val",
+              "to": [
+                3.9,
+                2.4,
+                0
+              ],
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s46"
+        },
+        {
+          "at": "my face",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "flash",
+              "at": "face"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "shake"
+          },
+          "id": "s47"
+        },
+        {
+          "at": "Want part two",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s48"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 3,
+      "story": {
+        "title": "At this academy, they bet on how fast you lose",
+        "rule": "At this academy, every first-year must duel a master once, and the whole school bets on how many seconds you last.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "val": {
+            "build": "tall",
+            "shirt": "#1f7a8c",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#145566",
+            "shoes": "#0e2a33",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#9fd0ff",
+            "hat": "wizard",
+            "hatColor": "#1f7a8c",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#1f7a8c",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#3fb7c9",
+            "faceStyle": {
+              "glasses": "#e2b33c"
+            }
+          },
+          "valnh": {
+            "build": "tall",
+            "shirt": "#1f7a8c",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#145566",
+            "shoes": "#0e2a33",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#9fd0ff",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#1f7a8c",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#3fb7c9",
+            "faceStyle": {
+              "glasses": "#e2b33c"
+            }
+          },
+          "rook": {
+            "build": "kid",
+            "shirt": "#c0392b",
+            "front": "star",
+            "frontAcc": "#ffd23f",
+            "pants": "#1a1a1a",
+            "shoes": "#c0392b",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#ffb000",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#8a1a10"
+          },
+          "storm": {
+            "build": "tall",
+            "shirt": "#3a4a6a",
+            "front": "coat",
+            "frontAcc": "#c0c8d8",
+            "pants": "#2a3450",
+            "shoes": "#1a1a2a",
+            "skin": "#8d5524",
+            "hair": "long",
+            "hairColor": "#d8dde8",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#5a6a9a"
+          },
+          "healer": {
+            "build": "adult",
+            "shirt": "#f4f4f4",
+            "front": "apron",
+            "frontAcc": "#4cd17a",
+            "pants": "#e8e8e8",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#3b2414",
+            "extras": [
+              "cape"
+            ],
+            "capeColor": "#4cd17a"
+          }
+        },
+        "voices": {
+          "val": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "rate": 0,
+            "pitch": -4
+          },
+          "rook": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 8,
+            "pitch": 4
+          },
+          "healer": {
+            "name": "en-US-AvaMultilingualNeural"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "paragraphs": [
+          {
+            "text": "Previously, at this academy: a rank F kid in a hoodie, a duel against Val, and a spell coming at his face.",
+            "mood": "flashback"
+          },
+          {
+            "text": "The first spell hit me in two seconds. I flew across the ring and landed right on Rook's snacks.",
+            "mood": "chaos"
+          },
+          {
+            "text": "My cake!",
+            "mood": "chaos",
+            "speaker": "rook",
+            "emotion": "angry"
+          },
+          {
+            "text": "I got up. Val waited, bored. Second spell. Lightning, right in the chest. I landed in the healers' tent.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Again? You just left.",
+            "mood": "chaos",
+            "speaker": "healer",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Third time, I tried to run. Val opened a portal in front of me. I ran straight back into the ring.",
+            "mood": "chaos"
+          },
+          {
+            "text": "The crowd was chanting a number. Not my seconds. How many times I'd fallen. Three.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Stay down, Hoodie. It's kinder.",
+            "mood": "trouble",
+            "speaker": "val"
+          },
+          {
+            "text": "And I almost did. Then, lying face down in the warm sand, I saw it.",
+            "mood": "hush"
+          },
+          {
+            "text": "Glowing letters on the arena barrier. Only my glasses could see them. The rule of the duel, written in light.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Wait. What does that say?",
+            "mood": "wonder",
+            "speaker": "me",
+            "emotion": "whisper"
+          },
+          {
+            "text": "The first line was easy. A duel ends when someone leaves the ring.",
+            "mood": "wonder"
+          },
+          {
+            "text": "The second line was smaller. A point is scored when the master's hat touches the sand.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Nobody had ever scored a point on Val. Because nobody had ever read the second line.",
+            "mood": "hush"
+          },
+          {
+            "text": "I looked at Val's hat. Tall. Pointy. Very, very proud. Just like Val.",
+            "mood": "hush"
+          },
+          {
+            "text": "And I had an idea so stupid that it might actually work.",
+            "mood": "hush"
+          },
+          {
+            "text": "Want part three? Comment part three!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "laugh",
+            "do": "laugh"
+          },
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "a duel against Val",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "cast"
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "duel",
+              "on": "val",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "a spell coming",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farRight",
+              "face": "scared",
+              "do": "scared",
+              "look": "val"
+            },
+            {
+              "who": "val",
+              "at": "farLeft",
+              "face": "evil",
+              "do": "cast",
+              "look": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "spell",
+              "on": "val",
+              "color": "#7fd8ff",
+              "size": 1.4
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10
+          },
+          "look": "flashback",
+          "id": "s03"
+        },
+        {
+          "at": "The first spell hit",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farRight",
+              "face": "scared",
+              "do": "scared",
+              "look": "val",
+              "then": [
+                {
+                  "at": "hit",
+                  "do": "hurt"
+                }
+              ]
+            },
+            {
+              "who": "val",
+              "at": "farLeft",
+              "face": "evil",
+              "do": "cast",
+              "look": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "beam",
+              "at": "first",
+              "on": "val",
+              "to": [
+                3.9,
+                2.4,
+                0
+              ],
+              "color": "#7fd8ff",
+              "until": "hit"
+            },
+            {
+              "type": "impact",
+              "at": "hit",
+              "on": "me",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s04"
+        },
+        {
+          "at": "I flew across",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "right",
+              "face": "scared",
+              "do": "knockback"
+            },
+            {
+              "who": "val",
+              "at": "farLeft",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "wow",
+            "do": "cheer"
+          },
+          "id": "s05"
+        },
+        {
+          "at": "landed right on",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "gasp",
+              "do": "fall"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "gasp",
+              "do": "shock",
+              "look": "me"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                -0.5,
+                1.6
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s06"
+        },
+        {
+          "at": "My cake",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "angry",
+              "do": "angry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s07"
+        },
+        {
+          "at": "I got up",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10
+          },
+          "id": "s08"
+        },
+        {
+          "at": "Val waited bored",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s09"
+        },
+        {
+          "at": "Second spell",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "evil",
+              "do": "cast"
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "Second",
+              "on": "val",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s10"
+        },
+        {
+          "at": "Lightning",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farRight",
+              "face": "scared",
+              "do": "scared",
+              "look": "val"
+            },
+            {
+              "who": "val",
+              "at": "farLeft",
+              "face": "evil",
+              "do": "cast",
+              "look": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "Lightning",
+              "on": "val",
+              "color": "#7fd8ff",
+              "size": 1.4
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 10
+          },
+          "id": "s11"
+        },
+        {
+          "at": "right in the chest",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farRight",
+              "face": "scared",
+              "do": "hurt",
+              "look": "val"
+            },
+            {
+              "who": "val",
+              "at": "farLeft",
+              "face": "evil",
+              "do": "cast",
+              "look": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "impact",
+              "at": "chest",
+              "on": "me",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "id": "s12"
+        },
+        {
+          "at": "healers' tent",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "healer",
+              "at": "left",
+              "face": "meh",
+              "do": "hips",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "scared",
+              "do": "knockback"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s13"
+        },
+        {
+          "at": "Again You just left",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "healer",
+              "at": "center",
+              "face": "meh",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s14"
+        },
+        {
+          "at": "Third time",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared",
+              "to": "offLeft",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "run",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "move": "follow"
+          },
+          "id": "s15"
+        },
+        {
+          "at": "opened a portal",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farRight",
+              "face": "gasp",
+              "do": "shock"
+            },
+            {
+              "who": "val",
+              "at": "farLeft",
+              "face": "smug",
+              "do": "cast",
+              "look": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "portal",
+              "at": "portal",
+              "on": "me",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "id": "s16"
+        },
+        {
+          "at": "straight back into",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "to": "center",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "appear",
+              "at": "back",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s17"
+        },
+        {
+          "at": "chanting a number",
+          "place": "arena",
+          "look": "epic",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "laugh",
+            "do": "cheer"
+          },
+          "id": "s18"
+        },
+        {
+          "at": "Not my seconds",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s19"
+        },
+        {
+          "at": "How many times",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Three",
+              "on": "me",
+              "text": "FALLS: 3"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s20"
+        },
+        {
+          "at": "Stay down Hoodie",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s21"
+        },
+        {
+          "at": "It's kinder",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -10
+          },
+          "id": "s22"
+        },
+        {
+          "at": "And I almost did",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "cry"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "high"
+          },
+          "id": "s23"
+        },
+        {
+          "at": "lying face down",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "high"
+          },
+          "id": "s24"
+        },
+        {
+          "at": "I saw it",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "saw",
+              "on": "me",
+              "part": "face",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s25"
+        },
+        {
+          "at": "Glowing letters",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "wow",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Glowing",
+              "on": [
+                0,
+                6.5,
+                -6
+              ],
+              "text": "THE RULE OF THE DUEL"
+            },
+            {
+              "type": "sparkle",
+              "at": "letters",
+              "on": [
+                0,
+                6.5,
+                -6
+              ],
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s26"
+        },
+        {
+          "at": "Only my glasses",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glasses",
+              "on": "me",
+              "part": "face",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s27"
+        },
+        {
+          "at": "written in light",
+          "place": "arena",
+          "look": "epic",
+          "cast": [],
+          "fx": [
+            {
+              "type": "label",
+              "at": "written",
+              "on": [
+                0,
+                6.5,
+                -6
+              ],
+              "text": "THE RULE OF THE DUEL"
+            },
+            {
+              "type": "twinkle",
+              "at": "light",
+              "on": [
+                0,
+                6.5,
+                -6
+              ],
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "id": "s28"
+        },
+        {
+          "at": "Wait What does",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s29"
+        },
+        {
+          "at": "The first line",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "meh",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "first",
+              "on": [
+                0,
+                6.5,
+                -6
+              ],
+              "text": "LEAVE THE RING: YOU LOSE"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "id": "s30"
+        },
+        {
+          "at": "The second line was smaller",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "smaller",
+              "on": "me",
+              "part": "face",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -10
+          },
+          "id": "s31"
+        },
+        {
+          "at": "A point is scored",
+          "place": "arena",
+          "look": "epic",
+          "cast": [],
+          "fx": [
+            {
+              "type": "label",
+              "at": "point",
+              "on": [
+                0,
+                5.5,
+                -6
+              ],
+              "text": "HAT IN THE SAND: ONE POINT"
+            },
+            {
+              "type": "sparkle",
+              "at": "scored",
+              "on": [
+                0,
+                5.5,
+                -6
+              ],
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 10,
+            "height": "low"
+          },
+          "id": "s32"
+        },
+        {
+          "at": "master's hat",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s33"
+        },
+        {
+          "at": "Nobody had ever scored",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "wow",
+            "do": "cheer"
+          },
+          "id": "s34"
+        },
+        {
+          "at": "read the second line",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s35"
+        },
+        {
+          "at": "I looked at Val's hat",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "id": "s36"
+        },
+        {
+          "at": "Tall Pointy",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "height": "low"
+          },
+          "id": "s37"
+        },
+        {
+          "at": "very proud",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "proud",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0
+          },
+          "id": "s38"
+        },
+        {
+          "at": "Just like Val",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s39"
+        },
+        {
+          "at": "an idea so stupid",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s40"
+        },
+        {
+          "at": "actually work",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "work",
+              "on": "me",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15
+          },
+          "id": "s41"
+        },
+        {
+          "at": "Want part three",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s42"
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "parts": 3,
+      "story": {
+        "title": "At this academy, they bet on how fast you lose",
+        "rule": "At this academy, every first-year must duel a master once, and the whole school bets on how many seconds you last.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "val": {
+            "build": "tall",
+            "shirt": "#1f7a8c",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#145566",
+            "shoes": "#0e2a33",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#9fd0ff",
+            "hat": "wizard",
+            "hatColor": "#1f7a8c",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#1f7a8c",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#3fb7c9",
+            "faceStyle": {
+              "glasses": "#e2b33c"
+            }
+          },
+          "valnh": {
+            "build": "tall",
+            "shirt": "#1f7a8c",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#145566",
+            "shoes": "#0e2a33",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#9fd0ff",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#1f7a8c",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#3fb7c9",
+            "faceStyle": {
+              "glasses": "#e2b33c"
+            }
+          },
+          "rook": {
+            "build": "kid",
+            "shirt": "#c0392b",
+            "front": "star",
+            "frontAcc": "#ffd23f",
+            "pants": "#1a1a1a",
+            "shoes": "#c0392b",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#ffb000",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#8a1a10"
+          },
+          "storm": {
+            "build": "tall",
+            "shirt": "#3a4a6a",
+            "front": "coat",
+            "frontAcc": "#c0c8d8",
+            "pants": "#2a3450",
+            "shoes": "#1a1a2a",
+            "skin": "#8d5524",
+            "hair": "long",
+            "hairColor": "#d8dde8",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#5a6a9a"
+          },
+          "healer": {
+            "build": "adult",
+            "shirt": "#f4f4f4",
+            "front": "apron",
+            "frontAcc": "#4cd17a",
+            "pants": "#e8e8e8",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#3b2414",
+            "extras": [
+              "cape"
+            ],
+            "capeColor": "#4cd17a"
+          }
+        },
+        "voices": {
+          "val": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "rate": 0,
+            "pitch": -4
+          },
+          "rook": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 8,
+            "pitch": 4
+          },
+          "healer": {
+            "name": "en-US-AvaMultilingualNeural"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "paragraphs": [
+          {
+            "text": "Previously, at this academy: Val knocked me down three times, and I found a hidden line in the rules of the duel.",
+            "mood": "flashback"
+          },
+          {
+            "text": "I stood up. Slowly. The crowd went quiet.",
+            "mood": "hush"
+          },
+          {
+            "text": "Again? Fine. Last one.",
+            "mood": "hush",
+            "speaker": "val",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Val's hands filled with blue fire. The biggest spell yet.",
+            "mood": "trouble"
+          },
+          {
+            "text": "And I did the one thing nobody does in a duel. I bowed. A deep, polite, very slow bow.",
+            "mood": "hush"
+          },
+          {
+            "text": "Now here's the thing about Val. Val is proud. Val's manners are perfect. Val never lets anyone out-bow Val.",
+            "mood": "playful"
+          },
+          {
+            "text": "So Val bowed back. Deeper than me. I bowed deeper. Val bowed deeper still.",
+            "mood": "playful"
+          },
+          {
+            "text": "After you.",
+            "mood": "playful",
+            "speaker": "me",
+            "emotion": "proud"
+          },
+          {
+            "text": "And the tall, pointy, very proud hat slid off Val's head, and dropped into the sand.",
+            "mood": "hush"
+          },
+          {
+            "text": "Silence. Then the barrier flashed gold. One point. For the rank F kid.",
+            "mood": "wonder"
+          },
+          {
+            "text": "That's not allowed! Is that allowed?",
+            "mood": "chaos",
+            "speaker": "rook",
+            "emotion": "shout"
+          },
+          {
+            "text": "It was allowed. It was written in the rules. In letters only I could read.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Then Val picked up the hat, and the biggest spell in the arena hit me square in the chest.",
+            "mood": "chaos"
+          },
+          {
+            "text": "I flew out of the ring. I lost the duel. Twelve to one.",
+            "mood": "chaos"
+          },
+          {
+            "text": "But the betting board had never shown a one on my side. Rook lost his allowance. The whole arena was on its feet.",
+            "mood": "playful"
+          },
+          {
+            "text": "Next time, Hoodie. I'll be ready for your manners.",
+            "mood": "hush",
+            "speaker": "val",
+            "emotion": "angry"
+          },
+          {
+            "text": "Val remembers everything. That's what worries me.",
+            "mood": "hush"
+          },
+          {
+            "text": "Follow for more towns. And always bow first.",
+            "mood": "ending"
+          }
+        ],
+        "captionMerge": [
+          [
+            "Twelve to one",
+            "12 to 1"
+          ]
+        ]
+      },
+      "shots": [
+        {
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "right",
+              "face": "scared",
+              "do": "knockback"
+            },
+            {
+              "who": "val",
+              "at": "farLeft",
+              "face": "evil",
+              "do": "cast",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "three times",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "cry"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "a hidden line",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "wow",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "hidden",
+              "on": [
+                0,
+                5.5,
+                -6
+              ],
+              "text": "HAT IN THE SAND: ONE POINT"
+            },
+            {
+              "type": "glow",
+              "at": "hidden",
+              "on": "me",
+              "part": "face",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "look": "flashback",
+          "id": "s03"
+        },
+        {
+          "at": "I stood up",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s04"
+        },
+        {
+          "at": "Slowly",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s05"
+        },
+        {
+          "at": "The crowd went quiet",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "wow",
+            "do": "idle"
+          },
+          "id": "s06"
+        },
+        {
+          "at": "Again Fine",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s07"
+        },
+        {
+          "at": "Val's hands filled",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "evil",
+              "do": "cast"
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "filled",
+              "on": "val",
+              "color": "#7fd8ff",
+              "size": 1.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s08"
+        },
+        {
+          "at": "The biggest spell yet",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "evil",
+              "do": "castUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "aura",
+              "at": "biggest",
+              "on": "val",
+              "color": "#7fd8ff"
+            },
+            {
+              "type": "storm",
+              "at": "spell"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s09"
+        },
+        {
+          "at": "the one thing nobody",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "id": "s10"
+        },
+        {
+          "at": "I bowed",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "bow"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "gasp",
+            "do": "shock"
+          },
+          "id": "s11"
+        },
+        {
+          "at": "A deep polite",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "bow"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s12"
+        },
+        {
+          "at": "Now here's the thing",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "thing",
+              "on": "val",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s13"
+        },
+        {
+          "at": "Val is proud",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "proud",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "id": "s14"
+        },
+        {
+          "at": "manners are perfect",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s15"
+        },
+        {
+          "at": "never lets anyone",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0
+          },
+          "id": "s16"
+        },
+        {
+          "at": "So Val bowed back",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farRight",
+              "face": "wow",
+              "do": "idle",
+              "look": "val"
+            },
+            {
+              "who": "val",
+              "at": "farLeft",
+              "face": "smug",
+              "do": "bow",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s17"
+        },
+        {
+          "at": "Deeper than me",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "bow"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s18"
+        },
+        {
+          "at": "I bowed deeper",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "bow"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s19"
+        },
+        {
+          "at": "Val bowed deeper still",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "grin",
+              "do": "bow",
+              "look": "val"
+            },
+            {
+              "who": "val",
+              "at": "right",
+              "face": "determined",
+              "do": "bow",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s20"
+        },
+        {
+          "at": "After you",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "proud",
+              "do": "bow"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s21"
+        },
+        {
+          "at": "the tall pointy",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "determined",
+              "do": "bow"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "height": "low"
+          },
+          "id": "s22"
+        },
+        {
+          "at": "dropped into the sand",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "valnh",
+              "at": "center",
+              "face": "gasp",
+              "do": "bow"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "dropped",
+              "on": "valnh",
+              "part": "feet"
+            },
+            {
+              "type": "exclaim",
+              "at": "sand",
+              "on": "valnh"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s23"
+        },
+        {
+          "at": "Silence",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "wow",
+              "do": "idle",
+              "look": "valnh"
+            },
+            {
+              "who": "valnh",
+              "at": "right",
+              "face": "gasp",
+              "do": "idle",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "wow",
+            "do": "idle"
+          },
+          "id": "s24"
+        },
+        {
+          "at": "barrier flashed gold",
+          "place": "arena",
+          "look": "epic",
+          "cast": [],
+          "fx": [
+            {
+              "type": "flash",
+              "at": "flashed",
+              "color": "#ffd23f"
+            },
+            {
+              "type": "sparkle",
+              "at": "gold",
+              "on": [
+                0,
+                6.5,
+                -6
+              ],
+              "color": "#ffd23f",
+              "n": 40
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s25"
+        },
+        {
+          "at": "One point",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "point",
+              "on": "me",
+              "text": "1 POINT"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s26"
+        },
+        {
+          "at": "For the rank F kid",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "kid"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "wow",
+            "do": "cheer"
+          },
+          "id": "s27"
+        },
+        {
+          "at": "That's not allowed",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "shout",
+              "do": "angry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s28"
+        },
+        {
+          "at": "Is that allowed",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "worried",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s29"
+        },
+        {
+          "at": "It was allowed",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smug",
+              "do": "hips",
+              "look": "valnh"
+            },
+            {
+              "who": "valnh",
+              "at": "right",
+              "face": "angry",
+              "do": "idle",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s30"
+        },
+        {
+          "at": "written in the rules",
+          "place": "arena",
+          "look": "epic",
+          "cast": [],
+          "fx": [
+            {
+              "type": "label",
+              "at": "written",
+              "on": [
+                0,
+                5.5,
+                -6
+              ],
+              "text": "HAT IN THE SAND: ONE POINT"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -10,
+            "height": "low"
+          },
+          "id": "s31"
+        },
+        {
+          "at": "only I could read",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "only",
+              "on": "me",
+              "part": "face",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0
+          },
+          "id": "s32"
+        },
+        {
+          "at": "Val picked up the hat",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "angry",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s33"
+        },
+        {
+          "at": "the biggest spell",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farRight",
+              "face": "scared",
+              "do": "scared",
+              "look": "val"
+            },
+            {
+              "who": "val",
+              "at": "farLeft",
+              "face": "angry",
+              "do": "cast",
+              "look": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "biggest",
+              "on": "val",
+              "color": "#7fd8ff",
+              "size": 1.6
+            },
+            {
+              "type": "beam",
+              "at": "spell",
+              "on": "val",
+              "to": [
+                3.9,
+                2.4,
+                0
+              ],
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s34"
+        },
+        {
+          "at": "square in the chest",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farRight",
+              "face": "scared",
+              "do": "hurt",
+              "look": "val"
+            },
+            {
+              "who": "val",
+              "at": "farLeft",
+              "face": "angry",
+              "do": "cast",
+              "look": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "impact",
+              "at": "chest",
+              "on": "me",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10
+          },
+          "id": "s35"
+        },
+        {
+          "at": "I flew out of the ring",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "right",
+              "face": "scared",
+              "do": "knockback"
+            },
+            {
+              "who": "val",
+              "at": "farLeft",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "flew",
+              "on": "me",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "id": "s36"
+        },
+        {
+          "at": "I lost the duel",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "cry"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "high"
+          },
+          "id": "s37"
+        },
+        {
+          "at": "Twelve to one",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "bd",
+              "kind": "chalkboard",
+              "at": [
+                0,
+                0.5
+              ],
+              "text": [
+                "VAL 12",
+                "HOODIE 1"
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:bd"
+          },
+          "id": "s38"
+        },
+        {
+          "at": "But the betting board",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "bd",
+              "kind": "chalkboard",
+              "at": [
+                0,
+                0.5
+              ],
+              "text": [
+                "HOODIE: 1",
+                "FIRST EVER"
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "board",
+              "on": "prop:bd",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "on": "prop:bd"
+          },
+          "id": "s39"
+        },
+        {
+          "at": "Rook lost his allowance",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "cry",
+              "do": "cry"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "at": [
+                2.2,
+                1.6
+              ],
+              "text": "ROOK"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s40"
+        },
+        {
+          "at": "on its feet",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "feet"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "wow",
+            "do": "cheer"
+          },
+          "id": "s41"
+        },
+        {
+          "at": "Next time Hoodie",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "talk",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s42"
+        },
+        {
+          "at": "ready for your manners",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15
+          },
+          "id": "s43"
+        },
+        {
+          "at": "Val remembers everything",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "idle",
+              "to": "offRight",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s44"
+        },
+        {
+          "at": "worries me",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s45"
+        },
+        {
+          "at": "Follow for more",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s46"
+        },
+        {
+          "at": "always bow first",
+          "place": "arena",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "bow"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s47"
+        }
+      ]
+    }
+  ]
+}
