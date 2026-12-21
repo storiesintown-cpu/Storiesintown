@@ -333,6 +333,53 @@
    "powers": [
     "?"
    ]
+  },
+  "gristle": {
+   "name": "Madame Gristle",
+   "class": "Cook (armoured)",
+   "rank": "?",
+   "who": "Brightspire cafeteria cook who wears armour to work; shouts \"No fighting, no eating. Next!\"; lost her ladle to the Tuesday pudding. Comic recurring adult.",
+   "spec": {
+    "build": "round",
+    "shirt": "#f4f4f4",
+    "front": "armor",
+    "frontAcc": "#ffffff",
+    "pants": "#5a5a64",
+    "shoes": "#2a2a2a",
+    "skin": "#e0ac69",
+    "hair": "bun",
+    "hairColor": "#9a9a9a",
+    "hat": "chef",
+    "extras": [
+     "pauldrons"
+    ],
+    "metal": true,
+    "faceStyle": {
+     "brow": "#5a5a5a"
+    }
+   },
+   "voice": {
+    "name": "en-US-AvaMultilingualNeural",
+    "pitch": "-6Hz",
+    "rate": "+0%"
+   },
+   "powers": [
+    "ladle"
+   ]
+  },
+  "pudding": {
+   "name": "The Tuesday pudding",
+   "class": "Living food",
+   "rank": "?",
+   "who": "Green slime pudding of the Brightspire cafeteria; never lost a fight until Hoodie beat it at rock, paper, scissors; now practising scissors with two spoons. Prop: slime color #6bd16b, s 2-3.",
+   "prop": {
+    "kind": "slime",
+    "color": "#6bd16b"
+   },
+   "powers": [
+    "swallows things",
+    "hop"
+   ]
   }
  },
  "log": [
@@ -345,13 +392,23 @@
    "story": "S0048",
    "who": "mira",
    "note": "met Hoodie on the first night (\"Do you also feel sick?\"), got a blue flame, rank C"
+  },
+  {
+   "story": "S0050",
+   "who": "gristle",
+   "note": "introduced: armoured cafeteria cook, amazed the rank F kid beat the pudding"
+  },
+  {
+   "story": "S0050",
+   "who": "pudding",
+   "note": "introduced: lost to Hoodie at rock, paper, scissors (paper beats a fist), came back with two spoons for scissors"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 3,
+  "episodes_in_book": 4,
   "last_milestone": null,
   "shown": [
    {
