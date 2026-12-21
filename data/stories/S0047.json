@@ -1,0 +1,1459 @@
+{
+  "id": "S0047",
+  "engine": "kit",
+  "rule": "In this town, every hiccup makes you float a little higher.",
+  "title": "In this town, every hiccup makes you float higher",
+  "description": "One hiccup and you're on tiptoes. The baker got the hiccups at the Bread Festival, and only my glasses could see how to bring him down.",
+  "hashtags": [
+    "#hiccups",
+    "#floating",
+    "#baker",
+    "#festival",
+    "#magic",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In this town, every hiccup makes you float higher",
+        "rule": "In this town, every hiccup makes you float a little higher.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "baker": {
+            "preset": "baker"
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "knight": {
+            "preset": "knight"
+          },
+          "theo": {
+            "preset": "theo"
+          },
+          "girl": {
+            "preset": "girl"
+          }
+        },
+        "voices": {
+          "baker": {
+            "name": "en-AU-WilliamMultilingualNeural"
+          },
+          "mayor": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-6Hz",
+            "rate": "-4%"
+          }
+        },
+        "music": "fun",
+        "tail": 1.2,
+        "paragraphs": [
+          {
+            "text": "In this town, every hiccup makes you float a little higher.",
+            "mood": "playful"
+          },
+          {
+            "text": "One hiccup? Tiptoes. Five hiccups? You're looking the baker in the eye. Ten? You're chatting with the roof tiles.",
+            "mood": "playful"
+          },
+          {
+            "text": "In nineteen ninety, the old mayor hiccupped forty times and spent a week on the clock tower.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So everybody here carries a sack of sand. And nobody, ever, eats fast.",
+            "mood": "playful"
+          },
+          {
+            "text": "And me? I've never hiccupped. Not once. But I notice things.",
+            "mood": "light"
+          },
+          {
+            "text": "Through my glasses, the rule is written across the sky. Glowing letters, right over the square. Nobody else can see them. I checked.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Then came the Bread Festival. The baker took one bite of his own giant loaf.",
+            "mood": "light"
+          },
+          {
+            "text": "Hic.",
+            "mood": "trouble",
+            "speaker": "baker",
+            "emotion": "surprised"
+          },
+          {
+            "text": "And up he went. Hic. Hic. Past the bakery. Past the bell tower.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Help! I can see my house from here!",
+            "mood": "chaos",
+            "speaker": "baker",
+            "emotion": "scared"
+          },
+          {
+            "text": "Grab his feet!",
+            "mood": "chaos",
+            "speaker": "me",
+            "emotion": "shout"
+          },
+          {
+            "text": "The mayor tried to scare the hiccups out of him.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Boo!",
+            "mood": "chaos",
+            "speaker": "mayor",
+            "emotion": "shout"
+          },
+          {
+            "text": "Hic. Higher. The guards brought a ladder. Too short. The kids tickled his feet. Hiccups and giggles.",
+            "mood": "chaos"
+          },
+          {
+            "text": "So I looked up at the glowing letters. Under the rule, tiny, was one more line: every sneeze brings you back down.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Everybody! Throw flour!",
+            "mood": "chaos",
+            "speaker": "me",
+            "emotion": "excited"
+          },
+          {
+            "text": "The whole town threw flour at the sky. The baker sneezed. Down. Hiccupped. Up. Sneezed. Down.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Now the Bread Festival has a new dance. Hic, sneeze, hic, sneeze.",
+            "mood": "playful"
+          },
+          {
+            "text": "Same time next year?",
+            "mood": "playful",
+            "speaker": "baker",
+            "emotion": "happy"
+          },
+          {
+            "text": "Follow for more towns. And chew your bread.",
+            "mood": "ending"
+          }
+        ],
+        "captionMerge": [
+          [
+            "nineteen ninety",
+            "1990"
+          ],
+          [
+            "forty",
+            "40"
+          ]
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "xwide",
+            "move": "push",
+            "speed": 1.6
+          },
+          "extras": 4,
+          "id": "s01"
+        },
+        {
+          "at": "every hiccup",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "float",
+              "on": "folk1",
+              "amount": 1.2,
+              "dur": 0.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s02"
+        },
+        {
+          "at": "One hiccup",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "center",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s03"
+        },
+        {
+          "at": "Tiptoes",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "Tiptoes",
+              "on": "folk2",
+              "amount": 0.5,
+              "dur": 0.4
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "zoom"
+          },
+          "id": "s04"
+        },
+        {
+          "at": "Five hiccups",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "talk",
+              "do": "talk",
+              "look": "baker",
+              "y": 2.4
+            },
+            {
+              "who": "baker",
+              "at": "right",
+              "face": "wow",
+              "do": "idle",
+              "look": "folk3"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "id": "s05"
+        },
+        {
+          "at": "in the eye",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "grin",
+              "do": "wave",
+              "look": "baker",
+              "y": 2.4
+            },
+            {
+              "who": "baker",
+              "at": "right",
+              "face": "meh",
+              "do": "hips",
+              "look": "folk3"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s06"
+        },
+        {
+          "at": "Ten",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "grin",
+              "do": "wave",
+              "y": 6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s07"
+        },
+        {
+          "at": "roof tiles",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "talk",
+              "do": "talk",
+              "y": 6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s08"
+        },
+        {
+          "at": "nineteen ninety",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "forty",
+              "on": "mayor",
+              "amount": 6,
+              "dur": 1.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "look": "flashback",
+          "id": "s09"
+        },
+        {
+          "at": "a week",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "center",
+              "face": "meh",
+              "do": "idle",
+              "y": 9
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "week",
+              "on": "mayor"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "look": "flashback",
+          "clock": [
+            3,
+            0
+          ],
+          "id": "s10"
+        },
+        {
+          "at": "So everybody",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "left",
+              "face": "proud",
+              "do": "point",
+              "look": "folk6"
+            },
+            {
+              "who": "folk6",
+              "at": "right",
+              "face": "smile",
+              "do": "hips"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "at": [
+                -1.2,
+                1.2
+              ],
+              "text": "SAND"
+            },
+            {
+              "kind": "bag",
+              "at": [
+                1.2,
+                1.2
+              ],
+              "text": "SAND"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10
+          },
+          "id": "s11"
+        },
+        {
+          "at": "nobody ever",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "center",
+              "face": "meh",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s12"
+        },
+        {
+          "at": "eats fast",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "folk7",
+              "at": "center",
+              "face": "meh",
+              "do": "eat"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s13"
+        },
+        {
+          "at": "And me",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10
+          },
+          "id": "s14"
+        },
+        {
+          "at": "Not once",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s15"
+        },
+        {
+          "at": "notice things",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "think"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "notice",
+              "on": "me",
+              "part": "face",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s16"
+        },
+        {
+          "at": "Through my glasses",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "wow",
+              "do": "pointUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glasses",
+              "on": "me",
+              "part": "face",
+              "color": "#7fd8ff",
+              "until": "Nobody"
+            },
+            {
+              "type": "label",
+              "at": "written",
+              "on": [
+                0,
+                8.5,
+                -3
+              ],
+              "text": "EVERY HICCUP LIFTS YOU",
+              "until": "Nobody"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "move": "push",
+            "height": "low"
+          },
+          "id": "s17"
+        },
+        {
+          "at": "Glowing letters",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "Glowing",
+              "on": [
+                0,
+                8.5,
+                -3
+              ],
+              "color": "#7fd8ff"
+            },
+            {
+              "type": "label",
+              "at": "Glowing",
+              "on": [
+                0,
+                8.5,
+                -3
+              ],
+              "text": "EVERY HICCUP LIFTS YOU"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "id": "s18"
+        },
+        {
+          "at": "Nobody else",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk8",
+              "at": "front",
+              "face": "meh",
+              "do": "shrug"
+            },
+            {
+              "who": "me",
+              "at": "left",
+              "face": "talk",
+              "do": "pointUp"
+            },
+            {
+              "who": "folk9",
+              "at": "right",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "id": "s19"
+        },
+        {
+          "at": "I checked",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s20"
+        },
+        {
+          "at": "Bread Festival",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "proud",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "baker",
+              "s": 2.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "Festival"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "push"
+          },
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "happy",
+            "do": "cheer"
+          },
+          "id": "s21"
+        },
+        {
+          "at": "one bite",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "happy",
+              "do": "eat"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s22"
+        },
+        {
+          "at": "Hic",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "Hic",
+              "on": "baker",
+              "amount": 1,
+              "dur": 0.4
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s23"
+        },
+        {
+          "at": "up he went",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "scared",
+              "do": "scared",
+              "y": 1
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "up",
+              "on": "baker",
+              "amount": 4,
+              "dur": 1
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 10,
+            "height": "low"
+          },
+          "id": "s24"
+        },
+        {
+          "at": "Past the bakery",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "scared",
+              "do": "scared",
+              "y": 6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s25"
+        },
+        {
+          "at": "Past the bell",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "scared",
+              "do": "scared",
+              "y": 12
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -10,
+            "height": "low"
+          },
+          "id": "s26"
+        },
+        {
+          "at": "Help",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "scared",
+              "do": "scared",
+              "y": 12
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "height": "low"
+          },
+          "id": "s27"
+        },
+        {
+          "at": "Grab his feet",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "shout",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "move": "push"
+          },
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "scared",
+            "do": "scared"
+          },
+          "id": "s28"
+        },
+        {
+          "at": "The mayor tried",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "left",
+              "face": "determined",
+              "do": "sneak",
+              "look": "baker",
+              "then": [
+                {
+                  "at": "Boo",
+                  "face": "shout",
+                  "do": "jump"
+                }
+              ]
+            },
+            {
+              "who": "baker",
+              "at": "right",
+              "face": "worried",
+              "do": "idle",
+              "y": 4
+            }
+          ],
+          "fx": [
+            {
+              "type": "exclaim",
+              "at": "Boo",
+              "on": "baker"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s29"
+        },
+        {
+          "at": "Hic Higher",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "sad",
+              "do": "idle",
+              "y": 4
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "Higher",
+              "on": "baker",
+              "amount": 4,
+              "dur": 0.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -5,
+            "height": "low"
+          },
+          "id": "s30"
+        },
+        {
+          "at": "The guards",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "knight",
+              "at": "front",
+              "face": "determined",
+              "do": "hold"
+            },
+            {
+              "who": "baker",
+              "at": "right",
+              "face": "worried",
+              "do": "idle",
+              "y": 8
+            }
+          ],
+          "props": [
+            {
+              "kind": "ladder",
+              "at": [
+                -1.6,
+                0.4
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s31"
+        },
+        {
+          "at": "Too short",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "knight",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "props": [
+            {
+              "kind": "ladder",
+              "at": [
+                1.8,
+                -0.4
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s32"
+        },
+        {
+          "at": "The kids",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "theo",
+              "at": "left",
+              "face": "laugh",
+              "do": "jump"
+            },
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "laugh",
+              "do": "laugh",
+              "y": 2.5
+            },
+            {
+              "who": "girl",
+              "at": "right",
+              "face": "grin",
+              "do": "jump"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s33"
+        },
+        {
+          "at": "Hiccups and giggles",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "laugh",
+              "do": "laugh",
+              "y": 2.5
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "giggles",
+              "on": "baker",
+              "amount": 5,
+              "dur": 1
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s34"
+        },
+        {
+          "at": "So I looked up",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "glowing",
+              "on": [
+                0,
+                8.5,
+                -3
+              ],
+              "text": "EVERY HICCUP LIFTS YOU"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 10,
+            "height": "low"
+          },
+          "id": "s35"
+        },
+        {
+          "at": "Under the rule",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Under",
+              "on": "me",
+              "part": "face",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -10,
+            "move": "push"
+          },
+          "id": "s36"
+        },
+        {
+          "at": "one more line",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "pointUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "one",
+              "on": "me",
+              "part": "face",
+              "color": "#7fd8ff"
+            },
+            {
+              "type": "label",
+              "at": "every sneeze",
+              "on": [
+                0,
+                7,
+                -3
+              ],
+              "text": "EVERY SNEEZE BRINGS YOU DOWN"
+            },
+            {
+              "type": "sparkle",
+              "at": "every sneeze",
+              "on": [
+                0,
+                7,
+                -3
+              ],
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "push",
+            "height": "low"
+          },
+          "id": "s37"
+        },
+        {
+          "at": "Everybody",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "shout",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0,
+            "move": "push"
+          },
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "wow",
+            "do": "idle"
+          },
+          "id": "s38"
+        },
+        {
+          "at": "Throw flour",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "throw"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "flour",
+              "on": "me",
+              "part": "hand"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "happy",
+            "do": "throw"
+          },
+          "id": "s39"
+        },
+        {
+          "at": "The whole town",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "worried",
+              "do": "idle",
+              "y": 8
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "threw",
+              "on": "baker",
+              "size": 2
+            },
+            {
+              "type": "smoke",
+              "at": "sky",
+              "on": "baker",
+              "color": "#ffffff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "happy",
+            "do": "throw"
+          },
+          "id": "s40"
+        },
+        {
+          "at": "baker sneezed",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock",
+              "y": 8
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sneezed",
+              "on": "baker",
+              "part": "face",
+              "size": 1.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 10
+          },
+          "id": "s41"
+        },
+        {
+          "at": "Down",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "wow",
+              "do": "fall",
+              "then": [
+                {
+                  "at": "Hiccupped",
+                  "face": "sheepish",
+                  "do": "idle"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "Down",
+              "on": "baker",
+              "color": "#ffffff"
+            },
+            {
+              "type": "float",
+              "at": "Hiccupped",
+              "on": "baker",
+              "amount": 3,
+              "dur": 0.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "id": "s42"
+        },
+        {
+          "at": "Sneezed",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock",
+              "y": 3
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "Sneezed",
+              "on": "baker",
+              "part": "face",
+              "size": 1.5
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s43"
+        },
+        {
+          "at": "a new dance",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "laugh",
+              "do": "dance",
+              "y": 1
+            }
+          ],
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "dance"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "push"
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "happy",
+            "do": "dance"
+          },
+          "id": "s44"
+        },
+        {
+          "at": "Hic sneeze",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "laugh",
+              "do": "dance",
+              "y": 1.5
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "Hic",
+              "on": "baker",
+              "amount": 1,
+              "dur": 0.3
+            },
+            {
+              "type": "puff",
+              "at": "sneeze",
+              "on": "baker",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "id": "s45"
+        },
+        {
+          "at": "Same time",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "baker",
+              "at": "center",
+              "face": "grin",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "id": "s46"
+        },
+        {
+          "at": "Follow for more",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s47"
+        },
+        {
+          "at": "chew your bread",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "eat"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s48"
+        }
+      ]
+    }
+  ]
+}

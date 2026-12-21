@@ -8,24 +8,24 @@
    "who": "Brightspire's youngest master mage: brilliant, proud, hates losing, secretly kind. Can be rival, mentor or villain depending on the story.",
    "spec": {
     "build": "tall",
-    "shirt": "#3b2a8a",
+    "shirt": "#1f7a8c",
     "front": "suit",
     "frontAcc": "#e2b33c",
-    "pants": "#2b1f6a",
-    "shoes": "#1a1430",
+    "pants": "#145566",
+    "shoes": "#0e2a33",
     "skin": "#f1c27d",
-    "hair": "long",
-    "hairColor": "#e8e8f0",
+    "hair": "fringe",
+    "hairColor": "#9fd0ff",
     "hat": "wizard",
-    "hatColor": "#3b2a8a",
+    "hatColor": "#1f7a8c",
     "hatAcc": "#e2b33c",
     "extras": [
      "robe",
      "mantle"
     ],
-    "robeColor": "#3b2a8a",
+    "robeColor": "#1f7a8c",
     "robeAcc": "#e2b33c",
-    "capeColor": "#5a3ac0",
+    "capeColor": "#3fb7c9",
     "faceStyle": {
      "glasses": "#e2b33c"
     }
@@ -36,8 +36,8 @@
     "pitch": -4
    },
    "powers": [
-    "orb (purple #9b5cff)",
-    "beam (purple)",
+    "orb (ice blue #7fd8ff)",
+    "beam and lightning (ice blue #7fd8ff)",
     "portal",
     "shield"
    ]
@@ -340,9 +340,15 @@
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 0,
+  "episodes_in_book": 1,
   "last_milestone": null,
-  "shown": [],
+  "shown": [
+   {
+    "story": "S0047",
+    "thread": "the Seeing Lenses",
+    "detail": "Through his glasses Hoodie sees the town rule written in glowing letters across the sky, plus a tiny extra line nobody else can read (every sneeze brings you down)."
+   }
+  ],
   "open_threads": [
    "magic leaking into the Town",
    "the Seeing Lenses"
