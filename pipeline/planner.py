@@ -38,17 +38,36 @@ def ready(story):
     from .validate import check
     return not check(story)
 
-def next_job(st=None, sts=None, only=None):
+def held(story, cfg=None):
+    """A saga episode (era medieval) before the saga starts (config schedule.from): not rendered yet."""
+    eras = {(p.get("story") or {}).get("era") for p in story.get("parts", [])}
+    return "medieval" in eras and not C.saga_mode(cfg)
+
+def day_jobs(n, st=None, sts=None):
+    """The next n videos to render together (the morning batch): distinct (story, part), in order."""
+    st = st if st is not None else C.state(); sts = sts or C.stories()
+    import copy
+    fake = {"pending": list(st.get("pending", [])), "stories": copy.deepcopy(st.get("stories", {}))}
+    out = []
+    for _ in range(n):
+        j = next_job(fake, sts)
+        if not j: break
+        out.append({"story": j["story"], "part": j["part"]})
+        fake["pending"].append({"vid": C.video_id(j["story"], j["part"])})
+    return out
+
+def next_job(st=None, sts=None, only=None, part=None):
     """First story (by id) that is not finished: its next part. None if the queue is empty."""
     st = st if st is not None else C.state(); sts = sts or C.stories()
     busy = {p["vid"] for p in st.get("pending", [])}
     for sid, story in sts.items():
         if only and sid != only: continue
         if story.get("pilot") and only != sid: continue   # the pilot is produced only on request (/nuovo S0000)
+        if only != sid and held(story): continue           # saga episodes wait for config schedule.from
         ss = story_status(st, sid)
         if ss["discarded"]: continue
         n = len(story["parts"])
-        nxt = len(ss["published"]) + 1
+        nxt = part or len(ss["published"]) + 1
         while nxt <= n and C.video_id(sid, nxt) in busy:
             nxt += 1  # this part is waiting (or about to be published by hand): a series goes on with its next part
         if nxt > n: continue

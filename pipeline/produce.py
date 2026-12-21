@@ -91,6 +91,20 @@ def send_bundle(b, job=None):
         except Exception as e: print("notes not sent:", e)
     return msg
 
+def announce():
+    """After the morning batch: one message listing the day's videos with the publishing times and 📤 Pubblica tutto."""
+    from . import telegram, schedule
+    st = C.fresh_state(); cfg = C.config()
+    day = C.local_now(cfg).strftime("%Y-%m-%d")
+    items = sorted((p for p in st.get("pending", []) if p.get("batch") == day and not p.get("publish_at")), key=lambda p: (p["story"], p["part"]))
+    if not items:
+        telegram.send("⚠️ Stamattina non è arrivato nessun video: controlla i rendering o premi /nuovo."); return
+    times = schedule.free_times(st, len(items), cfg)
+    lines = [f"• {t.strftime('%H:%M')} → {p['title']}" for p, t in zip(items, times)]
+    telegram.send_buttons("🗓 Video di oggi (" + str(len(items)) + "):\n" + "\n".join(lines) +
+                          "\n\nGuardali uno per uno: ✅ prenota il singolo video, 🔁 lo rifà, ❌ lo scarta. Oppure:",
+                          [[{"text": "📤 Pubblica tutto agli orari", "callback_data": "all:" + day}]])
+
 def deliver():
     """Deliver job: waits for the fixed time, sends the held video, records its message."""
     import json, time, datetime as dt
@@ -110,10 +124,10 @@ def deliver():
         if p["vid"] == b["vid"]: p["message_id"] = msg["message_id"]; p.pop("send_at", None)
     C.save_state(st)
 
-def run(local=False, force=False, story=None, scheduled=False):
+def run(local=False, force=False, story=None, scheduled=False, part=None, batch=False):
     cfg, st = C.config(), C.state()
     # 1) keep the story queue filled (only if an API key is configured)
-    if os.environ.get("ANTHROPIC_API_KEY") and planner.queued_videos(st) < cfg.get("min_queued_videos", 4):
+    if not batch and os.environ.get("ANTHROPIC_API_KEY") and planner.queued_videos(st) < cfg.get("min_queued_videos", 4):
         writer.write_api(cfg.get("write_batch", 3))
     # 2) limits
     made_today = st.setdefault("produced", {}).get(C.today(), 0)
@@ -122,11 +136,14 @@ def run(local=False, force=False, story=None, scheduled=False):
     if not force and len(st.get("pending", [])) >= cfg.get("max_pending", 2):
         print("waiting for approvals"); return
     send_at = next_slot(cfg) if scheduled else None
-    job = planner.next_job(st, only=story)
+    if batch: force = True   # the morning batch: one of the day's videos, sent at once
+    job = planner.next_job(st, only=story, part=part)
     if not job and story:  # a 🔁 may have been saved a moment after this run started: read the state again
         import time; time.sleep(20); st = C.fresh_state(); job = planner.next_job(st, only=story)
     if not job and story:
         print(f"{story}: nothing to render (already waiting or published)"); return
+    if not job and any(planner.held(m) for m in C.stories().values()):
+        print("only saga episodes left: they wait for the saga start (config schedule.from)"); return
     if not job:
         msg = "📭 Coda vuota: servono nuove storie (attività programmata di Claude o ANTHROPIC_API_KEY)."
         print(msg)
@@ -170,7 +187,8 @@ def run(local=False, force=False, story=None, scheduled=False):
     st.setdefault("pending", [])
     st["pending"].append({"vid": vid, "story": job["story"], "part": job["part"], "seed": 0,
                           "message_id": msg["message_id"], "title": title_for(job), "created": C.now(),
-                          "clean": clean, "thumb_t": thumb_t, "impacts": impacts, **({"send_at": send_at} if send_at else {})})
+                          "clean": clean, "thumb_t": thumb_t, "impacts": impacts, **({"send_at": send_at} if send_at else {}),
+                          **({"batch": C.local_now(cfg).strftime("%Y-%m-%d")} if batch or C.saga_mode(cfg) else {})})
     st["produced"][C.today()] = made_today + 1
     st.setdefault("log", []).append({"t": C.now(), "event": "produced", "vid": vid})
     C.save_state(st)
@@ -180,6 +198,9 @@ if __name__ == "__main__":
     ap.add_argument("--local", action="store_true"); ap.add_argument("--force", action="store_true")
     ap.add_argument("--story", default=None)
     ap.add_argument("--scheduled", action="store_true"); ap.add_argument("--deliver", action="store_true")
+    ap.add_argument("--part", type=int, default=None); ap.add_argument("--batch", action="store_true")
+    ap.add_argument("--announce", action="store_true")
     a = ap.parse_args()
     if a.deliver: deliver()
-    else: run(local=a.local, force=a.force, story=a.story, scheduled=a.scheduled)
+    elif a.announce: announce()
+    else: run(local=a.local, force=a.force, story=a.story, scheduled=a.scheduled, part=a.part or None, batch=a.batch)

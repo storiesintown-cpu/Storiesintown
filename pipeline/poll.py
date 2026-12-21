@@ -82,7 +82,22 @@ def publish(item, st):
             notes.append(f"⚠️ Instagram non riuscito: {e}"); traceback.print_exc()
             res["instagram_error"] = str(e)[:900]
             ig_manual = ig["caption"]
-    if plats.get("tiktok"):
+    for name, mod, icon in (("facebook", "publish_facebook", "📘 Facebook"), ("threads", "publish_threads", "🧵 Threads")):
+        if not plats.get(name): continue
+        try:
+            import importlib
+            m = importlib.import_module("." + mod, __package__)
+            if name == "threads":
+                try: C.store_video(yt_path)   # Threads fetches the video from a public URL
+                except Exception as he: print("threads copy not hosted:", he)
+            r = m.upload(yt_path, ig["caption"], cfg); res[name] = r
+            notes.append(f"{icon}: {r.get('url') or 'pubblicato'}")
+        except Exception as e:
+            notes.append(f"⚠️ {icon} non riuscito: {str(e)[:300]}"); traceback.print_exc()
+            res[name + "_error"] = str(e)[:900]
+    if C.saga_mode(cfg):
+        pass   # TikTok is published by hand: the reminder with the video came a few minutes before
+    elif plats.get("tiktok"):
         try:
             from .publish_tiktok import upload
             r = upload(path, tt["caption"], cfg); res["tiktok"] = r
@@ -97,7 +112,7 @@ def publish(item, st):
     else:
         notes.append("🎵 TikTok: salva il video qui sopra e caricalo a mano con il testo qui sotto.")
     ss = planner.story_status(st, item["story"])
-    if any(k in res for k in ("youtube", "instagram", "tiktok")) or not any(plats.values()):
+    if any(k in res for k in ("youtube", "instagram", "tiktok", "facebook", "threads")) or not any(plats.values()):
         ss["published"].append(item["part"])
         st.setdefault("log", []).append({"t": C.now(), "event": "published", "vid": item["vid"], "res": res})
     if ig_manual:
@@ -137,9 +152,19 @@ def ig_comment_later(media_id, text, cfg):
 
 def handle_callback(cb, st):
     data = cb.get("data", ""); action, _, vid = data.partition(":")
+    if action == "all":
+        book_all(cb, st, vid); return
     item = next((p for p in st.get("pending", []) if p["vid"] == vid), None)
     if not item:
         telegram.answer(cb["id"], "Già gestito."); return
+    if action == "ok" and C.saga_mode():
+        from . import schedule
+        was = item.get("publish_at"); t = schedule.book(item, st)
+        if not t:
+            telegram.answer(cb["id"], "Nessun orario libero nei prossimi giorni."); return
+        telegram.answer(cb["id"], ("Già prenotato per " if was else "Prenotato per ") + t.strftime("%H:%M"))
+        telegram.edit_caption(item["message_id"], f"✅ APPROVATO: esce {when(t)}\n{item['title']}")
+        return
     if action == "ok":
         telegram.answer(cb["id"], "Pubblico…")
         res, notes, text = publish(item, st)
@@ -163,6 +188,78 @@ def handle_callback(cb, st):
         telegram.edit_caption(item["message_id"], f"❌ SCARTATO (storia {item['story']} saltata)\n{item['title']}")
         C.drop_video(vid)
         st.setdefault("log", []).append({"t": C.now(), "event": "discarded", "vid": vid})
+
+def when(t):
+    """'oggi alle 14:00' / 'domani alle 11:00' / 'il 27/12 alle 20:30' (t local)."""
+    today = C.local_now().date()
+    d = (t.date() - today).days
+    return ("oggi" if d == 0 else "domani" if d == 1 else t.strftime("il %d/%m")) + " alle " + t.strftime("%H:%M")
+
+def book_all(cb, st, day):
+    """📤 Pubblica tutto: every waiting video of that morning (then any other waiting one) gets the next free time."""
+    from . import schedule
+    items = [p for p in st.get("pending", []) if not p.get("publish_at") and p.get("batch") == day]
+    items += [p for p in st.get("pending", []) if not p.get("publish_at") and p.get("batch") and p not in items]
+    if not items:
+        telegram.answer(cb["id"], "Niente da prenotare: sono già tutti prenotati."); return
+    telegram.answer(cb["id"], "Prenoto…")
+    lines = []
+    for p in sorted(items, key=lambda p: (p["story"], p["part"])):   # story order, a series in its order
+        t = schedule.book(p, st)
+        if not t: lines.append(f"• {p['title']}: nessun orario libero"); continue
+        telegram.edit_caption(p["message_id"], f"✅ APPROVATO: esce {when(t)}\n{p['title']}")
+        lines.append(f"• {when(t)} → {p['title']}")
+    m = C.schedule_cfg().get("tiktok_reminder_min", 5)
+    telegram.send("📤 Prenotati:\n" + "\n".join(lines) + f"\n\nYouTube, Instagram, Facebook e Threads partono da soli. Per TikTok ti scrivo {m} minuti prima di ogni orario, con il video pronto.")
+
+def tiktok_reminder(item, st):
+    """A few minutes before the publishing time: the finished video (with its music) and the TikTok text, to post by hand."""
+    import datetime as dt
+    meta = C.stories()[item["story"]]; pn = item["part"]
+    path = C.fetch_video(item["vid"]); out = path
+    if C.config().get("kit", {}).get("music") == "external" and item.get("clean"):
+        from . import sounds
+        try: out = sounds.youtube_version(path, meta, pn, impacts=item.get("impacts"))[0]
+        except Exception as e: print("tiktok mix failed:", e)
+    t = dt.datetime.fromisoformat(item["publish_at"]).astimezone(C.local_now().tzinfo)
+    tt = captions.build(meta, pn, "tiktok")
+    telegram.send_clip(out, f"⏰ TikTok alle {t.strftime('%H:%M')}: salva questo video e pubblicalo su TikTok così com'è (la musica c'è già, niente suoni di TikTok). Il testo è nel messaggio qui sotto.")
+    telegram.send(tt["caption"])
+    if tt.get("comment"): telegram.send("💬 Dopo la pubblicazione commenta con:\n" + tt["comment"])
+
+def check_due():
+    """Saga mode: TikTok reminders and publications whose time has come (called by the listener every minute or so)."""
+    from . import schedule
+    st = C.fresh_state()
+    rem, pub = schedule.due(st)
+    if not rem and not pub: return
+    for it in rem:
+        try: tiktok_reminder(it, st)
+        except Exception as e: traceback.print_exc(); telegram.send(f"⚠️ Promemoria TikTok per {it['title']} non riuscito: {e}")
+        it["reminded"] = True
+    C.save_state(st); C.commit_state()
+    for it in pub:
+        st = C.fresh_state(); item = next((p for p in st.get("pending", []) if p["vid"] == it["vid"]), None)
+        if not item: continue
+        try:
+            res, notes, text = publish(item, st)
+            st["pending"].remove(item)
+            telegram.edit_caption(item["message_id"], f"✅ PUBBLICATO\n{item['title']}")
+            telegram.send(f"🚀 Uscito: {item['title']}\n" + "\n".join(notes))
+            C.drop_video(item["vid"])
+        except Exception as e:
+            traceback.print_exc(); item["tries"] = item.get("tries", 0) + 1
+            if item["tries"] < 3:
+                telegram.send(f"⚠️ Pubblicazione di {item['title']} non riuscita: {e}. Riprovo tra 10 minuti.")
+                item["publish_at"] = dt_now_plus(10)
+            else:
+                telegram.send(f"⚠️ Pubblicazione di {item['title']} non riuscita 3 volte: {e}. Resta in attesa: premi ✅ per riprenotarla.")
+                item.pop("publish_at", None)
+        C.save_state(st); C.commit_state()
+
+def dt_now_plus(minutes):
+    import datetime as dt
+    return (dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=minutes)).isoformat()
 
 HELP_SOUNDS = ("🎵 Suoni:\n/suoni parola → cerca su Instagram (senza parola: di tendenza)\n"
                "/usa ansia|normale|tranquillo N → collega il risultato N alla famiglia\n"
@@ -248,7 +345,9 @@ def handle_text(msg, st):
     if sound_command(msg, text):
         return
     if text.startswith("/stato"):
-        pend = "\n".join(f"• {p['vid']} – {p['title']}" for p in st.get("pending", [])) or "nessuno"
+        import datetime as _dt
+        pend = "\n".join(f"• {p['vid']} – {p['title']}" + (f" (esce {when(_dt.datetime.fromisoformat(p['publish_at']).astimezone(C.local_now().tzinfo))})" if p.get("publish_at") else "")
+                         for p in st.get("pending", [])) or "nessuno"
         nxt = planner.next_job(st)
         telegram.send(f"⏳ In attesa di approvazione:\n{pend}\n\n📚 Video in coda: {planner.queued_videos(st)}\n"
                       f"➡️ Prossimo: {nxt['story'] + ' parte ' + str(nxt['part']) if nxt else 'nessuno (servono storie)'}\n"
@@ -289,8 +388,22 @@ def check_slots():
     import datetime as dt
     from zoneinfo import ZoneInfo
     cfg = C.config(); slots = cfg.get("slots", [])
-    if not slots: return
     tz = ZoneInfo(cfg.get("slots_tz", "Europe/Rome")); now = dt.datetime.now(tz)
+    if C.rest_day(cfg): return
+    if C.saga_mode(cfg):
+        h, m = map(int, C.schedule_cfg(cfg).get("render_at", "05:30").split(":"))
+        t = now.replace(hour=h, minute=m, second=0, microsecond=0)
+        if not (t <= now < t + dt.timedelta(hours=3)): return
+        key = "batch " + now.strftime("%Y-%m-%d")
+        st = C.fresh_state()
+        if key in st.get("slot_runs", {}): return
+        st.setdefault("slot_runs", {})[key] = C.now()
+        st["slot_runs"] = dict(sorted(st["slot_runs"].items())[-12:])
+        C.save_state(st); C.commit_state()
+        ok = C.dispatch("morning.yml")
+        print(f"{key}: started" if ok else f"{key}: dispatch failed", flush=True)
+        return
+    if not slots: return
     lead = dt.timedelta(minutes=cfg.get("render_lead_min", 140))
     for hm in slots:
         h, m = map(int, hm.split(":"))
@@ -315,6 +428,9 @@ def listen(minutes):
     while time.time() < end:
         try: check_slots()
         except Exception as e: print("slot check failed:", e, flush=True)
+        try:
+            if C.saga_mode(): check_due()
+        except Exception as e: print("due check failed:", e, flush=True); traceback.print_exc()
         try:
             ups = telegram.updates(off, wait=50)
         except Exception as e:

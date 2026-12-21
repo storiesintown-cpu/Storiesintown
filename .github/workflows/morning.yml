@@ -1,0 +1,111 @@
+name: morning
+# Saga mode (config "schedule"): the day's videos rendered side by side early in the morning and sent to Telegram;
+# then one message with the publishing times and "📤 Pubblica tutto". Started by the listener at schedule.render_at.
+on:
+  schedule:
+    - cron: "45 4 * * *"     # UTC backup (05:45 Italian winter time) if the listener did not start it
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "Quanti video (vuoto = quanti orari di pubblicazione ci sono)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: morning
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      jobs: ${{ steps.p.outputs.jobs }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - id: p
+        env:
+          EVENT: ${{ github.event_name }}
+          COUNT: ${{ inputs.count }}
+        run: |
+          pip install -q -r requirements.txt
+          python - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, os
+          from pipeline import common as C, planner
+          cfg = C.config(); st = C.state()
+          day = C.local_now(cfg).strftime("%Y-%m-%d")
+          ok = C.saga_mode(cfg) and not C.rest_day(cfg)
+          if os.environ.get("EVENT") == "schedule":   # backup timer: skip if the bot already started today's batch
+              ok = ok and ("batch " + day) not in st.get("slot_runs", {})
+          made = sum(1 for p in st.get("pending", []) if p.get("batch") == day)
+          n = int(os.environ.get("COUNT") or len(C.schedule_cfg(cfg).get("times", [])) - made)
+          jobs = planner.day_jobs(max(0, n), st) if ok else []
+          print("jobs=" + json.dumps(jobs))
+          EOF
+  render:
+    needs: plan
+    if: needs.plan.outputs.jobs != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        job: ${{ fromJSON(needs.plan.outputs.jobs) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/cache@v4
+        with: { path: ~/piper, key: piper-v1 }
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.npm
+            ~/.cache
+          key: kit-cache-v2
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig > /dev/null
+          pip install -q -r requirements.txt
+          pip install -q "earshot @ git+https://github.com/Leonxlnx/earshot" || echo "earshot not installed: no listening notes"
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q "transformers>=4.40" "librosa>=0.10" || echo "earshot listening extras not installed"
+          mkdir -p ~/.fonts && curl -sL -o ~/.fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf && fc-cache -f > /dev/null
+          bash scripts/install_piper.sh
+      - name: Make video
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m pipeline.produce --batch --story ${{ matrix.job.story }} --part ${{ matrix.job.part }}
+      - name: Tell Telegram the render failed
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          pip install -q requests
+          python -c "from pipeline import telegram; telegram.send('⚠️ Rendering del mattino non riuscito: ${{ matrix.job.story }} parte ${{ matrix.job.part }}. Premi /nuovo per rifarlo.')"
+      - name: Save state
+        if: always()
+        run: bash scripts/commit_state.sh
+  announce:
+    needs: [plan, render]
+    if: always() && needs.plan.outputs.jobs != '[]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Times and "Pubblica tutto"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          pip install -q -r requirements.txt
+          python -m pipeline.produce --announce

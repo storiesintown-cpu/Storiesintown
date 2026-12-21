@@ -39,7 +39,8 @@ jobs:
           from zoneinfo import ZoneInfo
           c = C.config(); s = C.state()   # state() drops stale waiting items
           busy = len(s.get("pending", [])) >= c.get("max_pending", 2)
-          if os.environ.get("EVENT") == "schedule":   # backup timer: skip if the bot already started this slot
+          if os.environ.get("EVENT") == "schedule" and (C.saga_mode(c) or C.rest_day(c)): busy = True   # saga: morning.yml does it
+          elif os.environ.get("EVENT") == "schedule":   # backup timer: skip if the bot already started this slot
               tz = ZoneInfo(c.get("slots_tz", "Europe/Rome")); now = dt.datetime.now(tz); k = None
               for hm in sorted(c.get("slots", [])):
                   h, m = map(int, hm.split(":")); t = now.replace(hour=h, minute=m, second=0, microsecond=0)

@@ -15,7 +15,11 @@ def _call(method, files=None, **params):
 def chat_id(): return os.environ["TELEGRAM_CHAT_ID"].strip()
 
 def buttons(vid):
-    return {"inline_keyboard": [[{"text": "✅ Pubblica", "callback_data": f"ok:{vid}"},
+    try:
+        from . import common as C
+        ok = "✅ Approva" if C.saga_mode() else "✅ Pubblica"   # saga: ✅ books the video for its publishing time
+    except Exception: ok = "✅ Pubblica"
+    return {"inline_keyboard": [[{"text": ok, "callback_data": f"ok:{vid}"},
                                  {"text": "🔁 Rifai", "callback_data": f"redo:{vid}"},
                                  {"text": "❌ Scarta", "callback_data": f"no:{vid}"}]]}
 
@@ -27,6 +31,7 @@ def send_video(path, caption, vid):
 def send_photo(path, caption):
     with open(path, "rb") as f:
         return _call("sendPhoto", files={"photo": f}, chat_id=chat_id(), caption=caption[:1000])
+def send_buttons(text, rows): return _call("sendMessage", chat_id=chat_id(), text=text[:4000], reply_markup={"inline_keyboard": rows})
 def send(text): return _call("sendMessage", chat_id=chat_id(), text=text[:4000], disable_web_page_preview=True)
 def edit_caption(msg_id, text):
     try: _call("editMessageCaption", chat_id=chat_id(), message_id=msg_id, caption=text[:1024])

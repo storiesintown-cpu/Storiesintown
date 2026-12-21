@@ -129,3 +129,23 @@ def drop_video(vid):
         gh("release", "delete-asset", RELEASE_TAG, vid + ".mp4", "-y", check=False)
         r = _renders()
         if r.pop(vid, None): json.dump(r, open(RENDERS, "w"), indent=1, sort_keys=True)
+
+
+def schedule_cfg(cfg=None):
+    return (cfg or config()).get("schedule") or {}
+
+def local_now(cfg=None):
+    import datetime as dt
+    from zoneinfo import ZoneInfo
+    cfg = cfg or config()
+    return dt.datetime.now(ZoneInfo(cfg.get("slots_tz", "Europe/Rome")))
+
+def saga_mode(cfg=None, day=None):
+    """True from schedule.from on (Italian date): morning batch + booked publishing times."""
+    sc = schedule_cfg(cfg); f = sc.get("from")
+    d = day or local_now(cfg).strftime("%Y-%m-%d")
+    return bool(f) and d >= f
+
+def rest_day(cfg=None, day=None):
+    d = day or local_now(cfg).strftime("%Y-%m-%d")
+    return d in (schedule_cfg(cfg).get("rest_days") or [])

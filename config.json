@@ -15,7 +15,9 @@
   "platforms": {
     "youtube": true,
     "instagram": true,
-    "tiktok": true
+    "tiktok": true,
+    "facebook": false,
+    "threads": false
   },
   "youtube": {
     "privacy": "public",
@@ -57,5 +59,24 @@
     "19:00",
     "22:00"
   ],
-  "slots_tz": "Europe/Rome"
+  "slots_tz": "Europe/Rome",
+  "schedule": {
+    "_doc": "From 'from' on: every morning the day's videos are rendered together (render_at, Italian time) and arrive on Telegram; ✅ or '📤 Pubblica tutto' books them for the 'times' below and the bot publishes them then; TikTok is by hand: a reminder with the video arrives tiktok_reminder_min minutes before. Before 'from' the old way (slots) runs. 'rest_days': no new videos. Stories with era medieval (the saga) wait for 'from'.",
+    "from": "2026-12-26",
+    "times": [
+      "11:00",
+      "14:00",
+      "20:30",
+      "23:30"
+    ],
+    "render_at": "05:30",
+    "tiktok_reminder_min": 5,
+    "rest_days": [
+      "2026-12-25"
+    ]
+  },
+  "facebook": {
+    "graph_version": "v25.0"
+  },
+  "threads": {}
 }
