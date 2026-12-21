@@ -1,0 +1,1818 @@
+{
+  "id": "S0049",
+  "engine": "kit",
+  "rule": "In this forest, every word you say out loud floats away as glowing letters, and the wolves follow the glow.",
+  "title": "In this forest, your words glow and wolves follow them",
+  "description": "Say one word in the Whispering Wood and it floats away glowing, with a pack of wolves right behind it. So I said all of them.",
+  "hashtags": [
+    "#wolves",
+    "#forest",
+    "#spooky",
+    "#cousin",
+    "#bet",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In this forest, your words glow and wolves follow them",
+        "rule": "In this forest, every word you say out loud floats away as glowing letters, and the wolves follow the glow.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "tam": {
+            "build": "kid",
+            "shirt": "#5a7d2a",
+            "front": "stripes",
+            "frontAcc": "#c9b26b",
+            "pants": "#4a3520",
+            "shoes": "#2a1a10",
+            "skin": "#c68642",
+            "hair": "curly",
+            "hairColor": "#1a0f0a",
+            "hat": "hood",
+            "hatColor": "#3f5a1e"
+          },
+          "merchant": {
+            "build": "round",
+            "shirt": "#8a3b9e",
+            "front": "buttons",
+            "frontAcc": "#ffd23f",
+            "pants": "#4a2c18",
+            "shoes": "#2a1a10",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#6b4326",
+            "hat": "top",
+            "hatColor": "#4a1f5a",
+            "faceStyle": {
+              "mustache": "#6b4326"
+            }
+          },
+          "wood1": {
+            "build": "adult",
+            "shirt": "#8b2e1e",
+            "front": "stripes",
+            "frontAcc": "#3a1a10",
+            "pants": "#3a3a2a",
+            "shoes": "#2a1a10",
+            "skin": "#e0ac69",
+            "hair": "short",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "mustache": "#3b2414"
+            }
+          },
+          "wood2": {
+            "build": "tall",
+            "shirt": "#4a6b2a",
+            "front": "stripes",
+            "frontAcc": "#2a3a1a",
+            "pants": "#3a3a2a",
+            "shoes": "#2a1a10",
+            "skin": "#8d5524",
+            "hair": "bald",
+            "hairColor": "#222222"
+          }
+        },
+        "voices": {
+          "tam": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "+12Hz",
+            "rate": "+6%"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "paragraphs": [
+          {
+            "text": "In this forest, every word you say out loud floats away as glowing letters, and the wolves follow the glow.",
+            "mood": "night"
+          },
+          {
+            "text": "Whisper? A tiny spark. Shout? A bonfire. Sneeze, and the whole pack knows where you are.",
+            "mood": "night"
+          },
+          {
+            "text": "Last spring, a merchant sang his way through. They found his umbrella. He's still running.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So woodcutters talk with their hands. Only the owls gossip.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "And me? I talk. A lot. Constantly. It's basically my power.",
+            "mood": "playful"
+          },
+          {
+            "text": "My cousin Tam bet me I couldn't cross the forest at night without saying one word.",
+            "mood": "playful"
+          },
+          {
+            "text": "One word, and you carry my bag for a year.",
+            "mood": "playful",
+            "speaker": "tam",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Halfway through, in total silence, Tam stepped on a thorn.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "Ow!",
+            "mood": "trouble",
+            "speaker": "tam",
+            "emotion": "shout"
+          },
+          {
+            "text": "A huge glowing O and W floated over the trees. Then eyes. Six pairs of yellow eyes.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Run.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "whisper"
+          },
+          {
+            "text": "We ran. They were faster. We climbed a rock. They jumped higher. Tam threw his bag. They ate the bag.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Then I had an idea. The worst idea. Talking.",
+            "mood": "hush"
+          },
+          {
+            "text": "I talked. About everything. My socks. My cousin's snoring. Every rule I know.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Glowing letters poured out of me like a river of light, drifting off into the trees. The wolves chased every one.",
+            "mood": "wonder"
+          },
+          {
+            "text": "By the time I finished my sock story, they were miles away. Tam and I walked home.",
+            "mood": "light"
+          },
+          {
+            "text": "You said words. Lots. You lost the bet.",
+            "mood": "light",
+            "speaker": "tam",
+            "emotion": "angry"
+          },
+          {
+            "text": "Worth it.",
+            "mood": "light",
+            "speaker": "me",
+            "emotion": "proud"
+          },
+          {
+            "text": "Now I carry his bag. And every night, the wolves wait at the edge of the forest. For the end of the sock story.",
+            "mood": "playful"
+          },
+          {
+            "text": "Follow for more towns. Quietly.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "forest",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "w1",
+              "kind": "wolf",
+              "at": [
+                4,
+                -9
+              ],
+              "ry": -30,
+              "color": "#55555f",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.4
+          },
+          "id": "s01"
+        },
+        {
+          "at": "every word",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "talk",
+              "do": "talk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "word",
+              "on": "folk1",
+              "text": "HELLO"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s02"
+        },
+        {
+          "at": "floats away",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "worried",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "floats",
+              "on": [
+                0,
+                5,
+                -1
+              ],
+              "text": "HELLO"
+            },
+            {
+              "type": "sparkle",
+              "at": "floats",
+              "on": [
+                0,
+                5,
+                -1
+              ],
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s03"
+        },
+        {
+          "at": "the wolves follow",
+          "place": "forest",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "w1",
+              "kind": "wolf",
+              "at": [
+                -3,
+                -6
+              ],
+              "ry": 40,
+              "color": "#55555f",
+              "eyes": "#ffd23f",
+              "run": true
+            },
+            {
+              "id": "w2",
+              "kind": "wolf",
+              "at": [
+                3,
+                -8
+              ],
+              "ry": -40,
+              "color": "#55555f",
+              "eyes": "#ffd23f",
+              "run": true
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "id": "s04"
+        },
+        {
+          "at": "Whisper",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "Whisper",
+              "on": "folk2",
+              "part": "above",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0
+          },
+          "id": "s05"
+        },
+        {
+          "at": "Shout",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "shout",
+              "do": "fist",
+              "then": [
+                {
+                  "at": "bonfire",
+                  "face": "scared",
+                  "do": "scared"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "Shout",
+              "on": "folk3",
+              "text": "HEY!",
+              "until": "bonfire"
+            },
+            {
+              "type": "fire",
+              "at": "bonfire",
+              "on": "folk3",
+              "part": "above",
+              "size": 1.5,
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s06"
+        },
+        {
+          "at": "Sneeze",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "Sneeze",
+              "on": "folk4",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s07"
+        },
+        {
+          "at": "whole pack",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "front",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "props": [
+            {
+              "id": "w1",
+              "kind": "wolf",
+              "at": [
+                -4,
+                -7
+              ],
+              "ry": 30,
+              "color": "#55555f",
+              "eyes": "#ffd23f",
+              "howl": true
+            },
+            {
+              "id": "w2",
+              "kind": "wolf",
+              "at": [
+                0,
+                -9
+              ],
+              "ry": 0,
+              "color": "#55555f",
+              "eyes": "#ffd23f",
+              "howl": true
+            },
+            {
+              "id": "w3",
+              "kind": "wolf",
+              "at": [
+                4,
+                -7
+              ],
+              "ry": -30,
+              "color": "#55555f",
+              "eyes": "#ffd23f",
+              "howl": true
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "id": "s08"
+        },
+        {
+          "at": "Last spring",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "merchant",
+              "at": "center",
+              "face": "happy",
+              "do": "dance"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "sang",
+              "on": "merchant"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 10
+          },
+          "look": "flashback",
+          "id": "s09"
+        },
+        {
+          "at": "found his umbrella",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "u",
+              "kind": "umbrella",
+              "at": [
+                0,
+                1
+              ],
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:u"
+          },
+          "look": "flashback",
+          "id": "s10"
+        },
+        {
+          "at": "still running",
+          "place": "field",
+          "cast": [
+            {
+              "who": "merchant",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "to": "offRight",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "running",
+              "on": "merchant"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "move": "follow"
+          },
+          "look": "flashback",
+          "id": "s11"
+        },
+        {
+          "at": "So woodcutters",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "wood1",
+              "at": "left",
+              "face": "meh",
+              "do": "point",
+              "look": "wood2"
+            },
+            {
+              "who": "wood2",
+              "at": "right",
+              "face": "meh",
+              "do": "talk",
+              "look": "wood1"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s12"
+        },
+        {
+          "at": "Only the owls",
+          "place": "forest",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "owl",
+              "kind": "owl",
+              "at": [
+                0,
+                0.5
+              ],
+              "y": 1.2,
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "gossip",
+              "on": "prop:owl",
+              "text": "WHO?"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:owl"
+          },
+          "id": "s13"
+        },
+        {
+          "at": "And me",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10
+          },
+          "sky": "afternoon",
+          "id": "s14"
+        },
+        {
+          "at": "Constantly",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "talk",
+              "do": "talk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "Constantly",
+              "on": "me",
+              "text": "BLAH BLAH"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "afternoon",
+          "id": "s15"
+        },
+        {
+          "at": "my power",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "afternoon",
+          "id": "s16"
+        },
+        {
+          "at": "My cousin Tam",
+          "place": "street",
+          "cast": [
+            {
+              "who": "tam",
+              "at": "left",
+              "face": "smug",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "tam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "dusk",
+          "id": "s17"
+        },
+        {
+          "at": "without saying one word",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "id": "s18"
+        },
+        {
+          "at": "One word",
+          "place": "street",
+          "cast": [
+            {
+              "who": "tam",
+              "at": "center",
+              "face": "smug",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "id": "s19"
+        },
+        {
+          "at": "carry my bag",
+          "place": "street",
+          "cast": [
+            {
+              "who": "tam",
+              "at": "left",
+              "face": "grin",
+              "do": "pointL"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "worried",
+              "do": "idle",
+              "look": "tam"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "at": [
+                0,
+                1.4
+              ],
+              "text": "TAM"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "sky": "dusk",
+          "id": "s20"
+        },
+        {
+          "at": "Halfway through",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "sneak"
+            },
+            {
+              "who": "tam",
+              "at": "right",
+              "face": "worried",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s21"
+        },
+        {
+          "at": "in total silence",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s22"
+        },
+        {
+          "at": "Tam stepped",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "tam",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock",
+              "then": [
+                {
+                  "at": "Ow",
+                  "face": "shout",
+                  "do": "jump"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "Ow",
+              "on": "tam",
+              "text": "OW!"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s23"
+        },
+        {
+          "at": "A huge glowing",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "gasp",
+              "do": "look"
+            },
+            {
+              "who": "tam",
+              "at": "right",
+              "face": "scared",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "huge",
+              "on": [
+                0,
+                7,
+                -2
+              ],
+              "text": "O W"
+            },
+            {
+              "type": "sparkle",
+              "at": "glowing",
+              "on": [
+                0,
+                7,
+                -2
+              ],
+              "color": "#ffd23f",
+              "size": 2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s24"
+        },
+        {
+          "at": "Then eyes",
+          "place": "forest",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "w1",
+              "kind": "wolf",
+              "at": [
+                -4,
+                -6
+              ],
+              "ry": 30,
+              "color": "#55555f",
+              "eyes": "#ffd23f"
+            },
+            {
+              "id": "w2",
+              "kind": "wolf",
+              "at": [
+                0,
+                -8
+              ],
+              "ry": 0,
+              "color": "#55555f",
+              "eyes": "#ffd23f"
+            },
+            {
+              "id": "w3",
+              "kind": "wolf",
+              "at": [
+                4,
+                -6
+              ],
+              "ry": -30,
+              "color": "#55555f",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "fx": [
+            {
+              "type": "dark",
+              "at": "eyes",
+              "dur": 0.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "id": "s25"
+        },
+        {
+          "at": "Six pairs",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "then": [
+                {
+                  "at": "Run",
+                  "face": "worried",
+                  "do": "talk"
+                }
+              ]
+            },
+            {
+              "who": "tam",
+              "at": "right",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "Run",
+              "on": "me",
+              "part": "above",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s26"
+        },
+        {
+          "at": "We ran",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "to": "offRight",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ran",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "id": "s27"
+        },
+        {
+          "at": "They were faster",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "right",
+              "face": "scared",
+              "do": "scared",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "id": "w1",
+              "kind": "wolf",
+              "at": [
+                -2,
+                -2
+              ],
+              "ry": 70,
+              "color": "#55555f",
+              "eyes": "#ffd23f",
+              "run": true
+            },
+            {
+              "id": "w2",
+              "kind": "wolf",
+              "at": [
+                -4,
+                -4
+              ],
+              "ry": 70,
+              "color": "#55555f",
+              "eyes": "#ffd23f",
+              "run": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s28"
+        },
+        {
+          "at": "We climbed a rock",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "y": 2
+            },
+            {
+              "who": "tam",
+              "at": "right",
+              "face": "scared",
+              "do": "scared",
+              "y": 2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "id": "s29"
+        },
+        {
+          "at": "They jumped higher",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "gasp",
+              "do": "shock",
+              "y": 2
+            }
+          ],
+          "props": [
+            {
+              "id": "w1",
+              "kind": "wolf",
+              "at": [
+                2,
+                -2
+              ],
+              "ry": -30,
+              "color": "#55555f",
+              "eyes": "#ffd23f",
+              "howl": true
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s30"
+        },
+        {
+          "at": "Tam threw his bag",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "tam",
+              "at": "center",
+              "face": "angry",
+              "do": "throw"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "bag",
+              "on": "tam",
+              "part": "hand"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s31"
+        },
+        {
+          "at": "They ate the bag",
+          "place": "forest",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "w1",
+              "kind": "wolf",
+              "at": [
+                0,
+                -1
+              ],
+              "ry": 0,
+              "color": "#55555f",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 10
+          },
+          "sfx": [
+            {
+              "at": "ate",
+              "s": "chomp"
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "Then I had an idea",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "Talking",
+                  "face": "grin"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s33"
+        },
+        {
+          "at": "I talked",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "talk",
+              "do": "talk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "talked",
+              "on": "me",
+              "text": "SO..."
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s34"
+        },
+        {
+          "at": "My socks",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "talk",
+              "do": "talk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "socks",
+              "on": "me",
+              "text": "SOCKS"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s35"
+        },
+        {
+          "at": "My cousin's snoring",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "talk",
+              "do": "talk",
+              "look": "tam"
+            },
+            {
+              "who": "tam",
+              "at": "right",
+              "face": "meh",
+              "do": "facepalm"
+            }
+          ],
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "snoring",
+              "on": "me",
+              "text": "SNORING"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s36"
+        },
+        {
+          "at": "Every rule I know",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "talk",
+              "do": "pointUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "rule",
+              "on": "me",
+              "text": "RULE ONE..."
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10
+          },
+          "id": "s37"
+        },
+        {
+          "at": "Glowing letters poured",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "talk",
+              "do": "talk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "Glowing",
+              "on": "me",
+              "color": "#ffd23f"
+            },
+            {
+              "type": "label",
+              "at": "poured",
+              "on": [
+                -3,
+                5,
+                -2
+              ],
+              "text": "SOCK"
+            },
+            {
+              "type": "label",
+              "at": "poured",
+              "on": [
+                2,
+                6,
+                -3
+              ],
+              "text": "THE"
+            },
+            {
+              "type": "label",
+              "at": "poured",
+              "on": [
+                4,
+                4,
+                -4
+              ],
+              "text": "AND"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s38"
+        },
+        {
+          "at": "river of light",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "talk",
+              "do": "talk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "river",
+              "on": [
+                3,
+                5,
+                -4
+              ],
+              "color": "#ffd23f",
+              "n": 40
+            },
+            {
+              "type": "label",
+              "at": "river",
+              "on": [
+                5,
+                5,
+                -6
+              ],
+              "text": "WAIT"
+            },
+            {
+              "type": "label",
+              "at": "river",
+              "on": [
+                -2,
+                6,
+                -5
+              ],
+              "text": "SO"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 25
+          },
+          "id": "s39"
+        },
+        {
+          "at": "The wolves chased",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "wow",
+              "do": "talk"
+            },
+            {
+              "who": "tam",
+              "at": "right",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "id": "w1",
+              "kind": "wolf",
+              "at": [
+                5,
+                -6
+              ],
+              "ry": 90,
+              "color": "#55555f",
+              "eyes": "#ffd23f",
+              "run": true
+            },
+            {
+              "id": "w2",
+              "kind": "wolf",
+              "at": [
+                7,
+                -9
+              ],
+              "ry": 90,
+              "color": "#55555f",
+              "eyes": "#ffd23f",
+              "run": true
+            },
+            {
+              "id": "w3",
+              "kind": "wolf",
+              "at": [
+                4,
+                -10
+              ],
+              "ry": 90,
+              "color": "#55555f",
+              "eyes": "#ffd23f",
+              "run": true
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "id": "s40"
+        },
+        {
+          "at": "By the time",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "talk",
+              "do": "talk"
+            },
+            {
+              "who": "tam",
+              "at": "right",
+              "face": "sleepy",
+              "do": "sit"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "finished",
+              "on": "tam"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "dawn",
+          "id": "s41"
+        },
+        {
+          "at": "miles away",
+          "place": "forest",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "do": "stretch"
+            },
+            {
+              "who": "tam",
+              "at": "right",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "sky": "dawn",
+          "id": "s42"
+        },
+        {
+          "at": "walked home",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "happy",
+              "do": "idle",
+              "move": "walk"
+            },
+            {
+              "who": "tam",
+              "at": "farLeft",
+              "face": "meh",
+              "do": "idle",
+              "to": "left",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "move": "follow"
+          },
+          "sky": "dawn",
+          "id": "s43"
+        },
+        {
+          "at": "You said words",
+          "place": "street",
+          "cast": [
+            {
+              "who": "tam",
+              "at": "center",
+              "face": "angry",
+              "do": "point",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "dawn",
+          "id": "s44"
+        },
+        {
+          "at": "lost the bet",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "dawn",
+          "id": "s45"
+        },
+        {
+          "at": "Worth it",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s46"
+        },
+        {
+          "at": "Now I carry",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "meh",
+              "do": "carry"
+            },
+            {
+              "who": "tam",
+              "at": "right",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag",
+              "hold": "me",
+              "text": "TAM"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s47"
+        },
+        {
+          "at": "every night",
+          "place": "forest",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "w1",
+              "kind": "wolf",
+              "at": [
+                -4,
+                -6
+              ],
+              "ry": 20,
+              "color": "#55555f",
+              "eyes": "#ffd23f"
+            },
+            {
+              "id": "w2",
+              "kind": "wolf",
+              "at": [
+                0,
+                -7
+              ],
+              "ry": 0,
+              "color": "#55555f",
+              "eyes": "#ffd23f"
+            },
+            {
+              "id": "w3",
+              "kind": "wolf",
+              "at": [
+                4,
+                -6
+              ],
+              "ry": -20,
+              "color": "#55555f",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s48"
+        },
+        {
+          "at": "wait at the edge",
+          "place": "forest",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "w2",
+              "kind": "wolf",
+              "at": [
+                0,
+                -4
+              ],
+              "ry": 0,
+              "color": "#55555f",
+              "eyes": "#ffd23f"
+            },
+            {
+              "id": "w3",
+              "kind": "wolf",
+              "at": [
+                3,
+                -6
+              ],
+              "ry": -20,
+              "color": "#55555f",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s49"
+        },
+        {
+          "at": "sock story",
+          "place": "forest",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "w2",
+              "kind": "wolf",
+              "at": [
+                0,
+                -1
+              ],
+              "ry": 0,
+              "color": "#55555f",
+              "eyes": "#ffd23f",
+              "howl": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "question",
+              "at": "sock",
+              "on": "prop:w2"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s50"
+        },
+        {
+          "at": "Follow for more",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s51"
+        },
+        {
+          "at": "Quietly",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "Quietly",
+              "on": "me",
+              "part": "above",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15
+          },
+          "id": "s52"
+        }
+      ]
+    }
+  ]
+}
