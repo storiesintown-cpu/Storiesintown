@@ -212,7 +212,8 @@
     "S0039": {
       "published": [
         1,
-        2
+        2,
+        3
       ],
       "discarded": false
     }
@@ -241,37 +242,25 @@
       "clean": true,
       "thumb_t": 12.3,
       "impacts": null
-    },
-    {
-      "vid": "S0039_p3",
-      "story": "S0039",
-      "part": 3,
-      "seed": 0,
-      "message_id": 265,
-      "title": "In this town, everyone is born with an element. Except me. (Part 3/3)",
-      "created": "2026-12-21T10:32:00+00:00",
-      "clean": true,
-      "thumb_t": 7.3,
-      "impacts": null
     }
   ],
   "produced": {
-    "2026-12-10": 4,
-    "2026-12-13": 3,
-    "2026-12-16": 3,
+    "2026-12-19": 4,
+    "2026-12-18": 3,
+    "2026-12-21": 1,
     "2026-12-08": 2,
     "2026-12-15": 3,
-    "2026-12-18": 3,
-    "2026-12-14": 3,
-    "2026-12-19": 4,
-    "2026-12-20": 8,
-    "2026-12-12": 3,
-    "2026-12-11": 3,
-    "2026-12-21": 1,
     "2026-12-09": 4,
-    "2026-12-17": 3
+    "2026-12-10": 4,
+    "2026-12-20": 8,
+    "2026-12-13": 3,
+    "2026-12-11": 3,
+    "2026-12-16": 3,
+    "2026-12-14": 3,
+    "2026-12-17": 3,
+    "2026-12-12": 3
   },
-  "telegram_offset": 444748008,
+  "telegram_offset": 444748009,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -1434,6 +1423,34 @@
       "t": "2026-12-21T10:32:00+00:00",
       "event": "produced",
       "vid": "S0039_p3"
+    },
+    {
+      "t": "2026-12-21T13:14:05+00:00",
+      "event": "published",
+      "vid": "S0039_p3",
+      "res": {
+        "youtube": {
+          "id": "x5gvFTsXxQQ",
+          "url": "https://youtube.com/shorts/x5gvFTsXxQQ",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "17926595805527571",
+          "url": "https://www.instagram.com/reel/DhNjoQKyVwL/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7721744486065309718",
+          "url": "",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX"
+        }
+      }
     }
   ],
   "slot_runs": {
