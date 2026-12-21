@@ -1,1669 +1,1669 @@
 {
- "id": "S0050",
- "engine": "kit",
- "rule": "At this academy, lunch is alive, and you have to beat it before you can eat it.",
- "title": "At this academy, you have to beat your lunch",
- "description": "Bread rolls bite and the Tuesday pudding has never lost a fight. Then a rank F kid read the rule very carefully.",
- "hashtags": [
-  "#lunch",
-  "#pudding",
-  "#cafeteria",
-  "#magicacademy",
-  "#rockpaperscissors",
-  "#animation"
- ],
- "parts": [
-  {
-   "part": 1,
-   "parts": 1,
-   "story": {
-    "title": "At this academy, you have to beat your lunch",
-    "rule": "At this academy, lunch is alive, and you have to beat it before you can eat it.",
-    "era": "medieval",
-    "cast": {
-     "me": {
-      "build": "kid",
-      "shirt": "#f77f00",
-      "front": "hoodie",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#ffffff",
-      "skin": "#f1c27d",
-      "hair": "messy",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "glasses": "#111111",
-       "freckles": 1
-      }
-     },
-     "gristle": {
-      "build": "round",
-      "shirt": "#f4f4f4",
-      "front": "armor",
-      "frontAcc": "#ffffff",
-      "pants": "#5a5a64",
-      "shoes": "#2a2a2a",
-      "skin": "#e0ac69",
-      "hair": "bun",
-      "hairColor": "#9a9a9a",
-      "hat": "chef",
-      "extras": [
-       "pauldrons"
-      ],
-      "metal": true,
-      "faceStyle": {
-       "brow": "#5a5a5a"
-      }
-     },
-     "pip": {
-      "build": "kid",
-      "shirt": "#ffd23f",
-      "front": "star",
-      "frontAcc": "#e85d04",
-      "pants": "#3a5a8a",
-      "shoes": "#ffffff",
-      "skin": "#ffdbac",
-      "hair": "bun",
-      "hairColor": "#8a4a1a",
-      "extras": [
-       "robe"
-      ],
-      "robeColor": "#3a5a8a",
-      "faceStyle": {
-       "freckles": 1
-      }
-     },
-     "pref": {
-      "build": "adult",
-      "shirt": "#2d6a4f",
-      "front": "buttons",
-      "frontAcc": "#e2b33c",
-      "pants": "#1b4332",
-      "shoes": "#111111",
-      "skin": "#f1c27d",
-      "hair": "short",
-      "hairColor": "#222222",
-      "hat": "wizard",
-      "hatColor": "#2d6a4f",
-      "hatAcc": "#e2b33c",
-      "extras": [
-       "robe"
-      ],
-      "robeColor": "#2d6a4f"
-     }
-    },
-    "voices": {
-     "gristle": {
-      "name": "en-US-AvaMultilingualNeural",
-      "pitch": "-6Hz",
-      "rate": "+0%"
-     },
-     "pip": {
-      "name": "en-US-EmmaMultilingualNeural",
-      "pitch": "+10Hz",
-      "rate": "+6%"
-     }
-    },
-    "music": "fun",
-    "tail": 1.2,
-    "paragraphs": [
-     {
-      "text": "At this academy, lunch is alive, and you have to beat it before you can eat it.",
-      "mood": "playful"
-     },
-     {
-      "text": "Bread rolls bite. Apples dodge. The cake has a black belt.",
-      "mood": "playful"
-     },
-     {
-      "text": "But the worst is Tuesday pudding. A green blob that has never lost a fight.",
-      "mood": "sneaky"
-     },
-     {
-      "text": "Last year it ate a prefect. He came out on Thursday.",
-      "mood": "flashback"
-     },
-     {
-      "text": "So the cafeteria is run by Madame Gristle, the only cook in the realm who wears armour to work.",
-      "mood": "playful"
-     },
-     {
-      "text": "No fighting, no eating. Next!",
-      "mood": "playful",
-      "speaker": "gristle",
-      "emotion": "shout"
-     },
-     {
-      "text": "And me? Rank F. My lunch beats me daily. Yesterday a bread roll stole my spoon.",
-      "mood": "light"
-     },
-     {
-      "text": "My friend Pip has a plan for everything. Mostly bad plans.",
-      "mood": "light"
-     },
-     {
-      "text": "Tuesday pudding. Today we win.",
-      "mood": "light",
-      "speaker": "pip",
-      "emotion": "excited"
-     },
-     {
-      "text": "Then the pudding saw us. It wobbled. It grew. It swallowed my tray, my spoon, and half of Pip.",
-      "mood": "trouble"
-     },
-     {
-      "text": "Why is it warm in here?",
-      "mood": "trouble",
-      "speaker": "pip",
-      "emotion": "scared"
-     },
-     {
-      "text": "Three tries. A boy cast fire. The pudding ate the fire.",
-      "mood": "chaos"
-     },
-     {
-      "text": "A girl froze it. Now it was angry sorbet. Madame Gristle swung her ladle. The pudding kept the ladle.",
-      "mood": "chaos"
-     },
-     {
-      "text": "Then I remembered the rule. You have to beat your lunch. Nobody said fight it.",
-      "mood": "hush"
-     },
-     {
-      "text": "Pudding! Rock, paper, scissors!",
-      "mood": "hush",
-      "speaker": "me",
-      "emotion": "shout"
-     },
-     {
-      "text": "The cafeteria went silent. A pudding has no hands. It can only make a fist. Rock. I played paper.",
-      "mood": "hush"
-     },
-     {
-      "text": "It spat out Pip, my tray, the ladle, and the prefect's hat from last year.",
-      "mood": "chaos"
-     },
-     {
-      "text": "The rank F kid... beat the pudding?",
-      "mood": "playful",
-      "speaker": "gristle",
-      "emotion": "surprised"
-     },
-     {
-      "text": "Next Tuesday, the pudding came back with two spoons sticking out of it. Scissors. It's been practising.",
-      "mood": "playful"
-     },
-     {
-      "text": "Follow for more towns. Bring paper.",
-      "mood": "ending"
-     }
-    ]
-   },
-   "shots": [
+  "id": "S0050",
+  "engine": "kit",
+  "rule": "At this academy, lunch is alive, and you have to beat it before you can eat it.",
+  "title": "At this academy, you have to beat your lunch",
+  "description": "Bread rolls bite and the Tuesday pudding has never lost a fight. Then a rank F kid read the rule very carefully.",
+  "hashtags": [
+    "#lunch",
+    "#pudding",
+    "#cafeteria",
+    "#magicacademy",
+    "#rockpaperscissors",
+    "#animation"
+  ],
+  "parts": [
     {
-     "place": "hall",
-     "look": "epic",
-     "cast": [],
-     "cam": {
-      "size": "wide",
-      "angle": 0,
-      "move": "push",
-      "speed": 1.4
-     },
-     "crowd": {
-      "n": 10,
-      "where": "sides",
-      "face": "happy",
-      "do": "eat"
-     },
-     "id": "s01"
-    },
-    {
-     "at": "lunch is alive",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "folk1",
-       "at": "center",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "props": [
-      {
-       "id": "ap",
-       "kind": "apple",
-       "at": [
-        -1.4,
-        1
-       ],
-       "y": 1
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "At this academy, you have to beat your lunch",
+        "rule": "At this academy, lunch is alive, and you have to beat it before you can eat it.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "gristle": {
+            "build": "round",
+            "shirt": "#f4f4f4",
+            "front": "armor",
+            "frontAcc": "#ffffff",
+            "pants": "#5a5a64",
+            "shoes": "#2a2a2a",
+            "skin": "#e0ac69",
+            "hair": "bun",
+            "hairColor": "#9a9a9a",
+            "hat": "chef",
+            "extras": [
+              "pauldrons"
+            ],
+            "metal": true,
+            "faceStyle": {
+              "brow": "#5a5a5a"
+            }
+          },
+          "pip": {
+            "build": "kid",
+            "shirt": "#ffd23f",
+            "front": "star",
+            "frontAcc": "#e85d04",
+            "pants": "#3a5a8a",
+            "shoes": "#ffffff",
+            "skin": "#ffdbac",
+            "hair": "bun",
+            "hairColor": "#8a4a1a",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#3a5a8a",
+            "faceStyle": {
+              "freckles": 1
+            }
+          },
+          "pref": {
+            "build": "adult",
+            "shirt": "#2d6a4f",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#1b4332",
+            "shoes": "#111111",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#222222",
+            "hat": "wizard",
+            "hatColor": "#2d6a4f",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#2d6a4f"
+          }
+        },
+        "voices": {
+          "gristle": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-6Hz",
+            "rate": "+0%"
+          },
+          "pip": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          }
+        },
+        "music": "fun",
+        "tail": 1.2,
+        "paragraphs": [
+          {
+            "text": "At this academy, lunch is alive, and you have to beat it before you can eat it.",
+            "mood": "playful"
+          },
+          {
+            "text": "Bread rolls bite. Apples dodge. The cake has a black belt.",
+            "mood": "playful"
+          },
+          {
+            "text": "But the worst is Tuesday pudding. A green blob that has never lost a fight.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "Last year it ate a prefect. He came out on Thursday.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So the cafeteria is run by Madame Gristle, the only cook in the realm who wears armour to work.",
+            "mood": "playful"
+          },
+          {
+            "text": "No fighting, no eating. Next!",
+            "mood": "playful",
+            "speaker": "gristle",
+            "emotion": "shout"
+          },
+          {
+            "text": "And me? Rank F. My lunch beats me daily. Yesterday a bread roll stole my spoon.",
+            "mood": "light"
+          },
+          {
+            "text": "My friend Pip has a plan for everything. Mostly bad plans.",
+            "mood": "light"
+          },
+          {
+            "text": "Tuesday pudding. Today we win.",
+            "mood": "light",
+            "speaker": "pip",
+            "emotion": "excited"
+          },
+          {
+            "text": "Then the pudding saw us. It wobbled. It grew. It swallowed my tray, my spoon, and half of Pip.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Why is it warm in here?",
+            "mood": "trouble",
+            "speaker": "pip",
+            "emotion": "scared"
+          },
+          {
+            "text": "Three tries. A boy cast fire. The pudding ate the fire.",
+            "mood": "chaos"
+          },
+          {
+            "text": "A girl froze it. Now it was angry sorbet. Madame Gristle swung her ladle. The pudding kept the ladle.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Then I remembered the rule. You have to beat your lunch. Nobody said fight it.",
+            "mood": "hush"
+          },
+          {
+            "text": "Pudding! Rock, paper, scissors!",
+            "mood": "hush",
+            "speaker": "me",
+            "emotion": "shout"
+          },
+          {
+            "text": "The cafeteria went silent. A pudding has no hands. It can only make a fist. Rock. I played paper.",
+            "mood": "hush"
+          },
+          {
+            "text": "It spat out Pip, my tray, the ladle, and the prefect's hat from last year.",
+            "mood": "chaos"
+          },
+          {
+            "text": "The rank F kid... beat the pudding?",
+            "mood": "playful",
+            "speaker": "gristle",
+            "emotion": "surprised"
+          },
+          {
+            "text": "Next Tuesday, the pudding came back with two spoons sticking out of it. Scissors. It's been practising.",
+            "mood": "playful"
+          },
+          {
+            "text": "Follow for more towns. Bring paper.",
+            "mood": "ending"
+          }
+        ]
       },
-      {
-       "id": "lf",
-       "kind": "loaf",
-       "at": [
-        1.4,
-        1
-       ],
-       "y": 1
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     },
-     "id": "s02"
-    },
-    {
-     "at": "beat it",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "folk1",
-       "at": "center",
-       "face": "angry",
-       "do": "kick"
-      }
-     ],
-     "props": [
-      {
-       "id": "lf",
-       "kind": "loaf",
-       "at": [
-        1.4,
-        0.8
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "beat",
-       "on": "prop:lf"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20
-     },
-     "id": "s03"
-    },
-    {
-     "at": "Bread rolls bite",
-     "place": "hall",
-     "look": "epic",
-     "cast": [],
-     "props": [
-      {
-       "id": "lf",
-       "kind": "loaf",
-       "at": [
-        0,
-        1
-       ],
-       "y": 1,
-       "key": true
-      }
-     ],
-     "cam": {
-      "size": "insert",
-      "on": "prop:lf"
-     },
-     "sfx": [
-      {
-       "at": "bite",
-       "s": "chomp"
-      }
-     ],
-     "id": "s04"
-    },
-    {
-     "at": "Apples dodge",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "folk2",
-       "at": "left",
-       "face": "angry",
-       "do": "throw"
-      }
-     ],
-     "props": [
-      {
-       "id": "ap",
-       "kind": "apple",
-       "at": [
-        1.6,
-        0.6
-       ],
-       "y": 1.2
-      }
-     ],
-     "fx": [
-      {
-       "type": "speed",
-       "at": "dodge",
-       "on": "prop:ap"
-      },
-      {
-       "type": "spin",
-       "at": "dodge",
-       "on": "prop:ap",
-       "amount": 2
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     },
-     "id": "s05"
-    },
-    {
-     "at": "black belt",
-     "place": "hall",
-     "look": "epic",
-     "cast": [],
-     "props": [
-      {
-       "id": "ck",
-       "kind": "cake",
-       "at": [
-        0,
-        1
-       ],
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "belt",
-       "on": "prop:ck",
-       "text": "BLACK BELT"
-      }
-     ],
-     "cam": {
-      "size": "insert",
-      "angle": 0,
-      "move": "push",
-      "on": "prop:ck"
-     },
-     "id": "s06"
-    },
-    {
-     "at": "Tuesday pudding",
-     "place": "hall",
-     "look": "epic",
-     "cast": [],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        0,
-        -2
-       ],
-       "s": 2,
-       "color": "#6bd16b",
-       "hop": true
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 0,
-      "height": "low"
-     },
-     "id": "s07"
-    },
-    {
-     "at": "never lost a fight",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "folk3",
-       "at": "right",
-       "face": "scared",
-       "do": "knockback"
-      }
-     ],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        -2,
-        -3
-       ],
-       "s": 2,
-       "color": "#6bd16b"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": 20
-     },
-     "id": "s08"
-    },
-    {
-     "at": "Last year",
-     "place": "hall",
-     "cast": [
-      {
-       "who": "pref",
-       "at": "right",
-       "face": "scared",
-       "do": "scared"
-      }
-     ],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        -2,
-        -3
-       ],
-       "s": 2.5,
-       "color": "#6bd16b"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 0
-     },
-     "look": "flashback",
-     "id": "s09"
-    },
-    {
-     "at": "came out on Thursday",
-     "place": "hall",
-     "cast": [
-      {
-       "who": "pref",
-       "at": "center",
-       "face": "sleepy",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "glow",
-       "at": "came",
-       "on": "pref",
-       "part": "body",
-       "color": "#6bd16b"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15
-     },
-     "look": "flashback",
-     "id": "s10"
-    },
-    {
-     "at": "So the cafeteria",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "gristle",
-       "at": "center",
-       "face": "angry",
-       "do": "hips"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 0,
-      "height": "low"
-     },
-     "crowd": {
-      "n": 10,
-      "where": "sides",
-      "face": "wow",
-      "do": "idle"
-     },
-     "id": "s11"
-    },
-    {
-     "at": "the only cook",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "gristle",
-       "at": "center",
-       "face": "angry",
-       "do": "fist"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20
-     },
-     "crowd": {
-      "n": 6,
-      "where": "line",
-      "face": "meh",
-      "do": "idle"
-     },
-     "id": "s12"
-    },
-    {
-     "at": "wears armour",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "gristle",
-       "at": "center",
-       "face": "smug",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "sparkle",
-       "at": "armour",
-       "on": "gristle",
-       "part": "body"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20
-     },
-     "id": "s13"
-    },
-    {
-     "at": "No fighting",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "gristle",
-       "at": "center",
-       "face": "shout",
-       "do": "point",
-       "then": [
+      "shots": [
         {
-         "at": "Next",
-         "do": "pointL",
-         "face": "angry"
-        }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15,
-      "move": "push"
-     },
-     "id": "s14"
-    },
-    {
-     "at": "And me",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "sheepish",
-       "do": "shrug"
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "Rank",
-       "on": "me",
-       "text": "RANK F"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     },
-     "id": "s15"
-    },
-    {
-     "at": "My lunch beats me",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "scared",
-       "do": "hurt"
-      }
-     ],
-     "props": [
-      {
-       "id": "lf",
-       "kind": "loaf",
-       "at": [
-        1.4,
-        0.6
-       ],
-       "y": 1
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "beats",
-       "on": "me"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     },
-     "id": "s16"
-    },
-    {
-     "at": "stole my spoon",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "angry",
-       "do": "fist"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20
-     },
-     "id": "s17"
-    },
-    {
-     "at": "My friend Pip",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "pip",
-       "at": "left",
-       "face": "grin",
-       "do": "talk",
-       "look": "me"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "smile",
-       "do": "idle",
-       "look": "pip"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     },
-     "id": "s18"
-    },
-    {
-     "at": "Mostly bad plans",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "meh",
-       "do": "idle",
-       "look": "pip"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15
-     },
-     "id": "s19"
-    },
-    {
-     "at": "Tuesday pudding Today",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "pip",
-       "at": "center",
-       "face": "determined",
-       "do": "fist"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -10,
-      "move": "push"
-     },
-     "id": "s20"
-    },
-    {
-     "at": "Then the pudding saw",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "scared",
-       "do": "scared"
-      },
-      {
-       "who": "pip",
-       "at": "right",
-       "face": "scared",
-       "do": "scared"
-      }
-     ],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        0,
-        -5
-       ],
-       "s": 2,
-       "color": "#6bd16b"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 0
-     },
-     "id": "s21"
-    },
-    {
-     "at": "It wobbled",
-     "place": "hall",
-     "look": "epic",
-     "cast": [],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        0,
-        -2
-       ],
-       "s": 2,
-       "color": "#6bd16b",
-       "hop": true
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20,
-      "height": "low"
-     },
-     "id": "s22"
-    },
-    {
-     "at": "It grew",
-     "place": "hall",
-     "look": "epic",
-     "cast": [],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        0,
-        -3
-       ],
-       "s": 2,
-       "color": "#6bd16b"
-      }
-     ],
-     "fx": [
-      {
-       "type": "grow",
-       "at": "grew",
-       "on": "prop:sl",
-       "amount": 1.5,
-       "dur": 0.6
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -20,
-      "height": "low"
-     },
-     "id": "s23"
-    },
-    {
-     "at": "swallowed my tray",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        2,
-        -4
-       ],
-       "s": 3,
-       "color": "#6bd16b"
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "swallowed",
-       "on": "prop:sl"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     },
-     "id": "s24"
-    },
-    {
-     "at": "half of Pip",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "pip",
-       "at": "right",
-       "face": "scared",
-       "do": "scared"
-      }
-     ],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        -2,
-        -4
-       ],
-       "s": 3,
-       "color": "#6bd16b"
-      }
-     ],
-     "fx": [
-      {
-       "type": "glow",
-       "at": "half",
-       "on": "pip",
-       "part": "body",
-       "color": "#6bd16b"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     },
-     "id": "s25"
-    },
-    {
-     "at": "Why is it warm",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "pip",
-       "at": "center",
-       "face": "worried",
-       "do": "idle"
-      }
-     ],
-     "fx": [
-      {
-       "type": "glow",
-       "at": "Why",
-       "on": "pip",
-       "part": "body",
-       "color": "#6bd16b"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 0
-     },
-     "id": "s26"
-    },
-    {
-     "at": "Three tries",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "folk4",
-       "at": "left",
-       "face": "determined",
-       "do": "cast"
-      }
-     ],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        2,
-        -4
-       ],
-       "s": 3,
-       "color": "#6bd16b"
-      }
-     ],
-     "fx": [
-      {
-       "type": "fire",
-       "at": "fire",
-       "on": "folk4",
-       "part": "hand"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     },
-     "id": "s27"
-    },
-    {
-     "at": "ate the fire",
-     "place": "hall",
-     "look": "epic",
-     "cast": [],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        0,
-        -3
-       ],
-       "s": 3,
-       "color": "#6bd16b"
-      }
-     ],
-     "fx": [
-      {
-       "type": "smoke",
-       "at": "ate",
-       "on": "prop:sl"
-      },
-      {
-       "type": "grow",
-       "at": "fire",
-       "on": "prop:sl",
-       "amount": 1.2,
-       "dur": 0.4
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -10,
-      "height": "low"
-     },
-     "id": "s28"
-    },
-    {
-     "at": "A girl froze it",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "folk5",
-       "at": [
-        -3,
-        1
-       ],
-       "face": "determined",
-       "do": "cast",
-       "look": "right"
-      }
-     ],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        3.5,
-        -6
-       ],
-       "s": 2.5,
-       "color": "#6bd16b"
-      }
-     ],
-     "fx": [
-      {
-       "type": "beam",
-       "at": "froze",
-       "on": "folk5",
-       "to": "prop:sl",
-       "color": "#bfe8ff"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 25
-     },
-     "id": "s29"
-    },
-    {
-     "at": "angry sorbet",
-     "place": "hall",
-     "look": "epic",
-     "cast": [],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        0,
-        -3
-       ],
-       "s": 3,
-       "color": "#bfe8ff",
-       "hop": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "shake",
-       "at": "angry"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15,
-      "height": "low"
-     },
-     "id": "s30"
-    },
-    {
-     "at": "Madame Gristle swung",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "gristle",
-       "at": "left",
-       "face": "angry",
-       "do": "throw"
-      }
-     ],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        2.5,
-        -4
-       ],
-       "s": 3,
-       "color": "#bfe8ff"
-      }
-     ],
-     "fx": [
-      {
-       "type": "impact",
-       "at": "ladle",
-       "on": "prop:sl"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     },
-     "id": "s31"
-    },
-    {
-     "at": "kept the ladle",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "gristle",
-       "at": "center",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15
-     },
-     "id": "s32"
-    },
-    {
-     "at": "Then I remembered",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "determined",
-       "do": "idle",
-       "then": [
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.4
+          },
+          "crowd": {
+            "n": 10,
+            "where": "sides",
+            "face": "happy",
+            "do": "eat"
+          },
+          "id": "s01"
+        },
         {
-         "at": "beat",
-         "face": "wow",
-         "do": "think"
+          "at": "lunch is alive",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "id": "ap",
+              "kind": "apple",
+              "at": [
+                -1.4,
+                1
+              ],
+              "y": 1
+            },
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "at": [
+                1.4,
+                1
+              ],
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s02"
+        },
+        {
+          "at": "beat it",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "angry",
+              "do": "kick"
+            }
+          ],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "at": [
+                1.4,
+                0.8
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "beat",
+              "on": "prop:lf"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s03"
+        },
+        {
+          "at": "Bread rolls bite",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "at": [
+                0,
+                1
+              ],
+              "y": 1,
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "on": "prop:lf"
+          },
+          "sfx": [
+            {
+              "at": "bite",
+              "s": "chomp"
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "Apples dodge",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "left",
+              "face": "angry",
+              "do": "throw"
+            }
+          ],
+          "props": [
+            {
+              "id": "ap",
+              "kind": "apple",
+              "at": [
+                1.6,
+                0.6
+              ],
+              "y": 1.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "dodge",
+              "on": "prop:ap"
+            },
+            {
+              "type": "spin",
+              "at": "dodge",
+              "on": "prop:ap",
+              "amount": 2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s05"
+        },
+        {
+          "at": "black belt",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "ck",
+              "kind": "cake",
+              "at": [
+                0,
+                1
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "belt",
+              "on": "prop:ck",
+              "text": "BLACK BELT"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:ck"
+          },
+          "id": "s06"
+        },
+        {
+          "at": "Tuesday pudding",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                0,
+                -2
+              ],
+              "s": 2,
+              "color": "#6bd16b",
+              "hop": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s07"
+        },
+        {
+          "at": "never lost a fight",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "right",
+              "face": "scared",
+              "do": "knockback"
+            }
+          ],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                -2,
+                -3
+              ],
+              "s": 2,
+              "color": "#6bd16b"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "id": "s08"
+        },
+        {
+          "at": "Last year",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "pref",
+              "at": "right",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                -2,
+                -3
+              ],
+              "s": 2.5,
+              "color": "#6bd16b"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "look": "flashback",
+          "id": "s09"
+        },
+        {
+          "at": "came out on Thursday",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "pref",
+              "at": "center",
+              "face": "sleepy",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "came",
+              "on": "pref",
+              "part": "body",
+              "color": "#6bd16b"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "look": "flashback",
+          "id": "s10"
+        },
+        {
+          "at": "So the cafeteria",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "center",
+              "face": "angry",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0,
+            "height": "low"
+          },
+          "crowd": {
+            "n": 10,
+            "where": "sides",
+            "face": "wow",
+            "do": "idle"
+          },
+          "id": "s11"
+        },
+        {
+          "at": "the only cook",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "center",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "crowd": {
+            "n": 6,
+            "where": "line",
+            "face": "meh",
+            "do": "idle"
+          },
+          "id": "s12"
+        },
+        {
+          "at": "wears armour",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "center",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "armour",
+              "on": "gristle",
+              "part": "body"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s13"
+        },
+        {
+          "at": "No fighting",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "center",
+              "face": "shout",
+              "do": "point",
+              "then": [
+                {
+                  "at": "Next",
+                  "do": "pointL",
+                  "face": "angry"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "id": "s14"
+        },
+        {
+          "at": "And me",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Rank",
+              "on": "me",
+              "text": "RANK F"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s15"
+        },
+        {
+          "at": "My lunch beats me",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "hurt"
+            }
+          ],
+          "props": [
+            {
+              "id": "lf",
+              "kind": "loaf",
+              "at": [
+                1.4,
+                0.6
+              ],
+              "y": 1
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "beats",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "id": "s16"
+        },
+        {
+          "at": "stole my spoon",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s17"
+        },
+        {
+          "at": "My friend Pip",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "left",
+              "face": "grin",
+              "do": "talk",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "smile",
+              "do": "idle",
+              "look": "pip"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s18"
+        },
+        {
+          "at": "Mostly bad plans",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "idle",
+              "look": "pip"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s19"
+        },
+        {
+          "at": "Tuesday pudding Today",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -10,
+            "move": "push"
+          },
+          "id": "s20"
+        },
+        {
+          "at": "Then the pudding saw",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared"
+            },
+            {
+              "who": "pip",
+              "at": "right",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                0,
+                -5
+              ],
+              "s": 2,
+              "color": "#6bd16b"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s21"
+        },
+        {
+          "at": "It wobbled",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                0,
+                -2
+              ],
+              "s": 2,
+              "color": "#6bd16b",
+              "hop": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s22"
+        },
+        {
+          "at": "It grew",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                0,
+                -3
+              ],
+              "s": 2,
+              "color": "#6bd16b"
+            }
+          ],
+          "fx": [
+            {
+              "type": "grow",
+              "at": "grew",
+              "on": "prop:sl",
+              "amount": 1.5,
+              "dur": 0.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s23"
+        },
+        {
+          "at": "swallowed my tray",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                2,
+                -4
+              ],
+              "s": 3,
+              "color": "#6bd16b"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "swallowed",
+              "on": "prop:sl"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s24"
+        },
+        {
+          "at": "half of Pip",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "front",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                -2,
+                -4
+              ],
+              "s": 3,
+              "color": "#6bd16b"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "half",
+              "on": "pip",
+              "part": "body",
+              "color": "#6bd16b"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s25"
+        },
+        {
+          "at": "Why is it warm",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Why",
+              "on": "pip",
+              "part": "body",
+              "color": "#6bd16b"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0
+          },
+          "id": "s26"
+        },
+        {
+          "at": "Three tries",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "front",
+              "face": "determined",
+              "do": "cast"
+            }
+          ],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                2,
+                -4
+              ],
+              "s": 3,
+              "color": "#6bd16b"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "folk4",
+              "part": "hand"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s27"
+        },
+        {
+          "at": "ate the fire",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                0,
+                -3
+              ],
+              "s": 3,
+              "color": "#6bd16b"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "ate",
+              "on": "prop:sl"
+            },
+            {
+              "type": "grow",
+              "at": "fire",
+              "on": "prop:sl",
+              "amount": 1.2,
+              "dur": 0.4
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10,
+            "height": "low"
+          },
+          "id": "s28"
+        },
+        {
+          "at": "A girl froze it",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": [
+                -3,
+                1
+              ],
+              "face": "determined",
+              "do": "cast",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                3.5,
+                -6
+              ],
+              "s": 2.5,
+              "color": "#6bd16b"
+            }
+          ],
+          "fx": [
+            {
+              "type": "beam",
+              "at": "froze",
+              "on": "folk5",
+              "to": "prop:sl",
+              "color": "#bfe8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "id": "s29"
+        },
+        {
+          "at": "angry sorbet",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                0,
+                -3
+              ],
+              "s": 3,
+              "color": "#bfe8ff",
+              "hop": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "angry"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "id": "s30"
+        },
+        {
+          "at": "Madame Gristle swung",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "frontLeft",
+              "face": "angry",
+              "do": "throw"
+            }
+          ],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                2.5,
+                -4
+              ],
+              "s": 3,
+              "color": "#bfe8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "impact",
+              "at": "ladle",
+              "on": "prop:sl"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s31"
+        },
+        {
+          "at": "kept the ladle",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s32"
+        },
+        {
+          "at": "Then I remembered",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "beat",
+                  "face": "wow",
+                  "do": "think"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s33"
+        },
+        {
+          "at": "Nobody said fight",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15
+          },
+          "id": "s34"
+        },
+        {
+          "at": "Pudding Rock",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "shout",
+              "do": "point",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                2.5,
+                -4
+              ],
+              "s": 3,
+              "color": "#bfe8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10,
+            "height": "low"
+          },
+          "id": "s35"
+        },
+        {
+          "at": "went silent",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 10,
+            "where": "sides",
+            "face": "wow",
+            "do": "idle"
+          },
+          "id": "s36"
+        },
+        {
+          "at": "has no hands",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                0,
+                -3
+              ],
+              "s": 3,
+              "color": "#bfe8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "question",
+              "at": "hands",
+              "on": "prop:sl"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s37"
+        },
+        {
+          "at": "make a fist",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                0,
+                -1
+              ],
+              "s": 2.5,
+              "color": "#bfe8ff",
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Rock",
+              "on": "prop:sl",
+              "text": "ROCK"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:sl"
+          },
+          "id": "s38"
+        },
+        {
+          "at": "I played paper",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "me",
+              "dy": -0.3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "id": "s39"
+        },
+        {
+          "at": "spat out Pip",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "right",
+              "face": "gasp",
+              "do": "fall"
+            }
+          ],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                -2,
+                -4
+              ],
+              "s": 2.5,
+              "color": "#bfe8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "spat",
+              "on": "prop:sl",
+              "size": 2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s40"
+        },
+        {
+          "at": "the ladle",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "do": "cheer"
+            },
+            {
+              "who": "pip",
+              "at": "right",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s41"
+        },
+        {
+          "at": "prefect's hat",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "pref",
+              "at": "center",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "hat"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s42"
+        },
+        {
+          "at": "The rank F kid",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "center",
+              "face": "gasp",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s43"
+        },
+        {
+          "at": "beat the pudding",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "proud",
+              "do": "cheer"
+            }
+          ],
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "pudding"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -10
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "happy",
+            "do": "cheer"
+          },
+          "id": "s44"
+        },
+        {
+          "at": "Next Tuesday",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                0,
+                -3
+              ],
+              "s": 2.5,
+              "color": "#6bd16b"
+            },
+            {
+              "kind": "stick",
+              "at": [
+                -0.6,
+                -3
+              ],
+              "y": 2.6,
+              "ry": 20
+            },
+            {
+              "kind": "stick",
+              "at": [
+                0.6,
+                -3
+              ],
+              "y": 2.6,
+              "ry": -20
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s45"
+        },
+        {
+          "at": "two spoons",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                0,
+                -1
+              ],
+              "s": 2,
+              "color": "#6bd16b",
+              "key": true
+            },
+            {
+              "kind": "stick",
+              "at": [
+                -0.4,
+                -1
+              ],
+              "y": 2.1,
+              "ry": 20
+            },
+            {
+              "kind": "stick",
+              "at": [
+                0.4,
+                -1
+              ],
+              "y": 2.1,
+              "ry": -20
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "move": "push",
+            "on": "prop:sl"
+          },
+          "id": "s46"
+        },
+        {
+          "at": "Scissors",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s47"
+        },
+        {
+          "at": "practising",
+          "place": "hall",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "sl",
+              "kind": "slime",
+              "at": [
+                0,
+                -1
+              ],
+              "s": 2,
+              "color": "#6bd16b",
+              "hop": true,
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "practising",
+              "on": "prop:sl",
+              "text": "SCISSORS"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "on": "prop:sl"
+          },
+          "id": "s48"
+        },
+        {
+          "at": "Follow for more",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s49"
+        },
+        {
+          "at": "Bring paper",
+          "place": "hall",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "me",
+              "dy": -0.3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s50"
         }
-       ]
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 0,
-      "move": "push",
-      "speed": 1.6
-     },
-     "id": "s33"
-    },
-    {
-     "at": "Nobody said fight",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "grin",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "angle": 15
-     },
-     "id": "s34"
-    },
-    {
-     "at": "Pudding Rock",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "shout",
-       "do": "point",
-       "look": "right"
-      }
-     ],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        2.5,
-        -4
-       ],
-       "s": 3,
-       "color": "#bfe8ff"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -10,
-      "height": "low"
-     },
-     "id": "s35"
-    },
-    {
-     "at": "went silent",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "determined",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": 0
-     },
-     "crowd": {
-      "n": 10,
-      "where": "sides",
-      "face": "wow",
-      "do": "idle"
-     },
-     "id": "s36"
-    },
-    {
-     "at": "has no hands",
-     "place": "hall",
-     "look": "epic",
-     "cast": [],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        0,
-        -3
-       ],
-       "s": 3,
-       "color": "#bfe8ff"
-      }
-     ],
-     "fx": [
-      {
-       "type": "question",
-       "at": "hands",
-       "on": "prop:sl"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     },
-     "id": "s37"
-    },
-    {
-     "at": "make a fist",
-     "place": "hall",
-     "look": "epic",
-     "cast": [],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        0,
-        -1
-       ],
-       "s": 2.5,
-       "color": "#bfe8ff",
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "Rock",
-       "on": "prop:sl",
-       "text": "ROCK"
-      }
-     ],
-     "cam": {
-      "size": "insert",
-      "angle": 0,
-      "move": "push",
-      "on": "prop:sl"
-     },
-     "id": "s38"
-    },
-    {
-     "at": "I played paper",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "smug",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "hold": "me",
-       "dy": -0.3
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 0
-     },
-     "id": "s39"
-    },
-    {
-     "at": "spat out Pip",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "pip",
-       "at": "right",
-       "face": "gasp",
-       "do": "fall"
-      }
-     ],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        -2,
-        -4
-       ],
-       "s": 2.5,
-       "color": "#bfe8ff"
-      }
-     ],
-     "fx": [
-      {
-       "type": "puff",
-       "at": "spat",
-       "on": "prop:sl",
-       "size": 2
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     },
-     "id": "s40"
-    },
-    {
-     "at": "the ladle",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "happy",
-       "do": "cheer"
-      },
-      {
-       "who": "pip",
-       "at": "right",
-       "face": "laugh",
-       "do": "cheer"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15
-     },
-     "id": "s41"
-    },
-    {
-     "at": "prefect's hat",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "pref",
-       "at": "center",
-       "face": "happy",
-       "do": "cheer"
-      }
-     ],
-     "fx": [
-      {
-       "type": "confetti",
-       "at": "hat"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     },
-     "id": "s42"
-    },
-    {
-     "at": "The rank F kid",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "gristle",
-       "at": "center",
-       "face": "gasp",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push"
-     },
-     "id": "s43"
-    },
-    {
-     "at": "beat the pudding",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "proud",
-       "do": "cheer"
-      }
-     ],
-     "fx": [
-      {
-       "type": "confetti",
-       "at": "pudding"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -10
-     },
-     "crowd": {
-      "n": 10,
-      "where": "around",
-      "face": "happy",
-      "do": "cheer"
-     },
-     "id": "s44"
-    },
-    {
-     "at": "Next Tuesday",
-     "place": "hall",
-     "look": "epic",
-     "cast": [],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        0,
-        -3
-       ],
-       "s": 2.5,
-       "color": "#6bd16b"
-      },
-      {
-       "kind": "stick",
-       "at": [
-        -0.6,
-        -3
-       ],
-       "y": 2.6,
-       "ry": 20
-      },
-      {
-       "kind": "stick",
-       "at": [
-        0.6,
-        -3
-       ],
-       "y": 2.6,
-       "ry": -20
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 0,
-      "height": "low"
-     },
-     "id": "s45"
-    },
-    {
-     "at": "two spoons",
-     "place": "hall",
-     "look": "epic",
-     "cast": [],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        0,
-        -1
-       ],
-       "s": 2,
-       "color": "#6bd16b",
-       "key": true
-      },
-      {
-       "kind": "stick",
-       "at": [
-        -0.4,
-        -1
-       ],
-       "y": 2.1,
-       "ry": 20
-      },
-      {
-       "kind": "stick",
-       "at": [
-        0.4,
-        -1
-       ],
-       "y": 2.1,
-       "ry": -20
-      }
-     ],
-     "cam": {
-      "size": "insert",
-      "angle": 20,
-      "move": "push",
-      "on": "prop:sl"
-     },
-     "id": "s46"
-    },
-    {
-     "at": "Scissors",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "scared",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 0,
-      "move": "push",
-      "speed": 1.6
-     },
-     "id": "s47"
-    },
-    {
-     "at": "practising",
-     "place": "hall",
-     "look": "epic",
-     "cast": [],
-     "props": [
-      {
-       "id": "sl",
-       "kind": "slime",
-       "at": [
-        0,
-        -1
-       ],
-       "s": 2,
-       "color": "#6bd16b",
-       "hop": true,
-       "key": true
-      }
-     ],
-     "fx": [
-      {
-       "type": "label",
-       "at": "practising",
-       "on": "prop:sl",
-       "text": "SCISSORS"
-      }
-     ],
-     "cam": {
-      "size": "insert",
-      "angle": -20,
-      "on": "prop:sl"
-     },
-     "id": "s48"
-    },
-    {
-     "at": "Follow for more",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "grin",
-       "do": "point",
-       "look": "cam"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 0,
-      "move": "push"
-     },
-     "id": "s49"
-    },
-    {
-     "at": "Bring paper",
-     "place": "hall",
-     "look": "epic",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "smug",
-       "do": "present"
-      }
-     ],
-     "props": [
-      {
-       "kind": "paper",
-       "hold": "me",
-       "dy": -0.3
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     },
-     "id": "s50"
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
