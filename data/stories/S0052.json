@@ -1,0 +1,1679 @@
+{
+  "id": "S0052",
+  "engine": "kit",
+  "rule": "In these caves, every dragon is asleep, and there's one rule: never be the first one to yawn.",
+  "title": "In these caves, never be the first to yawn",
+  "description": "Yawns are contagious, and a yawning dragon wakes up hungry. So the king sent the kid who yawns when he's nervous.",
+  "hashtags": [
+    "#dragons",
+    "#yawn",
+    "#cave",
+    "#knight",
+    "#treasure",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In these caves, never be the first to yawn",
+        "rule": "In these caves, every dragon is asleep, and there's one rule: never be the first one to yawn.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "brann": {
+            "build": "adult",
+            "shirt": "#c9ced8",
+            "front": "armor",
+            "frontAcc": "#a3141e",
+            "pants": "#7a808a",
+            "shoes": "#3a3a3a",
+            "skin": "#8d5524",
+            "hair": "short",
+            "hairColor": "#3b2414",
+            "hat": "knight",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#a3141e",
+            "metal": true,
+            "faceStyle": {
+              "mustache": "#3b2414"
+            }
+          },
+          "king": {
+            "build": "round",
+            "shirt": "#a3141e",
+            "front": "buttons",
+            "frontAcc": "#ffd23f",
+            "pants": "#6a0a10",
+            "shoes": "#2a1a10",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#d8d8d8",
+            "hat": "crown",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#a3141e",
+            "faceStyle": {
+              "mustache": "#d8d8d8"
+            }
+          },
+          "thief": {
+            "build": "adult",
+            "shirt": "#3a3a44",
+            "front": "coat",
+            "frontAcc": "#5a5a64",
+            "pants": "#2a2a30",
+            "shoes": "#1a1a1a",
+            "skin": "#e0ac69",
+            "hair": "short",
+            "hairColor": "#2a1a10",
+            "hat": "hood",
+            "hatColor": "#2a2a30",
+            "extras": [
+              "mask"
+            ],
+            "maskColor": "#111111"
+          }
+        },
+        "voices": {
+          "brann": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 4,
+            "pitch": -6
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "paragraphs": [
+          {
+            "text": "In these caves, every dragon is asleep, and there's one rule: never be the first one to yawn.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "Because yawns are contagious. You yawn, the dragon yawns, the dragon wakes up. Hungry.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "Long ago, a thief yawned on his way out. The dragon kept the gold, and the thief's eyebrows.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So treasure hunters drink strong tea and never, ever look at each other.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "And me? I yawn when I'm nervous. I'm always nervous.",
+            "mood": "light"
+          },
+          {
+            "text": "So of course the king sent me in with Captain Brann, to bring back the royal cup a dragon stole.",
+            "mood": "light"
+          },
+          {
+            "text": "Stay behind me, Hoodie. And not one yawn.",
+            "mood": "sneaky",
+            "speaker": "brann",
+            "emotion": "shout"
+          },
+          {
+            "text": "Why are you shouting?",
+            "mood": "sneaky",
+            "speaker": "me",
+            "emotion": "whisper"
+          },
+          {
+            "text": "I am whispering!",
+            "mood": "sneaky",
+            "speaker": "brann",
+            "emotion": "shout"
+          },
+          {
+            "text": "We tiptoed past a green dragon. A red one. Then the biggest of all, curled around the cup.",
+            "mood": "hush"
+          },
+          {
+            "text": "I grabbed it. Easy. Then I looked at Brann.",
+            "mood": "hush"
+          },
+          {
+            "text": "Brann's face was doing something terrible. His mouth was opening. Slowly. Wider.",
+            "mood": "hush"
+          },
+          {
+            "text": "Don't you dare.",
+            "mood": "hush",
+            "speaker": "me",
+            "emotion": "whisper"
+          },
+          {
+            "text": "Too late. Brann yawned. The green dragon yawned. The red one yawned. Then the big one opened one golden eye.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Brann raised his shield. The dragon breathed fire. The shield shrank to the size of a coin.",
+            "mood": "chaos"
+          },
+          {
+            "text": "So I did what I always do when I'm nervous. I yawned. The longest, loudest yawn in history.",
+            "mood": "hush"
+          },
+          {
+            "text": "The dragon watched me. Its eyes went heavy. It yawned back, and fell asleep. So did Brann.",
+            "mood": "wonder"
+          },
+          {
+            "text": "I carried out the cup. Then Brann, one boot at a time.",
+            "mood": "light"
+          },
+          {
+            "text": "I was never asleep.",
+            "mood": "playful",
+            "speaker": "brann",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Follow for more towns. And if you just yawned... sorry.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "cave",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "big",
+              "kind": "dragon",
+              "at": [
+                0,
+                -14
+              ],
+              "ry": 0,
+              "s": 1.2,
+              "color": "#7a4a1a",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "prop:big"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.4
+          },
+          "id": "s01"
+        },
+        {
+          "at": "every dragon is asleep",
+          "place": "cave",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "g",
+              "kind": "dragon",
+              "at": [
+                -6,
+                -12
+              ],
+              "ry": 40,
+              "s": 0.8,
+              "color": "#2e8b57",
+              "color2": "#9be27a"
+            },
+            {
+              "id": "r",
+              "kind": "dragon",
+              "at": [
+                6,
+                -12
+              ],
+              "ry": -40,
+              "s": 0.8,
+              "color": "#b3202a",
+              "color2": "#ffb36b"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "asleep",
+              "on": "prop:g"
+            },
+            {
+              "type": "zzz",
+              "at": "asleep",
+              "on": "prop:r"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 25
+          },
+          "id": "s02"
+        },
+        {
+          "at": "one rule",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "worried",
+              "do": "sneak"
+            }
+          ],
+          "props": [
+            {
+              "id": "big",
+              "kind": "dragon",
+              "at": [
+                0,
+                -16
+              ],
+              "ry": 0,
+              "s": 1.2,
+              "color": "#7a4a1a",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s03"
+        },
+        {
+          "at": "the first one to yawn",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "sleepy",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s04"
+        },
+        {
+          "at": "yawns are contagious",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "left",
+              "face": "sleepy",
+              "do": "stretch"
+            },
+            {
+              "who": "folk3",
+              "at": "right",
+              "face": "sleepy",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s05"
+        },
+        {
+          "at": "the dragon yawns",
+          "place": "cave",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "g",
+              "kind": "dragon",
+              "at": [
+                0,
+                -9
+              ],
+              "ry": 0,
+              "s": 0.9,
+              "color": "#2e8b57",
+              "color2": "#9be27a"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "yawns",
+              "on": "prop:g",
+              "color": "#cccccc"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s06"
+        },
+        {
+          "at": "the dragon wakes",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "front",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "props": [
+            {
+              "id": "big",
+              "kind": "dragon",
+              "at": [
+                0,
+                -14
+              ],
+              "ry": 0,
+              "s": 1.2,
+              "color": "#7a4a1a",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "wakes",
+              "on": "prop:big",
+              "color": "#ffd23f"
+            },
+            {
+              "type": "shake",
+              "at": "Hungry"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s07"
+        },
+        {
+          "at": "Long ago",
+          "place": "cave",
+          "cast": [
+            {
+              "who": "thief",
+              "at": "center",
+              "face": "smug",
+              "do": "sneak"
+            }
+          ],
+          "props": [
+            {
+              "kind": "gold",
+              "at": [
+                1.6,
+                1
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "look": "flashback",
+          "id": "s08"
+        },
+        {
+          "at": "a thief yawned",
+          "place": "cave",
+          "cast": [
+            {
+              "who": "thief",
+              "at": "center",
+              "face": "sleepy",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "look": "flashback",
+          "id": "s09"
+        },
+        {
+          "at": "kept the gold",
+          "place": "cave",
+          "cast": [
+            {
+              "who": "thief",
+              "at": "front",
+              "face": "scared",
+              "do": "scared",
+              "then": [
+                {
+                  "at": "eyebrows",
+                  "face": "gasp",
+                  "do": "shock"
+                }
+              ]
+            }
+          ],
+          "props": [
+            {
+              "id": "big",
+              "kind": "dragon",
+              "at": [
+                0,
+                -14
+              ],
+              "ry": 0,
+              "s": 1.2,
+              "color": "#7a4a1a",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "kept",
+              "on": "prop:big",
+              "size": 2
+            },
+            {
+              "type": "smoke",
+              "at": "eyebrows",
+              "on": "thief",
+              "part": "face",
+              "color": "#444444"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 10
+          },
+          "look": "flashback",
+          "id": "s10"
+        },
+        {
+          "at": "So treasure hunters",
+          "place": "market",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "meh",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cup",
+              "hold": "folk4",
+              "dy": -0.4
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s11"
+        },
+        {
+          "at": "never ever look",
+          "place": "market",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "left",
+              "face": "meh",
+              "do": "idle",
+              "look": "away"
+            },
+            {
+              "who": "folk6",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s12"
+        },
+        {
+          "at": "And me",
+          "place": "castle",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "id": "s13"
+        },
+        {
+          "at": "I yawn when",
+          "place": "castle",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sleepy",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s14"
+        },
+        {
+          "at": "always nervous",
+          "place": "castle",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s15"
+        },
+        {
+          "at": "the king sent me",
+          "place": "throne",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "king",
+              "at": "left",
+              "face": "angry",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "worried",
+              "do": "idle",
+              "look": "king"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s16"
+        },
+        {
+          "at": "Captain Brann",
+          "place": "throne",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "aura",
+              "at": "Brann",
+              "on": "brann",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s17"
+        },
+        {
+          "at": "the royal cup",
+          "place": "throne",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "cup",
+              "kind": "cup",
+              "at": [
+                0,
+                1
+              ],
+              "y": 1,
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "cup",
+              "on": "prop:cup",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:cup"
+          },
+          "id": "s18"
+        },
+        {
+          "at": "Stay behind me",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "determined",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "id": "s19"
+        },
+        {
+          "at": "not one yawn",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "left",
+              "face": "angry",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "worried",
+              "do": "idle",
+              "look": "brann"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s20"
+        },
+        {
+          "at": "Why are you shouting",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s21"
+        },
+        {
+          "at": "I am whispering",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "shout",
+              "do": "fist"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "whispering"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s22"
+        },
+        {
+          "at": "We tiptoed past",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "left",
+              "face": "determined",
+              "do": "sneak"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "worried",
+              "do": "sneak"
+            }
+          ],
+          "props": [
+            {
+              "id": "g",
+              "kind": "dragon",
+              "at": [
+                -5,
+                -10
+              ],
+              "ry": 40,
+              "s": 0.8,
+              "color": "#2e8b57",
+              "color2": "#9be27a"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s23"
+        },
+        {
+          "at": "A red one",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "left",
+              "face": "worried",
+              "do": "sneak"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "scared",
+              "do": "sneak"
+            }
+          ],
+          "props": [
+            {
+              "id": "r",
+              "kind": "dragon",
+              "at": [
+                5,
+                -10
+              ],
+              "ry": -40,
+              "s": 0.8,
+              "color": "#b3202a",
+              "color2": "#ffb36b"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s24"
+        },
+        {
+          "at": "the biggest of all",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "left",
+              "face": "wow",
+              "do": "idle"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "id": "big",
+              "kind": "dragon",
+              "at": [
+                0,
+                -14
+              ],
+              "ry": 0,
+              "s": 1.3,
+              "color": "#7a4a1a",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s25"
+        },
+        {
+          "at": "curled around the cup",
+          "place": "cave",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "cup",
+              "kind": "cup",
+              "at": [
+                0,
+                -5
+              ],
+              "y": 0.6,
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "cup",
+              "on": "prop:cup",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "on": "prop:cup"
+          },
+          "id": "s26"
+        },
+        {
+          "at": "I grabbed it",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cup",
+              "hold": "me",
+              "dy": -0.3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s27"
+        },
+        {
+          "at": "Then I looked at Brann",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "idle",
+              "look": "brann"
+            },
+            {
+              "who": "brann",
+              "at": "right",
+              "face": "sleepy",
+              "do": "idle",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "id": "s28"
+        },
+        {
+          "at": "something terrible",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "sleepy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s29"
+        },
+        {
+          "at": "mouth was opening",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "gasp",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "Wider",
+                  "face": "shout",
+                  "do": "stretch"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "pull"
+          },
+          "id": "s30"
+        },
+        {
+          "at": "Don't you dare",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s31"
+        },
+        {
+          "at": "Too late Brann yawned",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "sleepy",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s32"
+        },
+        {
+          "at": "The green dragon yawned",
+          "place": "cave",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "g",
+              "kind": "dragon",
+              "at": [
+                -3,
+                -10
+              ],
+              "ry": 20,
+              "s": 0.9,
+              "color": "#2e8b57",
+              "color2": "#9be27a"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "yawned",
+              "on": "prop:g",
+              "color": "#cccccc"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 25
+          },
+          "id": "s33"
+        },
+        {
+          "at": "The red one yawned",
+          "place": "cave",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "r",
+              "kind": "dragon",
+              "at": [
+                3,
+                -10
+              ],
+              "ry": -20,
+              "s": 0.9,
+              "color": "#b3202a",
+              "color2": "#ffb36b"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "yawned",
+              "on": "prop:r",
+              "color": "#cccccc"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -25
+          },
+          "id": "s34"
+        },
+        {
+          "at": "opened one golden eye",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "left",
+              "face": "scared",
+              "do": "scared"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "props": [
+            {
+              "id": "big",
+              "kind": "dragon",
+              "at": [
+                0,
+                -14
+              ],
+              "ry": 0,
+              "s": 1.2,
+              "color": "#7a4a1a",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "eye",
+              "on": "prop:big",
+              "color": "#ffd23f"
+            },
+            {
+              "type": "shake",
+              "at": "golden"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "whoosh": true,
+          "id": "s35"
+        },
+        {
+          "at": "Brann raised his shield",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "determined",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "brann",
+              "dy": -0.7
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s36"
+        },
+        {
+          "at": "breathed fire",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "farRight",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "props": [
+            {
+              "id": "big",
+              "kind": "dragon",
+              "at": [
+                -2,
+                -14
+              ],
+              "ry": 0,
+              "s": 1.2,
+              "color": "#7a4a1a",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "fx": [
+            {
+              "type": "beam",
+              "at": "fire",
+              "on": "prop:big",
+              "to": [
+                3.5,
+                2.5,
+                0
+              ],
+              "color": "#ff7a1a",
+              "size": 1.6
+            },
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "prop:big",
+              "size": 1.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "id": "s37"
+        },
+        {
+          "at": "The shield shrank",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "id": "sh",
+              "kind": "shield",
+              "hold": "brann",
+              "dy": -0.7
+            }
+          ],
+          "fx": [
+            {
+              "type": "shrink",
+              "at": "shrank",
+              "on": "prop:sh",
+              "amount": 0.2,
+              "dur": 0.5
+            },
+            {
+              "type": "smoke",
+              "at": "shrank",
+              "on": "brann",
+              "part": "hand"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s38"
+        },
+        {
+          "at": "So I did what",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s39"
+        },
+        {
+          "at": "I yawned",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sleepy",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s40"
+        },
+        {
+          "at": "loudest yawn in history",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "sleepy",
+              "do": "stretch"
+            }
+          ],
+          "props": [
+            {
+              "id": "big",
+              "kind": "dragon",
+              "at": [
+                0,
+                -14
+              ],
+              "ry": 0,
+              "s": 1.2,
+              "color": "#7a4a1a",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "loudest",
+              "on": "me",
+              "color": "#ffffff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s41"
+        },
+        {
+          "at": "The dragon watched me",
+          "place": "cave",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "big",
+              "kind": "dragon",
+              "at": [
+                0,
+                -14
+              ],
+              "ry": 0,
+              "s": 1.2,
+              "color": "#7a4a1a",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "watched",
+              "on": "prop:big",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "id": "s42"
+        },
+        {
+          "at": "eyes went heavy",
+          "place": "cave",
+          "look": "epic",
+          "cast": [],
+          "props": [
+            {
+              "id": "big",
+              "kind": "dragon",
+              "at": [
+                0,
+                -10
+              ],
+              "ry": 0,
+              "s": 1.0,
+              "color": "#7a4a1a",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "heavy",
+              "on": "prop:big"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s43"
+        },
+        {
+          "at": "It yawned back",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "id": "big",
+              "kind": "dragon",
+              "at": [
+                0,
+                -14
+              ],
+              "ry": 0,
+              "s": 1.2,
+              "color": "#7a4a1a",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "yawned",
+              "on": "prop:big",
+              "color": "#cccccc"
+            },
+            {
+              "type": "zzz",
+              "at": "asleep",
+              "on": "prop:big"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "id": "s44"
+        },
+        {
+          "at": "So did Brann",
+          "place": "cave",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "Brann",
+              "on": "brann"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "high"
+          },
+          "id": "s45"
+        },
+        {
+          "at": "I carried out the cup",
+          "place": "castle",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "proud",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cup",
+              "hold": "me",
+              "dy": -0.3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "dawn",
+          "id": "s46"
+        },
+        {
+          "at": "one boot at a time",
+          "place": "castle",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "meh",
+              "do": "hold",
+              "look": "brann"
+            },
+            {
+              "who": "brann",
+              "at": "right",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "boot",
+              "on": "brann"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "dawn",
+          "id": "s47"
+        },
+        {
+          "at": "I was never asleep",
+          "place": "castle",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "sleepy",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "sky": "dawn",
+          "id": "s48"
+        },
+        {
+          "at": "Follow for more",
+          "place": "castle",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "dawn",
+          "id": "s49"
+        },
+        {
+          "at": "sorry",
+          "place": "castle",
+          "look": "epic",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "dawn",
+          "id": "s50"
+        }
+      ]
+    }
+  ]
+}

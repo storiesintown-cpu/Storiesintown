@@ -412,13 +412,18 @@
    "story": "S0051",
    "who": "rook",
    "note": "lasted nine seconds against a storm master; bet his whole allowance on Hoodie scoring zero and lost it"
+  },
+  {
+   "story": "S0052",
+   "who": "brann",
+   "note": "first appearance: led Hoodie into the Dragon Caves for the royal cup; cannot whisper; yawned first, shield shrank to a coin, fell asleep and swears he never did"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 5,
+  "episodes_in_book": 6,
   "last_milestone": null,
   "shown": [
    {
