@@ -25,10 +25,7 @@
     ],
     "robeColor": "#1f7a8c",
     "robeAcc": "#e2b33c",
-    "capeColor": "#3fb7c9",
-    "faceStyle": {
-     "glasses": "#e2b33c"
-    }
+    "capeColor": "#3fb7c9"
    },
    "voice": {
     "name": "en-AU-WilliamMultilingualNeural",
@@ -40,7 +37,14 @@
     "beam and lightning (ice blue #7fd8ff)",
     "portal",
     "shield"
-   ]
+   ],
+   "creature": {
+    "kind": "owl",
+    "name": "Lumen",
+    "color": "#eeeeee",
+    "color2": "#b8b8c8",
+    "note": "white owl, night guard, sees hidden spells"
+   }
   },
   "quill": {
    "name": "Headmaster Quill",
@@ -48,27 +52,27 @@
    "rank": "S",
    "who": "Old headmaster of Brightspire Academy. Speaks slowly, knows everything, rarely fights; when he does, the hall shakes.",
    "spec": {
-    "build": "adult",
-    "shirt": "#6b4326",
-    "front": "buttons",
+    "build": "round",
+    "shirt": "#4a2a6a",
+    "front": "suit",
     "frontAcc": "#e2b33c",
-    "pants": "#4a2c18",
-    "shoes": "#2a1a10",
-    "skin": "#e0ac69",
-    "hair": "bald",
-    "hairColor": "#d8d8d8",
+    "pants": "#3a2050",
+    "shoes": "#1a1020",
+    "skin": "#e8c4a0",
+    "hair": "long",
+    "hairColor": "#f2f2f2",
     "hat": "wizard",
-    "hatColor": "#6b1f1f",
+    "hatColor": "#4a2a6a",
     "hatAcc": "#e2b33c",
     "extras": [
      "robe",
      "mantle"
     ],
-    "robeColor": "#6b1f1f",
-    "capeColor": "#8a2a2a",
+    "robeColor": "#4a2a6a",
+    "robeAcc": "#e2b33c",
+    "capeColor": "#2a1440",
     "faceStyle": {
-     "mustache": "#e8e8e8",
-     "glasses": "#222222"
+     "glasses": "#e2b33c"
     }
    },
    "voice": {
@@ -80,7 +84,12 @@
     "aura gold",
     "pillar gold",
     "storm"
-   ]
+   ],
+   "creature": {
+    "kind": "cat",
+    "name": "Inchiostro",
+    "note": "the headmaster's black cat"
+   }
   },
   "nyx": {
    "name": "Nyx",
@@ -125,25 +134,22 @@
    "rank": "A",
    "who": "Captain of Aurel's royal guard. Loud, loyal, terrible at magic, unbeatable with a shield.",
    "spec": {
-    "build": "adult",
-    "shirt": "#c9ced8",
+    "build": "tall",
+    "shirt": "#c9d0da",
     "front": "armor",
-    "frontAcc": "#a3141e",
-    "pants": "#7a808a",
-    "shoes": "#3a3a3a",
-    "skin": "#8d5524",
+    "frontAcc": "#e2b33c",
+    "sleeves": "#c9d0da",
+    "pants": "#8a929e",
+    "shoes": "#5a606a",
+    "gloves": "#a9b1bd",
+    "skin": "#e0a878",
     "hair": "short",
-    "hairColor": "#3b2414",
-    "hat": "knight",
+    "hairColor": "#a0401a",
     "extras": [
      "pauldrons",
      "cape"
     ],
-    "capeColor": "#a3141e",
-    "metal": true,
-    "faceStyle": {
-     "mustache": "#3b2414"
-    }
+    "capeColor": "#23395b"
    },
    "voice": {
     "name": "en-US-AndrewMultilingualNeural",
@@ -216,7 +222,12 @@
     "fire",
     "pillar orange",
     "beam orange #ff7a1a"
-   ]
+   ],
+   "creature": {
+    "kind": "chimera",
+    "name": "Blaze",
+    "note": "Rook's fire chimera, Ember's rival; starts as a cub (s 0.4) and grows like Ember"
+   }
   },
   "frostqueen": {
    "name": "The Frost Queen",
@@ -225,19 +236,20 @@
    "who": "Ruler of Frostmere. Cold, fair, never lies. Freezes whatever she cannot trust.",
    "spec": {
     "build": "tall",
-    "shirt": "#e8f4ff",
+    "shirt": "#dff6ff",
     "front": "dress",
     "frontAcc": "#7fd8ff",
-    "pants": "#bfe8ff",
+    "pants": "#a8dcff",
     "shoes": "#ffffff",
-    "skin": "#f6e0d0",
+    "skin": "#f5e6e8",
     "hair": "long",
     "hairColor": "#ffffff",
     "hat": "crown",
+    "hatColor": "#bfefff",
     "extras": [
      "mantle"
     ],
-    "capeColor": "#7fb0e0"
+    "capeColor": "#7fd8ff"
    },
    "voice": {
     "name": "en-US-AvaMultilingualNeural",
@@ -273,22 +285,22 @@
    "who": "Wants to erase the Charter and every rule. Grey mask, never shown unmasked until Book 5. First appears only as a reflection (Book 3).",
    "spec": {
     "build": "tall",
-    "shirt": "#6a6e78",
+    "shirt": "#3a3a42",
     "front": "coat",
-    "frontAcc": "#9aa0aa",
-    "pants": "#4a4e58",
-    "shoes": "#2a2a30",
-    "skin": "#c8ccd4",
-    "hair": "bald",
-    "hairColor": "#888888",
+    "frontAcc": "#6a6a72",
+    "pants": "#2a2a30",
+    "shoes": "#111111",
+    "skin": "#bdbdbd",
+    "hair": "short",
+    "hairColor": "#222222",
     "hat": "hood",
-    "hatColor": "#5a5e68",
+    "hatColor": "#3a3a42",
     "extras": [
-     "mantle",
+     "robe",
      "mask"
     ],
-    "capeColor": "#4a4e58",
-    "maskColor": "#d8dce4"
+    "robeColor": "#2e2e36",
+    "maskColor": "#9a9aa2"
    },
    "voice": {
     "name": "en-US-AndrewMultilingualNeural",
@@ -309,21 +321,19 @@
    "who": "Hoodie's grandmother, vanished the year he was born. Only mentioned / heard until late in the saga. Wears the same round glasses.",
    "spec": {
     "build": "adult",
-    "shirt": "#7a4a8a",
-    "front": "dress",
-    "frontAcc": "#e2b33c",
-    "pants": "#5a3a6a",
-    "shoes": "#2a1a2a",
+    "shirt": "#9b5cff",
+    "front": "buttons",
+    "pants": "#5a3a7a",
+    "shoes": "#3a2a4a",
     "skin": "#f1c27d",
     "hair": "bun",
-    "hairColor": "#e8e8e8",
-    "extras": [
-     "mantle"
-    ],
-    "capeColor": "#e2b33c",
+    "hairColor": "#d8d8d8",
     "faceStyle": {
      "glasses": "#111111"
-    }
+    },
+    "extras": [
+     "sash"
+    ]
    },
    "voice": {
     "name": "en-US-AvaMultilingualNeural",
@@ -380,6 +390,38 @@
     "swallows things",
     "hop"
    ]
+  },
+  "tobia": {
+   "name": "Tobia the Baker",
+   "class": "Baker",
+   "rank": "-",
+   "who": "The kindest man in town: bakes for everyone, gives bread to Hoodie for free. On full-moon nights he turns into the werewolf everyone fears, and remembers nothing. Only the viewer knows at first.",
+   "spec": {
+    "build": "round",
+    "shirt": "#f0ead8",
+    "front": "buttons",
+    "frontAcc": "#c9a227",
+    "pants": "#6b4a2b",
+    "shoes": "#3a2614",
+    "skin": "#e0a878",
+    "hair": "short",
+    "hairColor": "#6b4a2b",
+    "hat": "chef",
+    "hatColor": "#ffffff",
+    "extras": [
+     "sash"
+    ]
+   },
+   "voice": {
+    "name": "en-US-AndrewMultilingualNeural",
+    "rate": -5,
+    "pitch": -6
+   },
+   "transforms": {
+    "kind": "werewolf",
+    "when": "full moon",
+    "color": "#6b5a4a"
+   }
   }
  },
  "log": [
@@ -455,5 +497,96 @@
    "Quill noticed the glasses"
   ],
   "note": "Read writer/saga.md. After each story append to 'shown' {story, thread, detail}; set last_milestone when one is reached; move book when its last milestone is done."
+ },
+ "figures": {
+  "guard": {
+   "who": "town guard, the basic soldier: spear, helmet, always on patrol",
+   "spec": {
+    "build": "adult",
+    "shirt": "#8a929e",
+    "front": "armor",
+    "frontAcc": "#a3141e",
+    "pants": "#5a606a",
+    "shoes": "#3a3e46",
+    "skin": "#e0a878",
+    "hat": "knight",
+    "hatColor": "#a9b1bd",
+    "extras": [
+     "pauldrons"
+    ]
+   }
+  },
+  "herald": {
+   "who": "the herald: reads the town's new rules aloud in the square (great for the 'In this town' opening)",
+   "spec": {
+    "build": "adult",
+    "shirt": "#a3141e",
+    "front": "buttons",
+    "frontAcc": "#e2b33c",
+    "pants": "#e2b33c",
+    "shoes": "#3a2614",
+    "skin": "#f1c27d",
+    "hair": "curly",
+    "hairColor": "#3a2614",
+    "hat": "cap",
+    "hatColor": "#a3141e",
+    "extras": [
+     "mantle",
+     "sash"
+    ],
+    "capeColor": "#23395b"
+   }
+  },
+  "potions": {
+   "who": "potions teacher at Brightspire: goggles, burnt apron, every class ends in an explosion",
+   "spec": {
+    "build": "round",
+    "shirt": "#3f7a3a",
+    "front": "buttons",
+    "frontAcc": "#9bff6a",
+    "pants": "#2a3a2a",
+    "shoes": "#1a1a1a",
+    "skin": "#c68642",
+    "hair": "spiky",
+    "hairColor": "#ff7a1a",
+    "extras": [
+     "goggles",
+     "robe"
+    ],
+    "robeColor": "#2f5a2a"
+   }
+  },
+  "librarian": {
+   "who": "Brightspire's librarian: strict, silent, books fly to her hand",
+   "spec": {
+    "build": "tall",
+    "shirt": "#5a3a6a",
+    "front": "buttons",
+    "frontAcc": "#e2b33c",
+    "pants": "#3a2a4a",
+    "shoes": "#1a1020",
+    "skin": "#f5d0b0",
+    "hair": "bun",
+    "hairColor": "#2a1a10",
+    "faceStyle": {
+     "glasses": "#111111"
+    },
+    "extras": [
+     "mantle"
+    ],
+    "capeColor": "#3a2a4a"
+   }
+  }
+ },
+ "creatures": {
+  "note": "props kind -> role; see writer/prompt_kit.md",
+  "pigeon": "the kingdom's post (talking pigeon of Book 1); o.fly, o.letter",
+  "owl": "night guard; Val's Lumen is white",
+  "cat": "Quill's black cat Inchiostro",
+  "chimera": "Rook's Blaze (s 0.4 cub); o.run, o.fly, o.roar",
+  "skeleton": "warrior, or archer with o.bow; o.walk",
+  "werewolf": "Tobia on full-moon nights; o.howl",
+  "dragon": "Ember (purple, Hoodie's) or a wild dragon",
+  "egg": "Ember's purple egg"
  }
 }

@@ -248,6 +248,7 @@
     dragon: (g, o) => T.CREATURES.dragon(g, o), wolf: (g, o) => T.CREATURES.wolf(g, o), phoenix: (g, o) => T.CREATURES.phoenix(g, o),
     unicorn: (g, o) => T.CREATURES.unicorn(g, o), golem: (g, o) => T.CREATURES.golem(g, o), slime: (g, o) => T.CREATURES.slime(g, o),
     owl: (g, o) => T.CREATURES.owl(g, o), spider: (g, o) => T.CREATURES.spider(g, o), egg: (g, o) => T.CREATURES.egg(g, o), griffin: (g, o) => T.CREATURES.griffin(g, o),
+    pigeon: (g, o) => T.CREATURES.pigeon(g, o), cat: (g, o) => T.CREATURES.cat(g, o), chimera: (g, o) => T.CREATURES.chimera(g, o), skeleton: (g, o) => T.CREATURES.skeleton(g, o), werewolf: (g, o) => T.CREATURES.werewolf(g, o),
     drawing: (g, o) => { const p = T.DOODLE.single(o.design || "smiley", o.w || 3, o.h || 3, (o.w || 3) * 0.5); g.add(p.root); g.userData.puppet = p; },
     paper: (g, o) => {
       const sh = new T.DOODLE.Sheet(o.design || "smiley", { w: o.w || 3, h: o.h || 3 }); sh.set(1, 0); sh.mesh.position.y = (o.h || 3) / 2; g.add(sh.mesh); g.userData.sheet = sh;

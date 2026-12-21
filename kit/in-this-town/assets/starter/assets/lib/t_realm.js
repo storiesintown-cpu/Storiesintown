@@ -345,6 +345,101 @@
     const beak = T.mesh(new THREE.ConeGeometry(0.11, 0.3, 4), M("#d8a020"), 0, -0.22, 0.95); beak.rotation.x = Math.PI * 0.62; head.add(beak);
     T.animate(g, (t) => { const k = t % 6; head.rotation.y = k < 4 ? 0 : 0.6 * Math.sin((k - 4) * Math.PI); head.rotation.z = 0.06 * Math.sin(t * 1.3); body.position.y = 0.03 * Math.sin(t * 2); });
   };
+  C.pigeon = (g, o) => {   // the kingdom's post: grey pigeon with a green-violet neck, a tiny satchel and a rolled letter
+    const col = o.color || "#9aa0ac", m = M(col, { r: 0.8 }), body = T.group(g, 0, o.fly ? 5 : 0, 0);
+    const torso = T.mesh(T.sph(1, 12, 9), m, 0, 0.9, 0); torso.scale.set(0.7, 0.62, 1.0); body.add(torso);
+    const neck = T.mesh(T.sph(1, 10, 8), M("#5f8f7a", { r: 0.4, m: 0.3 }), 0, 1.35, 0.55); neck.scale.set(0.45, 0.45, 0.4); body.add(neck);
+    const head = T.group(body, 0, 1.75, 0.75); const hd = T.mesh(T.sph(0.38, 10, 8), m, 0, 0, 0); head.add(hd);
+    const bk = T.mesh(new THREE.ConeGeometry(0.1, 0.32, 4), M("#3a3a3a"), 0, -0.04, 0.45); bk.rotation.x = Math.PI / 2; head.add(bk);
+    for (const sx of [-1, 1]) { head.add(T.mesh(T.sph(0.09, 8, 6), M("#ff7a1a", { e: "#ff5a00", ei: 0.4 }), sx * 0.26, 0.08, 0.22)); head.add(T.mesh(T.sph(0.045, 6, 4), M("#111"), sx * 0.31, 0.09, 0.26)); }
+    const wings = []; for (const sx of [-1, 1]) { const w = T.group(body, sx * 0.55, 0.95, -0.1); const f = T.mesh(T.sph(1, 8, 6), M("#7d838f", { r: 0.8 }), sx * 0.08, -0.05, -0.1); f.scale.set(0.16, 0.38, 0.85); w.add(f);
+      box(w, 0.08, 0.3, 0.9, M("#3e424a"), sx * 0.2, -0.15, -0.55, 0.03); wings.push([w, sx]); }
+    const tail = box(body, 0.6, 0.12, 0.8, M("#6e737e"), 0, 0.85, -0.95, 0.04); tail.rotation.x = -0.25;
+    for (const sx of [-1, 1]) box(body, 0.08, 0.4, 0.08, M("#d8505a"), sx * 0.22, 0.2, 0.1, 0);
+    box(body, 0.42, 0.34, 0.2, M("#8a5a2a"), -0.55, 0.75, 0.15, 0.05);   // satchel
+    const letter = T.mesh(T.cyl(0.06, 0.06, 0.5, 8), M("#f3e2b8"), 0.0, -0.05, 0.55); letter.rotation.z = Math.PI / 2; head.add(letter);
+    letter.visible = o.letter !== false;
+    T.animate(g, (t) => { const fl = o.fly ? 1 : 0;
+      for (const [w, sx] of wings) w.rotation.z = fl ? sx * (0.2 + 0.9 * Math.sin(t * 16)) : -sx * 0.08;
+      head.position.z = 0.75 + (fl ? 0 : 0.12 * Math.max(0, Math.sin(t * 6)));   // the pigeon head bob
+      body.position.y = (o.fly ? 5 : 0) + (fl ? 0.4 * Math.sin(t * 3) : 0); });
+  };
+  C.cat = (g, o) => {   // Inchiostro, the headmaster's black cat: sits, tail curling, slow blink
+    const col = o.color || "#1c1a22", m = M(col, { r: 0.7 }), body = T.group(g, 0, 0, 0);
+    const torso = T.mesh(T.sph(1, 12, 9), m, 0, 1.0, -0.1); torso.scale.set(0.75, 1.0, 0.85); body.add(torso);
+    for (const sx of [-1, 1]) { box(body, 0.32, 1.0, 0.32, m, sx * 0.32, 0.5, 0.5, 0.1); box(body, 0.36, 0.14, 0.45, m, sx * 0.32, 0.07, 0.62, 0.06); }
+    const head = T.group(body, 0, 2.15, 0.25); const hd = T.mesh(T.sph(1, 12, 9), m, 0, 0, 0); hd.scale.set(0.62, 0.55, 0.55); head.add(hd);
+    for (const sx of [-1, 1]) { const ear = T.mesh(new THREE.ConeGeometry(0.2, 0.45, 4), m, sx * 0.36, 0.55, 0); ear.rotation.z = -sx * 0.25; head.add(ear);
+      const eye = T.mesh(T.sph(1, 10, 8), M(o.eyes || "#9bff6a", { e: o.eyes || "#7aff3a", ei: 0.9 }), sx * 0.24, 0.05, 0.46); eye.scale.set(0.13, 0.15, 0.06); head.add(eye);
+      head.add(T.mesh(T.box(0.04, 0.2, 0.02), M("#000"), sx * 0.24, 0.05, 0.5));
+      for (const k of [-1, 1]) { const wh = T.mesh(T.box(0.5, 0.02, 0.02), M("#dddddd"), sx * 0.45, -0.12 + k * 0.05, 0.42); wh.rotation.z = sx * k * 0.15; head.add(wh); } }
+    head.add(T.mesh(T.sph(0.06, 6, 4), M("#ff8fb0"), 0, -0.1, 0.55));
+    const tail = T.group(body, 0, 0.3, -0.85); const segs = []; let par = tail;
+    for (let k = 0; k < 6; k++) { const sg = T.group(par, 0, 0, k ? -0.32 : 0); sg.add(T.mesh(T.sph(0.13, 8, 6), m, 0, 0, -0.16)); segs.push(sg); par = sg; }
+    const eyesG = head.children.filter((c) => c.geometry && c.geometry.type === "SphereGeometry" && c.scale.x < 0.2);
+    T.animate(g, (t) => { segs.forEach((sg, k) => { sg.rotation.y = 0.35 * Math.sin(t * 1.6 - k * 0.5); sg.rotation.x = k === 0 ? -1.2 : -0.18; });
+      const blink = (t % 4) < 0.15 ? 0.15 : 1; for (const e of eyesG) e.scale.y = 0.15 * blink; head.rotation.z = 0.08 * Math.sin(t * 0.8); });
+  };
+  C.chimera = (g, o) => {   // Blaze, Rook's chimera: lion body and mane of fire, goat horns, bat wings, a serpent for a tail. o.s 0.4 = the cub
+    const col = o.color || "#c9772a", m = M(col, { r: 0.75 }), mane = M(o.color2 || "#ff5a1f", { e: "#ff3a00", ei: 1.1, r: 0.6 });
+    const body = T.group(g, 0, 3.2, 0);
+    box(body, 2.8, 2.4, 5.2, m, 0, 0, 0, 0.5);
+    const head = T.group(body, 0, 1.2, 3.0); box(head, 2.0, 1.9, 1.9, m, 0, 0, 0, 0.4); box(head, 1.2, 0.9, 1.2, m, 0, -0.4, 1.2, 0.25);
+    box(head, 0.5, 0.3, 0.2, M("#2a1a10"), 0, -0.15, 1.85, 0.05);
+    const jaw = box(head, 1.0, 0.3, 1.0, M("#8a3a1a"), 0, -0.95, 1.1, 0.1);
+    eyes(head, o.eyes || "#ffe14d", 0, 0.35, 0.98, 0.24, 2.6);
+    for (let k = 0; k < 14; k++) { const a = k / 14 * 6.28; const sp = T.mesh(new THREE.ConeGeometry(0.42, 1.4, 5), mane, Math.cos(a) * 1.15, Math.sin(a) * 1.15, -0.55); sp.rotation.order = "ZXY"; sp.rotation.z = a - Math.PI / 2; sp.rotation.x = -0.5; head.add(sp); }
+    for (const sx of [-1, 1]) { const hn = T.mesh(new THREE.TorusGeometry(0.55, 0.15, 6, 12, Math.PI * 1.1), M("#e8dcc0", { r: 0.6 }), sx * 0.85, 1.1, -0.3); hn.rotation.y = Math.PI / 2; hn.rotation.z = sx * 0.6; head.add(hn); }
+    const legs = []; for (const [sx, sz] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) { const l = T.group(body, sx * 0.95, -0.8, sz * 1.8); box(l, 0.9, 2.6, 0.9, m, 0, -1.2, 0, 0.2); box(l, 1.0, 0.4, 1.2, M("#8a4a1a"), 0, -2.4, 0.15, 0.1); legs.push([l, sx * sz]); }
+    const wings = []; for (const sx of [-1, 1]) { const w = T.group(body, sx * 1.2, 1.0, 0.4);
+      const sh = new THREE.Shape(); sh.moveTo(0, 0); sh.lineTo(4.6, 1.6); sh.lineTo(4.0, -0.4); sh.lineTo(2.8, 0.3); sh.lineTo(2.0, -1.2); sh.lineTo(1.0, -0.6); sh.lineTo(0, -1.0);
+      const wm = T.mesh(new THREE.ShapeGeometry(sh), M("#6a1f1a", { r: 0.8, side: THREE.DoubleSide }), 0, 0, 0); wm.rotation.x = -Math.PI / 2; wm.scale.x = sx; w.add(wm); wings.push([w, sx]); }
+    const tail = T.group(body, 0, 0.4, -2.6); const tsegs = []; let par = tail;
+    for (let k = 0; k < 7; k++) { const sg = T.group(par, 0, 0, k ? -0.5 : 0); sg.add(T.mesh(T.sph(0.3 - k * 0.02, 8, 6), M("#3f7a3a", { r: 0.6 }), 0, 0, -0.25)); tsegs.push(sg); par = sg; }
+    const snake = T.group(par, 0, 0, -0.5); box(snake, 0.6, 0.45, 0.8, M("#3f7a3a"), 0, 0, -0.35, 0.15); eyes(snake, "#ffe14d", 0, 0.15, -0.78, 0.1, 2);
+    T.animate(g, (t) => { const run = o.run ? 1 : 0, roar = o.roar ? Math.max(0, Math.sin(t * 2.2)) : 0;
+      for (const [l, k] of legs) l.rotation.x = (run ? 0.7 : 0.04) * Math.sin(t * (run ? 11 : 2) * (k > 0 ? 1 : -1));
+      body.position.y = 3.2 + (run ? 0.3 * Math.abs(Math.sin(t * 11)) : 0.06 * Math.sin(t * 1.8));
+      for (const [w, sx] of wings) w.rotation.z = sx * ((o.fly ? 0.6 * Math.sin(t * 6) : 0.12 * Math.sin(t * 1.5)) + 0.25);
+      tsegs.forEach((sg, k) => { sg.rotation.x = k === 0 ? 0.9 : -0.2; sg.rotation.y = 0.3 * Math.sin(t * 2 - k * 0.6); });
+      jaw.position.y = -0.95 - 0.35 * roar; head.rotation.x = -0.25 * roar; });
+  };
+  C.skeleton = (g, o) => {   // skeleton warrior (sword + round shield) or archer (o.bow): rattles while it waits
+    const bone = M(o.color || "#e9e2cc", { r: 0.75 }), dark = M("#2a2420"), body = T.group(g, 0, 0, 0);
+    const pel = box(body, 1.2, 0.5, 0.6, bone, 0, 2.2, 0, 0.12);
+    for (let k = 0; k < 4; k++) box(body, 1.5 - k * 0.12, 0.16, 0.8, bone, 0, 2.9 + k * 0.35, 0, 0.06);
+    box(body, 0.22, 1.6, 0.22, bone, 0, 3.2, -0.3, 0.05);
+    const head = T.group(body, 0, 4.85, 0); box(head, 1.3, 1.1, 1.2, bone, 0, 0, 0, 0.3); box(head, 0.95, 0.35, 0.9, bone, 0, -0.65, 0.1, 0.1);
+    for (const sx of [-1, 1]) head.add(T.mesh(T.box(0.32, 0.32, 0.1), M("#120a0a"), sx * 0.3, 0.05, 0.6));
+    eyes(head, o.eyes || "#7affd8", 0, 0.05, 0.64, 0.12, 2.2);
+    for (let k = 0; k < 4; k++) head.add(T.mesh(T.box(0.1, 0.16, 0.05), bone, -0.24 + k * 0.16, -0.72, 0.58));
+    const arms = []; for (const sx of [-1, 1]) { const a = T.group(body, sx * 0.85, 4.2, 0); box(a, 0.22, 1.2, 0.22, bone, 0, -0.6, 0, 0.05); box(a, 0.2, 1.1, 0.2, bone, 0, -1.7, 0.1, 0.05); arms.push([a, sx]); }
+    const legs = []; for (const sx of [-1, 1]) { const l = T.group(body, sx * 0.35, 2.0, 0); box(l, 0.24, 1.0, 0.24, bone, 0, -0.5, 0, 0.05); box(l, 0.22, 1.0, 0.22, bone, 0, -1.45, 0, 0.05); box(l, 0.4, 0.15, 0.6, bone, 0, -1.95, 0.15, 0.04); legs.push([l, sx]); }
+    if (o.bow) { const bw = T.mesh(new THREE.TorusGeometry(1.1, 0.07, 6, 16, Math.PI), M("#6b4226"), 0, -1.9, 0.3); bw.rotation.z = -Math.PI / 2; arms[0][0].add(bw); box(body, 0.5, 1.2, 0.5, M("#5a3a1a"), 0.4, 3.6, -0.6, 0.08); }
+    else { box(arms[1][0], 0.12, 2.4, 0.06, M("#b8c0c8", { m: 0.8, r: 0.3 }), 0, -3.0, 0.15, 0); box(arms[1][0], 0.6, 0.12, 0.15, dark, 0, -1.8, 0.15, 0);
+      const sh = T.mesh(T.cyl(0.85, 0.85, 0.15, 14), M("#6b4226"), -0.15, -1.6, 0.3); sh.rotation.z = Math.PI / 2; arms[0][0].add(sh); }
+    T.animate(g, (t) => { const w = o.walk ? 1 : 0;
+      for (const [l, sx] of legs) l.rotation.x = w ? 0.6 * Math.sin(t * 7 + (sx > 0 ? 0 : Math.PI)) : 0;
+      for (const [a, sx] of arms) a.rotation.x = o.bow ? (sx < 0 ? -1.4 : -1.2) : (w ? 0.4 * Math.sin(t * 7 + (sx > 0 ? Math.PI : 0)) : -0.15);
+      head.rotation.z = 0.05 * Math.sin(t * 9); head.position.y = 4.85 + 0.03 * Math.sin(t * 17); });
+  };
+  C.werewolf = (g, o) => {   // Tobia on full-moon nights: a hulking wolf on two legs, torn baker's apron still on
+    const col = o.color || "#6b5a4a", m = M(col, { r: 0.85 }), dark = M("#3e3228"), body = T.group(g, 0, 0, 0);
+    const chest = box(body, 2.6, 2.6, 1.8, m, 0, 4.6, 0, 0.6); box(body, 2.0, 1.4, 1.5, m, 0, 3.0, 0, 0.4);
+    box(body, 2.1, 2.2, 0.15, M(o.apron || "#f0ead8", { r: 0.9 }), 0, 3.2, 0.82, 0.02);   // the apron
+    for (let k = 0; k < 6; k++) { const f = T.mesh(new THREE.ConeGeometry(0.3, 0.8, 4), m, -1.1 + k * 0.44, 6.0, -0.4); f.rotation.x = -0.6; body.add(f); }
+    const head = T.group(body, 0, 6.4, 0.3); box(head, 1.6, 1.4, 1.6, m, 0, 0, 0, 0.35); box(head, 0.9, 0.7, 1.2, m, 0, -0.3, 1.2, 0.2); box(head, 0.35, 0.25, 0.2, M("#111"), 0, -0.05, 1.85, 0.05);
+    const jaw = box(head, 0.8, 0.22, 1.0, dark, 0, -0.75, 1.05, 0.06);
+    for (const sx of [-1, 1]) { const e = T.mesh(new THREE.ConeGeometry(0.3, 0.85, 4), m, sx * 0.5, 1.05, -0.2); head.add(e); { const fang = T.mesh(new THREE.ConeGeometry(0.06, 0.22, 4), M("#ffffff"), sx * 0.25, -0.62, 1.55); fang.rotation.x = Math.PI; head.add(fang); } }
+    eyes(head, o.eyes || "#ffd23f", 0, 0.25, 0.82, 0.2, 3);
+    const arms = []; for (const sx of [-1, 1]) { const a = T.group(body, sx * 1.6, 5.4, 0); box(a, 0.8, 2.0, 0.8, m, 0, -1.0, 0, 0.2); box(a, 0.7, 1.6, 0.7, m, 0, -2.7, 0.2, 0.2);
+      for (let k = 0; k < 3; k++) { const c = T.mesh(new THREE.ConeGeometry(0.08, 0.35, 4), M("#f0ead8"), -0.2 + k * 0.2, -3.6, 0.35); c.rotation.x = Math.PI; a.add(c); } arms.push([a, sx]); }
+    const legs = []; for (const sx of [-1, 1]) { const l = T.group(body, sx * 0.7, 2.4, 0); box(l, 0.9, 1.4, 1.0, m, 0, -0.6, 0.1, 0.2); box(l, 0.7, 1.2, 0.7, m, 0, -1.6, -0.3, 0.2); box(l, 0.8, 0.3, 1.3, dark, 0, -2.25, 0.1, 0.1); legs.push([l, sx]); }
+    T.animate(g, (t) => { const howl = o.howl ? 1 : 0;
+      head.rotation.x = howl ? -0.9 : 0.08 * Math.sin(t * 2); jaw.position.y = -0.75 - (howl ? 0.3 : 0.12 * Math.max(0, Math.sin(t * 3)));
+      for (const [a, sx] of arms) { a.rotation.x = howl ? -0.3 : -0.25 + 0.12 * Math.sin(t * 2 + sx); a.rotation.z = sx * 0.25; }
+      body.position.y = 0.08 * Math.sin(t * 2.4); body.rotation.x = howl ? -0.15 : 0.12; });
+  };
   C.spider = (g, o) => {
     const col = o.color || "#2a2030", m = M(col, { r: 0.7 }), body = T.group(g, 0, 2.4, 0);
     box(body, 3.4, 2.4, 3.6, m, 0, 0, -1.6, 0.8); box(body, 2.2, 1.6, 2, m, 0, -0.1, 1.2, 0.5); eyes(body, o.eyes || "#ff3030", 0, 0.1, 2.22, 0.24, 2.6); eyes(body, o.eyes || "#ff3030", 0, 0.5, 2.15, 0.16, 2.6);
