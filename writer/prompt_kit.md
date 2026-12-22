@@ -142,6 +142,12 @@ last appearance; about half the stories use at least one of them. Add new charac
 "GUILD HALL", torches, a castle on the hill). Interiors and realm places are already medieval. Never cars, phones or
 modern signs in the universe.
 
+**Opening shot (saga stories).** The first shot of every saga story uses an opening camera instead of the wide view
+from above: `"cam": {"opener": "street|pov|hero|rooftops|shoulder"}` (street = eye-level walk down the street to the
+hero; pov = the viewer's own eyes looking around, put the hero or someone else in view; hero = low angle close on the
+hero with sky and towers behind, the best cover; rooftops = flying low over the roofs down to the hero; shoulder = over
+the hero's shoulder at what he sees). It frames the shot's first character. Vary it from story to story.
+
 **The name gag.** The hero's real name is never heard. When a story wants it (not every episode: at most one per
 story, as a payoff), he starts to say it and a sound drowns it: put `"cover": {"word": "<a fake name in the line>",
 "sfx": "explosion|roar|thunder|bell|horn|crowd|sneeze|impact" (impact = no extra sound: put an `"impact"` fx on that word and its impact frame drowns it), "text": "BOOM!"}` on that paragraph. The word is muted, the sound

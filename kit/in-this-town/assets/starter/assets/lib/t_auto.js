@@ -866,8 +866,42 @@
 
   // camera pose for a move at progress u (0..1) of the shot; never farther out than the solved camera
   const moveOf = (s) => s.moveOverride || s.cam0.move || (s.cam0.size === "xclose" ? "still" : "push");
+  // opening shots ("cam": {"opener": name}): set camera paths that put the viewer inside the place from the first frame
+  // (and give a good cover frame), instead of the usual wide view from above. They frame the shot's first character.
+  const OPENERS = {
+    street: (s, sol, u, e, H, f, r) => {     // eye-level dolly down the street toward the hero, houses passing on both sides
+      const d = 19 - 11 * e, b = 0.05 * Math.sin(u * 22);
+      return { pos: H.clone().addScaledVector(f, -d).setY(2.2 + b), tgt: H.clone().setY(H.y - 0.9), fov: 52 };
+    },
+    pov: (s, sol, u, e, H, f, r) => {        // first person: the viewer's own eyes look around the square, with a small step bob
+      const ang = (-38 + 66 * e) * DEG, cs = Math.cos(ang), sn = Math.sin(ang);
+      const dir = new THREE.Vector3(f.x * cs - f.z * sn, 0, f.x * sn + f.z * cs);
+      const eye = H.clone().addScaledVector(f, -11 + 2 * e).setY(2.9 + 0.06 * Math.abs(Math.sin(u * 18)));
+      return { pos: eye, tgt: eye.clone().addScaledVector(dir, 10).setY(3.2), fov: 72 };
+    },
+    hero: (s, sol, u, e, H, f, r) => {       // low angle close on the hero, sky and towers behind: the cover frame
+      const d = 7.5 - 1.5 * e;
+      return { pos: H.clone().addScaledVector(f, -d).addScaledVector(r, 1.4).setY(0.7), tgt: H.clone().setY(H.y + 0.4), fov: 55 };
+    },
+    rooftops: (s, sol, u, e, H, f, r) => {   // flying low over the roofs and down into the square, ending on the hero
+      const d = 46 - 34 * e, y = 15 - 9.5 * e;
+      return { pos: H.clone().addScaledVector(f, -d).addScaledVector(r, 3 * (1 - e)).setY(y), tgt: H.clone().setY(H.y + 1.5 * (1 - e)), fov: 58 };
+    },
+    shoulder: (s, sol, u, e, H, f, r) => {   // over the hero's shoulder at what he sees (the place behind the camera's usual view)
+      const back = H.clone().addScaledVector(f, 3.8 - 0.6 * e).addScaledVector(r, 1.8).setY(H.y + 0.6);
+      return { pos: back, tgt: H.clone().addScaledVector(f, -30).setY(H.y + 4 + 2 * e), fov: 60 - 6 * e };
+    },
+  };
+  function openerPose(s, sol, u) {
+    const name = s.cam0.opener, fn = OPENERS[name]; if (!fn) return null;
+    const who = s.cast[0], H = who ? headOf(who.a) : sol.tgt.clone();
+    const f = sol.f.clone().setY(0).normalize(), r = new THREE.Vector3(-f.z, 0, f.x);
+    return fn(s, sol, u, E.io(u), H, f, r);
+  }
+  A.OPENERS = Object.keys(OPENERS);
   function camPose(s, sol, u, T0) {
     const cam = s.cam0, e = E.io(u), dur = s.end - s.start, mv = moveOf(s);
+    if (cam.opener) { const o = openerPose(s, sol, u); if (o) return o; }
     let pos = sol.pos.clone(), tgt = sol.tgt.clone(), fov = sol.fov;
     const amt = Math.min(0.12, 0.035 * dur) * (cam.speed || 1);
     if (mv === "push" || mv === "pull") { const k = mv === "push" ? 1 - amt * e : 1 - amt + amt * e; pos = tgt.clone().addScaledVector(sol.f, -sol.d * k); }
