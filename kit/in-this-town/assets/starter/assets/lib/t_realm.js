@@ -440,6 +440,150 @@
       for (const [a, sx] of arms) { a.rotation.x = howl ? -0.3 : -0.25 + 0.12 * Math.sin(t * 2 + sx); a.rotation.z = sx * 0.25; }
       body.position.y = 0.08 * Math.sin(t * 2.4); body.rotation.x = howl ? -0.15 : 0.12; });
   };
+  C.horse = (g, o) => {   // destriero: the guards' horse; o.armor puts plate and a red caparison on it
+    const col = o.color || "#6b4a2b", m = M(col, { r: 0.8 }), dark = M(o.color2 || "#2a1a10", { r: 0.85 });
+    const body = T.group(g, 0, 3.4, 0); box(body, 2.2, 2.2, 5.0, m, 0, 0, 0, 0.6);
+    const neck = T.group(body, 0, 0.8, 2.2); neck.rotation.x = 0.55; box(neck, 1.3, 2.8, 1.3, m, 0, 1.2, 0, 0.4);
+    const head = T.group(neck, 0, 2.7, 0.2); head.rotation.x = 1.3; box(head, 1.1, 2.3, 1.2, m, 0, 0.6, 0.3, 0.35); box(head, 0.6, 0.3, 0.5, dark, 0, 1.75, 0.45, 0.1);
+    for (const sx of [-1, 1]) { const ear = T.mesh(new THREE.ConeGeometry(0.18, 0.5, 4), m, sx * 0.3, -0.45, -0.3); ear.rotation.x = -1.4; head.add(ear); }
+    eyes(head, "#111111", 0, 0.1, 0.62, 0.16, 0.2);
+    for (let k = 0; k < 6; k++) box(neck, 0.3, 0.6, 0.5, dark, 0, 0.3 + k * 0.45, -0.75, 0.05);   // mane
+    const tail = T.group(body, 0, 0.5, -2.5); tail.rotation.x = 0.6; box(tail, 0.4, 2.2, 0.4, dark, 0, -1.0, 0, 0.1);
+    const legs = []; for (const [sx, sz] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) { const l = T.group(body, sx * 0.7, -1.0, sz * 1.8); box(l, 0.55, 2.4, 0.55, m, 0, -1.2, 0, 0.12); box(l, 0.65, 0.35, 0.7, dark, 0, -2.35, 0.05, 0.05); legs.push([l, sx * sz]); }
+    if (o.armor) { const pl = M("#b8c0c8", { m: 0.8, r: 0.3 }); box(head, 1.2, 1.4, 1.3, pl, 0, 0.3, 0.3, 0.2); box(neck, 1.45, 1.8, 1.45, pl, 0, 1.6, 0, 0.2);
+      const cap = M(o.cloth || "#a3141e", { r: 0.9 }); for (const sx of [-1, 1]) box(body, 0.1, 1.9, 4.6, cap, sx * 1.15, -0.6, 0, 0.02); box(body, 2.4, 0.1, 4.6, cap, 0, 1.12, 0, 0.02);
+      box(body, 1.6, 0.4, 1.4, M("#5a3a1a"), 0, 1.3, 0.2, 0.1); }   // saddle
+    T.animate(g, (t) => { const w = o.walk ? 1 : o.run ? 2 : 0, f = w === 2 ? 10 : 5;
+      for (const [l, k] of legs) l.rotation.x = w ? (w === 2 ? 0.7 : 0.35) * Math.sin(t * f * (k > 0 ? 1 : -1)) : 0;
+      body.position.y = 3.4 + (w === 2 ? 0.3 * Math.abs(Math.sin(t * f)) : 0.03 * Math.sin(t * 1.5));
+      head.rotation.x = 1.3 + 0.08 * Math.sin(t * (w ? f : 1.2)); tail.rotation.z = 0.25 * Math.sin(t * 2.1); });
+  };
+  C.ghost = (g, o) => {   // a floating sheet-ghost with a wavy hem and hollow glowing eyes, see-through
+    const col = o.color || "#dfe9ff", m = M(col, { e: col, ei: 0.35, r: 0.9, t: true, op: o.opacity ?? 0.72 });
+    const body = T.group(g, 0, 2.6, 0); const hd = T.mesh(T.sph(1.2, 16, 12), m, 0, 1.0, 0); body.add(hd);
+    const sk = T.mesh(T.cyl(1.2, 1.6, 2.4, 16, 1, true), m, 0, -0.2, 0); body.add(sk);
+    const hem = []; for (let k = 0; k < 8; k++) { const a = k / 8 * 6.28; const c = T.mesh(new THREE.ConeGeometry(0.45, 0.9, 6), m, Math.cos(a) * 1.35, -1.6, Math.sin(a) * 1.35); c.rotation.x = Math.PI; body.add(c); hem.push(c); }
+    for (const sx of [-1, 1]) { const e = T.mesh(T.sph(1, 10, 8), M("#101826", { e: o.eyes || "#7fd8ff", ei: 0.6 }), sx * 0.42, 1.15, 1.02); e.scale.set(0.24, 0.34, 0.1); body.add(e); }
+    const mouth = T.mesh(T.sph(1, 10, 8), M("#101826"), 0, 0.55, 1.1); mouth.scale.set(0.22, 0.28, 0.1); body.add(mouth);
+    const arms = []; for (const sx of [-1, 1]) { const a = T.group(body, sx * 1.25, 0.4, 0.2); const ar = T.mesh(T.sph(1, 8, 6), m, sx * 0.4, -0.2, 0.3); ar.scale.set(0.5, 0.25, 0.25); a.add(ar); arms.push([a, sx]); }
+    T.animate(g, (t) => { body.position.y = 2.6 + 0.35 * Math.sin(t * 1.6); body.rotation.z = 0.06 * Math.sin(t * 1.1);
+      hem.forEach((c, k) => { c.position.y = -1.6 + 0.12 * Math.sin(t * 4 + k); });
+      for (const [a, sx] of arms) a.rotation.z = sx * (o.boo ? 0.9 + 0.3 * Math.sin(t * 8) : 0.2 * Math.sin(t * 2 + sx));
+      mouth.scale.y = o.boo ? 0.45 : 0.28; });
+  };
+  C.goblin = (g, o) => {   // small green market thief: big ears, pointy nose, sack of stolen things
+    const skin = M(o.color || "#6aa83a", { r: 0.8 }), rag = M(o.color2 || "#7a5a3a", { r: 0.95 }), body = T.group(g, 0, 0, 0);
+    box(body, 1.4, 1.3, 1.0, rag, 0, 1.6, 0, 0.25); box(body, 1.5, 0.3, 1.1, M("#4a3020"), 0, 1.05, 0, 0.05);
+    const head = T.group(body, 0, 2.9, 0.1); box(head, 1.4, 1.2, 1.2, skin, 0, 0, 0, 0.35);
+    const nose = T.mesh(new THREE.ConeGeometry(0.16, 0.7, 4), skin, 0, -0.05, 0.85); nose.rotation.x = Math.PI / 2; head.add(nose);
+    for (const sx of [-1, 1]) { const ear = T.mesh(new THREE.ConeGeometry(0.28, 1.2, 4), skin, sx * 1.0, 0.2, 0); ear.rotation.z = -sx * 1.25; head.add(ear); }
+    eyes(head, o.eyes || "#ffe14d", 0, 0.2, 0.62, 0.2, 1.8);
+    head.add(T.mesh(T.box(0.6, 0.08, 0.05), M("#2a1a10"), 0, -0.38, 0.62));
+    const legs = []; for (const sx of [-1, 1]) { const l = T.group(body, sx * 0.35, 1.0, 0); box(l, 0.35, 1.0, 0.35, skin, 0, -0.5, 0, 0.08); legs.push([l, sx]); }
+    const arms = []; for (const sx of [-1, 1]) { const a = T.group(body, sx * 0.85, 2.1, 0); box(a, 0.3, 1.1, 0.3, skin, 0, -0.55, 0, 0.08); arms.push([a, sx]); }
+    if (o.sack !== false) { const sk = T.mesh(T.sph(0.75, 10, 8), M("#b8945a", { r: 1 }), 0.1, -0.2, -0.9); arms[1][0].add(sk); }
+    T.animate(g, (t) => { const w = o.run ? 1 : 0; for (const [l, sx] of legs) l.rotation.x = w ? 0.8 * Math.sin(t * 12 + (sx > 0 ? 0 : Math.PI)) : 0;
+      for (const [a, sx] of arms) a.rotation.x = sx > 0 ? -0.6 : (w ? 0.6 * Math.sin(t * 12) : 0.1 * Math.sin(t * 3));
+      body.position.y = w ? 0.15 * Math.abs(Math.sin(t * 12)) : 0; head.rotation.y = 0.3 * Math.sin(t * 1.7); });
+  };
+  C.troll = (g, o) => {   // the bridge troll: huge, mossy, slow, with a club and a toll sign
+    const skin = M(o.color || "#7a8a6a", { r: 0.9 }), moss = M("#4f7a3a", { r: 1 }), body = T.group(g, 0, 0, 0);
+    box(body, 4.2, 3.6, 2.8, skin, 0, 4.6, 0, 0.9); box(body, 3.6, 1.6, 2.4, M("#6b4a2b"), 0, 2.7, 0, 0.4);
+    for (let k = 0; k < 5; k++) box(body, 0.9, 0.4, 0.6, moss, -1.6 + k * 0.8, 6.4, -0.6 + (k % 2) * 0.8, 0.15);
+    const head = T.group(body, 0, 6.9, 0.6); box(head, 2.0, 1.6, 1.8, skin, 0, 0, 0, 0.5); box(head, 0.7, 0.6, 0.6, skin, 0, -0.1, 1.05, 0.25);
+    eyes(head, o.eyes || "#ffb020", 0, 0.35, 0.92, 0.18, 1.4);
+    for (const sx of [-1, 1]) { const tk = T.mesh(new THREE.ConeGeometry(0.15, 0.5, 4), M("#f0ead8"), sx * 0.45, -0.75, 0.9); head.add(tk); }
+    const arms = []; for (const sx of [-1, 1]) { const a = T.group(body, sx * 2.5, 5.8, 0); box(a, 1.2, 3.6, 1.2, skin, 0, -1.8, 0, 0.35); box(a, 1.3, 0.9, 1.3, skin, 0, -3.8, 0.1, 0.35); arms.push([a, sx]); }
+    const club = T.mesh(T.cyl(0.3, 0.7, 4.2, 8), M("#5a3a1a"), 0, -4.4, 1.6); club.rotation.x = Math.PI / 2.4; arms[1][0].add(club);
+    for (const sx of [-1, 1]) { box(body, 1.3, 2.0, 1.4, skin, sx * 1.0, 1.0, 0, 0.3); box(body, 1.5, 0.4, 1.8, skin, sx * 1.0, 0.1, 0.2, 0.1); }
+    T.animate(g, (t) => { arms[1][0].rotation.x = o.smash ? -1.5 + 1.5 * Math.abs(Math.sin(t * 2.5)) : -0.4 + 0.08 * Math.sin(t * 1.2);
+      arms[0][0].rotation.x = 0.1 * Math.sin(t * 1.2); body.rotation.z = 0.04 * Math.sin(t * 1.2); head.rotation.y = 0.15 * Math.sin(t * 0.7); });
+  };
+  C.gargoyle = (g, o) => {   // stone gargoyle: crouched on a plinth by day; o.awake opens glowing eyes and spreads the wings
+    const st = M(o.color || "#8a8a92", { r: 0.95, map: undefined }), body = T.group(g, 0, 0, 0);
+    if (o.plinth !== false) box(body, 2.6, 1.4, 2.6, M("#6f6f78"), 0, 0.7, 0, 0.1);
+    const core = T.group(body, 0, o.plinth !== false ? 1.4 : 0, 0);
+    box(core, 1.8, 1.8, 1.6, st, 0, 1.4, 0, 0.4); const head = T.group(core, 0, 2.7, 0.4); box(head, 1.2, 1.0, 1.1, st, 0, 0, 0, 0.3);
+    for (const sx of [-1, 1]) { const h = T.mesh(new THREE.ConeGeometry(0.15, 0.6, 4), st, sx * 0.4, 0.65, -0.1); h.rotation.x = -0.4; head.add(h); }
+    const eyeM = M("#222228", { e: o.eyes || "#ff3b2f", ei: 0 }).clone(); for (const sx of [-1, 1]) head.add(T.mesh(T.box(0.22, 0.14, 0.05), eyeM, sx * 0.28, 0.1, 0.57));
+    head.add(T.mesh(T.box(0.7, 0.12, 0.05), M("#333338"), 0, -0.25, 0.57));
+    for (const sx of [-1, 1]) { box(core, 0.5, 1.0, 0.9, st, sx * 0.6, 0.4, 0.4, 0.15); box(core, 0.35, 1.2, 0.35, st, sx * 0.75, 1.1, 0.75, 0.08); }
+    const wings = []; for (const sx of [-1, 1]) { const w = T.group(core, sx * 0.8, 2.0, -0.6);
+      const sh = new THREE.Shape(); sh.moveTo(0, 0); sh.lineTo(2.6, 1.4); sh.lineTo(2.2, -0.3); sh.lineTo(1.5, 0.1); sh.lineTo(1.0, -0.8); sh.lineTo(0, -0.6);
+      const wm = T.mesh(new THREE.ShapeGeometry(sh), M("#7a7a82", { r: 0.95, side: THREE.DoubleSide }), 0, 0, 0); wm.scale.x = sx; w.add(wm); wings.push([w, sx]); }
+    T.animate(g, (t) => { const aw = o.awake ? 1 : 0; eyeM.emissiveIntensity = aw ? 2.2 + 0.6 * Math.sin(t * 6) : 0;
+      for (const [w, sx] of wings) w.rotation.y = sx * (aw ? -0.2 + 0.5 * Math.sin(t * 5) : 0.9);
+      head.rotation.y = aw ? 0.3 * Math.sin(t * 1.3) : 0; core.position.y = (o.plinth !== false ? 1.4 : 0) + (aw ? 0.15 * Math.sin(t * 5) : 0); });
+  };
+  C.mandrake = (g, o) => {   // a root with a grumpy face and leaves on top; o.scream: pops out of the ground screaming
+    const root = M(o.color || "#c9a06a", { r: 0.9 }), leaf = M("#3f8a3a", { r: 0.8 }), body = T.group(g, 0, 0, 0);
+    const b = T.mesh(T.sph(1, 12, 10), root, 0, 0.9, 0); b.scale.set(0.75, 1.0, 0.7); body.add(b);
+    for (const sx of [-1, 1]) { const l = T.mesh(new THREE.ConeGeometry(0.2, 0.9, 5), root, sx * 0.35, 0.05, 0); l.rotation.x = Math.PI; body.add(l); const a = T.mesh(new THREE.ConeGeometry(0.15, 0.7, 5), root, sx * 0.85, 1.0, 0); a.rotation.z = sx * 1.9; body.add(a); }
+    for (let k = 0; k < 5; k++) { const lf = T.mesh(T.sph(1, 8, 6), leaf, (k - 2) * 0.22, 2.2, 0); lf.scale.set(0.18, 0.7, 0.08); lf.rotation.z = (k - 2) * 0.35; body.add(lf); }
+    eyes(body, "#222222", 0, 1.25, 0.66, 0.13, 0.1);
+    const mouth = T.mesh(T.sph(1, 10, 8), M("#3a1a10"), 0, 0.8, 0.68); mouth.scale.set(0.2, 0.12, 0.06); body.add(mouth);
+    T.animate(g, (t) => { const sc = o.scream ? 1 : 0; mouth.scale.set(sc ? 0.3 : 0.2, sc ? 0.32 + 0.06 * Math.sin(t * 30) : 0.08, 0.06);
+      body.position.y = sc ? 0.3 + 0.05 * Math.sin(t * 40) : -0.8; body.rotation.z = sc ? 0.05 * Math.sin(t * 35) : 0; });
+  };
+  C.mimic = (g, o) => {   // a treasure chest with teeth and a tongue: opens and snaps
+    const wood = M(o.color || "#7a4a22", { r: 0.85 }), gold = M("#e2b33c", { m: 0.7, r: 0.35 }), body = T.group(g, 0, 0, 0);
+    box(body, 2.6, 1.3, 1.7, wood, 0, 0.65, 0, 0.1); for (const x of [-1.1, 1.1]) box(body, 0.18, 1.35, 1.75, gold, x, 0.66, 0, 0.03);
+    const lid = T.group(body, 0, 1.3, -0.85); box(lid, 2.6, 0.8, 1.7, wood, 0, 0.4, 0.85, 0.15); box(lid, 0.4, 0.4, 0.15, gold, 0, 0.1, 1.72, 0.05);
+    for (let k = 0; k < 7; k++) { const tth = T.mesh(new THREE.ConeGeometry(0.11, 0.3, 4), M("#f0ead8"), -1.05 + k * 0.35, -0.12, 1.6); tth.rotation.x = Math.PI; lid.add(tth); body.add(T.mesh(new THREE.ConeGeometry(0.11, 0.3, 4), M("#f0ead8"), -1.05 + k * 0.35, 1.42, 0.75)); }
+    const tongue = T.mesh(T.box(0.7, 0.12, 1.4), M("#d8505a"), 0, 1.35, 0.6); body.add(tongue);
+    eyes(lid, o.eyes || "#ffe14d", 0, 0.45, 1.72, 0.14, 2.2);
+    T.animate(g, (t) => { const op = o.snap ? Math.max(0, Math.sin(t * 6)) : (o.open ? 0.7 : 0.05 + 0.04 * Math.sin(t * 2)); lid.rotation.x = -op * 1.0; tongue.visible = op > 0.2; });
+  };
+  C.wisp = (g, o) => {   // will-o'-the-wisp: a little flame-ghost of light that bobs and leads people astray
+    const col = o.color || "#7fd8ff", m = M(col, { e: col, ei: 3, r: 0.4 }); const body = T.group(g, 0, 2.4, 0);
+    const c = T.mesh(T.sph(0.45, 14, 10), m, 0, 0, 0); body.add(c); const tail = T.mesh(new THREE.ConeGeometry(0.4, 1.0, 10), m, 0, 0.55, 0); body.add(tail);
+    const halo = T.mesh(T.sph(0.9, 14, 10), M(col, { e: col, ei: 1, r: 1, t: true, op: 0.25, depthWrite: false }), 0, 0, 0); body.add(halo);
+    eyes(body, "#ffffff", 0, 0.05, 0.42, 0.08, 4);
+    const li = new THREE.PointLight(new THREE.Color(col), 6, 9, 2); body.add(li);
+    T.animate(g, (t) => { body.position.set(0.6 * Math.sin(t * 0.9), 2.4 + 0.4 * Math.sin(t * 2.3), 0.4 * Math.cos(t * 1.1)); tail.rotation.z = 0.3 * Math.sin(t * 5); halo.scale.setScalar(1 + 0.15 * Math.sin(t * 6)); });
+  };
+  C.crow = (g, o) => {   // Nyx's shadow crow: black, purple sheen, red eyes; o.fly
+    const col = o.color || "#1a1622", m = M(col, { r: 0.5, m: 0.2 }), body = T.group(g, 0, o.fly ? 5 : 0.4, 0);
+    const torso = T.mesh(T.sph(1, 12, 9), m, 0, 0.9, 0); torso.scale.set(0.6, 0.6, 1.1); body.add(torso);
+    const head = T.group(body, 0, 1.55, 0.85); head.add(T.mesh(T.sph(0.42, 10, 8), m, 0, 0, 0));
+    const bk = T.mesh(new THREE.ConeGeometry(0.13, 0.6, 4), M("#2a2a30"), 0, -0.05, 0.6); bk.rotation.x = Math.PI / 2; head.add(bk);
+    eyes(head, o.eyes || "#ff2a4a", 0, 0.1, 0.36, 0.1, 3);
+    const wings = []; for (const sx of [-1, 1]) { const w = T.group(body, sx * 0.52, 1.05, 0.1); const f = T.mesh(T.box(1.8, 0.08, 0.9), M("#2a1f3a", { r: 0.5, m: 0.3 }), sx * 0.9, 0, 0); w.add(f); wings.push([w, sx]); }
+    const tail = box(body, 0.5, 0.1, 0.9, m, 0, 0.8, -1.2, 0.02); tail.rotation.x = -0.2;
+    for (const sx of [-1, 1]) box(body, 0.07, 0.45, 0.07, M("#2a2a30"), sx * 0.2, 0.2, 0.15, 0);
+    T.animate(g, (t) => { const fl = o.fly ? 1 : 0; for (const [w, sx] of wings) { w.rotation.z = fl ? sx * 0.8 * Math.sin(t * 10) : -sx * 0.25; w.rotation.y = fl ? 0 : sx * 1.45; }
+      head.rotation.y = fl ? 0 : 0.5 * Math.sin(t * 1.4); body.position.y = (o.fly ? 5 : 0.4) + (fl ? 0.3 * Math.sin(t * 3) : 0); });
+  };
+  C.axolotl = (g, o) => {   // Mira's pink axolotl Bacca: feathery gills, smile, waddles
+    const col = o.color || "#ffadc8", m = M(col, { r: 0.6 }), gill = M(o.color2 || "#ff5a8a", { r: 0.6 }), body = T.group(g, 0, 0.5, 0);
+    const torso = T.mesh(T.sph(1, 14, 10), m, 0, 0.3, -0.3); torso.scale.set(0.7, 0.55, 1.3); body.add(torso);
+    const head = T.group(body, 0, 0.45, 1.0); const hd = T.mesh(T.sph(1, 14, 10), m, 0, 0, 0); hd.scale.set(0.9, 0.6, 0.7); head.add(hd);
+    for (const sx of [-1, 1]) for (let k = 0; k < 3; k++) { const gl = T.mesh(T.sph(1, 8, 6), gill, sx * 0.85, 0.3 - k * 0.22, -0.1); gl.scale.set(0.35, 0.08, 0.1); gl.rotation.z = sx * (0.5 - k * 0.4); head.add(gl); }
+    for (const sx of [-1, 1]) { head.add(T.mesh(T.sph(0.09, 8, 6), M("#111"), sx * 0.45, 0.12, 0.6)); }
+    const smile = T.mesh(new THREE.TorusGeometry(0.22, 0.03, 4, 12, Math.PI), M("#7a2a3a"), 0, -0.12, 0.66); smile.rotation.z = Math.PI; head.add(smile);
+    const tail = T.mesh(T.box(0.08, 0.5, 1.4), m, 0, 0.35, -1.9); body.add(tail);
+    const legs = []; for (const [sx, sz] of [[1, 0.6], [-1, 0.6], [1, -0.9], [-1, -0.9]]) { const l = T.group(body, sx * 0.6, 0, sz); box(l, 0.2, 0.5, 0.2, m, sx * 0.1, -0.25, 0, 0.05); legs.push([l, sx * (sz > 0 ? 1 : -1)]); }
+    T.animate(g, (t) => { for (const [l, k] of legs) l.rotation.x = 0.4 * Math.sin(t * 6 * (k > 0 ? 1 : -1)); body.rotation.y = 0.12 * Math.sin(t * 3); tail.rotation.y = 0.3 * Math.sin(t * 4);
+      head.children.forEach((c, i) => { if (c.material === gill) c.rotation.x = 0.2 * Math.sin(t * 3 + i); }); });
+  };
+  C.salamander = (g, o) => {   // fire salamander that lives in ovens and forges: orange with glowing spots
+    const col = o.color || "#ff7a1a", m = M(col, { r: 0.5, e: "#ff3a00", ei: 0.3 }), body = T.group(g, 0, 0.3, 0);
+    const segs = []; let par = body; for (let k = 0; k < 6; k++) { const sg = T.group(par, 0, 0, k ? -0.55 : 0); sg.add(T.mesh(T.sph(0.38 - k * 0.04, 10, 8), m, 0, 0, 0)); if (k % 2 === 0) sg.add(T.mesh(T.sph(0.1, 6, 4), M("#ffe14d", { e: "#ffd000", ei: 2 }), 0, 0.3, 0)); segs.push(sg); par = sg; }
+    const head = T.group(body, 0, 0.05, 0.55); const hd = T.mesh(T.sph(1, 10, 8), m, 0, 0, 0); hd.scale.set(0.45, 0.3, 0.55); head.add(hd); eyes(head, "#111111", 0, 0.15, 0.4, 0.09, 0.1);
+    const legs = []; for (const [sx, k] of [[1, 0], [-1, 0], [1, 3], [-1, 3]]) { const l = T.group(segs[k], sx * 0.35, -0.1, 0); box(l, 0.35, 0.12, 0.12, m, sx * 0.18, 0, 0, 0.03); legs.push(l); }
+    T.animate(g, (t) => { segs.forEach((sg, k) => { sg.rotation.y = 0.25 * Math.sin(t * 5 - k * 0.7); }); legs.forEach((l, i) => { l.rotation.y = 0.6 * Math.sin(t * 5 + i * 1.6); }); head.rotation.y = -0.2 * Math.sin(t * 5); });
+  };
+  C.toad = (g, o) => {   // the herbalist's talking toad: warty, wide mouth, little scarf, throat that puffs
+    const col = o.color || "#7a8a3a", m = M(col, { r: 0.9 }), belly = M("#d8d2a0", { r: 0.9 }), body = T.group(g, 0, 0, 0);
+    const torso = T.mesh(T.sph(1, 14, 10), m, 0, 0.75, 0); torso.scale.set(1.0, 0.7, 0.9); body.add(torso);
+    const throat = T.mesh(T.sph(1, 12, 8), belly, 0, 0.55, 0.55); throat.scale.set(0.6, 0.4, 0.4); body.add(throat);
+    for (let k = 0; k < 9; k++) { const a = k * 2.4; body.add(T.mesh(T.sph(0.09, 6, 4), M("#5a6a2a"), Math.cos(a) * 0.75, 1.05 + (k % 3) * 0.1, Math.sin(a) * 0.6 - 0.1)); }
+    for (const sx of [-1, 1]) { const e = T.mesh(T.sph(0.24, 10, 8), m, sx * 0.45, 1.3, 0.45); body.add(e); body.add(T.mesh(T.sph(0.13, 8, 6), M("#ffb000"), sx * 0.45, 1.36, 0.64)); body.add(T.mesh(T.box(0.18, 0.05, 0.03), M("#111"), sx * 0.45, 1.36, 0.76)); }
+    const mouth = T.mesh(T.box(1.0, 0.05, 0.05), M("#3a2a10"), 0, 0.85, 0.86); body.add(mouth);
+    const scarf = T.mesh(new THREE.TorusGeometry(0.75, 0.12, 6, 16), M(o.scarf || "#a3141e"), 0, 0.5, 0); scarf.rotation.x = Math.PI / 2; body.add(scarf);
+    for (const sx of [-1, 1]) { box(body, 0.5, 0.2, 0.9, m, sx * 0.85, 0.15, -0.2, 0.08); box(body, 0.25, 0.5, 0.25, m, sx * 0.5, 0.25, 0.55, 0.05); }
+    T.animate(g, (t) => { throat.scale.set(0.6, 0.4, 0.4 + (o.talk ? 0.15 * Math.abs(Math.sin(t * 9)) : 0.2 * Math.max(0, Math.sin(t * 1.7)))); body.position.y = o.hop ? 0.8 * Math.abs(Math.sin(t * 3)) : 0; });
+  };
   C.spider = (g, o) => {
     const col = o.color || "#2a2030", m = M(col, { r: 0.7 }), body = T.group(g, 0, 2.4, 0);
     box(body, 3.4, 2.4, 3.6, m, 0, 0, -1.6, 0.8); box(body, 2.2, 1.6, 2, m, 0, -0.1, 1.2, 0.5); eyes(body, o.eyes || "#ff3030", 0, 0.1, 2.22, 0.24, 2.6); eyes(body, o.eyes || "#ff3030", 0, 0.5, 2.15, 0.16, 2.6);

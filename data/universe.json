@@ -126,7 +126,12 @@
     "vanish/appear",
     "dark",
     "lightning purple"
-   ]
+   ],
+   "creature": {
+    "kind": "crow",
+    "name": "",
+    "note": "shadow crow, Nyx's spy"
+   }
   },
   "brann": {
    "name": "Captain Brann",
@@ -191,7 +196,12 @@
     "aura green #4cd17a",
     "sparkle green",
     "shield green"
-   ]
+   ],
+   "creature": {
+    "kind": "axolotl",
+    "name": "Bacca",
+    "note": "pink axolotl that regenerates, helps Mira heal"
+   }
   },
   "rook": {
    "name": "Rook",
@@ -576,6 +586,286 @@
     ],
     "capeColor": "#3a2a4a"
    }
+  },
+  "guardian": {
+   "who": "a Guardian: a mage in armour who protects the city with magic shields",
+   "spec": {
+    "build": "tall",
+    "shirt": "#c9d0da",
+    "front": "armor",
+    "frontAcc": "#3fb7c9",
+    "pants": "#8a929e",
+    "shoes": "#5a606a",
+    "skin": "#c68642",
+    "hat": "knight",
+    "hatColor": "#c9d0da",
+    "extras": [
+     "pauldrons",
+     "cape"
+    ],
+    "capeColor": "#1f7a8c"
+   }
+  },
+  "guardian_commander": {
+   "who": "commander of the Guardians, Brann's rival",
+   "spec": {
+    "build": "tall",
+    "shirt": "#e2e6ec",
+    "front": "armor",
+    "frontAcc": "#e2b33c",
+    "pants": "#a9b1bd",
+    "shoes": "#5a606a",
+    "skin": "#f1c27d",
+    "hair": "long",
+    "hairColor": "#e8e8f0",
+    "extras": [
+     "pauldrons",
+     "cape",
+     "sash"
+    ],
+    "capeColor": "#3fb7c9"
+   }
+  },
+  "knight": {
+   "who": "a knight in full armour, usually on an armoured horse",
+   "spec": {
+    "build": "adult",
+    "shirt": "#a9b1bd",
+    "front": "armor",
+    "frontAcc": "#a3141e",
+    "pants": "#8a929e",
+    "shoes": "#5a606a",
+    "skin": "#e0a878",
+    "hat": "knight",
+    "hatColor": "#a9b1bd",
+    "extras": [
+     "pauldrons",
+     "cape"
+    ],
+    "capeColor": "#a3141e"
+   }
+  },
+  "archer": {
+   "who": "archer on the walls and towers",
+   "spec": {
+    "build": "adult",
+    "shirt": "#3f6a3a",
+    "front": "buttons",
+    "frontAcc": "#6b4226",
+    "pants": "#5a4a30",
+    "shoes": "#3a2614",
+    "skin": "#f1c27d",
+    "hat": "hood",
+    "hatColor": "#3f6a3a",
+    "extras": [
+     "sash"
+    ]
+   }
+  },
+  "magistrate": {
+   "who": "the magistrate: judges whoever breaks the town's rules",
+   "spec": {
+    "build": "round",
+    "shirt": "#2a1a3a",
+    "front": "suit",
+    "frontAcc": "#e2b33c",
+    "pants": "#1a1020",
+    "shoes": "#111111",
+    "skin": "#e8c4a0",
+    "hair": "curly",
+    "hairColor": "#f2f2f2",
+    "extras": [
+     "robe",
+     "mantle"
+    ],
+    "robeColor": "#2a1a3a",
+    "capeColor": "#a3141e"
+   }
+  },
+  "king": {
+   "who": "the King of Aurel",
+   "spec": {
+    "build": "round",
+    "shirt": "#7a1f2a",
+    "front": "suit",
+    "frontAcc": "#e2b33c",
+    "pants": "#4a1018",
+    "shoes": "#2a1010",
+    "skin": "#f1c27d",
+    "hair": "short",
+    "hairColor": "#8a5a2a",
+    "hat": "crown",
+    "hatColor": "#e2b33c",
+    "extras": [
+     "mantle",
+     "cape"
+    ],
+    "capeColor": "#a3141e"
+   }
+  },
+  "water_mage": {
+   "who": "the water mage: the kingdom's firefighter, puts out fires with water magic",
+   "spec": {
+    "build": "adult",
+    "shirt": "#2e6fd6",
+    "front": "buttons",
+    "frontAcc": "#9fd3ff",
+    "pants": "#1f4a8a",
+    "shoes": "#1a2a4a",
+    "skin": "#c68642",
+    "hat": "hood",
+    "hatColor": "#2e6fd6",
+    "extras": [
+     "robe"
+    ],
+    "robeColor": "#1f5ab0"
+   }
+  },
+  "messenger": {
+   "who": "the messenger: the kingdom's postman, on foot or with the carrier pigeon",
+   "spec": {
+    "build": "kid",
+    "shirt": "#e8b030",
+    "front": "buttons",
+    "frontAcc": "#a3141e",
+    "pants": "#5a4a30",
+    "shoes": "#3a2614",
+    "skin": "#e0a878",
+    "hat": "cap",
+    "hatColor": "#a3141e",
+    "extras": [
+     "sash"
+    ]
+   }
+  },
+  "healer": {
+   "who": "the healer and herbalist: doctor and pharmacist of the town, with the talking toad",
+   "spec": {
+    "build": "adult",
+    "shirt": "#f3e9d2",
+    "front": "buttons",
+    "frontAcc": "#3f8a3a",
+    "pants": "#3f8a3a",
+    "shoes": "#3a2614",
+    "skin": "#8d5524",
+    "hair": "bun",
+    "hairColor": "#2a1a10",
+    "extras": [
+     "sash"
+    ]
+   }
+  },
+  "blacksmith": {
+   "who": "the blacksmith: forges swords and armour, salamander in the forge",
+   "spec": {
+    "build": "round",
+    "shirt": "#5a4a40",
+    "front": "buttons",
+    "frontAcc": "#2a1a10",
+    "pants": "#3a2a20",
+    "shoes": "#1a1010",
+    "skin": "#c68642",
+    "hair": "short",
+    "hairColor": "#1a1010",
+    "extras": [
+     "goggles"
+    ]
+   }
+  },
+  "innkeeper": {
+   "who": "the innkeeper: the tavern is the kingdom's bar",
+   "spec": {
+    "build": "round",
+    "shirt": "#e8d8b4",
+    "front": "buttons",
+    "frontAcc": "#7a1f2a",
+    "pants": "#5a3a1a",
+    "shoes": "#3a2614",
+    "skin": "#f1c27d",
+    "hair": "curly",
+    "hairColor": "#a0401a",
+    "extras": [
+     "sash"
+    ]
+   }
+  },
+  "bard": {
+   "who": "the bard: the kingdom's musician, sings everyone's adventures",
+   "spec": {
+    "build": "adult",
+    "shirt": "#9b5cff",
+    "front": "suit",
+    "frontAcc": "#e8b030",
+    "pants": "#e8b030",
+    "shoes": "#3a2614",
+    "skin": "#f5d0b0",
+    "hair": "long",
+    "hairColor": "#e8b030",
+    "hat": "cap",
+    "hatColor": "#9b5cff",
+    "extras": [
+     "mantle"
+    ],
+    "capeColor": "#e8b030"
+   }
+  },
+  "swamp_witch": {
+   "who": "the swamp witch of Mirewood: potions and curses, sometimes helps",
+   "spec": {
+    "build": "tall",
+    "shirt": "#3a4a2a",
+    "front": "dress",
+    "frontAcc": "#9bff6a",
+    "pants": "#2a3a1a",
+    "shoes": "#1a1a10",
+    "skin": "#9aa86a",
+    "hair": "long",
+    "hairColor": "#2a2a2a",
+    "hat": "wizard",
+    "hatColor": "#2a3a1a",
+    "extras": [
+     "mantle"
+    ],
+    "capeColor": "#1a2a10"
+   }
+  },
+  "necromancer": {
+   "who": "the necromancer: wakes and commands the skeletons",
+   "spec": {
+    "build": "tall",
+    "shirt": "#1a1622",
+    "front": "buttons",
+    "frontAcc": "#7affd8",
+    "pants": "#120e18",
+    "shoes": "#0a0a0a",
+    "skin": "#c8c8d0",
+    "hat": "hood",
+    "hatColor": "#1a1622",
+    "extras": [
+     "robe",
+     "mask"
+    ],
+    "robeColor": "#141018",
+    "maskColor": "#e9e2cc"
+   }
+  },
+  "cultist": {
+   "who": "a grey-hooded follower of the Unwriter: erases written rules",
+   "spec": {
+    "build": "adult",
+    "shirt": "#6a6a72",
+    "front": "buttons",
+    "frontAcc": "#4a4a52",
+    "pants": "#4a4a52",
+    "shoes": "#2a2a2a",
+    "skin": "#bdbdbd",
+    "hat": "hood",
+    "hatColor": "#6a6a72",
+    "extras": [
+     "robe"
+    ],
+    "robeColor": "#5a5a62"
+   }
   }
  },
  "creatures": {
@@ -587,6 +877,18 @@
   "skeleton": "warrior, or archer with o.bow; o.walk",
   "werewolf": "Tobia on full-moon nights; o.howl",
   "dragon": "Ember (purple, Hoodie's) or a wild dragon",
-  "egg": "Ember's purple egg"
+  "egg": "Ember's purple egg",
+  "horse": "the guards' horse; o.armor (plate + caparison, o.cloth), o.walk / o.run",
+  "ghost": "castles and libraries; o.boo, o.opacity",
+  "goblin": "market thieves; o.run, o.sack",
+  "troll": "bridge troll with a club; o.smash",
+  "gargoyle": "statues that wake at night; o.awake, o.plinth",
+  "mandrake": "screaming root; o.scream",
+  "mimic": "living chest; o.open, o.snap",
+  "wisp": "will-o'-the-wisp light spirit; o.color",
+  "crow": "Nyx's shadow crow; o.fly",
+  "axolotl": "Mira's pink axolotl Bacca",
+  "salamander": "lives in ovens and forges",
+  "toad": "the herbalist's talking toad; o.talk, o.hop, o.scarf"
  }
 }
