@@ -222,6 +222,12 @@
         1
       ],
       "discarded": false
+    },
+    "S0041": {
+      "published": [
+        1
+      ],
+      "discarded": false
     }
   },
   "pending": [
@@ -248,37 +254,25 @@
       "clean": true,
       "thumb_t": 12.3,
       "impacts": null
-    },
-    {
-      "vid": "S0041_p1",
-      "story": "S0041",
-      "part": 1,
-      "seed": 0,
-      "message_id": 275,
-      "title": "In this town, the moon answers one question a month",
-      "created": "2026-12-21T19:34:15+00:00",
-      "clean": true,
-      "thumb_t": 10.55,
-      "impacts": null
     }
   ],
   "produced": {
-    "2026-12-19": 4,
-    "2026-12-11": 3,
     "2026-12-16": 3,
-    "2026-12-20": 8,
-    "2026-12-14": 3,
+    "2026-12-12": 3,
     "2026-12-15": 3,
+    "2026-12-08": 2,
+    "2026-12-17": 3,
+    "2026-12-20": 8,
+    "2026-12-11": 3,
     "2026-12-10": 4,
+    "2026-12-14": 3,
+    "2026-12-09": 4,
+    "2026-12-19": 4,
     "2026-12-18": 3,
     "2026-12-13": 3,
-    "2026-12-21": 3,
-    "2026-12-12": 3,
-    "2026-12-09": 4,
-    "2026-12-08": 2,
-    "2026-12-17": 3
+    "2026-12-21": 3
   },
-  "telegram_offset": 444748010,
+  "telegram_offset": 444748011,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -1506,6 +1500,29 @@
           "mode": "inbox",
           "status": "SEND_TO_USER_INBOX"
         }
+      }
+    },
+    {
+      "t": "2026-12-22T00:59:53+00:00",
+      "event": "published",
+      "vid": "S0041_p1",
+      "res": {
+        "youtube": {
+          "id": "QcLYtYy5B-w",
+          "url": "https://youtube.com/shorts/QcLYtYy5B-w",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "17881690341651026",
+          "url": "https://www.instagram.com/reel/DhO0e32qICu/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202612220059527F53F127B3AEA78A501D'}"
       }
     }
   ],
