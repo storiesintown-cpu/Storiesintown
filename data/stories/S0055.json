@@ -1,0 +1,1391 @@
+{
+  "id": "S0055",
+  "engine": "kit",
+  "rule": "In this town, every argument has to be settled with a dance-off in the square.",
+  "title": "In this town, every argument ends in a dance-off",
+  "description": "The blacksmith wanted my honey loaf, so the whole square watched us dance for it. I can't dance. That turned out to be the plan.",
+  "hashtags": [
+    "#dance",
+    "#danceoff",
+    "#bakery",
+    "#comedy",
+    "#medieval",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "In this town, every argument ends in a dance-off",
+        "rule": "In this town, every argument has to be settled with a dance-off in the square.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "tobia": {
+            "build": "round",
+            "shirt": "#f0ead8",
+            "front": "buttons",
+            "frontAcc": "#c9a227",
+            "pants": "#6b4a2b",
+            "shoes": "#3a2614",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#6b4a2b",
+            "hat": "chef",
+            "hatColor": "#ffffff",
+            "extras": [
+              "sash"
+            ]
+          },
+          "gorm": {
+            "build": "round",
+            "shirt": "#5a4a40",
+            "front": "buttons",
+            "frontAcc": "#2a1a10",
+            "pants": "#3a2a20",
+            "shoes": "#1a1010",
+            "skin": "#c68642",
+            "hair": "short",
+            "hairColor": "#1a1010",
+            "extras": [
+              "goggles"
+            ]
+          },
+          "granny": {
+            "build": "small",
+            "shirt": "#8a5a9a",
+            "front": "buttons",
+            "frontAcc": "#f2e2c2",
+            "pants": "#5a3a6a",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e8e8e8",
+            "extras": [
+              "sash"
+            ],
+            "faceStyle": {
+              "glasses": "#6a4a2a",
+              "blush": 1
+            }
+          },
+          "magistrate": {
+            "build": "round",
+            "shirt": "#2a1a3a",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#1a1020",
+            "shoes": "#111111",
+            "skin": "#e8c4a0",
+            "hair": "curly",
+            "hairColor": "#f2f2f2",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#2a1a3a",
+            "capeColor": "#a3141e"
+          },
+          "knight": {
+            "build": "adult",
+            "shirt": "#a9b1bd",
+            "front": "armor",
+            "frontAcc": "#a3141e",
+            "pants": "#8a929e",
+            "shoes": "#5a606a",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#a3141e"
+          },
+          "knight2": {
+            "build": "adult",
+            "shirt": "#a9b1bd",
+            "front": "armor",
+            "frontAcc": "#23395b",
+            "pants": "#8a929e",
+            "shoes": "#5a606a",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#23395b"
+          }
+        },
+        "voices": {
+          "tobia": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": -5,
+            "pitch": -6
+          },
+          "gorm": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-4%"
+          },
+          "granny": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          }
+        },
+        "music": "fun",
+        "tail": 1.2,
+        "paragraphs": [
+          {
+            "text": "In this town, every argument has to be settled with a dance-off in the square.",
+            "mood": "playful"
+          },
+          {
+            "text": "Two neighbours fight over a fence? Dance-off. The magistrate wants a new tax? Dance-off. He lost. No tax.",
+            "mood": "playful"
+          },
+          {
+            "text": "Once, two knights argued for three days straight. They're still dancing. Nobody remembers why.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So everyone here is polite. And everyone stretches before saying no.",
+            "mood": "playful"
+          },
+          {
+            "text": "And me? I dance like a ladder falling down the stairs.",
+            "mood": "light"
+          },
+          {
+            "text": "My favourite person in town is Tobia the baker. Every morning he saves me the last honey loaf. For free.",
+            "mood": "light"
+          },
+          {
+            "text": "Until Tuesday. Gorm the blacksmith reached for my loaf at the same moment I did.",
+            "mood": "trouble"
+          },
+          {
+            "text": "That loaf is mine, Hoodie.",
+            "mood": "trouble",
+            "speaker": "gorm",
+            "emotion": "angry"
+          },
+          {
+            "text": "It's had my name on it for a year.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "angry"
+          },
+          {
+            "text": "Tobia sighed and rang the bell. The whole square came running.",
+            "mood": "chaos"
+          },
+          {
+            "text": "You know the rule, boys. Dance-off.",
+            "mood": "chaos",
+            "speaker": "tobia",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Gorm went first. Spins. Jumps. A kick so high he scared a cloud.",
+            "mood": "chaos"
+          },
+          {
+            "text": "My turn. I tried a spin and fell over. I tried a jump and fell over again.",
+            "mood": "chaos"
+          },
+          {
+            "text": "So I just kept falling. On purpose. Left, right, roll, wiggle.",
+            "mood": "chaos"
+          },
+          {
+            "text": "The crowd went silent. Then somebody laughed. Then everybody joined in, falling on the cobbles with me.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Gorm stood alone, frozen in his perfect pose. Then even he started falling.",
+            "mood": "playful"
+          },
+          {
+            "text": "When we stood up, the loaf was gone. Old Granny Pell was walking away with it, chewing.",
+            "mood": "playful"
+          },
+          {
+            "text": "Nobody danced against me, dears.",
+            "mood": "playful",
+            "speaker": "granny",
+            "emotion": "happy"
+          },
+          {
+            "text": "Now the falling dance is the town's favourite. Gorm and I practise together. Follow for more towns.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "dance"
+            }
+          ],
+          "cam": {
+            "opener": "street"
+          },
+          "extras": 3,
+          "id": "s01"
+        },
+        {
+          "at": "every argument",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "angry",
+              "do": "angry",
+              "look": "folk2"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "shout",
+              "do": "point",
+              "look": "folk1"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s02"
+        },
+        {
+          "at": "a dance-off in the square",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "grin",
+              "do": "dance"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "determined",
+              "do": "dance"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "happy",
+            "do": "cheer"
+          },
+          "id": "s03"
+        },
+        {
+          "at": "fight over a fence",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "angry",
+              "do": "fist",
+              "look": "folk4"
+            },
+            {
+              "who": "folk4",
+              "at": "right",
+              "face": "angry",
+              "do": "angry",
+              "look": "folk3"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s04"
+        },
+        {
+          "at": "The magistrate wants",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "magistrate",
+              "at": "center",
+              "face": "smug",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "height": "low"
+          },
+          "id": "s05"
+        },
+        {
+          "at": "He lost",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "magistrate",
+              "at": "center",
+              "face": "sad",
+              "do": "cry"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 6,
+            "where": "sides",
+            "face": "happy",
+            "do": "cheer"
+          },
+          "id": "s06"
+        },
+        {
+          "at": "No tax",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "center",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -10,
+            "move": "push"
+          },
+          "id": "s07"
+        },
+        {
+          "at": "Once two knights",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "knight",
+              "at": "left",
+              "face": "angry",
+              "do": "point",
+              "look": "knight2"
+            },
+            {
+              "who": "knight2",
+              "at": "right",
+              "face": "angry",
+              "do": "fist",
+              "look": "knight"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "look": "flashback",
+          "id": "s08"
+        },
+        {
+          "at": "three days straight",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "knight",
+              "at": "left",
+              "face": "determined",
+              "do": "dance"
+            },
+            {
+              "who": "knight2",
+              "at": "right",
+              "face": "determined",
+              "do": "dance"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "sky": "night",
+          "look": "flashback",
+          "id": "s09"
+        },
+        {
+          "at": "They're still dancing",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "knight",
+              "at": "center",
+              "face": "sleepy",
+              "do": "dance"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "id": "s10"
+        },
+        {
+          "at": "Nobody remembers why",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "center",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s11"
+        },
+        {
+          "at": "So everyone here is polite",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk7",
+              "at": "left",
+              "face": "smile",
+              "do": "bow",
+              "look": "folk8"
+            },
+            {
+              "who": "folk8",
+              "at": "right",
+              "face": "smile",
+              "do": "bow",
+              "look": "folk7"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s12"
+        },
+        {
+          "at": "stretches before saying",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk9",
+              "at": "center",
+              "face": "determined",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s13"
+        },
+        {
+          "at": "And me",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s14"
+        },
+        {
+          "at": "a ladder falling",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "fall"
+            }
+          ],
+          "props": [
+            {
+              "kind": "ladder",
+              "at": [
+                3,
+                -1
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sfx": [
+            {
+              "at": "stairs",
+              "s": "crunch"
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "My favourite person",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "love",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s16"
+        },
+        {
+          "at": "Tobia the baker",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10,
+            "height": "low"
+          },
+          "id": "s17"
+        },
+        {
+          "at": "the last honey loaf",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "counter",
+              "face": "love",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "tobia"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "honey",
+              "on": "tobia",
+              "part": "hand",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s18"
+        },
+        {
+          "at": "For free",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "love",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "free",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s19"
+        },
+        {
+          "at": "Until Tuesday",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smile",
+              "do": "present",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "at": [
+                0.2,
+                0.6
+              ],
+              "y": 1.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s20"
+        },
+        {
+          "at": "Gorm the blacksmith",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "angry",
+              "do": "present",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s21"
+        },
+        {
+          "at": "at the same moment",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "gasp",
+              "do": "present",
+              "look": "gorm"
+            },
+            {
+              "who": "gorm",
+              "at": "right",
+              "face": "angry",
+              "do": "present",
+              "look": "me"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "at": [
+                0,
+                0.8
+              ],
+              "y": 1.4
+            }
+          ],
+          "fx": [
+            {
+              "type": "exclaim",
+              "at": "same",
+              "on": "me"
+            },
+            {
+              "type": "exclaim",
+              "at": "moment",
+              "on": "gorm"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s22"
+        },
+        {
+          "at": "That loaf is mine",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "shout",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s23"
+        },
+        {
+          "at": "It's had my name",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s24"
+        },
+        {
+          "at": "Tobia sighed",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "counter",
+              "face": "meh",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "id": "s25"
+        },
+        {
+          "at": "rang the bell",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "determined",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sfx": [
+            {
+              "at": "bell",
+              "s": "bell"
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "The whole square came running",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "idle"
+            },
+            {
+              "who": "gorm",
+              "at": "right",
+              "face": "angry",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "wow",
+            "do": "cheer"
+          },
+          "id": "s27"
+        },
+        {
+          "at": "You know the rule",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "smug",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s28"
+        },
+        {
+          "at": "boys",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "fist",
+              "look": "gorm"
+            },
+            {
+              "who": "gorm",
+              "at": "right",
+              "face": "determined",
+              "do": "fist",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s29"
+        },
+        {
+          "at": "Gorm went first",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "proud",
+              "do": "dance"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "happy",
+            "do": "cheer"
+          },
+          "id": "s30"
+        },
+        {
+          "at": "Spins",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "grin",
+              "do": "dance",
+              "then": [
+                {
+                  "at": "Jumps",
+                  "do": "jump",
+                  "face": "proud"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "spin",
+              "at": "Spins",
+              "on": "gorm",
+              "amount": 2,
+              "dur": 0.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "id": "s31"
+        },
+        {
+          "at": "A kick so high",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "determined",
+              "do": "kick"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "high",
+              "on": "gorm",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "id": "s32"
+        },
+        {
+          "at": "scared a cloud",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "wow",
+            "do": "shock"
+          },
+          "id": "s33"
+        },
+        {
+          "at": "My turn",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "id": "s34"
+        },
+        {
+          "at": "I tried a spin",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "dance",
+              "then": [
+                {
+                  "at": "fell",
+                  "do": "fall",
+                  "face": "scared"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "spin",
+              "at": "spin",
+              "on": "me",
+              "amount": 1,
+              "dur": 0.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s35"
+        },
+        {
+          "at": "I tried a jump",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "jump",
+              "then": [
+                {
+                  "at": "again",
+                  "do": "fall",
+                  "face": "meh"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s36"
+        },
+        {
+          "at": "So I just kept falling",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "top",
+            "angle": 0
+          },
+          "id": "s37"
+        },
+        {
+          "at": "Left right roll wiggle",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "tongue",
+              "do": "fall"
+            }
+          ],
+          "fx": [
+            {
+              "type": "notes",
+              "at": "roll",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 30,
+            "move": "orbit"
+          },
+          "id": "s38"
+        },
+        {
+          "at": "The crowd went silent",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "meh",
+            "do": "idle"
+          },
+          "sfx": [
+            {
+              "at": "silent",
+              "s": "crickets"
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "somebody laughed",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk10",
+              "at": "center",
+              "face": "laugh",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s40"
+        },
+        {
+          "at": "everybody joined in",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "laugh",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "laugh",
+            "do": "fall"
+          },
+          "id": "s41"
+        },
+        {
+          "at": "Gorm stood alone",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "proud",
+              "do": "hips",
+              "then": [
+                {
+                  "at": "frozen",
+                  "face": "worried"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "laugh",
+            "do": "fall"
+          },
+          "id": "s42"
+        },
+        {
+          "at": "even he started falling",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "laugh",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s43"
+        },
+        {
+          "at": "When we stood up",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "do": "idle",
+              "look": "gorm"
+            },
+            {
+              "who": "gorm",
+              "at": "right",
+              "face": "happy",
+              "do": "idle",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s44"
+        },
+        {
+          "at": "the loaf was gone",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s45"
+        },
+        {
+          "at": "Old Granny Pell",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "granny",
+              "at": "center",
+              "face": "smug",
+              "do": "eat",
+              "to": "offRight",
+              "move": "walk"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "granny"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "id": "s46"
+        },
+        {
+          "at": "Nobody danced against",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "granny",
+              "at": "center",
+              "face": "smug",
+              "do": "eat"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "granny"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s47"
+        },
+        {
+          "at": "Now the falling dance",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "laugh",
+            "do": "fall"
+          },
+          "id": "s48"
+        },
+        {
+          "at": "Gorm and I practise",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "laugh",
+              "do": "fall"
+            },
+            {
+              "who": "gorm",
+              "at": "right",
+              "face": "laugh",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "id": "s49"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s50"
+        }
+      ]
+    }
+  ]
+}

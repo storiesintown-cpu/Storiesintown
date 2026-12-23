@@ -432,6 +432,60 @@
     "when": "full moon",
     "color": "#6b5a4a"
    }
+  },
+  "gorm": {
+   "name": "Gorm the Blacksmith",
+   "class": "Blacksmith",
+   "rank": "-",
+   "who": "The Town blacksmith: huge, proud, a brilliant dancer; lost a dance-off (and the honey loaf) to Hoodie falling on purpose, now practises the falling dance with him.",
+   "spec": {
+    "build": "round",
+    "shirt": "#5a4a40",
+    "front": "buttons",
+    "frontAcc": "#2a1a10",
+    "pants": "#3a2a20",
+    "shoes": "#1a1010",
+    "skin": "#c68642",
+    "hair": "short",
+    "hairColor": "#1a1010",
+    "extras": [
+     "goggles"
+    ]
+   },
+   "voice": {
+    "name": "en-AU-WilliamMultilingualNeural",
+    "pitch": "-8Hz",
+    "rate": "-4%"
+   }
+  },
+  "granny_pell": {
+   "name": "Granny Pell",
+   "class": "-",
+   "rank": "?",
+   "who": "Tiny old lady of the Town who always ends up with the prize while everyone else is busy; nobody ever challenges her.",
+   "spec": {
+    "build": "small",
+    "shirt": "#8a5a9a",
+    "front": "buttons",
+    "frontAcc": "#f2e2c2",
+    "pants": "#5a3a6a",
+    "shoes": "#3a2a1a",
+    "skin": "#f1c27d",
+    "hair": "bun",
+    "hairColor": "#e8e8e8",
+    "extras": [
+     "sash"
+    ],
+    "faceStyle": {
+     "glasses": "#6a4a2a",
+     "blush": 1
+    }
+   },
+   "voice": {
+    "name": "en-US-AvaMultilingualNeural",
+    "pitch": "-8Hz",
+    "rate": "-8%"
+   }
   }
  },
  "log": [
@@ -474,13 +528,28 @@
    "story": "S0054",
    "who": "mira",
    "note": "returned a 14-days-late book with Hoodie at midnight; healed his bitten ear; first to see the purple handprint on the forbidden shelf"
+  },
+  {
+   "story": "S0055",
+   "who": "tobia",
+   "note": "first on screen: saves Hoodie the last honey loaf every morning; called the dance-off between Hoodie and Gorm the blacksmith"
+  },
+  {
+   "story": "S0055",
+   "who": "gorm",
+   "note": "introduced: fought Hoodie for the honey loaf, lost the dance-off when the whole square fell over laughing"
+  },
+  {
+   "story": "S0055",
+   "who": "granny_pell",
+   "note": "introduced: walked off with the honey loaf while everyone was rolling on the cobbles"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 8,
+  "episodes_in_book": 9,
   "last_milestone": null,
   "shown": [
    {
