@@ -543,13 +543,18 @@
    "story": "S0055",
    "who": "granny_pell",
    "note": "introduced: walked off with the honey loaf while everyone was rolling on the cobbles"
+  },
+  {
+   "story": "S0056",
+   "who": "brann",
+   "note": "took Hoodie to the Sky Isles as his squire to bring back the King's griffin; lied, sank; admitted he has been scared his whole life and the cloud lifted him; still cannot whisper"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 9,
+  "episodes_in_book": 10,
   "last_milestone": null,
   "shown": [
    {

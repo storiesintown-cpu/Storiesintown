@@ -1,0 +1,1461 @@
+{
+  "id": "S0056",
+  "engine": "kit",
+  "rule": "On these islands, the clouds only hold you up while you tell the truth.",
+  "title": "On these islands, one lie and you sink through the clouds",
+  "description": "Up on the Sky Isles every lie drops you through the clouds. Captain Brann told one, and then he had to tell the hardest truth of his life.",
+  "hashtags": [
+    "#griffin",
+    "#truth",
+    "#knight",
+    "#skyislands",
+    "#fantasy",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "On these islands, one lie and you sink through the clouds",
+        "rule": "On these islands, the clouds only hold you up while you tell the truth.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "brann": {
+            "build": "tall",
+            "shirt": "#c9d0da",
+            "front": "armor",
+            "frontAcc": "#e2b33c",
+            "sleeves": "#c9d0da",
+            "pants": "#8a929e",
+            "shoes": "#5a606a",
+            "gloves": "#a9b1bd",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#a0401a",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#23395b"
+          },
+          "king": {
+            "build": "round",
+            "shirt": "#7a1f2a",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#4a1018",
+            "shoes": "#2a1010",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#8a5a2a",
+            "hat": "crown",
+            "hatColor": "#e2b33c",
+            "extras": [
+              "mantle",
+              "cape"
+            ],
+            "capeColor": "#a3141e"
+          },
+          "merchant": {
+            "build": "round",
+            "shirt": "#e2b33c",
+            "front": "buttons",
+            "frontAcc": "#7a1f2a",
+            "pants": "#5a3a1a",
+            "shoes": "#3a2614",
+            "skin": "#e0ac69",
+            "hair": "curly",
+            "hairColor": "#2a1a10",
+            "hat": "top",
+            "hatColor": "#7a1f2a",
+            "faceStyle": {
+              "mustache": "#2a1a10"
+            }
+          }
+        },
+        "voices": {
+          "brann": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 4,
+            "pitch": -6
+          }
+        },
+        "music": "calm",
+        "tail": 1.2,
+        "paragraphs": [
+          {
+            "text": "On these islands, the clouds only hold you up while you tell the truth.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Say the sky is blue? You float. Say you love your aunt's cooking? You drop to your knees.",
+            "mood": "playful"
+          },
+          {
+            "text": "Big lies, big drops. A merchant once said his prices were fair. They're still looking for him.",
+            "mood": "flashback"
+          },
+          {
+            "text": "And me? I'm a terrible liar. Up here, that makes me a hero.",
+            "mood": "light"
+          },
+          {
+            "text": "Captain Brann brought me along as his squire. The King's griffin had flown home to the clouds, and we had to bring her back.",
+            "mood": "light"
+          },
+          {
+            "text": "Easy. I've never been afraid of anything.",
+            "mood": "light",
+            "speaker": "brann",
+            "emotion": "proud"
+          },
+          {
+            "text": "He sank to his belt.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Except... heights. Slightly.",
+            "mood": "trouble",
+            "speaker": "brann",
+            "emotion": "nervous"
+          },
+          {
+            "text": "We found the griffin on the highest island. She looked at us. Then at the edge. Then she charged.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Brann raised his shield. The griffin hit it like a falling bell, and the Captain flew backwards, right to the edge, one boot over nothing.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Captain, say something true. Anything.",
+            "mood": "chaos",
+            "speaker": "me",
+            "emotion": "shout"
+          },
+          {
+            "text": "I'm fine.",
+            "mood": "trouble",
+            "speaker": "brann",
+            "emotion": "nervous"
+          },
+          {
+            "text": "The cloud swallowed him to the chin.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Okay. I'm scared. I've been scared my whole life.",
+            "mood": "hush",
+            "speaker": "brann",
+            "emotion": "sad"
+          },
+          {
+            "text": "The cloud lifted him like a hand. Higher than the griffin. Higher than me.",
+            "mood": "wonder"
+          },
+          {
+            "text": "The griffin stopped. Walked over. Put her head on his shoulder.",
+            "mood": "love"
+          },
+          {
+            "text": "He tried to whisper something to her. He can't whisper. The whole island heard.",
+            "mood": "love"
+          },
+          {
+            "text": "The castle misses you, girl.",
+            "mood": "love",
+            "speaker": "brann",
+            "emotion": "happy"
+          },
+          {
+            "text": "She flew us home. Brann told the King everything. Even the part where he cried.",
+            "mood": "love"
+          },
+          {
+            "text": "Follow for more towns. And tell the truth. It's lighter.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "opener": "hero"
+          },
+          "id": "s01"
+        },
+        {
+          "at": "the clouds only hold",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "smile",
+              "do": "float"
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "hold",
+              "on": "folk1",
+              "amount": 1.5,
+              "dur": 1.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s02"
+        },
+        {
+          "at": "while you tell the truth",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "happy",
+              "do": "idle",
+              "y": 1.5
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "truth",
+              "on": "folk1",
+              "part": "feet",
+              "color": "#ffffff"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s03"
+        },
+        {
+          "at": "Say the sky is blue",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "center",
+              "face": "happy",
+              "do": "talk"
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "float",
+              "on": "folk2",
+              "amount": 2,
+              "dur": 0.8
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s04"
+        },
+        {
+          "at": "your aunt's cooking",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "sheepish",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s05"
+        },
+        {
+          "at": "drop to your knees",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "scared",
+              "do": "sit"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "drop",
+              "on": "folk3",
+              "part": "feet"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "high"
+          },
+          "sfx": [
+            {
+              "at": "drop",
+              "s": "slidewhistle"
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "Big lies big drops",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "left",
+              "face": "smug",
+              "do": "talk"
+            },
+            {
+              "who": "folk5",
+              "at": "right",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "id": "s07"
+        },
+        {
+          "at": "A merchant once said",
+          "place": "market",
+          "cast": [
+            {
+              "who": "merchant",
+              "at": "center",
+              "face": "smug",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "look": "flashback",
+          "id": "s08"
+        },
+        {
+          "at": "his prices were fair",
+          "place": "market",
+          "cast": [
+            {
+              "who": "merchant",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "fair",
+              "on": "merchant"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "look": "flashback",
+          "sfx": [
+            {
+              "at": "fair",
+              "s": "slidewhistle"
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "still looking for him",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "left",
+              "face": "meh",
+              "do": "look",
+              "look": "away"
+            },
+            {
+              "who": "folk7",
+              "at": "right",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "id": "s10"
+        },
+        {
+          "at": "And me",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "id": "s11"
+        },
+        {
+          "at": "terrible liar",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s12"
+        },
+        {
+          "at": "makes me a hero",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "proud",
+              "do": "hips",
+              "y": 2
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "hero",
+              "on": "me",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s13"
+        },
+        {
+          "at": "Captain Brann",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "brann",
+              "hand": "L"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "height": "low"
+          },
+          "id": "s14"
+        },
+        {
+          "at": "as his squire",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "left",
+              "face": "proud",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "sheepish",
+              "do": "idle",
+              "look": "brann"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "id": "s15"
+        },
+        {
+          "at": "The King's griffin",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "king",
+              "at": "center",
+              "face": "cry",
+              "do": "cry"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s16"
+        },
+        {
+          "at": "flown home to the clouds",
+          "place": "skyland",
+          "cast": [],
+          "props": [
+            {
+              "id": "gr",
+              "kind": "griffin",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.1,
+              "color": "#d9b26a",
+              "color2": "#f4f1ea",
+              "fly": true
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:gr"
+          },
+          "id": "s17"
+        },
+        {
+          "at": "we had to bring her back",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "left",
+              "face": "determined",
+              "do": "idle"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "brann",
+              "hand": "L"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s18"
+        },
+        {
+          "at": "Easy I've never",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "brann",
+              "hand": "L"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s19"
+        },
+        {
+          "at": "He sank to his belt",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock",
+              "y": -1.4
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sank",
+              "on": "brann",
+              "part": "feet"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sfx": [
+            {
+              "at": "sank",
+              "s": "slidewhistle"
+            }
+          ],
+          "id": "s20"
+        },
+        {
+          "at": "Except heights",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug",
+              "y": -1.4,
+              "then": [
+                {
+                  "at": "Slightly",
+                  "y": 0,
+                  "face": "worried"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s21"
+        },
+        {
+          "at": "We found the griffin",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "wow",
+              "do": "point",
+              "look": "right"
+            },
+            {
+              "who": "brann",
+              "at": "farLeft",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "id": "gr",
+              "kind": "griffin",
+              "at": [
+                4,
+                -6
+              ],
+              "s": 1.1,
+              "color": "#d9b26a",
+              "color2": "#f4f1ea"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "id": "s22"
+        },
+        {
+          "at": "She looked at us",
+          "place": "skyland",
+          "cast": [],
+          "props": [
+            {
+              "id": "gr",
+              "kind": "griffin",
+              "at": [
+                0,
+                -2
+              ],
+              "s": 1.1,
+              "color": "#d9b26a",
+              "color2": "#f4f1ea"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:gr"
+          },
+          "id": "s23"
+        },
+        {
+          "at": "Then at the edge",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "look",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s24"
+        },
+        {
+          "at": "Then she charged",
+          "place": "skyland",
+          "cast": [],
+          "props": [
+            {
+              "id": "gr",
+              "kind": "griffin",
+              "at": [
+                0,
+                -2
+              ],
+              "s": 1.1,
+              "color": "#d9b26a",
+              "color2": "#f4f1ea",
+              "run": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "charged",
+              "on": "prop:gr"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low",
+            "on": "prop:gr"
+          },
+          "sfx": [
+            {
+              "at": "charged",
+              "s": "roar"
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "Brann raised his shield",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "farRight",
+              "face": "determined",
+              "do": "hold",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "brann",
+              "hand": "L"
+            },
+            {
+              "id": "gr",
+              "kind": "griffin",
+              "at": [
+                -4.5,
+                0
+              ],
+              "s": 1.1,
+              "color": "#d9b26a",
+              "color2": "#f4f1ea",
+              "run": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s26"
+        },
+        {
+          "at": "like a falling bell",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "farRight",
+              "face": "scared",
+              "do": "hurt",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "brann",
+              "hand": "L"
+            }
+          ],
+          "fx": [
+            {
+              "type": "impact",
+              "at": "bell",
+              "on": "brann",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sfx": [
+            {
+              "at": "bell",
+              "s": "bell"
+            }
+          ],
+          "id": "s27"
+        },
+        {
+          "at": "the Captain flew backwards",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": [
+                2,
+                1
+              ],
+              "face": "scared",
+              "do": "knockback"
+            }
+          ],
+          "props": [
+            {
+              "id": "gr",
+              "kind": "griffin",
+              "at": [
+                -5,
+                -3
+              ],
+              "s": 1.1,
+              "color": "#d9b26a",
+              "color2": "#f4f1ea"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "flew",
+              "on": "brann",
+              "color": "#ffffff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "id": "s28"
+        },
+        {
+          "at": "right to the edge",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "high"
+          },
+          "id": "s29"
+        },
+        {
+          "at": "one boot over nothing",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s30"
+        },
+        {
+          "at": "Captain say something",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "shout",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "id": "s31"
+        },
+        {
+          "at": "I'm fine",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0
+          },
+          "id": "s32"
+        },
+        {
+          "at": "The cloud swallowed him",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "scared",
+              "do": "scared",
+              "y": -2.4
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "gasp",
+              "do": "shock",
+              "look": "brann"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "swallowed",
+              "on": "brann",
+              "part": "body"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sfx": [
+            {
+              "at": "swallowed",
+              "s": "slidewhistle"
+            }
+          ],
+          "id": "s33"
+        },
+        {
+          "at": "Okay I'm scared",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "sad",
+              "do": "idle",
+              "y": -2.4
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s34"
+        },
+        {
+          "at": "my whole life",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "cry",
+              "do": "cry",
+              "y": -2.4
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0
+          },
+          "id": "s35"
+        },
+        {
+          "at": "The cloud lifted him",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "wow",
+              "do": "float"
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "lifted",
+              "on": "brann",
+              "amount": 3,
+              "dur": 1.5
+            },
+            {
+              "type": "twinkle",
+              "at": "hand",
+              "on": "brann",
+              "part": "feet",
+              "color": "#ffffff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "id": "s36"
+        },
+        {
+          "at": "Higher than the griffin",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "wow",
+              "do": "float",
+              "y": 3
+            }
+          ],
+          "props": [
+            {
+              "id": "gr",
+              "kind": "griffin",
+              "at": [
+                4,
+                -3
+              ],
+              "s": 1.1,
+              "color": "#d9b26a",
+              "color2": "#f4f1ea"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s37"
+        },
+        {
+          "at": "Higher than me",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "look",
+              "look": "center"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s38"
+        },
+        {
+          "at": "The griffin stopped",
+          "place": "skyland",
+          "cast": [],
+          "props": [
+            {
+              "id": "gr",
+              "kind": "griffin",
+              "at": [
+                0,
+                -1
+              ],
+              "s": 1.1,
+              "color": "#d9b26a",
+              "color2": "#f4f1ea"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "on": "prop:gr"
+          },
+          "id": "s39"
+        },
+        {
+          "at": "Walked over",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "right",
+              "face": "worried",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "id": "gr",
+              "kind": "griffin",
+              "at": [
+                -2.5,
+                0
+              ],
+              "s": 1.1,
+              "color": "#d9b26a",
+              "color2": "#f4f1ea",
+              "walk": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "id": "s40"
+        },
+        {
+          "at": "Put her head on his shoulder",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "right",
+              "face": "love",
+              "do": "hug",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "id": "gr",
+              "kind": "griffin",
+              "at": [
+                -1.6,
+                0
+              ],
+              "s": 1.1,
+              "color": "#d9b26a",
+              "color2": "#f4f1ea"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "shoulder",
+              "on": "brann"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s41"
+        },
+        {
+          "at": "He tried to whisper",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "love",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s42"
+        },
+        {
+          "at": "He can't whisper",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s43"
+        },
+        {
+          "at": "The whole island heard",
+          "place": "skyland",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "wow",
+            "do": "shock"
+          },
+          "sfx": [
+            {
+              "at": "heard",
+              "s": "crowd"
+            }
+          ],
+          "id": "s44"
+        },
+        {
+          "at": "The castle misses you",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "happy",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s45"
+        },
+        {
+          "at": "She flew us home",
+          "place": "castle",
+          "cast": [],
+          "props": [
+            {
+              "id": "gr",
+              "kind": "griffin",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.1,
+              "color": "#d9b26a",
+              "color2": "#f4f1ea",
+              "fly": true
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low",
+            "on": "prop:gr"
+          },
+          "sfx": [
+            {
+              "at": "flew",
+              "s": "flap"
+            }
+          ],
+          "id": "s46"
+        },
+        {
+          "at": "Brann told the King",
+          "place": "throne",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "left",
+              "face": "sheepish",
+              "do": "talk",
+              "look": "king"
+            },
+            {
+              "who": "king",
+              "at": "right",
+              "face": "happy",
+              "do": "idle",
+              "look": "brann"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "id": "s47"
+        },
+        {
+          "at": "where he cried",
+          "place": "throne",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "cry",
+              "do": "cry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s48"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s49"
+        },
+        {
+          "at": "It's lighter",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "float",
+              "y": 1
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "lighter",
+              "on": "me",
+              "color": "#ffffff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s50"
+        }
+      ]
+    }
+  ]
+}
