@@ -507,6 +507,22 @@
     "pitch": "-18Hz",
     "rate": "-12%"
    }
+  },
+  "roof_gargoyle": {
+   "name": "The gargoyle of Hoodie's roof",
+   "class": "Gargoyle",
+   "rank": "?",
+   "who": "Stone gargoyle on the roof of Hoodie's house; wakes at midnight to count the children; counts the Seeing Lenses as someone else.",
+   "prop": {
+    "kind": "gargoyle",
+    "awake": true,
+    "s": 1.0
+   },
+   "voice": {
+    "name": "en-US-AndrewMultilingualNeural",
+    "pitch": "-18Hz",
+    "rate": "-12%"
+   }
   }
  },
  "log": [
@@ -579,13 +595,18 @@
    "story": "S0057",
    "who": "ember",
    "note": "the purple egg falls on the night of the falling stars into the Whispering Wood; its torn page touched Hoodie first, so the stone-circle golem gave it to him; it tapped back from inside the shell"
+  },
+  {
+   "story": "S0057",
+   "who": "circle_golem",
+   "note": "introduced: woke when Rook and Hoodie touched the egg together, made them duel, then gave the egg to its page (and Hoodie); swatted Rook"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 11,
+  "episodes_in_book": 12,
   "last_milestone": null,
   "shown": [
    {
@@ -617,6 +638,11 @@
     "story": "S0057",
     "thread": "Ember the dragon",
     "detail": "Hoodie finds the purple egg: it falls from the sky on the night of the falling stars, wrapped in a torn page with purple letters he cannot read yet; the egg is warm for him, ice cold for Rook, and something inside taps back."
+   },
+   {
+    "story": "S0058",
+    "thread": "the Seeing Lenses",
+    "detail": "The midnight gargoyle counts Hoodie twice while he wears his glasses and once without them, then whispers from the roof: \"One for you. One for whoever looks through those.\""
    }
   ],
   "open_threads": [
@@ -626,7 +652,8 @@
    "Nonna's recipe card and the drawing of glasses",
    "Quill noticed the glasses",
    "the purple handprint on the forbidden shelf",
-   "the purple egg on Hoodie's pillow and its torn page"
+   "the purple egg on Hoodie's pillow and its torn page",
+   "the gargoyle that counts the lenses as a second child"
   ],
   "note": "Read writer/saga.md. After each story append to 'shown' {story, thread, detail}; set last_milestone when one is reached; move book when its last milestone is done."
  },
