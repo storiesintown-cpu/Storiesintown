@@ -250,7 +250,8 @@
     },
     "S0045": {
       "published": [
-        1
+        1,
+        2
       ],
       "discarded": false
     }
@@ -279,39 +280,27 @@
       "clean": true,
       "thumb_t": 12.3,
       "impacts": null
-    },
-    {
-      "vid": "S0045_p2",
-      "story": "S0045",
-      "part": 2,
-      "seed": 0,
-      "message_id": 307,
-      "title": "In this town, every key opens a door to somewhere else (Part 2/3)",
-      "created": "2026-12-23T20:10:47+00:00",
-      "clean": true,
-      "thumb_t": 1.8,
-      "impacts": null
     }
   ],
   "produced": {
-    "2026-12-11": 3,
+    "2026-12-18": 3,
     "2026-12-15": 3,
     "2026-12-10": 4,
+    "2026-12-20": 8,
+    "2026-12-22": 3,
+    "2026-12-14": 3,
+    "2026-12-23": 3,
     "2026-12-12": 3,
+    "2026-12-08": 2,
+    "2026-12-17": 3,
+    "2026-12-11": 3,
+    "2026-12-21": 3,
     "2026-12-13": 3,
     "2026-12-16": 3,
     "2026-12-19": 4,
-    "2026-12-08": 2,
-    "2026-12-22": 3,
-    "2026-12-21": 3,
-    "2026-12-09": 4,
-    "2026-12-17": 3,
-    "2026-12-14": 3,
-    "2026-12-18": 3,
-    "2026-12-20": 8,
-    "2026-12-23": 3
+    "2026-12-09": 4
   },
-  "telegram_offset": 444748018,
+  "telegram_offset": 444748019,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -1728,6 +1717,29 @@
       "t": "2026-12-23T20:10:47+00:00",
       "event": "produced",
       "vid": "S0045_p2"
+    },
+    {
+      "t": "2026-12-23T22:08:37+00:00",
+      "event": "published",
+      "vid": "S0045_p2",
+      "res": {
+        "youtube": {
+          "id": "pJ7jHi4I75M",
+          "url": "https://youtube.com/shorts/pJ7jHi4I75M",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "17922509034509660",
+          "url": "https://www.instagram.com/reel/DhTqeDDxv_D/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '2026122322083779FBC10406C8E8766FE5'}"
+      }
     }
   ],
   "slot_runs": {
