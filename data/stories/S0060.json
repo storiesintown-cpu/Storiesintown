@@ -1,0 +1,2504 @@
+{
+  "id": "S0060",
+  "engine": "kit",
+  "rule": "At this academy, every first-year gets one summoning call, and whatever comes through the portal has to agree to follow you home.",
+  "title": "At this academy, whatever you summon follows you home",
+  "description": "Everyone summoned a griffin or a phoenix. I offered to share my lunch, and a troll the size of a house came through the portal.",
+  "hashtags": [
+    "#summoning",
+    "#troll",
+    "#magicschool",
+    "#friendship",
+    "#fantasy",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 2,
+      "story": {
+        "title": "At this academy, whatever you summon follows you home",
+        "rule": "At this academy, every first-year gets one summoning call, and whatever comes through the portal has to agree to follow you home.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "val": {
+            "build": "tall",
+            "shirt": "#1f7a8c",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#145566",
+            "shoes": "#0e2a33",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#9fd0ff",
+            "hat": "wizard",
+            "hatColor": "#1f7a8c",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#1f7a8c",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#3fb7c9"
+          }
+        },
+        "voices": {
+          "val": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "rate": 0,
+            "pitch": -4
+          },
+          "troll": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          }
+        },
+        "music": "calm",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "At this academy, every first-year gets one summoning call, and whatever comes through the portal has to agree to follow you home.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Call with courage? A griffin. Call with kindness? A unicorn. Call while hungry? Usually a goblin.",
+            "mood": "playful"
+          },
+          {
+            "text": "Long ago, a boy called with pure fear. A dragon came, and it still lives under the great hall, terrified of him.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So first-years practise calling all year, in mirrors, in the bath, in their sleep.",
+            "mood": "playful"
+          },
+          {
+            "text": "This year, the trial was run by Val the Mage. Val looked bored. Val always looks bored near me.",
+            "mood": "light"
+          },
+          {
+            "text": "Next. The rank F. Try not to summon a sock.",
+            "mood": "light",
+            "speaker": "val",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Everyone else had done it. A golden griffin. A silver wolf. A phoenix that set the judge's hat on fire.",
+            "mood": "wonder"
+          },
+          {
+            "text": "I stepped into the rune circle at the Old Temple, raised my hands, and called.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Anyone? Please? I'll share my lunch.",
+            "mood": "wonder",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Nothing. The portal flickered like a sad candle. Somebody laughed. Loudly.",
+            "mood": "light"
+          },
+          {
+            "text": "Then the ground shook. Once. Twice. Something huge was walking toward the portal from the other side.",
+            "mood": "trouble"
+          },
+          {
+            "text": "A club came through first. Then a mossy hand. Then a troll the size of a house.",
+            "mood": "trouble"
+          },
+          {
+            "text": "It roared so loud the phoenix hid in Val's hat.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Everyone behind me. Now.",
+            "mood": "chaos",
+            "speaker": "val",
+            "emotion": "shout"
+          },
+          {
+            "text": "The troll looked around the circle, sniffed the air, and picked me up by the hood.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Um. Hello?",
+            "mood": "chaos",
+            "speaker": "me",
+            "emotion": "surprised"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "opener": "hero"
+          },
+          "id": "s01"
+        },
+        {
+          "at": "one summoning call",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "determined",
+              "do": "castUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "portal",
+              "at": "call",
+              "on": [
+                0,
+                3.5,
+                -6
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s02"
+        },
+        {
+          "at": "whatever comes through",
+          "place": "ruins",
+          "cast": [],
+          "fx": [
+            {
+              "type": "portal",
+              "at": "comes",
+              "on": [
+                0,
+                3.5,
+                -6
+              ]
+            },
+            {
+              "type": "flash",
+              "at": "through",
+              "amount": 0.3
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "id": "s03"
+        },
+        {
+          "at": "agree to follow you home",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "happy",
+              "do": "idle",
+              "to": "offLeft",
+              "move": "walk"
+            }
+          ],
+          "props": [
+            {
+              "kind": "wolf",
+              "at": [
+                2.5,
+                0
+              ],
+              "color": "#c9d0da",
+              "run": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s04"
+        },
+        {
+          "at": "Call with courage",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "left",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "props": [
+            {
+              "kind": "griffin",
+              "at": [
+                3.5,
+                -2
+              ],
+              "color": "#e2b33c",
+              "color2": "#fff3d0"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s05"
+        },
+        {
+          "at": "Call with kindness",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "love",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "kind": "unicorn",
+              "at": [
+                3.5,
+                -1
+              ],
+              "color": "#ffffff",
+              "mane": "#ff6fae"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "kindness",
+              "on": "folk3"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s06"
+        },
+        {
+          "at": "Call while hungry",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "left",
+              "face": "meh",
+              "do": "eat"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "folk4"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s07"
+        },
+        {
+          "at": "Usually a goblin",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "left",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "goblin",
+              "at": [
+                3,
+                0.5
+              ],
+              "run": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s08"
+        },
+        {
+          "at": "Long ago a boy",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "fx": [
+            {
+              "type": "portal",
+              "at": "called",
+              "on": [
+                0,
+                3.5,
+                -6
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "look": "flashback",
+          "id": "s09"
+        },
+        {
+          "at": "A dragon came",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "left",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "props": [
+            {
+              "kind": "dragon",
+              "at": [
+                3,
+                -12
+              ],
+              "color": "#2e8b57"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "look": "flashback",
+          "id": "s10"
+        },
+        {
+          "at": "terrified of him",
+          "place": "hall",
+          "cast": [],
+          "props": [
+            {
+              "id": "dr",
+              "kind": "dragon",
+              "at": [
+                0,
+                -6
+              ],
+              "color": "#2e8b57"
+            }
+          ],
+          "fx": [
+            {
+              "type": "exclaim",
+              "at": "terrified",
+              "on": "prop:dr"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "on": "prop:dr"
+          },
+          "id": "s11"
+        },
+        {
+          "at": "So first-years practise",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "center",
+              "face": "determined",
+              "do": "castUp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s12"
+        },
+        {
+          "at": "in their sleep",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "folk7",
+              "at": "bed",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "sleep",
+              "on": "folk7"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "id": "s13"
+        },
+        {
+          "at": "run by Val the Mage",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "hips"
+            }
+          ],
+          "props": [
+            {
+              "id": "owl",
+              "kind": "owl",
+              "color": "#eeeeee",
+              "color2": "#b8b8c8",
+              "at": [
+                2.6,
+                0.5
+              ],
+              "y": 0
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10,
+            "height": "low"
+          },
+          "id": "s14"
+        },
+        {
+          "at": "Val looked bored",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s15"
+        },
+        {
+          "at": "always looks bored near me",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "sheepish",
+              "do": "idle",
+              "look": "val"
+            },
+            {
+              "who": "val",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s16"
+        },
+        {
+          "at": "Next The rank F",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s17"
+        },
+        {
+          "at": "summon a sock",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s18"
+        },
+        {
+          "at": "Everyone else had done it",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "smug",
+            "do": "idle"
+          },
+          "id": "s19"
+        },
+        {
+          "at": "A golden griffin",
+          "place": "ruins",
+          "cast": [],
+          "props": [
+            {
+              "id": "g",
+              "kind": "griffin",
+              "at": [
+                0,
+                -3
+              ],
+              "color": "#e2b33c",
+              "color2": "#fff3d0"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low",
+            "on": "prop:g"
+          },
+          "id": "s20"
+        },
+        {
+          "at": "A silver wolf",
+          "place": "ruins",
+          "cast": [],
+          "props": [
+            {
+              "id": "w",
+              "kind": "wolf",
+              "at": [
+                0,
+                -2
+              ],
+              "color": "#c9d0da",
+              "howl": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "on": "prop:w"
+          },
+          "id": "s21"
+        },
+        {
+          "at": "A phoenix that set",
+          "place": "ruins",
+          "cast": [],
+          "props": [
+            {
+              "id": "ph",
+              "kind": "phoenix",
+              "at": [
+                0,
+                -3
+              ],
+              "color": "#ff7a1a"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low",
+            "on": "prop:ph"
+          },
+          "id": "s22"
+        },
+        {
+          "at": "the judge's hat on fire",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "folk8",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "folk8",
+              "part": "head",
+              "size": 0.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s23"
+        },
+        {
+          "at": "I stepped into the rune circle",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle",
+              "to": "back",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "id": "s24"
+        },
+        {
+          "at": "raised my hands",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "castUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "portal",
+              "at": "hands",
+              "on": [
+                0,
+                3.5,
+                -6
+              ],
+              "size": 0.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "id": "s25"
+        },
+        {
+          "at": "Anyone Please",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "castUp"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s26"
+        },
+        {
+          "at": "share my lunch",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s27"
+        },
+        {
+          "at": "Nothing",
+          "place": "ruins",
+          "cast": [],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "flickered",
+              "on": [
+                0,
+                3.5,
+                -6
+              ],
+              "color": "#9a9aa2",
+              "n": 6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "sfx": [
+            {
+              "at": "Nothing",
+              "s": "crickets"
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "Somebody laughed",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s29"
+        },
+        {
+          "at": "Then the ground shook",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "shook",
+              "amount": 0.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sfx": [
+            {
+              "at": "Once",
+              "s": "hit"
+            },
+            {
+              "at": "Twice",
+              "s": "hit"
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "Something huge was walking",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared",
+              "look": "away"
+            }
+          ],
+          "fx": [
+            {
+              "type": "portal",
+              "at": "huge",
+              "on": [
+                0,
+                3.5,
+                -6
+              ],
+              "size": 1.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "back": true,
+          "id": "s31"
+        },
+        {
+          "at": "A club came through",
+          "place": "ruins",
+          "cast": [],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                0,
+                -12
+              ],
+              "s": 1.0,
+              "smash": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "portal",
+              "at": "club",
+              "on": [
+                0,
+                3.5,
+                -6
+              ],
+              "size": 1.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low",
+            "on": "prop:tr"
+          },
+          "id": "s32"
+        },
+        {
+          "at": "Then a mossy hand",
+          "place": "ruins",
+          "cast": [],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 1.0
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low",
+            "on": "prop:tr"
+          },
+          "id": "s33"
+        },
+        {
+          "at": "a troll the size of a house",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "look": "right"
+            },
+            {
+              "who": "val",
+              "at": "farLeft",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                3,
+                -11
+              ],
+              "s": 1.0
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "whoosh": true,
+          "id": "s34"
+        },
+        {
+          "at": "It roared so loud",
+          "place": "ruins",
+          "cast": [],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                0,
+                -9
+              ],
+              "s": 1.0
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "roared",
+              "amount": 0.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low",
+            "on": "prop:tr"
+          },
+          "sfx": [
+            {
+              "at": "roared",
+              "s": "roar"
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "the phoenix hid",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "gasp",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "hid",
+              "on": "val",
+              "part": "head",
+              "size": 0.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s36"
+        },
+        {
+          "at": "Everyone behind me",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "determined",
+              "do": "cast"
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "behind",
+              "on": "val",
+              "color": "#7fd8ff"
+            },
+            {
+              "type": "aura",
+              "at": "Now",
+              "on": "val",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s37"
+        },
+        {
+          "at": "The troll looked around",
+          "place": "ruins",
+          "cast": [],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 1.0
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s38"
+        },
+        {
+          "at": "sniffed the air",
+          "place": "ruins",
+          "cast": [],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.0
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "on": "prop:tr"
+          },
+          "sfx": [
+            {
+              "at": "sniffed",
+              "s": "wind"
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "picked me up by the hood",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                2.5,
+                -7
+              ],
+              "face": "scared",
+              "do": "scared",
+              "y": 5
+            }
+          ],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 1.0
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "picked",
+              "on": "me",
+              "amount": 1,
+              "dur": 0.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s40"
+        },
+        {
+          "at": "Um Hello",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "wave",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s41"
+        },
+        {
+          "at": "Want part two",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s42"
+        },
+        {
+          "at": "Comment part two",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s43"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 2,
+      "story": {
+        "title": "At this academy, whatever you summon follows you home",
+        "rule": "At this academy, every first-year gets one summoning call, and whatever comes through the portal has to agree to follow you home.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "val": {
+            "build": "tall",
+            "shirt": "#1f7a8c",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#145566",
+            "shoes": "#0e2a33",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#9fd0ff",
+            "hat": "wizard",
+            "hatColor": "#1f7a8c",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#1f7a8c",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#3fb7c9"
+          }
+        },
+        "voices": {
+          "val": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "rate": 0,
+            "pitch": -4
+          },
+          "troll": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          }
+        },
+        "music": "calm",
+        "tail": 1.2,
+        "paragraphs": [
+          {
+            "text": "Previously, at this academy, I called for anyone, and a troll the size of a house came through the portal.",
+            "mood": "flashback"
+          },
+          {
+            "text": "It held me up by my hood, like a kitten. A very orange kitten.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Val did not wait. An orb of ice-blue light, then a bolt, straight at the troll's chest.",
+            "mood": "chaos"
+          },
+          {
+            "text": "The troll swung its club. The bolt bounced off it. The club hit Val's shield like a falling tree.",
+            "mood": "chaos"
+          },
+          {
+            "text": "And Val flew backwards across the temple and into a pillar.",
+            "mood": "chaos"
+          },
+          {
+            "text": "The whole class gasped. Nobody had ever seen Val lose anything.",
+            "mood": "trouble"
+          },
+          {
+            "text": "I... slipped.",
+            "mood": "trouble",
+            "speaker": "val",
+            "emotion": "nervous"
+          },
+          {
+            "text": "The troll lifted its club again. I had no power, no rank, no plan. Just my lunch.",
+            "mood": "trouble"
+          },
+          {
+            "text": "So I did what I'd promised. I held out my sandwich.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Half for you. You came when I asked.",
+            "mood": "wonder",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "The troll stopped. It sniffed the bread. Then it put me down, very gently, and took the smallest bite in history.",
+            "mood": "love"
+          },
+          {
+            "text": "Nobody ever shares.",
+            "mood": "love",
+            "speaker": "troll",
+            "emotion": "sad"
+          },
+          {
+            "text": "It had answered my call for one reason. It was hungry. And it was lonely.",
+            "mood": "love"
+          },
+          {
+            "text": "It agreed to follow me home, but it didn't fit through the gate, so now it guards the academy bridge and asks every student for one bite.",
+            "mood": "light"
+          },
+          {
+            "text": "That night, I passed Val's room. The door was open.",
+            "mood": "night"
+          },
+          {
+            "text": "Val was talking to Lumen, the white owl, and holding an old candle stub with a grey wax drip.",
+            "mood": "wonder"
+          },
+          {
+            "text": "He reminds me of someone, Lumen.",
+            "mood": "wonder",
+            "speaker": "val",
+            "emotion": "whisper"
+          },
+          {
+            "text": "Follow for more towns. And always pack a sandwich.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "castUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "portal",
+              "on": [
+                0,
+                3.5,
+                -6
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "a troll the size",
+          "place": "ruins",
+          "cast": [],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 1.0
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low",
+            "on": "prop:tr"
+          },
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "It held me up",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                2.5,
+                -7
+              ],
+              "face": "scared",
+              "do": "scared",
+              "y": 5
+            }
+          ],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 1.0
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s03"
+        },
+        {
+          "at": "like a kitten",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "idle",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s04"
+        },
+        {
+          "at": "A very orange kitten",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s05"
+        },
+        {
+          "at": "Val did not wait",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "angry",
+              "do": "cast"
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "wait",
+              "on": "val",
+              "color": "#7fd8ff",
+              "size": 1.4
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s06"
+        },
+        {
+          "at": "then a bolt",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "val",
+              "at": "farLeft",
+              "face": "angry",
+              "do": "cast",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                5,
+                -6
+              ],
+              "s": 1.0
+            }
+          ],
+          "fx": [
+            {
+              "type": "lightning",
+              "at": "bolt",
+              "on": "val",
+              "to": [
+                4.5,
+                5,
+                -6
+              ],
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s07"
+        },
+        {
+          "at": "The troll swung its club",
+          "place": "ruins",
+          "cast": [],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.0,
+              "smash": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low",
+            "on": "prop:tr"
+          },
+          "sfx": [
+            {
+              "at": "swung",
+              "s": "swish"
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "The bolt bounced off",
+          "place": "ruins",
+          "cast": [],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.0
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "bounced",
+              "on": [
+                0,
+                4,
+                -6
+              ],
+              "color": "#7fd8ff",
+              "n": 30
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "on": "prop:tr"
+          },
+          "id": "s09"
+        },
+        {
+          "at": "hit Val's shield",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "scared",
+              "do": "hurt"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shield",
+              "at": "shield",
+              "on": "val",
+              "color": "#7fd8ff"
+            },
+            {
+              "type": "impact",
+              "at": "tree",
+              "on": "val",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sfx": [
+            {
+              "at": "tree",
+              "s": "crunch"
+            }
+          ],
+          "id": "s10"
+        },
+        {
+          "at": "Val flew backwards",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "val",
+              "at": [
+                1.5,
+                2
+              ],
+              "face": "scared",
+              "do": "knockback"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "flew",
+              "on": "val",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "high"
+          },
+          "id": "s11"
+        },
+        {
+          "at": "into a pillar",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "fall"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "pillar",
+              "on": "val",
+              "part": "body"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "high"
+          },
+          "id": "s12"
+        },
+        {
+          "at": "The whole class gasped",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "gasp",
+            "do": "shock"
+          },
+          "id": "s13"
+        },
+        {
+          "at": "Nobody had ever seen",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "idle",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s14"
+        },
+        {
+          "at": "I slipped",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "sheepish",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s15"
+        },
+        {
+          "at": "The troll lifted its club",
+          "place": "ruins",
+          "cast": [],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.0,
+              "smash": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low",
+            "on": "prop:tr"
+          },
+          "id": "s16"
+        },
+        {
+          "at": "no power no rank",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s17"
+        },
+        {
+          "at": "Just my lunch",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s18"
+        },
+        {
+          "at": "So I did what I'd promised",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "determined",
+              "do": "present",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me"
+            },
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                3.5,
+                -9
+              ],
+              "s": 1.0
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "id": "s19"
+        },
+        {
+          "at": "I held out my sandwich",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s20"
+        },
+        {
+          "at": "Half for you",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s21"
+        },
+        {
+          "at": "You came when I asked",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0
+          },
+          "id": "s22"
+        },
+        {
+          "at": "The troll stopped",
+          "place": "ruins",
+          "cast": [],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.0
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low",
+            "on": "prop:tr"
+          },
+          "id": "s23"
+        },
+        {
+          "at": "It sniffed the bread",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "worried",
+              "do": "present",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me"
+            },
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                3.5,
+                -8
+              ],
+              "s": 1.0
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "sfx": [
+            {
+              "at": "sniffed",
+              "s": "wind"
+            }
+          ],
+          "id": "s24"
+        },
+        {
+          "at": "put me down very gently",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s25"
+        },
+        {
+          "at": "the smallest bite",
+          "place": "ruins",
+          "cast": [],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.0
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "smallest",
+              "on": "prop:tr"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "on": "prop:tr"
+          },
+          "sfx": [
+            {
+              "at": "bite",
+              "s": "crunch"
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "Nobody ever shares",
+          "place": "ruins",
+          "cast": [],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.0
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low",
+            "on": "prop:tr"
+          },
+          "id": "s27"
+        },
+        {
+          "at": "for one reason",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s28"
+        },
+        {
+          "at": "It was hungry",
+          "place": "ruins",
+          "cast": [],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 1.0
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "id": "s29"
+        },
+        {
+          "at": "And it was lonely",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s30"
+        },
+        {
+          "at": "It agreed to follow me home",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "do": "idle",
+              "to": "offLeft",
+              "move": "walk"
+            }
+          ],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                4,
+                -10
+              ],
+              "s": 1.0
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "id": "s31"
+        },
+        {
+          "at": "didn't fit through the gate",
+          "place": "castle",
+          "cast": [],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                0,
+                -12
+              ],
+              "s": 1.0
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "fit",
+              "amount": 0.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s32"
+        },
+        {
+          "at": "guards the academy bridge",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "worried",
+              "do": "present",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "id": "tr",
+              "kind": "troll",
+              "at": [
+                4,
+                -9
+              ],
+              "s": 1.0
+            },
+            {
+              "kind": "loaf",
+              "hold": "folk1"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "id": "s33"
+        },
+        {
+          "at": "asks every student for one bite",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "center",
+              "face": "meh",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "folk2"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s34"
+        },
+        {
+          "at": "That night I passed",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "idle",
+              "to": "right",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s35"
+        },
+        {
+          "at": "The door was open",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "look",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s36"
+        },
+        {
+          "at": "Val was talking to Lumen",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "sad",
+              "do": "talk",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "id": "owl",
+              "kind": "owl",
+              "color": "#eeeeee",
+              "color2": "#b8b8c8",
+              "at": [
+                2.2,
+                0.5
+              ],
+              "y": 0
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s37"
+        },
+        {
+          "at": "the white owl",
+          "place": "hall",
+          "cast": [],
+          "props": [
+            {
+              "id": "owl",
+              "kind": "owl",
+              "color": "#eeeeee",
+              "color2": "#b8b8c8",
+              "at": [
+                0,
+                1
+              ],
+              "y": 0
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "on": "prop:owl"
+          },
+          "id": "s38"
+        },
+        {
+          "at": "an old candle stub",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "sad",
+              "do": "present"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "candle",
+              "on": "val",
+              "part": "hand",
+              "size": 0.3,
+              "color": "#9a9aa2"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s39"
+        },
+        {
+          "at": "a grey wax drip",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "sad",
+              "do": "present"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "grey",
+              "on": "val",
+              "part": "hand",
+              "color": "#9a9aa2"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -20
+          },
+          "id": "s40"
+        },
+        {
+          "at": "He reminds me of someone",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smile",
+              "do": "idle",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "id": "owl",
+              "kind": "owl",
+              "color": "#eeeeee",
+              "color2": "#b8b8c8",
+              "at": [
+                2.2,
+                0.5
+              ],
+              "y": 0
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s41"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s42"
+        },
+        {
+          "at": "always pack a sandwich",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s43"
+        }
+      ]
+    }
+  ]
+}

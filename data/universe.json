@@ -550,6 +550,21 @@
     "pitch": "+2Hz",
     "rate": "+4%"
    }
+  },
+  "bridge_troll": {
+   "name": "The bridge troll",
+   "class": "Troll",
+   "rank": "?",
+   "who": "Huge lonely troll Hoodie summoned by offering to share his lunch; too big for the academy gate, now guards the Brightspire bridge and asks every student for one bite. \"Nobody ever shares.\"",
+   "prop": {
+    "kind": "troll",
+    "s": 1.0
+   },
+   "voice": {
+    "name": "en-US-AndrewMultilingualNeural",
+    "pitch": "-18Hz",
+    "rate": "-12%"
+   }
   }
  },
  "log": [
@@ -637,13 +652,23 @@
    "story": "S0059",
    "who": "fizzwick",
    "note": "introduced: drank Hoodie's sneezed growing potion, head out of the bell tower; the shrinking potion left him teacup-sized, teaching from the top of Quill's cat"
+  },
+  {
+   "story": "S0060",
+   "who": "val",
+   "note": "ran the summoning trial (\"Try not to summon a sock\"); lost to the troll Hoodie summoned, knocked into a pillar (\"I... slipped.\"); at night, alone with Lumen and an old grey candle stub: \"He reminds me of someone.\""
+  },
+  {
+   "story": "S0060",
+   "who": "bridge_troll",
+   "note": "introduced: came through the summoning portal for Hoodie's shared lunch, knocked Val into a pillar, now guards the academy bridge"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 13,
+  "episodes_in_book": 14,
   "last_milestone": null,
   "shown": [
    {
@@ -680,6 +705,11 @@
     "story": "S0058",
     "thread": "the Seeing Lenses",
     "detail": "The midnight gargoyle counts Hoodie twice while he wears his glasses and once without them, then whispers from the roof: \"One for you. One for whoever looks through those.\""
+   },
+   {
+    "story": "S0060",
+    "thread": "Val the Mage",
+    "detail": "After losing to the troll, Val sits alone with Lumen holding an old candle stub with a grey wax drip (the colour of a rank F flame) and says \"He reminds me of someone.\" First hint that Val was once rank F."
    }
   ],
   "open_threads": [
@@ -690,7 +720,8 @@
    "Quill noticed the glasses",
    "the purple handprint on the forbidden shelf",
    "the purple egg on Hoodie's pillow and its torn page",
-   "the gargoyle that counts the lenses as a second child"
+   "the gargoyle that counts the lenses as a second child",
+   "Val's grey candle stub"
   ],
   "note": "Read writer/saga.md. After each story append to 'shown' {story, thread, detail}; set last_milestone when one is reached; move book when its last milestone is done."
  },
