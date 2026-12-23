@@ -1,0 +1,4224 @@
+{
+  "id": "S0057",
+  "engine": "kit",
+  "rule": "In this town, on the night of the falling stars, whatever lands in the field belongs to whoever touches it first.",
+  "title": "In this town, whatever falls from the sky is yours",
+  "description": "On the night of the falling stars I saw one that wasn't a star. Rook and I touched it at the same time, and the forest made us fight for it.",
+  "hashtags": [
+    "#fallingstars",
+    "#egg",
+    "#golem",
+    "#rivals",
+    "#fantasy",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 3,
+      "story": {
+        "title": "In this town, whatever falls from the sky is yours",
+        "rule": "In this town, on the night of the falling stars, whatever lands in the field belongs to whoever touches it first.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "rook": {
+            "build": "kid",
+            "shirt": "#c0392b",
+            "front": "star",
+            "frontAcc": "#ffd23f",
+            "pants": "#1a1a1a",
+            "shoes": "#c0392b",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#ffb000",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#8a1a10"
+          }
+        },
+        "voices": {
+          "rook": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 8,
+            "pitch": 4
+          },
+          "golem": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "In this town, on the night of the falling stars, whatever lands in the field belongs to whoever touches it first.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Last year the cobbler caught a silver sword. A girl caught a golden apple. My neighbour caught a slime. It still lives in his bath.",
+            "mood": "playful"
+          },
+          {
+            "text": "Once, a farmer touched a falling griffin. Now he works for the griffin.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So the whole town trains all year. Sprints at dawn, diving practice at lunch.",
+            "mood": "playful"
+          },
+          {
+            "text": "And me? I've never caught anything. Not even a cold.",
+            "mood": "light"
+          },
+          {
+            "text": "This year, Rook came down from the academy, wearing his rich parents' best running boots.",
+            "mood": "light"
+          },
+          {
+            "text": "Stay out of my way, rank F.",
+            "mood": "light",
+            "speaker": "rook",
+            "emotion": "proud"
+          },
+          {
+            "text": "At midnight, the sky opened. Hundreds of stars. Everyone ran.",
+            "mood": "wonder"
+          },
+          {
+            "text": "But through my glasses, one of them looked wrong. It was purple, and wrapped in glowing letters.",
+            "mood": "wonder"
+          },
+          {
+            "text": "And it wasn't falling into the field. It was falling into the Whispering Wood.",
+            "mood": "trouble"
+          },
+          {
+            "text": "That one's not a star.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "whisper"
+          },
+          {
+            "text": "Rook saw where I was looking. He grinned, and his boots caught fire.",
+            "mood": "trouble"
+          },
+          {
+            "text": "We ran. Into the dark wood, past the stone circle. A scrap of paper slapped me in the face. I stuffed it in my pocket and kept going.",
+            "mood": "chaos"
+          },
+          {
+            "text": "In a crater of glowing mushrooms lay an egg. Purple. Warm. Humming.",
+            "mood": "night"
+          },
+          {
+            "text": "We both dived. Two hands touched it at exactly the same moment.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Mine.",
+            "mood": "chaos",
+            "speaker": "rook",
+            "emotion": "shout"
+          },
+          {
+            "text": "Mine.",
+            "mood": "chaos",
+            "speaker": "me",
+            "emotion": "shout"
+          },
+          {
+            "text": "Behind us, the stones of the circle began to stand up.",
+            "mood": "night"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "look"
+            }
+          ],
+          "cam": {
+            "opener": "rooftops"
+          },
+          "sky": "dusk",
+          "id": "s01"
+        },
+        {
+          "at": "the night of the falling stars",
+          "place": "field",
+          "cast": [],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "falling",
+              "on": [
+                -8,
+                14,
+                -30
+              ],
+              "color": "#fff3b0",
+              "n": 20
+            },
+            {
+              "type": "sparkle",
+              "at": "falling",
+              "on": [
+                6,
+                16,
+                -34
+              ],
+              "color": "#fff3b0",
+              "n": 20
+            },
+            {
+              "type": "sparkle",
+              "at": "falling",
+              "on": [
+                0,
+                18,
+                -40
+              ],
+              "color": "#fff3b0",
+              "n": 20
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s02"
+        },
+        {
+          "at": "whatever lands in the field",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "determined",
+              "do": "idle",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "lands",
+              "on": "folk1"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "sky": "night",
+          "id": "s03"
+        },
+        {
+          "at": "touches it first",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "happy",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "id": "st",
+              "kind": "ball",
+              "hold": "folk1",
+              "color": "#fff3b0"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "touches",
+              "on": "folk1",
+              "part": "hand",
+              "color": "#fff3b0"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "night",
+          "id": "s04"
+        },
+        {
+          "at": "the cobbler caught",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "center",
+              "face": "wow",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sword",
+              "hold": "folk2"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "silver",
+              "on": "folk2",
+              "part": "hand",
+              "color": "#dfe8ff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "look": "flashback",
+          "id": "s05"
+        },
+        {
+          "at": "a golden apple",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "happy",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "apple",
+              "hold": "folk3",
+              "color": "#ffd23f"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "golden",
+              "on": "folk3",
+              "part": "hand",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "look": "flashback",
+          "id": "s06"
+        },
+        {
+          "at": "My neighbour caught a slime",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "left",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "props": [
+            {
+              "kind": "slime",
+              "at": [
+                2.5,
+                0.5
+              ],
+              "s": 0.8,
+              "color": "#6bd16b",
+              "hop": true
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "look": "flashback",
+          "id": "s07"
+        },
+        {
+          "at": "still lives in his bath",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s08"
+        },
+        {
+          "at": "a farmer touched",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "left",
+              "face": "wow",
+              "do": "point",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "kind": "griffin",
+              "at": [
+                4,
+                -6
+              ],
+              "color": "#d9b26a",
+              "color2": "#f4f1ea"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "look": "flashback",
+          "id": "s09"
+        },
+        {
+          "at": "works for the griffin",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "left",
+              "face": "sad",
+              "do": "carry"
+            }
+          ],
+          "props": [
+            {
+              "kind": "crate",
+              "hold": "folk5"
+            },
+            {
+              "kind": "griffin",
+              "at": [
+                4,
+                -4
+              ],
+              "color": "#d9b26a",
+              "color2": "#f4f1ea"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s10"
+        },
+        {
+          "at": "So the whole town trains",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "left",
+              "face": "determined",
+              "do": "idle",
+              "to": "offRight",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "trains",
+              "on": "folk6"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "sky": "dawn",
+          "id": "s11"
+        },
+        {
+          "at": "diving practice",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk7",
+              "at": "center",
+              "face": "determined",
+              "do": "jump"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s12"
+        },
+        {
+          "at": "And me",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "id": "s13"
+        },
+        {
+          "at": "Not even a cold",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s14"
+        },
+        {
+          "at": "This year Rook",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "proud",
+              "do": "hips",
+              "then": [
+                {
+                  "at": "academy",
+                  "face": "smug",
+                  "do": "idle"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "id": "s15"
+        },
+        {
+          "at": "best running boots",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "boots",
+              "on": "rook",
+              "part": "feet",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "id": "s16"
+        },
+        {
+          "at": "Stay out of my way",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "left",
+              "face": "smug",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "rook"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "sky": "dusk",
+          "id": "s17"
+        },
+        {
+          "at": "rank F",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "dusk",
+          "id": "s18"
+        },
+        {
+          "at": "At midnight the sky opened",
+          "place": "field",
+          "cast": [],
+          "fx": [
+            {
+              "type": "flash",
+              "at": "opened",
+              "amount": 0.5
+            },
+            {
+              "type": "sparkle",
+              "at": "opened",
+              "on": [
+                -8,
+                14,
+                -30
+              ],
+              "color": "#fff3b0",
+              "n": 20
+            },
+            {
+              "type": "sparkle",
+              "at": "opened",
+              "on": [
+                6,
+                16,
+                -34
+              ],
+              "color": "#fff3b0",
+              "n": 20
+            },
+            {
+              "type": "sparkle",
+              "at": "opened",
+              "on": [
+                0,
+                18,
+                -40
+              ],
+              "color": "#fff3b0",
+              "n": 20
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s19"
+        },
+        {
+          "at": "Hundreds of stars",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk8",
+              "at": "center",
+              "face": "wow",
+              "do": "pointUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "Hundreds",
+              "on": [
+                -8,
+                14,
+                -30
+              ],
+              "color": "#fff3b0",
+              "n": 20
+            },
+            {
+              "type": "sparkle",
+              "at": "Hundreds",
+              "on": [
+                6,
+                16,
+                -34
+              ],
+              "color": "#fff3b0",
+              "n": 20
+            },
+            {
+              "type": "sparkle",
+              "at": "Hundreds",
+              "on": [
+                0,
+                18,
+                -40
+              ],
+              "color": "#fff3b0",
+              "n": 20
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night",
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "wow",
+            "do": "pointUp"
+          },
+          "id": "s20"
+        },
+        {
+          "at": "Everyone ran",
+          "place": "field",
+          "cast": [
+            {
+              "who": "folk8",
+              "at": "left",
+              "face": "determined",
+              "do": "idle",
+              "to": "offRight",
+              "move": "run"
+            },
+            {
+              "who": "folk9",
+              "at": "right",
+              "face": "grin",
+              "do": "idle",
+              "to": "offRight",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "sky": "night",
+          "id": "s21"
+        },
+        {
+          "at": "through my glasses",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glasses",
+              "on": "me",
+              "part": "face",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s22"
+        },
+        {
+          "at": "one of them looked wrong",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "wow",
+              "do": "look",
+              "look": "away"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "wrong",
+              "on": [
+                0,
+                12,
+                -20
+              ],
+              "color": "#9b5cff",
+              "size": 2
+            },
+            {
+              "type": "twinkle",
+              "at": "wrong",
+              "on": [
+                0,
+                12,
+                -20
+              ],
+              "color": "#9b5cff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low"
+          },
+          "back": true,
+          "sky": "night",
+          "id": "s23"
+        },
+        {
+          "at": "wrapped in glowing letters",
+          "place": "field",
+          "cast": [],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "wrapped",
+              "on": [
+                0,
+                10,
+                -20
+              ],
+              "color": "#9b5cff",
+              "size": 2
+            },
+            {
+              "type": "twinkle",
+              "at": "letters",
+              "on": [
+                0,
+                10,
+                -20
+              ],
+              "color": "#ffd23f",
+              "n": 30
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s24"
+        },
+        {
+          "at": "wasn't falling into the field",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "look",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "id": "s25"
+        },
+        {
+          "at": "falling into the Whispering",
+          "place": "forest",
+          "cast": [],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "Whispering",
+              "on": [
+                0,
+                7,
+                -8
+              ],
+              "color": "#9b5cff",
+              "n": 30
+            },
+            {
+              "type": "flash",
+              "at": "Wood",
+              "amount": 0.4
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s26"
+        },
+        {
+          "at": "That one's not a star",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s27"
+        },
+        {
+          "at": "Rook saw where",
+          "place": "field",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "smug",
+              "do": "look",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "night",
+          "id": "s28"
+        },
+        {
+          "at": "his boots caught fire",
+          "place": "field",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "grin",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "rook",
+              "part": "feet",
+              "size": 0.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s29"
+        },
+        {
+          "at": "We ran",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "idle",
+              "to": "offLeft",
+              "move": "run"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "smug",
+              "do": "idle",
+              "to": "offLeft",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ran",
+              "on": "me"
+            },
+            {
+              "type": "fire",
+              "at": "ran",
+              "on": "rook",
+              "part": "feet",
+              "size": 0.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "sky": "night",
+          "id": "s30"
+        },
+        {
+          "at": "Into the dark wood",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "idle",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "dark",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "id": "s31"
+        },
+        {
+          "at": "past the stone circle",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "left",
+              "face": "determined",
+              "do": "idle",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "stone",
+              "on": "rook",
+              "part": "feet",
+              "size": 0.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -25
+          },
+          "id": "s32"
+        },
+        {
+          "at": "A scrap of paper",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "slapped",
+              "on": "me",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sfx": [
+            {
+              "at": "slapped",
+              "s": "hit"
+            }
+          ],
+          "id": "s33"
+        },
+        {
+          "at": "stuffed it in my pocket",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "me",
+              "dy": -0.3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s34"
+        },
+        {
+          "at": "In a crater",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.9,
+              "color": "#9b5cff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "crater",
+              "on": "prop:egg",
+              "color": "#9b5cff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:egg"
+          },
+          "id": "s35"
+        },
+        {
+          "at": "Purple Warm Humming",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.9,
+              "color": "#9b5cff",
+              "shake": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "Warm",
+              "on": "prop:egg",
+              "color": "#9b5cff"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "move": "push",
+            "on": "prop:egg"
+          },
+          "id": "s36"
+        },
+        {
+          "at": "We both dived",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "jump",
+              "look": "right"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "determined",
+              "do": "jump",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                0.5
+              ],
+              "s": 0.9,
+              "color": "#9b5cff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "id": "s37"
+        },
+        {
+          "at": "Two hands touched it",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "present",
+              "look": "right"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "angry",
+              "do": "present",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                0.5
+              ],
+              "s": 0.9,
+              "color": "#9b5cff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s38"
+        },
+        {
+          "at": "exactly the same moment",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.9,
+              "color": "#9b5cff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "flash",
+              "at": "same",
+              "amount": 0.6
+            },
+            {
+              "type": "ring",
+              "at": "moment",
+              "on": "prop:egg",
+              "color": "#9b5cff"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "on": "prop:egg"
+          },
+          "id": "s39"
+        },
+        {
+          "at": "Mine",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "left",
+              "face": "shout",
+              "do": "angry",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "shout",
+              "do": "fist",
+              "look": "rook"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s40"
+        },
+        {
+          "at": "Behind us",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "look": "away"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "scared",
+              "do": "scared",
+              "look": "away"
+            }
+          ],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -14
+              ],
+              "s": 1.0,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s41"
+        },
+        {
+          "at": "began to stand up",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -13
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "stand",
+              "amount": 0.6
+            },
+            {
+              "type": "glow",
+              "at": "up",
+              "on": "prop:gol",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low",
+            "on": "prop:gol"
+          },
+          "sfx": [
+            {
+              "at": "stand",
+              "s": "crunch"
+            }
+          ],
+          "whoosh": true,
+          "id": "s42"
+        },
+        {
+          "at": "Want part two",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s43"
+        },
+        {
+          "at": "Comment part two",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s44"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 3,
+      "story": {
+        "title": "In this town, whatever falls from the sky is yours",
+        "rule": "In this town, on the night of the falling stars, whatever lands in the field belongs to whoever touches it first.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "rook": {
+            "build": "kid",
+            "shirt": "#c0392b",
+            "front": "star",
+            "frontAcc": "#ffd23f",
+            "pants": "#1a1a1a",
+            "shoes": "#c0392b",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#ffb000",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#8a1a10"
+          }
+        },
+        "voices": {
+          "rook": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 8,
+            "pitch": 4
+          },
+          "golem": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part three",
+            "PART 3"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, a purple egg fell into the Whispering Wood, and Rook and I touched it at the same time.",
+            "mood": "flashback"
+          },
+          {
+            "text": "The stones rose into a golem, taller than a house, runes glowing on its chest, and it did not look happy about being woken.",
+            "mood": "night"
+          },
+          {
+            "text": "Two hands. One egg. The rule must choose.",
+            "mood": "night",
+            "speaker": "golem",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Its voice shook the mushrooms. The runes on its chest spelled one word. Duel.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Perfect. Fire against nothing.",
+            "mood": "trouble",
+            "speaker": "rook",
+            "emotion": "proud"
+          },
+          {
+            "text": "Rook was rank B, fire mage, top of our year. I was rank F, and my only power is being bad at things.",
+            "mood": "trouble"
+          },
+          {
+            "text": "First, I tried to run with the egg. The golem put one finger in front of me. It was a big finger.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Then I offered to share it. The runes flashed red. Eggs don't split.",
+            "mood": "trouble"
+          },
+          {
+            "text": "So we dueled. In a ring of stones, under the falling stars.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Rook threw a fireball. I threw a mushroom. It was a very brave mushroom.",
+            "mood": "chaos"
+          },
+          {
+            "text": "His fire went straight through it, and straight into my chest.",
+            "mood": "chaos"
+          },
+          {
+            "text": "I flew backwards across the clearing and into the stones.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Okay. That one hurt.",
+            "mood": "chaos",
+            "speaker": "me",
+            "emotion": "sad"
+          },
+          {
+            "text": "Rook stood over the egg, glowing orange, and the golem slowly bowed to him.",
+            "mood": "trouble"
+          },
+          {
+            "text": "The winner takes it.",
+            "mood": "trouble",
+            "speaker": "golem",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Rook lifted the egg. And the egg did something nobody expected. It turned cold. Ice cold, in his hands.",
+            "mood": "hush"
+          },
+          {
+            "text": "Why is it doing that?",
+            "mood": "hush",
+            "speaker": "rook",
+            "emotion": "scared"
+          },
+          {
+            "text": "Want part three? Comment part three!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.9,
+              "color": "#9b5cff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:egg",
+              "color": "#9b5cff"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "on": "prop:egg"
+          },
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "Rook and I touched",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "present",
+              "look": "right"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "angry",
+              "do": "present",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                0.5
+              ],
+              "s": 0.9,
+              "color": "#9b5cff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "The stones rose",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -13
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "rose",
+              "amount": 0.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low",
+            "on": "prop:gol"
+          },
+          "id": "s03"
+        },
+        {
+          "at": "taller than a house",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "look": "away"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "gasp",
+              "do": "shock",
+              "look": "away"
+            }
+          ],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -13
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s04"
+        },
+        {
+          "at": "runes glowing on its chest",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -13
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "runes",
+              "on": "prop:gol",
+              "color": "#7fd8ff",
+              "size": 1.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "on": "prop:gol"
+          },
+          "id": "s05"
+        },
+        {
+          "at": "did not look happy",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -13
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff",
+              "smash": true
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 25,
+            "height": "low",
+            "on": "prop:gol"
+          },
+          "sfx": [
+            {
+              "at": "happy",
+              "s": "roar",
+              "gain": -6
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "Two hands One egg",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -13
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "egg",
+              "on": "prop:gol",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low",
+            "on": "prop:gol"
+          },
+          "id": "s07"
+        },
+        {
+          "at": "The rule must choose",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s08"
+        },
+        {
+          "at": "Its voice shook",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -13
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "shook",
+              "amount": 0.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "id": "s09"
+        },
+        {
+          "at": "spelled one word",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -13
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "word",
+              "on": "prop:gol",
+              "text": "DUEL"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10,
+            "height": "low",
+            "on": "prop:gol"
+          },
+          "id": "s10"
+        },
+        {
+          "at": "Duel",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farLeft",
+              "face": "scared",
+              "do": "idle",
+              "look": "rook"
+            },
+            {
+              "who": "rook",
+              "at": "farRight",
+              "face": "smug",
+              "do": "fist",
+              "look": "me"
+            }
+          ],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -14
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "id": "s11"
+        },
+        {
+          "at": "Perfect Fire against",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "Fire",
+              "on": "rook",
+              "part": "hand",
+              "size": 0.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s12"
+        },
+        {
+          "at": "Rook was rank B",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "proud",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "rank",
+              "on": "rook",
+              "text": "RANK B"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s13"
+        },
+        {
+          "at": "top of our year",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s14"
+        },
+        {
+          "at": "I was rank F",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "rank",
+              "on": "me",
+              "text": "RANK F"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s15"
+        },
+        {
+          "at": "bad at things",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s16"
+        },
+        {
+          "at": "I tried to run",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "carry",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.6,
+              "color": "#9b5cff",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s17"
+        },
+        {
+          "at": "one finger in front",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "right",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                -3,
+                -10
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "finger",
+              "amount": 0.4
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "id": "s18"
+        },
+        {
+          "at": "It was a big finger",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s19"
+        },
+        {
+          "at": "Then I offered to share",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smile",
+              "do": "present",
+              "look": "rook"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "me"
+            }
+          ],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                0.5
+              ],
+              "s": 0.9,
+              "color": "#9b5cff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s20"
+        },
+        {
+          "at": "The runes flashed red",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -13
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "red",
+              "on": "prop:gol",
+              "color": "#ff3b2f",
+              "size": 1.5
+            },
+            {
+              "type": "flash",
+              "at": "flashed",
+              "amount": 0.3
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low",
+            "on": "prop:gol"
+          },
+          "id": "s21"
+        },
+        {
+          "at": "So we dueled",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farLeft",
+              "face": "worried",
+              "do": "fist",
+              "look": "rook"
+            },
+            {
+              "who": "rook",
+              "at": "farRight",
+              "face": "determined",
+              "do": "cast",
+              "look": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "dueled",
+              "on": "rook",
+              "color": "#ff7a1a"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "id": "s22"
+        },
+        {
+          "at": "under the falling stars",
+          "place": "forest",
+          "cast": [],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "falling",
+              "on": [
+                -8,
+                14,
+                -30
+              ],
+              "color": "#fff3b0",
+              "n": 20
+            },
+            {
+              "type": "sparkle",
+              "at": "falling",
+              "on": [
+                6,
+                16,
+                -34
+              ],
+              "color": "#fff3b0",
+              "n": 20
+            },
+            {
+              "type": "sparkle",
+              "at": "falling",
+              "on": [
+                0,
+                18,
+                -40
+              ],
+              "color": "#fff3b0",
+              "n": 20
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s23"
+        },
+        {
+          "at": "Rook threw a fireball",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "angry",
+              "do": "cast"
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "fireball",
+              "on": "rook",
+              "color": "#ff7a1a",
+              "size": 1.4
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s24"
+        },
+        {
+          "at": "I threw a mushroom",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "throw"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s25"
+        },
+        {
+          "at": "a very brave mushroom",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "proud",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s26"
+        },
+        {
+          "at": "His fire went straight",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "front",
+              "face": "angry",
+              "do": "cast",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": [
+                4,
+                0
+              ],
+              "face": "scared",
+              "do": "scared",
+              "look": "rook"
+            }
+          ],
+          "fx": [
+            {
+              "type": "beam",
+              "at": "fire",
+              "on": "rook",
+              "to": [
+                3.1,
+                2.4,
+                0
+              ],
+              "color": "#ff7a1a"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s27"
+        },
+        {
+          "at": "into my chest",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "hurt"
+            }
+          ],
+          "fx": [
+            {
+              "type": "impact",
+              "at": "chest",
+              "on": "me",
+              "color": "#ff7a1a"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s28"
+        },
+        {
+          "at": "I flew backwards",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                1.5,
+                2
+              ],
+              "face": "scared",
+              "do": "knockback"
+            },
+            {
+              "who": "rook",
+              "at": "farLeft",
+              "face": "proud",
+              "do": "cast",
+              "look": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "flew",
+              "on": "me",
+              "color": "#ff7a1a"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "high"
+          },
+          "id": "s29"
+        },
+        {
+          "at": "into the stones",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "fall"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "stones",
+              "on": "me",
+              "part": "body"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "high"
+          },
+          "id": "s30"
+        },
+        {
+          "at": "Okay That one hurt",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "cry",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s31"
+        },
+        {
+          "at": "Rook stood over the egg",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1.5
+              ],
+              "s": 0.9,
+              "color": "#9b5cff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "aura",
+              "at": "glowing",
+              "on": "rook",
+              "color": "#ff7a1a"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "id": "s32"
+        },
+        {
+          "at": "the golem slowly bowed",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -13
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "bowed",
+              "on": "prop:gol",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "id": "s33"
+        },
+        {
+          "at": "The winner takes it",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -13
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low",
+            "on": "prop:gol"
+          },
+          "id": "s34"
+        },
+        {
+          "at": "Rook lifted the egg",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "grin",
+              "do": "carry"
+            }
+          ],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.6,
+              "color": "#9b5cff",
+              "hold": "rook"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s35"
+        },
+        {
+          "at": "nobody expected",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s36"
+        },
+        {
+          "at": "It turned cold",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.9,
+              "color": "#bfe8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "cold",
+              "on": "prop:egg",
+              "color": "#bfe8ff"
+            },
+            {
+              "type": "twinkle",
+              "at": "Ice",
+              "on": "prop:egg",
+              "color": "#ffffff"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:egg"
+          },
+          "id": "s37"
+        },
+        {
+          "at": "Ice cold",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s38"
+        },
+        {
+          "at": "in his hands",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "scared",
+              "do": "carry"
+            }
+          ],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.6,
+              "color": "#bfe8ff",
+              "hold": "rook"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "hands",
+              "on": "rook",
+              "part": "hand",
+              "color": "#bfe8ff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s39"
+        },
+        {
+          "at": "Why is it doing that",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "scared",
+              "do": "carry"
+            }
+          ],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.6,
+              "color": "#bfe8ff",
+              "hold": "rook"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s40"
+        },
+        {
+          "at": "Want part three",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s41"
+        },
+        {
+          "at": "Comment part three",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s42"
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "parts": 3,
+      "story": {
+        "title": "In this town, whatever falls from the sky is yours",
+        "rule": "In this town, on the night of the falling stars, whatever lands in the field belongs to whoever touches it first.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "rook": {
+            "build": "kid",
+            "shirt": "#c0392b",
+            "front": "star",
+            "frontAcc": "#ffd23f",
+            "pants": "#1a1a1a",
+            "shoes": "#c0392b",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#ffb000",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#8a1a10"
+          }
+        },
+        "voices": {
+          "rook": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 8,
+            "pitch": 4
+          },
+          "golem": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, Rook beat me for the purple egg, and the egg turned ice cold in his hands.",
+            "mood": "flashback"
+          },
+          {
+            "text": "Frost crept up his fingers. Rook held on anyway. He never lets go of anything.",
+            "mood": "trouble"
+          },
+          {
+            "text": "It's mine. I won it.",
+            "mood": "trouble",
+            "speaker": "rook",
+            "emotion": "angry"
+          },
+          {
+            "text": "The golem's runes flickered, like it was reading the rule again.",
+            "mood": "night"
+          },
+          {
+            "text": "That's when my pocket started to glow.",
+            "mood": "wonder"
+          },
+          {
+            "text": "The scrap of paper. The one that slapped me in the face. It was a torn page, and the same purple letters ran across it.",
+            "mood": "wonder"
+          },
+          {
+            "text": "The page had been wrapped around the egg. In the wind it came loose, and it touched me first.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Whatever lands belongs to whoever touches it first. The page landed with the egg.",
+            "mood": "wonder",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "The page touched you first. The egg goes with its page.",
+            "mood": "wonder",
+            "speaker": "golem",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "The egg slid out of Rook's hands and rolled straight to my feet. Warm again.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Rook didn't take it well. He threw his biggest fire at the golem.",
+            "mood": "chaos"
+          },
+          {
+            "text": "The golem raised one stone fist and swatted him across the clearing like a fly.",
+            "mood": "chaos"
+          },
+          {
+            "text": "He landed in the mushrooms, smoking.",
+            "mood": "chaos"
+          },
+          {
+            "text": "I helped him up. He let me. Barely.",
+            "mood": "light"
+          },
+          {
+            "text": "Don't tell anyone you helped me.",
+            "mood": "light",
+            "speaker": "rook",
+            "emotion": "angry"
+          },
+          {
+            "text": "Deal. Don't tell anyone about the mushroom.",
+            "mood": "light",
+            "speaker": "me",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "The golem sat back down and turned into stones again.",
+            "mood": "night"
+          },
+          {
+            "text": "That night I put the egg on my pillow, wrapped in its page. I can't read the letters yet.",
+            "mood": "love"
+          },
+          {
+            "text": "But when I tapped the shell goodnight, something inside tapped back.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Follow for more towns.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "grin",
+              "do": "carry",
+              "then": [
+                {
+                  "at": "egg",
+                  "face": "worried"
+                }
+              ]
+            }
+          ],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.6,
+              "color": "#9b5cff",
+              "hold": "rook"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "turned ice cold",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.9,
+              "color": "#bfe8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "cold",
+              "on": "prop:egg",
+              "color": "#bfe8ff"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "on": "prop:egg"
+          },
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "Frost crept up",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "worried",
+              "do": "carry"
+            }
+          ],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.6,
+              "color": "#bfe8ff",
+              "hold": "rook"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "Frost",
+              "on": "rook",
+              "part": "hand",
+              "color": "#bfe8ff"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s03"
+        },
+        {
+          "at": "Rook held on anyway",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "determined",
+              "do": "carry"
+            }
+          ],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.6,
+              "color": "#bfe8ff",
+              "hold": "rook"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s04"
+        },
+        {
+          "at": "never lets go",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s05"
+        },
+        {
+          "at": "It's mine I won",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "shout",
+              "do": "carry"
+            }
+          ],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.6,
+              "color": "#bfe8ff",
+              "hold": "rook"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s06"
+        },
+        {
+          "at": "The golem's runes flickered",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -13
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "flickered",
+              "on": "prop:gol",
+              "color": "#7fd8ff"
+            },
+            {
+              "type": "twinkle",
+              "at": "flickered",
+              "on": "prop:gol",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low",
+            "on": "prop:gol"
+          },
+          "id": "s07"
+        },
+        {
+          "at": "reading the rule again",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s08"
+        },
+        {
+          "at": "my pocket started to glow",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glow",
+              "on": "me",
+              "part": "body",
+              "color": "#9b5cff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s09"
+        },
+        {
+          "at": "The scrap of paper",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s10"
+        },
+        {
+          "at": "slapped me in the face",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "slapped",
+              "on": "me",
+              "part": "face"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "look": "flashback",
+          "id": "s11"
+        },
+        {
+          "at": "It was a torn page",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "pg",
+              "kind": "paper",
+              "at": [
+                0,
+                1
+              ],
+              "y": 1.2,
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "torn",
+              "on": "prop:pg",
+              "color": "#9b5cff"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:pg"
+          },
+          "id": "s12"
+        },
+        {
+          "at": "the same purple letters",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "look"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "purple",
+              "on": "me",
+              "part": "face",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s13"
+        },
+        {
+          "at": "wrapped around the egg",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.9,
+              "color": "#9b5cff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "wrapped",
+              "on": "prop:egg",
+              "color": "#9b5cff"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "on": "prop:egg"
+          },
+          "look": "flashback",
+          "id": "s14"
+        },
+        {
+          "at": "In the wind it came loose",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "at": [
+                1,
+                1
+              ],
+              "y": 4
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "look": "flashback",
+          "id": "s15"
+        },
+        {
+          "at": "it touched me first",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s16"
+        },
+        {
+          "at": "Whatever lands belongs",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "lands",
+              "on": "me",
+              "part": "hand",
+              "color": "#9b5cff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "height": "low"
+          },
+          "id": "s17"
+        },
+        {
+          "at": "The page landed with",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "present",
+              "look": "right"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "angry",
+              "do": "carry",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "paper",
+              "hold": "me"
+            },
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.6,
+              "color": "#bfe8ff",
+              "hold": "rook"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s18"
+        },
+        {
+          "at": "The page touched you",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -13
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "page",
+              "on": "prop:gol",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low",
+            "on": "prop:gol"
+          },
+          "id": "s19"
+        },
+        {
+          "at": "The egg goes with",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -13
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "ring",
+              "at": "goes",
+              "on": "prop:gol",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s20"
+        },
+        {
+          "at": "The egg slid out",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "slid",
+              "on": "rook",
+              "part": "hand"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s21"
+        },
+        {
+          "at": "rolled straight to my feet",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                1.2,
+                1.5
+              ],
+              "s": 0.9,
+              "color": "#9b5cff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "high"
+          },
+          "id": "s22"
+        },
+        {
+          "at": "Warm again",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.9,
+              "color": "#9b5cff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Warm",
+              "on": "prop:egg",
+              "color": "#9b5cff"
+            },
+            {
+              "type": "hearts",
+              "at": "again",
+              "on": "prop:egg"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:egg"
+          },
+          "id": "s23"
+        },
+        {
+          "at": "Rook didn't take it well",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "angry",
+              "do": "angry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s24"
+        },
+        {
+          "at": "his biggest fire",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "farRight",
+              "face": "angry",
+              "do": "cast",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                -5,
+                -12
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "biggest",
+              "on": "rook",
+              "color": "#ff7a1a",
+              "size": 1.6
+            },
+            {
+              "type": "beam",
+              "at": "fire",
+              "on": "rook",
+              "to": [
+                -4,
+                6,
+                -10
+              ],
+              "color": "#ff7a1a"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s25"
+        },
+        {
+          "at": "raised one stone fist",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -13
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff",
+              "smash": true
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low",
+            "on": "prop:gol"
+          },
+          "sfx": [
+            {
+              "at": "fist",
+              "s": "crunch"
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "swatted him",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "scared",
+              "do": "hurt"
+            }
+          ],
+          "fx": [
+            {
+              "type": "impact",
+              "at": "swatted",
+              "on": "rook",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s27"
+        },
+        {
+          "at": "across the clearing like a fly",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": [
+                0,
+                3
+              ],
+              "face": "scared",
+              "do": "knockback"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "across",
+              "on": "rook",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "pull",
+            "height": "high"
+          },
+          "id": "s28"
+        },
+        {
+          "at": "He landed in the mushrooms",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "meh",
+              "do": "fall"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "mushrooms",
+              "on": "rook",
+              "color": "#555555"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "high"
+          },
+          "id": "s29"
+        },
+        {
+          "at": "I helped him up",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smile",
+              "do": "present",
+              "look": "rook"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "sad",
+              "do": "sit",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s30"
+        },
+        {
+          "at": "He let me",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s31"
+        },
+        {
+          "at": "Barely",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10
+          },
+          "id": "s32"
+        },
+        {
+          "at": "Don't tell anyone you",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "angry",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s33"
+        },
+        {
+          "at": "Deal",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "nod"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s34"
+        },
+        {
+          "at": "about the mushroom",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "grin",
+              "do": "idle",
+              "look": "rook"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "angry",
+              "do": "facepalm",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 10
+          },
+          "id": "s35"
+        },
+        {
+          "at": "The golem sat back down",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "id": "gol",
+              "kind": "golem",
+              "at": [
+                0,
+                -13
+              ],
+              "s": 1.4,
+              "color": "#7a7a72",
+              "rune": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "sat",
+              "on": "prop:gol",
+              "color": "#7fd8ff",
+              "until": "stones"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "id": "s36"
+        },
+        {
+          "at": "turned into stones again",
+          "place": "forest",
+          "cast": [],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "stones",
+              "on": [
+                0,
+                2,
+                -13
+              ],
+              "size": 2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "sfx": [
+            {
+              "at": "stones",
+              "s": "crunch"
+            }
+          ],
+          "id": "s37"
+        },
+        {
+          "at": "That night I put the egg",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "love",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                2,
+                0.5
+              ],
+              "s": 0.6,
+              "color": "#9b5cff",
+              "y": 1.3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "roomNight",
+          "id": "s38"
+        },
+        {
+          "at": "wrapped in its page",
+          "place": "bedroom",
+          "cast": [],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                0.5
+              ],
+              "s": 0.7,
+              "color": "#9b5cff",
+              "y": 1.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "page",
+              "on": "prop:egg",
+              "color": "#9b5cff"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:egg"
+          },
+          "sky": "roomNight",
+          "id": "s39"
+        },
+        {
+          "at": "I can't read the letters",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "id": "s40"
+        },
+        {
+          "at": "when I tapped the shell",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                1.4,
+                0.8
+              ],
+              "s": 0.6,
+              "color": "#9b5cff",
+              "y": 1.4
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "sfx": [
+            {
+              "at": "tapped",
+              "s": "knock",
+              "gain": -8
+            }
+          ],
+          "id": "s41"
+        },
+        {
+          "at": "something inside tapped back",
+          "place": "bedroom",
+          "cast": [],
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "at": [
+                0,
+                0.5
+              ],
+              "s": 0.7,
+              "color": "#9b5cff",
+              "y": 1.2,
+              "shake": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "inside",
+              "on": "prop:egg",
+              "color": "#9b5cff"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:egg"
+          },
+          "sky": "roomNight",
+          "sfx": [
+            {
+              "at": "back",
+              "s": "knock"
+            }
+          ],
+          "id": "s42"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "id": "s43"
+        }
+      ]
+    }
+  ]
+}

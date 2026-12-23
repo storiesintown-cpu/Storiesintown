@@ -486,6 +486,27 @@
     "pitch": "-8Hz",
     "rate": "-8%"
    }
+  },
+  "circle_golem": {
+   "name": "The Judge of the Stone Circle",
+   "class": "Golem",
+   "rank": "?",
+   "who": "The stone golem of the Whispering Wood's stone circle: wakes when the rule cannot decide, judges by the letter of the rule, then turns back into stones.",
+   "prop": {
+    "kind": "golem",
+    "color": "#7a7a72",
+    "rune": "#7fd8ff",
+    "s": 1.4,
+    "at": [
+     0,
+     -13
+    ]
+   },
+   "voice": {
+    "name": "en-AU-WilliamMultilingualNeural",
+    "pitch": "-18Hz",
+    "rate": "-12%"
+   }
   }
  },
  "log": [
@@ -548,13 +569,23 @@
    "story": "S0056",
    "who": "brann",
    "note": "took Hoodie to the Sky Isles as his squire to bring back the King's griffin; lied, sank; admitted he has been scared his whole life and the cloud lifted him; still cannot whisper"
+  },
+  {
+   "story": "S0057",
+   "who": "rook",
+   "note": "raced Hoodie for the falling purple egg, beat him in a duel in the stone circle, but the egg went ice cold in his hands and chose its page; swatted by the golem, let Hoodie help him up (\"Don't tell anyone you helped me.\")"
+  },
+  {
+   "story": "S0057",
+   "who": "ember",
+   "note": "the purple egg falls on the night of the falling stars into the Whispering Wood; its torn page touched Hoodie first, so the stone-circle golem gave it to him; it tapped back from inside the shell"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 10,
+  "episodes_in_book": 11,
   "last_milestone": null,
   "shown": [
    {
@@ -581,6 +612,11 @@
     "story": "S0054",
     "thread": "Nyx and the pages",
     "detail": "The night Hoodie returns his late book, a book is missing from the forbidden shelf and a purple handprint glows in its place: someone was in the library and did not borrow anything (first trace of Nyx, not named)."
+   },
+   {
+    "story": "S0057",
+    "thread": "Ember the dragon",
+    "detail": "Hoodie finds the purple egg: it falls from the sky on the night of the falling stars, wrapped in a torn page with purple letters he cannot read yet; the egg is warm for him, ice cold for Rook, and something inside taps back."
    }
   ],
   "open_threads": [
@@ -589,7 +625,8 @@
    "Val remembers the lost point",
    "Nonna's recipe card and the drawing of glasses",
    "Quill noticed the glasses",
-   "the purple handprint on the forbidden shelf"
+   "the purple handprint on the forbidden shelf",
+   "the purple egg on Hoodie's pillow and its torn page"
   ],
   "note": "Read writer/saga.md. After each story append to 'shown' {story, thread, detail}; set last_milestone when one is reached; move book when its last milestone is done."
  },
