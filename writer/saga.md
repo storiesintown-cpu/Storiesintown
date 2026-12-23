@@ -61,6 +61,13 @@ milestone; never end the saga by surprise.
   the bus). Hoodie notices first, because of his glasses.
 - A letter arrives with no stamp: an invitation to Brightspire Academy. Rank F. Everyone laughs.
 - First days: the great hall, the library, the house banners, meeting Mira (healer) and Rook (fire, rich, rude).
+- Awakening Day (a 2-part story): every first-year touches the crystal in the Hall of Awakening (`awakening`) and a
+  power number appears (`hud` counter): Rook 1,200, Val 1,340, Hoodie... 16 (`circle` + `ascend` for the others, a sad
+  little spark for him; the crowd gasps and the baker's boy drops his bread). Then the crystal shows a rule only Hoodie
+  can read (`readrule`).
+- The First Exam: each student must defeat a summoned monster in the arena (`versus` board with ranks, `circle` for the
+  summoning, a creature from the bestiary); Hoodie wins by reading the monster's rule, not by power.
+- In the Town, a faded poster: "MISSING: HAVE YOU SEEN NONNA?" with a drawing of round glasses just like his (`poster`).
 - Val the Mage humiliates Hoodie in front of everyone; Hoodie accidentally reads the glowing rule of a duel and wins one
   point. Val remembers.
 - Hoodie finds the purple egg in the Town (it fell from the sky with a torn page around it).
@@ -77,6 +84,8 @@ milestone; never end the saga by surprise.
 - Milestone: Quill says the word "Charter" for the first time, then pretends he didn't.
 
 **Book 3: Pages of the Charter** (about 50–70 episodes)
+- Arrival in Aurel (`capital`): airships, white towers, the giant statue of the Rulewright holding the open Charter
+  (`statue`); armies parade when the King dances (`army`).
 - A map of where loose pages fell: each kingdom becomes a mini-series (Aurel, the Mirewood, Emberreach, the Sky Isles,
   the Dragon Caves, the Old Temple). Each page found = a new absurd rule to solve.
 - In Aurel, the King can't stop dancing (a page stuck to his crown). In the Mirewood, the witch trades a page for a

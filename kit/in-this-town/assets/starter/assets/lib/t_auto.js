@@ -14,6 +14,9 @@
   // at = stage centre [x, z] (room places: x relative to the room); yaw = the default camera direction in degrees
   // (0 looks north, 90 east, -90 west, 180 south); range = camera yaws allowed (keeps the camera off empty sides).
   const PLACES = (A.PLACES = {
+    awakening: { room: "awakening", at: [0, 2], yaw: 0, range: [-70, 70], sky: "awakening", desc: "Hall of Awakening: stained-glass sun windows, chandeliers, students on balconies, a glowing crystal in brass rings on a rune dais" },
+    capital: { room: "capital", at: [0, 4], yaw: 0, range: [-60, 60], sky: "capital", desc: "the capital Aurel: white houses with blue roofs along an avenue to a palace of white towers, airships in the sky" },
+    glade: { room: "glade", at: [0, 0], yaw: 0, range: [-80, 80], sky: "glade", desc: "night glade of glowing flowers under giant trees, fireflies, a pool that holds the moon" },
     plaza: { at: [0, 6], yaw: 0, range: [-70, 70], desc: "town square; the school behind" },
     plazaEast: { at: [10, -2], yaw: 90, range: [50, 130], desc: "town square looking at the town hall and its clock tower" },
     plazaWest: { at: [-12, -3], yaw: -90, range: [-130, -50], desc: "town square looking at the bakery" },
@@ -163,7 +166,7 @@
   // ================================================================ effects: names, and the sound each makes (tools/audio.py reads FX_SFX)
   A.FX_TYPES = ["sparkle", "twinkle", "puff", "smoke", "hearts", "confetti", "zzz", "notes", "fire", "glow", "ring", "flash", "dark", "shake",
     "label", "bubble", "question", "exclaim", "grow", "shrink", "float", "spin", "vanish", "appear", "speed",
-    "lightning", "beam", "orb", "aura", "pillar", "shield", "portal", "storm", "glitch", "clash", "impact", "shockwave"];
+    "lightning", "beam", "orb", "aura", "pillar", "shield", "portal", "storm", "glitch", "clash", "impact", "shockwave"].concat(T.EXTRA ? T.EXTRA.FX_TYPES : []);
 
   // ================================================================ props
   const PROPS = (A.PROPS = {
@@ -255,6 +258,7 @@
       const sh = new T.DOODLE.Sheet(o.design || "smiley", { w: o.w || 3, h: o.h || 3 }); sh.set(1, 0); sh.mesh.position.y = (o.h || 3) / 2; g.add(sh.mesh); g.userData.sheet = sh;
     },
   });
+  if (T.EXTRA) for (const k in T.EXTRA.props) PROPS[k] = T.EXTRA.props[k];   // bone dragon, statue, army, poster, airship, banner, crystal (t_extra.js)
   A.PROP_KINDS = Object.keys(PROPS);
 
   // ================================================================ compile the shot list
@@ -387,6 +391,7 @@
       if (p.key === undefined && T.CREATURES && T.CREATURES[p.kind]) p.key = true;   // creatures are in the picture by default
       if (!PROPS[p.kind]) throw new Error(`shot ${s.id}: unknown prop "${p.kind}" (props: ${Object.keys(PROPS).join(", ")})`);
       const holder = T.group(g);
+      if (p.rise) p.riseT = typeof p.rise === "string" ? w(p.rise, p.riseNth, "prop rise") : s.start;   // bone dragon assembles from this word
       PROPS[p.kind](holder, p);
       T.shadowAll(holder);
       const wp = p.hold ? [0, 0] : A.toWorld(pl, p.at !== undefined ? p.at : [0, 1.5]);
@@ -400,6 +405,8 @@
       if (A.FX_TYPES.indexOf(f.type) < 0) throw new Error(`shot ${s.id}: unknown effect "${f.type}" (effects: ${A.FX_TYPES.join(", ")})`);
       return Object.assign({}, f, { t0: w(f.at, f.nth, "effect"), t1: f.until ? w(f.until, f.untilNth, "effect until") : s.end + 1, seed: 7 + i * 31 + s.idx * 3 });
     });
+    // on-screen titles (t_extra.js): counter, spell, versus, chapter, end
+    for (const h of d.hud || []) T.hud.items.push(Object.assign({}, h, { t0: h.at !== undefined ? w(h.at, h.nth, "hud") : s.start, t1: h.until ? w(h.until, h.untilNth, "hud until") : s.end }));
     for (const f of s.fx) if (f.type === "impact" && f.hold !== 0) T.WARPS.push([f.t0, f.hold ?? 0.3]);   // hit-stop
     // labels and bubbles need textures
     for (const f of s.fx) {
@@ -834,7 +841,7 @@
     }
     let pitch0 = cam.height !== undefined && HEIGHT[cam.height] !== null && HEIGHT[cam.height] !== undefined ? HEIGHT[cam.height] : (!s.cast.length && !Object.keys(s.props).length && !s.paper ? (cam.size === "xwide" ? 22 : Math.min(sz.pitch, 12)) : sz.pitch);
     if (lying && cam.height !== "low" && cam.height !== "eye") pitch0 = Math.max(pitch0, 55);
-    const fov0 = cam.fov || sz.fov;
+    const fov0 = cam.fov || (cam.lens === "wide" ? 72 : cam.lens === "tele" ? 22 : sz.fov);   // "lens": wide = close and distorted (hero low shots), tele = flat and far
     const inRange = (y) => !pl.range || cam.free || (y >= pl.range[0] - 0.01 && y <= pl.range[1] + 0.01);
     let best = null;
     const tries = [0, 12, -12, 24, -24, 36, -36, 50, -50, 65, -65];
@@ -1046,7 +1053,9 @@
           }
           break;
         }
-        default: break; // modifiers (grow, shrink, float, spin, vanish, appear, shake) act in stage() and moveCam()
+        default:
+          if (T.EXTRA && T.EXTRA.fx[f.type]) { T.EXTRA.fx[f.type]({ c, s, f, t, P, on, col, tp: (who, part, tt) => targetPos(s, who, part, tt), light: (pos, cc, I, dist) => { if (lightSlot < 2) c.point(lightSlot++, pos, cc, I, dist); } }); break; }
+          break; // modifiers (grow, shrink, float, spin, vanish, appear, shake) act in stage() and moveCam()
       }
     }
   }
@@ -1088,6 +1097,8 @@
     lights(c);
     const d = s.data;
     if (d.look === "flashback") c.post({ sepia: 0.85, grain: 0.05, vig: 0.42 });
+    if (d.look === "inferno") c.post({ sat: 1.32, vig: 0.55, bloom: 1.0, grain: 0.03, tint: "#ffd2b4" });      // red sunset, burning
+    if (d.look === "nightmagic") c.post({ sat: 1.25, vig: 0.5, bloom: 1.05, grain: 0.025, tint: "#c4d2ff" });   // blue night, glowing magic
     if (d.look === "epic") c.post({ bars: 0.085, sat: 1.22, vig: 0.55, grain: 0.035, bloom: 0.9 });   // cinematic: bars, deep vignette, strong glow
     if (d.post) c.post(d.post);
     const fp = s.cast.length ? posAt(s.cast[0], c.T).p : A.toWorld(s.place, [0, 0]);

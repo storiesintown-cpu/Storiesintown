@@ -165,6 +165,9 @@ Places beyond the town (`"place"` in a shot; their names in the stories are in `
 - `hall`: the magic academy's great hall: stone walls, tall glowing windows, four house banners, long tables, floating candles.
 - `library`: the academy library: walls of books, a round table with a globe and a glowing orb.
 - `forest`: night forest clearing: stone circle, glowing mushrooms, fireflies, moonlight.
+- `awakening`: the Hall of Awakening: stained-glass sun windows, chandeliers, students watching from balconies, the Awakening crystal spinning in brass rings on a rune dais (power tests, rank reveals, ceremonies).
+- `capital`: Aurel, the kingdom's capital: white houses with blue roofs along an avenue to a palace of white towers, airships drifting in the sky (arrivals, royal news, big-city episodes).
+- `glade`: night glade of glowing flowers under giant trees, fireflies, a pool that holds the moon (secrets, quiet magic, meetings at night).
 Mix them with the town: a story can start in town (the rule) and move to the academy or the arena (the showdown).
 
 Costumes (in the story's `cast`): `"hat": "wizard"` (pointy hat; `hatColor`, `hatAcc`) or `"hat": "hood"`; `"extras"`: `"robe"` (long robe; `robeColor`, `robeAcc`), `"mantle"` (long cape with a collar; `capeColor`), `"cape"` (short cape; `capeColor`), `"pauldrons"` (metal shoulders; `metalColor`), `"mask"` (band over the eyes; `maskColor`), `"goggles"`. With `"front": "armor"` (+ `frontAcc`) for fighters. The hero keeps his orange hoodie and glasses: he can add goggles or a cape for a story, never lose the hoodie.
@@ -184,6 +187,29 @@ Magic effects (in a shot's `"fx"`, with `"at"` = the phrase when it starts, opti
 - `"clash"`: two spells meet in the middle and push (`"on"` vs `"to"`, `"color"` and `"color2"`, `"win": "on"|"to"` makes the meeting point slide toward the loser). Put the two fighters at `farLeft` and `farRight` so the beams have room.
 - `"impact"`: THE HIT. Impact frame (two-tone negative with speed lines for two flickers), white flash, a short freeze (hit-stop), sparks, shockwave and camera kick on `"on"`. Use it once or twice per fight, on the word of the hit, together with `"do": "hurt"` (then `"fall"`) on the one who is hit.
 - `"shockwave"`: a ring of force on the ground around `"on"` (landing, power release, aftermath).
+
+- `"circle"`: rune magic circle on the ground under `"on"`, turning, in the caster's colour; `"rise": true` adds a second circle floating up the body (any spell being prepared, summons, the Awakening).
+- `"ascend"`: column of light from the sky on `"on"` with halo rings rising (a power awakening, a rank reveal, a miracle).
+- `"relic"`: a glowing object floating over `"on"`'s hand: `"kind"`: `book` | `page` | `stone` | `cube` (the Book of Rules, a lost page, the Awakening stone, an ancient relic).
+- `"readrule"`: Hoodie's glasses flash and a rule appears in golden handwriting at the top of the frame: `"text"` = the rule (short, max ~45 characters), `"on": "me"`. Use it EVERY time Hoodie reads a hidden rule; it is the saga's signature move.
+- `"rocks"`: earth magic: rocks burst out of the ground in a line from `"on"` to `"to"`.
+- `"darkorb"`: black orb with purple lightning growing over `"on"`'s head (the villain's charge; `"color"` for another rim).
+- `"breath"`: fire breath from a creature (`"on": "prop:<id>"`) or a character toward `"to"`; `"color"` green for poison, blue for ice.
+- `"drop"`: `"on"` drops something in shock: `"item"`: `bread` | `hat` | `book` | `cup` (crowd reactions: "the baker dropped his bread").
+- `"shock"`: comic/anime shock: white speed lines toward `"on"`'s face with a camera kick, colours kept (surprise, "WHAT?!" moments; lighter than `impact`).
+- `"air"`: particles in the air for the whole shot: `"kind"`: `embers` | `petals` | `fireflies` | `sparkles` | `snow` | `ash` (give big scenes atmosphere; one per shot, no `"on"`).
+
+On-screen titles (a shot's `"hud"`: list, each with `"at"` = the phrase when it appears and optional `"until"`; they sit on top of the picture, keep them for the big beats, at most one per shot):
+- `{"type": "counter", "from": 0, "to": 1340, "title": "RANK F", "label": "MAGIC POWER"}`: a big number counting up (power tests, scores, prices, days).
+- `{"type": "spell", "text": "Ignis... surge!"}`: the incantation in golden letters lighting up one by one (when someone speaks a spell aloud: the same words as the line).
+- `{"type": "versus", "left": "HOODIE (F)", "right": "ROOK (B)"}`: duel board on top, names with their ranks.
+- `{"type": "chapter", "text": "THREE WEEKS EARLIER"}`: dark card with a time jump (cold opens: start with the climax for 3–4 s, then this card on the next shot, then the story from the start).
+- `{"type": "end", "title": "PART 2", "sub": "THE GLASSES"}`: "TO BE CONTINUED" end card on the last shot of a non-final part (with the "Comment PART 2" line).
+
+More props: `bonedragon` (dragon skeleton; `"rise": "<phrase>"` = the bones fly up and assemble from that word; `eyes`: the Necromante's), `statue` (hero on a plinth, `"who": "rulewright"` with an open book or `"knight"`; `"big": true`), `army` (`rows`, `cols`, `color`, `flag`: ranks of soldiers with spears and banners, at 10+ behind the cast), `poster` (`"title"`, `"text"`: 2–3 short lines; with the round glasses drawn: "MISSING / HAVE YOU SEEN / NONNA?"), `airship` (`color`, `y`), `banner` (`"text"`: words on a banner across the scene), `crystal` (the Awakening crystal on a stand).
+
+Camera and looks: `"cam": {"lens": "wide"}` = close, distorted wide-angle (low hero shots, a face too near the camera, crowds towering), `"lens": "tele"` = flat and far (a lonely figure, heat over the arena). `"look": "inferno"` (burning red-orange sunset grade, pair with `"sky": "inferno"`) and `"look": "nightmagic"` (deep blue night, glowing magic; pair with `"sky": "nightmagic"`): one look per sequence, for the climax.
+Costume: `"extras": ["glowtrim"]` with `"glow": "#hex"` draws glowing rune trims on armour or robes (the character's magic colour: see `data/universe.json` `element`).
 
 FIGHTS (duels, battles): build them as a fast sequence, a cut on every beat: charge (close on each fighter, `"do": "cast"`, `orb` in the hand) → clash (two-shot, `clash`) → one wins the push (`"win"`) → the hit (`beam` or `lightning` + `impact`, the other `hurt`) → the result, in its own wide shot right after: the loser is thrown back (`"do": "knockback"`: flies back in an arc and lands) while the winner holds the pose → aftermath (`shockwave`, crowd reacting, a line). The viewer must always see who hit whom and how it ended. Casters use `"do": "cast"` (arms forward; effects leave from the right hand) or `"castUp"` (both arms up: storms, pillars). Every spell has its sound already.
 Use one or two strong effects per showdown shot, pick colours by character (the villain's always the same colour). Keep faces visible: a beam or bolt goes between two people shown side by side (`medium` or `full`).

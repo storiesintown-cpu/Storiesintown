@@ -44,7 +44,9 @@
     "color": "#eeeeee",
     "color2": "#b8b8c8",
     "note": "white owl, night guard, sees hidden spells"
-   }
+   },
+   "element": "light",
+   "magic_color": "#3fb7c9"
   },
   "quill": {
    "name": "Headmaster Quill",
@@ -89,7 +91,9 @@
     "kind": "cat",
     "name": "Inchiostro",
     "note": "the headmaster's black cat"
-   }
+   },
+   "element": "ink and shadow",
+   "magic_color": "#6a4cff"
   },
   "nyx": {
    "name": "Nyx",
@@ -131,7 +135,9 @@
     "kind": "crow",
     "name": "",
     "note": "shadow crow, Nyx's spy"
-   }
+   },
+   "element": "darkness",
+   "magic_color": "#9b5cff"
   },
   "brann": {
    "name": "Captain Brann",
@@ -165,7 +171,9 @@
     "aura gold",
     "shield",
     "props sword + shield"
-   ]
+   ],
+   "element": "earth",
+   "magic_color": "#a0703a"
   },
   "mira": {
    "name": "Mira",
@@ -201,7 +209,9 @@
     "kind": "axolotl",
     "name": "Bacca",
     "note": "pink axolotl that regenerates, helps Mira heal"
-   }
+   },
+   "element": "water",
+   "magic_color": "#3fa7ff"
   },
   "rook": {
    "name": "Rook",
@@ -237,7 +247,9 @@
     "kind": "chimera",
     "name": "Blaze",
     "note": "Rook's fire chimera, Ember's rival; starts as a cub (s 0.4) and grows like Ember"
-   }
+   },
+   "element": "fire",
+   "magic_color": "#ff5a1f"
   },
   "frostqueen": {
    "name": "The Frost Queen",
@@ -270,7 +282,9 @@
     "beam ice-blue #bfe8ff",
     "shield light blue",
     "storm"
-   ]
+   ],
+   "element": "ice",
+   "magic_color": "#9fd8ff"
   },
   "ember": {
    "name": "Ember",
@@ -286,7 +300,9 @@
    "powers": [
     "fire",
     "beam purple"
-   ]
+   ],
+   "element": "fire",
+   "magic_color": "#ffb000"
   },
   "unwriter": {
    "name": "The Unwriter",
@@ -322,7 +338,9 @@
     "dark",
     "vanish",
     "storm grey"
-   ]
+   ],
+   "element": "erasing (white void)",
+   "magic_color": "#f4f4f4"
   },
   "nonna": {
    "name": "Nonna",
@@ -431,7 +449,9 @@
     "kind": "werewolf",
     "when": "full moon",
     "color": "#6b5a4a"
-   }
+   },
+   "element": "moon",
+   "magic_color": "#cfd8ff"
   },
   "gorm": {
    "name": "Gorm the Blacksmith",
@@ -1107,5 +1127,6 @@
   "axolotl": "Mira's pink axolotl Bacca",
   "salamander": "lives in ovens and forges",
   "toad": "the herbalist's talking toad; o.talk, o.hop, o.scarf"
- }
+ },
+ "magic_note": "Every character's spells, circles, auras and glowtrim use their magic_color; Hoodie has no element: he reads rules (readrule fx, golden #ffd23f)."
 }

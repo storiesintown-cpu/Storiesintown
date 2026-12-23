@@ -1,0 +1,363 @@
+/* "In This Town" engine, saga extras: three new places (the Hall of Awakening, the capital of Aurel, a glowing night
+   glade), mood skies, more magic effects (rune circle, ascension, relic, rule reading, earth spikes, dark orb, breath of
+   fire, dropped object, shock lines, ambient air), more props (bone dragon, hero statue, army, poster, airship, banner,
+   power crystal) and the on-screen titles (power counter, spell words, versus board, chapter card, end card).
+   t_auto.js calls T.EXTRA.fx[type] for the effects and T.EXTRA.props[kind] for the props; T.hud draws the titles. */
+(function () {
+  const T = window.TOWN;
+  const M = (c, o) => T.mat(c, o);
+  const box = (p, w, h, d, mat, x, y, z, r = 0.1) => { const m = T.mesh(r > 0 ? T.rbox(w, h, d, r, 2) : T.box(w, h, d), mat, x, y, z); p.add(m); return m; };
+  const W = () => T.WORLD;
+  const ADD = THREE.AdditiveBlending;
+  const X = (T.EXTRA = { fx: {}, props: {}, places: {} });
+
+  Object.assign(T.SKIES, {
+    awakening: { sat: 1.25, top: "#14204a", mid: "#2a3a7a", bot: "#3a3060", fog: "#2a2448", fogN: 120, fogF: 520, hemi: ["#ffe2b0", "#2a2040", 0.95], sun: ["#ffe0b0", 1.6], sunDir: [0.2, 0.9, 0.5], fill: 0.45, exp: 1.12, stars: 0, moon: 0, win: 0, lamps: 0, clouds: 0 },
+    capital: { sat: 1.25, top: "#2a6ad8", mid: "#8fc4ff", bot: "#e8f4ff", fog: "#d8e8ff", fogN: 220, fogF: 1100, hemi: ["#f0f8ff", "#7a9a5a", 1.1], sun: ["#fff2d8", 2.7], sunDir: [0.55, 0.8, 0.35], fill: 0.4, exp: 1.05, stars: 0, moon: 0, win: 0, lamps: 0, clouds: 1 },
+    glade: { sat: 1.3, top: "#020616", mid: "#0a1a44", bot: "#1a2a5a", fog: "#0a1430", fogN: 30, fogF: 220, hemi: ["#8fb0ff", "#101830", 0.55], sun: ["#bcd0ff", 0.9], sunDir: [-0.3, 0.8, 0.4], fill: 0.35, exp: 1.15, stars: 1, moon: 1, win: 0, lamps: 0, clouds: 0 },
+    inferno: { sat: 1.35, top: "#2a0610", mid: "#a0201a", bot: "#ff8a30", fog: "#8a2a14", fogN: 70, fogF: 420, hemi: ["#ffb080", "#3a0a08", 0.9], sun: ["#ff9a50", 2.4], sunDir: [-0.6, 0.35, 0.5], fill: 0.35, exp: 1.1, stars: 0, moon: 0, win: 0, lamps: 0, clouds: 1 },
+    nightmagic: { sat: 1.3, top: "#03061a", mid: "#101f5a", bot: "#2a3a8a", fog: "#141c48", fogN: 60, fogF: 380, hemi: ["#9fb0ff", "#101030", 0.6], sun: ["#b8c8ff", 1.0], sunDir: [0.3, 0.8, 0.4], fill: 0.4, exp: 1.15, stars: 1, moon: 1, win: 1, lamps: 1, clouds: 0 },
+  });
+
+  // ---------------------------------------------------------------- helpers
+  const glowTex = (() => { const c = T.canvas(128, 128), g = c.getContext("2d"), r = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+    r.addColorStop(0, "rgba(255,255,255,1)"); r.addColorStop(0.35, "rgba(255,255,255,0.45)"); r.addColorStop(1, "rgba(255,255,255,0)"); g.fillStyle = r; g.fillRect(0, 0, 128, 128); return T.tex(c); })();
+  const glow = (p, col, x, y, z, s) => { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex, color: col, blending: ADD, depthWrite: false, transparent: true })); sp.position.set(x, y, z); sp.scale.set(s, s, 1); p.add(sp); return sp; };
+  const lamp = (g, color, I, x, y, z, dist = 60) => { const l = new THREE.PointLight(color, I, dist, 1.6); l.position.set(x, y, z); g.add(l); return l; };
+  function set(name, Xpos, size) { const g = T.group(T.scene, Xpos, 0, 0); T.reg(g); g.userData.size = size; g.userData.furniture = []; W().rooms[name] = g; return g; }
+  const solid = (g, o) => { g.updateMatrixWorld(true); g.userData.furniture.push(new THREE.Box3().setFromObject(o)); return o; };
+  // little blocky people, instanced: crowds on balconies and whole armies. pts = [[x,y,z,ry],...]
+  function figures(g, pts, o = {}) {
+    const n = pts.length, cols = o.cols || ["#3f6aa0", "#a3141e", "#2e7d32", "#e8b030", "#6a4a8a", "#c9772a", "#4a4a52"];
+    const body = new THREE.InstancedMesh(T.box(0.9, 1.4, 0.6), new THREE.MeshStandardMaterial({ roughness: 0.8 }), n);
+    const head = new THREE.InstancedMesh(T.box(0.62, 0.62, 0.62), M(o.skin || "#f1c27d", { r: 0.8 }), n);
+    const legs = new THREE.InstancedMesh(T.box(0.8, 0.9, 0.5), M(o.legs || "#2a2a32", { r: 0.8 }), n);
+    const hat = o.helmet ? new THREE.InstancedMesh(T.box(0.72, 0.4, 0.72), M("#a9b1bd", { m: 0.8, r: 0.3 }), n) : null;
+    const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), s = new THREE.Vector3(1, 1, 1), p = new THREE.Vector3(), c = new THREE.Color();
+    pts.forEach(([x, y, z, ry], i) => { e.set(0, ry || 0, 0); q.setFromEuler(e); const k = o.s || 1; s.set(k, k, k);
+      p.set(x, y + 0.45 * k, z); m4.compose(p, q, s); legs.setMatrixAt(i, m4);
+      p.set(x, y + 1.6 * k, z); m4.compose(p, q, s); body.setMatrixAt(i, m4); body.setColorAt(i, c.set(o.color || cols[(i * 7 + 3) % cols.length]));
+      p.set(x, y + 2.62 * k, z); m4.compose(p, q, s); head.setMatrixAt(i, m4);
+      if (hat) { p.set(x, y + 3.05 * k, z); m4.compose(p, q, s); hat.setMatrixAt(i, m4); } });
+    for (const im of [body, head, legs, hat]) if (im) { im.instanceMatrix.needsUpdate = true; if (im.instanceColor) im.instanceColor.needsUpdate = true; im.castShadow = false; im.receiveShadow = true; g.add(im); }
+    return { body, head, legs, hat, pts };
+  }
+  X.figures = figures;
+  // canvas textures for stained glass, rune rings, text
+  function runeTex(col) {
+    const c = T.canvas(512, 512), x = c.getContext("2d"); x.translate(256, 256); x.strokeStyle = "#ffffff"; x.fillStyle = "#ffffff"; x.lineCap = "round";
+    const ring = (r, w) => { x.lineWidth = w; x.beginPath(); x.arc(0, 0, r, 0, 7); x.stroke(); };
+    ring(246, 9); ring(222, 4); ring(150, 6); ring(110, 3);
+    x.font = "bold 30px serif"; x.textAlign = "center"; x.textBaseline = "middle"; const G = "ᚠᚢᚦᚨᚱᚲᚷᚹᚺᚾᛁᛃᛇᛈᛉᛊᛏᛒᛖᛗᛚᛜᛞᛟ";
+    for (let k = 0; k < 24; k++) { x.save(); x.rotate(k / 24 * 6.283); x.fillText(G[k % G.length], 0, -186); x.restore(); }
+    x.lineWidth = 5; x.beginPath(); for (let k = 0; k <= 5; k++) { const a = -Math.PI / 2 + k * 4 * Math.PI / 5; x[k ? "lineTo" : "moveTo"](Math.cos(a) * 150, Math.sin(a) * 150); } x.stroke();
+    for (let k = 0; k < 6; k++) { const a = k / 6 * 6.283; x.beginPath(); x.arc(Math.cos(a) * 222, Math.sin(a) * 222, 16, 0, 7); x.fill(); }
+    return T.tex(c);
+  }
+  const RUNE = runeTex();
+  function textCanvasTex(lines, o = {}) { return T.textTex(lines, o); }
+
+  // ---------------------------------------------------------------- places
+  T.onBoot(() => {
+    const lib = T.texLib;
+    // HALL OF AWAKENING (X 4000): stained-glass sun windows, chandeliers, a balcony with students, a crystal in an armillary sphere on a rune dais
+    {
+      const w = 56, d = 50, h = 34, g = set("awakening", 4000, [w, d, h]);
+      const fl = T.mesh(T.plane(w, d + 30), M("#ffffff", { map: lib.tilesTex("#2a3a7a", "#e2b33c", 96, 96, 512, [8, 8], 4, 0.05), r: 0.35, m: 0.2 }), 0, 0, 12, { cast: false }); fl.rotation.x = -Math.PI / 2; g.add(fl);
+      const carpet = T.mesh(T.plane(7, d + 24), M("#a3141e", { r: 0.9 }), 0, 0.03, 10, { cast: false }); carpet.rotation.x = -Math.PI / 2; g.add(carpet);
+      const wall = M("#ffffff", { map: lib.tilesTex("#e8dcc0", "#b8a888", 140, 70, 512, [5, 4], 9, 0.08), r: 0.8 });
+      box(g, w, h, 1, wall, 0, h / 2, -d / 2, 0); for (const sx of [-1, 1]) box(g, 1, h, d + 24, wall, sx * w / 2, h / 2, 10, 0);
+      // three tall stained-glass windows with a sun
+      const glassTex = (() => { const c = T.canvas(256, 512), x = c.getContext("2d"); const cols = ["#3fa7ff", "#1b3f8e", "#ffd23f", "#a66bff", "#4cd17a", "#ff8a2a"];
+        for (let i = 0; i < 8; i++) for (let j = 0; j < 16; j++) { x.fillStyle = cols[(i * 3 + j * 5) % cols.length]; x.fillRect(i * 32, j * 32, 32, 32); }
+        x.fillStyle = "#ffd23f"; x.beginPath(); x.arc(128, 200, 60, 0, 7); x.fill(); x.strokeStyle = "#ffd23f"; x.lineWidth = 10;
+        for (let k = 0; k < 16; k++) { const a = k / 16 * 6.283; x.beginPath(); x.moveTo(128 + Math.cos(a) * 66, 200 + Math.sin(a) * 66); x.lineTo(128 + Math.cos(a) * 110, 200 + Math.sin(a) * 110); x.stroke(); }
+        x.strokeStyle = "#1a1420"; x.lineWidth = 4; for (let i = 0; i <= 8; i++) { x.beginPath(); x.moveTo(i * 32, 0); x.lineTo(i * 32, 512); x.stroke(); } for (let j = 0; j <= 16; j++) { x.beginPath(); x.moveTo(0, j * 32); x.lineTo(256, j * 32); x.stroke(); }
+        return T.tex(c); })();
+      for (const sx of [-1, 0, 1]) { const ww = sx ? 8 : 11, hh = sx ? 18 : 22;
+        const win = T.mesh(T.plane(ww, hh), M("#ffffff", { map: glassTex, e: "#ffffff", ei: 1.1 }), sx * 17, 8 + hh / 2, -d / 2 + 0.6, { cast: false }); g.add(win);
+        const arch = T.mesh(new THREE.CircleGeometry(ww / 2, 24, 0, Math.PI), M("#ffffff", { map: glassTex, e: "#ffffff", ei: 1.1 }), sx * 17, 8 + hh, -d / 2 + 0.6, { cast: false }); g.add(arch);
+        box(g, ww + 1.2, 0.8, 1.2, M("#c9a227", { m: 0.6, r: 0.4 }), sx * 17, 8, -d / 2 + 0.8, 0.1); }
+      // gothic columns
+      const col = M("#ffffff", { map: lib.tilesTex("#efe6d2", "#c8b898", 64, 128, 256, [1, 6], 3, 0.05), r: 0.7 });
+      for (const sx of [-1, 1]) for (let k = 0; k < 4; k++) { const z = -d / 2 + 7 + k * 11; solid(g, box(g, 2.4, h, 2.4, col, sx * 21, h / 2, z, 0.1)); box(g, 3.2, 1, 3.2, M("#c9a227", { m: 0.6, r: 0.4 }), sx * 21, 0.5, z, 0.1); }
+      // balcony with students along both side walls
+      for (const sx of [-1, 1]) { box(g, 6, 0.8, d + 10, M("#6b4226", { r: 0.8 }), sx * 25, 12, 4, 0.05); box(g, 0.4, 2.2, d + 10, M("#c9a227", { m: 0.6, r: 0.4 }), sx * 22.2, 13.4, 4, 0.05);
+        const pts = []; for (let k = 0; k < 22; k++) pts.push([sx * (24 + (k % 2) * 1.6), 12.4, -d / 2 + 6 + k * 2.2, sx > 0 ? -Math.PI / 2 : Math.PI / 2]); figures(g, pts, { s: 0.8 }); }
+      // chandeliers
+      for (const z of [-10, 4, 18]) { const ch = T.group(g, 0, h - 8, z); box(ch, 0.2, 8, 0.2, M("#3a3020"), 0, 4, 0, 0);
+        const ringm = T.mesh(new THREE.TorusGeometry(3, 0.25, 8, 24), M("#e2b33c", { m: 0.7, r: 0.3 }), 0, 0, 0); ringm.rotation.x = Math.PI / 2; ch.add(ringm);
+        for (let k = 0; k < 8; k++) { const a = k / 8 * 6.283; ch.add(T.mesh(T.cyl(0.15, 0.15, 0.7, 6), M("#fff4d0", { e: "#ffd890", ei: 2 }), Math.cos(a) * 3, 0.5, Math.sin(a) * 3)); glow(ch, "#ffd890", Math.cos(a) * 3, 1.1, Math.sin(a) * 3, 1.6); }
+        lamp(g, "#ffd8a0", 60, 0, h - 9, z, 40); }
+      // the Awakening crystal: rune dais, armillary rings, floating crystal
+      const dais = T.mesh(T.cyl(7, 7.5, 0.8, 40), M("#1b2a5a", { r: 0.4, m: 0.2 }), 0, 0.4, -d / 2 + 12); g.add(dais); solid(g, dais);
+      const rune = T.mesh(T.plane(13, 13), new THREE.MeshBasicMaterial({ map: RUNE, color: "#7fd8ff", transparent: true, blending: ADD, depthWrite: false }), 0, 0.85, -d / 2 + 12, { cast: false }); rune.rotation.x = -Math.PI / 2; g.add(rune);
+      const arm = T.group(g, 0, 6.5, -d / 2 + 12); const brass = M("#c9a227", { m: 0.8, r: 0.3 });
+      const rings = [0, 1, 2].map((k) => { const r = T.mesh(new THREE.TorusGeometry(3.4 - k * 0.5, 0.12, 8, 40), brass, 0, 0, 0); arm.add(r); return r; });
+      box(arm, 0.3, 6.5, 0.3, brass, 0, -3.3, 0, 0);
+      const crys = T.mesh(new THREE.OctahedronGeometry(1.6, 0), M("#7fd8ff", { e: "#3fb7ff", ei: 1.6, r: 0.1, m: 0.1 }), 0, 0, 0); crys.scale.y = 1.6; arm.add(crys); glow(arm, "#7fd8ff", 0, 0, 0, 9);
+      lamp(g, "#7fd8ff", 80, 0, 6.5, -d / 2 + 14, 30);
+      T.animate(g, (t) => { rings.forEach((r, k) => { r.rotation.set(t * (0.4 + k * 0.2), t * (0.3 - k * 0.25), k * 0.7); }); crys.rotation.y = t * 0.8; crys.position.y = 0.25 * Math.sin(t * 1.5); rune.rotation.z = t * 0.15; });
+      g.updateMatrixWorld(true);
+    }
+    // CAPITAL OF AUREL (X 4200): white walls, blue roofs, tall towers, a cobbled avenue, airships in the sky
+    {
+      const g = set("capital", 4200, [120, 120, 60]);
+      const ground = T.mesh(T.plane(400, 400), M("#ffffff", { map: lib.noiseTex("#6cb24a", ["#5ca23a", "#7cc25a"], 900, 512, [30, 30], 3), r: 1 }), 0, -0.02, 0, { cast: false }); ground.rotation.x = -Math.PI / 2; g.add(ground);
+      const road = T.mesh(T.plane(14, 160), M("#ffffff", { map: lib.tilesTex("#c8c0b0", "#8a8478", 40, 34, 512, [3, 40], 11, 0.12), r: 0.9 }), 0, 0.01, -40, { cast: false }); road.rotation.x = -Math.PI / 2; g.add(road);
+      const white = M("#ffffff", { map: lib.tilesTex("#f4f0e8", "#d0c8b8", 120, 56, 512, [3, 3], 14, 0.06), r: 0.85 }), blue = M("#2e5fb0", { r: 0.6, flat: true }), gold = M("#e2b33c", { m: 0.6, r: 0.4 });
+      const r = T.rng(42);
+      const house = (x, z, w, hh, ry) => { const hg = T.group(g, x, 0, z); hg.rotation.y = ry; box(hg, w, hh, 8, white, 0, hh / 2, 0, 0.1);
+        const roof = T.mesh(new THREE.ConeGeometry(w * 0.75, 6, 4), blue, 0, hh + 3, 0); roof.rotation.y = Math.PI / 4; roof.scale.z = 8 / w; hg.add(roof);
+        for (let k = 0; k < Math.floor(hh / 5); k++) for (const sx of [-1, 1]) box(hg, 1.4, 2, 0.2, M("#7fb8ff", { e: "#3a6ac0", ei: 0.3 }), sx * w * 0.25, 3 + k * 5, 4.05, 0); solid(g, hg); return hg; };
+      for (let k = 0; k < 9; k++) for (const sx of [-1, 1]) house(sx * (16 + r() * 4), 10 - k * 13, 10 + r() * 4, 9 + r() * 8, sx > 0 ? -Math.PI / 2 : Math.PI / 2);
+      // the palace with white towers and blue cones at the end of the avenue
+      const pal = T.group(g, 0, 0, -150); box(pal, 50, 26, 22, white, 0, 13, 0, 0.3);
+      for (const [x, z, hh, rr] of [[-26, 8, 46, 5], [26, 8, 46, 5], [-14, -6, 60, 4], [14, -6, 60, 4], [0, -2, 78, 6]]) {
+        pal.add(T.mesh(T.cyl(rr, rr * 1.1, hh, 16), white, x, hh / 2, z)); pal.add(T.mesh(new THREE.ConeGeometry(rr * 1.4, rr * 3, 16), blue, x, hh + rr * 1.5, z));
+        box(pal, 0.25, 4, 0.25, M("#5a3a1a"), x, hh + rr * 3 + 1, z, 0); box(pal, 2.6, 1.6, 0.1, M("#ffd23f"), x + 1.4, hh + rr * 3 + 2.2, z, 0); }
+      box(pal, 10, 12, 1, M("#6b4226"), 0, 6, 11.2, 0.2); for (let k = 0; k < 6; k++) box(pal, 52, 1, 2, gold, 0, 26.5, 0, 0);
+      // airships drifting
+      const ships = [];
+      for (let k = 0; k < 3; k++) { const sh = T.group(g, -40 + k * 40, 55 + k * 12, -90 - k * 30); const bag = T.mesh(T.sph(1, 18, 12), M(["#e8d8b4", "#ffd23f", "#e8a0a0"][k], { r: 0.7 }), 0, 0, 0); bag.scale.set(10, 4, 4); sh.add(bag);
+        for (let q = 0; q < 4; q++) box(sh, 0.15, 0.15, 7.8, M("#6b4226"), -6 + q * 4, 0, 0, 0);
+        box(sh, 7, 1.6, 2.4, M("#6b4226", { r: 0.8 }), 0, -5.5, 0, 0.2); for (const sx of [-1, 1]) box(sh, 0.12, 4, 0.12, M("#3a2a1a"), sx * 3, -3.5, 0, 0);
+        const fin = T.mesh(new THREE.ConeGeometry(1.6, 3, 3), M("#a3141e"), -10, 0, 0); fin.rotation.z = Math.PI / 2; sh.add(fin); ships.push([sh, k]); }
+      T.animate(g, (t) => { for (const [sh, k] of ships) { sh.position.x = -40 + k * 40 + ((t * (2 + k)) % 120) - 60; sh.position.y = 55 + k * 12 + Math.sin(t * 0.6 + k) * 1.2; } });
+      lamp(g, "#fff4dc", 0, 0, 20, 0, 10);
+      g.updateMatrixWorld(true);
+    }
+    // GLOWING GLADE (X 4400): night meadow of glowing flowers, giant trees, fireflies, a pool reflecting the moon
+    {
+      const g = set("glade", 4400, [80, 70, 40]);
+      const ground = T.mesh(T.plane(260, 260), M("#ffffff", { map: lib.noiseTex("#1a3a2a", ["#14301f", "#22462f"], 900, 512, [20, 20], 5), r: 1 }), 0, -0.02, 0, { cast: false }); ground.rotation.x = -Math.PI / 2; g.add(ground);
+      const r = T.rng(9), petal = ["#ff8fd8", "#7fd8ff", "#ffd23f", "#b07bff", "#9bff6a"];
+      for (const c of petal) { const n = 120, im = new THREE.InstancedMesh(new THREE.ConeGeometry(0.35, 0.5, 5), M(c, { e: c, ei: 1.4, r: 0.5 }), n), m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), s = new THREE.Vector3(), p = new THREE.Vector3();
+        for (let i = 0; i < n; i++) { let x = (r() - 0.5) * 80, z = -40 + r() * 70; if (Math.abs(x) < 6 && Math.abs(z) < 6) x += x < 0 ? -6 : 6; const k = 0.6 + r() * 0.8; s.set(k, k, k); p.set(x, 0.35 * k, z); q.setFromEuler(new THREE.Euler(Math.PI, r() * 6, 0)); m4.compose(p, q, s); im.setMatrixAt(i, m4); }
+        im.instanceMatrix.needsUpdate = true; g.add(im); }
+      const bark = M("#3a2a20", { r: 0.95 }), leaf = M("#1f5a3a", { r: 0.9 });
+      for (let k = 0; k < 10; k++) { const a = k / 10 * 6.283, R = 38 + r() * 12, x = Math.cos(a) * R, z = Math.sin(a) * R - 10; if (z > 18) continue;
+        const tr = T.group(g, x, 0, z); tr.add(T.mesh(T.cyl(1.6, 2.4, 22, 8), bark, 0, 11, 0)); for (let q = 0; q < 3; q++) tr.add(T.mesh(T.sph(7 - q, 10, 8), leaf, (r() - 0.5) * 4, 22 + q * 4, (r() - 0.5) * 4)); }
+      const pool = T.mesh(new THREE.CircleGeometry(7, 32), M("#1a3a8a", { e: "#2a5ad8", ei: 0.4, r: 0.05, m: 0.3 }), 10, 0.05, -14, { cast: false }); pool.rotation.x = -Math.PI / 2; g.add(pool);
+      const flies = []; for (let k = 0; k < 40; k++) flies.push([glow(g, "#d8ff8a", 0, 0, 0, 0.9), r() * 6.28, (r() - 0.5) * 50, (r() - 0.5) * 40 - 5]);
+      T.animate(g, (t) => { for (const [f, ph, x, z] of flies) f.position.set(x + Math.sin(t * 0.5 + ph) * 2, 2 + Math.sin(t * 0.9 + ph * 2) * 1.5, z + Math.cos(t * 0.4 + ph) * 2); });
+      lamp(g, "#9fd0ff", 40, 10, 6, -14, 30); lamp(g, "#ff8fd8", 30, -8, 3, 4, 24);
+      g.updateMatrixWorld(true);
+    }
+  });
+
+  // ---------------------------------------------------------------- props (T.EXTRA.props[kind](group, o))
+  // bone dragon: a dragon skeleton; o.rise makes the bones fly up from the ground and click together over 2 s
+  X.props.bonedragon = (g, o) => {
+    const bone = M(o.color || "#e9e2cc", { r: 0.7 }), parts = [], eyeM = M("#111", { e: o.eyes || "#7affd8", ei: 3 });
+    const add = (m, x, y, z) => { m.position.set(x, y, z); g.add(m); parts.push([m, m.position.clone(), m.rotation.clone(), parts.length]); return m; };
+    for (let k = 0; k < 14; k++) { const v = add(T.mesh(T.box(0.9, 0.9, 0.9), bone, 0, 0, 0), 0, 4 + Math.sin(k * 0.35) * 0.8, 5 - k * 1.1); v.scale.setScalar(1 - k * 0.04); }
+    for (let k = 0; k < 6; k++) for (const sx of [-1, 1]) { const rb = add(T.mesh(new THREE.TorusGeometry(1.8 - k * 0.15, 0.12, 6, 16, Math.PI), bone, 0, 0, 0), sx * 0.1, 3.6, 3.5 - k * 1.1); rb.rotation.set(0, sx * Math.PI / 2, Math.PI); }
+    for (let k = 0; k < 6; k++) add(T.mesh(T.box(0.7, 0.7, 0.9), bone, 0, 0, 0), 0, 5 + k * 0.9, 5.6 + k * 0.5);
+    const skull = add(T.mesh(T.box(2.0, 1.6, 3.0), bone, 0, 0, 0), 0, 10.6, 8.6); const jaw = add(T.mesh(T.box(1.6, 0.4, 2.6), bone, 0, 0, 0), 0, 9.5, 8.9);
+    for (const sx of [-1, 1]) { const e = add(T.mesh(T.box(0.4, 0.3, 0.1), eyeM, 0, 0, 0), sx * 0.55, 10.9, 10.1); const hn = add(T.mesh(new THREE.ConeGeometry(0.25, 1.8, 5), bone, 0, 0, 0), sx * 0.7, 11.8, 7.6); hn.rotation.x = -0.8; }
+    for (const [sx, sz] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) { add(T.mesh(T.box(0.5, 3, 0.5), bone, 0, 0, 0), sx * 1.6, 2.4, sz * 2.2 + 0.4); add(T.mesh(T.box(0.45, 2.4, 0.45), bone, 0, 0, 0), sx * 1.6, 0.9, sz * 2.2 + 0.9); }
+    for (const sx of [-1, 1]) for (let k = 0; k < 4; k++) { const wb = add(T.mesh(T.box(0.3, 0.3, 4 + k * 0.6), bone, 0, 0, 0), sx * (2.4 + k * 1.3), 6.5 + k * 0.5, 2 - k * 0.6); wb.rotation.y = sx * (0.9 - k * 0.15); }
+    glow(g, o.eyes || "#7affd8", 0, 10.9, 10.4, 2.2);
+    T.animate(g, (t) => {
+      const rise = o.rise ? Math.min(1, Math.max(0, (t - (o.riseT ?? 0)) / 2.0)) : 1;
+      for (const [m, home, rot, i] of parts) { const k = Math.min(1, Math.max(0, rise * 1.6 - (i % 17) / 17 * 0.6)), e = k * k * (3 - 2 * k);
+        const gx = Math.sin(i * 12.9) * 6, gz = Math.cos(i * 7.3) * 6; m.position.set(gx + (home.x - gx) * e, 0.3 + (home.y - 0.3) * e, gz + (home.z - gz) * e);
+        m.rotation.set(rot.x + (1 - e) * i, rot.y + (1 - e) * i * 0.7, rot.z); }
+      jaw.position.y = 9.5 - (o.roar ? 0.4 * Math.max(0, Math.sin(t * 3)) : 0) * rise; });
+  };
+  // a hero statue on a plinth (o.who: "rulewright" holds an open book up; "knight" a sword)
+  X.props.statue = (g, o) => {
+    const st = M(o.color || "#b8b4aa", { r: 0.95 }), base = M("#8a8478", { r: 0.95 }), s = o.big ? 1.8 : 1;
+    box(g, 6 * s, 3 * s, 6 * s, base, 0, 1.5 * s, 0, 0.2); box(g, 7 * s, 0.6 * s, 7 * s, base, 0, 3.2 * s, 0, 0.1);
+    const b = T.group(g, 0, 3.5 * s, 0); b.scale.setScalar(s * 1.6);
+    box(b, 1.6, 2.2, 1.0, st, 0, 3.4, 0, 0.15); box(b, 1.5, 1.9, 0.9, st, 0, 1.2, 0, 0.1); box(b, 1.1, 1.1, 1.1, st, 0, 5.1, 0, 0.2);
+    box(b, 2.6, 2.6, 1.4, st, 0, 1.0, -0.1, 0.3);   // robe
+    const armL = T.group(b, -1.1, 4.3, 0), armR = T.group(b, 1.1, 4.3, 0); box(armL, 0.55, 2, 0.55, st, 0, -0.9, 0, 0.1); box(armR, 0.55, 2, 0.55, st, 0, -0.9, 0, 0.1);
+    if (o.who === "knight") { armR.rotation.x = -0.3; box(armR, 0.2, 3.6, 0.1, st, 0, -2.6, 0.4, 0); }
+    else { armL.rotation.set(-2.6, 0, -0.3); armR.rotation.set(-2.6, 0, 0.3); const bk = T.group(b, 0, 7.4, 0.3); box(bk, 1.4, 0.15, 1.0, st, -0.7, 0, 0, 0.03).rotation.z = 0.25; box(bk, 1.4, 0.15, 1.0, st, 0.7, 0, 0, 0.03).rotation.z = -0.25;
+      if (o.glow !== false) glow(bk, o.glowColor || "#ffd890", 0, 0.6, 0, 4); }
+  };
+  // an army: rows of soldiers (o.rows, o.cols, o.spacing, o.color, o.helmet), facing +z unless o.ry
+  X.props.army = (g, o) => {
+    const rows = o.rows || 12, cols = o.cols || 30, sp = o.spacing || 2.2, pts = [];
+    for (let i = 0; i < rows; i++) for (let j = 0; j < cols; j++) pts.push([(j - cols / 2) * sp + (i % 2) * sp * 0.5, 0, -i * sp, 0]);
+    const f = figures(g, pts, { color: o.color || "#8a929e", helmet: o.helmet !== false, s: o.unit || 1 });
+    // spears
+    const sp2 = new THREE.InstancedMesh(T.box(0.12, 5, 0.12), M("#6b4226"), pts.length), m4 = new THREE.Matrix4();
+    pts.forEach(([x, y, z], i) => { m4.makeTranslation(x + 0.6, 2.5, z + 0.2); sp2.setMatrixAt(i, m4); }); sp2.instanceMatrix.needsUpdate = true; g.add(sp2);
+    if (o.banner !== false) for (let k = 0; k < 4; k++) { const x = (k - 1.5) * cols * sp / 4; box(g, 0.2, 8, 0.2, M("#3a2a1a"), x, 4, -rows * sp / 2, 0); box(g, 2.6, 3.4, 0.1, M(o.flag || "#a3141e"), x + 1.4, 6.6, -rows * sp / 2, 0); }
+  };
+  // a wanted / missing poster on a board (o.text: up to 3 lines; o.title "MISSING"; o.glasses draws two round glasses)
+  X.props.poster = (g, o) => {
+    const c = T.canvas(512, 720), x = c.getContext("2d"); x.fillStyle = "#e8d8b4"; x.fillRect(0, 0, 512, 720); x.strokeStyle = "#6b4a2b"; x.lineWidth = 14; x.strokeRect(10, 10, 492, 700);
+    x.fillStyle = "#3a2410"; x.textAlign = "center"; x.font = "900 96px TownDisplay, sans-serif"; x.fillText(o.title || "MISSING", 256, 130);
+    if (o.glasses !== false) { x.lineWidth = 16; x.strokeStyle = "#2a1a10"; x.beginPath(); x.arc(170, 330, 80, 0, 7); x.stroke(); x.beginPath(); x.arc(342, 330, 80, 0, 7); x.stroke(); x.beginPath(); x.moveTo(250, 330); x.lineTo(262, 330); x.stroke(); }
+    x.font = "900 50px TownDisplay, sans-serif"; (o.text || ["HAVE YOU SEEN", "HER?"]).slice(0, 3).forEach((l, i) => x.fillText(l, 256, 520 + i * 64));
+    box(g, 0.4, 6, 0.4, M("#5a3a1a"), 0, 3, -0.1, 0); const p = T.mesh(T.plane(2.6, 3.65), M("#ffffff", { map: T.tex(c), r: 0.9 }), 0, 4.4, 0.12); g.add(p);
+  };
+  // an airship (o.color)
+  X.props.airship = (g, o) => {
+    const bag = T.mesh(T.sph(1, 18, 12), M(o.color || "#e8d8b4", { r: 0.7 }), 0, 6, 0); bag.scale.set(10, 4, 4); g.add(bag);
+    box(g, 7, 1.6, 2.4, M("#6b4226", { r: 0.8 }), 0, 0.5, 0, 0.2); for (const sx of [-1, 1]) box(g, 0.12, 4, 0.12, M("#3a2a1a"), sx * 3, 2.5, 0, 0);
+    const prop = T.mesh(T.box(0.2, 3, 0.4), M("#3a2a1a"), -11, 6, 0); g.add(prop);
+    T.animate(g, (t) => { prop.rotation.x = t * 20; g.position.y = (o.y ?? 30) + Math.sin(t * 0.7) * 0.8; });
+  };
+  // a banner across the scene with text: o.text, o.color, o.w
+  X.props.banner = (g, o) => {
+    const w = o.w || 14, c = T.canvas(1024, 200), x = c.getContext("2d"); x.fillStyle = o.color || "#5a1c1e"; x.fillRect(0, 0, 1024, 200);
+    x.strokeStyle = o.trim || "#e2b33c"; x.lineWidth = 16; x.strokeRect(8, 8, 1008, 184); x.fillStyle = o.ink || "#f3dfae"; x.textAlign = "center"; x.textBaseline = "middle";
+    let fs = 110; x.font = `900 ${fs}px TownDisplay, sans-serif`; while (x.measureText(o.text || "").width > 940 && fs > 40) { fs -= 6; x.font = `900 ${fs}px TownDisplay, sans-serif`; }
+    x.fillText((o.text || "").toUpperCase(), 512, 104);
+    const b = T.mesh(T.plane(w, w * 200 / 1024), M("#ffffff", { map: T.tex(c), r: 0.9, side: THREE.DoubleSide }), 0, o.h || 9, 0); g.add(b);
+    for (const sx of [-1, 1]) box(g, 0.3, (o.h || 9) + 1, 0.3, M("#3a2a1a"), sx * (w / 2 + 0.2), ((o.h || 9) + 1) / 2, -0.1, 0);
+    T.animate(g, (t) => { b.rotation.x = 0.04 * Math.sin(t * 1.3); });
+  };
+  // the power crystal of the Awakening on its stand (smaller, for any room)
+  X.props.crystal = (g, o) => {
+    const brass = M("#c9a227", { m: 0.8, r: 0.3 }); box(g, 2.4, 0.6, 2.4, brass, 0, 0.3, 0, 0.1); box(g, 0.3, 3, 0.3, brass, 0, 1.8, 0, 0);
+    const c = T.mesh(new THREE.OctahedronGeometry(0.9, 0), M(o.color || "#7fd8ff", { e: o.color || "#3fb7ff", ei: 1.8, r: 0.1 }), 0, 4.2, 0); c.scale.y = 1.6; g.add(c);
+    const rg = T.mesh(new THREE.TorusGeometry(1.7, 0.08, 8, 32), brass, 0, 4.2, 0); g.add(rg); glow(g, o.color || "#7fd8ff", 0, 4.2, 0, 5);
+    T.animate(g, (t) => { c.rotation.y = t; rg.rotation.set(t * 0.7, t * 0.4, 0); });
+  };
+
+  // ---------------------------------------------------------------- effects (T.EXTRA.fx[type](api)); api = {c, s, f, t, P, on, col, tp(who, part, t), light(pos, col, I, dist)}
+  const pool = []; let nP = 0;
+  T.onFrame((c, ph) => { if (ph === "pre") { nP = 0; for (const m of pool) m.visible = false; } });
+  const flat = (tex, col, P, size, rotZ, op = 1, y = 0.06) => {   // a glowing decal on the ground
+    if (nP >= pool.length) { const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ transparent: true, blending: ADD, depthWrite: false })); m.rotation.order = "YXZ"; m.renderOrder = 4; m.frustumCulled = false; T.scene.add(m); pool.push(m); }
+    const m = pool[nP++]; m.visible = true; m.material.map = tex; m.material.color.set(col); m.material.opacity = op; m.position.set(P[0], (P[1] || 0) + y, P[2]); m.rotation.set(-Math.PI / 2, 0, 0); m.rotateZ(rotZ); m.scale.set(size, size, 1); return m;
+  };
+  const upright = (tex, col, P, size, rotZ, op, face) => { const m = flat(tex, col, P, size, rotZ, op, 0); m.rotation.set(0, 0, 0); if (face) m.quaternion.copy(T.cam.quaternion); m.rotateZ(rotZ); return m; };
+  const k01 = (t, a, b) => Math.min(1, Math.max(0, (t - a) / Math.max(1e-4, b - a)));
+  // rune circle under the caster, turning; "size", "color"; with "rise": true a second circle floats up around the body
+  X.fx.circle = ({ t, f, s, on, col, tp, light }) => { if (!on) return; const k = k01(t, f.t0, f.t0 + 0.35), Pp = tp(f.on, "feet", t), sz = 7 * (f.size || 1) * (0.6 + 0.4 * k), cc = col || "#7fd8ff";
+    flat(RUNE, cc, [Pp[0], 0, Pp[2]], sz, t * 0.6, k); flat(RUNE, "#ffffff", [Pp[0], 0, Pp[2]], sz * 0.55, -t * 0.9, 0.6 * k, 0.08);
+    if (f.rise) { const u = (t * 0.5) % 1; flat(RUNE, cc, [Pp[0], u * 4, Pp[2]], sz * (0.7 - 0.2 * u), t, k * (1 - u)); }
+    for (let q = 0; q < 10; q++) { const ph = ((t * 0.8 + T.hash(f.seed, q)) % 1), a = T.hash(q, 7) * 6.28; T.FX.sprite("star", [Pp[0] + Math.cos(a) * sz * 0.4, ph * 3, Pp[2] + Math.sin(a) * sz * 0.4], 0.35, k * (1 - ph), 0, cc); }
+    light([Pp[0], 1.5, Pp[2]], cc, 30 * k, 16); };
+  // ascension: a column of light from the sky with halo rings rising around the character
+  X.fx.ascend = ({ t, f, on, col, tp, light, c }) => { if (!on) return; const k = k01(t, f.t0, f.t0 + 0.4), Pp = tp(f.on, "feet", t), cc = col || "#ffd23f";
+    if (T.FX.column) T.FX.column(t, [Pp[0], 0, Pp[2]], { color: cc, k, h: 60, r: 0.9 * (f.size || 1), seed: f.seed, op: 0.3 });
+    for (let q = 0; q < 3; q++) { const u = ((t - f.t0) * 0.45 + q / 3) % 1; const m = flat(T.FX.ringTex || RUNE, cc, [Pp[0], 1 + u * 14, Pp[2]], (5 + u * 4) * (f.size || 1), 0, k * (1 - u) * 0.9); }
+    light([Pp[0], 6, Pp[2]], cc, 45 * k, 30); };
+  // a relic glowing between the hands: "kind" book | page | stone | cube, "color"
+  X.fx.relic = ({ t, f, on, col, tp, light }) => { if (!on) return; const k = k01(t, f.t0, f.t0 + 0.4), H = tp(f.on, "hand", t), cc = col || "#ffd23f";
+    const P2 = [H[0], H[1] + 0.6 + 0.15 * Math.sin(t * 3), H[2]];
+    if (!X._relic) { X._relic = {}; for (const kind of ["book", "page", "stone", "cube"]) { const g = new THREE.Group(); T.scene.add(g); g.visible = false; X._relic[kind] = g;
+      if (kind === "book") { box(g, 1.2, 0.25, 1.6, M("#7a1f2a"), -0.62, 0, 0, 0.05).rotation.z = 0.3; box(g, 1.2, 0.25, 1.6, M("#7a1f2a"), 0.62, 0, 0, 0.05).rotation.z = -0.3; box(g, 2.0, 0.12, 1.4, M("#fff4d8", { e: "#ffe0a0", ei: 0.6 }), 0, 0.22, 0, 0.02); }
+      else if (kind === "page") { g.add(T.mesh(T.box(1.3, 1.8, 0.04), M("#fff4d8", { e: "#ffe8a0", ei: 0.9 }), 0, 0, 0)); }
+      else if (kind === "stone") { const st = T.mesh(new THREE.OctahedronGeometry(0.7, 0), M("#7fd8ff", { e: "#3fb7ff", ei: 1.6 }), 0, 0, 0); st.scale.y = 1.5; g.add(st); }
+      else { g.add(T.mesh(T.rbox(1.1, 1.1, 1.1, 0.12, 2), M("#ffd23f", { e: "#ffb000", ei: 1.4, m: 0.4, r: 0.3 }), 0, 0, 0)); } } }
+    const g = X._relic[f.kind || "book"] || X._relic.book; g.visible = true; g.position.set(P2[0], P2[1], P2[2]); g.rotation.y = t * 0.8; g.scale.setScalar(0.6 + 0.4 * k);
+    T.FX.sprite("glow", P2, 3.4 * k * (0.9 + 0.1 * Math.sin(t * 8)), 0.9, 0, cc); T.FX.twinkle(t, P2, { n: 8, r: 1.3, h: 1.4, size: 0.3, seed: f.seed, op: k, color: cc });
+    light(P2, cc, 24 * k, 12); };
+  T.onFrame((c, ph) => { if (ph === "pre" && X._relic) for (const k in X._relic) X._relic[k].visible = false; });
+  // Hoodie reads a rule: his glasses flash and the hidden line floats out in golden letters ("text")
+  const ruleTexCache = {};
+  X.fx.readrule = ({ t, f, on, tp, light }) => { if (!on) return; const k = k01(t, f.t0, f.t0 + 0.8), F = tp(f.on, "face", t), cc = f.color || "#ffd23f";
+    if (t - f.t0 < 0.35) { T.FX.sprite("star", [F[0] - 0.35, F[1] + 0.1, F[2] + 0.5], 0.7 * (1 - (t - f.t0) / 0.35), 1, t * 4, "#ffffff"); T.FX.sprite("star", [F[0] + 0.35, F[1] + 0.1, F[2] + 0.5], 0.7 * (1 - (t - f.t0) / 0.35), 1, -t * 4, "#ffffff"); }
+    const key = f.text || "..."; if (!ruleTexCache[key]) { const cv = T.canvas(1024, 160), x = cv.getContext("2d"); let fs = 96; x.font = `italic 900 ${fs}px TownSerif, Georgia, serif`; while (x.measureText(key).width > 960 && fs > 30) { fs -= 4; x.font = `italic 900 ${fs}px TownSerif, Georgia, serif`; } x.textAlign = "center"; x.textBaseline = "middle";
+      x.shadowColor = "#ffb000"; x.shadowBlur = 24; x.fillStyle = "#fff1b0"; x.fillText(key, 512, 80); ruleTexCache[key] = T.tex(cv); }
+    const fv = new THREE.Vector3(F[0], F[1], F[2]), d = fv.distanceTo(T.cam.position) * 0.6, fh = 2 * d * Math.tan(T.cam.fov * Math.PI / 360), fw = fh * T.cam.aspect;
+    const pos = new THREE.Vector3(0, 0.62 - 0.06 * k, 0.5).unproject(T.cam).sub(T.cam.position).normalize().multiplyScalar(d).add(T.cam.position);
+    const w = fw * 0.9 * (f.size || 1), m = upright(ruleTexCache[key], cc, [pos.x, pos.y, pos.z], w, 0, Math.min(1, k * 2), true);
+    const n = Math.max(1, Math.round(key.length * k)); m.scale.set(w, w * 160 / 1024, 1); m.material.depthTest = false; m.renderOrder = 20;
+    light([F[0], F[1] + 2, F[2]], cc, 6 * k, 6); };
+  // earth spikes: rocks burst out of the ground in a line from "on" toward "to" (or around "on")
+  X.fx.rocks = ({ t, f, on, s, tp, c }) => { if (t < f.t0) return; const A0 = tp(f.on, "feet", f.t0), B0 = f.to ? tp(f.to, "feet", f.t0) : [A0[0], 0, A0[2] + 8], n = 9;
+    if (!X._rocks) { X._rocks = []; const rm = M("#7a6a58", { r: 0.95, flat: true }), lava = M("#3a2a20", { e: "#ff5a1f", ei: 1.4, flat: true });
+      for (let i = 0; i < 24; i++) { const m = T.mesh(new THREE.ConeGeometry(0.9, 3, 5), i % 3 ? rm : lava, 0, 0, 0); m.visible = false; T.scene.add(m); X._rocks.push(m); } }
+    const dt = t - f.t0, life = f.dur || 1.6; if (dt > life + 0.6) return;
+    for (let i = 0; i < n; i++) { const u = (i + 1) / n, d = dt - u * 0.35; const m = X._rocks[(i + (f.seed || 0) * n) % 24]; if (d < 0) continue; m.visible = true;
+      const up = Math.min(1, d / 0.12), down = Math.max(0, (dt - life) / 0.6), hgt = (2 + 2.5 * T.hash(i, f.seed)) * (f.size || 1);
+      m.position.set(A0[0] + (B0[0] - A0[0]) * u + (T.hash(i, 3) - 0.5) * 1.6, -hgt / 2 + hgt * up * (1 - down) * 0.95, A0[2] + (B0[2] - A0[2]) * u + (T.hash(i, 5) - 0.5) * 1.6);
+      m.scale.set(1, hgt / 3, 1); m.rotation.set((T.hash(i, 7) - 0.5) * 0.5, i, (T.hash(i, 9) - 0.5) * 0.5);
+      if (d < 0.1) T.FX.burst(t, f.t0 + u * 0.35, [m.position.x, 0.5, m.position.z], { tex: "puff", n: 4, speed: 3, up: 2, life: 0.6, size: 1.4, seed: i, color: "#c8b898" }); }
+    if (dt < 0.4) c.shake && c.shake(0.15); };
+  T.onFrame((c, ph) => { if (ph === "pre" && X._rocks) for (const m of X._rocks) m.visible = false; });
+  // dark orb: a black sphere with a purple rim and crackling purple lightning, growing over "on"'s hand (or at "at")
+  X.fx.darkorb = ({ t, f, on, tp, light, c }) => { if (!on) return; const k = k01(t, f.t0, f.t0 + 0.8), H = tp(f.on, f.part || "above", t), cc = col0(f.color, "#9b5cff");
+    const P2 = [H[0], H[1] + 1.2 * (f.size || 1) * k, H[2]], r = 1.1 * (f.size || 1) * k;
+    if (!X._orb) { X._orb = T.mesh(T.sph(1, 24, 16), new THREE.MeshBasicMaterial({ color: "#05020a" }), 0, 0, 0); X._orb.renderOrder = 3; T.scene.add(X._orb); }
+    X._orb.visible = true; X._orb.position.set(P2[0], P2[1], P2[2]); X._orb.scale.setScalar(r);
+    T.FX.sprite("glow", P2, r * 3.2, 0.9, 0, cc); T.FX.sprite("glow", P2, r * 2.2, 0.6, 0, "#ff4dff");
+    if (T.FX.bolt) for (let q = 0; q < 3; q++) { const a = Math.floor(t * 10) * 1.7 + q * 2.1; T.FX.bolt(t, [P2[0] + Math.cos(a) * r, P2[1] + Math.sin(a * 1.3) * r, P2[2] + Math.sin(a) * r], [P2[0] + Math.cos(a) * r * 2.4, P2[1] + Math.sin(a * 1.3) * r * 2.2, P2[2] + Math.sin(a) * r * 2.4], { color: cc, n: 5, jit: 0.5, branches: 0, w: 0.3 }); }
+    light(P2, cc, 18 * k, 14); c.post({ bloom: 1.0 }); };
+  const col0 = (a, b) => a || b;
+  T.onFrame((c, ph) => { if (ph === "pre" && X._orb) X._orb.visible = false; });
+  // breath of fire (or "color" for green poison / ice): a cone of fire from a creature's mouth ("on": "prop:<id>") or a character, toward "to"
+  X.fx.breath = ({ t, f, on, tp, light, c }) => { if (!on) return; const k = k01(t, f.t0, f.t0 + 0.25), A0 = tp(f.on, f.part || "mouth", t), B0 = f.to ? tp(f.to, "body", t) : [A0[0], 0.5, A0[2] + 14], cc = f.color || "#ff7a1a";
+    const d = [B0[0] - A0[0], B0[1] - A0[1], B0[2] - A0[2]];
+    for (let q = 0; q < 26; q++) { const u = ((t * 2.2 + T.hash(q, f.seed)) % 1) * k, sp = 0.4 + u * 3.2 * (f.size || 1);
+      T.FX.sprite("fire", [A0[0] + d[0] * u + (T.hash(q, 3) - 0.5) * sp, A0[1] + d[1] * u + (T.hash(q, 5) - 0.5) * sp, A0[2] + d[2] * u + (T.hash(q, 7) - 0.5) * sp], (1 + u * 4) * (f.size || 1), (1 - u * 0.6), q, cc); }
+    if (T.FX.beam) T.FX.beam(t, A0, [A0[0] + d[0] * k, A0[1] + d[1] * k, A0[2] + d[2] * k], { color: cc, size: 0.6 * (f.size || 1), op: 0.7 });
+    light([A0[0] + d[0] * 0.5, A0[1] + d[1] * 0.5, A0[2] + d[2] * 0.5], cc, 90 * k, 40); c.shake && c.shake(0.05); };
+  // a dropped object: "item" hat | bread | book | cup falls from "on"'s hand and bounces
+  X.fx.drop = ({ t, f, on, tp }) => { if (t < f.t0 || t > f.t0 + 2.5) return; const H = tp(f.on, "hand", f.t0), dt = t - f.t0;
+    if (!X._drop) { X._drop = {}; const mk = (kind, m) => { m.visible = false; T.scene.add(m); X._drop[kind] = m; };
+      mk("hat", (() => { const g = new THREE.Group(); g.add(T.mesh(T.cyl(0.7, 0.7, 0.08, 16), M("#2a2a3a"), 0, 0, 0)); g.add(T.mesh(T.cyl(0.45, 0.45, 0.6, 16), M("#2a2a3a"), 0, 0.3, 0)); return g; })());
+      mk("bread", T.mesh(T.sph(0.45, 10, 8), M("#c98a3a", { r: 0.8 }), 0, 0, 0)); mk("book", T.mesh(T.box(0.8, 0.2, 1.0), M("#7a1f2a"), 0, 0, 0)); mk("cup", T.mesh(T.cyl(0.25, 0.2, 0.45, 10), M("#e8e8e8"), 0, 0, 0)); }
+    const m = X._drop[f.item || "bread"] || X._drop.bread; m.visible = true; const g = 18, y0 = H[1]; let y, tt = dt; const tHit = Math.sqrt(2 * y0 / g);
+    if (tt < tHit) y = y0 - 0.5 * g * tt * tt; else { const v = g * tHit * 0.35, t2 = tt - tHit; y = Math.max(0.2, v * t2 - 0.5 * g * t2 * t2) + 0.2; }
+    m.position.set(H[0] + dt * 0.6, y, H[2] + dt * 0.4); m.rotation.set(dt * 6, dt * 3, 0); };
+  T.onFrame((c, ph) => { if (ph === "pre" && X._drop) for (const k in X._drop) X._drop[k].visible = false; });
+  // shock: anime speed lines + quick white flash + camera kick, for a comic or dramatic reaction (no colour inversion)
+  X.fx.shock = ({ t, f, s, tp, c }) => { const dt = t - f.t0; if (dt < 0 || dt > (f.dur || 0.7)) return; const B0 = f.on ? tp(f.on, "face", t) : null;
+    if (B0) { const v = new THREE.Vector3(B0[0], B0[1], B0[2]).project(T.cam); T.post.uniforms.impactPos.value.set(v.x * 0.5 + 0.5, v.y * 0.5 + 0.5); } else T.post.uniforms.impactPos.value.set(0.5, 0.6);
+    T.post.uniforms.impactMode.value = 4; c.post({ impact: 1 - dt / (f.dur || 0.7), flash: dt < 0.08 ? 0.22 : 0 }); c.shake && c.shake(0.18 * (1 - dt / (f.dur || 0.7))); };
+  // ambient air for a whole shot: "kind" embers | petals | fireflies | sparkles | snow | ash around the camera's view
+  X.fx.air = ({ t, f, s }) => { const kind = f.kind || "embers", n = f.n || 46, cp = T.cam.position, fw = new THREE.Vector3(); T.cam.getWorldDirection(fw);
+    const spec = { embers: ["glow", "#ff8a2a", 0.35, 1.2, 0.8], petals: ["heart", "#ff9fc8", 0.35, -0.6, 0.6], fireflies: ["glow", "#d8ff8a", 0.45, 0.2, 0.6], sparkles: ["star", "#fff1b0", 0.35, 0.3, 0.4], snow: ["glow", "#ffffff", 0.25, -1.0, 0.3], ash: ["puff", "#8a8a8a", 0.3, -0.4, 0.5] }[kind] || ["glow", "#ff8a2a", 0.35, 1, 0.8];
+    for (let q = 0; q < n; q++) { const h1 = T.hash(q, 11), h2 = T.hash(q, 23), h3 = T.hash(q, 37), D = 4 + h1 * 22;
+      const C = [cp.x + fw.x * D, cp.y + fw.y * D, cp.z + fw.z * D], span = D * 0.8, ph = ((t * 0.08 * (0.5 + h2) + h3) % 1);
+      const y = C[1] + (ph - 0.5) * span * Math.sign(spec[3] || 1) * 1.4;
+      T.FX.sprite(spec[0], [C[0] + (h2 - 0.5) * span + Math.sin(t * spec[4] + q) * 0.8, y, C[2] + (h3 - 0.5) * span], spec[2] * (0.6 + h1), 0.85 * Math.sin(Math.PI * ph) * (f.op ?? 1), t * (q % 3), f.color || spec[1]); } };
+  X.FX_TYPES = Object.keys(X.fx);
+
+  // ---------------------------------------------------------------- on-screen titles (shot "hud": [...]) drawn over the film
+  // { "type": "counter", "at": "word", "from": 0, "to": 1340, "label": "MAGIC POWER", "title": "RANK F", "color": "#ffd23f" }
+  // { "type": "spell", "at": "word", "text": "Ignis... surge!" }           golden serif letters that light up one by one
+  // { "type": "versus", "left": "HOODIE (F)", "right": "ROOK (B)" }        duel board on top
+  // { "type": "chapter", "text": "THREE WEEKS EARLIER" }                  cold-open / time-jump card
+  // { "type": "end", "title": "PART 2", "sub": "THE PIGEON" }             end card ("TO BE CONTINUED")
+  let hud = null;
+  T.hud = { items: [] };
+  function hudSetup() {
+    const cv = T.canvas(1080, 1920), tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace || tex.colorSpace;
+    const mat = new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthTest: false, depthWrite: false, toneMapped: false });
+    const sc = new THREE.Scene(), q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), mat); q.frustumCulled = false; sc.add(q);
+    hud = { cv, x: cv.getContext("2d"), tex, sc };
+  }
+  const ease = (k) => 1 - Math.pow(1 - Math.min(1, Math.max(0, k)), 3);
+  function glowText(x, text, X0, Y0, size, fill, glowC, font = "TownDisplay, sans-serif", weight = "900", op = 1) {
+    x.save(); x.globalAlpha = op; x.font = `${weight} ${size}px ${font}`; x.textAlign = "center"; x.textBaseline = "middle";
+    x.shadowColor = glowC; x.shadowBlur = size * 0.45; x.lineWidth = size * 0.1; x.strokeStyle = "rgba(40,20,0,0.9)"; x.strokeText(text, X0, Y0); x.fillStyle = fill; x.fillText(text, X0, Y0); x.shadowBlur = size * 0.2; x.fillText(text, X0, Y0); x.restore();
+  }
+  function fmt(n) { return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  T.hudDraw = (time) => {
+    const items = T.hud.items.filter((h) => time >= h.t0 && time < h.t1);
+    if (!items.length) return false;
+    if (!hud) hudSetup(); const x = hud.x; x.clearRect(0, 0, 1080, 1920);
+    for (const h of items) { const dt = time - h.t0, life = h.t1 - h.t0, out = 1 - ease((time - (h.t1 - 0.25)) / 0.25), inn = ease(dt / 0.3), op = Math.min(inn, out);
+      if (h.type === "counter") { const k = ease(dt / (h.dur || 1.6)), v = (h.from || 0) + ((h.to || 0) - (h.from || 0)) * k, pop = 1 + 0.25 * Math.max(0, 1 - Math.abs(dt - (h.dur || 1.6)) * 5);
+        if (h.title) glowText(x, h.title, 540, 300, 110, "#ffe9a0", h.color || "#ffb000", undefined, "900", op);
+        glowText(x, fmt(v), 540, 470, 210 * pop, "#ffffff", h.color || "#ff9a1a", undefined, "900", op);
+        if (h.label) glowText(x, h.label, 540, 610, 52, "#ffe8c0", "#000000", undefined, "900", op); }
+      else if (h.type === "spell") { const txt = h.text || "", n = Math.min(txt.length, Math.floor(dt / Math.max(0.04, (h.dur || 1.0) / Math.max(1, txt.length)))), show = txt.slice(0, n + 1);
+        x.save(); x.font = `italic 900 ${h.size || 96}px TownSerif, Georgia, serif`; const wFull = x.measureText(txt).width; x.restore();
+        x.save(); x.font = `italic 900 ${h.size || 96}px TownSerif, Georgia, serif`; x.textAlign = "left"; x.textBaseline = "middle"; x.globalAlpha = op;
+        const X0 = 540 - wFull / 2, Y0 = h.y || 330; x.shadowColor = h.color || "#ff9a1a"; x.shadowBlur = 40; x.fillStyle = "#ffe9a0"; x.lineWidth = 8; x.strokeStyle = "rgba(60,20,0,0.85)";
+        x.strokeText(show, X0, Y0); x.fillText(show, X0, Y0); x.shadowBlur = 12; x.fillText(show, X0, Y0); x.restore(); }
+      else if (h.type === "versus") { const k = ease(dt / 0.35); x.save(); x.globalAlpha = op; x.fillStyle = "rgba(14,16,32,0.9)"; x.fillRect(0, 150 - 90 * (1 - k), 1080, 130); x.fillStyle = h.color || "#e2b33c"; x.fillRect(0, 276 - 90 * (1 - k), 1080, 10);
+        x.font = "900 62px TownDisplay, sans-serif"; x.textBaseline = "middle"; x.fillStyle = "#ffffff"; x.textAlign = "right"; x.fillText(h.left || "", 470, 216 - 90 * (1 - k)); x.textAlign = "left"; x.fillText(h.right || "", 610, 216 - 90 * (1 - k));
+        x.textAlign = "center"; x.fillStyle = h.color || "#e2b33c"; x.font = "900 56px TownDisplay, sans-serif"; x.fillText("VS", 540, 216 - 90 * (1 - k)); x.restore(); }
+      else if (h.type === "chapter") { x.save(); x.globalAlpha = op * 0.55; x.fillStyle = "#000"; x.fillRect(0, 0, 1080, 1920); x.restore(); glowText(x, h.text || "", 540, 900, h.size || 86, "#ffffff", "#ffffff", undefined, "900", op); }
+      else if (h.type === "end") { x.save(); x.globalAlpha = op * 0.6; x.fillStyle = "#000"; x.fillRect(0, 0, 1080, 1920); x.restore();
+        glowText(x, h.top || "TO BE CONTINUED", 540, 820, 66, "#ffffff", "#ffffff", undefined, "900", op);
+        glowText(x, h.title || "PART 2", 540, 960, 170 * (1 + 0.15 * Math.max(0, 1 - dt * 4)), "#ffd23f", h.color || "#ff9a00", undefined, "900", op);
+        if (h.sub) glowText(x, h.sub, 540, 1090, 84, "#ffd23f", h.color || "#ff9a00", undefined, "900", op); } }
+    hud.tex.needsUpdate = true; return true;
+  };
+  T.hudRender = (time) => { if (!T.hudDraw(time)) return; const R = T.R; R.setRenderTarget(null); const a = R.autoClear; R.autoClear = false; R.render(hud.sc, T.postCam); R.autoClear = a; };
+})();

@@ -244,6 +244,7 @@
             float lines = step(0.82, fract(a * 9.0 + h(vec2(floor(a * 18.0), seed)) * 3.0)) * smoothstep(0.08, 0.35, r);
             neg = mix(neg, vec3(0.0), lines * (1.0 - ink) * 0.9);
             neg = mix(neg, vec3(1.0), lines * ink * 0.9);
+            if (impactMode > 3.5) neg = mix(c * 1.08, vec3(1.0), lines * 0.85);   // mode 4: colours kept, white speed lines (comic shock)
             c = mix(c, neg, impact);
           }
           if (bars > 0.0 && (vUv.y < bars || vUv.y > 1.0 - bars)) c = vec3(0.0);       // cinema bars
@@ -311,6 +312,7 @@
     if (!T.HEADLESS) try {
       const ff = new FontFace("TownDisplay", "url(assets/fonts/InterDisplay-Black.otf)", { weight: "900" });
       await ff.load(); document.fonts.add(ff);
+      try { const fs = new FontFace("TownSerif", "url(assets/fonts/CrimsonText-BoldItalic.ttf)", { weight: "900", style: "italic" }); await fs.load(); document.fonts.add(fs); } catch (e) { console.warn("serif font", e); }
     } catch (e) { console.warn("font", e); }
     for (const fn of T._builders) fn(T);
     T._resolveShots();
@@ -490,5 +492,6 @@
     if (T.bloomPass && T.post.uniforms.bloom.value > 0) T.bloomPass();
     T.R.setRenderTarget(null);
     T.R.render(T.postScene, T.postCam);
+    if (T.hudRender) T.hudRender(time);   // on-screen titles (t_extra.js)
   };
 })();

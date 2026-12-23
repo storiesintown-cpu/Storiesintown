@@ -296,6 +296,11 @@
         if (e === "mantle") { const L = b.torH + b.legH * 0.85, m = T.mesh(T.rbox(b.torW * 1.25, L, 0.12, 0.05), T.mat(spec.capeColor || "#5a1f8a", { r: 0.8 }), 0, b.torH - L / 2 + 0.1, -b.torD / 2 - 0.16); m.rotation.x = 0.08; this.body.add(m);
           const col = T.mesh(T.rbox(b.torW * 1.3, 0.5, b.torD + 0.3, 0.1), T.mat(spec.capeAcc || spec.capeColor || "#5a1f8a", { r: 0.7 }), 0, b.torH - 0.05, -0.05); this.body.add(col); this.mantle = m; }
         if (e === "pauldrons") for (const sx of [1, -1]) { const m = T.mesh(T.rbox(b.armW + 0.4, 0.55, (b.armD || b.armW) + 0.4, 0.18), T.mat(spec.metalColor || "#c9ced8", { r: 0.35, m: 0.6 }), sx * (b.torW / 2 + b.armW / 2 + 0.03), b.torH + 0.05, 0); this.body.add(m); }
+        if (e === "glowtrim") {   // glowing rune trims on the armour (spec.glow = colour): belt, collar, a line down the chest, shoulder edges
+          const gm = T.mat("#ffffff", { e: spec.glow || "#7fd8ff", ei: 2.2, r: 0.3 }), z = b.torD / 2 + 0.03;
+          this.body.add(T.mesh(T.box(b.torW + 0.06, 0.1, b.torD + 0.06), gm, 0, 0.18, 0)); this.body.add(T.mesh(T.box(b.torW * 0.7, 0.08, 0.04), gm, 0, b.torH - 0.12, z));
+          this.body.add(T.mesh(T.box(0.08, b.torH * 0.62, 0.04), gm, 0, b.torH * 0.5, z));
+          for (const sx of [1, -1]) this.body.add(T.mesh(T.box(b.armW + 0.46, 0.07, (b.armD || b.armW) + 0.46), gm, sx * (b.torW / 2 + b.armW / 2 + 0.03), b.torH - 0.2, 0)); }
         if (e === "mask") { const m = T.mesh(T.rbox(this.b.head + 0.06, this.b.head * 0.26, 0.08, 0.03), T.mat(spec.maskColor || "#1a1a22", { r: 0.5 }), 0, this.b.head * 0.56, this.b.head / 2 + 0.03); this.neck.add(m); }
         if (e === "goggles") { const H = this.b.head, gm = T.mat("#6b4a2a", { r: 0.6 }), lm = T.mat("#7fe0ff", { e: "#3fb8ff", ei: 0.6, r: 0.2 });
           const band = T.mesh(T.rbox(H + 0.1, 0.16, H + 0.1, 0.05), gm, 0, H * 0.86, 0); this.neck.add(band);
