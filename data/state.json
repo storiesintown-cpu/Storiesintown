@@ -241,6 +241,12 @@
         1
       ],
       "discarded": false
+    },
+    "S0044": {
+      "published": [
+        1
+      ],
+      "discarded": false
     }
   },
   "pending": [
@@ -267,39 +273,27 @@
       "clean": true,
       "thumb_t": 12.3,
       "impacts": null
-    },
-    {
-      "vid": "S0044_p1",
-      "story": "S0044",
-      "part": 1,
-      "seed": 0,
-      "message_id": 295,
-      "title": "In this town, every lie brings the scarecrow one step closer",
-      "created": "2026-12-23T10:31:12+00:00",
-      "clean": true,
-      "thumb_t": 11.55,
-      "impacts": null
     }
   ],
   "produced": {
-    "2026-12-20": 8,
-    "2026-12-23": 1,
-    "2026-12-09": 4,
-    "2026-12-15": 3,
-    "2026-12-21": 3,
-    "2026-12-08": 2,
-    "2026-12-11": 3,
-    "2026-12-16": 3,
-    "2026-12-22": 3,
-    "2026-12-13": 3,
     "2026-12-18": 3,
-    "2026-12-17": 3,
-    "2026-12-10": 4,
-    "2026-12-12": 3,
+    "2026-12-15": 3,
+    "2026-12-08": 2,
+    "2026-12-23": 1,
+    "2026-12-16": 3,
     "2026-12-19": 4,
-    "2026-12-14": 3
+    "2026-12-13": 3,
+    "2026-12-11": 3,
+    "2026-12-17": 3,
+    "2026-12-20": 8,
+    "2026-12-22": 3,
+    "2026-12-10": 4,
+    "2026-12-14": 3,
+    "2026-12-12": 3,
+    "2026-12-21": 3,
+    "2026-12-09": 4
   },
-  "telegram_offset": 444748016,
+  "telegram_offset": 444748017,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -1650,6 +1644,34 @@
       "t": "2026-12-23T10:31:12+00:00",
       "event": "produced",
       "vid": "S0044_p1"
+    },
+    {
+      "t": "2026-12-23T14:13:27+00:00",
+      "event": "published",
+      "vid": "S0044_p1",
+      "res": {
+        "youtube": {
+          "id": "2avBihAa53M",
+          "url": "https://youtube.com/shorts/2avBihAa53M",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18118709588580306",
+          "url": "https://www.instagram.com/reel/DhSz_tEgjqd/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7722501955968911382",
+          "url": "",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX"
+        }
+      }
     }
   ],
   "slot_runs": {
