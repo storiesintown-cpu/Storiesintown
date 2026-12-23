@@ -47,13 +47,20 @@ Use the kit's 12 beats (`references/story.md`), shortened to fit one minute per 
 - **2-part series:** part 1 = beats 1–7, ending on the problem as a cliffhanger. Part 2 = recap + beats 8–12.
 - **3-part series:** part 1 = beats 1–6 plus the start of 7, ending on a cliffhanger. Part 2 = recap + beats 7–9,
   ending on a new cliffhanger. Part 3 = recap + beats 10–12.
+- **4-part series:** part 1 = beats 1–5 (cliffhanger), part 2 = recap + beats 6–7 (a setback), part 3 = recap +
+  beats 8–9 (the worst moment), part 4 = recap + beats 10–12.
+- **5-part series:** a mini-arc: part 1 = beats 1–5, part 2 = beats 6–7, part 3 = a side complication or a second
+  location that raises the stakes (new character or creature), part 4 = beats 8–9, part 5 = beats 10–12. Every part
+  still has its own small win or reveal and ends on a hook: a 5-part story must never feel stretched.
+- Pattern (after the pilot): 3-3-2-4-1-3-5-1-2 parts, then again. Long series (4–5 parts) carry the saga's big
+  moments; the single stories are light standalone episodes.
 
 ## Series rules
 
-- **Recap:** parts 2 and 3 open with one paragraph that starts "Previously, in this town," (mood `flashback`,
+- **Recap:** every part after the first opens with one paragraph that starts "Previously, in this town," (mood `flashback`,
   10–20 words) and 2–4 shots with `"look": "flashback"` that show the key moments again.
 - **Comment call:** every part that is not the last ends with this exact paragraph (mood `ending`):
-  `"Want part two? Comment part two!"` (or "part three"). Add `["part two", "PART 2"]` (or three / 3) to `captionMerge`.
+  `"Want part two? Comment part two!"` (or "part three", "part four", "part five": the NEXT part's number). Add `["part two", "PART 2"]` (or three / 3, four / 4, five / 5) to `captionMerge`.
   Its shot: the hero close to camera, `do: "point"`, `face: "grin"`.
 - The last part of a series and single stories end with the button joke and the paragraph mood `ending`.
 - Same cast, places and character colours in every part of a series.

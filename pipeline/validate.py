@@ -13,7 +13,7 @@ CROWD = set(ACTIONS) | {"none"}
 def words(part):
     return sum(len(b.get("line", "").split()) for b in part["beats"])
 
-NUM = {2: "two", 3: "three"}
+NUM = {2: "two", 3: "three", 4: "four", 5: "five"}
 
 def check_kit(story, deep=False, fix=False):
     err = []
@@ -25,7 +25,7 @@ def check_kit(story, deep=False, fix=False):
         err.append("hashtags: 3-8 topic tags starting with #")
     if not _hook(story.get("rule", "")): err.append("rule must start with 'In this town, ...' (or 'In this kingdom, ...', 'At this academy, ...')")
     parts = story.get("parts", [])
-    if len(parts) not in (1, 2, 3): err.append("a story has 1, 2 or 3 parts")
+    if len(parts) not in (1, 2, 3, 4, 5): err.append("a story has 1 to 5 parts")
     for i, p in enumerate(parts, 1):
         tag = f"part {i}"
         if p.get("part") != i or p.get("parts") != len(parts): err.append(f"{tag}: part/parts numbering")
@@ -72,7 +72,7 @@ def check(story, deep=False, fix=False):
     if not (3 <= len(tags) <= 8 and all(isinstance(t, str) and t.startswith("#") for t in tags)):
         err.append("hashtags: 3-8 topic tags starting with #")
     parts = story.get("parts", [])
-    if len(parts) not in (1, 2, 3): err.append("a story has 1, 2 or 3 parts")
+    if len(parts) not in (1, 2, 3, 4, 5): err.append("a story has 1 to 5 parts")
     if not _hook(story.get("rule", "")): err.append("rule must start with 'In this town, ...' (or 'In this kingdom, ...', 'At this academy, ...')")
     for i, p in enumerate(parts, 1):
         tag = f"part {i}"

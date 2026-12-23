@@ -1,4 +1,4 @@
-"""Story pattern 1-1-3-1-1-2 and the order in which parts are produced.
+"""Story pattern (config.json "pattern": 3-3-2-4-1-3-5-1-2 after the pilot) and the order in which parts are produced.
 
 Each story is written whole (all its parts at once, so the series stays consistent);
 parts are produced and published in order, one at a time.
@@ -9,11 +9,11 @@ from . import common as C
 def slot_sizes(n, cfg=None, pl=None):
     """Sizes (number of parts) of the next n stories to write, following the pattern."""
     cfg = cfg or C.config(); pl = pl or C.plan()
-    pat = cfg.get("pattern", [1, 1, 3, 1, 1, 2]); pos = pl.get("pattern_pos", 0)
+    pat = cfg.get("pattern", [3, 3, 2, 4, 1, 3, 5, 1, 2]); pos = pl.get("pattern_pos", 0)
     return [pat[(pos + i) % len(pat)] for i in range(n)]
 
 def advance(pl, cfg=None):
-    cfg = cfg or C.config(); pat = cfg.get("pattern", [1, 1, 3, 1, 1, 2])
+    cfg = cfg or C.config(); pat = cfg.get("pattern", [3, 3, 2, 4, 1, 3, 5, 1, 2])
     pl["pattern_pos"] = (pl.get("pattern_pos", 0) + 1) % len(pat)
     pl["next_story_num"] = pl.get("next_story_num", 1) + 1
     return pl

@@ -25,7 +25,7 @@ PART:
   "cast": {"hero": "me", "a": "grandma", "b": "cop"},
   "setting": {"time": "day|sunset|night", "weather": "clear|rain|snow", "location": "street|park"},
   "mood": "upbeat|mystery|chill|tense",
-  "recap": ["only for parts 2 and 3: 1–2 short narrator lines summing up what happened"],
+  "recap": ["only for parts 2 and later: 1–2 short narrator lines summing up what happened"],
   "beats": [ BEAT, ... ]
 }
 ```

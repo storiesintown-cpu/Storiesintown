@@ -1,4 +1,4 @@
-"""Writes new stories following the 1-1-3-1-1-2 pattern.
+"""Writes new stories following the pattern in config.json (3-3-2-4-1-3-5-1-2 after the pilot).
 
 Two ways to use it:
   python -m pipeline.writer --brief 7    -> prints what the next 7 stories must be (for a Claude scheduled task)
