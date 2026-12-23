@@ -7,7 +7,17 @@ API = "https://api.telegram.org/bot{token}/{method}"
 def _call(method, files=None, **params):
     url = API.format(token=os.environ["TELEGRAM_BOT_TOKEN"].strip(), method=method)
     data = {k: (json.dumps(v) if isinstance(v, (dict, list)) else v) for k, v in params.items() if v is not None}
-    r = requests.post(url, data=data, files=files, timeout=300)
+    import time
+    for k in range(4):   # Telegram sometimes drops the connection ("Connection reset by peer"): try again, then give up
+        try:
+            for f in (files or {}).values():
+                fo = f[1] if isinstance(f, tuple) else f
+                if hasattr(fo, "seek"): fo.seek(0)
+            r = requests.post(url, data=data, files=files, timeout=300)
+            break
+        except (requests.ConnectionError, requests.Timeout) as e:
+            if k == 3: raise
+            print(f"telegram {method}: {e}, retry {k + 1}"); time.sleep(3 * (k + 1))
     j = r.json()
     if not j.get("ok"): raise RuntimeError(f"telegram {method}: {j}")
     return j["result"]
