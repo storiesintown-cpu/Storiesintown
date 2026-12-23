@@ -1,0 +1,2923 @@
+{
+  "id": "S0054",
+  "engine": "kit",
+  "rule": "At this academy, if you return a library book late, it comes looking for you.",
+  "title": "At this academy, late library books come for you",
+  "description": "My library book was fourteen days late, so it came for me at midnight with forty friends. The ghost in the library had been waiting even longer.",
+  "hashtags": [
+    "#library",
+    "#ghost",
+    "#magicschool",
+    "#books",
+    "#fantasy",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 2,
+      "story": {
+        "title": "At this academy, late library books come for you",
+        "rule": "At this academy, if you return a library book late, it comes looking for you.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "mira": {
+            "build": "kid",
+            "shirt": "#f4f4f4",
+            "front": "dress",
+            "frontAcc": "#4cd17a",
+            "pants": "#2e8b57",
+            "shoes": "#ffffff",
+            "skin": "#ffdbac",
+            "hair": "pony",
+            "hairColor": "#c0392b",
+            "extras": [
+              "cape"
+            ],
+            "capeColor": "#4cd17a"
+          },
+          "librarian": {
+            "build": "tall",
+            "shirt": "#5a3a6a",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#3a2a4a",
+            "shoes": "#1a1020",
+            "skin": "#f5d0b0",
+            "hair": "bun",
+            "hairColor": "#2a1a10",
+            "faceStyle": {
+              "glasses": "#111111"
+            },
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#3a2a4a"
+          }
+        },
+        "voices": {
+          "mira": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "rate": 6,
+            "pitch": 8
+          },
+          "ghost": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-6Hz",
+            "rate": "-8%"
+          },
+          "librarian": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "Fourteen days",
+            "14 days"
+          ],
+          [
+            "fourteen days",
+            "14 days"
+          ],
+          [
+            "one hundred years",
+            "100 years"
+          ],
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "At this academy, if you return a library book late, it comes looking for you.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "One day late? It taps on your window. Three days? It follows you to class and sits on your head.",
+            "mood": "playful"
+          },
+          {
+            "text": "A week late, it bites. Gently. Mostly on the nose.",
+            "mood": "playful"
+          },
+          {
+            "text": "Legend says a student once kept a book for one hundred years. The book is still out there, looking for him.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So everyone here returns books early. Some students return them before even reading them.",
+            "mood": "playful"
+          },
+          {
+            "text": "And me? I borrowed Easy Spells for Beginners. Fourteen days ago. It wasn't easy.",
+            "mood": "light"
+          },
+          {
+            "text": "My best friend Mira, the best healer in our year, counted on her fingers and went very pale.",
+            "mood": "light"
+          },
+          {
+            "text": "Fourteen days? Hoodie, they send the whole shelf.",
+            "mood": "light",
+            "speaker": "mira",
+            "emotion": "scared"
+          },
+          {
+            "text": "Mira. It's just a book.",
+            "mood": "light",
+            "speaker": "me",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "That night, at midnight, something knocked on my window. Then something else. Then forty somethings.",
+            "mood": "night"
+          },
+          {
+            "text": "Books. Flapping like bats, pages snapping. Easy Spells flew in front, and it looked furious. For a book.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Okay, okay. I'm returning you.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "So we ran through the dark academy, with a cloud of angry books behind us and Mira healing my bitten ear.",
+            "mood": "chaos"
+          },
+          {
+            "text": "The library doors were open. The candles were out. And in front of the forbidden shelf, something was floating.",
+            "mood": "night"
+          },
+          {
+            "text": "A ghost. A real one. Holding a library card.",
+            "mood": "hush"
+          },
+          {
+            "text": "You are fourteen days late.",
+            "mood": "hush",
+            "speaker": "ghost",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "library",
+          "cast": [
+            {
+              "who": "librarian",
+              "at": "center",
+              "face": "smug",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "librarian"
+            }
+          ],
+          "cam": {
+            "opener": "pov"
+          },
+          "id": "s01"
+        },
+        {
+          "at": "return a library book",
+          "place": "library",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "worried",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "folk1"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s02"
+        },
+        {
+          "at": "comes looking for you",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                0,
+                0
+              ],
+              "y": 3,
+              "ry": 20,
+              "id": "b1",
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "looking",
+              "on": "prop:b1",
+              "amount": 1.2,
+              "dur": 1
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:b1"
+          },
+          "id": "s03"
+        },
+        {
+          "at": "One day late",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "desk",
+              "face": "worried",
+              "do": "look",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                3,
+                -1
+              ],
+              "y": 3.6,
+              "ry": 30
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sfx": [
+            {
+              "at": "taps",
+              "s": "knock"
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "Three days",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                2.4,
+                0
+              ],
+              "y": 3.6,
+              "ry": 10
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s05"
+        },
+        {
+          "at": "sits on your head",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                0,
+                0.2
+              ],
+              "y": 5.6,
+              "ry": 0,
+              "id": "b2"
+            }
+          ],
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "head",
+              "on": "folk3",
+              "text": "SIGH"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s06"
+        },
+        {
+          "at": "A week late",
+          "place": "library",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                2.2,
+                0.5
+              ],
+              "y": 3.4,
+              "ry": -20
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "bites",
+              "amount": 0.4
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s07"
+        },
+        {
+          "at": "Mostly on the nose",
+          "place": "library",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "cry",
+              "do": "hurt"
+            }
+          ],
+          "fx": [
+            {
+              "type": "exclaim",
+              "at": "nose",
+              "on": "folk4"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s08"
+        },
+        {
+          "at": "Legend says",
+          "place": "library",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "center",
+              "face": "smug",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "folk5"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "look": "flashback",
+          "id": "s09"
+        },
+        {
+          "at": "one hundred years",
+          "place": "library",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "center",
+              "face": "grin",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "folk5"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "hundred",
+              "on": "folk5",
+              "text": "100 YEARS LATE"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "look": "flashback",
+          "id": "s10"
+        },
+        {
+          "at": "still out there",
+          "place": "forest",
+          "cast": [],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                0,
+                -2
+              ],
+              "y": 4,
+              "ry": 30,
+              "id": "b3",
+              "key": true
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:b3"
+          },
+          "sky": "night",
+          "look": "flashback",
+          "id": "s11"
+        },
+        {
+          "at": "So everyone here returns",
+          "place": "library",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "left",
+              "face": "happy",
+              "do": "present",
+              "look": "librarian"
+            },
+            {
+              "who": "librarian",
+              "at": "right",
+              "face": "smile",
+              "do": "idle",
+              "look": "folk6"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "folk6"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s12"
+        },
+        {
+          "at": "before even reading them",
+          "place": "library",
+          "cast": [
+            {
+              "who": "folk7",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s13"
+        },
+        {
+          "at": "And me",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "id": "s14"
+        },
+        {
+          "at": "Easy Spells for Beginners",
+          "place": "hall",
+          "cast": [],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                0,
+                1
+              ],
+              "y": 2.2,
+              "ry": 0,
+              "id": "b4",
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Easy",
+              "on": "prop:b4",
+              "text": "EASY SPELLS"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:b4"
+          },
+          "id": "s15"
+        },
+        {
+          "at": "Fourteen days ago",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Fourteen",
+              "on": "me",
+              "text": "14 DAYS LATE"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s16"
+        },
+        {
+          "at": "It wasn't easy",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s17"
+        },
+        {
+          "at": "My best friend Mira",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "smile",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s18"
+        },
+        {
+          "at": "counted on her fingers",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "worried",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s19"
+        },
+        {
+          "at": "went very pale",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s20"
+        },
+        {
+          "at": "Fourteen days Hoodie",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "left",
+              "face": "scared",
+              "do": "talk",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "mira"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s21"
+        },
+        {
+          "at": "the whole shelf",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "shout",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s22"
+        },
+        {
+          "at": "Mira It's just",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s23"
+        },
+        {
+          "at": "That night",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "bed",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "night",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "sky": "roomNight",
+          "id": "s24"
+        },
+        {
+          "at": "something knocked",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "look",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "sfx": [
+            {
+              "at": "knocked",
+              "s": "knock"
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "Then forty somethings",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                -3,
+                -2
+              ],
+              "y": 4.2,
+              "ry": 20
+            },
+            {
+              "kind": "book",
+              "at": [
+                -1.2,
+                -3
+              ],
+              "y": 5.4,
+              "ry": -30
+            },
+            {
+              "kind": "book",
+              "at": [
+                1.5,
+                -2.5
+              ],
+              "y": 4.8,
+              "ry": 40
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "roomNight",
+          "sfx": [
+            {
+              "at": "forty",
+              "s": "knock"
+            },
+            {
+              "at": "somethings",
+              "s": "knock"
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "Books Flapping like bats",
+          "place": "bedroom",
+          "cast": [],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                -1.5,
+                -1
+              ],
+              "y": 3.8,
+              "ry": 30
+            },
+            {
+              "kind": "book",
+              "at": [
+                0,
+                -1
+              ],
+              "y": 4.6,
+              "ry": -20,
+              "id": "b5",
+              "key": true
+            },
+            {
+              "kind": "book",
+              "at": [
+                1.6,
+                -1.5
+              ],
+              "y": 3.5,
+              "ry": 50
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:b5"
+          },
+          "sky": "roomNight",
+          "sfx": [
+            {
+              "at": "Flapping",
+              "s": "flap"
+            },
+            {
+              "at": "snapping",
+              "s": "chomp"
+            }
+          ],
+          "id": "s27"
+        },
+        {
+          "at": "Easy Spells flew in front",
+          "place": "bedroom",
+          "cast": [],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                0,
+                0
+              ],
+              "y": 3.2,
+              "ry": 0,
+              "id": "b6",
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Easy",
+              "on": "prop:b6",
+              "text": "EASY SPELLS"
+            },
+            {
+              "type": "fire",
+              "at": "furious",
+              "on": "prop:b6",
+              "size": 0.5
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "move": "push",
+            "on": "prop:b6"
+          },
+          "sky": "roomNight",
+          "id": "s28"
+        },
+        {
+          "at": "For a book",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "roomNight",
+          "id": "s29"
+        },
+        {
+          "at": "Okay okay",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 10,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "roomNight",
+          "id": "s30"
+        },
+        {
+          "at": "So we ran through",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "idle",
+              "to": "offLeft",
+              "move": "run"
+            },
+            {
+              "who": "mira",
+              "at": "right",
+              "face": "scared",
+              "do": "idle",
+              "to": "offLeft",
+              "move": "run"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ran",
+              "on": "me"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "id": "s31"
+        },
+        {
+          "at": "a cloud of angry books",
+          "place": "hall",
+          "cast": [],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                -3,
+                -2
+              ],
+              "y": 4.2,
+              "ry": 20
+            },
+            {
+              "kind": "book",
+              "at": [
+                -1.2,
+                -3
+              ],
+              "y": 5.4,
+              "ry": -30
+            },
+            {
+              "kind": "book",
+              "at": [
+                1.5,
+                -2.5
+              ],
+              "y": 4.8,
+              "ry": 40
+            },
+            {
+              "kind": "book",
+              "at": [
+                3.2,
+                -1.5
+              ],
+              "y": 3.9,
+              "ry": -10
+            },
+            {
+              "kind": "book",
+              "at": [
+                0.3,
+                -4
+              ],
+              "y": 6,
+              "ry": 70
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          },
+          "sfx": [
+            {
+              "at": "angry",
+              "s": "flap"
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "healing my bitten ear",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "cry",
+              "do": "hurt",
+              "look": "mira"
+            },
+            {
+              "who": "mira",
+              "at": "right",
+              "face": "determined",
+              "do": "cast",
+              "look": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "healing",
+              "on": "me",
+              "part": "head",
+              "color": "#4cd17a",
+              "until": "The"
+            },
+            {
+              "type": "sparkle",
+              "at": "ear",
+              "on": "me",
+              "part": "head",
+              "color": "#4cd17a"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s33"
+        },
+        {
+          "at": "The library doors",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "idle"
+            },
+            {
+              "who": "mira",
+              "at": "right",
+              "face": "scared",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "id": "s34"
+        },
+        {
+          "at": "The candles were out",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "look",
+              "look": "left"
+            }
+          ],
+          "fx": [
+            {
+              "type": "dark",
+              "at": "out",
+              "dur": 0.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s35"
+        },
+        {
+          "at": "the forbidden shelf",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff",
+              "opacity": 0.35
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "move": "push",
+            "on": "prop:gh"
+          },
+          "id": "s36"
+        },
+        {
+          "at": "something was floating",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared"
+            },
+            {
+              "who": "mira",
+              "at": "right",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "id": "s37"
+        },
+        {
+          "at": "A ghost",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "height": "low",
+            "on": "prop:gh"
+          },
+          "whoosh": true,
+          "id": "s38"
+        },
+        {
+          "at": "A real one",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s39"
+        },
+        {
+          "at": "Holding a library card",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "card",
+              "on": "prop:gh",
+              "text": "LIBRARY CARD"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "move": "push",
+            "on": "prop:gh"
+          },
+          "id": "s40"
+        },
+        {
+          "at": "You are fourteen",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff",
+              "boo": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "late",
+              "amount": 0.5
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 10,
+            "move": "push",
+            "on": "prop:gh"
+          },
+          "id": "s41"
+        },
+        {
+          "at": "days late",
+          "place": "library",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "scared",
+              "do": "scared",
+              "look": "mira"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s42"
+        },
+        {
+          "at": "Want part two",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s43"
+        },
+        {
+          "at": "Comment part two",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s44"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 2,
+      "story": {
+        "title": "At this academy, late library books come for you",
+        "rule": "At this academy, if you return a library book late, it comes looking for you.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "mira": {
+            "build": "kid",
+            "shirt": "#f4f4f4",
+            "front": "dress",
+            "frontAcc": "#4cd17a",
+            "pants": "#2e8b57",
+            "shoes": "#ffffff",
+            "skin": "#ffdbac",
+            "hair": "pony",
+            "hairColor": "#c0392b",
+            "extras": [
+              "cape"
+            ],
+            "capeColor": "#4cd17a"
+          },
+          "librarian": {
+            "build": "tall",
+            "shirt": "#5a3a6a",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#3a2a4a",
+            "shoes": "#1a1020",
+            "skin": "#f5d0b0",
+            "hair": "bun",
+            "hairColor": "#2a1a10",
+            "faceStyle": {
+              "glasses": "#111111"
+            },
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#3a2a4a"
+          }
+        },
+        "voices": {
+          "mira": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "rate": 6,
+            "pitch": 8
+          },
+          "ghost": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-6Hz",
+            "rate": "-8%"
+          },
+          "librarian": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "Fourteen days",
+            "14 days"
+          ],
+          [
+            "fourteen days",
+            "14 days"
+          ],
+          [
+            "one hundred years",
+            "100 years"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "Previously, at this academy, an angry book chased me to the library, and a ghost was waiting for us.",
+            "mood": "flashback"
+          },
+          {
+            "text": "The ghost raised one see-through hand. Every book in the room opened its pages and growled.",
+            "mood": "trouble"
+          },
+          {
+            "text": "I'm returning it. Look. Returning.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "I put the book on its shelf. The shelf spat it back out.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Mira cast her strongest healing spell on the ghost. He just turned greener.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Is that... better?",
+            "mood": "trouble",
+            "speaker": "mira",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Then the ghost attacked. A cold blue beam, straight at my chest.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Mira threw a shield. Too late. I flew across the library and landed in the poetry section.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Upside down, through my glasses, I saw something nobody else could. Glowing letters on the ghost's library card.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Due back, one hundred years ago.",
+            "mood": "wonder",
+            "emotion": "whisper"
+          },
+          {
+            "text": "You're the boy. From the legend.",
+            "mood": "wonder",
+            "speaker": "me",
+            "emotion": "surprised"
+          },
+          {
+            "text": "I never returned it. Now I can't leave.",
+            "mood": "hush",
+            "speaker": "ghost",
+            "emotion": "sad"
+          },
+          {
+            "text": "I looked down at the book in my hands. Inside the cover, an old card. His name, his date. Same book.",
+            "mood": "wonder"
+          },
+          {
+            "text": "So we returned it together. Two late readers, one stamp.",
+            "mood": "love"
+          },
+          {
+            "text": "Thanks. It wasn't easy either.",
+            "mood": "love",
+            "speaker": "ghost",
+            "emotion": "happy"
+          },
+          {
+            "text": "The ghost smiled for the first time in a century, and faded into silver dust.",
+            "mood": "love"
+          },
+          {
+            "text": "When the candles came back on, Mira grabbed my sleeve. On the forbidden shelf, one book was missing.",
+            "mood": "night"
+          },
+          {
+            "text": "Where it had been, a purple handprint glowed. Somebody else was in here tonight. And they didn't borrow anything.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "Follow for more towns. And return your books.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                -3,
+                -2
+              ],
+              "y": 4.2,
+              "ry": 20
+            },
+            {
+              "kind": "book",
+              "at": [
+                -1.2,
+                -3
+              ],
+              "y": 5.4,
+              "ry": -30
+            },
+            {
+              "kind": "book",
+              "at": [
+                1.5,
+                -2.5
+              ],
+              "y": 4.8,
+              "ry": 40
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "an angry book chased",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "idle",
+              "to": "offLeft",
+              "move": "run"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                3,
+                -1
+              ],
+              "y": 4,
+              "ry": 30
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "a ghost was waiting",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "on": "prop:gh"
+          },
+          "look": "flashback",
+          "id": "s03"
+        },
+        {
+          "at": "The ghost raised",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff",
+              "boo": true
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "height": "low",
+            "move": "push",
+            "on": "prop:gh"
+          },
+          "id": "s04"
+        },
+        {
+          "at": "Every book in the room",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared"
+            },
+            {
+              "who": "mira",
+              "at": "front",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                -3,
+                -2
+              ],
+              "y": 4.2,
+              "ry": 20
+            },
+            {
+              "kind": "book",
+              "at": [
+                -1.2,
+                -3
+              ],
+              "y": 5.4,
+              "ry": -30
+            },
+            {
+              "kind": "book",
+              "at": [
+                1.5,
+                -2.5
+              ],
+              "y": 4.8,
+              "ry": 40
+            },
+            {
+              "kind": "book",
+              "at": [
+                3.2,
+                -1.5
+              ],
+              "y": 3.9,
+              "ry": -10
+            },
+            {
+              "kind": "book",
+              "at": [
+                0.3,
+                -4
+              ],
+              "y": 6,
+              "ry": 70
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sfx": [
+            {
+              "at": "growled",
+              "s": "roar",
+              "gain": -8
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "I'm returning it",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s06"
+        },
+        {
+          "at": "Look Returning",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "present"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s07"
+        },
+        {
+          "at": "I put the book",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "present",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                2.5,
+                -1
+              ],
+              "y": 2.4,
+              "ry": 0,
+              "id": "b7"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s08"
+        },
+        {
+          "at": "spat it back out",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                0,
+                0
+              ],
+              "y": 2.6,
+              "ry": 30,
+              "id": "b7",
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "spat",
+              "on": "prop:b7"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "on": "prop:b7"
+          },
+          "sfx": [
+            {
+              "at": "spat",
+              "s": "boing"
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "Mira cast her strongest",
+          "place": "library",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "determined",
+              "do": "cast"
+            }
+          ],
+          "fx": [
+            {
+              "type": "aura",
+              "at": "strongest",
+              "on": "mira",
+              "color": "#4cd17a"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s10"
+        },
+        {
+          "at": "on the ghost",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "ghost",
+              "on": "prop:gh",
+              "color": "#4cd17a",
+              "n": 30
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "on": "prop:gh"
+          },
+          "id": "s11"
+        },
+        {
+          "at": "He just turned greener",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff",
+              "color": "#b8f5c4"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "greener",
+              "on": "prop:gh",
+              "color": "#4cd17a"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "move": "push",
+            "on": "prop:gh"
+          },
+          "id": "s12"
+        },
+        {
+          "at": "Is that better",
+          "place": "library",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s13"
+        },
+        {
+          "at": "Then the ghost attacked",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff",
+              "boo": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "flash",
+              "at": "attacked"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "shake",
+            "on": "prop:gh"
+          },
+          "id": "s14"
+        },
+        {
+          "at": "A cold blue beam",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                4,
+                0
+              ],
+              "face": "scared",
+              "do": "scared",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                -3.5,
+                0
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff",
+              "boo": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "beam",
+              "at": "beam",
+              "on": "prop:gh",
+              "to": [
+                3.1,
+                2.4,
+                0
+              ],
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s15"
+        },
+        {
+          "at": "straight at my chest",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "hurt"
+            }
+          ],
+          "fx": [
+            {
+              "type": "impact",
+              "at": "chest",
+              "on": "me",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s16"
+        },
+        {
+          "at": "Mira threw a shield",
+          "place": "library",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "determined",
+              "do": "castUp"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shield",
+              "at": "shield",
+              "on": "mira",
+              "color": "#4cd17a"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s17"
+        },
+        {
+          "at": "Too late",
+          "place": "library",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s18"
+        },
+        {
+          "at": "I flew across the library",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                1.5,
+                2
+              ],
+              "face": "scared",
+              "do": "knockback"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "flew",
+              "on": "me",
+              "color": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "high"
+          },
+          "id": "s19"
+        },
+        {
+          "at": "the poetry section",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "meh",
+              "do": "fall"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                -2,
+                1
+              ],
+              "y": 0.3,
+              "ry": 40
+            },
+            {
+              "kind": "book",
+              "at": [
+                2,
+                0.5
+              ],
+              "y": 0.3,
+              "ry": -20
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "high"
+          },
+          "sfx": [
+            {
+              "at": "poetry",
+              "s": "womp"
+            }
+          ],
+          "id": "s20"
+        },
+        {
+          "at": "Upside down",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "look",
+              "then": [
+                {
+                  "at": "nobody",
+                  "face": "gasp",
+                  "look": "left"
+                }
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glasses",
+              "on": "me",
+              "part": "face",
+              "color": "#7fd8ff",
+              "until": "Due"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s21"
+        },
+        {
+          "at": "Glowing letters",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "Glowing",
+              "on": "prop:gh",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "move": "push",
+            "on": "prop:gh"
+          },
+          "id": "s22"
+        },
+        {
+          "at": "Due back one hundred",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "Due",
+              "on": "prop:gh",
+              "text": "DUE BACK: 100 YEARS AGO"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "on": "prop:gh"
+          },
+          "id": "s23"
+        },
+        {
+          "at": "You're the boy",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s24"
+        },
+        {
+          "at": "From the legend",
+          "place": "library",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "center",
+              "face": "smug",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "folk5"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "look": "flashback",
+          "id": "s25"
+        },
+        {
+          "at": "I never returned it",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:gh"
+          },
+          "id": "s26"
+        },
+        {
+          "at": "Now I can't leave",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "sad",
+              "do": "idle",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                3,
+                -4
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "id": "s27"
+        },
+        {
+          "at": "I looked down",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "hold"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s28"
+        },
+        {
+          "at": "Inside the cover",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                0,
+                1
+              ],
+              "y": 2.2,
+              "ry": 0,
+              "id": "b8",
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "cover",
+              "on": "prop:b8",
+              "color": "#dfe8ff"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:b8"
+          },
+          "id": "s29"
+        },
+        {
+          "at": "His name his date",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                0,
+                1
+              ],
+              "y": 2.2,
+              "ry": 0,
+              "id": "b8",
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "name",
+              "on": "prop:b8",
+              "text": "BORROWED 100 YEARS AGO"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "on": "prop:b8"
+          },
+          "id": "s30"
+        },
+        {
+          "at": "Same book",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s31"
+        },
+        {
+          "at": "So we returned it together",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "smile",
+              "do": "present",
+              "look": "right"
+            },
+            {
+              "who": "mira",
+              "at": "farLeft",
+              "face": "happy",
+              "do": "clap"
+            }
+          ],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                3.5,
+                -2
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s32"
+        },
+        {
+          "at": "one stamp",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "kind": "book",
+              "at": [
+                0,
+                1
+              ],
+              "y": 2.2,
+              "ry": 0,
+              "id": "b9",
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "ring",
+              "at": "stamp",
+              "on": "prop:b9",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "on": "prop:b9"
+          },
+          "sfx": [
+            {
+              "at": "stamp",
+              "s": "slam"
+            }
+          ],
+          "id": "s33"
+        },
+        {
+          "at": "Thanks It wasn't",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Thanks",
+              "on": "prop:gh",
+              "color": "#ffd23f"
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "move": "push",
+            "on": "prop:gh"
+          },
+          "id": "s34"
+        },
+        {
+          "at": "The ghost smiled",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "happy",
+              "do": "idle",
+              "look": "right"
+            },
+            {
+              "who": "mira",
+              "at": "farLeft",
+              "face": "love",
+              "do": "idle"
+            }
+          ],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                3.5,
+                -2
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "id": "s35"
+        },
+        {
+          "at": "faded into silver dust",
+          "place": "library",
+          "cast": [],
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.2,
+              "eyes": "#7fd8ff",
+              "vanish": "faded"
+            }
+          ],
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "faded",
+              "on": "prop:gh"
+            },
+            {
+              "type": "sparkle",
+              "at": "silver",
+              "on": "prop:gh",
+              "color": "#dfe8ff",
+              "n": 40
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "on": "prop:gh"
+          },
+          "id": "s36"
+        },
+        {
+          "at": "When the candles came back",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smile",
+              "do": "idle"
+            },
+            {
+              "who": "mira",
+              "at": "right",
+              "face": "worried",
+              "do": "look",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "id": "s37"
+        },
+        {
+          "at": "Mira grabbed my sleeve",
+          "place": "library",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "left",
+              "face": "scared",
+              "do": "point",
+              "look": "right"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "worried",
+              "do": "look",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s38"
+        },
+        {
+          "at": "one book was missing",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "back": true,
+          "id": "s39"
+        },
+        {
+          "at": "a purple handprint glowed",
+          "place": "library",
+          "cast": [],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "purple",
+              "on": [
+                0,
+                3.2,
+                -6
+              ],
+              "color": "#9b5cff",
+              "size": 1.4
+            },
+            {
+              "type": "twinkle",
+              "at": "handprint",
+              "on": [
+                0,
+                3.2,
+                -6
+              ],
+              "color": "#9b5cff"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 10,
+            "move": "push"
+          },
+          "id": "s40"
+        },
+        {
+          "at": "Somebody else was",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s41"
+        },
+        {
+          "at": "they didn't borrow",
+          "place": "library",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s42"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s43"
+        },
+        {
+          "at": "return your books",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "wave"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "me",
+              "hand": "L"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s44"
+        }
+      ]
+    }
+  ]
+}

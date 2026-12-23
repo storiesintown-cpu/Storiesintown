@@ -469,13 +469,18 @@
    "story": "S0052",
    "who": "brann",
    "note": "first appearance: led Hoodie into the Dragon Caves for the royal cup; cannot whisper; yawned first, shield shrank to a coin, fell asleep and swears he never did"
+  },
+  {
+   "story": "S0054",
+   "who": "mira",
+   "note": "returned a 14-days-late book with Hoodie at midnight; healed his bitten ear; first to see the purple handprint on the forbidden shelf"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 7,
+  "episodes_in_book": 8,
   "last_milestone": null,
   "shown": [
    {
@@ -497,6 +502,11 @@
     "story": "S0053",
     "thread": "Nonna",
     "detail": "Nonna's bread recipe card (from her old drawer) has a silver line only the lenses can read (\"think of them, not of the bread\") and a tiny drawing of round glasses; Mum says the bread tastes like Nonna's. Nonna only mentioned."
+   },
+   {
+    "story": "S0054",
+    "thread": "Nyx and the pages",
+    "detail": "The night Hoodie returns his late book, a book is missing from the forbidden shelf and a purple handprint glows in its place: someone was in the library and did not borrow anything (first trace of Nyx, not named)."
    }
   ],
   "open_threads": [
@@ -504,7 +514,8 @@
    "the Seeing Lenses",
    "Val remembers the lost point",
    "Nonna's recipe card and the drawing of glasses",
-   "Quill noticed the glasses"
+   "Quill noticed the glasses",
+   "the purple handprint on the forbidden shelf"
   ],
   "note": "Read writer/saga.md. After each story append to 'shown' {story, thread, detail}; set last_milestone when one is reached; move book when its last milestone is done."
  },
