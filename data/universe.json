@@ -523,6 +523,33 @@
     "pitch": "-18Hz",
     "rate": "-12%"
    }
+  },
+  "fizzwick": {
+   "name": "Master Fizzwick",
+   "class": "Potions master",
+   "rank": "?",
+   "who": "Brightspire's potions teacher (the potions figure): has to drink every student potion first; after Hoodie's sneeze he is teacup-sized (s 0.25), teaching from the top of Quill's cat. Brave face, burnt apron.",
+   "spec": {
+    "build": "round",
+    "shirt": "#3f7a3a",
+    "front": "buttons",
+    "frontAcc": "#9bff6a",
+    "pants": "#2a3a2a",
+    "shoes": "#1a1a1a",
+    "skin": "#c68642",
+    "hair": "spiky",
+    "hairColor": "#ff7a1a",
+    "extras": [
+     "goggles",
+     "robe"
+    ],
+    "robeColor": "#2f5a2a"
+   },
+   "voice": {
+    "name": "en-AU-WilliamMultilingualNeural",
+    "pitch": "+2Hz",
+    "rate": "+4%"
+   }
   }
  },
  "log": [
@@ -600,13 +627,23 @@
    "story": "S0057",
    "who": "circle_golem",
    "note": "introduced: woke when Rook and Hoodie touched the egg together, made them duel, then gave the egg to its page (and Hoodie); swatted Rook"
+  },
+  {
+   "story": "S0059",
+   "who": "quill",
+   "note": "looked up at the giant potions teacher for a very long time and sighed: \"Brew the opposite. And this time, don't sneeze.\"; Inchiostro now carries a teacup-sized teacher"
+  },
+  {
+   "story": "S0059",
+   "who": "fizzwick",
+   "note": "introduced: drank Hoodie's sneezed growing potion, head out of the bell tower; the shrinking potion left him teacup-sized, teaching from the top of Quill's cat"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 12,
+  "episodes_in_book": 13,
   "last_milestone": null,
   "shown": [
    {
