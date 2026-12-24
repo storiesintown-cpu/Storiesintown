@@ -274,7 +274,8 @@
      "file": "assets/plates/S0000.mp4",
      "who": "me",
      "hdri_rot": 200,
-     "preimpact": 0.4
+     "preimpact": 0.4,
+     "rev": 2
     },
     "era": "medieval",
     "keep_tail": true
