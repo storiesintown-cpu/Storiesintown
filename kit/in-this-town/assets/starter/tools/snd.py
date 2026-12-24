@@ -424,6 +424,13 @@ def suck(d=0.35):
     return nrm(n + tone, 0.9)
 
 
+def revboom(d=0.75):
+    """Reverse boom into an explosion: the rumble of an explosion played backwards, dark (no whistle), cut at the hit."""
+    x = explosion(1.6)[::-1][-int(d * SR):]
+    x = filt(x, "lowpass", 1400) * (np.linspace(0, 1, len(x)) ** 1.6)
+    return nrm(x, 0.8)
+
+
 def ring(d=1.2, f=3400):
     """The ear-ringing whine after a huge hit."""
     t = tt(d); return nrm(np.sin(2 * np.pi * f * t) * np.minimum(1, t / 0.02) * np.exp(-t * 2.2), 0.35)

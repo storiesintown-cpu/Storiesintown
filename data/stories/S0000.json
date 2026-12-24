@@ -273,7 +273,8 @@
      "shots": 1,
      "file": "assets/plates/S0000.mp4",
      "who": "me",
-     "hdri_rot": 200
+     "hdri_rot": 200,
+     "preimpact": 0.4
     },
     "era": "medieval",
     "keep_tail": true
@@ -415,7 +416,13 @@
       "size": "wide",
       "angle": 35,
       "move": "orbit"
-     }
+     },
+     "fx": [
+      {
+       "type": "air",
+       "kind": "embers"
+      }
+     ]
     },
     {
      "at": "gold",
@@ -494,6 +501,11 @@
        "on": "val",
        "color": "#9b5cff",
        "size": 1.2
+      },
+      {
+       "type": "circle",
+       "on": "val",
+       "color": "#3fb7c9"
       }
      ],
      "cam": {
@@ -521,6 +533,11 @@
        "on": "rook",
        "color": "#ff7a1a",
        "size": 1.2
+      },
+      {
+       "type": "circle",
+       "on": "rook",
+       "color": "#ff5a1f"
       }
      ],
      "cam": {
@@ -567,7 +584,15 @@
      "cam": {
       "size": "full",
       "angle": 0
-     }
+     },
+     "hud": [
+      {
+       "type": "versus",
+       "left": "VAL",
+       "right": "ROOK",
+       "until": "Lights out"
+      }
+     ]
     },
     {
      "at": "One spell",
@@ -919,15 +944,9 @@
      ],
      "fx": [
       {
-       "type": "sparkle",
+       "type": "readrule",
        "on": "me",
-       "color": "#7fd8ff"
-      },
-      {
-       "type": "aura",
-       "on": "me",
-       "color": "#7fd8ff",
-       "size": 0.6
+       "text": "Rule 47: No sneezing on Tuesdays."
       }
      ],
      "cam": {
@@ -956,7 +975,15 @@
       "size": "wide",
       "angle": 0,
       "move": "push"
-     }
+     },
+     "hud": [
+      {
+       "type": "letter",
+       "title": "ACADEMY OF AUREL",
+       "sub": "You are summoned",
+       "until": "Rank F"
+      }
+     ]
     },
     {
      "at": "Rank F",
@@ -969,17 +996,19 @@
        "do": "shrug"
       }
      ],
-     "fx": [
-      {
-       "type": "label",
-       "on": "me",
-       "text": "RANK F"
-      }
-     ],
+     "fx": [],
      "cam": {
       "size": "medium",
       "angle": 10
-     }
+     },
+     "hud": [
+      {
+       "type": "stamp",
+       "text": "RANK F",
+       "color": "#e23b3b",
+       "y": 1250
+      }
+     ]
     },
     {
      "at": "no power",
@@ -1053,7 +1082,13 @@
      "cam": {
       "size": "full",
       "angle": 20
-     }
+     },
+     "fx": [
+      {
+       "type": "air",
+       "kind": "snow"
+      }
+     ]
     },
     {
      "at": "new problem",
@@ -1082,7 +1117,13 @@
      "cam": {
       "size": "wide",
       "angle": -10
-     }
+     },
+     "fx": [
+      {
+       "type": "air",
+       "kind": "embers"
+      }
+     ]
     },
     {
      "at": "piece of the truth",
@@ -1162,6 +1203,12 @@
        "type": "sparkle",
        "on": "me",
        "color": "#ffd23f"
+      },
+      {
+       "type": "circle",
+       "on": "me",
+       "color": "#ffd23f",
+       "rise": true
       }
      ],
      "cam": {

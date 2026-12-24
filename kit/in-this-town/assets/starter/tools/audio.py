@@ -259,12 +259,12 @@ SFX = {
     "rise": lambda: S.rise(0.9, 300, 3500), "slidewhistle": lambda: S.slidewhistle(0.6, 84, 72), "slideup": lambda: S.slidewhistle(0.6, 72, 86),
     "heart": lambda: S.heart(), "question": lambda: S.question(), "hit": lambda: S.hit(40), "kick": lambda: S.kick(0.6, 80, 40), "clap": lambda: S.clap(),
     "splash": lambda: S.whoosh(0.4, 800, 6000) + 0.5 * S.pop(0.12),
-    "charge": lambda: S.charge(), "zap": lambda: S.zap(), "beam": lambda: S.beam(), "blast": lambda: S.blast(), "impact": lambda: S.impact(), "explosion": lambda: S.explosion(), "suck": lambda: S.suck(), "shimmer": lambda: S.shimmer(),
+    "charge": lambda: S.charge(), "zap": lambda: S.zap(), "beam": lambda: S.beam(), "blast": lambda: S.blast(), "impact": lambda: S.impact(), "explosion": lambda: S.explosion(), "suck": lambda: S.suck(), "revboom": lambda: S.revboom(), "shimmer": lambda: S.shimmer(),
 }
 # a covered word ("cover" on a paragraph): the sound that drowns it, loud and right on the word
 # (sound, gain dB, offset s[, "e" = from the end of the covered word instead of its start])
 # "cut" = from the next cut after the word: a Blender plate's blast hits 0.2 s before its last frame
-COVER_SFX = {"explosion": [("impact", 5, -0.2, "cut"), ("explosion", 6, -0.2, "cut"), ("crunch", -6, 0.05, "cut")], "roar": [("roar", 4, -0.05), ("hit", -2, -0.05)],
+COVER_SFX = {"explosion": [("revboom", -3, -0.95, "cut"), ("impact", 5, -0.2, "cut"), ("explosion", 6, -0.2, "cut"), ("crunch", -6, 0.05, "cut")], "roar": [("roar", 4, -0.05), ("hit", -2, -0.05)],
              "thunder": [("zap", -2, -0.03), ("blast", 2, 0.0)], "bell": [("bell", 4, -0.04), ("bell", 0, 0.25)], "horn": [("honk", 4, -0.04)],
              "crowd": [("crowd", 4, -0.05), ("clap", -2, 0.0)], "sneeze": [("pop", 2, -0.02), ("whoosh", 0, 0.0)],
              "impact": []}   # "impact": the shot's impact frame on that word makes the sound

@@ -167,7 +167,15 @@ def plate_composite(proj, fps=30):
     film, out = os.path.join(proj, "renders", "film.mp4"), os.path.join(proj, "renders", "film_plate.mp4")
     fc = (f"[1:v]scale=1080:1920,fps={fps},tpad=stop_mode=clone:stop_duration=3,trim=0:{until:.4f},setpts=PTS-STARTPTS[p];"
           f"[0:v]split[a][b];[a]trim=0:{until:.4f},setpts=PTS-STARTPTS,colorkey=0x00ff00:0.32:0.08[k];[p][k]overlay=format=auto[first];"
-          f"[b]trim=start={until:.4f},setpts=PTS-STARTPTS[rest];[first][rest]concat=n=2:v=1:a=0,format=yuv420p[v]")
+          f"[b]trim=start={until:.4f},setpts=PTS-STARTPTS[rest];[first][rest]concat=n=2:v=1:a=0[cc];")
+    pre = float(pl.get("preimpact", 0) or 0)   # a light reverse impact that announces the hit at the cut: the frame is sucked in, then a half-negative flicker
+    if pre > 0:
+        a0, n0, n1 = until - 0.2 - pre, until - 0.2 - 0.1, until - 0.2 - 0.02
+        k = f"pow(max(0\\,min(1\\,(t-{a0:.3f})/{pre:.3f}))\\,2)*lt(t\\,{until - 0.2:.3f})"
+        fc += (f"[cc]scale=w='trunc(1080*(1+0.14*{k})/2)*2':h='trunc(1920*(1+0.14*{k})/2)*2':eval=frame,crop=1080:1920,split[z1][z2];"
+               f"[z2]negate[ng];[ng][z1]blend=all_mode=normal:all_opacity=0.85:enable='between(t,{n0:.3f},{n1:.3f})',format=yuv420p[v]")
+    else:
+        fc += "[cc]format=yuv420p[v]"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", film, "-i", os.path.join(C.ROOT, pl["file"]), "-filter_complex", fc,
                     "-map", "[v]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", out], check=True)
     os.replace(out, film)
