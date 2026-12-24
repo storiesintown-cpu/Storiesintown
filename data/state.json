@@ -255,6 +255,12 @@
         3
       ],
       "discarded": false
+    },
+    "S0000": {
+      "published": [
+        1
+      ],
+      "discarded": false
     }
   },
   "pending": [
@@ -281,40 +287,28 @@
       "clean": true,
       "thumb_t": 4.8,
       "impacts": null
-    },
-    {
-      "vid": "S0000_p1",
-      "story": "S0000",
-      "part": 1,
-      "seed": 0,
-      "message_id": 325,
-      "title": "My name is... BOOM! Welcome to the Rules of Everything",
-      "created": "2026-12-24T19:56:13+00:00",
-      "clean": true,
-      "thumb_t": 12.3,
-      "impacts": null
     }
   ],
   "produced": {
     "2026-12-14": 3,
-    "2026-12-17": 3,
-    "2026-12-08": 2,
-    "2026-12-24": 5,
-    "2026-12-22": 3,
-    "2026-12-20": 8,
-    "2026-12-09": 4,
-    "2026-12-16": 3,
-    "2026-12-11": 3,
     "2026-12-15": 3,
-    "2026-12-10": 4,
-    "2026-12-12": 3,
-    "2026-12-21": 3,
+    "2026-12-09": 4,
     "2026-12-18": 3,
+    "2026-12-11": 3,
+    "2026-12-22": 3,
+    "2026-12-16": 3,
+    "2026-12-24": 5,
+    "2026-12-20": 8,
+    "2026-12-12": 3,
     "2026-12-13": 3,
+    "2026-12-19": 4,
+    "2026-12-08": 2,
+    "2026-12-21": 3,
     "2026-12-23": 3,
-    "2026-12-19": 4
+    "2026-12-10": 4,
+    "2026-12-17": 3
   },
-  "telegram_offset": 444748020,
+  "telegram_offset": 444748021,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -1825,6 +1819,30 @@
       "t": "2026-12-24T19:56:13+00:00",
       "event": "produced",
       "vid": "S0000_p1"
+    },
+    {
+      "t": "2026-12-24T20:54:11+00:00",
+      "event": "published",
+      "vid": "S0000_p1",
+      "res": {
+        "youtube": {
+          "id": "PTnxvbVV0fg",
+          "url": "https://youtube.com/shorts/PTnxvbVV0fg",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "17911332201655982",
+          "url": "https://www.instagram.com/reel/DhWGsKgsGqV/",
+          "comment": true
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7722976340435421206",
+          "url": "",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX"
+        }
+      }
     }
   ],
   "slot_runs": {
