@@ -67,13 +67,6 @@ milestone; never end the saga by surprise.
   can read (`readrule`).
 - The First Exam: each student must defeat a summoned monster in the arena (`versus` board with ranks, `circle` for the
   summoning, a creature from the bestiary); Hoodie wins by reading the monster's rule, not by power.
-- Practice at night in his attic (`study`): mana in the palm, one circle, two... the chalkboard shows his plan with
-  the first idea crossed out. Hoodie can't hold mana like the others, but he can read the rule of a circle and copy it.
-- A letter arrives: "ROYAL MAGE TRAINING: you are recommended" (`letter`). At the Royal Library the royal students
-  mock his bandaged staff and his brown robe; the door says royal mages only (`sealdoor`); the crystal says PASS (`stamp`).
-- The field exam at night (`camp`): an assassin attacks the camp; everyone panics; Hoodie, the weakest, holds 16
-  circles at once (`circles` + `counter`), shields the others (`shield`), and the final circle opens in the sky
-  (`skycircle`). Who sent the assassin stays a mystery (the Unwriter? Nyx?).
 - In the Town, a faded poster: "MISSING: HAVE YOU SEEN NONNA?" with a drawing of round glasses just like his (`poster`).
 - Val the Mage humiliates Hoodie in front of everyone; Hoodie accidentally reads the glowing rule of a duel and wins one
   point. Val remembers.

@@ -209,7 +209,7 @@ Magic effects (in a shot's `"fx"`, with `"at"` = the phrase when it starts, opti
 - `"shock"`: comic/anime shock: white speed lines toward `"on"`'s face with a camera kick, colours kept (surprise, "WHAT?!" moments; lighter than `impact`).
 - `"air"`: particles in the air for the whole shot: `"kind"`: `embers` | `petals` | `fireflies` | `sparkles` | `snow` | `ash` (give big scenes atmosphere; one per shot, no `"on"`).
 
-- `"circles"`: MANY magic circles at once in the air around `"on"`, appearing one by one (`"n"`: 1–20, `"every"`: seconds between circles, default 0.08): the "how many circles can you hold" skill; pair with a `counter` title when the number matters.
+- `"circles"`: MANY magic circles at once in the air around `"on"`, appearing one by one (`"n"`: 1–20, `"every"`: seconds between circles, default 0.08): pair with a `counter` title when the number matters.
 - `"shield"`: a bubble shield of hexagons around `"on"` with a circle under the feet (blocking an attack).
 - `"tornado"`: wind spell: green spiral ribbons around `"on"` (an enemy lifted: give them `do: "float"`).
 - `"cracks"`: glowing cracks spread on the ground from `"on"` (power leaking out, a big spell charging; red for villains).
@@ -224,7 +224,8 @@ On-screen titles (a shot's `"hud"`: list, each with `"at"` = the phrase when it 
 - `{"type": "end", "title": "PART 2", "sub": "THE GLASSES"}`: "TO BE CONTINUED" end card on the last shot of a non-final part (with the "Comment PART 2" line).
 
 Staffs: `{"kind": "staff", "style": "crook" | "crystal" | "bandaged" | "candy" | "orb", "color": "#hex", "hold": "<who>"}` (every mage carries one in magic scenes: apprentices crook or bandaged, royal mages crystal, first-years candy, nobles orb). Also `wizardhat` (a pointed hat as an object), `sealdoor` (blue double door with a glowing magic lock, `"title"` above it), `tent` (striped, `colors`), `campfire`.
-Titles also: `{"type": "letter", "title": "ROYAL MAGE TRAINING", "sub": "You are recommended"}` (a parchment letter with a wax seal slides in: invitations, summons, results) and `{"type": "stamp", "text": "PASS", "color": "#2ec27e"}` (stamp slammed on screen: PASS, FAIL in red #e23b3b, RANK F, BANNED).
+Titles also: `{"type": "letter", "title": "ACADEMY OF AUREL", "sub": "You are summoned"}` (a parchment letter with a wax seal slides in: invitations, summons, results) and `{"type": "stamp", "text": "PASS", "color": "#2ec27e"}` (stamp slammed on screen: PASS, FAIL in red #e23b3b, RANK F, BANNED).
+These tools come from looking at other channels' videos: use them in YOUR stories, never rebuild another channel's plot (no poor apprentice recommended to royal training who beats an assassin with many circles).
 Mage costumes ready in data/universe.json "figures": `apprentice` (brown robe), `royal_mage` (white-blue-gold), `wizard_student` (pointed hat), `noble_mage` (dark coat), `assassin` (black-red leather, villain).
 
 More props: `bonedragon` (dragon skeleton; `"rise": "<phrase>"` = the bones fly up and assemble from that word; `eyes`: the Necromante's), `statue` (hero on a plinth, `"who": "rulewright"` with an open book or `"knight"`; `"big": true`), `army` (`rows`, `cols`, `color`, `flag`: ranks of soldiers with spears and banners, at 10+ behind the cast), `poster` (`"title"`, `"text"`: 2–3 short lines; with the round glasses drawn: "MISSING / HAVE YOU SEEN / NONNA?"), `airship` (`color`, `y`), `banner` (`"text"`: words on a banner across the scene), `crystal` (the Awakening crystal on a stand).

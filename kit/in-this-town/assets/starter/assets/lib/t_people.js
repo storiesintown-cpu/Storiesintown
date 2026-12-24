@@ -216,6 +216,13 @@
         for (let i = 0; i < 7; i++) { const s = 0.32 + r() * 0.18; add(T.rbox(s, s * 1.3, s, 0.08), (r() - 0.5) * H * 0.9, H * 1.08 + r() * 0.1, (r() - 0.6) * H * 0.8, (r() - 0.5) * 0.9, r() * 3, (r() - 0.5) * 0.9); }
         add(T.rbox(H * 0.5, 0.26, 0.3, 0.08), H * 0.18, H * 0.86, H / 2 + 0.03, 0.2, 0, -0.25);
       }
+      if (st === "swept") {   // anime side-swept hair: volume on top, bangs falling over one eye, locks in front of the ears
+        add(T.rbox(H + 0.24, H * 0.3, H + 0.2, 0.14), 0.04, H * 1.06, 0, 0, 0, -0.06);
+        add(T.rbox(H * 0.62, 0.34, 0.28, 0.1), -H * 0.2, H * 0.84, H / 2 + 0.04, 0.12, 0, 0.35);
+        add(T.rbox(H * 0.42, 0.42, 0.26, 0.1), H * 0.26, H * 0.8, H / 2 + 0.05, 0.12, 0, -0.55);
+        add(T.rbox(H * 0.3, 0.5, 0.24, 0.1), H * 0.02, H * 0.7, H / 2 + 0.06, 0.1, 0, 0.15);
+        for (const sx of [-1, 1]) add(T.rbox(0.22, H * 0.55, 0.32, 0.08), sx * (H / 2 + 0.08), H * 0.55, H * 0.2);
+      }
       if (st === "fringe") add(T.rbox(H + 0.12, 0.34, 0.26, 0.1), 0, H * 0.84, H / 2 + 0.02, 0.15);
       if (st === "long" || st === "pony" || st === "bun") {
         add(T.rbox(H + 0.12, 0.3, 0.26, 0.1), -H * 0.18, H * 0.86, H / 2 + 0.02, 0.15, 0, 0.12);
@@ -293,6 +300,10 @@
         if (e === "cape") { const m = T.mesh(T.rbox(b.torW * 1.05, b.torH + b.legH * 0.7, 0.1, 0.04), T.mat(spec.capeColor || "#c42032", { r: 0.8 }), 0, b.torH - (b.torH + b.legH * 0.7) / 2, -b.torD / 2 - 0.12); m.rotation.x = 0.06; this.body.add(m); this.cape = m; }
         if (e === "robe") { const m = T.mesh(T.rbox(b.torW + 0.25, b.legH * 0.92, b.torD + 0.3, 0.12), T.mat(spec.robeColor || spec.shirt, { r: 0.8 }), 0, -b.legH * 0.92 / 2 + 0.05, 0); this.body.add(m);
           const t2 = T.mesh(T.rbox(b.torW + 0.3, 0.22, b.torD + 0.34, 0.06), T.mat(spec.robeAcc || "#e2b33c", { r: 0.4, m: 0.5 }), 0, -b.legH * 0.88 + 0.12, 0); this.body.add(t2); }
+        if (e === "vcollar") {   // robe collar folded in a V on the chest (spec.robeAcc / collarColor)
+          const cm = T.mat(spec.collarColor || spec.robeAcc || "#8a6a42", { r: 0.8 }), z = b.torD / 2 + 0.05;
+          for (const sx of [-1, 1]) { const m = T.mesh(T.rbox(0.32, b.torH * 0.6, 0.1, 0.04), cm, sx * b.torW * 0.17, b.torH * 0.7, z); m.rotation.z = sx * 0.55; this.body.add(m); }
+          this.body.add(T.mesh(T.rbox(b.torW + 0.12, 0.28, b.torD + 0.12, 0.06), cm, 0, b.torH - 0.1, 0)); }
         if (e === "mantle") { const L = b.torH + b.legH * 0.85, m = T.mesh(T.rbox(b.torW * 1.25, L, 0.12, 0.05), T.mat(spec.capeColor || "#5a1f8a", { r: 0.8 }), 0, b.torH - L / 2 + 0.1, -b.torD / 2 - 0.16); m.rotation.x = 0.08; this.body.add(m);
           const col = T.mesh(T.rbox(b.torW * 1.3, 0.5, b.torD + 0.3, 0.1), T.mat(spec.capeAcc || spec.capeColor || "#5a1f8a", { r: 0.7 }), 0, b.torH - 0.05, -0.05); this.body.add(col); this.mantle = m; }
         if (e === "pauldrons") for (const sx of [1, -1]) { const m = T.mesh(T.rbox(b.armW + 0.4, 0.55, (b.armD || b.armW) + 0.4, 0.18), T.mat(spec.metalColor || "#c9ced8", { r: 0.35, m: 0.6 }), sx * (b.torW / 2 + b.armW / 2 + 0.03), b.torH + 0.05, 0); this.body.add(m); }

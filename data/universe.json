@@ -1109,18 +1109,19 @@
    "spec": {
     "build": "kid",
     "shirt": "#5a3a22",
-    "front": "buttons",
-    "frontAcc": "#8a6a42",
     "sleeves": "#5a3a22",
     "pants": "#4a2e1a",
     "shoes": "#2a1a10",
     "skin": "#f1c27d",
     "extras": [
      "robe",
+     "vcollar",
      "belt"
     ],
     "robeColor": "#4f321e",
-    "robeAcc": "#8a6a42"
+    "robeAcc": "#8a6a42",
+    "hair": "swept",
+    "hairColor": "#1a1412"
    },
    "prop": {
     "kind": "staff",
@@ -1147,7 +1148,9 @@
     "robeColor": "#f4efe2",
     "robeAcc": "#e2b33c",
     "capeColor": "#1b3f8e",
-    "glow": "#8fd8ff"
+    "glow": "#8fd8ff",
+    "hair": "long",
+    "hairColor": "#d8c08a"
    },
    "prop": {
     "kind": "staff",
@@ -1173,7 +1176,9 @@
      "robe"
     ],
     "robeColor": "#3a2268",
-    "robeAcc": "#ffd23f"
+    "robeAcc": "#ffd23f",
+    "hair": "fringe",
+    "hairColor": "#5a2a8a"
    },
    "prop": {
     "kind": "staff",
@@ -1213,8 +1218,8 @@
     "pants": "#1e1a1c",
     "shoes": "#0e0c0c",
     "skin": "#f1c27d",
-    "hair": "side",
-    "hairColor": "#1a1210",
+    "hair": "swept",
+    "hairColor": "#3a2418",
     "extras": [
      "belt"
     ]

@@ -341,9 +341,9 @@
     if (!hud) hudSetup(); const x = hud.x; x.clearRect(0, 0, 1080, 1920);
     for (const h of items) { const dt = time - h.t0, life = h.t1 - h.t0, out = 1 - ease((time - (h.t1 - 0.25)) / 0.25), inn = ease(dt / 0.3), op = Math.min(inn, out);
       if (h.type === "counter") { const k = ease(dt / (h.dur || 1.6)), v = (h.from || 0) + ((h.to || 0) - (h.from || 0)) * k, pop = 1 + 0.25 * Math.max(0, 1 - Math.abs(dt - (h.dur || 1.6)) * 5);
-        if (h.title) glowText(x, h.title, 540, 190, 100, "#ffe9a0", h.color || "#ffb000", undefined, "900", op);
-        glowText(x, fmt(v), 540, 340, 190 * pop, "#ffffff", h.color || "#ff9a1a", undefined, "900", op);
-        if (h.label) glowText(x, h.label, 540, 465, 50, "#ffe8c0", "#000000", undefined, "900", op); }
+        if (h.title) glowText(x, h.title, 540, 150, 70, "#ffe9a0", h.color || "#ffb000", undefined, "900", op);
+        glowText(x, fmt(v), 540, 265, 150 * pop, "#ffffff", h.color || "#ff9a1a", undefined, "900", op);
+        if (h.label) glowText(x, h.label, 540, 365, 42, "#ffe8c0", "#000000", undefined, "900", op); }
       else if (h.type === "spell") { const txt = h.text || "", n = Math.min(txt.length, Math.floor(dt / Math.max(0.04, (h.dur || 1.0) / Math.max(1, txt.length)))), show = txt.slice(0, n + 1);
         x.save(); x.font = `italic 900 ${h.size || 96}px TownSerif, Georgia, serif`; const wFull = x.measureText(txt).width; x.restore();
         x.save(); x.font = `italic 900 ${h.size || 96}px TownSerif, Georgia, serif`; x.textAlign = "left"; x.textBaseline = "middle"; x.globalAlpha = op;
@@ -364,7 +364,7 @@
   T.hudRender = (time) => { if (!T.hudDraw(time)) return; const R = T.R; R.setRenderTarget(null); const a = R.autoClear; R.autoClear = false; R.render(hud.sc, T.postCam); R.autoClear = a; };
 })();
 
-/* Saga extras, batch 2 (from the "royal mage" reference): the mage's attic study, the Royal Library, a night field camp;
+/* Saga extras, batch 2: the mage's attic study, the Royal Library, a night field camp;
    many magic circles at once, shield bubble, wind tornado, glowing ground cracks, mana in the hand, a giant circle in
    the sky; staffs (crook, crystal, bandaged, candy, orb), a sealed door with a magic lock, striped tents, a campfire;
    on-screen letter (recommendation) and PASS/FAIL stamp. */
@@ -557,7 +557,7 @@
   // a giant magic circle in the sky above "on" (the final spell); with "beam": true a column of light comes down
   X.fx.skycircle = ({ t, f, on, tp, light, c }) => { if (!on) return; const k = k01(t, f.t0, f.t0 + 1.0), P = tp(f.on, "feet", t), cc = f.color || "#ffd28a", sz = 28 * (f.size || 1) * (0.3 + 0.7 * k);
     for (let q = 0; q < 3; q++) { const m = quad(CIRC[q], q === 1 ? "#8fd8ff" : cc, [P[0], 22 + q * 1.5, P[2]], sz * (1 - q * 0.22), k * 0.9); m.rotation.set(Math.PI / 2, 0, t * (q % 2 ? -0.3 : 0.3)); }
-    if (f.beam && T.FX.column) { const kb = k01(t, f.t0 + 1.0, f.t0 + 1.3); if (kb > 0) { T.FX.column(t, [P[0], 0, P[2]], { color: "#fff1c0", k: kb, h: 24, r: 2.0, op: 0.55, seed: f.seed }); c.post({ flash: t - f.t0 < 1.4 ? 0.3 : 0, bloom: 1.2 }); } }
+    if (f.beam && T.FX.column) { const kb = k01(t, f.t0 + 1.0, f.t0 + 1.3); if (kb > 0) { T.FX.column(t, [P[0], 0, P[2]], { color: "#ffe9a0", k: kb, h: 24, r: 1.4, op: 0.35, seed: f.seed }); c.post({ flash: t - f.t0 < 1.4 ? 0.3 : 0, bloom: 1.2 }); } }
     light([P[0], 12, P[2]], cc, 60 * k, 50); };
   for (const k of ["circles", "shield", "tornado", "cracks", "mana", "skycircle"]) if (!X.FX_TYPES.includes(k)) X.FX_TYPES.push(k);
 
@@ -573,7 +573,7 @@
       if (h.type === "letter") { const y = 1920 * (1 - (1 - Math.pow(1 - inn, 3))) * 0.6; x.save(); x.globalAlpha = op; x.translate(540, 900 + y); x.rotate(-0.03);
         x.shadowColor = "rgba(0,0,0,0.5)"; x.shadowBlur = 40; x.fillStyle = "#f4e6c4"; x.fillRect(-380, -520, 760, 1040); x.shadowBlur = 0; x.strokeStyle = "#c9a227"; x.lineWidth = 6; x.strokeRect(-350, -490, 700, 980);
         x.fillStyle = "#e2b33c"; x.beginPath(); x.moveTo(-70, -330); x.lineTo(-70, -400); x.lineTo(-35, -360); x.lineTo(0, -410); x.lineTo(35, -360); x.lineTo(70, -400); x.lineTo(70, -330); x.fill();
-        x.fillStyle = "#4a3218"; x.textAlign = "center"; x.font = "900 76px TownSerif, Georgia, serif"; const tl = (h.title || "ROYAL MAGE TRAINING").split(/\s+/); const mid = Math.ceil(tl.length / 2);
+        x.fillStyle = "#4a3218"; x.textAlign = "center"; x.font = "900 76px TownSerif, Georgia, serif"; const tl = (h.title || "ACADEMY OF AUREL").split(/\s+/); const mid = Math.ceil(tl.length / 2);
         x.fillText(tl.slice(0, mid).join(" "), 0, -220); x.fillText(tl.slice(mid).join(" "), 0, -130); x.font = "italic 900 46px TownSerif, Georgia, serif"; x.fillStyle = "#7a5a32"; x.fillText(h.sub || "You are recommended", 0, -40);
         x.strokeStyle = "#c8b48a"; x.lineWidth = 4; for (let k = 0; k < 5; k++) { x.beginPath(); x.moveTo(-260, 60 + k * 70); x.lineTo(260, 60 + k * 70); x.stroke(); }
         x.fillStyle = "#c0262d"; x.beginPath(); x.arc(250, 400, 70, 0, 7); x.fill(); x.fillStyle = "#e8b030"; x.beginPath(); x.moveTo(215, 425); x.lineTo(215, 385); x.lineTo(232, 405); x.lineTo(250, 375); x.lineTo(268, 405); x.lineTo(285, 385); x.lineTo(285, 425); x.fill(); x.restore(); }
