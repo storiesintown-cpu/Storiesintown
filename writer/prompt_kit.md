@@ -175,6 +175,9 @@ Places beyond the town (`"place"` in a shot; their names in the stories are in `
 - `awakening`: the Hall of Awakening: stained-glass sun windows, chandeliers, students watching from balconies, the Awakening crystal spinning in brass rings on a rune dais (power tests, rank reveals, ceremonies).
 - `capital`: Aurel, the kingdom's capital: white houses with blue roofs along an avenue to a palace of white towers, airships drifting in the sky (arrivals, royal news, big-city episodes).
 - `glade`: night glade of glowing flowers under giant trees, fireflies, a pool that holds the moon (secrets, quiet magic, meetings at night).
+- `study`: a young mage's attic study: beams, an arched window at sunset, a rune circle on the floor, a chalkboard of spell diagrams, bookshelves, potions, candles (practice at night, a new idea, homework that goes wrong).
+- `royallib`: the Royal Library: white and blue hall, gold trims, a blue compass star on the floor, banners, towering shelves, the sealed blue door with a glowing magic lock ("royal mages only").
+- `camp`: night field camp in a forest clearing: blue-and-white striped tents, a campfire, banners, the full moon (field exams, night watches, surprise attacks).
 Mix them with the town: a story can start in town (the rule) and move to the academy or the arena (the showdown).
 
 Costumes (in the story's `cast`): `"hat": "wizard"` (pointy hat; `hatColor`, `hatAcc`) or `"hat": "hood"`; `"extras"`: `"robe"` (long robe; `robeColor`, `robeAcc`), `"mantle"` (long cape with a collar; `capeColor`), `"cape"` (short cape; `capeColor`), `"pauldrons"` (metal shoulders; `metalColor`), `"mask"` (band over the eyes; `maskColor`), `"goggles"`. With `"front": "armor"` (+ `frontAcc`) for fighters. The hero keeps his orange hoodie and glasses: he can add goggles or a cape for a story, never lose the hoodie.
@@ -206,12 +209,23 @@ Magic effects (in a shot's `"fx"`, with `"at"` = the phrase when it starts, opti
 - `"shock"`: comic/anime shock: white speed lines toward `"on"`'s face with a camera kick, colours kept (surprise, "WHAT?!" moments; lighter than `impact`).
 - `"air"`: particles in the air for the whole shot: `"kind"`: `embers` | `petals` | `fireflies` | `sparkles` | `snow` | `ash` (give big scenes atmosphere; one per shot, no `"on"`).
 
+- `"circles"`: MANY magic circles at once in the air around `"on"`, appearing one by one (`"n"`: 1–20, `"every"`: seconds between circles, default 0.08): the "how many circles can you hold" skill; pair with a `counter` title when the number matters.
+- `"shield"`: a bubble shield of hexagons around `"on"` with a circle under the feet (blocking an attack).
+- `"tornado"`: wind spell: green spiral ribbons around `"on"` (an enemy lifted: give them `do: "float"`).
+- `"cracks"`: glowing cracks spread on the ground from `"on"` (power leaking out, a big spell charging; red for villains).
+- `"mana"`: a swirl of sparks over `"on"`'s palm (first magic, mana control, practice).
+- `"skycircle"`: a giant magic circle opens in the sky above `"on"`; `"beam": true` = a column of light comes down a second later (the final spell).
+
 On-screen titles (a shot's `"hud"`: list, each with `"at"` = the phrase when it appears and optional `"until"`; they sit on top of the picture, keep them for the big beats, at most one per shot):
 - `{"type": "counter", "from": 0, "to": 1340, "title": "RANK F", "label": "MAGIC POWER"}`: a big number counting up (power tests, scores, prices, days).
 - `{"type": "spell", "text": "Ignis... surge!"}`: the incantation in golden letters lighting up one by one (when someone speaks a spell aloud: the same words as the line).
 - `{"type": "versus", "left": "HOODIE (F)", "right": "ROOK (B)"}`: duel board on top, names with their ranks.
 - `{"type": "chapter", "text": "THREE WEEKS EARLIER"}`: dark card with a time jump (cold opens: start with the climax for 3–4 s, then this card on the next shot, then the story from the start).
 - `{"type": "end", "title": "PART 2", "sub": "THE GLASSES"}`: "TO BE CONTINUED" end card on the last shot of a non-final part (with the "Comment PART 2" line).
+
+Staffs: `{"kind": "staff", "style": "crook" | "crystal" | "bandaged" | "candy" | "orb", "color": "#hex", "hold": "<who>"}` (every mage carries one in magic scenes: apprentices crook or bandaged, royal mages crystal, first-years candy, nobles orb). Also `wizardhat` (a pointed hat as an object), `sealdoor` (blue double door with a glowing magic lock, `"title"` above it), `tent` (striped, `colors`), `campfire`.
+Titles also: `{"type": "letter", "title": "ROYAL MAGE TRAINING", "sub": "You are recommended"}` (a parchment letter with a wax seal slides in: invitations, summons, results) and `{"type": "stamp", "text": "PASS", "color": "#2ec27e"}` (stamp slammed on screen: PASS, FAIL in red #e23b3b, RANK F, BANNED).
+Mage costumes ready in data/universe.json "figures": `apprentice` (brown robe), `royal_mage` (white-blue-gold), `wizard_student` (pointed hat), `noble_mage` (dark coat), `assassin` (black-red leather, villain).
 
 More props: `bonedragon` (dragon skeleton; `"rise": "<phrase>"` = the bones fly up and assemble from that word; `eyes`: the Necromante's), `statue` (hero on a plinth, `"who": "rulewright"` with an open book or `"knight"`; `"big": true`), `army` (`rows`, `cols`, `color`, `flag`: ranks of soldiers with spears and banners, at 10+ behind the cast), `poster` (`"title"`, `"text"`: 2–3 short lines; with the round glasses drawn: "MISSING / HAVE YOU SEEN / NONNA?"), `airship` (`color`, `y`), `banner` (`"text"`: words on a banner across the scene), `crystal` (the Awakening crystal on a stand).
 

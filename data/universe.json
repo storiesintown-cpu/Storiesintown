@@ -1103,6 +1103,128 @@
     ],
     "robeColor": "#5a5a62"
    }
+  },
+  "apprentice": {
+   "who": "apprentice mage: brown hooded robe with a V collar, learns circles and mana control",
+   "spec": {
+    "build": "kid",
+    "shirt": "#5a3a22",
+    "front": "buttons",
+    "frontAcc": "#8a6a42",
+    "sleeves": "#5a3a22",
+    "pants": "#4a2e1a",
+    "shoes": "#2a1a10",
+    "skin": "#f1c27d",
+    "extras": [
+     "robe",
+     "belt"
+    ],
+    "robeColor": "#4f321e",
+    "robeAcc": "#8a6a42"
+   },
+   "prop": {
+    "kind": "staff",
+    "style": "crook",
+    "hold": "<id>"
+   }
+  },
+  "royal_mage": {
+   "who": "royal mage: white and blue robe with gold trims, a crystal staff, lives by the rules of the Royal Library",
+   "spec": {
+    "build": "tall",
+    "shirt": "#f4efe2",
+    "front": "buttons",
+    "frontAcc": "#e2b33c",
+    "sleeves": "#f4efe2",
+    "pants": "#1b3f8e",
+    "shoes": "#1a1a2a",
+    "skin": "#f1c27d",
+    "extras": [
+     "robe",
+     "mantle",
+     "glowtrim"
+    ],
+    "robeColor": "#f4efe2",
+    "robeAcc": "#e2b33c",
+    "capeColor": "#1b3f8e",
+    "glow": "#8fd8ff"
+   },
+   "prop": {
+    "kind": "staff",
+    "style": "crystal",
+    "hold": "<id>"
+   }
+  },
+  "wizard_student": {
+   "who": "first-year wizard: blue pointed hat with a gold band, purple robe",
+   "spec": {
+    "build": "kid",
+    "shirt": "#4a2e7a",
+    "front": "buttons",
+    "frontAcc": "#ffd23f",
+    "sleeves": "#4a2e7a",
+    "pants": "#2a1a4a",
+    "shoes": "#1a1a1a",
+    "skin": "#e8b48a",
+    "hat": "wizard",
+    "hatColor": "#2e3f8e",
+    "hatAcc": "#ffd23f",
+    "extras": [
+     "robe"
+    ],
+    "robeColor": "#3a2268",
+    "robeAcc": "#ffd23f"
+   },
+   "prop": {
+    "kind": "staff",
+    "style": "candy",
+    "hold": "<id>"
+   }
+  },
+  "assassin": {
+   "who": "the assassin: black-and-red leather with straps, a short knife, attacks at night (villain voice)",
+   "spec": {
+    "build": "tall",
+    "shirt": "#1a1416",
+    "front": "armor",
+    "frontAcc": "#8a1a22",
+    "sleeves": "#1a1416",
+    "pants": "#141012",
+    "shoes": "#0a0a0a",
+    "skin": "#e8d8cc",
+    "hair": "spiky",
+    "hairColor": "#e8e8ee",
+    "extras": [
+     "belt",
+     "sash",
+     "pauldrons"
+    ],
+    "sashColor": "#8a1a22"
+   }
+  },
+  "noble_mage": {
+   "who": "noble student mage: dark coat over a grey waistcoat, rich and proud",
+   "spec": {
+    "build": "tall",
+    "shirt": "#2a2024",
+    "front": "tie",
+    "frontAcc": "#8a8a96",
+    "sleeves": "#2a2024",
+    "pants": "#1e1a1c",
+    "shoes": "#0e0c0c",
+    "skin": "#f1c27d",
+    "hair": "side",
+    "hairColor": "#1a1210",
+    "extras": [
+     "belt"
+    ]
+   },
+   "prop": {
+    "kind": "staff",
+    "style": "orb",
+    "color": "#ff8fd8",
+    "hold": "<id>"
+   }
   }
  },
  "creatures": {

@@ -286,10 +286,14 @@ FX_SFX = {
     "relic": [("shimmer", -13, 0.0)], "readrule": [("sparkle", -10, 0.0), ("shimmer", -14, 0.08)], "rocks": [("crunch", -8, 0.0), ("knock", -10, 0.1), ("blast", -14, 0.05)],
     "darkorb": [("charge", -10, 0.0), ("zap", -15, 0.3)], "breath": [("roar", -10, 0.0), ("fire", -9, 0.05)], "drop": [("knock", -13, 0.35)],
     "shock": [("whoosh", -10, 0.0), ("hit", -13, 0.0)], "air": [],
+    "circles": [("shimmer", -11, 0.0), ("charge", -14, 0.1), ("sparkle", -14, 0.4)], "shield": [("whoosh", -12, 0.0), ("shimmer", -12, 0.05)],
+    "tornado": [("whoosh", -8, 0.0), ("whoosh", -12, 0.5)], "cracks": [("crunch", -10, 0.0), ("charge", -14, 0.1)], "mana": [("sparkle", -13, 0.0)],
+    "skycircle": [("charge", -10, 0.0), ("rise", -11, 0.3), ("blast", -9, 1.0)],
 }
 # on-screen titles (shot "hud") -> sound when they appear
 HUD_SFX = {"counter": [("rise", -12, 0.0), ("ding", -10, 1.6)], "spell": [("shimmer", -13, 0.0)], "versus": [("slam", -10, 0.0)],
-           "chapter": [("whoosh", -14, 0.0)], "end": [("slam", -9, 0.0), ("bell", -16, 0.05)]}
+           "chapter": [("whoosh", -14, 0.0)], "end": [("slam", -9, 0.0), ("bell", -16, 0.05)],
+           "letter": [("whoosh", -14, 0.0), ("ding", -14, 0.3)], "stamp": [("slam", -6, 0.05)]}
 # action -> sound when a cast member starts it
 DO_SFX = {"shock": [("pop", -13, 0.0)], "cheer": [("pop", -14, 0.0)], "jump": [("boing", -12, 0.05)], "fall": [("womp", -12, 0.0), ("knock", -12, 0.3)],
           "throw": [("whoosh", -12, 0.1)], "kick": [("knock", -10, 0.15)], "float": [("rise", -15, 0.0)], "clap": [("clap", -14, 0.0), ("clap", -14, 0.22), ("clap", -15, 0.44)],

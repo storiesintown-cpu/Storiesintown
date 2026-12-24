@@ -341,9 +341,9 @@
     if (!hud) hudSetup(); const x = hud.x; x.clearRect(0, 0, 1080, 1920);
     for (const h of items) { const dt = time - h.t0, life = h.t1 - h.t0, out = 1 - ease((time - (h.t1 - 0.25)) / 0.25), inn = ease(dt / 0.3), op = Math.min(inn, out);
       if (h.type === "counter") { const k = ease(dt / (h.dur || 1.6)), v = (h.from || 0) + ((h.to || 0) - (h.from || 0)) * k, pop = 1 + 0.25 * Math.max(0, 1 - Math.abs(dt - (h.dur || 1.6)) * 5);
-        if (h.title) glowText(x, h.title, 540, 300, 110, "#ffe9a0", h.color || "#ffb000", undefined, "900", op);
-        glowText(x, fmt(v), 540, 470, 210 * pop, "#ffffff", h.color || "#ff9a1a", undefined, "900", op);
-        if (h.label) glowText(x, h.label, 540, 610, 52, "#ffe8c0", "#000000", undefined, "900", op); }
+        if (h.title) glowText(x, h.title, 540, 190, 100, "#ffe9a0", h.color || "#ffb000", undefined, "900", op);
+        glowText(x, fmt(v), 540, 340, 190 * pop, "#ffffff", h.color || "#ff9a1a", undefined, "900", op);
+        if (h.label) glowText(x, h.label, 540, 465, 50, "#ffe8c0", "#000000", undefined, "900", op); }
       else if (h.type === "spell") { const txt = h.text || "", n = Math.min(txt.length, Math.floor(dt / Math.max(0.04, (h.dur || 1.0) / Math.max(1, txt.length)))), show = txt.slice(0, n + 1);
         x.save(); x.font = `italic 900 ${h.size || 96}px TownSerif, Georgia, serif`; const wFull = x.measureText(txt).width; x.restore();
         x.save(); x.font = `italic 900 ${h.size || 96}px TownSerif, Georgia, serif`; x.textAlign = "left"; x.textBaseline = "middle"; x.globalAlpha = op;
@@ -359,5 +359,227 @@
         if (h.sub) glowText(x, h.sub, 540, 1090, 84, "#ffd23f", h.color || "#ff9a00", undefined, "900", op); } }
     hud.tex.needsUpdate = true; return true;
   };
+  T.hudCanvas = () => { if (!hud) hudSetup(); return hud.cv; };
+  T.hudTouch = () => { if (hud) hud.tex.needsUpdate = true; };
   T.hudRender = (time) => { if (!T.hudDraw(time)) return; const R = T.R; R.setRenderTarget(null); const a = R.autoClear; R.autoClear = false; R.render(hud.sc, T.postCam); R.autoClear = a; };
+})();
+
+/* Saga extras, batch 2 (from the "royal mage" reference): the mage's attic study, the Royal Library, a night field camp;
+   many magic circles at once, shield bubble, wind tornado, glowing ground cracks, mana in the hand, a giant circle in
+   the sky; staffs (crook, crystal, bandaged, candy, orb), a sealed door with a magic lock, striped tents, a campfire;
+   on-screen letter (recommendation) and PASS/FAIL stamp. */
+(function () {
+  const T = window.TOWN, X = T.EXTRA, M = (c, o) => T.mat(c, o), ADD = THREE.AdditiveBlending;
+  const box = (p, w, h, d, mat, x, y, z, r = 0.1) => { const m = T.mesh(r > 0 ? T.rbox(w, h, d, r, 2) : T.box(w, h, d), mat, x, y, z); p.add(m); return m; };
+  const lamp = (g, color, I, x, y, z, dist = 60) => { const l = new THREE.PointLight(color, I, dist, 1.6); l.position.set(x, y, z); g.add(l); return l; };
+  function set(name, Xpos, size) { const g = T.group(T.scene, Xpos, 0, 0); T.reg(g); g.userData.size = size; g.userData.furniture = []; T.WORLD.rooms[name] = g; return g; }
+  const solid = (g, o) => { g.updateMatrixWorld(true); g.userData.furniture.push(new THREE.Box3().setFromObject(o)); return o; };
+  const k01 = (t, a, b) => Math.min(1, Math.max(0, (t - a) / Math.max(1e-4, b - a)));
+  // a detailed magic circle (rings, runes, star, small orbit circles), white on transparent, tinted by the material
+  function circleTex(seed) {
+    const c = T.canvas(512, 512), x = c.getContext("2d"); x.translate(256, 256); x.strokeStyle = "#fff"; x.fillStyle = "#fff"; x.lineCap = "round";
+    const ring = (r, w) => { x.lineWidth = w; x.beginPath(); x.arc(0, 0, r, 0, 7); x.stroke(); };
+    ring(244, 8); ring(232, 2); ring(200, 5); ring(120, 3); ring(70, 2);
+    x.font = "bold 26px serif"; x.textAlign = "center"; x.textBaseline = "middle"; const G = "ᚠᚢᚦᚨᚱᚲᚷᚹᚺᚾᛁᛃᛇᛈᛉᛊᛏᛒᛖᛗᛚᛜᛞᛟ";
+    for (let k = 0; k < 28; k++) { x.save(); x.rotate(k / 28 * 6.283); x.fillText(G[(k + seed * 5) % G.length], 0, -216); x.restore(); }
+    const n = 5 + (seed % 3); x.lineWidth = 4; x.beginPath(); for (let k = 0; k <= n; k++) { const a = -Math.PI / 2 + k * (n === 6 ? 2 : 2) * Math.PI / n * (n === 5 ? 2 : 1); x[k ? "lineTo" : "moveTo"](Math.cos(a) * 200, Math.sin(a) * 200); } x.stroke();
+    for (let k = 0; k < 8; k++) { const a = k / 8 * 6.283; x.lineWidth = 3; x.beginPath(); x.arc(Math.cos(a) * 160, Math.sin(a) * 160, 22, 0, 7); x.stroke(); x.beginPath(); x.moveTo(Math.cos(a) * 120, Math.sin(a) * 120); x.lineTo(Math.cos(a) * 200, Math.sin(a) * 200); x.stroke(); }
+    return T.tex(c);
+  }
+  const CIRC = [0, 1, 2].map(circleTex);
+  const crackTex = (() => { const c = T.canvas(512, 512), x = c.getContext("2d"), r = T.rng(7); x.strokeStyle = "#fff"; x.lineCap = "round";
+    const br = (px, py, a, len, w, d) => { if (d > 5 || len < 8) return; const nx = px + Math.cos(a) * len, ny = py + Math.sin(a) * len; x.lineWidth = w; x.beginPath(); x.moveTo(px, py); x.lineTo(nx, ny); x.stroke();
+      br(nx, ny, a + (r() - 0.5) * 0.9, len * 0.8, w * 0.75, d + 1); if (r() < 0.55) br(nx, ny, a + (r() - 0.5) * 2, len * 0.6, w * 0.6, d + 1); };
+    for (let k = 0; k < 9; k++) br(256, 256, k / 9 * 6.283 + r() * 0.4, 50, 7, 0); return T.tex(c); })();
+  const pool = []; let nP = 0;
+  T.onFrame((c, ph) => { if (ph === "pre") { nP = 0; for (const m of pool) m.visible = false; } });
+  const quad = (tex, col, pos, size, op) => {
+    if (nP >= pool.length) { const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ transparent: true, blending: ADD, depthWrite: false, side: THREE.DoubleSide })); m.renderOrder = 5; m.frustumCulled = false; T.scene.add(m); pool.push(m); }
+    const m = pool[nP++]; m.visible = true; m.material.map = tex; m.material.color.set(col); m.material.opacity = op; m.position.set(pos[0], pos[1], pos[2]); m.rotation.set(0, 0, 0); m.scale.set(size, size, 1); return m;
+  };
+  const hexMix = (a, b) => (Math.random() < 0.5 ? a : b);
+
+  // ------------------------------------------------------------------ places
+  T.onBoot(() => {
+    const lib = T.texLib;
+    // MAGE'S STUDY (X 4600): attic room with beams, an arched window, a rune circle painted on the floor, a chalkboard, books, candles, potions
+    {
+      const w = 26, d = 22, h = 16, g = set("study", 4600, [w, d, h]);
+      const fl = T.mesh(T.plane(w, d + 20), M("#ffffff", { map: lib.planksTex("#8a5a32", 512, [3, 4]), r: 0.85 }), 0, 0, 6, { cast: false }); fl.rotation.x = -Math.PI / 2; g.add(fl);
+      const wallM = M("#efe2c4", { r: 0.9 }), beam = M("#6b4226", { r: 0.85 });
+      box(g, w, h, 1, wallM, 0, h / 2, -d / 2, 0); for (const sx of [-1, 1]) box(g, 1, h, d + 20, wallM, sx * w / 2, h / 2, 6, 0);
+      for (let k = 0; k < 5; k++) box(g, w, 0.8, 0.8, beam, 0, h - 1, -d / 2 + 2 + k * 6, 0);
+      for (const sx of [-1, 1]) { const rf = box(g, 0.8, 0.8, d + 20, beam, sx * 6, h - 0.6, 6, 0); }
+      // arched window with sunset / night sky behind
+      const win = T.group(g, 0, 7, -d / 2 + 0.6); box(win, 8.4, 0.5, 0.4, beam, 0, -4, 0, 0);
+      const glass = T.mesh(T.plane(7.6, 7.6), M("#ffb070", { e: "#ff9a50", ei: 1.0 }), 0, 0, -0.1); win.add(glass);
+      win.add(T.mesh(new THREE.CircleGeometry(3.8, 24, 0, Math.PI), M("#ffb070", { e: "#ff9a50", ei: 1.0 }), 0, 3.8, -0.1));
+      for (const x of [-1.9, 0, 1.9]) box(win, 0.25, 11, 0.3, beam, x, 1.4, 0, 0); for (const y of [-1.5, 1.5]) box(win, 7.6, 0.25, 0.3, beam, 0, y, 0, 0);
+      // rune circle on the floor
+      const rc = T.mesh(T.plane(12, 12), new THREE.MeshBasicMaterial({ map: CIRC[0], color: "#f3e6c8", transparent: true, depthWrite: false, opacity: 0.9 }), 0, 0.03, 0, { cast: false }); rc.rotation.x = -Math.PI / 2; g.add(rc);
+      // chalkboard on the left wall: circles diagram, one crossed out
+      const cb = (() => { const c = T.canvas(512, 320), x = c.getContext("2d"); x.fillStyle = "#23352c"; x.fillRect(0, 0, 512, 320); x.strokeStyle = "#e8e8e0"; x.lineWidth = 4;
+        for (let r = 0; r < 4; r++) { const y = 50 + r * 72; x.beginPath(); x.moveTo(40, y); x.lineTo(200, y); x.stroke(); x.beginPath(); x.moveTo(200, y); x.lineTo(185, y - 8); x.moveTo(200, y); x.lineTo(185, y + 8); x.stroke();
+          for (let q = 0; q <= r; q++) { x.beginPath(); x.arc(260 + q * 56, y, 22, 0, 7); x.stroke(); x.beginPath(); x.arc(260 + q * 56, y, 10, 0, 7); x.stroke(); } }
+        x.strokeStyle = "#ff5a5a"; x.lineWidth = 9; x.beginPath(); x.moveTo(40, 24); x.lineTo(200, 80); x.moveTo(40, 80); x.lineTo(200, 24); x.stroke(); return T.tex(c); })();
+      const board = T.group(g, -w / 2 + 0.7, 5.5, -2); board.rotation.y = Math.PI / 2; box(board, 9, 5.8, 0.3, beam, 0, 0, -0.1, 0.05); board.add(T.mesh(T.plane(8.4, 5.2), M("#ffffff", { map: cb, r: 0.95 }), 0, 0, 0.08));
+      // bookshelves and desk
+      for (const z of [-7, 2]) { const sh = T.group(g, w / 2 - 1.4, 0, z); box(sh, 2.4, 9, 6, beam, 0, 4.5, 0, 0.05); solid(g, sh);
+        const r = T.rng(z + 20); for (let row = 0; row < 4; row++) for (let k = 0; k < 9; k++) box(sh, 1.8, 1.4 + r() * 0.4, 0.5, M(["#7a1f2a", "#2e5fb0", "#2e7d32", "#c9a227", "#5a3a8a"][(k + row) % 5], { r: 0.8 }), -0.2, 1.2 + row * 2.1, -2.4 + k * 0.6, 0); }
+      const desk = T.group(g, -6, 0, -7); box(desk, 6, 0.5, 3, beam, 0, 3, 0, 0.05); for (const sx of [-1, 1]) for (const sz of [-1, 1]) box(desk, 0.4, 3, 0.4, beam, sx * 2.6, 1.5, sz * 1.2, 0); solid(g, desk);
+      for (let k = 0; k < 4; k++) { const c = ["#7fd8ff", "#ff8fd8", "#9bff6a", "#ffd23f"][k]; desk.add(T.mesh(T.cyl(0.35, 0.45, 0.9, 10), M(c, { e: c, ei: 0.8, t: 1, op: 0.85 }), -2 + k * 0.9, 3.7, 0.4)); }
+      box(desk, 1.6, 0.4, 2.2, M("#7a1f2a"), 1.6, 3.45, 0, 0.04);
+      for (const [x, z] of [[-8.5, -7.5], [3, -10], [10, 5], [-10, 6]]) { g.add(T.mesh(T.cyl(0.18, 0.18, 1.1, 8), M("#fff4d0", { e: "#ffd890", ei: 1.6 }), x, 3.9, z)); lamp(g, "#ffb060", 10, x, 4.8, z, 14); }
+      lamp(g, "#ffb070", 30, 0, 8, -d / 2 + 3, 30);
+      g.updateMatrixWorld(true);
+    }
+    // ROYAL LIBRARY (X 4800): white and blue hall, gold trims, a compass star on the floor, blue banners, tall shelves, the sealed door
+    {
+      const w = 50, d = 46, h = 30, g = set("royallib", 4800, [w, d, h]);
+      const ftex = (() => { const c = T.canvas(1024, 1024), x = c.getContext("2d"); x.fillStyle = "#f4ecd8"; x.fillRect(0, 0, 1024, 1024); x.translate(512, 512);
+        x.fillStyle = "#1b3f8e"; for (let k = 0; k < 16; k++) { x.save(); x.rotate(k / 16 * 6.283); x.beginPath(); x.moveTo(0, -(k % 2 ? 300 : 470)); x.lineTo(34, -80); x.lineTo(-34, -80); x.fill(); x.restore(); }
+        x.strokeStyle = "#e2b33c"; x.lineWidth = 14; x.beginPath(); x.arc(0, 0, 480, 0, 7); x.stroke(); x.beginPath(); x.arc(0, 0, 120, 0, 7); x.stroke(); x.fillStyle = "#e2b33c"; x.beginPath(); x.arc(0, 0, 50, 0, 7); x.fill(); return T.tex(c); })();
+      const fl = T.mesh(T.plane(w, d + 26), M("#ffffff", { map: lib.tilesTex("#f4ecd8", "#d8c8a8", 96, 96, 512, [6, 8], 3, 0.04), r: 0.4 }), 0, 0, 12, { cast: false }); fl.rotation.x = -Math.PI / 2; g.add(fl);
+      const star = T.mesh(T.plane(22, 22), M("#ffffff", { map: ftex, r: 0.4 }), 0, 0.02, 4, { cast: false }); star.rotation.x = -Math.PI / 2; g.add(star);
+      const white = M("#f7f1e2", { r: 0.7 }), blue = M("#1b3f8e", { r: 0.7 }), gold = M("#e2b33c", { m: 0.6, r: 0.35 });
+      box(g, w, h, 1, white, 0, h / 2, -d / 2, 0); for (const sx of [-1, 1]) box(g, 1, h, d + 26, white, sx * w / 2, h / 2, 12, 0);
+      box(g, w, 1.2, 1.4, gold, 0, h - 3, -d / 2 + 0.8, 0.1);
+      // tall shelves along the side walls with a gold rail
+      for (const sx of [-1, 1]) { const sh = T.group(g, sx * (w / 2 - 1.6), 0, 6); box(sh, 3, 22, d + 6, M("#6b4226", { r: 0.8 }), 0, 11, 0, 0.05); solid(g, sh);
+        const r = T.rng(sx + 5); for (let row = 0; row < 7; row++) for (let k = 0; k < 22; k++) box(sh, 0.6, 2.2 + r() * 0.6, 1.9, M(["#7a1f2a", "#1b3f8e", "#2e7d32", "#c9a227", "#5a3a8a", "#e8d8b4"][(k * 3 + row) % 6], { r: 0.8 }), -sx * 1.3, 1.6 + row * 3, -d / 2 + 1.8 + k * 2.1, 0);
+        box(g, 0.25, 0.25, d + 6, gold, sx * (w / 2 - 3.4), 8, 6, 0); }
+      // blue banners with a gold emblem
+      const bTex = (() => { const c = T.canvas(128, 384), x = c.getContext("2d"); x.fillStyle = "#1b3f8e"; x.fillRect(0, 0, 128, 384); x.fillStyle = "#e2b33c"; x.fillRect(0, 0, 128, 14);
+        x.strokeStyle = "#e2b33c"; x.lineWidth = 8; x.beginPath(); x.arc(64, 130, 34, 0, 7); x.stroke(); x.beginPath(); x.moveTo(64, 90); x.lineTo(64, 240); x.stroke(); x.beginPath(); x.moveTo(30, 384); x.lineTo(64, 330); x.lineTo(98, 384); x.fillStyle = "#f7f1e2"; x.fill(); return T.tex(c); })();
+      for (const x of [-15, -8, 8, 15]) g.add(T.mesh(T.plane(3, 9), M("#ffffff", { map: bTex, r: 0.8, side: THREE.DoubleSide }), x, 17, -d / 2 + 0.7));
+      // the sealed door at the back
+      X.props.sealdoor(T.group(g, 0, 0, -d / 2 + 0.6), { sign: false });
+      for (const z of [-8, 10]) { const ch = T.group(g, 0, h - 7, z); const rg = T.mesh(new THREE.TorusGeometry(3.5, 0.25, 8, 28), gold, 0, 0, 0); rg.rotation.x = Math.PI / 2; ch.add(rg);
+        for (let k = 0; k < 10; k++) { const a = k / 10 * 6.283; ch.add(T.mesh(T.cyl(0.15, 0.15, 0.7, 6), M("#fff4d0", { e: "#ffd890", ei: 2 }), Math.cos(a) * 3.5, 0.5, Math.sin(a) * 3.5)); } lamp(g, "#fff0d0", 50, 0, h - 8, z, 40); }
+      // crystal pedestals
+      for (const sx of [-1, 1]) X.props.crystal(T.group(g, sx * 9, 0, -12), { color: "#7fd8ff" });
+      g.updateMatrixWorld(true);
+    }
+    // FIELD CAMP (X 5000): night clearing in the forest, blue-and-white striped tents, a campfire with logs, banners on poles, the moon
+    {
+      const g = set("camp", 5000, [90, 80, 40]);
+      const ground = T.mesh(T.plane(300, 300), M("#ffffff", { map: lib.noiseTex("#6a4a30", ["#5a3e28", "#7a5a3a", "#4a6a30"], 900, 512, [24, 24], 5), r: 1 }), 0, -0.02, 0, { cast: false }); ground.rotation.x = -Math.PI / 2; g.add(ground);
+      const r = T.rng(31), bark = M("#3a2a20", { r: 0.95 }), leaf = M("#1f4a2a", { r: 0.9 });
+      for (let k = 0; k < 26; k++) { const a = r() * 6.283, R = 34 + r() * 30, x = Math.cos(a) * R, z = Math.sin(a) * R - 6; if (z > 22) continue;
+        const tr = T.group(g, x, 0, z); tr.add(T.mesh(T.cyl(0.9, 1.3, 14, 7), bark, 0, 7, 0)); for (let q = 0; q < 4; q++) tr.add(T.mesh(new THREE.ConeGeometry(6 - q * 1.2, 6, 8), leaf, 0, 11 + q * 3.5, 0)); }
+      for (const [x, z, s, ry] of [[-14, -14, 1.2, 0.4], [12, -16, 1.4, -0.3], [-22, 2, 1, 1.2], [24, 0, 1.1, -1.1], [0, -26, 1.6, 0]]) X.props.tent(T.group(g, x, 0, z), { s, ry });
+      X.props.campfire(T.group(g, 0, 0, -2), {});
+      for (const [x, z] of [[-18, -6], [18, -8]]) { box(g, 0.3, 10, 0.3, M("#3a2a20"), x, 5, z, 0); g.add(T.mesh(T.plane(2.4, 5), M("#1b3f8e", { r: 0.8, side: THREE.DoubleSide }), x + 1.3, 7.4, z)); }
+      g.updateMatrixWorld(true);
+    }
+  });
+  T.SKIES.camp = { sat: 1.2, top: "#030818", mid: "#0c1a44", bot: "#1c2c5c", fog: "#0e1a3a", fogN: 50, fogF: 300, hemi: ["#9fb4ff", "#1a1410", 0.6], sun: ["#c8d4ff", 1.1], sunDir: [-0.3, 0.8, 0.4], fill: 0.4, exp: 1.12, stars: 1, moon: 1, win: 0, lamps: 0, clouds: 0 };
+  T.SKIES.study = { sat: 1.2, top: "#3a1a40", mid: "#c8603a", bot: "#ffb070", fog: "#5a3020", fogN: 60, fogF: 300, hemi: ["#ffd8b0", "#3a2418", 0.9], sun: ["#ffb070", 1.6], sunDir: [0.2, 0.5, 0.8], fill: 0.45, exp: 1.08, stars: 0, moon: 0, win: 1, lamps: 0, clouds: 0 };
+  T.SKIES.royallib = { sat: 1.15, top: "#5a8ad8", mid: "#b8d4ff", bot: "#f0f4ff", fog: "#f0ecdf", fogN: 120, fogF: 520, hemi: ["#fffaf0", "#6a6050", 1.15], sun: ["#fff4e0", 2.2], sunDir: [0.3, 0.9, 0.4], fill: 0.5, exp: 1.08, stars: 0, moon: 0, win: 0, lamps: 0, clouds: 0 };
+
+  // ------------------------------------------------------------------ props
+  // a staff to hold ("hold": "me"): o.style crook | crystal | bandaged | candy | orb; o.color = the crystal/orb colour
+  X.props.staff = (g, o) => {
+    const s = T.group(g, 0, -1.6, 0), wood = M(o.wood || "#7a5230", { r: 0.8 }), L = 6.4, cc = o.color || "#7fd8ff", st = o.style || "crook";
+    if (st === "candy") { for (let k = 0; k < 16; k++) box(s, 0.32, L / 16, 0.32, M(k % 2 ? "#ffffff" : "#e23b3b"), 0, k * L / 16 + L / 32, 0, 0); }
+    else if (st === "bandaged") { box(s, 0.3, L, 0.3, wood, 0, L / 2, 0, 0.05); for (let k = 0; k < 10; k++) { const b = box(s, 0.42, 0.28, 0.42, M("#f2ecdc", { r: 0.9 }), 0, 0.5 + k * 0.55, 0, 0.04); b.rotation.z = 0.15 * (k % 2 ? 1 : -1); } }
+    else box(s, 0.3, L, 0.3, wood, 0, L / 2, 0, 0.05);
+    if (st === "crook" || st === "bandaged") { const hook = T.mesh(new THREE.TorusGeometry(0.7, 0.15, 8, 16, Math.PI * 1.3), wood, 0.7, L + 0.1, 0); hook.rotation.z = Math.PI * 0.05; s.add(hook); }
+    if (st === "crystal" || st === "crook") { const cr = T.mesh(new THREE.OctahedronGeometry(st === "crystal" ? 0.8 : 0.45, 0), M(cc, { e: cc, ei: 1.6, r: 0.1 }), st === "crook" ? 1.4 : 0, st === "crook" ? L - 0.4 : L + 1.2, 0); cr.scale.y = 1.6; s.add(cr);
+      if (st === "crystal") for (const sx of [-1, 1]) { const p = box(s, 0.14, 1.2, 0.14, M("#e2b33c", { m: 0.6, r: 0.3 }), sx * 0.45, L + 0.4, 0, 0); p.rotation.z = -sx * 0.4; }
+      T.animate(g, (t) => { cr.rotation.y = t * 1.2; }); }
+    if (st === "orb") { box(s, 0.8, 0.25, 0.8, M("#e2b33c", { m: 0.6, r: 0.3 }), 0, L, 0, 0.05); s.add(T.mesh(T.sph(0.55, 16, 12), M(cc, { e: cc, ei: 1.8, r: 0.1 }), 0, L + 0.6, 0)); }
+  };
+  // wizard's pointed hat as a prop (to drop, to hold, on a table): o.color
+  X.props.wizardhat = (g, o) => { g.add(T.mesh(T.cyl(1.4, 1.4, 0.12, 20), M(o.color || "#2e3f8e"), 0, 0.06, 0)); const c = T.mesh(new THREE.ConeGeometry(0.9, 2.6, 16), M(o.color || "#2e3f8e"), 0, 1.4, 0); c.rotation.z = 0.15; g.add(c); g.add(T.mesh(T.sph(0.18, 8, 6), M("#ffd23f", { e: "#ffd23f", ei: 1 }), 0.25, 2.65, 0)); };
+  // the sealed door: double door with a glowing magic circle and a padlock; o.sign adds "OFFICIAL ROYAL MAGES ONLY"
+  X.props.sealdoor = (g, o) => {
+    const gold = M("#e2b33c", { m: 0.6, r: 0.35 }), dm = M("#1b3f8e", { r: 0.6 }), W2 = 12, H2 = 16;
+    box(g, W2 + 2, H2 + 1, 1, M("#f7f1e2", { r: 0.7 }), 0, (H2 + 1) / 2, -0.4, 0.1); for (const sx of [-1, 1]) box(g, W2 / 2 - 0.15, H2, 0.5, dm, sx * W2 / 4, H2 / 2, 0, 0.05);
+    g.add(T.mesh(new THREE.CircleGeometry(W2 / 2, 24, 0, Math.PI), dm, 0, H2, 0.01)); box(g, 0.3, H2, 0.6, gold, 0, H2 / 2, 0.1, 0);
+    const lt = (() => { const c = T.canvas(512, 128), x = c.getContext("2d"); x.fillStyle = "#1b3f8e"; x.fillRect(0, 0, 512, 128); x.strokeStyle = "#e2b33c"; x.lineWidth = 8; x.strokeRect(6, 6, 500, 116);
+      x.fillStyle = "#f3dfae"; x.font = "900 64px TownSerif, Georgia, serif"; x.textAlign = "center"; x.textBaseline = "middle"; x.fillText(o.title || "ROYAL LIBRARY", 256, 68); return T.tex(c); })();
+    g.add(T.mesh(T.plane(9, 2.25), M("#ffffff", { map: lt, r: 0.6 }), 0, H2 + 3.3, 0.1));
+    const seal = T.mesh(T.plane(9, 9), new THREE.MeshBasicMaterial({ map: CIRC[1], color: o.color || "#8fd8ff", transparent: true, blending: ADD, depthWrite: false }), 0, H2 * 0.55, 0.35); g.add(seal);
+    const lock = T.group(g, 0, H2 * 0.45, 0.5); box(lock, 1.2, 1.1, 0.4, M("#c9c9d6", { m: 0.9, r: 0.3 }), 0, 0, 0, 0.1); const sh = T.mesh(new THREE.TorusGeometry(0.4, 0.12, 8, 16, Math.PI), M("#c9c9d6", { m: 0.9, r: 0.3 }), 0, 0.55, 0); lock.add(sh);
+    T.animate(g, (t) => { seal.rotation.z = t * 0.25; seal.material.opacity = 0.75 + 0.25 * Math.sin(t * 2); });
+    if (o.sign !== false && T.EXTRA.props.banner) { /* use the kit sign prop if wanted */ }
+  };
+  // a striped tent: o.colors [a, b], o.s, o.ry
+  X.props.tent = (g, o) => {
+    const s = o.s || 1, [ca, cb] = o.colors || ["#2e5fb0", "#f4efe2"], t = T.group(g, 0, 0, 0); t.scale.setScalar(s); t.rotation.y = o.ry || 0;
+    for (let k = 0; k < 12; k++) { const seg = T.mesh(new THREE.ConeGeometry(4, 5, 12, 1, true, k / 12 * 6.283, 6.283 / 12), M(k % 2 ? ca : cb, { r: 0.85, side: THREE.DoubleSide }), 0, 6.5, 0); t.add(seg);
+      const wall = T.mesh(new THREE.CylinderGeometry(4, 4, 4, 12, 1, true, k / 12 * 6.283, 6.283 / 12), M(k % 2 ? ca : cb, { r: 0.85, side: THREE.DoubleSide }), 0, 2, 0); t.add(wall); }
+    box(t, 2, 3.4, 0.1, M("#1a1410"), 0, 1.7, 4.02, 0); box(t, 0.15, 2, 0.15, M("#3a2a20"), 0, 9.8, 0, 0); box(t, 1.4, 0.8, 0.05, M(ca), 0.75, 10.4, 0, 0);
+  };
+  // a campfire with stones and logs, flickering light
+  X.props.campfire = (g, o) => {
+    const st = M("#8a8478", { r: 0.95, flat: true }); for (let k = 0; k < 10; k++) { const a = k / 10 * 6.283; const s2 = T.mesh(new THREE.DodecahedronGeometry(0.55, 0), st, Math.cos(a) * 1.8, 0.3, Math.sin(a) * 1.8); g.add(s2); }
+    for (let k = 0; k < 4; k++) { const l = box(g, 0.45, 0.45, 2.8, M("#5a3a1a"), 0, 0.5, 0, 0.1); l.rotation.y = k * 0.8; l.rotation.x = 0.3; }
+    for (const [x, z, ry] of [[-4, 2, 0.3], [4, 1.5, -0.4]]) { const lg = T.mesh(T.cyl(0.6, 0.6, 4, 10), M("#6b4226"), x, 0.6, z); lg.rotation.set(0, ry, Math.PI / 2); g.add(lg); }
+    const fl = [0, 1, 2].map((k) => { const m = T.mesh(new THREE.ConeGeometry(0.9 - k * 0.2, 2.4 - k * 0.4, 7), M(["#ff5a1f", "#ff9a2a", "#ffe08a"][k], { e: ["#ff5a1f", "#ff9a2a", "#ffe08a"][k], ei: 2.5 }), 0, 1.4, 0); g.add(m); return m; });
+    const L = lamp(g, "#ff9a40", 60, 0, 3, 0, 30);
+    T.animate(g, (t) => { fl.forEach((m, k) => { m.scale.y = 1 + 0.18 * Math.sin(t * (9 + k * 3) + k); m.rotation.y = t * (1 + k); }); L.intensity = 55 + 12 * Math.sin(t * 13) * Math.sin(t * 7); });
+  };
+
+  // ------------------------------------------------------------------ effects
+  // many magic circles at once: "n" circles (1–20) appear one by one in an arc behind and around "on", facing the camera, each with a glowing core
+  X.fx.circles = ({ t, f, on, tp, light, c }) => { if (!on) return; const H = tp(f.on, "body", t), n = Math.min(20, f.n || 6), cc = f.color || "#ffd28a", core = f.core || "#8fd8ff";
+    const camR = new THREE.Vector3().subVectors(new THREE.Vector3(H[0], H[1], H[2]), T.cam.position).normalize(), right = new THREE.Vector3().crossVectors(camR, new THREE.Vector3(0, 1, 0)).normalize();
+    for (let i = 0; i < n; i++) { const k = k01(t, f.t0 + i * (f.every ?? 0.08), f.t0 + i * (f.every ?? 0.08) + 0.25); if (k <= 0) continue;
+      const ring = Math.floor(i / 8), a = (i % 8) / 8 * Math.PI * 1.6 - Math.PI * 0.8 + ring * 0.2, R = 3.2 + ring * 2.4, sz = (2.4 - ring * 0.3) * (f.size || 1) * (0.4 + 0.6 * k);
+      const P = new THREE.Vector3(H[0], H[1] + 1.2, H[2]).addScaledVector(right, Math.sin(a) * R).add(new THREE.Vector3(0, Math.cos(a) * R * 0.7, 0)).addScaledVector(camR, 1.5 + ring);
+      const m = quad(CIRC[i % 3], cc, [P.x, P.y, P.z], sz, k); m.quaternion.copy(T.cam.quaternion); m.rotateZ(t * (i % 2 ? 0.6 : -0.6));
+      T.FX.sprite("glow", [P.x, P.y, P.z], sz * 0.55, k, 0, core); T.FX.sprite("star", [P.x, P.y, P.z], sz * 0.25, k * (0.6 + 0.4 * Math.sin(t * 9 + i)), t, "#ffffff"); }
+    light([H[0], H[1] + 2, H[2] - 1], core, 30, 20); c.post({ bloom: 1.0 }); };
+  // shield bubble around "on" with a circle under the feet
+  X.fx.shield = ({ t, f, on, tp, light }) => { if (!on) return; const k = k01(t, f.t0, f.t0 + 0.3), P = tp(f.on, "feet", t), cc = f.color || "#8fd8ff";
+    T.FX.dome(t, [P[0], P[1], P[2]], { r: 3.4 * (f.size || 1), k: 0.5 + 0.5 * k, color: cc, op: 1.4 });
+    const m = quad(CIRC[2], cc, [P[0], 0.06, P[2]], 7 * (f.size || 1) * k, k); m.rotation.set(-Math.PI / 2, 0, t * 0.5);
+    if (t - f.t0 < 0.25) T.FX.sprite("glow", [P[0], 2, P[2]], 10 * (1 - (t - f.t0) / 0.25), 1, 0, "#ffffff"); light([P[0], 2, P[2]], cc, 25 * k, 14); };
+  // wind tornado: green spiral ribbons around "on", who rises a little (pair with do "float"); "color"
+  X.fx.tornado = ({ t, f, on, tp, light }) => { if (!on) return; const k = k01(t, f.t0, f.t0 + 0.4), P = tp(f.on, "feet", t), cc = f.color || "#6affc8", Hh = 10 * (f.size || 1);
+    for (let hlx = 0; hlx < 2; hlx++) { let prev = null; for (let i = 0; i <= 16; i++) { const u = i / 16, a = t * 6 + u * 12 + hlx * Math.PI, r = (1.2 + u * 3) * (f.size || 1);
+      const Q = [P[0] + Math.cos(a) * r, P[1] + u * Hh * k, P[2] + Math.sin(a) * r]; if (prev) T.FX.ribbon(prev, Q, 0.35, cc, t, { op: k * (1 - u * 0.5), flow: 1 }); prev = Q; } }
+    const m = quad(CIRC[0], "#ffd28a", [P[0], 0.06, P[2]], 6 * k, k); m.rotation.set(-Math.PI / 2, 0, -t);
+    for (let q = 0; q < 8; q++) { const u = ((t * 0.7 + q / 8) % 1), a = t * 5 + q; T.FX.sprite("leaf" in (T.FX.TEX || {}) ? "leaf" : "puff", [P[0] + Math.cos(a) * (1.5 + u * 3), u * Hh, P[2] + Math.sin(a) * (1.5 + u * 3)], 0.5, k * (1 - u), a, cc); }
+    light([P[0], 3, P[2]], cc, 30 * k, 16); };
+  // glowing cracks spreading on the ground from "on" (power leaking out, a huge spell charging): "color"
+  X.fx.cracks = ({ t, f, on, tp, light }) => { if (!on) return; const k = k01(t, f.t0, f.t0 + 0.6), P = tp(f.on, "feet", t), cc = f.color || "#8fd8ff";
+    const m = quad(crackTex, cc, [P[0], 0.05, P[2]], 18 * (f.size || 1) * (0.2 + 0.8 * k), (0.7 + 0.3 * Math.sin(t * 12)) * k); m.rotation.set(-Math.PI / 2, 0, 0.3);
+    light([P[0], 1, P[2]], cc, 30 * k, 18); };
+  // mana in the hand: a small swirl of glowing sparks and little cubes over the palm (first magic, practice): "color"
+  X.fx.mana = ({ t, f, on, tp, light }) => { if (!on) return; const k = k01(t, f.t0, f.t0 + 0.4), H = tp(f.on, "hand", t), cc = f.color || "#8fd8ff";
+    T.FX.sprite("glow", [H[0], H[1] + 0.4, H[2]], 2.2 * k, 0.9, 0, cc);
+    for (let q = 0; q < 14; q++) { const a = t * 3 + q * 0.9, r = 0.4 + 0.5 * T.hash(q, 3), y = ((t * 0.8 + T.hash(q, 5)) % 1);
+      T.FX.sprite(q % 3 ? "star" : "glow", [H[0] + Math.cos(a) * r, H[1] + 0.2 + y * 1.6, H[2] + Math.sin(a) * r], 0.28, k * (1 - y), a, q % 2 ? "#ffffff" : cc); }
+    light([H[0], H[1] + 0.6, H[2]], cc, 10 * k, 8); };
+  // a giant magic circle in the sky above "on" (the final spell); with "beam": true a column of light comes down
+  X.fx.skycircle = ({ t, f, on, tp, light, c }) => { if (!on) return; const k = k01(t, f.t0, f.t0 + 1.0), P = tp(f.on, "feet", t), cc = f.color || "#ffd28a", sz = 28 * (f.size || 1) * (0.3 + 0.7 * k);
+    for (let q = 0; q < 3; q++) { const m = quad(CIRC[q], q === 1 ? "#8fd8ff" : cc, [P[0], 22 + q * 1.5, P[2]], sz * (1 - q * 0.22), k * 0.9); m.rotation.set(Math.PI / 2, 0, t * (q % 2 ? -0.3 : 0.3)); }
+    if (f.beam && T.FX.column) { const kb = k01(t, f.t0 + 1.0, f.t0 + 1.3); if (kb > 0) { T.FX.column(t, [P[0], 0, P[2]], { color: "#fff1c0", k: kb, h: 24, r: 2.0, op: 0.55, seed: f.seed }); c.post({ flash: t - f.t0 < 1.4 ? 0.3 : 0, bloom: 1.2 }); } }
+    light([P[0], 12, P[2]], cc, 60 * k, 50); };
+  for (const k of ["circles", "shield", "tornado", "cracks", "mana", "skycircle"]) if (!X.FX_TYPES.includes(k)) X.FX_TYPES.push(k);
+
+  // ------------------------------------------------------------------ on-screen: letter and stamp
+  // { "type": "letter", "title": "ROYAL MAGE TRAINING", "sub": "You are recommended" }   parchment letter with crown and wax seal
+  // { "type": "stamp", "text": "PASS", "color": "#2ec27e" }                                big stamp slammed on screen
+  const prevDraw = T.hudDraw;
+  T.hudDraw = (time) => {
+    const extra = T.hud.items.filter((h) => (h.type === "letter" || h.type === "stamp") && time >= h.t0 && time < h.t1);
+    const drew = prevDraw(time); if (!extra.length) return drew;
+    const cv = T.hudCanvas(), x = cv.getContext("2d"); if (!drew) x.clearRect(0, 0, 1080, 1920);
+    for (const h of extra) { const dt = time - h.t0, inn = Math.min(1, dt / 0.35), out = Math.min(1, (h.t1 - time) / 0.25), op = Math.min(inn, out);
+      if (h.type === "letter") { const y = 1920 * (1 - (1 - Math.pow(1 - inn, 3))) * 0.6; x.save(); x.globalAlpha = op; x.translate(540, 900 + y); x.rotate(-0.03);
+        x.shadowColor = "rgba(0,0,0,0.5)"; x.shadowBlur = 40; x.fillStyle = "#f4e6c4"; x.fillRect(-380, -520, 760, 1040); x.shadowBlur = 0; x.strokeStyle = "#c9a227"; x.lineWidth = 6; x.strokeRect(-350, -490, 700, 980);
+        x.fillStyle = "#e2b33c"; x.beginPath(); x.moveTo(-70, -330); x.lineTo(-70, -400); x.lineTo(-35, -360); x.lineTo(0, -410); x.lineTo(35, -360); x.lineTo(70, -400); x.lineTo(70, -330); x.fill();
+        x.fillStyle = "#4a3218"; x.textAlign = "center"; x.font = "900 76px TownSerif, Georgia, serif"; const tl = (h.title || "ROYAL MAGE TRAINING").split(/\s+/); const mid = Math.ceil(tl.length / 2);
+        x.fillText(tl.slice(0, mid).join(" "), 0, -220); x.fillText(tl.slice(mid).join(" "), 0, -130); x.font = "italic 900 46px TownSerif, Georgia, serif"; x.fillStyle = "#7a5a32"; x.fillText(h.sub || "You are recommended", 0, -40);
+        x.strokeStyle = "#c8b48a"; x.lineWidth = 4; for (let k = 0; k < 5; k++) { x.beginPath(); x.moveTo(-260, 60 + k * 70); x.lineTo(260, 60 + k * 70); x.stroke(); }
+        x.fillStyle = "#c0262d"; x.beginPath(); x.arc(250, 400, 70, 0, 7); x.fill(); x.fillStyle = "#e8b030"; x.beginPath(); x.moveTo(215, 425); x.lineTo(215, 385); x.lineTo(232, 405); x.lineTo(250, 375); x.lineTo(268, 405); x.lineTo(285, 385); x.lineTo(285, 425); x.fill(); x.restore(); }
+      else { const s = 1 + 1.6 * Math.max(0, 1 - dt / 0.18); x.save(); x.globalAlpha = op; x.translate(540, h.y || 760); x.rotate(-0.14); x.scale(s, s); const col = h.color || "#2ec27e";
+        x.font = "900 190px TownDisplay, sans-serif"; x.textAlign = "center"; x.textBaseline = "middle"; const wd = x.measureText(h.text || "PASS").width + 80;
+        x.strokeStyle = col; x.lineWidth = 18; x.strokeRect(-wd / 2, -125, wd, 250); x.fillStyle = col; x.shadowColor = "rgba(0,0,0,0.5)"; x.shadowBlur = 20; x.fillText(h.text || "PASS", 0, 8); x.restore(); } }
+    T.hudTouch(); return true;
+  };
 })();

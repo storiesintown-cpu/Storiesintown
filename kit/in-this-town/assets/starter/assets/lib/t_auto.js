@@ -14,6 +14,9 @@
   // at = stage centre [x, z] (room places: x relative to the room); yaw = the default camera direction in degrees
   // (0 looks north, 90 east, -90 west, 180 south); range = camera yaws allowed (keeps the camera off empty sides).
   const PLACES = (A.PLACES = {
+    study: { room: "study", at: [0, 3], yaw: 0, range: [-50, 50], sky: "study", desc: "a young mage's attic study: wooden beams, an arched window at sunset, a rune circle painted on the floor, a chalkboard of spell diagrams, bookshelves, potions and candles" },
+    royallib: { room: "royallib", at: [0, 6], yaw: 0, range: [-60, 60], sky: "royallib", desc: "the Royal Library: white and blue hall with gold trims, a blue compass star on the floor, blue banners, towering shelves, crystals on pedestals, the sealed blue door with a glowing magic lock" },
+    camp: { room: "camp", at: [0, 6], yaw: 0, range: [-70, 70], sky: "camp", desc: "night field camp in a forest clearing: blue-and-white striped tents, a crackling campfire with logs, banners on poles, the full moon" },
     awakening: { room: "awakening", at: [0, 2], yaw: 0, range: [-70, 70], sky: "awakening", desc: "Hall of Awakening: stained-glass sun windows, chandeliers, students on balconies, a glowing crystal in brass rings on a rune dais" },
     capital: { room: "capital", at: [0, 4], yaw: 0, range: [-60, 60], sky: "capital", desc: "the capital Aurel: white houses with blue roofs along an avenue to a palace of white towers, airships in the sky" },
     glade: { room: "glade", at: [0, 0], yaw: 0, range: [-80, 80], sky: "glade", desc: "night glade of glowing flowers under giant trees, fireflies, a pool that holds the moon" },
