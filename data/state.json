@@ -261,6 +261,12 @@
         1
       ],
       "discarded": false
+    },
+    "S0046": {
+      "published": [
+        1
+      ],
+      "discarded": false
     }
   },
   "pending": [
@@ -275,40 +281,28 @@
       "clean": true,
       "thumb_t": 1.8,
       "impacts": null
-    },
-    {
-      "vid": "S0046_p1",
-      "story": "S0046",
-      "part": 1,
-      "seed": 0,
-      "message_id": 320,
-      "title": "In this town, your shield blocks exactly one thing",
-      "created": "2026-12-24T16:56:59+00:00",
-      "clean": true,
-      "thumb_t": 4.8,
-      "impacts": null
     }
   ],
   "produced": {
-    "2026-12-14": 3,
-    "2026-12-15": 3,
-    "2026-12-09": 4,
-    "2026-12-18": 3,
-    "2026-12-11": 3,
-    "2026-12-22": 3,
-    "2026-12-16": 3,
-    "2026-12-24": 5,
-    "2026-12-20": 8,
-    "2026-12-12": 3,
-    "2026-12-13": 3,
-    "2026-12-19": 4,
+    "2026-12-17": 3,
     "2026-12-08": 2,
+    "2026-12-22": 3,
+    "2026-12-12": 3,
+    "2026-12-20": 8,
+    "2026-12-14": 3,
     "2026-12-21": 3,
+    "2026-12-19": 4,
+    "2026-12-13": 3,
+    "2026-12-15": 3,
     "2026-12-23": 3,
+    "2026-12-11": 3,
+    "2026-12-24": 5,
+    "2026-12-09": 4,
+    "2026-12-16": 3,
     "2026-12-10": 4,
-    "2026-12-17": 3
+    "2026-12-18": 3
   },
-  "telegram_offset": 444748021,
+  "telegram_offset": 444748022,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -1838,6 +1832,34 @@
         },
         "tiktok": {
           "id": "v_inbox_file~v2.7722976340435421206",
+          "url": "",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX"
+        }
+      }
+    },
+    {
+      "t": "2026-12-24T20:59:17+00:00",
+      "event": "published",
+      "vid": "S0046_p1",
+      "res": {
+        "youtube": {
+          "id": "o9bmmlePdoE",
+          "url": "https://youtube.com/shorts/o9bmmlePdoE",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "17942553045405858",
+          "url": "https://www.instagram.com/reel/DhWHP3ES_vp/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "tiktok": {
+          "id": "v_inbox_file~v2.7722977348261513238",
           "url": "",
           "mode": "inbox",
           "status": "SEND_TO_USER_INBOX"
