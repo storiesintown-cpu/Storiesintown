@@ -1,1822 +1,1816 @@
 {
-  "stories": {
-    "S0001": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0002": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0003": {
-      "published": [
-        1,
-        2,
-        3
-      ],
-      "discarded": false
-    },
-    "S0004": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0005": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0006": {
-      "published": [
-        1,
-        2
-      ],
-      "discarded": false
-    },
-    "S0007": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0008": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0009": {
-      "published": [
-        1,
-        2,
-        3
-      ],
-      "discarded": false
-    },
-    "S0010": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0011": {
-      "published": [],
-      "discarded": false
-    },
-    "S0012": {
-      "published": [],
-      "discarded": false
-    },
-    "S0013": {
-      "published": [],
-      "discarded": false
-    },
-    "S0014": {
-      "published": [],
-      "discarded": false
-    },
-    "S0015": {
-      "published": [],
-      "discarded": false
-    },
-    "S0016": {
-      "published": [],
-      "discarded": false
-    },
-    "S0017": {
-      "published": [],
-      "discarded": false
-    },
-    "S0018": {
-      "published": [],
-      "discarded": false
-    },
-    "S0019": {
-      "published": [],
-      "discarded": false
-    },
-    "S0020": {
-      "published": [],
-      "discarded": false
-    },
-    "S0021": {
-      "published": [],
-      "discarded": false
-    },
-    "S0022": {
-      "published": [],
-      "discarded": false
-    },
-    "S0023": {
-      "published": [],
-      "discarded": false
-    },
-    "S0024": {
-      "published": [],
-      "discarded": false
-    },
-    "S0025": {
-      "published": [],
-      "discarded": false
-    },
-    "S0026": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0027": {
-      "published": [
-        1,
-        2,
-        3
-      ],
-      "discarded": false
-    },
-    "S0028": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0029": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0030": {
-      "published": [
-        1,
-        2
-      ],
-      "discarded": false
-    },
-    "S0031": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0032": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0033": {
-      "published": [
-        1,
-        2,
-        3
-      ],
-      "discarded": false
-    },
-    "S0034": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0035": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0036": {
-      "published": [
-        1,
-        2
-      ],
-      "discarded": false
-    },
-    "S0037": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0038": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0039": {
-      "published": [
-        1,
-        2,
-        3
-      ],
-      "discarded": false
-    },
-    "S0040": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0041": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0042": {
-      "published": [
-        1,
-        2
-      ],
-      "discarded": false
-    },
-    "S0043": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0044": {
-      "published": [
-        1
-      ],
-      "discarded": false
-    },
-    "S0045": {
-      "published": [
-        1,
-        2,
-        3
-      ],
-      "discarded": false
-    }
+ "stories": {
+  "S0001": {
+   "published": [
+    1
+   ],
+   "discarded": false
   },
-  "pending": [
-    {
-      "vid": "SF001_p1",
-      "story": "SF001",
-      "part": 1,
-      "seed": 0,
-      "message_id": 234,
-      "title": "Val vs Nyx (fight test)",
-      "created": "2026-12-20T13:04:28+00:00",
-      "clean": true,
-      "thumb_t": 1.8,
-      "impacts": null
-    },
-    {
-      "vid": "S0046_p1",
-      "story": "S0046",
-      "part": 1,
-      "seed": 0,
-      "message_id": 320,
-      "title": "In this town, your shield blocks exactly one thing",
-      "created": "2026-12-24T16:56:59+00:00",
-      "clean": true,
-      "thumb_t": 4.8,
-      "impacts": null
-    },
-    {
-      "vid": "S0000_p1",
-      "story": "S0000",
-      "part": 1,
-      "seed": 0,
-      "message_id": 317,
-      "title": "My name is... BOOM! Welcome to the Rules of Everything",
-      "created": "2026-12-24T17:39:18+00:00",
-      "clean": true,
-      "thumb_t": 12.3,
-      "impacts": null
-    }
-  ],
-  "produced": {
-    "2026-12-09": 4,
-    "2026-12-16": 3,
-    "2026-12-23": 3,
-    "2026-12-10": 4,
-    "2026-12-20": 8,
-    "2026-12-14": 3,
-    "2026-12-12": 3,
-    "2026-12-08": 2,
-    "2026-12-11": 3,
-    "2026-12-13": 3,
-    "2026-12-18": 3,
-    "2026-12-19": 4,
-    "2026-12-24": 3,
-    "2026-12-17": 3,
-    "2026-12-15": 3,
-    "2026-12-22": 3,
-    "2026-12-21": 3
+  "S0002": {
+   "published": [
+    1
+   ],
+   "discarded": false
   },
-  "telegram_offset": 444748020,
-  "log": [
-    {
-      "t": "2026-12-08T11:21:49+00:00",
-      "event": "produced",
-      "vid": "S0001_p1"
-    },
-    {
-      "t": "2026-12-08T13:17:54+00:00",
-      "event": "published",
-      "vid": "S0001_p1",
-      "res": {
-        "youtube": {
-          "id": "unIEQDSpQfo",
-          "url": "https://youtube.com/shorts/unIEQDSpQfo",
-          "privacy": "public"
-        }
-      }
-    },
-    {
-      "t": "2026-12-08T14:41:35+00:00",
-      "event": "produced",
-      "vid": "S0002_p1"
-    },
-    {
-      "t": "2026-12-08T17:20:17+00:00",
-      "event": "produced",
-      "vid": "S0002_p1"
-    },
-    {
-      "t": "2026-12-08T23:58:04+00:00",
-      "event": "produced",
-      "vid": "S0002_p1"
-    },
-    {
-      "t": "2026-12-09T05:29:40+00:00",
-      "event": "published",
-      "vid": "S0002_p1",
-      "res": {
-        "youtube": {
-          "id": "nPqZsqIjfx4",
-          "url": "https://youtube.com/shorts/nPqZsqIjfx4",
-          "privacy": "public"
-        },
-        "instagram": {
-          "id": "18108278420357320",
-          "url": "https://www.instagram.com/reel/Dgt1APSS1ok/"
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7717171268784670742",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-09T12:14:28+00:00",
-      "event": "produced",
-      "vid": "S0003_p1"
-    },
-    {
-      "t": "2026-12-09T12:53:54+00:00",
-      "event": "produced",
-      "vid": "S0005_p1"
-    },
-    {
-      "t": "2026-12-09T19:14:47+00:00",
-      "event": "published",
-      "vid": "S0003_p1",
-      "res": {
-        "youtube": {
-          "id": "UWnT_p8CeOE",
-          "url": "https://youtube.com/shorts/UWnT_p8CeOE",
-          "privacy": "public"
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7717383836463892502",
-          "url": "",
-          "mode": "inbox",
-          "status": "PROCESSING"
-        }
-      }
-    },
-    {
-      "t": "2026-12-10T08:25:25+00:00",
-      "event": "produced",
-      "vid": "S0003_p2"
-    },
-    {
-      "t": "2026-12-10T09:01:54+00:00",
-      "event": "published",
-      "vid": "S0003_p2",
-      "res": {
-        "youtube": {
-          "id": "mpXyYkMNt_Q",
-          "url": "https://youtube.com/shorts/mpXyYkMNt_Q",
-          "privacy": "public"
-        },
-        "instagram_error": "Meta ha bloccato l'accesso API dell'app (API access blocked): serve un controllo nel pannello sviluppatori Meta",
-        "tiktok": {
-          "id": "v_inbox_file~v2.7717596088823220246",
-          "url": "",
-          "mode": "inbox",
-          "status": "PROCESSING"
-        }
-      }
-    },
-    {
-      "t": "2026-12-10T11:57:59+00:00",
-      "event": "produced",
-      "vid": "S0003_p3"
-    },
-    {
-      "t": "2026-12-10T19:18:38+00:00",
-      "event": "published",
-      "vid": "S0003_p3",
-      "res": {
-        "youtube": {
-          "id": "9gsa5O8-6Gk",
-          "url": "https://youtube.com/shorts/9gsa5O8-6Gk",
-          "privacy": "public"
-        },
-        "instagram_error": "Meta ha bloccato l'accesso API dell'app (API access blocked): serve un controllo nel pannello sviluppatori Meta",
-        "tiktok": {
-          "id": "v_inbox_file~v2.7717755978146187286",
-          "url": "",
-          "mode": "inbox",
-          "status": "PROCESSING"
-        }
-      }
-    },
-    {
-      "t": "2026-12-10T20:38:03+00:00",
-      "event": "produced",
-      "vid": "S0004_p1"
-    },
-    {
-      "t": "2026-12-10T21:21:58+00:00",
-      "event": "produced",
-      "vid": "S0004_p1"
-    },
-    {
-      "t": "2026-12-10T22:49:06+00:00",
-      "event": "published",
-      "vid": "S0004_p1",
-      "res": {
-        "youtube": {
-          "id": "HrWnYLtZ2Ns",
-          "url": "https://youtube.com/shorts/HrWnYLtZ2Ns",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram_error": "upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-        "tiktok": {
-          "id": "v_inbox_file~v2.7717810394114492438",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX",
-          "direct_error": "tiktok init: {'code': 'unaudited_client_can_only_post_to_private_accounts', 'message': 'Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/', 'log_id': '20261210224821DEE03104EB22CFDD43A9'}"
-        }
-      }
-    },
-    {
-      "t": "2026-12-11T12:07:07+00:00",
-      "event": "produced",
-      "vid": "S0005_p1"
-    },
-    {
-      "t": "2026-12-11T12:48:40+00:00",
-      "event": "published",
-      "vid": "S0005_p1",
-      "res": {
-        "youtube": {
-          "id": "_RQDHTDQxbw",
-          "url": "https://youtube.com/shorts/_RQDHTDQxbw",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18043060166851201",
-          "url": "https://www.instagram.com/reel/Dgzwzk6hpvu/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment_error": "instagram comment: 400 {\"error\":{\"message\":\"This API call does not support the requested response format\",\"code\":20,\"type\":\"OAuthException\",\"error_subcode\":1772107,\"is_transient\":false,\"error_user_msg\":\"Il tuo commento su Instagram non è stato aggiunto.\",\"error_user_title\":\"Commento di Instagram non"
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7718027201907640342",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-11T18:20:38+00:00",
-      "event": "produced",
-      "vid": "S0006_p1"
-    },
-    {
-      "t": "2026-12-11T19:07:26+00:00",
-      "event": "published",
-      "vid": "S0006_p1",
-      "res": {
-        "youtube": {
-          "id": "pTJ-D8JI5C0",
-          "url": "https://youtube.com/shorts/pTJ-D8JI5C0",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "17981956221172088",
-          "url": "https://www.instagram.com/reel/Dg0b3R5h_mC/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment_error": "instagram comment: 400 {\"error\":{\"message\":\"This API call does not support the requested response format\",\"code\":20,\"type\":\"OAuthException\",\"error_subcode\":1772107,\"is_transient\":false,\"error_user_msg\":\"Il tuo commento su Instagram non è stato aggiunto.\",\"error_user_title\":\"Commento di Instagram non"
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7718124292772202518",
-          "url": "",
-          "mode": "inbox",
-          "status": "PROCESSING"
-        }
-      }
-    },
-    {
-      "t": "2026-12-11T21:22:31+00:00",
-      "event": "produced",
-      "vid": "S0006_p2"
-    },
-    {
-      "t": "2026-12-11T22:08:02+00:00",
-      "event": "published",
-      "vid": "S0006_p2",
-      "res": {
-        "youtube": {
-          "id": "cR_Z1BW_0E4",
-          "url": "https://youtube.com/shorts/cR_Z1BW_0E4",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "17984315967139811",
-          "url": "https://www.instagram.com/reel/Dg0w6oAo4wL/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment_error": "instagram comment: 400 {\"error\":{\"message\":\"This API call does not support the requested response format\",\"code\":20,\"type\":\"OAuthException\",\"error_subcode\":1772107,\"is_transient\":false,\"error_user_msg\":\"Il tuo commento su Instagram non è stato aggiunto.\",\"error_user_title\":\"Commento di Instagram non"
-        },
-        "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202612112208016C2BEBB720AEBF38BCAA'}"
-      }
-    },
-    {
-      "t": "2026-12-12T13:25:06+00:00",
-      "event": "produced",
-      "vid": "S0007_p1"
-    },
-    {
-      "t": "2026-12-12T13:58:23+00:00",
-      "event": "published",
-      "vid": "S0007_p1",
-      "res": {
-        "youtube": {
-          "id": "59xeyPQlCMo",
-          "url": "https://youtube.com/shorts/59xeyPQlCMo",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18011701958792880",
-          "url": "https://www.instagram.com/reel/Dg2dQy2giSW/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment_error": "instagram comment: 400 {\"error\":{\"message\":\"This API call does not support the requested response format\",\"code\":20,\"type\":\"OAuthException\",\"error_subcode\":1772107,\"is_transient\":false,\"error_user_msg\":\"Il tuo commento su Instagram non è stato aggiunto.\",\"error_user_title\":\"Commento di Instagram non"
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7718415495330580502",
-          "url": "",
-          "mode": "inbox",
-          "status": "PROCESSING"
-        }
-      }
-    },
-    {
-      "t": "2026-12-12T19:36:23+00:00",
-      "event": "produced",
-      "vid": "S0008_p1"
-    },
-    {
-      "t": "2026-12-12T19:44:15+00:00",
-      "event": "published",
-      "vid": "S0008_p1",
-      "res": {
-        "youtube": {
-          "id": "LGA2DR66iSA",
-          "url": "https://youtube.com/shorts/LGA2DR66iSA",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18010916273790917",
-          "url": "https://www.instagram.com/reel/Dg3FLKiOXKT/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment_error": "instagram comment: 400 {\"error\":{\"message\":\"This API call does not support the requested response format\",\"code\":20,\"type\":\"OAuthException\",\"error_subcode\":1772107,\"is_transient\":false,\"error_user_msg\":\"Il tuo commento su Instagram non è stato aggiunto.\",\"error_user_title\":\"Commento di Instagram non"
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7718505160858798102",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-12T22:57:54+00:00",
-      "event": "produced",
-      "vid": "S0009_p1"
-    },
-    {
-      "t": "2026-12-13T00:34:15+00:00",
-      "event": "published",
-      "vid": "S0009_p1",
-      "res": {
-        "youtube": {
-          "id": "L0uKSXKZ5yg",
-          "url": "https://youtube.com/shorts/L0uKSXKZ5yg",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18086695907361963",
-          "url": "https://www.instagram.com/reel/Dg3mW6Tx9eu/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment_error": "instagram comment: 400 {\"error\":{\"message\":\"This API call does not support the requested response format\",\"code\":20,\"type\":\"OAuthException\",\"error_subcode\":1772107,\"is_transient\":false,\"error_user_msg\":\"Il tuo commento su Instagram non è stato aggiunto.\",\"error_user_title\":\"Commento di Instagram non"
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7718579841469171734",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-13T11:57:05+00:00",
-      "event": "produced",
-      "vid": "S0009_p2"
-    },
-    {
-      "t": "2026-12-13T13:01:19+00:00",
-      "event": "published",
-      "vid": "S0009_p2",
-      "res": {
-        "youtube": {
-          "id": "BGGFil8py7s",
-          "url": "https://youtube.com/shorts/BGGFil8py7s",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18134056133511079",
-          "url": "https://www.instagram.com/reel/Dg47ieSTpBK/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment_error": "instagram comment: 400 {\"error\":{\"message\":\"This API call does not support the requested response format\",\"code\":20,\"type\":\"OAuthException\",\"error_subcode\":1772107,\"is_transient\":false,\"error_user_msg\":\"Il tuo commento su Instagram non è stato aggiunto.\",\"error_user_title\":\"Commento di Instagram non"
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7718771921152821270",
-          "url": "",
-          "mode": "inbox",
-          "status": "PROCESSING"
-        }
-      }
-    },
-    {
-      "t": "2026-12-13T18:00:30+00:00",
-      "event": "produced",
-      "vid": "S0009_p3"
-    },
-    {
-      "t": "2026-12-13T19:02:28+00:00",
-      "event": "published",
-      "vid": "S0009_p3",
-      "res": {
-        "youtube": {
-          "id": "ewywg0ohk-Y",
-          "url": "https://youtube.com/shorts/ewywg0ohk-Y",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18114619199349871",
-          "url": "https://www.instagram.com/reel/Dg5k3XsBwAd/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7718864798016112662",
-          "url": "",
-          "mode": "inbox",
-          "status": "PROCESSING"
-        }
-      }
-    },
-    {
-      "t": "2026-12-13T20:35:39+00:00",
-      "event": "produced",
-      "vid": "S0010_p1"
-    },
-    {
-      "t": "2026-12-13T22:23:21+00:00",
-      "event": "published",
-      "vid": "S0010_p1",
-      "res": {
-        "youtube": {
-          "id": "NfBUyKVyav4",
-          "url": "https://youtube.com/shorts/NfBUyKVyav4",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18100915616244612",
-          "url": "https://www.instagram.com/reel/Dg578YtOSwY/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7718916905511372822",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-14T13:42:26+00:00",
-      "event": "produced",
-      "vid": "S0026_p1"
-    },
-    {
-      "t": "2026-12-14T13:50:15+00:00",
-      "event": "published",
-      "vid": "S0026_p1",
-      "res": {
-        "youtube": {
-          "id": "YqEa85wwU0E",
-          "url": "https://youtube.com/shorts/YqEa85wwU0E",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18120598196601698",
-          "url": "https://www.instagram.com/reel/Dg7mNKcKVh0/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7719156208623585282",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-14T16:24:19+00:00",
-      "event": "produced",
-      "vid": "S0027_p1"
-    },
-    {
-      "t": "2026-12-14T19:30:20+00:00",
-      "event": "published",
-      "vid": "S0027_p1",
-      "res": {
-        "youtube": {
-          "id": "vHac_Z6tpio",
-          "url": "https://youtube.com/shorts/vHac_Z6tpio",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18104863187428845",
-          "url": "https://www.instagram.com/reel/Dg8NISfBecA/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7719243873122093078",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-14T19:46:38+00:00",
-      "event": "produced",
-      "vid": "S0027_p2"
-    },
-    {
-      "t": "2026-12-14T21:52:13+00:00",
-      "event": "published",
-      "vid": "S0027_p2",
-      "res": {
-        "youtube": {
-          "id": "3vOlOQZ9sFY",
-          "url": "https://youtube.com/shorts/3vOlOQZ9sFY",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18123112835322919",
-          "url": "https://www.instagram.com/reel/Dg8dcCQKqjc/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202612142152136702C24169090C92C884'}"
-      }
-    },
-    {
-      "t": "2026-12-15T10:20:10+00:00",
-      "event": "produced",
-      "vid": "S0027_p3"
-    },
-    {
-      "t": "2026-12-15T12:56:50+00:00",
-      "event": "published",
-      "vid": "S0027_p3",
-      "res": {
-        "youtube": {
-          "id": "DPDo4nsM2sA",
-          "url": "https://youtube.com/shorts/DPDo4nsM2sA",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "17896105191455166",
-          "url": "https://www.instagram.com/reel/Dg-EnY2BmPi/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7719512822560376854",
-          "url": "",
-          "mode": "inbox",
-          "status": "PROCESSING"
-        }
-      }
-    },
-    {
-      "t": "2026-12-15T16:44:08+00:00",
-      "event": "produced",
-      "vid": "S0028_p1"
-    },
-    {
-      "t": "2026-12-15T19:42:34+00:00",
-      "event": "published",
-      "vid": "S0028_p1",
-      "res": {
-        "youtube": {
-          "id": "5ET-SW0WpOE",
-          "url": "https://youtube.com/shorts/5ET-SW0WpOE",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18004287654103901",
-          "url": "https://www.instagram.com/reel/Dg-zBPAINwL/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7719617200163915798",
-          "url": "",
-          "mode": "inbox",
-          "status": "PROCESSING"
-        }
-      }
-    },
-    {
-      "t": "2026-12-15T19:47:57+00:00",
-      "event": "produced",
-      "vid": "S0029_p1"
-    },
-    {
-      "t": "2026-12-16T00:53:59+00:00",
-      "event": "published",
-      "vid": "S0029_p1",
-      "res": {
-        "youtube": {
-          "id": "0LJ-G5Pol-g",
-          "url": "https://youtube.com/shorts/0LJ-G5Pol-g",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18114182152897590",
-          "url": "https://www.instagram.com/reel/Dg_WqsSTc07/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7719697280756107286",
-          "url": "",
-          "mode": "inbox",
-          "status": "PROCESSING"
-        }
-      }
-    },
-    {
-      "t": "2026-12-16T10:39:23+00:00",
-      "event": "produced",
-      "vid": "S0030_p1"
-    },
-    {
-      "t": "2026-12-16T13:20:25+00:00",
-      "event": "published",
-      "vid": "S0030_p1",
-      "res": {
-        "youtube": {
-          "id": "HbNNKH_lQeQ",
-          "url": "https://youtube.com/shorts/HbNNKH_lQeQ",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18193055767413875",
-          "url": "https://www.instagram.com/reel/DhAsHMHCoQn/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7719890155158898690",
-          "url": "",
-          "mode": "inbox",
-          "status": "PROCESSING"
-        }
-      }
-    },
-    {
-      "t": "2026-12-16T16:25:54+00:00",
-      "event": "produced",
-      "vid": "S0030_p2"
-    },
-    {
-      "t": "2026-12-16T19:29:37+00:00",
-      "event": "produced",
-      "vid": "S0031_p1"
-    },
-    {
-      "t": "2026-12-16T21:03:45+00:00",
-      "event": "published",
-      "vid": "S0030_p2",
-      "res": {
-        "youtube": {
-          "id": "m4GTpH60Yn8",
-          "url": "https://youtube.com/shorts/m4GTpH60Yn8",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "17948609571088448",
-          "url": "https://www.instagram.com/reel/DhBhGlizAAP/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7720009678885144598",
-          "url": "",
-          "mode": "inbox",
-          "status": "PROCESSING"
-        }
-      }
-    },
-    {
-      "t": "2026-12-16T23:40:32+00:00",
-      "event": "published",
-      "vid": "S0031_p1",
-      "res": {
-        "youtube": {
-          "id": "B5kxPuOMSJk",
-          "url": "https://youtube.com/shorts/B5kxPuOMSJk",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18646782985037610",
-          "url": "https://www.instagram.com/reel/DhBzc55zL4j/",
-          "comment": true
-        },
-        "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261216234032FEA1A83D19F2030D3C6A'}"
-      }
-    },
-    {
-      "t": "2026-12-17T10:52:59+00:00",
-      "event": "produced",
-      "vid": "S0032_p1"
-    },
-    {
-      "t": "2026-12-17T14:09:35+00:00",
-      "event": "published",
-      "vid": "S0032_p1",
-      "res": {
-        "youtube": {
-          "id": "WHMwqM0hEZM",
-          "url": "https://youtube.com/shorts/WHMwqM0hEZM",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18583559029074065",
-          "url": "https://www.instagram.com/reel/DhDWg8widS9/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7720274039113369622",
-          "url": "",
-          "mode": "inbox",
-          "status": "PROCESSING"
-        }
-      }
-    },
-    {
-      "t": "2026-12-17T16:25:50+00:00",
-      "event": "produced",
-      "vid": "S0033_p1"
-    },
-    {
-      "t": "2026-12-17T19:23:02+00:00",
-      "event": "published",
-      "vid": "S0033_p1",
-      "res": {
-        "youtube": {
-          "id": "jh74G7PhOew",
-          "url": "https://youtube.com/shorts/jh74G7PhOew",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18044549825851872",
-          "url": "https://www.instagram.com/reel/DhD6X7UBiZo/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7720354648858691606",
-          "url": "",
-          "mode": "inbox",
-          "status": "PROCESSING"
-        }
-      }
-    },
-    {
-      "t": "2026-12-17T19:30:22+00:00",
-      "event": "produced",
-      "vid": "S0033_p2"
-    },
-    {
-      "t": "2026-12-17T21:29:22+00:00",
-      "event": "published",
-      "vid": "S0033_p2",
-      "res": {
-        "youtube": {
-          "id": "JQlEDJQpzN8",
-          "url": "https://youtube.com/shorts/JQlEDJQpzN8",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "17950023129365707",
-          "url": "https://www.instagram.com/reel/DhEJNeeq3Pr/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202612172129213B7D4952546C4C0487BE'}"
-      }
-    },
-    {
-      "t": "2026-12-18T10:53:35+00:00",
-      "event": "produced",
-      "vid": "S0033_p3"
-    },
-    {
-      "t": "2026-12-18T13:38:56+00:00",
-      "event": "published",
-      "vid": "S0033_p3",
-      "res": {
-        "youtube": {
-          "id": "xKC0DBPgRlM",
-          "url": "https://youtube.com/shorts/xKC0DBPgRlM",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18124414334007746",
-          "url": "https://www.instagram.com/reel/DhF3ymthzOy/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7720637030296881174",
-          "url": "",
-          "mode": "inbox",
-          "status": "PROCESSING"
-        }
-      }
-    },
-    {
-      "t": "2026-12-18T17:01:34+00:00",
-      "event": "produced",
-      "vid": "S0034_p1"
-    },
-    {
-      "t": "2026-12-18T19:24:45+00:00",
-      "event": "published",
-      "vid": "S0034_p1",
-      "res": {
-        "youtube": {
-          "id": "_eeyMB-fTJE",
-          "url": "https://youtube.com/shorts/_eeyMB-fTJE",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18501521272129945",
-          "url": "https://www.instagram.com/reel/DhGfp9XR50I/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7720726776150083606",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-18T19:34:07+00:00",
-      "event": "produced",
-      "vid": "S0035_p1"
-    },
-    {
-      "t": "2026-12-18T22:22:28+00:00",
-      "event": "published",
-      "vid": "S0035_p1",
-      "res": {
-        "youtube": {
-          "id": "C_YuOGHXNWc",
-          "url": "https://youtube.com/shorts/C_YuOGHXNWc",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "17915161851327131",
-          "url": "https://www.instagram.com/reel/DhGz_EJsl-t/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7720772375024961558",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-19T11:01:55+00:00",
-      "event": "produced",
-      "vid": "S0036_p1"
-    },
-    {
-      "t": "2026-12-19T13:25:43+00:00",
-      "event": "published",
-      "vid": "S0036_p1",
-      "res": {
-        "youtube": {
-          "id": "ucoaugm06-Q",
-          "url": "https://youtube.com/shorts/ucoaugm06-Q",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18662840128051434",
-          "url": "https://www.instagram.com/reel/DhIbVT1KT23/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7721005072175695894",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-19T16:56:03+00:00",
-      "event": "produced",
-      "vid": "S0036_p2"
-    },
-    {
-      "t": "2026-12-19T20:01:15+00:00",
-      "event": "produced",
-      "vid": "S0037_p1"
-    },
-    {
-      "t": "2026-12-19T20:13:42+00:00",
-      "event": "published",
-      "vid": "S0036_p2",
-      "res": {
-        "youtube": {
-          "id": "2gFcE59YcVw",
-          "url": "https://youtube.com/shorts/2gFcE59YcVw",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "17888284269526531",
-          "url": "https://www.instagram.com/reel/DhJKEZshr_r/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7721110533625530390",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-19T22:28:34+00:00",
-      "event": "produced",
-      "vid": "S0000_p1"
-    },
-    {
-      "t": "2026-12-19T23:13:58+00:00",
-      "event": "published",
-      "vid": "S0037_p1",
-      "res": {
-        "youtube": {
-          "id": "x0nRn8xf5rw",
-          "url": "https://youtube.com/shorts/x0nRn8xf5rw",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "17879421720639420",
-          "url": "https://www.instagram.com/reel/DhJezs7s7GS/",
-          "comment": true
-        },
-        "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261219231358FEA1A83D19F203323C19'}"
-      }
-    },
-    {
-      "t": "2026-12-20T11:58:57+00:00",
-      "event": "produced",
-      "vid": "S0002_p1"
-    },
-    {
-      "t": "2026-12-20T12:16:39+00:00",
-      "event": "produced",
-      "vid": "SF001_p1"
-    },
-    {
-      "t": "2026-12-20T12:45:27+00:00",
-      "event": "produced",
-      "vid": "S0038_p1"
-    },
-    {
-      "t": "2026-12-20T13:04:28+00:00",
-      "event": "produced",
-      "vid": "SF001_p1"
-    },
-    {
-      "t": "2026-12-20T13:44:54+00:00",
-      "event": "produced",
-      "vid": "S0000_p1"
-    },
-    {
-      "t": "2026-12-20T14:02:10+00:00",
-      "event": "published",
-      "vid": "S0038_p1",
-      "res": {
-        "youtube": {
-          "id": "okht7uOQdus",
-          "url": "https://youtube.com/shorts/okht7uOQdus",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18111706145355872",
-          "url": "https://www.instagram.com/reel/DhLEJqtTSjd/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7721385222612944918",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-20T16:30:34+00:00",
-      "event": "produced",
-      "vid": "S0039_p1"
-    },
-    {
-      "t": "2026-12-20T17:19:58+00:00",
-      "event": "produced",
-      "vid": "S0000_p1"
-    },
-    {
-      "t": "2026-12-20T19:43:06+00:00",
-      "event": "produced",
-      "vid": "S0039_p2"
-    },
-    {
-      "t": "2026-12-20T20:47:17+00:00",
-      "event": "published",
-      "vid": "S0039_p1",
-      "res": {
-        "youtube": {
-          "id": "WYF_2XF5pko",
-          "url": "https://youtube.com/shorts/WYF_2XF5pko",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18014648624779855",
-          "url": "https://www.instagram.com/reel/DhLyrDaBGRW/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7721490212639934486",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-20T21:07:16+00:00",
-      "event": "produced",
-      "vid": "S0000_p1"
-    },
-    {
-      "t": "2026-12-20T21:53:29+00:00",
-      "event": "published",
-      "vid": "S0039_p2",
-      "res": {
-        "youtube": {
-          "id": "AoOUb2AzsWk",
-          "url": "https://youtube.com/shorts/AoOUb2AzsWk",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18009321498001153",
-          "url": "https://www.instagram.com/reel/DhL6RopR82T/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7721507157342128150",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-20T22:42:46+00:00",
-      "event": "produced",
-      "vid": "S0000_p1"
-    },
-    {
-      "t": "2026-12-21T10:32:00+00:00",
-      "event": "produced",
-      "vid": "S0039_p3"
-    },
-    {
-      "t": "2026-12-21T13:14:05+00:00",
-      "event": "published",
-      "vid": "S0039_p3",
-      "res": {
-        "youtube": {
-          "id": "x5gvFTsXxQQ",
-          "url": "https://youtube.com/shorts/x5gvFTsXxQQ",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "17926595805527571",
-          "url": "https://www.instagram.com/reel/DhNjoQKyVwL/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7721744486065309718",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-21T16:35:20+00:00",
-      "event": "produced",
-      "vid": "S0040_p1"
-    },
-    {
-      "t": "2026-12-21T19:34:15+00:00",
-      "event": "produced",
-      "vid": "S0041_p1"
-    },
-    {
-      "t": "2026-12-21T20:50:53+00:00",
-      "event": "published",
-      "vid": "S0040_p1",
-      "res": {
-        "youtube": {
-          "id": "9fDiRlLovZU",
-          "url": "https://youtube.com/shorts/9fDiRlLovZU",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18350324572273413",
-          "url": "https://www.instagram.com/reel/DhOXuofB7p7/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7721861842389338134",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-22T00:59:53+00:00",
-      "event": "published",
-      "vid": "S0041_p1",
-      "res": {
-        "youtube": {
-          "id": "QcLYtYy5B-w",
-          "url": "https://youtube.com/shorts/QcLYtYy5B-w",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "17881690341651026",
-          "url": "https://www.instagram.com/reel/DhO0e32qICu/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202612220059527F53F127B3AEA78A501D'}"
-      }
-    },
-    {
-      "t": "2026-12-22T10:43:40+00:00",
-      "event": "produced",
-      "vid": "S0042_p1"
-    },
-    {
-      "t": "2026-12-22T13:37:08+00:00",
-      "event": "published",
-      "vid": "S0042_p1",
-      "res": {
-        "youtube": {
-          "id": "9IIYUw9ZVd4",
-          "url": "https://youtube.com/shorts/9IIYUw9ZVd4",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18131610818296694",
-          "url": "https://www.instagram.com/reel/DhQLDl-g09e/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7722121570399045654",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-22T16:44:02+00:00",
-      "event": "produced",
-      "vid": "S0042_p2"
-    },
-    {
-      "t": "2026-12-22T20:01:54+00:00",
-      "event": "produced",
-      "vid": "S0043_p1"
-    },
-    {
-      "t": "2026-12-22T20:09:57+00:00",
-      "event": "published",
-      "vid": "S0042_p2",
-      "res": {
-        "youtube": {
-          "id": "XYHuDNSMx6Y",
-          "url": "https://youtube.com/shorts/XYHuDNSMx6Y",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "17997016353087103",
-          "url": "https://www.instagram.com/reel/DhQ3_rmhh7j/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7722222812571846678",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-23T00:08:30+00:00",
-      "event": "published",
-      "vid": "S0043_p1",
-      "res": {
-        "youtube": {
-          "id": "w5MMr-CCSuM",
-          "url": "https://youtube.com/shorts/w5MMr-CCSuM",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18102840830549722",
-          "url": "https://www.instagram.com/reel/DhRTZxMNAPq/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '2026122300082961134D1E7BF901180A10'}"
-      }
-    },
-    {
-      "t": "2026-12-23T10:31:12+00:00",
-      "event": "produced",
-      "vid": "S0044_p1"
-    },
-    {
-      "t": "2026-12-23T14:13:27+00:00",
-      "event": "published",
-      "vid": "S0044_p1",
-      "res": {
-        "youtube": {
-          "id": "2avBihAa53M",
-          "url": "https://youtube.com/shorts/2avBihAa53M",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18118709588580306",
-          "url": "https://www.instagram.com/reel/DhSz_tEgjqd/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7722501955968911382",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-23T16:39:50+00:00",
-      "event": "produced",
-      "vid": "S0045_p1"
-    },
-    {
-      "t": "2026-12-23T19:43:22+00:00",
-      "event": "published",
-      "vid": "S0045_p1",
-      "res": {
-        "youtube": {
-          "id": "Qced0BWwoho",
-          "url": "https://youtube.com/shorts/Qced0BWwoho",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18093444335301429",
-          "url": "https://www.instagram.com/reel/DhTZxvYhxy8/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7722586919956187158",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-23T20:10:47+00:00",
-      "event": "produced",
-      "vid": "S0045_p2"
-    },
-    {
-      "t": "2026-12-23T22:08:37+00:00",
-      "event": "published",
-      "vid": "S0045_p2",
-      "res": {
-        "youtube": {
-          "id": "pJ7jHi4I75M",
-          "url": "https://youtube.com/shorts/pJ7jHi4I75M",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "17922509034509660",
-          "url": "https://www.instagram.com/reel/DhTqeDDxv_D/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '2026122322083779FBC10406C8E8766FE5'}"
-      }
-    },
-    {
-      "t": "2026-12-24T10:28:20+00:00",
-      "event": "produced",
-      "vid": "S0045_p3"
-    },
-    {
-      "t": "2026-12-24T13:46:29+00:00",
-      "event": "published",
-      "vid": "S0045_p3",
-      "res": {
-        "youtube": {
-          "id": "GbIeReg4Ay0",
-          "url": "https://youtube.com/shorts/GbIeReg4Ay0",
-          "privacy": "public",
-          "comment": true
-        },
-        "instagram": {
-          "id": "18109812206380518",
-          "url": "https://www.instagram.com/reel/DhVVtUeOHzI/",
-          "retried": [
-            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-          ],
-          "comment": true
-        },
-        "tiktok": {
-          "id": "v_inbox_file~v2.7722866262010791958",
-          "url": "",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX"
-        }
-      }
-    },
-    {
-      "t": "2026-12-24T16:56:59+00:00",
-      "event": "produced",
-      "vid": "S0046_p1"
-    },
-    {
-      "t": "2026-12-24T17:20:00+00:00",
-      "event": "dropped",
-      "vid": "S0000_p1",
-      "why": "pilot re-render requested"
-    },
-    {
-      "t": "2026-12-24T17:39:18+00:00",
-      "event": "produced",
-      "vid": "S0000_p1"
-    }
-  ],
-  "slot_runs": {
-    "2026-12-20 22:00": "2026-12-20T18:40:33+00:00",
-    "2026-12-21 13:00": "2026-12-21T09:40:15+00:00",
-    "2026-12-21 19:00": "2026-12-21T15:40:44+00:00",
-    "2026-12-21 22:00": "2026-12-21T18:40:10+00:00",
-    "2026-12-22 13:00": "2026-12-22T09:40:06+00:00",
-    "2026-12-22 19:00": "2026-12-22T15:40:05+00:00",
-    "2026-12-22 22:00": "2026-12-22T18:40:39+00:00",
-    "2026-12-23 13:00": "2026-12-23T09:40:33+00:00",
-    "2026-12-23 19:00": "2026-12-23T15:40:19+00:00",
-    "2026-12-23 22:00": "2026-12-23T18:40:41+00:00",
-    "2026-12-24 13:00": "2026-12-24T09:40:06+00:00",
-    "2026-12-24 19:00": "2026-12-24T15:40:49+00:00"
+  "S0003": {
+   "published": [
+    1,
+    2,
+    3
+   ],
+   "discarded": false
+  },
+  "S0004": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0005": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0006": {
+   "published": [
+    1,
+    2
+   ],
+   "discarded": false
+  },
+  "S0007": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0008": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0009": {
+   "published": [
+    1,
+    2,
+    3
+   ],
+   "discarded": false
+  },
+  "S0010": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0011": {
+   "published": [],
+   "discarded": false
+  },
+  "S0012": {
+   "published": [],
+   "discarded": false
+  },
+  "S0013": {
+   "published": [],
+   "discarded": false
+  },
+  "S0014": {
+   "published": [],
+   "discarded": false
+  },
+  "S0015": {
+   "published": [],
+   "discarded": false
+  },
+  "S0016": {
+   "published": [],
+   "discarded": false
+  },
+  "S0017": {
+   "published": [],
+   "discarded": false
+  },
+  "S0018": {
+   "published": [],
+   "discarded": false
+  },
+  "S0019": {
+   "published": [],
+   "discarded": false
+  },
+  "S0020": {
+   "published": [],
+   "discarded": false
+  },
+  "S0021": {
+   "published": [],
+   "discarded": false
+  },
+  "S0022": {
+   "published": [],
+   "discarded": false
+  },
+  "S0023": {
+   "published": [],
+   "discarded": false
+  },
+  "S0024": {
+   "published": [],
+   "discarded": false
+  },
+  "S0025": {
+   "published": [],
+   "discarded": false
+  },
+  "S0026": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0027": {
+   "published": [
+    1,
+    2,
+    3
+   ],
+   "discarded": false
+  },
+  "S0028": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0029": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0030": {
+   "published": [
+    1,
+    2
+   ],
+   "discarded": false
+  },
+  "S0031": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0032": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0033": {
+   "published": [
+    1,
+    2,
+    3
+   ],
+   "discarded": false
+  },
+  "S0034": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0035": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0036": {
+   "published": [
+    1,
+    2
+   ],
+   "discarded": false
+  },
+  "S0037": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0038": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0039": {
+   "published": [
+    1,
+    2,
+    3
+   ],
+   "discarded": false
+  },
+  "S0040": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0041": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0042": {
+   "published": [
+    1,
+    2
+   ],
+   "discarded": false
+  },
+  "S0043": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0044": {
+   "published": [
+    1
+   ],
+   "discarded": false
+  },
+  "S0045": {
+   "published": [
+    1,
+    2,
+    3
+   ],
+   "discarded": false
   }
+ },
+ "pending": [
+  {
+   "vid": "SF001_p1",
+   "story": "SF001",
+   "part": 1,
+   "seed": 0,
+   "message_id": 234,
+   "title": "Val vs Nyx (fight test)",
+   "created": "2026-12-20T13:04:28+00:00",
+   "clean": true,
+   "thumb_t": 1.8,
+   "impacts": null
+  },
+  {
+   "vid": "S0046_p1",
+   "story": "S0046",
+   "part": 1,
+   "seed": 0,
+   "message_id": 320,
+   "title": "In this town, your shield blocks exactly one thing",
+   "created": "2026-12-24T16:56:59+00:00",
+   "clean": true,
+   "thumb_t": 4.8,
+   "impacts": null
+  }
+ ],
+ "produced": {
+  "2026-12-09": 4,
+  "2026-12-16": 3,
+  "2026-12-23": 3,
+  "2026-12-10": 4,
+  "2026-12-20": 8,
+  "2026-12-14": 3,
+  "2026-12-12": 3,
+  "2026-12-08": 2,
+  "2026-12-11": 3,
+  "2026-12-13": 3,
+  "2026-12-18": 3,
+  "2026-12-19": 4,
+  "2026-12-24": 3,
+  "2026-12-17": 3,
+  "2026-12-15": 3,
+  "2026-12-22": 3,
+  "2026-12-21": 3
+ },
+ "telegram_offset": 444748020,
+ "log": [
+  {
+   "t": "2026-12-08T11:21:49+00:00",
+   "event": "produced",
+   "vid": "S0001_p1"
+  },
+  {
+   "t": "2026-12-08T13:17:54+00:00",
+   "event": "published",
+   "vid": "S0001_p1",
+   "res": {
+    "youtube": {
+     "id": "unIEQDSpQfo",
+     "url": "https://youtube.com/shorts/unIEQDSpQfo",
+     "privacy": "public"
+    }
+   }
+  },
+  {
+   "t": "2026-12-08T14:41:35+00:00",
+   "event": "produced",
+   "vid": "S0002_p1"
+  },
+  {
+   "t": "2026-12-08T17:20:17+00:00",
+   "event": "produced",
+   "vid": "S0002_p1"
+  },
+  {
+   "t": "2026-12-08T23:58:04+00:00",
+   "event": "produced",
+   "vid": "S0002_p1"
+  },
+  {
+   "t": "2026-12-09T05:29:40+00:00",
+   "event": "published",
+   "vid": "S0002_p1",
+   "res": {
+    "youtube": {
+     "id": "nPqZsqIjfx4",
+     "url": "https://youtube.com/shorts/nPqZsqIjfx4",
+     "privacy": "public"
+    },
+    "instagram": {
+     "id": "18108278420357320",
+     "url": "https://www.instagram.com/reel/Dgt1APSS1ok/"
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7717171268784670742",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-09T12:14:28+00:00",
+   "event": "produced",
+   "vid": "S0003_p1"
+  },
+  {
+   "t": "2026-12-09T12:53:54+00:00",
+   "event": "produced",
+   "vid": "S0005_p1"
+  },
+  {
+   "t": "2026-12-09T19:14:47+00:00",
+   "event": "published",
+   "vid": "S0003_p1",
+   "res": {
+    "youtube": {
+     "id": "UWnT_p8CeOE",
+     "url": "https://youtube.com/shorts/UWnT_p8CeOE",
+     "privacy": "public"
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7717383836463892502",
+     "url": "",
+     "mode": "inbox",
+     "status": "PROCESSING"
+    }
+   }
+  },
+  {
+   "t": "2026-12-10T08:25:25+00:00",
+   "event": "produced",
+   "vid": "S0003_p2"
+  },
+  {
+   "t": "2026-12-10T09:01:54+00:00",
+   "event": "published",
+   "vid": "S0003_p2",
+   "res": {
+    "youtube": {
+     "id": "mpXyYkMNt_Q",
+     "url": "https://youtube.com/shorts/mpXyYkMNt_Q",
+     "privacy": "public"
+    },
+    "instagram_error": "Meta ha bloccato l'accesso API dell'app (API access blocked): serve un controllo nel pannello sviluppatori Meta",
+    "tiktok": {
+     "id": "v_inbox_file~v2.7717596088823220246",
+     "url": "",
+     "mode": "inbox",
+     "status": "PROCESSING"
+    }
+   }
+  },
+  {
+   "t": "2026-12-10T11:57:59+00:00",
+   "event": "produced",
+   "vid": "S0003_p3"
+  },
+  {
+   "t": "2026-12-10T19:18:38+00:00",
+   "event": "published",
+   "vid": "S0003_p3",
+   "res": {
+    "youtube": {
+     "id": "9gsa5O8-6Gk",
+     "url": "https://youtube.com/shorts/9gsa5O8-6Gk",
+     "privacy": "public"
+    },
+    "instagram_error": "Meta ha bloccato l'accesso API dell'app (API access blocked): serve un controllo nel pannello sviluppatori Meta",
+    "tiktok": {
+     "id": "v_inbox_file~v2.7717755978146187286",
+     "url": "",
+     "mode": "inbox",
+     "status": "PROCESSING"
+    }
+   }
+  },
+  {
+   "t": "2026-12-10T20:38:03+00:00",
+   "event": "produced",
+   "vid": "S0004_p1"
+  },
+  {
+   "t": "2026-12-10T21:21:58+00:00",
+   "event": "produced",
+   "vid": "S0004_p1"
+  },
+  {
+   "t": "2026-12-10T22:49:06+00:00",
+   "event": "published",
+   "vid": "S0004_p1",
+   "res": {
+    "youtube": {
+     "id": "HrWnYLtZ2Ns",
+     "url": "https://youtube.com/shorts/HrWnYLtZ2Ns",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram_error": "upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "tiktok": {
+     "id": "v_inbox_file~v2.7717810394114492438",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX",
+     "direct_error": "tiktok init: {'code': 'unaudited_client_can_only_post_to_private_accounts', 'message': 'Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/', 'log_id': '20261210224821DEE03104EB22CFDD43A9'}"
+    }
+   }
+  },
+  {
+   "t": "2026-12-11T12:07:07+00:00",
+   "event": "produced",
+   "vid": "S0005_p1"
+  },
+  {
+   "t": "2026-12-11T12:48:40+00:00",
+   "event": "published",
+   "vid": "S0005_p1",
+   "res": {
+    "youtube": {
+     "id": "_RQDHTDQxbw",
+     "url": "https://youtube.com/shorts/_RQDHTDQxbw",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18043060166851201",
+     "url": "https://www.instagram.com/reel/Dgzwzk6hpvu/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment_error": "instagram comment: 400 {\"error\":{\"message\":\"This API call does not support the requested response format\",\"code\":20,\"type\":\"OAuthException\",\"error_subcode\":1772107,\"is_transient\":false,\"error_user_msg\":\"Il tuo commento su Instagram non è stato aggiunto.\",\"error_user_title\":\"Commento di Instagram non"
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7718027201907640342",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-11T18:20:38+00:00",
+   "event": "produced",
+   "vid": "S0006_p1"
+  },
+  {
+   "t": "2026-12-11T19:07:26+00:00",
+   "event": "published",
+   "vid": "S0006_p1",
+   "res": {
+    "youtube": {
+     "id": "pTJ-D8JI5C0",
+     "url": "https://youtube.com/shorts/pTJ-D8JI5C0",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "17981956221172088",
+     "url": "https://www.instagram.com/reel/Dg0b3R5h_mC/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment_error": "instagram comment: 400 {\"error\":{\"message\":\"This API call does not support the requested response format\",\"code\":20,\"type\":\"OAuthException\",\"error_subcode\":1772107,\"is_transient\":false,\"error_user_msg\":\"Il tuo commento su Instagram non è stato aggiunto.\",\"error_user_title\":\"Commento di Instagram non"
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7718124292772202518",
+     "url": "",
+     "mode": "inbox",
+     "status": "PROCESSING"
+    }
+   }
+  },
+  {
+   "t": "2026-12-11T21:22:31+00:00",
+   "event": "produced",
+   "vid": "S0006_p2"
+  },
+  {
+   "t": "2026-12-11T22:08:02+00:00",
+   "event": "published",
+   "vid": "S0006_p2",
+   "res": {
+    "youtube": {
+     "id": "cR_Z1BW_0E4",
+     "url": "https://youtube.com/shorts/cR_Z1BW_0E4",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "17984315967139811",
+     "url": "https://www.instagram.com/reel/Dg0w6oAo4wL/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment_error": "instagram comment: 400 {\"error\":{\"message\":\"This API call does not support the requested response format\",\"code\":20,\"type\":\"OAuthException\",\"error_subcode\":1772107,\"is_transient\":false,\"error_user_msg\":\"Il tuo commento su Instagram non è stato aggiunto.\",\"error_user_title\":\"Commento di Instagram non"
+    },
+    "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202612112208016C2BEBB720AEBF38BCAA'}"
+   }
+  },
+  {
+   "t": "2026-12-12T13:25:06+00:00",
+   "event": "produced",
+   "vid": "S0007_p1"
+  },
+  {
+   "t": "2026-12-12T13:58:23+00:00",
+   "event": "published",
+   "vid": "S0007_p1",
+   "res": {
+    "youtube": {
+     "id": "59xeyPQlCMo",
+     "url": "https://youtube.com/shorts/59xeyPQlCMo",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18011701958792880",
+     "url": "https://www.instagram.com/reel/Dg2dQy2giSW/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment_error": "instagram comment: 400 {\"error\":{\"message\":\"This API call does not support the requested response format\",\"code\":20,\"type\":\"OAuthException\",\"error_subcode\":1772107,\"is_transient\":false,\"error_user_msg\":\"Il tuo commento su Instagram non è stato aggiunto.\",\"error_user_title\":\"Commento di Instagram non"
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7718415495330580502",
+     "url": "",
+     "mode": "inbox",
+     "status": "PROCESSING"
+    }
+   }
+  },
+  {
+   "t": "2026-12-12T19:36:23+00:00",
+   "event": "produced",
+   "vid": "S0008_p1"
+  },
+  {
+   "t": "2026-12-12T19:44:15+00:00",
+   "event": "published",
+   "vid": "S0008_p1",
+   "res": {
+    "youtube": {
+     "id": "LGA2DR66iSA",
+     "url": "https://youtube.com/shorts/LGA2DR66iSA",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18010916273790917",
+     "url": "https://www.instagram.com/reel/Dg3FLKiOXKT/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment_error": "instagram comment: 400 {\"error\":{\"message\":\"This API call does not support the requested response format\",\"code\":20,\"type\":\"OAuthException\",\"error_subcode\":1772107,\"is_transient\":false,\"error_user_msg\":\"Il tuo commento su Instagram non è stato aggiunto.\",\"error_user_title\":\"Commento di Instagram non"
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7718505160858798102",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-12T22:57:54+00:00",
+   "event": "produced",
+   "vid": "S0009_p1"
+  },
+  {
+   "t": "2026-12-13T00:34:15+00:00",
+   "event": "published",
+   "vid": "S0009_p1",
+   "res": {
+    "youtube": {
+     "id": "L0uKSXKZ5yg",
+     "url": "https://youtube.com/shorts/L0uKSXKZ5yg",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18086695907361963",
+     "url": "https://www.instagram.com/reel/Dg3mW6Tx9eu/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment_error": "instagram comment: 400 {\"error\":{\"message\":\"This API call does not support the requested response format\",\"code\":20,\"type\":\"OAuthException\",\"error_subcode\":1772107,\"is_transient\":false,\"error_user_msg\":\"Il tuo commento su Instagram non è stato aggiunto.\",\"error_user_title\":\"Commento di Instagram non"
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7718579841469171734",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-13T11:57:05+00:00",
+   "event": "produced",
+   "vid": "S0009_p2"
+  },
+  {
+   "t": "2026-12-13T13:01:19+00:00",
+   "event": "published",
+   "vid": "S0009_p2",
+   "res": {
+    "youtube": {
+     "id": "BGGFil8py7s",
+     "url": "https://youtube.com/shorts/BGGFil8py7s",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18134056133511079",
+     "url": "https://www.instagram.com/reel/Dg47ieSTpBK/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment_error": "instagram comment: 400 {\"error\":{\"message\":\"This API call does not support the requested response format\",\"code\":20,\"type\":\"OAuthException\",\"error_subcode\":1772107,\"is_transient\":false,\"error_user_msg\":\"Il tuo commento su Instagram non è stato aggiunto.\",\"error_user_title\":\"Commento di Instagram non"
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7718771921152821270",
+     "url": "",
+     "mode": "inbox",
+     "status": "PROCESSING"
+    }
+   }
+  },
+  {
+   "t": "2026-12-13T18:00:30+00:00",
+   "event": "produced",
+   "vid": "S0009_p3"
+  },
+  {
+   "t": "2026-12-13T19:02:28+00:00",
+   "event": "published",
+   "vid": "S0009_p3",
+   "res": {
+    "youtube": {
+     "id": "ewywg0ohk-Y",
+     "url": "https://youtube.com/shorts/ewywg0ohk-Y",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18114619199349871",
+     "url": "https://www.instagram.com/reel/Dg5k3XsBwAd/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7718864798016112662",
+     "url": "",
+     "mode": "inbox",
+     "status": "PROCESSING"
+    }
+   }
+  },
+  {
+   "t": "2026-12-13T20:35:39+00:00",
+   "event": "produced",
+   "vid": "S0010_p1"
+  },
+  {
+   "t": "2026-12-13T22:23:21+00:00",
+   "event": "published",
+   "vid": "S0010_p1",
+   "res": {
+    "youtube": {
+     "id": "NfBUyKVyav4",
+     "url": "https://youtube.com/shorts/NfBUyKVyav4",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18100915616244612",
+     "url": "https://www.instagram.com/reel/Dg578YtOSwY/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7718916905511372822",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-14T13:42:26+00:00",
+   "event": "produced",
+   "vid": "S0026_p1"
+  },
+  {
+   "t": "2026-12-14T13:50:15+00:00",
+   "event": "published",
+   "vid": "S0026_p1",
+   "res": {
+    "youtube": {
+     "id": "YqEa85wwU0E",
+     "url": "https://youtube.com/shorts/YqEa85wwU0E",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18120598196601698",
+     "url": "https://www.instagram.com/reel/Dg7mNKcKVh0/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7719156208623585282",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-14T16:24:19+00:00",
+   "event": "produced",
+   "vid": "S0027_p1"
+  },
+  {
+   "t": "2026-12-14T19:30:20+00:00",
+   "event": "published",
+   "vid": "S0027_p1",
+   "res": {
+    "youtube": {
+     "id": "vHac_Z6tpio",
+     "url": "https://youtube.com/shorts/vHac_Z6tpio",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18104863187428845",
+     "url": "https://www.instagram.com/reel/Dg8NISfBecA/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7719243873122093078",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-14T19:46:38+00:00",
+   "event": "produced",
+   "vid": "S0027_p2"
+  },
+  {
+   "t": "2026-12-14T21:52:13+00:00",
+   "event": "published",
+   "vid": "S0027_p2",
+   "res": {
+    "youtube": {
+     "id": "3vOlOQZ9sFY",
+     "url": "https://youtube.com/shorts/3vOlOQZ9sFY",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18123112835322919",
+     "url": "https://www.instagram.com/reel/Dg8dcCQKqjc/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202612142152136702C24169090C92C884'}"
+   }
+  },
+  {
+   "t": "2026-12-15T10:20:10+00:00",
+   "event": "produced",
+   "vid": "S0027_p3"
+  },
+  {
+   "t": "2026-12-15T12:56:50+00:00",
+   "event": "published",
+   "vid": "S0027_p3",
+   "res": {
+    "youtube": {
+     "id": "DPDo4nsM2sA",
+     "url": "https://youtube.com/shorts/DPDo4nsM2sA",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "17896105191455166",
+     "url": "https://www.instagram.com/reel/Dg-EnY2BmPi/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7719512822560376854",
+     "url": "",
+     "mode": "inbox",
+     "status": "PROCESSING"
+    }
+   }
+  },
+  {
+   "t": "2026-12-15T16:44:08+00:00",
+   "event": "produced",
+   "vid": "S0028_p1"
+  },
+  {
+   "t": "2026-12-15T19:42:34+00:00",
+   "event": "published",
+   "vid": "S0028_p1",
+   "res": {
+    "youtube": {
+     "id": "5ET-SW0WpOE",
+     "url": "https://youtube.com/shorts/5ET-SW0WpOE",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18004287654103901",
+     "url": "https://www.instagram.com/reel/Dg-zBPAINwL/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7719617200163915798",
+     "url": "",
+     "mode": "inbox",
+     "status": "PROCESSING"
+    }
+   }
+  },
+  {
+   "t": "2026-12-15T19:47:57+00:00",
+   "event": "produced",
+   "vid": "S0029_p1"
+  },
+  {
+   "t": "2026-12-16T00:53:59+00:00",
+   "event": "published",
+   "vid": "S0029_p1",
+   "res": {
+    "youtube": {
+     "id": "0LJ-G5Pol-g",
+     "url": "https://youtube.com/shorts/0LJ-G5Pol-g",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18114182152897590",
+     "url": "https://www.instagram.com/reel/Dg_WqsSTc07/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7719697280756107286",
+     "url": "",
+     "mode": "inbox",
+     "status": "PROCESSING"
+    }
+   }
+  },
+  {
+   "t": "2026-12-16T10:39:23+00:00",
+   "event": "produced",
+   "vid": "S0030_p1"
+  },
+  {
+   "t": "2026-12-16T13:20:25+00:00",
+   "event": "published",
+   "vid": "S0030_p1",
+   "res": {
+    "youtube": {
+     "id": "HbNNKH_lQeQ",
+     "url": "https://youtube.com/shorts/HbNNKH_lQeQ",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18193055767413875",
+     "url": "https://www.instagram.com/reel/DhAsHMHCoQn/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7719890155158898690",
+     "url": "",
+     "mode": "inbox",
+     "status": "PROCESSING"
+    }
+   }
+  },
+  {
+   "t": "2026-12-16T16:25:54+00:00",
+   "event": "produced",
+   "vid": "S0030_p2"
+  },
+  {
+   "t": "2026-12-16T19:29:37+00:00",
+   "event": "produced",
+   "vid": "S0031_p1"
+  },
+  {
+   "t": "2026-12-16T21:03:45+00:00",
+   "event": "published",
+   "vid": "S0030_p2",
+   "res": {
+    "youtube": {
+     "id": "m4GTpH60Yn8",
+     "url": "https://youtube.com/shorts/m4GTpH60Yn8",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "17948609571088448",
+     "url": "https://www.instagram.com/reel/DhBhGlizAAP/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7720009678885144598",
+     "url": "",
+     "mode": "inbox",
+     "status": "PROCESSING"
+    }
+   }
+  },
+  {
+   "t": "2026-12-16T23:40:32+00:00",
+   "event": "published",
+   "vid": "S0031_p1",
+   "res": {
+    "youtube": {
+     "id": "B5kxPuOMSJk",
+     "url": "https://youtube.com/shorts/B5kxPuOMSJk",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18646782985037610",
+     "url": "https://www.instagram.com/reel/DhBzc55zL4j/",
+     "comment": true
+    },
+    "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261216234032FEA1A83D19F2030D3C6A'}"
+   }
+  },
+  {
+   "t": "2026-12-17T10:52:59+00:00",
+   "event": "produced",
+   "vid": "S0032_p1"
+  },
+  {
+   "t": "2026-12-17T14:09:35+00:00",
+   "event": "published",
+   "vid": "S0032_p1",
+   "res": {
+    "youtube": {
+     "id": "WHMwqM0hEZM",
+     "url": "https://youtube.com/shorts/WHMwqM0hEZM",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18583559029074065",
+     "url": "https://www.instagram.com/reel/DhDWg8widS9/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7720274039113369622",
+     "url": "",
+     "mode": "inbox",
+     "status": "PROCESSING"
+    }
+   }
+  },
+  {
+   "t": "2026-12-17T16:25:50+00:00",
+   "event": "produced",
+   "vid": "S0033_p1"
+  },
+  {
+   "t": "2026-12-17T19:23:02+00:00",
+   "event": "published",
+   "vid": "S0033_p1",
+   "res": {
+    "youtube": {
+     "id": "jh74G7PhOew",
+     "url": "https://youtube.com/shorts/jh74G7PhOew",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18044549825851872",
+     "url": "https://www.instagram.com/reel/DhD6X7UBiZo/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7720354648858691606",
+     "url": "",
+     "mode": "inbox",
+     "status": "PROCESSING"
+    }
+   }
+  },
+  {
+   "t": "2026-12-17T19:30:22+00:00",
+   "event": "produced",
+   "vid": "S0033_p2"
+  },
+  {
+   "t": "2026-12-17T21:29:22+00:00",
+   "event": "published",
+   "vid": "S0033_p2",
+   "res": {
+    "youtube": {
+     "id": "JQlEDJQpzN8",
+     "url": "https://youtube.com/shorts/JQlEDJQpzN8",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "17950023129365707",
+     "url": "https://www.instagram.com/reel/DhEJNeeq3Pr/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202612172129213B7D4952546C4C0487BE'}"
+   }
+  },
+  {
+   "t": "2026-12-18T10:53:35+00:00",
+   "event": "produced",
+   "vid": "S0033_p3"
+  },
+  {
+   "t": "2026-12-18T13:38:56+00:00",
+   "event": "published",
+   "vid": "S0033_p3",
+   "res": {
+    "youtube": {
+     "id": "xKC0DBPgRlM",
+     "url": "https://youtube.com/shorts/xKC0DBPgRlM",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18124414334007746",
+     "url": "https://www.instagram.com/reel/DhF3ymthzOy/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7720637030296881174",
+     "url": "",
+     "mode": "inbox",
+     "status": "PROCESSING"
+    }
+   }
+  },
+  {
+   "t": "2026-12-18T17:01:34+00:00",
+   "event": "produced",
+   "vid": "S0034_p1"
+  },
+  {
+   "t": "2026-12-18T19:24:45+00:00",
+   "event": "published",
+   "vid": "S0034_p1",
+   "res": {
+    "youtube": {
+     "id": "_eeyMB-fTJE",
+     "url": "https://youtube.com/shorts/_eeyMB-fTJE",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18501521272129945",
+     "url": "https://www.instagram.com/reel/DhGfp9XR50I/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7720726776150083606",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-18T19:34:07+00:00",
+   "event": "produced",
+   "vid": "S0035_p1"
+  },
+  {
+   "t": "2026-12-18T22:22:28+00:00",
+   "event": "published",
+   "vid": "S0035_p1",
+   "res": {
+    "youtube": {
+     "id": "C_YuOGHXNWc",
+     "url": "https://youtube.com/shorts/C_YuOGHXNWc",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "17915161851327131",
+     "url": "https://www.instagram.com/reel/DhGz_EJsl-t/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7720772375024961558",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-19T11:01:55+00:00",
+   "event": "produced",
+   "vid": "S0036_p1"
+  },
+  {
+   "t": "2026-12-19T13:25:43+00:00",
+   "event": "published",
+   "vid": "S0036_p1",
+   "res": {
+    "youtube": {
+     "id": "ucoaugm06-Q",
+     "url": "https://youtube.com/shorts/ucoaugm06-Q",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18662840128051434",
+     "url": "https://www.instagram.com/reel/DhIbVT1KT23/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7721005072175695894",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-19T16:56:03+00:00",
+   "event": "produced",
+   "vid": "S0036_p2"
+  },
+  {
+   "t": "2026-12-19T20:01:15+00:00",
+   "event": "produced",
+   "vid": "S0037_p1"
+  },
+  {
+   "t": "2026-12-19T20:13:42+00:00",
+   "event": "published",
+   "vid": "S0036_p2",
+   "res": {
+    "youtube": {
+     "id": "2gFcE59YcVw",
+     "url": "https://youtube.com/shorts/2gFcE59YcVw",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "17888284269526531",
+     "url": "https://www.instagram.com/reel/DhJKEZshr_r/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7721110533625530390",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-19T22:28:34+00:00",
+   "event": "produced",
+   "vid": "S0000_p1"
+  },
+  {
+   "t": "2026-12-19T23:13:58+00:00",
+   "event": "published",
+   "vid": "S0037_p1",
+   "res": {
+    "youtube": {
+     "id": "x0nRn8xf5rw",
+     "url": "https://youtube.com/shorts/x0nRn8xf5rw",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "17879421720639420",
+     "url": "https://www.instagram.com/reel/DhJezs7s7GS/",
+     "comment": true
+    },
+    "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '20261219231358FEA1A83D19F203323C19'}"
+   }
+  },
+  {
+   "t": "2026-12-20T11:58:57+00:00",
+   "event": "produced",
+   "vid": "S0002_p1"
+  },
+  {
+   "t": "2026-12-20T12:16:39+00:00",
+   "event": "produced",
+   "vid": "SF001_p1"
+  },
+  {
+   "t": "2026-12-20T12:45:27+00:00",
+   "event": "produced",
+   "vid": "S0038_p1"
+  },
+  {
+   "t": "2026-12-20T13:04:28+00:00",
+   "event": "produced",
+   "vid": "SF001_p1"
+  },
+  {
+   "t": "2026-12-20T13:44:54+00:00",
+   "event": "produced",
+   "vid": "S0000_p1"
+  },
+  {
+   "t": "2026-12-20T14:02:10+00:00",
+   "event": "published",
+   "vid": "S0038_p1",
+   "res": {
+    "youtube": {
+     "id": "okht7uOQdus",
+     "url": "https://youtube.com/shorts/okht7uOQdus",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18111706145355872",
+     "url": "https://www.instagram.com/reel/DhLEJqtTSjd/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7721385222612944918",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-20T16:30:34+00:00",
+   "event": "produced",
+   "vid": "S0039_p1"
+  },
+  {
+   "t": "2026-12-20T17:19:58+00:00",
+   "event": "produced",
+   "vid": "S0000_p1"
+  },
+  {
+   "t": "2026-12-20T19:43:06+00:00",
+   "event": "produced",
+   "vid": "S0039_p2"
+  },
+  {
+   "t": "2026-12-20T20:47:17+00:00",
+   "event": "published",
+   "vid": "S0039_p1",
+   "res": {
+    "youtube": {
+     "id": "WYF_2XF5pko",
+     "url": "https://youtube.com/shorts/WYF_2XF5pko",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18014648624779855",
+     "url": "https://www.instagram.com/reel/DhLyrDaBGRW/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7721490212639934486",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-20T21:07:16+00:00",
+   "event": "produced",
+   "vid": "S0000_p1"
+  },
+  {
+   "t": "2026-12-20T21:53:29+00:00",
+   "event": "published",
+   "vid": "S0039_p2",
+   "res": {
+    "youtube": {
+     "id": "AoOUb2AzsWk",
+     "url": "https://youtube.com/shorts/AoOUb2AzsWk",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18009321498001153",
+     "url": "https://www.instagram.com/reel/DhL6RopR82T/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7721507157342128150",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-20T22:42:46+00:00",
+   "event": "produced",
+   "vid": "S0000_p1"
+  },
+  {
+   "t": "2026-12-21T10:32:00+00:00",
+   "event": "produced",
+   "vid": "S0039_p3"
+  },
+  {
+   "t": "2026-12-21T13:14:05+00:00",
+   "event": "published",
+   "vid": "S0039_p3",
+   "res": {
+    "youtube": {
+     "id": "x5gvFTsXxQQ",
+     "url": "https://youtube.com/shorts/x5gvFTsXxQQ",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "17926595805527571",
+     "url": "https://www.instagram.com/reel/DhNjoQKyVwL/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7721744486065309718",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-21T16:35:20+00:00",
+   "event": "produced",
+   "vid": "S0040_p1"
+  },
+  {
+   "t": "2026-12-21T19:34:15+00:00",
+   "event": "produced",
+   "vid": "S0041_p1"
+  },
+  {
+   "t": "2026-12-21T20:50:53+00:00",
+   "event": "published",
+   "vid": "S0040_p1",
+   "res": {
+    "youtube": {
+     "id": "9fDiRlLovZU",
+     "url": "https://youtube.com/shorts/9fDiRlLovZU",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18350324572273413",
+     "url": "https://www.instagram.com/reel/DhOXuofB7p7/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7721861842389338134",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-22T00:59:53+00:00",
+   "event": "published",
+   "vid": "S0041_p1",
+   "res": {
+    "youtube": {
+     "id": "QcLYtYy5B-w",
+     "url": "https://youtube.com/shorts/QcLYtYy5B-w",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "17881690341651026",
+     "url": "https://www.instagram.com/reel/DhO0e32qICu/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '202612220059527F53F127B3AEA78A501D'}"
+   }
+  },
+  {
+   "t": "2026-12-22T10:43:40+00:00",
+   "event": "produced",
+   "vid": "S0042_p1"
+  },
+  {
+   "t": "2026-12-22T13:37:08+00:00",
+   "event": "published",
+   "vid": "S0042_p1",
+   "res": {
+    "youtube": {
+     "id": "9IIYUw9ZVd4",
+     "url": "https://youtube.com/shorts/9IIYUw9ZVd4",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18131610818296694",
+     "url": "https://www.instagram.com/reel/DhQLDl-g09e/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7722121570399045654",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-22T16:44:02+00:00",
+   "event": "produced",
+   "vid": "S0042_p2"
+  },
+  {
+   "t": "2026-12-22T20:01:54+00:00",
+   "event": "produced",
+   "vid": "S0043_p1"
+  },
+  {
+   "t": "2026-12-22T20:09:57+00:00",
+   "event": "published",
+   "vid": "S0042_p2",
+   "res": {
+    "youtube": {
+     "id": "XYHuDNSMx6Y",
+     "url": "https://youtube.com/shorts/XYHuDNSMx6Y",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "17997016353087103",
+     "url": "https://www.instagram.com/reel/DhQ3_rmhh7j/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7722222812571846678",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-23T00:08:30+00:00",
+   "event": "published",
+   "vid": "S0043_p1",
+   "res": {
+    "youtube": {
+     "id": "w5MMr-CCSuM",
+     "url": "https://youtube.com/shorts/w5MMr-CCSuM",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18102840830549722",
+     "url": "https://www.instagram.com/reel/DhRTZxMNAPq/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '2026122300082961134D1E7BF901180A10'}"
+   }
+  },
+  {
+   "t": "2026-12-23T10:31:12+00:00",
+   "event": "produced",
+   "vid": "S0044_p1"
+  },
+  {
+   "t": "2026-12-23T14:13:27+00:00",
+   "event": "published",
+   "vid": "S0044_p1",
+   "res": {
+    "youtube": {
+     "id": "2avBihAa53M",
+     "url": "https://youtube.com/shorts/2avBihAa53M",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18118709588580306",
+     "url": "https://www.instagram.com/reel/DhSz_tEgjqd/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7722501955968911382",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-23T16:39:50+00:00",
+   "event": "produced",
+   "vid": "S0045_p1"
+  },
+  {
+   "t": "2026-12-23T19:43:22+00:00",
+   "event": "published",
+   "vid": "S0045_p1",
+   "res": {
+    "youtube": {
+     "id": "Qced0BWwoho",
+     "url": "https://youtube.com/shorts/Qced0BWwoho",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18093444335301429",
+     "url": "https://www.instagram.com/reel/DhTZxvYhxy8/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7722586919956187158",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-23T20:10:47+00:00",
+   "event": "produced",
+   "vid": "S0045_p2"
+  },
+  {
+   "t": "2026-12-23T22:08:37+00:00",
+   "event": "published",
+   "vid": "S0045_p2",
+   "res": {
+    "youtube": {
+     "id": "pJ7jHi4I75M",
+     "url": "https://youtube.com/shorts/pJ7jHi4I75M",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "17922509034509660",
+     "url": "https://www.instagram.com/reel/DhTqeDDxv_D/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok_error": "tiktok token: {'error': 'invalid_grant', 'error_description': 'Refresh token is invalid or expired.', 'log_id': '2026122322083779FBC10406C8E8766FE5'}"
+   }
+  },
+  {
+   "t": "2026-12-24T10:28:20+00:00",
+   "event": "produced",
+   "vid": "S0045_p3"
+  },
+  {
+   "t": "2026-12-24T13:46:29+00:00",
+   "event": "published",
+   "vid": "S0045_p3",
+   "res": {
+    "youtube": {
+     "id": "GbIeReg4Ay0",
+     "url": "https://youtube.com/shorts/GbIeReg4Ay0",
+     "privacy": "public",
+     "comment": true
+    },
+    "instagram": {
+     "id": "18109812206380518",
+     "url": "https://www.instagram.com/reel/DhVVtUeOHzI/",
+     "retried": [
+      "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+     ],
+     "comment": true
+    },
+    "tiktok": {
+     "id": "v_inbox_file~v2.7722866262010791958",
+     "url": "",
+     "mode": "inbox",
+     "status": "SEND_TO_USER_INBOX"
+    }
+   }
+  },
+  {
+   "t": "2026-12-24T16:56:59+00:00",
+   "event": "produced",
+   "vid": "S0046_p1"
+  },
+  {
+   "t": "2026-12-24T17:20:00+00:00",
+   "event": "dropped",
+   "vid": "S0000_p1",
+   "why": "pilot re-render requested"
+  },
+  {
+   "t": "2026-12-24T17:39:18+00:00",
+   "event": "produced",
+   "vid": "S0000_p1"
+  },
+  {
+   "t": "2026-12-24T18:30:00+00:00",
+   "event": "dropped",
+   "vid": "S0000_p1",
+   "why": "re-render: colours inverted by the pre-impact filter"
+  }
+ ],
+ "slot_runs": {
+  "2026-12-20 22:00": "2026-12-20T18:40:33+00:00",
+  "2026-12-21 13:00": "2026-12-21T09:40:15+00:00",
+  "2026-12-21 19:00": "2026-12-21T15:40:44+00:00",
+  "2026-12-21 22:00": "2026-12-21T18:40:10+00:00",
+  "2026-12-22 13:00": "2026-12-22T09:40:06+00:00",
+  "2026-12-22 19:00": "2026-12-22T15:40:05+00:00",
+  "2026-12-22 22:00": "2026-12-22T18:40:39+00:00",
+  "2026-12-23 13:00": "2026-12-23T09:40:33+00:00",
+  "2026-12-23 19:00": "2026-12-23T15:40:19+00:00",
+  "2026-12-23 22:00": "2026-12-23T18:40:41+00:00",
+  "2026-12-24 13:00": "2026-12-24T09:40:06+00:00",
+  "2026-12-24 19:00": "2026-12-24T15:40:49+00:00"
+ }
 }

@@ -173,7 +173,7 @@ def plate_composite(proj, fps=30):
         a0, n0, n1 = until - 0.2 - pre, until - 0.2 - 0.1, until - 0.2 - 0.02
         k = f"pow(max(0\\,min(1\\,(t-{a0:.3f})/{pre:.3f}))\\,2)*lt(t\\,{until - 0.2:.3f})"
         fc += (f"[cc]scale=w='trunc(1080*(1+0.14*{k})/2)*2':h='trunc(1920*(1+0.14*{k})/2)*2':eval=frame,crop=1080:1920,split[z1][z2];"
-               f"[z2]negate[ng];[ng][z1]blend=all_mode=normal:all_opacity=0.85:enable='between(t,{n0:.3f},{n1:.3f})',format=yuv420p[v]")
+               f"[z2]negate[ng];[z1][ng]blend=all_expr='A*0.15+B*0.85':enable='between(t,{n0:.3f},{n1:.3f})',format=yuv420p[v]")
     else:
         fc += "[cc]format=yuv420p[v]"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", film, "-i", os.path.join(C.ROOT, pl["file"]), "-filter_complex", fc,
