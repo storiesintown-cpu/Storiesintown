@@ -585,6 +585,46 @@
     "pitch": "-18Hz",
     "rate": "-12%"
    }
+  },
+  "mum": {
+   "name": "Mum",
+   "class": "-",
+   "rank": "-",
+   "who": "Hoodie's mum: never loses anything; made Nonna's MISSING poster the year Hoodie was born and never stopped looking; claimed it with Hoodie (S0062).",
+   "spec": {
+    "build": "adult",
+    "shirt": "#4a7ab0",
+    "front": "dress",
+    "frontAcc": "#ffffff",
+    "pants": "#2a4a70",
+    "shoes": "#3a2a1a",
+    "skin": "#f1c27d",
+    "hair": "long",
+    "hairColor": "#5a3a1a",
+    "faceStyle": {
+     "blush": 1
+    }
+   },
+   "voice": {
+    "name": "en-US-EmmaMultilingualNeural"
+   }
+  },
+  "keeper": {
+   "name": "The Keeper of the Lost Wall",
+   "class": "Ghost",
+   "rank": "?",
+   "who": "Pale ghost that drifts out of the Lost Wall at every full moon and takes whatever nobody claimed; strict, not evil; bowed when Hoodie and Mum claimed Nonna's poster (\"Then she isn't lost. She's waiting.\").",
+   "prop": {
+    "kind": "ghost",
+    "color": "#cfe0ff",
+    "eyes": "#7fd8ff",
+    "opacity": 0.6
+   },
+   "voice": {
+    "name": "en-US-AvaMultilingualNeural",
+    "pitch": "-12Hz",
+    "rate": "-14%"
+   }
   }
  },
  "log": [
@@ -692,13 +732,28 @@
    "story": "S0061",
    "who": "granny_pell",
    "note": "her snort started it; revealed laughing WITH someone shrinks them; she was the funniest girl in town and Sir Bumble (the tallest, clumsiest knight) was her husband; got the cake again"
+  },
+  {
+   "story": "S0062",
+   "who": "brann",
+   "note": "snoring in the Town inn yard on his way somewhere important; got back his first shield, lost at eight; tried to whisper and woke the whole street"
+  },
+  {
+   "story": "S0062",
+   "who": "mum",
+   "note": "revealed she made Nonna's MISSING poster and never claimed it so she would never stop looking; claimed it with Hoodie"
+  },
+  {
+   "story": "S0062",
+   "who": "keeper",
+   "note": "introduced: gave Hoodie until the moon set to find every owner"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 15,
+  "episodes_in_book": 16,
   "last_milestone": null,
   "shown": [
    {
@@ -740,6 +795,11 @@
     "story": "S0060",
     "thread": "Val the Mage",
     "detail": "After losing to the troll, Val sits alone with Lumen holding an old candle stub with a grey wax drip (the colour of a rank F flame) and says \"He reminds me of someone.\" First hint that Val was once rank F."
+   },
+   {
+    "story": "S0062",
+    "thread": "Nonna",
+    "detail": "On the Lost Wall, a faded poster MISSING: HAVE YOU SEEN NONNA? with a drawing of round glasses just like Hoodie's; Mum made it the year he was born; claimed, its ink comes back and the drawn glasses catch the light like his do. Nonna only mentioned."
    }
   ],
   "open_threads": [
@@ -751,7 +811,8 @@
    "the purple handprint on the forbidden shelf",
    "the purple egg on Hoodie's pillow and its torn page",
    "the gargoyle that counts the lenses as a second child",
-   "Val's grey candle stub"
+   "Val's grey candle stub",
+   "Nonna's MISSING poster (round glasses drawn on it) now in Hoodie's room"
   ],
   "note": "Read writer/saga.md. After each story append to 'shown' {story, thread, detail}; set last_milestone when one is reached; move book when its last milestone is done."
  },

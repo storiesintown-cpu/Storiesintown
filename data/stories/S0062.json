@@ -1,0 +1,5339 @@
+{
+  "id": "S0062",
+  "engine": "kit",
+  "rule": "In this town, everything you lose turns up on the Lost Wall, and whatever nobody claims by the full moon, the Keeper takes away forever.",
+  "title": "In this town, everything you lose ends up on one wall",
+  "description": "Lost things wait on the Lost Wall until the full moon. I had one night to find every owner, and the last thing was a poster of my nonna.",
+  "hashtags": [
+    "#lostandfound",
+    "#ghost",
+    "#grandma",
+    "#family",
+    "#mystery",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 3,
+      "story": {
+        "title": "In this town, everything you lose ends up on one wall",
+        "rule": "In this town, everything you lose turns up on the Lost Wall, and whatever nobody claims by the full moon, the Keeper takes away forever.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "mum": {
+            "build": "adult",
+            "shirt": "#4a7ab0",
+            "front": "dress",
+            "frontAcc": "#ffffff",
+            "pants": "#2a4a70",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#5a3a1a",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "fenn": {
+            "build": "adult",
+            "shirt": "#7a5a3a",
+            "front": "buttons",
+            "frontAcc": "#e8d8b4",
+            "pants": "#4a3a2a",
+            "shoes": "#2a1a10",
+            "skin": "#e8c4a0",
+            "hair": "bald",
+            "hairColor": "#e8e8e8",
+            "faceStyle": {
+              "mustache": "#e8e8e8",
+              "glasses": "#5a3a1a"
+            }
+          },
+          "brann": {
+            "build": "tall",
+            "shirt": "#c9d0da",
+            "front": "armor",
+            "frontAcc": "#e2b33c",
+            "sleeves": "#c9d0da",
+            "pants": "#8a929e",
+            "shoes": "#5a606a",
+            "gloves": "#a9b1bd",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#a0401a",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#23395b"
+          },
+          "mayor": {
+            "preset": "mayor"
+          }
+        },
+        "voices": {
+          "mum": {
+            "name": "en-US-EmmaMultilingualNeural"
+          },
+          "keeper": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-12Hz",
+            "rate": "-14%"
+          },
+          "fenn": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "brann": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 4,
+            "pitch": -6
+          }
+        },
+        "music": "calm",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "In this town, everything you lose turns up on the Lost Wall, and whatever nobody claims by the full moon, the Keeper takes away forever.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Lose a sock? It's on the wall by morning. Lose your hat in the wind? Wall. Lose your temper? Also the wall, a little red cloud, still grumbling.",
+            "mood": "playful"
+          },
+          {
+            "text": "Long ago, the mayor lost his patience and never came to claim it. That's why every meeting at the town hall takes six hours.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So every morning, the whole town checks the wall like the news. And nobody here ever says they lost their mind. Just in case.",
+            "mood": "playful"
+          },
+          {
+            "text": "And me? I lose everything. Two hats, one shoe, and once, a whole Tuesday. I always get it back.",
+            "mood": "light"
+          },
+          {
+            "text": "That's mine. And that. And that.",
+            "mood": "light",
+            "speaker": "me",
+            "emotion": "happy"
+          },
+          {
+            "text": "My mum is the opposite. She never loses anything. But every time we walk past the wall, she goes quiet and looks at the far corner.",
+            "mood": "hush"
+          },
+          {
+            "text": "Mum? What's over there?",
+            "mood": "hush",
+            "speaker": "me"
+          },
+          {
+            "text": "Nothing, love. Come on.",
+            "mood": "hush",
+            "speaker": "mum",
+            "emotion": "sad"
+          },
+          {
+            "text": "Tonight was the full moon, and the wall was fuller than ever. Toys, letters, a shield, things people had stopped looking for.",
+            "mood": "night"
+          },
+          {
+            "text": "At midnight, I sneaked out to watch.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "The wall went cold. The lamps went blue. And something pale drifted out of the stones.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Unclaimed. All of it. Mine.",
+            "mood": "trouble",
+            "speaker": "keeper",
+            "emotion": "creepy"
+          },
+          {
+            "text": "It reached for the first thing on the wall, an old red ball, and the ball began to fade.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Wait. Don't.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "scared"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "opener": "rooftops"
+          },
+          "sky": "morning",
+          "id": "s01"
+        },
+        {
+          "at": "everything you lose",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "sky": "morning",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "id": "s02"
+        },
+        {
+          "at": "the Keeper takes away",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low",
+            "on": "prop:keeper"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                0,
+                -1
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6
+            }
+          ],
+          "look": "flashback",
+          "id": "s03"
+        },
+        {
+          "at": "Lose a sock",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "worried",
+              "do": "look",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s04"
+        },
+        {
+          "at": "It's on the wall by morning",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "on": "prop:sock"
+          },
+          "sky": "morning",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "Lose your hat in the wind",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "drop",
+              "at": "hat",
+              "on": "folk2",
+              "item": "hat"
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "Wall",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "on": "prop:hat"
+          },
+          "sky": "morning",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "Lose your temper",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "angry",
+              "do": "angry"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "temper",
+              "on": "folk3",
+              "part": "head",
+              "color": "#e23b3b"
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "a little red cloud",
+          "place": "school",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "morning",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "cloud",
+              "on": [
+                1.5,
+                3.5,
+                -3
+              ],
+              "color": "#e23b3b"
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "Long ago the mayor",
+          "place": "office",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "desk",
+              "face": "angry",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "look": "flashback",
+          "id": "s10"
+        },
+        {
+          "at": "never came to claim it",
+          "place": "office",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "desk",
+              "face": "angry",
+              "do": "angry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "look": "flashback",
+          "id": "s11"
+        },
+        {
+          "at": "takes six hours",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "left",
+              "face": "sleepy",
+              "do": "idle"
+            },
+            {
+              "who": "folk5",
+              "at": "right",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "six",
+              "on": "folk5"
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "So every morning",
+          "place": "school",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "left",
+              "face": "wow",
+              "do": "look",
+              "look": "away"
+            },
+            {
+              "who": "folk7",
+              "at": "right",
+              "face": "happy",
+              "do": "point",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "morning",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "nobody here ever says",
+          "place": "school",
+          "cast": [
+            {
+              "who": "folk8",
+              "at": "center",
+              "face": "worried",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "morning",
+          "id": "s14"
+        },
+        {
+          "at": "Just in case",
+          "place": "school",
+          "cast": [
+            {
+              "who": "folk8",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "sky": "morning",
+          "id": "s15"
+        },
+        {
+          "at": "And me",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "sky": "morning",
+          "id": "s16"
+        },
+        {
+          "at": "Two hats one shoe",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s17"
+        },
+        {
+          "at": "a whole Tuesday",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s18"
+        },
+        {
+          "at": "I always get it back",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "proud",
+              "do": "point",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "morning",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "id": "s19"
+        },
+        {
+          "at": "That's mine",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "point",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "morning",
+          "id": "s20"
+        },
+        {
+          "at": "And that And that",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "laugh",
+              "do": "pointL",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "morning",
+          "id": "s21"
+        },
+        {
+          "at": "My mum is the opposite",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "do": "talk"
+            },
+            {
+              "who": "mum",
+              "at": "right",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "afternoon",
+          "id": "s22"
+        },
+        {
+          "at": "She never loses anything",
+          "place": "street",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "afternoon",
+          "id": "s23"
+        },
+        {
+          "at": "she goes quiet",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "idle",
+              "look": "mum"
+            },
+            {
+              "who": "mum",
+              "at": "right",
+              "face": "sad",
+              "do": "look",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "afternoon",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "id": "s24"
+        },
+        {
+          "at": "looks at the far corner",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "on": "prop:nonna"
+          },
+          "sky": "afternoon",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "Mum What's over there",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "talk",
+              "look": "mum"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "afternoon",
+          "id": "s26"
+        },
+        {
+          "at": "Nothing love",
+          "place": "school",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "center",
+              "face": "sad",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "afternoon",
+          "id": "s27"
+        },
+        {
+          "at": "Come on",
+          "place": "street",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "left",
+              "face": "smile",
+              "do": "idle",
+              "to": "offRight",
+              "move": "walk"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "worried",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "afternoon",
+          "id": "s28"
+        },
+        {
+          "at": "Tonight was the full moon",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "id": "s29"
+        },
+        {
+          "at": "Toys letters a shield",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "on": "prop:shield"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "things people had stopped",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "air",
+              "kind": "fireflies"
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "At midnight I sneaked out",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "sneak",
+              "to": "right",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "move": "follow"
+          },
+          "sky": "night",
+          "clock": [
+            12,
+            0
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "The wall went cold",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farLeft",
+              "face": "worried",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "dark",
+              "at": "cold",
+              "dur": 0.6
+            }
+          ],
+          "id": "s33"
+        },
+        {
+          "at": "The lamps went blue",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farLeft",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "blue",
+              "on": "prop:ball",
+              "color": "#7fd8ff"
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "something pale drifted out",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            },
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                0,
+                -1
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6,
+              "appear": "pale"
+            }
+          ],
+          "fx": [
+            {
+              "type": "appear",
+              "at": "pale",
+              "on": "prop:keeper"
+            }
+          ],
+          "whoosh": true,
+          "id": "s35"
+        },
+        {
+          "at": "Unclaimed All of it",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "height": "low",
+            "on": "prop:keeper"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                0,
+                -1
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6,
+              "boo": true
+            }
+          ],
+          "id": "s36"
+        },
+        {
+          "at": "Mine",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farLeft",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "id": "s37"
+        },
+        {
+          "at": "It reached for the first thing",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            },
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                -1.2,
+                -1
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "an old red ball",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "on": "prop:ball"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "ball",
+              "on": "prop:ball",
+              "color": "#cfe0ff"
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "the ball began to fade",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "on": "prop:ball"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "fade",
+              "on": "prop:ball",
+              "dur": 2.5
+            }
+          ],
+          "id": "s40"
+        },
+        {
+          "at": "Wait Don't",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "point",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "id": "s41"
+        },
+        {
+          "at": "Want part two",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s42"
+        },
+        {
+          "at": "Comment part two",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 2",
+              "sub": "THE KEEPER"
+            }
+          ],
+          "sky": "night",
+          "id": "s43"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 3,
+      "story": {
+        "title": "In this town, everything you lose ends up on one wall",
+        "rule": "In this town, everything you lose turns up on the Lost Wall, and whatever nobody claims by the full moon, the Keeper takes away forever.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "mum": {
+            "build": "adult",
+            "shirt": "#4a7ab0",
+            "front": "dress",
+            "frontAcc": "#ffffff",
+            "pants": "#2a4a70",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#5a3a1a",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "fenn": {
+            "build": "adult",
+            "shirt": "#7a5a3a",
+            "front": "buttons",
+            "frontAcc": "#e8d8b4",
+            "pants": "#4a3a2a",
+            "shoes": "#2a1a10",
+            "skin": "#e8c4a0",
+            "hair": "bald",
+            "hairColor": "#e8e8e8",
+            "faceStyle": {
+              "mustache": "#e8e8e8",
+              "glasses": "#5a3a1a"
+            }
+          },
+          "brann": {
+            "build": "tall",
+            "shirt": "#c9d0da",
+            "front": "armor",
+            "frontAcc": "#e2b33c",
+            "sleeves": "#c9d0da",
+            "pants": "#8a929e",
+            "shoes": "#5a606a",
+            "gloves": "#a9b1bd",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#a0401a",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#23395b"
+          },
+          "mayor": {
+            "preset": "mayor"
+          }
+        },
+        "voices": {
+          "mum": {
+            "name": "en-US-EmmaMultilingualNeural"
+          },
+          "keeper": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-12Hz",
+            "rate": "-14%"
+          },
+          "fenn": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "brann": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 4,
+            "pitch": -6
+          }
+        },
+        "music": "calm",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part three",
+            "PART 3"
+          ],
+          [
+            "ninety-one",
+            "91"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, lost things wait on the Lost Wall. Tonight, the Keeper came to take them all.",
+            "mood": "flashback"
+          },
+          {
+            "text": "Give me until sunrise. I'll find every owner.",
+            "mood": "night",
+            "speaker": "me",
+            "emotion": "proud"
+          },
+          {
+            "text": "The Keeper looked at me for a long, cold time.",
+            "mood": "hush"
+          },
+          {
+            "text": "Until the moon sets. Then all of it is mine.",
+            "mood": "hush",
+            "speaker": "keeper",
+            "emotion": "creepy"
+          },
+          {
+            "text": "So I grabbed the red ball and ran. Door to door, in my socks, in the middle of the night.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Nobody wanted a ball. Then old Mister Fenn opened his door, and his hands started shaking.",
+            "mood": "wonder"
+          },
+          {
+            "text": "My ball. I lost it when I was seven.",
+            "mood": "wonder",
+            "speaker": "fenn",
+            "emotion": "surprised"
+          },
+          {
+            "text": "He was ninety-one. He played with it in the street until his knees gave up. Then he cried, and laughed, and cried.",
+            "mood": "love"
+          },
+          {
+            "text": "Back to the wall. A shield, scratched and small. Nobody in town fights with a shield.",
+            "mood": "light"
+          },
+          {
+            "text": "Except the big man snoring in the inn yard, in silver armour. Captain Brann of Aurel, on his way to somewhere important.",
+            "mood": "light"
+          },
+          {
+            "text": "He tried to whisper. Captain Brann cannot whisper.",
+            "mood": "light"
+          },
+          {
+            "text": "That's my first shield. I was eight.",
+            "mood": "light",
+            "speaker": "brann",
+            "emotion": "shout"
+          },
+          {
+            "text": "The whole street woke up. Hat. Letter. Spoon. One by one, the wall emptied, and the moon sank lower.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Until only one thing was left, in the far corner, where nobody ever looked.",
+            "mood": "hush"
+          },
+          {
+            "text": "A faded poster. Missing. Have you seen Nonna? And under it, a drawing of round glasses. Just like mine.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Nonna?",
+            "mood": "wonder",
+            "speaker": "me",
+            "emotion": "whisper"
+          },
+          {
+            "text": "That one has waited longer than you have been alive.",
+            "mood": "hush",
+            "speaker": "keeper",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Want part three? Comment part three!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously in this town",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "sky": "morning",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "the Keeper came",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low",
+            "on": "prop:keeper"
+          },
+          "props": [
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                0,
+                -1
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6,
+              "boo": true
+            }
+          ],
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "to take them all",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "on": "prop:ball"
+          },
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:ball",
+              "color": "#cfe0ff"
+            }
+          ],
+          "look": "flashback",
+          "id": "s03"
+        },
+        {
+          "at": "Give me until sunrise",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "point",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                3,
+                -1
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "I'll find every owner",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "night",
+          "id": "s05"
+        },
+        {
+          "at": "The Keeper looked at me",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "height": "low",
+            "on": "prop:keeper"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                0,
+                -1
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "long cold time",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "cold",
+              "s": "wind"
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "Until the moon sets",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low",
+            "on": "prop:keeper"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                0,
+                -1
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6,
+              "boo": true
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "all of it is mine",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "ball",
+              "kind": "ball",
+              "at": [
+                -1.2,
+                -3.2
+              ],
+              "color": "#d23b3b"
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            },
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                -2,
+                -1
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "So I grabbed the red ball",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "ball",
+              "hold": "me",
+              "color": "#d23b3b"
+            }
+          ],
+          "id": "s10"
+        },
+        {
+          "at": "and ran",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "hold",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "follow"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "ball",
+              "hold": "me",
+              "color": "#d23b3b"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ran",
+              "on": "me"
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "Door to door",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "present"
+            },
+            {
+              "who": "folk1",
+              "at": "door",
+              "face": "sleepy",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "ball",
+              "hold": "me",
+              "color": "#d23b3b"
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "in my socks",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "ball",
+              "hold": "me",
+              "color": "#d23b3b"
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "Nobody wanted a ball",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "left",
+              "face": "meh",
+              "do": "no"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "sad",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "ball",
+              "hold": "me",
+              "color": "#d23b3b"
+            }
+          ],
+          "id": "s14"
+        },
+        {
+          "at": "old Mister Fenn",
+          "place": "home",
+          "cast": [
+            {
+              "who": "fenn",
+              "at": "door",
+              "face": "sleepy",
+              "do": "idle"
+            },
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "present",
+              "look": "fenn"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "ball",
+              "hold": "me",
+              "color": "#d23b3b"
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "his hands started shaking",
+          "place": "home",
+          "cast": [
+            {
+              "who": "fenn",
+              "at": "center",
+              "face": "gasp",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "id": "s16"
+        },
+        {
+          "at": "My ball",
+          "place": "home",
+          "cast": [
+            {
+              "who": "fenn",
+              "at": "center",
+              "face": "wow",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "ball",
+              "hold": "fenn",
+              "color": "#d23b3b"
+            }
+          ],
+          "id": "s17"
+        },
+        {
+          "at": "when I was seven",
+          "place": "street",
+          "cast": [
+            {
+              "who": "fenn",
+              "at": "center",
+              "face": "happy",
+              "do": "jump",
+              "s": 0.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "look": "flashback",
+          "id": "s18"
+        },
+        {
+          "at": "He was ninety-one",
+          "place": "street",
+          "cast": [
+            {
+              "who": "fenn",
+              "at": "center",
+              "face": "happy",
+              "do": "kick"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "ball",
+              "at": [
+                1.4,
+                1
+              ],
+              "color": "#d23b3b"
+            }
+          ],
+          "id": "s19"
+        },
+        {
+          "at": "until his knees gave up",
+          "place": "street",
+          "cast": [
+            {
+              "who": "fenn",
+              "at": "center",
+              "face": "laugh",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "id": "s20"
+        },
+        {
+          "at": "Then he cried",
+          "place": "street",
+          "cast": [
+            {
+              "who": "fenn",
+              "at": "left",
+              "face": "cry",
+              "do": "cry"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "happy",
+              "do": "idle",
+              "look": "fenn"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "laughed",
+              "on": "fenn"
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "Back to the wall",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "idle",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "A shield scratched and small",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "on": "prop:shield"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "sock",
+              "kind": "poster",
+              "at": [
+                -3.6,
+                -4
+              ],
+              "title": "LOST",
+              "text": [
+                "ONE SOCK",
+                "STRIPED"
+              ],
+              "glasses": false
+            },
+            {
+              "id": "hat",
+              "kind": "wizardhat",
+              "at": [
+                3.2,
+                -3.2
+              ],
+              "color": "#3a5a8a"
+            },
+            {
+              "id": "letter",
+              "kind": "book",
+              "at": [
+                1.4,
+                -3.2
+              ]
+            },
+            {
+              "id": "shield",
+              "kind": "shield",
+              "at": [
+                0.4,
+                -3.4
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "id": "s23"
+        },
+        {
+          "at": "Nobody in town fights",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "night",
+          "id": "s24"
+        },
+        {
+          "at": "Except the big man snoring",
+          "place": "street",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "snoring",
+              "on": "brann"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "snoring",
+              "s": "wind"
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "in silver armour",
+          "place": "street",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "high"
+          },
+          "sky": "night",
+          "id": "s26"
+        },
+        {
+          "at": "Captain Brann of Aurel",
+          "place": "street",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10,
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s27"
+        },
+        {
+          "at": "on his way to somewhere",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "present"
+            },
+            {
+              "who": "brann",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "me"
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "He tried to whisper",
+          "place": "street",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "wow",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "brann"
+            }
+          ],
+          "id": "s29"
+        },
+        {
+          "at": "Captain Brann cannot whisper",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle",
+              "look": "brann"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night",
+          "id": "s30"
+        },
+        {
+          "at": "That's my first shield",
+          "place": "street",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "shout",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "brann"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "shield",
+              "amount": 0.5
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "I was eight",
+          "place": "street",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "cry",
+              "do": "hug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "brann"
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "The whole street woke up",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "sky": "night",
+          "crowd": {
+            "n": 8,
+            "where": "sides",
+            "face": "sleepy",
+            "do": "stretch"
+          },
+          "id": "s33"
+        },
+        {
+          "at": "Hat Letter Spoon",
+          "place": "school",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "left",
+              "face": "happy",
+              "do": "hold"
+            },
+            {
+              "who": "folk5",
+              "at": "right",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "wizardhat",
+              "hold": "folk4",
+              "color": "#3a5a8a"
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "the wall emptied",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "the moon sank lower",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "id": "s36"
+        },
+        {
+          "at": "Until only one thing",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "idle",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "id": "s37"
+        },
+        {
+          "at": "where nobody ever looked",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "on": "prop:nonna"
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "A faded poster",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "on": "prop:nonna"
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "a drawing of round glasses",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 10,
+            "on": "prop:nonna"
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "glasses",
+              "on": "prop:nonna",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s40"
+        },
+        {
+          "at": "Just like mine",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "dawn",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "mine",
+              "on": "me",
+              "part": "face",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s41"
+        },
+        {
+          "at": "Nonna",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "look",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "dawn",
+          "id": "s42"
+        },
+        {
+          "at": "That one has waited",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farLeft",
+              "face": "scared",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                2,
+                -1
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6
+            }
+          ],
+          "id": "s43"
+        },
+        {
+          "at": "longer than you have been alive",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "height": "low",
+            "on": "prop:keeper"
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                0,
+                -1
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6,
+              "boo": true
+            }
+          ],
+          "id": "s44"
+        },
+        {
+          "at": "Want part three",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "dawn",
+          "id": "s45"
+        },
+        {
+          "at": "Comment part three",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 3",
+              "sub": "NONNA"
+            }
+          ],
+          "sky": "dawn",
+          "id": "s46"
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "parts": 3,
+      "story": {
+        "title": "In this town, everything you lose ends up on one wall",
+        "rule": "In this town, everything you lose turns up on the Lost Wall, and whatever nobody claims by the full moon, the Keeper takes away forever.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "mum": {
+            "build": "adult",
+            "shirt": "#4a7ab0",
+            "front": "dress",
+            "frontAcc": "#ffffff",
+            "pants": "#2a4a70",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#5a3a1a",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "fenn": {
+            "build": "adult",
+            "shirt": "#7a5a3a",
+            "front": "buttons",
+            "frontAcc": "#e8d8b4",
+            "pants": "#4a3a2a",
+            "shoes": "#2a1a10",
+            "skin": "#e8c4a0",
+            "hair": "bald",
+            "hairColor": "#e8e8e8",
+            "faceStyle": {
+              "mustache": "#e8e8e8",
+              "glasses": "#5a3a1a"
+            }
+          },
+          "brann": {
+            "build": "tall",
+            "shirt": "#c9d0da",
+            "front": "armor",
+            "frontAcc": "#e2b33c",
+            "sleeves": "#c9d0da",
+            "pants": "#8a929e",
+            "shoes": "#5a606a",
+            "gloves": "#a9b1bd",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#a0401a",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#23395b"
+          },
+          "mayor": {
+            "preset": "mayor"
+          }
+        },
+        "voices": {
+          "mum": {
+            "name": "en-US-EmmaMultilingualNeural"
+          },
+          "keeper": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-12Hz",
+            "rate": "-14%"
+          },
+          "fenn": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "brann": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 4,
+            "pitch": -6
+          }
+        },
+        "music": "calm",
+        "tail": 1.2,
+        "captionMerge": [],
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, I found every owner but one. A poster of my nonna, with my glasses on it.",
+            "mood": "flashback"
+          },
+          {
+            "text": "The moon was almost down. I ran home with the poster, and the Keeper floated behind me like a cold breath.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Mum. Mum, wake up.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Mum came down to the kitchen, saw the poster, and sat down very slowly.",
+            "mood": "hush"
+          },
+          {
+            "text": "I made that poster. The year you were born.",
+            "mood": "hush",
+            "speaker": "mum",
+            "emotion": "sad"
+          },
+          {
+            "text": "Nonna went out one morning to buy flour and never came back. Mum hung the poster on the wall herself.",
+            "mood": "hush"
+          },
+          {
+            "text": "I asked her why she never claimed it.",
+            "mood": "hush"
+          },
+          {
+            "text": "Claiming means taking it down. Taking it down means I stopped looking.",
+            "mood": "hush",
+            "speaker": "mum",
+            "emotion": "sad"
+          },
+          {
+            "text": "The Keeper drifted into the kitchen. The candles went blue. The poster began to fade in Mum's hands.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Unclaimed is unclaimed.",
+            "mood": "trouble",
+            "speaker": "keeper",
+            "emotion": "creepy"
+          },
+          {
+            "text": "I put my hand on the poster, right next to hers.",
+            "mood": "love"
+          },
+          {
+            "text": "We claim it. Both of us. And we're still looking.",
+            "mood": "love",
+            "speaker": "me",
+            "emotion": "proud"
+          },
+          {
+            "text": "The poster stopped fading. The ink came back, darker than before. And the glasses in the drawing caught the candlelight, exactly the way mine do.",
+            "mood": "wonder"
+          },
+          {
+            "text": "The Keeper bowed, very low, as if it was a little bit happy.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Then she isn't lost. She's waiting.",
+            "mood": "wonder",
+            "speaker": "keeper",
+            "emotion": "whisper"
+          },
+          {
+            "text": "It drifted back to the wall, and the moon went down. Mum made breakfast. She didn't lose a single egg.",
+            "mood": "light"
+          },
+          {
+            "text": "Now the poster hangs in my room, not on the wall. And if anyone finds my Tuesday, you know where to put it. Follow for more towns.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously in this town",
+          "place": "street",
+          "cast": [
+            {
+              "who": "fenn",
+              "at": "left",
+              "face": "happy",
+              "do": "hold"
+            },
+            {
+              "who": "brann",
+              "at": "right",
+              "face": "cry",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "ball",
+              "hold": "fenn",
+              "color": "#d23b3b"
+            },
+            {
+              "kind": "shield",
+              "hold": "brann"
+            }
+          ],
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "A poster of my nonna",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "on": "prop:nonna"
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "kind": "sign",
+              "at": [
+                -6.5,
+                -3
+              ],
+              "text": [
+                "LOST",
+                "WALL"
+              ]
+            },
+            {
+              "id": "nonna",
+              "kind": "poster",
+              "at": [
+                6,
+                -4.5
+              ],
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ]
+            }
+          ],
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "with my glasses on it",
+          "place": "school",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0
+          },
+          "sky": "dawn",
+          "look": "flashback",
+          "id": "s03"
+        },
+        {
+          "at": "The moon was almost down",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                0,
+                -3
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "I ran home with the poster",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "carry",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "id": "poster",
+              "kind": "poster",
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ],
+              "at": [
+                -2.5,
+                -1.5
+              ]
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "like a cold breath",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low",
+            "on": "prop:keeper"
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                0,
+                -1
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6
+            }
+          ],
+          "sfx": [
+            {
+              "at": "breath",
+              "s": "wind"
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "Mum Mum wake up",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "sky": "roomNight",
+          "id": "s07"
+        },
+        {
+          "at": "Mum came down",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "front",
+              "face": "sleepy",
+              "do": "stretch"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "worried",
+              "do": "idle",
+              "look": "mum"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "roomNight",
+          "id": "s08"
+        },
+        {
+          "at": "saw the poster",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "center",
+              "face": "gasp",
+              "do": "look"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "roomNight",
+          "id": "s09"
+        },
+        {
+          "at": "sat down very slowly",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "table",
+              "face": "sad",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "sky": "roomNight",
+          "id": "s10"
+        },
+        {
+          "at": "I made that poster",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "table",
+              "face": "sad",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "id": "s11"
+        },
+        {
+          "at": "The year you were born",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "idle",
+              "look": "mum"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "id": "s12"
+        },
+        {
+          "at": "Nonna went out one morning",
+          "place": "home",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "sky": "morning",
+          "look": "flashback",
+          "id": "s13"
+        },
+        {
+          "at": "never came back",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "sky": "morning",
+          "look": "flashback",
+          "id": "s14"
+        },
+        {
+          "at": "Mum hung the poster",
+          "place": "school",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "left",
+              "face": "sad",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "poster",
+              "kind": "poster",
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ],
+              "at": [
+                1.5,
+                -3
+              ]
+            }
+          ],
+          "look": "flashback",
+          "id": "s15"
+        },
+        {
+          "at": "I asked her why",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "sky": "roomNight",
+          "id": "s16"
+        },
+        {
+          "at": "Claiming means taking it down",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "table",
+              "face": "cry",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "roomNight",
+          "id": "s17"
+        },
+        {
+          "at": "I stopped looking",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "table",
+              "face": "cry",
+              "do": "cry"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "id": "s18"
+        },
+        {
+          "at": "The Keeper drifted into the kitchen",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "front",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                2.5,
+                -1
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6
+            }
+          ],
+          "id": "s19"
+        },
+        {
+          "at": "The candles went blue",
+          "place": "kitchen",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "on": "prop:keeper"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                0,
+                -1
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "blue",
+              "on": "prop:keeper",
+              "color": "#7fd8ff"
+            }
+          ],
+          "id": "s20"
+        },
+        {
+          "at": "began to fade",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "center",
+              "face": "cry",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "fade",
+              "on": "mum",
+              "part": "hand",
+              "color": "#cfe0ff"
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "Unclaimed is unclaimed",
+          "place": "kitchen",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "height": "low",
+            "on": "prop:keeper"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                0,
+                -1
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6,
+              "boo": true
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "I put my hand on the poster",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "hold"
+            },
+            {
+              "who": "mum",
+              "at": "right",
+              "face": "sad",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "roomNight",
+          "id": "s23"
+        },
+        {
+          "at": "right next to hers",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "love",
+              "do": "hold"
+            },
+            {
+              "who": "mum",
+              "at": "right",
+              "face": "wow",
+              "do": "hold",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "id": "s24"
+        },
+        {
+          "at": "We claim it",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "id": "s25"
+        },
+        {
+          "at": "Both of us",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "proud",
+              "do": "hold"
+            },
+            {
+              "who": "mum",
+              "at": "right",
+              "face": "cry",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "roomNight",
+          "id": "s26"
+        },
+        {
+          "at": "And we're still looking",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "proud",
+              "do": "nod"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "id": "s27"
+        },
+        {
+          "at": "The poster stopped fading",
+          "place": "kitchen",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "on": "prop:poster"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "poster",
+              "kind": "poster",
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ],
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "stopped",
+              "on": "prop:poster",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "The ink came back",
+          "place": "kitchen",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "on": "prop:poster"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "poster",
+              "kind": "poster",
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ],
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "ink",
+              "on": "prop:poster",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s29"
+        },
+        {
+          "at": "the glasses in the drawing",
+          "place": "kitchen",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "on": "prop:poster"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "poster",
+              "kind": "poster",
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ],
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "glasses",
+              "on": "prop:poster",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "exactly the way mine do",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "mine",
+              "on": "me",
+              "part": "face",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "The Keeper bowed",
+          "place": "kitchen",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "on": "prop:keeper"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                0,
+                -1
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "a little bit happy",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "front",
+              "face": "wow",
+              "do": "idle"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "roomNight",
+          "id": "s33"
+        },
+        {
+          "at": "Then she isn't lost",
+          "place": "kitchen",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": "prop:keeper"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                0,
+                -1
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "She's waiting",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "love",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "waiting",
+              "on": "me",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "It drifted back to the wall",
+          "place": "school",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "id": "keeper",
+              "kind": "ghost",
+              "at": [
+                0,
+                -2
+              ],
+              "color": "#cfe0ff",
+              "eyes": "#7fd8ff",
+              "opacity": 0.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "wall",
+              "on": "prop:keeper"
+            }
+          ],
+          "id": "s36"
+        },
+        {
+          "at": "the moon went down",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "sky": "morning",
+          "id": "s37"
+        },
+        {
+          "at": "Mum made breakfast",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "counter",
+              "face": "happy",
+              "do": "hold"
+            },
+            {
+              "who": "me",
+              "at": "table",
+              "face": "happy",
+              "do": "eat"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "mum"
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "She didn't lose a single egg",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s39"
+        },
+        {
+          "at": "Now the poster hangs",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "props": [
+            {
+              "id": "poster",
+              "kind": "poster",
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ],
+              "at": [
+                2.2,
+                -1.5
+              ]
+            }
+          ],
+          "id": "s40"
+        },
+        {
+          "at": "not on the wall",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "on": "prop:poster"
+          },
+          "props": [
+            {
+              "id": "poster",
+              "kind": "poster",
+              "title": "MISSING",
+              "text": [
+                "HAVE YOU SEEN",
+                "NONNA?"
+              ],
+              "at": [
+                2.2,
+                -1.5
+              ]
+            }
+          ],
+          "id": "s41"
+        },
+        {
+          "at": "if anyone finds my Tuesday",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s42"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "id": "s43"
+        }
+      ]
+    }
+  ]
+}
