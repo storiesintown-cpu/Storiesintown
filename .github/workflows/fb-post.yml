@@ -1,0 +1,33 @@
+name: fb-post
+# Publish one already-made video on the Facebook Page as a Reel (e.g. when Facebook failed at approval time).
+on:
+  workflow_dispatch:
+    inputs:
+      vid: { description: "es. SX001_p1", required: true }
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests numpy pillow
+      - name: Publish
+        env:
+          VID: ${{ inputs.vid }}
+          GH_TOKEN: ${{ github.token }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          mkdir -p out && gh release download videos -p "${VID}_yt.mp4" -D out --clobber || gh release download videos -p "${VID}.mp4" -D out --clobber
+          python - <<'PY'
+          import os, glob, requests
+          from pipeline import common as C, captions, publish_facebook as F
+          vid = os.environ["VID"]; sid, pn = vid.rsplit("_p", 1); pn = int(pn)
+          path = (glob.glob(f"out/{vid}_yt.mp4") or glob.glob(f"out/{vid}.mp4"))[0]
+          cap = captions.build(C.stories()[sid], pn, "instagram")["caption"]
+          r = F.upload(path, cap, C.config()); print(r)
+          requests.post(f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/sendMessage", data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": f"📘 Facebook ({vid}): {r.get('url') or 'pubblicato'}"})
+          PY
