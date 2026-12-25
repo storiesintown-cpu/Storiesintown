@@ -8,7 +8,7 @@ hashtags    = channel tags + story-specific tags (from the story file) + format 
 """
 import re
 
-CHANNEL = ["#inthistown", "#storiesintown", "#animation", "#animatedstory", "#storytime", "#funny", "#comedy"]
+CHANNEL = ["#inthistown", "#rulesofeverything", "#animation", "#animatedstory", "#storytime", "#funny", "#comedy"]
 FILLER = ["#cartoon", "#3danimation", "#blockyworld", "#shortstory", "#viral", "#funnyvideos", "#story", "#relatable"]
 PLATFORM = {"youtube": ["#shorts", "#youtubeshorts"], "instagram": ["#reels", "#reelsinstagram"],
             "tiktok": ["#fyp", "#foryou"]}
@@ -49,7 +49,7 @@ def description(meta, part_no, parts):
             lines.append(f"💬 Comment \"PART {part_no + 1}\" and part {part_no + 1} drops next!")
         else:
             lines.append(f"This is the final part ({part_no}/{parts}). Watch the full story on our profile!")
-    lines.append("A new town rule every day. Follow Stories In Town!")
+    lines.append("A new magic rule every day. Follow Rules of Everything!")
     return "\n\n".join(lines)
 
 IN_TEXT, IN_COMMENT = 5, 10  # TikTok and Instagram keep only 5 hashtags in the caption: the rest go in a comment
