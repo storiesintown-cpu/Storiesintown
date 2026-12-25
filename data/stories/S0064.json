@@ -1,0 +1,5175 @@
+{
+  "id": "S0064",
+  "engine": "kit",
+  "rule": "At this academy, the First Exam is one fight in the arena against a monster from the bestiary, and the book always picks the thing you fear most.",
+  "title": "At this academy, the exam monster is your worst fear",
+  "description": "The bestiary always picks what you fear most. For me it opened the last page, the one that had never opened, and Ironjaw climbed out.",
+  "hashtags": [
+    "#exam",
+    "#golem",
+    "#magicschool",
+    "#monster",
+    "#fear",
+    "#fantasy"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 4,
+      "story": {
+        "title": "At this academy, the exam monster is your worst fear",
+        "rule": "At this academy, the First Exam is one fight in the arena against a monster from the bestiary, and the book always picks the thing you fear most.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "val": {
+            "build": "tall",
+            "shirt": "#1f7a8c",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#145566",
+            "shoes": "#0e2a33",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#9fd0ff",
+            "hat": "wizard",
+            "hatColor": "#1f7a8c",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#1f7a8c",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#3fb7c9"
+          },
+          "mira": {
+            "build": "kid",
+            "shirt": "#f4f4f4",
+            "front": "dress",
+            "frontAcc": "#4cd17a",
+            "pants": "#2e8b57",
+            "shoes": "#ffffff",
+            "skin": "#ffdbac",
+            "hair": "pony",
+            "hairColor": "#c0392b",
+            "extras": [
+              "cape"
+            ],
+            "capeColor": "#4cd17a"
+          },
+          "nan": {
+            "build": "adult",
+            "shirt": "#7a4a6a",
+            "front": "buttons",
+            "frontAcc": "#e8d8b4",
+            "pants": "#4a2a3a",
+            "shoes": "#2a1a1a",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e8e8e8",
+            "faceStyle": {
+              "glasses": "#5a3a1a"
+            }
+          },
+          "kid": {
+            "build": "kid",
+            "shirt": "#4a2e7a",
+            "front": "buttons",
+            "frontAcc": "#ffd23f",
+            "sleeves": "#4a2e7a",
+            "pants": "#2a1a4a",
+            "shoes": "#1a1a1a",
+            "skin": "#e8b48a",
+            "hat": "wizard",
+            "hatColor": "#2e3f8e",
+            "hatAcc": "#ffd23f",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#3a2268",
+            "robeAcc": "#ffd23f",
+            "hair": "fringe",
+            "hairColor": "#5a2a8a"
+          }
+        },
+        "voices": {
+          "val": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "rate": 0,
+            "pitch": -4
+          },
+          "mira": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "rate": 6,
+            "pitch": 8
+          },
+          "ironjaw": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part two",
+            "PART 2"
+          ],
+          [
+            "sixteen",
+            "16"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "At this academy, the First Exam is one fight in the arena against a monster from the bestiary, and the book always picks the thing you fear most.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Scared of spiders? Out comes a spider the size of a cart. Scared of the dark? Something with no face. One girl was scared of her grandmother. That was a long exam.",
+            "mood": "playful"
+          },
+          {
+            "text": "The last page of the bestiary has never opened. On it sleeps Ironjaw, a golem nobody has ever fought, because nobody's fear was ever strange enough.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So first-years spend the whole week trying to be scared of something small. Butterflies. Soup. Mondays.",
+            "mood": "playful"
+          },
+          {
+            "text": "And me? I'm scared of plenty. Heights. Deep water. Soup with eyes in it. But there's one thing I fear more than all of them, and I'm not telling you.",
+            "mood": "light"
+          },
+          {
+            "text": "This year, the examiner was Val the Mage, with Lumen the owl on the barrier and the bestiary floating open in the air.",
+            "mood": "light"
+          },
+          {
+            "text": "Next. The sixteen.",
+            "mood": "light",
+            "speaker": "val",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "It's Hoodie, actually.",
+            "mood": "light",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "I walked onto the sand. The crowd went quiet. The pages started turning on their own. Faster. Faster.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Past the spiders. Past the dark. Past the grandmothers. All the way to the very last page.",
+            "mood": "trouble"
+          },
+          {
+            "text": "That page has never opened.",
+            "mood": "trouble",
+            "speaker": "val",
+            "emotion": "surprised"
+          },
+          {
+            "text": "The ground cracked. Stone hands came out of the sand, then a head with iron teeth and a red rune on its chest.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Ironjaw stood up, as tall as the gate, and looked straight at me.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Finally. Someone afraid of the right thing.",
+            "mood": "trouble",
+            "speaker": "ironjaw",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "opener": "shoulder"
+          },
+          "id": "s01"
+        },
+        {
+          "at": "the First Exam is one fight",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "kid",
+              "at": "left",
+              "face": "determined",
+              "do": "cast"
+            },
+            {
+              "who": "folk1",
+              "at": "right",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "hud": [
+            {
+              "type": "versus",
+              "left": "FIRST-YEAR",
+              "right": "THE BESTIARY",
+              "at": "fight"
+            }
+          ],
+          "id": "s02"
+        },
+        {
+          "at": "a monster from the bestiary",
+          "place": "library",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "on": "prop:bk"
+          },
+          "props": [
+            {
+              "id": "bk",
+              "kind": "book",
+              "at": [
+                0,
+                0
+              ],
+              "s": 2,
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "bestiary",
+              "on": "prop:bk",
+              "color": "#ff5a3a"
+            }
+          ],
+          "id": "s03"
+        },
+        {
+          "at": "the thing you fear most",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "kid",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s04"
+        },
+        {
+          "at": "Scared of spiders",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "left",
+              "face": "scared",
+              "do": "shock",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "props": [
+            {
+              "kind": "spider",
+              "at": [
+                3,
+                -2
+              ],
+              "s": 2,
+              "eyes": "#ff3a3a"
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "the size of a cart",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low",
+            "on": "prop:sp"
+          },
+          "props": [
+            {
+              "id": "sp",
+              "kind": "spider",
+              "at": [
+                0,
+                -2
+              ],
+              "s": 2.4,
+              "eyes": "#ff3a3a"
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "Scared of the dark",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "ghost",
+              "at": [
+                3,
+                -1
+              ],
+              "color": "#2a2440",
+              "eyes": "#1a1a1a",
+              "opacity": 0.9
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "Something with no face",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "on": "prop:gh"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "gh",
+              "kind": "ghost",
+              "at": [
+                0,
+                -1
+              ],
+              "color": "#2a2440",
+              "eyes": "#1a1a1a",
+              "opacity": 0.9
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "One girl was scared",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "look": "nan"
+            },
+            {
+              "who": "nan",
+              "at": "right",
+              "face": "angry",
+              "do": "point",
+              "s": 1.8,
+              "look": "folk4"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s09"
+        },
+        {
+          "at": "That was a long exam",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "nan",
+              "at": "center",
+              "face": "angry",
+              "do": "talk",
+              "s": 1.8
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "height": "low"
+          },
+          "id": "s10"
+        },
+        {
+          "at": "The last page of the bestiary",
+          "place": "library",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "on": "prop:bk"
+          },
+          "props": [
+            {
+              "id": "bk",
+              "kind": "book",
+              "at": [
+                0,
+                0
+              ],
+              "s": 2,
+              "key": true
+            }
+          ],
+          "look": "flashback",
+          "id": "s11"
+        },
+        {
+          "at": "On it sleeps Ironjaw",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low",
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -13
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Ironjaw",
+              "on": "prop:ij",
+              "color": "#ff5a3a"
+            }
+          ],
+          "look": "flashback",
+          "id": "s12"
+        },
+        {
+          "at": "nobody has ever fought",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low",
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "look": "flashback",
+          "id": "s13"
+        },
+        {
+          "at": "nobody's fear was ever strange",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "center",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "look": "flashback",
+          "id": "s14"
+        },
+        {
+          "at": "So first-years spend",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "left",
+              "face": "determined",
+              "do": "think"
+            },
+            {
+              "who": "folk7",
+              "at": "right",
+              "face": "determined",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s15"
+        },
+        {
+          "at": "Butterflies",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s16"
+        },
+        {
+          "at": "Soup Mondays",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk7",
+              "at": "center",
+              "face": "worried",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s17"
+        },
+        {
+          "at": "And me",
+          "place": "study",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "id": "s18"
+        },
+        {
+          "at": "Heights",
+          "place": "skyland",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s19"
+        },
+        {
+          "at": "Soup with eyes in it",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s20"
+        },
+        {
+          "at": "there's one thing I fear more",
+          "place": "study",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "id": "s21"
+        },
+        {
+          "at": "I'm not telling you",
+          "place": "study",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s22"
+        },
+        {
+          "at": "This year the examiner",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "owl",
+              "kind": "owl",
+              "at": [
+                2.4,
+                0.6
+              ],
+              "color": "#eeeeee",
+              "color2": "#b8b8c8"
+            }
+          ],
+          "id": "s23"
+        },
+        {
+          "at": "Lumen the owl",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "on": "prop:owl"
+          },
+          "props": [
+            {
+              "id": "owl",
+              "kind": "owl",
+              "at": [
+                0,
+                0
+              ],
+              "color": "#eeeeee",
+              "color2": "#b8b8c8"
+            }
+          ],
+          "id": "s24"
+        },
+        {
+          "at": "the bestiary floating open",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "relic",
+              "at": "bestiary",
+              "on": "val",
+              "kind": "book",
+              "color": "#ff5a3a"
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "Next The sixteen",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s26"
+        },
+        {
+          "at": "It's Hoodie actually",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s27"
+        },
+        {
+          "at": "I walked onto the sand",
+          "place": "arenaGate",
+          "cast": [
+            {
+              "who": "me",
+              "at": "back",
+              "face": "worried",
+              "do": "idle",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "follow"
+          },
+          "id": "s28"
+        },
+        {
+          "at": "The crowd went quiet",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "sfx": [
+            {
+              "at": "quiet",
+              "s": "crickets"
+            }
+          ],
+          "id": "s29"
+        },
+        {
+          "at": "The pages started turning",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "wow",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "relic",
+              "at": "pages",
+              "on": "val",
+              "kind": "page",
+              "color": "#ff5a3a"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "turning",
+              "s": "swish"
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "Faster Faster",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sfx": [
+            {
+              "at": "Faster",
+              "s": "swish"
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "Past the spiders",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "on": "prop:sp"
+          },
+          "props": [
+            {
+              "id": "sp",
+              "kind": "spider",
+              "at": [
+                0,
+                -2
+              ],
+              "s": 2,
+              "eyes": "#ff3a3a"
+            }
+          ],
+          "look": "flashback",
+          "id": "s32"
+        },
+        {
+          "at": "Past the grandmothers",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "nan",
+              "at": "center",
+              "face": "angry",
+              "do": "point",
+              "s": 1.8
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "look": "flashback",
+          "id": "s33"
+        },
+        {
+          "at": "the very last page",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "gasp",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "relic",
+              "at": "last",
+              "on": "val",
+              "kind": "page",
+              "color": "#ff3a3a"
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "That page has never opened",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "props": [
+            {
+              "id": "owl",
+              "kind": "owl",
+              "at": [
+                2.6,
+                0.6
+              ],
+              "color": "#eeeeee",
+              "color2": "#b8b8c8"
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "The ground cracked",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "cracks",
+              "at": "cracked",
+              "on": "me",
+              "color": "#ff5a3a"
+            },
+            {
+              "type": "shake",
+              "at": "cracked",
+              "amount": 0.8
+            }
+          ],
+          "id": "s36"
+        },
+        {
+          "at": "Stone hands came out",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low",
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -11
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a",
+              "smash": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "hands",
+              "on": "prop:ij",
+              "color": "#8a8a80"
+            }
+          ],
+          "id": "s37"
+        },
+        {
+          "at": "a head with iron teeth",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low",
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -9
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "a red rune on its chest",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "rune",
+              "on": "prop:ij",
+              "color": "#ff5a3a"
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "Ironjaw stood up",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "scared",
+              "do": "scared",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low",
+            "back": true
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -12
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "whoosh": true,
+          "id": "s40"
+        },
+        {
+          "at": "as tall as the gate",
+          "place": "arenaGate",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low",
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -6
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "id": "s41"
+        },
+        {
+          "at": "looked straight at me",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s42"
+        },
+        {
+          "at": "Finally",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "height": "low",
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Finally",
+              "on": "prop:ij",
+              "color": "#ff3a3a"
+            }
+          ],
+          "id": "s43"
+        },
+        {
+          "at": "afraid of the right thing",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                4,
+                -12
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "hud": [
+            {
+              "type": "versus",
+              "left": "HOODIE (F)",
+              "right": "IRONJAW (?)"
+            }
+          ],
+          "id": "s44"
+        },
+        {
+          "at": "Want part two",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s45"
+        },
+        {
+          "at": "Comment part two",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 2",
+              "sub": "IRONJAW"
+            }
+          ],
+          "id": "s46"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 4,
+      "story": {
+        "title": "At this academy, the exam monster is your worst fear",
+        "rule": "At this academy, the First Exam is one fight in the arena against a monster from the bestiary, and the book always picks the thing you fear most.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "val": {
+            "build": "tall",
+            "shirt": "#1f7a8c",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#145566",
+            "shoes": "#0e2a33",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#9fd0ff",
+            "hat": "wizard",
+            "hatColor": "#1f7a8c",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#1f7a8c",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#3fb7c9"
+          },
+          "mira": {
+            "build": "kid",
+            "shirt": "#f4f4f4",
+            "front": "dress",
+            "frontAcc": "#4cd17a",
+            "pants": "#2e8b57",
+            "shoes": "#ffffff",
+            "skin": "#ffdbac",
+            "hair": "pony",
+            "hairColor": "#c0392b",
+            "extras": [
+              "cape"
+            ],
+            "capeColor": "#4cd17a"
+          },
+          "nan": {
+            "build": "adult",
+            "shirt": "#7a4a6a",
+            "front": "buttons",
+            "frontAcc": "#e8d8b4",
+            "pants": "#4a2a3a",
+            "shoes": "#2a1a1a",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e8e8e8",
+            "faceStyle": {
+              "glasses": "#5a3a1a"
+            }
+          },
+          "kid": {
+            "build": "kid",
+            "shirt": "#4a2e7a",
+            "front": "buttons",
+            "frontAcc": "#ffd23f",
+            "sleeves": "#4a2e7a",
+            "pants": "#2a1a4a",
+            "shoes": "#1a1a1a",
+            "skin": "#e8b48a",
+            "hat": "wizard",
+            "hatColor": "#2e3f8e",
+            "hatAcc": "#ffd23f",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#3a2268",
+            "robeAcc": "#ffd23f",
+            "hair": "fringe",
+            "hairColor": "#5a2a8a"
+          }
+        },
+        "voices": {
+          "val": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "rate": 0,
+            "pitch": -4
+          },
+          "mira": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "rate": 6,
+            "pitch": 8
+          },
+          "ironjaw": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part three",
+            "PART 3"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "Previously, at this academy, the bestiary picked the thing I fear most. It opened its last page, and Ironjaw climbed out.",
+            "mood": "flashback"
+          },
+          {
+            "text": "In the healers' box, Mira was already on her feet. Mira can heal anything except her own nerves.",
+            "mood": "light"
+          },
+          {
+            "text": "Hoodie, run. Run is a plan.",
+            "mood": "chaos",
+            "speaker": "mira",
+            "emotion": "scared"
+          },
+          {
+            "text": "So I ran. Ironjaw took one step, and one step was the whole arena.",
+            "mood": "chaos"
+          },
+          {
+            "text": "I threw sand. It bounced off. I threw my shoe. It bounced off harder.",
+            "mood": "light"
+          },
+          {
+            "text": "Okay. What's plan two?",
+            "mood": "light",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "There was no plan two. There was barely a plan one.",
+            "mood": "light"
+          },
+          {
+            "text": "Ironjaw swung its arm. I ducked. The barrier behind me shook so hard the crowd stopped breathing.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Then it raised both fists over its head, waited one long second, and slammed them into the ground.",
+            "mood": "chaos"
+          },
+          {
+            "text": "The shockwave threw me across the ring like a sack of flour. I landed on my back, the sky spinning.",
+            "mood": "chaos"
+          },
+          {
+            "text": "And my glasses flew off my face.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Without them, the whole arena is a blur. Ironjaw was a grey blur. The crowd was a very loud blur. Somewhere, Val was a bored blue blur.",
+            "mood": "hush"
+          },
+          {
+            "text": "Your glasses. Left. No, your other left.",
+            "mood": "trouble",
+            "speaker": "mira",
+            "emotion": "shout"
+          },
+          {
+            "text": "I crawled. Sand. Sand. A pebble. More sand. Somebody's tooth. I hope not mine.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "Then a shadow covered me. A huge stone foot rose over the place where my glasses were lying.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Val, stop it.",
+            "mood": "trouble",
+            "speaker": "mira",
+            "emotion": "scared"
+          },
+          {
+            "text": "The exam stops for nobody.",
+            "mood": "trouble",
+            "speaker": "val",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Want part three? Comment part three!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously at this academy",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "gasp",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "relic",
+              "on": "val",
+              "kind": "page",
+              "color": "#ff3a3a"
+            }
+          ],
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "the thing I fear most",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "Ironjaw climbed out",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low",
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -11
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a",
+              "smash": true
+            }
+          ],
+          "look": "flashback",
+          "id": "s03"
+        },
+        {
+          "at": "In the healers' box",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "scared",
+            "do": "scared"
+          },
+          "id": "s04"
+        },
+        {
+          "at": "Mira can heal anything",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "aura",
+              "at": "heal",
+              "on": "mira",
+              "color": "#3fa7ff"
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "except her own nerves",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s06"
+        },
+        {
+          "at": "Hoodie run",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "shout",
+              "do": "point",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "id": "s07"
+        },
+        {
+          "at": "So I ran",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "idle",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ran",
+              "on": "me"
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "Ironjaw took one step",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low",
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "step",
+              "amount": 0.7
+            }
+          ],
+          "sfx": [
+            {
+              "at": "step",
+              "s": "hit"
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "one step was the whole arena",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farRight",
+              "face": "scared",
+              "do": "scared",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                -3,
+                -9
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "id": "s10"
+        },
+        {
+          "at": "I threw sand",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "throw"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sand",
+              "on": "me",
+              "part": "hand",
+              "color": "#e8c890"
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "It bounced off",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "bounced",
+              "s": "boing"
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "I threw my shoe",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "angry",
+              "do": "throw"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s13"
+        },
+        {
+          "at": "bounced off harder",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "harder",
+              "s": "boing"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "harder",
+              "amount": 0.3
+            }
+          ],
+          "id": "s14"
+        },
+        {
+          "at": "Okay What's plan two",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s15"
+        },
+        {
+          "at": "There was no plan two",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s16"
+        },
+        {
+          "at": "Ironjaw swung its arm",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "sneak",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                4,
+                -11
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a",
+              "smash": true
+            }
+          ],
+          "id": "s17"
+        },
+        {
+          "at": "I ducked",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ducked",
+              "on": "me"
+            }
+          ],
+          "id": "s18"
+        },
+        {
+          "at": "The barrier behind me shook",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "fx": [
+            {
+              "type": "shield",
+              "at": "barrier",
+              "on": [
+                0,
+                2,
+                -4
+              ],
+              "color": "#ffffff"
+            },
+            {
+              "type": "shake",
+              "at": "shook",
+              "amount": 0.6
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "gasp",
+            "do": "shock"
+          },
+          "id": "s19"
+        },
+        {
+          "at": "the crowd stopped breathing",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "gasp",
+              "do": "idle"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s20"
+        },
+        {
+          "at": "Then it raised both fists",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low",
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -9
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a",
+              "smash": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "slammed",
+              "on": "prop:ij",
+              "color": "#ff5a3a"
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "slammed them into the ground",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "cracks",
+              "at": "ground",
+              "on": "me",
+              "color": "#ff5a3a"
+            },
+            {
+              "type": "shake",
+              "at": "ground",
+              "amount": 0.9
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "The shockwave threw me",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "hurt"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "impact",
+              "at": "threw",
+              "on": "me",
+              "color": "#ff5a3a"
+            }
+          ],
+          "id": "s23"
+        },
+        {
+          "at": "like a sack of flour",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "right",
+              "face": "scared",
+              "do": "knockback",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 10
+          },
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "sack",
+              "on": "me",
+              "color": "#ff5a3a"
+            }
+          ],
+          "id": "s24"
+        },
+        {
+          "at": "I landed on my back",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "sleepy",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "high"
+          },
+          "id": "s25"
+        },
+        {
+          "at": "the sky spinning",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "cam": {
+            "size": "top",
+            "angle": 0
+          },
+          "fx": [
+            {
+              "type": "spin",
+              "at": "spinning",
+              "on": "me",
+              "amount": 0.3
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "And my glasses flew off",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "fx": [
+            {
+              "type": "shock",
+              "at": "glasses",
+              "on": "me"
+            }
+          ],
+          "id": "s27"
+        },
+        {
+          "at": "the whole arena is a blur",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "fx": [
+            {
+              "type": "dark",
+              "at": "blur",
+              "dur": 0.4
+            },
+            {
+              "type": "air",
+              "kind": "ash"
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "Ironjaw was a grey blur",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low",
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -9
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "grey",
+              "on": "prop:ij"
+            }
+          ],
+          "id": "s29"
+        },
+        {
+          "at": "a very loud blur",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "shout",
+            "do": "cheer"
+          },
+          "id": "s30"
+        },
+        {
+          "at": "Val was a bored blue blur",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "blur",
+              "on": "val",
+              "color": "#3fb7c9"
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "Your glasses",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "shout",
+              "do": "pointL"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s32"
+        },
+        {
+          "at": "No your other left",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "shout",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s33"
+        },
+        {
+          "at": "I crawled",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "sneak",
+              "to": "center",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "id": "s34"
+        },
+        {
+          "at": "Sand Sand",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "high"
+          },
+          "id": "s35"
+        },
+        {
+          "at": "A pebble More sand",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s36"
+        },
+        {
+          "at": "Somebody's tooth",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s37"
+        },
+        {
+          "at": "Then a shadow covered me",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "dark",
+              "at": "shadow",
+              "dur": 0.8
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "A huge stone foot rose",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low",
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a",
+              "smash": true
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "where my glasses were lying",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                3,
+                -9
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "id": "s40"
+        },
+        {
+          "at": "Val stop it",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "scared",
+              "do": "point",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s41"
+        },
+        {
+          "at": "The exam stops for nobody",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "props": [
+            {
+              "id": "owl",
+              "kind": "owl",
+              "at": [
+                2.4,
+                0.6
+              ],
+              "color": "#eeeeee",
+              "color2": "#b8b8c8"
+            }
+          ],
+          "id": "s42"
+        },
+        {
+          "at": "nobody",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "hud": [
+            {
+              "type": "versus",
+              "left": "HOODIE (F)",
+              "right": "IRONJAW (?)"
+            }
+          ],
+          "id": "s43"
+        },
+        {
+          "at": "Want part three",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s44"
+        },
+        {
+          "at": "Comment part three",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 3",
+              "sub": "THE GLASSES"
+            }
+          ],
+          "id": "s45"
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "parts": 4,
+      "story": {
+        "title": "At this academy, the exam monster is your worst fear",
+        "rule": "At this academy, the First Exam is one fight in the arena against a monster from the bestiary, and the book always picks the thing you fear most.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "val": {
+            "build": "tall",
+            "shirt": "#1f7a8c",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#145566",
+            "shoes": "#0e2a33",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#9fd0ff",
+            "hat": "wizard",
+            "hatColor": "#1f7a8c",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#1f7a8c",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#3fb7c9"
+          },
+          "mira": {
+            "build": "kid",
+            "shirt": "#f4f4f4",
+            "front": "dress",
+            "frontAcc": "#4cd17a",
+            "pants": "#2e8b57",
+            "shoes": "#ffffff",
+            "skin": "#ffdbac",
+            "hair": "pony",
+            "hairColor": "#c0392b",
+            "extras": [
+              "cape"
+            ],
+            "capeColor": "#4cd17a"
+          },
+          "nan": {
+            "build": "adult",
+            "shirt": "#7a4a6a",
+            "front": "buttons",
+            "frontAcc": "#e8d8b4",
+            "pants": "#4a2a3a",
+            "shoes": "#2a1a1a",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e8e8e8",
+            "faceStyle": {
+              "glasses": "#5a3a1a"
+            }
+          },
+          "kid": {
+            "build": "kid",
+            "shirt": "#4a2e7a",
+            "front": "buttons",
+            "frontAcc": "#ffd23f",
+            "sleeves": "#4a2e7a",
+            "pants": "#2a1a4a",
+            "shoes": "#1a1a1a",
+            "skin": "#e8b48a",
+            "hat": "wizard",
+            "hatColor": "#2e3f8e",
+            "hatAcc": "#ffd23f",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#3a2268",
+            "robeAcc": "#ffd23f",
+            "hair": "fringe",
+            "hairColor": "#5a2a8a"
+          }
+        },
+        "voices": {
+          "val": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "rate": 0,
+            "pitch": -4
+          },
+          "mira": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "rate": 6,
+            "pitch": 8
+          },
+          "ironjaw": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part four",
+            "PART 4"
+          ],
+          [
+            "sixteen",
+            "16"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "Previously, at this academy, Ironjaw knocked my glasses off, and its foot came down right on top of them.",
+            "mood": "flashback"
+          },
+          {
+            "text": "Crunch. The foot missed them by a finger, but a stone flew up and hit one lens.",
+            "mood": "trouble"
+          },
+          {
+            "text": "No, no, no.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "scared"
+          },
+          {
+            "text": "The left lens had a crack across it, like a little lightning bolt. I put them on anyway.",
+            "mood": "hush"
+          },
+          {
+            "text": "Mira couldn't watch anymore. She threw a bright blue shield over the barrier, which is not allowed.",
+            "mood": "chaos"
+          },
+          {
+            "text": "No help from the stands.",
+            "mood": "chaos",
+            "speaker": "val",
+            "emotion": "angry"
+          },
+          {
+            "text": "Ironjaw broke the shield like a soap bubble. Mira sat down, shaking, and kept her hands up anyway.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Val didn't move. But I saw Val's hand close around the barrier, very tight.",
+            "mood": "hush"
+          },
+          {
+            "text": "I looked at Ironjaw through my glasses, and I saw it. The rune on its chest wasn't a rune. It was writing.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Golden letters. But through the crack, I could only read half of it.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Say your true... what?",
+            "mood": "wonder",
+            "speaker": "me",
+            "emotion": "whisper"
+          },
+          {
+            "text": "Say your true power? I'm a sixteen. Say your true fear? I was too scared to remember.",
+            "mood": "light"
+          },
+          {
+            "text": "Ironjaw picked me up in one stone hand. The crowd screamed. Lumen the owl hid behind Val's hat.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Say it, or the exam is over.",
+            "mood": "chaos",
+            "speaker": "ironjaw",
+            "emotion": "creepy"
+          },
+          {
+            "text": "And then I knew what the crack was hiding. The last word was name.",
+            "mood": "trouble"
+          },
+          {
+            "text": "The one thing I fear most is people hearing my real name. And the whole academy was listening.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Want part four? Comment part four!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously at this academy",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "right",
+              "face": "scared",
+              "do": "knockback",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 10
+          },
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "its foot came down",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low",
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a",
+              "smash": true
+            }
+          ],
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "Crunch",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low",
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a",
+              "smash": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "Crunch",
+              "on": "prop:ij",
+              "color": "#8a8a80"
+            },
+            {
+              "type": "shake",
+              "at": "Crunch",
+              "amount": 0.8
+            }
+          ],
+          "sfx": [
+            {
+              "at": "Crunch",
+              "s": "crunch"
+            }
+          ],
+          "id": "s03"
+        },
+        {
+          "at": "missed them by a finger",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s04"
+        },
+        {
+          "at": "a stone flew up",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "on": "prop:pb"
+          },
+          "props": [
+            {
+              "id": "pb",
+              "kind": "ball",
+              "at": [
+                0,
+                0
+              ],
+              "s": 0.4,
+              "color": "#8a8a80"
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "flew",
+              "on": "prop:pb",
+              "amount": 2,
+              "dur": 0.4
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "hit one lens",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "lens",
+              "amount": 0.4
+            }
+          ],
+          "sfx": [
+            {
+              "at": "lens",
+              "s": "clink"
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "No no no",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "cry",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s07"
+        },
+        {
+          "at": "The left lens had a crack",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "crack",
+              "on": "me",
+              "part": "face",
+              "color": "#ffffff"
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "I put them on anyway",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "height": "low"
+          },
+          "id": "s09"
+        },
+        {
+          "at": "Mira couldn't watch anymore",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "scared",
+            "do": "scared"
+          },
+          "id": "s10"
+        },
+        {
+          "at": "She threw a bright blue shield",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "determined",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "aura",
+              "at": "threw",
+              "on": "mira",
+              "color": "#3fa7ff"
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "over the barrier",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "shield",
+              "at": "barrier",
+              "on": "me",
+              "color": "#3fa7ff"
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "which is not allowed",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "angry",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "props": [
+            {
+              "id": "owl",
+              "kind": "owl",
+              "at": [
+                2.4,
+                0.6
+              ],
+              "color": "#eeeeee",
+              "color2": "#b8b8c8"
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "No help from the stands",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "angry",
+              "do": "angry"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s14"
+        },
+        {
+          "at": "Ironjaw broke the shield",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "shock",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                4,
+                -11
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a",
+              "smash": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "shield",
+              "on": "me",
+              "color": "#3fa7ff",
+              "until": "broke"
+            },
+            {
+              "type": "impact",
+              "at": "broke",
+              "on": "me",
+              "color": "#3fa7ff"
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "like a soap bubble",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "bubble",
+              "on": "me",
+              "color": "#3fa7ff"
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "Mira sat down shaking",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "cry",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s17"
+        },
+        {
+          "at": "kept her hands up anyway",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "determined",
+              "do": "castUp"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "aura",
+              "at": "hands",
+              "on": "mira",
+              "color": "#3fa7ff"
+            }
+          ],
+          "id": "s18"
+        },
+        {
+          "at": "Val didn't move",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "props": [
+            {
+              "id": "owl",
+              "kind": "owl",
+              "at": [
+                2.4,
+                0.6
+              ],
+              "color": "#eeeeee",
+              "color2": "#b8b8c8"
+            }
+          ],
+          "id": "s19"
+        },
+        {
+          "at": "very tight",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "worried",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s20"
+        },
+        {
+          "at": "I looked at Ironjaw",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "determined",
+              "do": "look",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low",
+            "back": true
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -11
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "and I saw it",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s22"
+        },
+        {
+          "at": "The rune on its chest",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "rune",
+              "on": "prop:ij",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s23"
+        },
+        {
+          "at": "It was writing",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "writing",
+              "on": "prop:ij",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s24"
+        },
+        {
+          "at": "Golden letters",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0
+          },
+          "fx": [
+            {
+              "type": "readrule",
+              "at": "Golden",
+              "on": "me",
+              "text": "SAY YOUR TRUE ..."
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "through the crack",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s26"
+        },
+        {
+          "at": "Say your true",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s27"
+        },
+        {
+          "at": "Say your true power",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "power",
+              "on": "me",
+              "text": "16"
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "Say your true fear",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s29"
+        },
+        {
+          "at": "too scared to remember",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s30"
+        },
+        {
+          "at": "Ironjaw picked me up",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                6,
+                -6
+              ],
+              "face": "scared",
+              "do": "scared",
+              "y": 3.5
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                -1,
+                -11
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "picked",
+              "on": "me",
+              "amount": 1,
+              "dur": 0.6
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "in one stone hand",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s32"
+        },
+        {
+          "at": "The crowd screamed",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "scared",
+            "do": "scared"
+          },
+          "id": "s33"
+        },
+        {
+          "at": "Lumen the owl hid",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "gasp",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "props": [
+            {
+              "id": "owl",
+              "kind": "owl",
+              "at": [
+                1.6,
+                -1
+              ],
+              "color": "#eeeeee",
+              "color2": "#b8b8c8"
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "Say it",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "height": "low",
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Say",
+              "on": "prop:ij",
+              "color": "#ff3a3a"
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "or the exam is over",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s36"
+        },
+        {
+          "at": "And then I knew",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s37"
+        },
+        {
+          "at": "The last word was name",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "idle",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "readrule",
+              "at": "name",
+              "on": "me",
+              "text": "SAY YOUR TRUE NAME."
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "The one thing I fear most",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "idle",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s39"
+        },
+        {
+          "at": "hearing my real name",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "scared",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s40"
+        },
+        {
+          "at": "the whole academy was listening",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "wow",
+            "do": "idle"
+          },
+          "id": "s41"
+        },
+        {
+          "at": "Want part four",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s42"
+        },
+        {
+          "at": "Comment part four",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 4",
+              "sub": "MY NAME"
+            }
+          ],
+          "id": "s43"
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "parts": 4,
+      "story": {
+        "title": "At this academy, the exam monster is your worst fear",
+        "rule": "At this academy, the First Exam is one fight in the arena against a monster from the bestiary, and the book always picks the thing you fear most.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "val": {
+            "build": "tall",
+            "shirt": "#1f7a8c",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#145566",
+            "shoes": "#0e2a33",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#9fd0ff",
+            "hat": "wizard",
+            "hatColor": "#1f7a8c",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#1f7a8c",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#3fb7c9"
+          },
+          "mira": {
+            "build": "kid",
+            "shirt": "#f4f4f4",
+            "front": "dress",
+            "frontAcc": "#4cd17a",
+            "pants": "#2e8b57",
+            "shoes": "#ffffff",
+            "skin": "#ffdbac",
+            "hair": "pony",
+            "hairColor": "#c0392b",
+            "extras": [
+              "cape"
+            ],
+            "capeColor": "#4cd17a"
+          },
+          "nan": {
+            "build": "adult",
+            "shirt": "#7a4a6a",
+            "front": "buttons",
+            "frontAcc": "#e8d8b4",
+            "pants": "#4a2a3a",
+            "shoes": "#2a1a1a",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e8e8e8",
+            "faceStyle": {
+              "glasses": "#5a3a1a"
+            }
+          },
+          "kid": {
+            "build": "kid",
+            "shirt": "#4a2e7a",
+            "front": "buttons",
+            "frontAcc": "#ffd23f",
+            "sleeves": "#4a2e7a",
+            "pants": "#2a1a4a",
+            "shoes": "#1a1a1a",
+            "skin": "#e8b48a",
+            "hat": "wizard",
+            "hatColor": "#2e3f8e",
+            "hatAcc": "#ffd23f",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#3a2268",
+            "robeAcc": "#ffd23f",
+            "hair": "fringe",
+            "hairColor": "#5a2a8a"
+          }
+        },
+        "voices": {
+          "val": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "rate": 0,
+            "pitch": -4
+          },
+          "mira": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "rate": 6,
+            "pitch": 8
+          },
+          "ironjaw": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-18Hz",
+            "rate": "-12%"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "Three hundred",
+            "300"
+          ],
+          [
+            "A hundred years",
+            "100 years"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "Previously, at this academy, Ironjaw held me in its fist, and the cracked rune said: say your true name.",
+            "mood": "flashback"
+          },
+          {
+            "text": "Three hundred students. Every teacher. The healers. The cooks. Val, leaning forward. Mira, with her hands over her eyes.",
+            "mood": "hush"
+          },
+          {
+            "text": "I took a breath. I had never said it out loud at the academy. Not once. Not even to Mira.",
+            "mood": "hush"
+          },
+          {
+            "text": "My name is Bartholomew.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "shout",
+            "cover": {
+              "word": "Bartholomew",
+              "sfx": "thunder",
+              "text": "KRAKOOM!"
+            }
+          },
+          {
+            "text": "At that exact second, thunder hit the arena tower. Nobody heard a thing. Nobody except Ironjaw.",
+            "mood": "chaos"
+          },
+          {
+            "text": "The rune on its chest turned gold. Its fist opened, and it set me down in the sand, very gently.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Then the biggest monster in the bestiary knelt in front of a rank F kid.",
+            "mood": "wonder"
+          },
+          {
+            "text": "A hundred years I waited for someone brave enough.",
+            "mood": "wonder",
+            "speaker": "ironjaw"
+          },
+          {
+            "text": "And it crumbled into a pile of grey pebbles, right there in the sand. One of them was still warm, like a hand. I put it in my pocket.",
+            "mood": "wonder"
+          },
+          {
+            "text": "The arena exploded. Students cheering, stamping, throwing hats. Mira crying. The baker's boy, somehow, dropping his bread again.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Val said one word, and stamped the book. Pass.",
+            "mood": "light"
+          },
+          {
+            "text": "Then Val walked across the sand, slowly, Lumen on one shoulder, and looked at me.",
+            "mood": "hush"
+          },
+          {
+            "text": "What did you say to it?",
+            "mood": "hush",
+            "speaker": "val"
+          },
+          {
+            "text": "My name.",
+            "mood": "hush",
+            "speaker": "me",
+            "emotion": "proud"
+          },
+          {
+            "text": "Which is?",
+            "mood": "hush",
+            "speaker": "val",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Hoodie.",
+            "mood": "light",
+            "speaker": "me"
+          },
+          {
+            "text": "Mira healed my bruises in five minutes. She can't heal glass. So my left lens still has a little lightning bolt across it. Follow for more towns.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously at this academy",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                4.5,
+                -5
+              ],
+              "face": "scared",
+              "do": "scared",
+              "y": 4
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a",
+              "smash": true
+            }
+          ],
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "the cracked rune said",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0
+          },
+          "fx": [
+            {
+              "type": "readrule",
+              "at": "rune",
+              "on": "me",
+              "text": "SAY YOUR TRUE NAME."
+            }
+          ],
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "Three hundred students",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "wow",
+            "do": "idle"
+          },
+          "id": "s03"
+        },
+        {
+          "at": "Every teacher",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "worried",
+              "do": "idle"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s04"
+        },
+        {
+          "at": "The healers The cooks",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "worried",
+              "do": "idle"
+            },
+            {
+              "who": "folk4",
+              "at": "right",
+              "face": "scared",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "folk4"
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "Val leaning forward",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "worried",
+              "do": "look",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "props": [
+            {
+              "id": "owl",
+              "kind": "owl",
+              "at": [
+                2.4,
+                0.6
+              ],
+              "color": "#eeeeee",
+              "color2": "#b8b8c8"
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "Mira with her hands",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "scared",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s07"
+        },
+        {
+          "at": "I took a breath",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s08"
+        },
+        {
+          "at": "I had never said it",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "idle",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s09"
+        },
+        {
+          "at": "Not once",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0
+          },
+          "id": "s10"
+        },
+        {
+          "at": "Not even to Mira",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s11"
+        },
+        {
+          "at": "My name is",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "talk",
+              "y": 1
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "storm",
+              "at": "name"
+            },
+            {
+              "type": "flash",
+              "at": "KRAKOOM",
+              "amount": 0.8
+            },
+            {
+              "type": "shake",
+              "at": "KRAKOOM",
+              "amount": 0.9
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "At that exact second",
+          "place": "arenaGate",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "lightning",
+              "at": "thunder",
+              "on": [
+                0,
+                18,
+                -12
+              ],
+              "color": "#ffffff"
+            },
+            {
+              "type": "flash",
+              "at": "thunder",
+              "amount": 0.6
+            }
+          ],
+          "sky": "dusk",
+          "id": "s13"
+        },
+        {
+          "at": "Nobody heard a thing",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "scared",
+            "do": "shock"
+          },
+          "id": "s14"
+        },
+        {
+          "at": "Nobody except Ironjaw",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "height": "low",
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ff5a3a"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Ironjaw",
+              "on": "prop:ij",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "The rune on its chest turned gold",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -8
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ffd23f"
+            }
+          ],
+          "fx": [
+            {
+              "type": "ring",
+              "at": "gold",
+              "on": "prop:ij",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "Its fist opened",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                4.5,
+                -5
+              ],
+              "face": "wow",
+              "do": "idle",
+              "y": 4
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ffd23f"
+            }
+          ],
+          "id": "s17"
+        },
+        {
+          "at": "set me down in the sand",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "sand",
+              "on": "me",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s18"
+        },
+        {
+          "at": "very gently",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s19"
+        },
+        {
+          "at": "Then the biggest monster",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "wow",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low",
+            "back": true
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 1.6,
+              "color": "#6a6a66",
+              "rune": "#ffd23f"
+            }
+          ],
+          "id": "s20"
+        },
+        {
+          "at": "knelt in front of a rank F kid",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low",
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -7
+              ],
+              "s": 1.3,
+              "color": "#6a6a66",
+              "rune": "#ffd23f"
+            }
+          ],
+          "hud": [
+            {
+              "type": "stamp",
+              "text": "RANK F",
+              "color": "#e23b3b",
+              "at": "rank"
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "A hundred years I waited",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -7
+              ],
+              "s": 1.3,
+              "color": "#6a6a66",
+              "rune": "#ffd23f"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "waited",
+              "on": "prop:ij",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "brave enough",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "proud",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s23"
+        },
+        {
+          "at": "And it crumbled",
+          "place": "arena",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "on": "prop:ij"
+          },
+          "props": [
+            {
+              "id": "ij",
+              "kind": "golem",
+              "at": [
+                0,
+                -7
+              ],
+              "s": 1.3,
+              "color": "#6a6a66",
+              "rune": "#ffd23f"
+            }
+          ],
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "crumbled",
+              "on": "prop:ij",
+              "dur": 1.2
+            },
+            {
+              "type": "smoke",
+              "at": "crumbled",
+              "on": "prop:ij"
+            }
+          ],
+          "id": "s24"
+        },
+        {
+          "at": "a pile of grey pebbles",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "props": [],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "pebbles",
+              "on": [
+                0,
+                0.5,
+                -3
+              ],
+              "color": "#8a8a80",
+              "size": 2
+            }
+          ],
+          "sfx": [
+            {
+              "at": "pebbles",
+              "s": "crunch"
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "One of them was still warm",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "relic",
+              "at": "warm",
+              "on": "me",
+              "kind": "stone",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "I put it in my pocket",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s27"
+        },
+        {
+          "at": "The arena exploded",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "happy",
+            "do": "cheer"
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "exploded"
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "Mira crying",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "cry",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "crying",
+              "on": "mira",
+              "color": "#3fa7ff"
+            }
+          ],
+          "id": "s29"
+        },
+        {
+          "at": "The baker's boy",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "folk7",
+              "at": "center",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "drop",
+              "at": "bread",
+              "on": "folk7",
+              "item": "bread"
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "Val said one word",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "id": "owl",
+              "kind": "owl",
+              "at": [
+                2.4,
+                0.6
+              ],
+              "color": "#eeeeee",
+              "color2": "#b8b8c8"
+            }
+          ],
+          "fx": [
+            {
+              "type": "relic",
+              "at": "word",
+              "on": "val",
+              "kind": "book",
+              "color": "#3fb7c9"
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "Pass",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "hud": [
+            {
+              "type": "stamp",
+              "text": "PASS",
+              "color": "#2ec27e",
+              "at": "Pass"
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "Then Val walked across the sand",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s33"
+        },
+        {
+          "at": "looked at me",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "idle",
+              "look": "val"
+            },
+            {
+              "who": "val",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s34"
+        },
+        {
+          "at": "What did you say to it",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "worried",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s35"
+        },
+        {
+          "at": "My name",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "proud",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s36"
+        },
+        {
+          "at": "Which is",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s37"
+        },
+        {
+          "at": "Hoodie",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "grin",
+              "do": "shrug",
+              "look": "val"
+            },
+            {
+              "who": "val",
+              "at": "right",
+              "face": "meh",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "id": "s38"
+        },
+        {
+          "at": "Mira healed my bruises",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "left",
+              "face": "happy",
+              "do": "cast"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "happy",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "aura",
+              "at": "healed",
+              "on": "mira",
+              "color": "#3fa7ff"
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "She can't heal glass",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "sad",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s40"
+        },
+        {
+          "at": "my left lens",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "lens",
+              "on": "me",
+              "part": "face",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s41"
+        },
+        {
+          "at": "a little lightning bolt",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "proud",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s42"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s43"
+        }
+      ]
+    }
+  ]
+}

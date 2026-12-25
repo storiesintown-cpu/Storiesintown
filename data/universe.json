@@ -661,6 +661,27 @@
     "pitch": "+10Hz",
     "rate": "+6%"
    }
+  },
+  "ironjaw": {
+   "name": "Ironjaw",
+   "class": "Golem",
+   "rank": "?",
+   "who": "The golem on the bestiary's last page, made of the fear of being called by your true name; obeys only a true name spoken aloud; knelt to Hoodie and crumbled into grey pebbles, one still warm in Hoodie's pocket.",
+   "prop": {
+    "kind": "golem",
+    "color": "#6a6a66",
+    "rune": "#ff5a3a",
+    "s": 1.6,
+    "at": [
+     0,
+     -13
+    ]
+   },
+   "voice": {
+    "name": "en-US-AndrewMultilingualNeural",
+    "pitch": "-18Hz",
+    "rate": "-12%"
+   }
   }
  },
  "log": [
@@ -798,13 +819,28 @@
    "story": "S0063",
    "who": "pip",
    "note": "introduced: tiny first-year from Hoodie's dorm, power 82; the wild crystal pushed her to 11,000 and fired at her"
+  },
+  {
+   "story": "S0064",
+   "who": "val",
+   "note": "First Exam examiner (\"Next. The sixteen.\"); refused to stop the exam but gripped the barrier; stamped PASS; asked Hoodie his name and got \"Hoodie.\""
+  },
+  {
+   "story": "S0064",
+   "who": "mira",
+   "note": "in the healers' box: \"Run is a plan\"; broke the rules with a blue shield over the barrier, Ironjaw popped it; healed Hoodie's bruises, can't heal glass"
+  },
+  {
+   "story": "S0064",
+   "who": "ironjaw",
+   "note": "introduced: the golem of the bestiary's last page; obeyed when Hoodie said his true name (drowned by thunder), knelt, crumbled into pebbles; one warm pebble is in Hoodie's pocket"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 17,
+  "episodes_in_book": 18,
   "last_milestone": null,
   "shown": [
    {
@@ -856,6 +892,11 @@
     "story": "S0063",
     "thread": "Rank F",
     "detail": "Awakening Day: Rook 1,200 (Val's record 1,340), Hoodie only 16 with a sad little spark, the baker's boy drops his bread; through his glasses Hoodie reads golden letters on the crystal's brass rings nobody else can see (TWO HANDS AT ONCE, AND I FORGET)."
+   },
+   {
+    "story": "S0064",
+    "thread": "the Seeing Lenses",
+    "detail": "First Exam: Ironjaw's foot cracks Hoodie's left lens (a little lightning bolt); through the crack he reads only half of the golem's golden rule (SAY YOUR TRUE ...), then guesses NAME; the lens stays cracked."
    }
   ],
   "open_threads": [
@@ -868,7 +909,9 @@
    "the purple egg on Hoodie's pillow and its torn page",
    "the gargoyle that counts the lenses as a second child",
    "Val's grey candle stub",
-   "Nonna's MISSING poster (round glasses drawn on it) now in Hoodie's room"
+   "Nonna's MISSING poster (round glasses drawn on it) now in Hoodie's room",
+   "the crack across Hoodie's left lens (Mira can't heal glass)",
+   "Ironjaw's warm grey pebble in Hoodie's pocket"
   ],
   "note": "Read writer/saga.md. After each story append to 'shown' {story, thread, detail}; set last_milestone when one is reached; move book when its last milestone is done."
  },
