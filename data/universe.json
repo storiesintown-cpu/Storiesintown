@@ -625,6 +625,42 @@
     "pitch": "-12Hz",
     "rate": "-14%"
    }
+  },
+  "pip": {
+   "name": "Pip",
+   "class": "First-year wizard",
+   "rank": "F (power 82)",
+   "who": "Tiny, shaky first-year from Hoodie's dorm, thrilled by her power 82; the wild Awakening crystal once pushed her to 11,000.",
+   "spec": {
+    "build": "small",
+    "shirt": "#2e6a4a",
+    "front": "buttons",
+    "frontAcc": "#ffd23f",
+    "sleeves": "#2e6a4a",
+    "pants": "#2a1a4a",
+    "shoes": "#1a1a1a",
+    "skin": "#8d5524",
+    "hat": "wizard",
+    "hatColor": "#2e8b57",
+    "hatAcc": "#ffd23f",
+    "extras": [
+     "robe"
+    ],
+    "robeColor": "#2a5a3a",
+    "robeAcc": "#ffd23f",
+    "hair": "pony",
+    "hairColor": "#2a1a10"
+   },
+   "prop": {
+    "kind": "staff",
+    "style": "candy",
+    "hold": "pip"
+   },
+   "voice": {
+    "name": "en-US-EmmaMultilingualNeural",
+    "pitch": "+10Hz",
+    "rate": "+6%"
+   }
   }
  },
  "log": [
@@ -747,13 +783,28 @@
    "story": "S0062",
    "who": "keeper",
    "note": "introduced: gave Hoodie until the moon set to find every owner"
+  },
+  {
+   "story": "S0063",
+   "who": "quill",
+   "note": "ran Awakening Day (\"One touch each. Only one. Never two.\"); shielded Pip from the wild crystal, shield cracked; Inchiostro slept at the crystal and walked out"
+  },
+  {
+   "story": "S0063",
+   "who": "rook",
+   "note": "Awakening power 1,200; laughed at Hoodie's 16 and slapped the crystal twice, dropped to 3; held Hoodie's hand to reset it (\"Fine. Don't tell anyone.\") and never told anyone"
+  },
+  {
+   "story": "S0063",
+   "who": "pip",
+   "note": "introduced: tiny first-year from Hoodie's dorm, power 82; the wild crystal pushed her to 11,000 and fired at her"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 16,
+  "episodes_in_book": 17,
   "last_milestone": null,
   "shown": [
    {
@@ -800,6 +851,11 @@
     "story": "S0062",
     "thread": "Nonna",
     "detail": "On the Lost Wall, a faded poster MISSING: HAVE YOU SEEN NONNA? with a drawing of round glasses just like Hoodie's; Mum made it the year he was born; claimed, its ink comes back and the drawn glasses catch the light like his do. Nonna only mentioned."
+   },
+   {
+    "story": "S0063",
+    "thread": "Rank F",
+    "detail": "Awakening Day: Rook 1,200 (Val's record 1,340), Hoodie only 16 with a sad little spark, the baker's boy drops his bread; through his glasses Hoodie reads golden letters on the crystal's brass rings nobody else can see (TWO HANDS AT ONCE, AND I FORGET)."
    }
   ],
   "open_threads": [

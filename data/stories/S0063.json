@@ -1,0 +1,2968 @@
+{
+  "id": "S0063",
+  "engine": "kit",
+  "rule": "At this academy, on Awakening Day, you touch the crystal, and your magic power floats over your head for a whole week.",
+  "title": "At this academy, your power number floats over your head",
+  "description": "Rook got twelve hundred. I got sixteen. Then Rook touched the crystal twice, and every number in the hall went wild.",
+  "hashtags": [
+    "#awakening",
+    "#magicschool",
+    "#powerlevel",
+    "#rankF",
+    "#fantasy",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 2,
+      "story": {
+        "title": "At this academy, your power number floats over your head",
+        "rule": "At this academy, on Awakening Day, you touch the crystal, and your magic power floats over your head for a whole week.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "quill": {
+            "build": "round",
+            "shirt": "#4a2a6a",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#3a2050",
+            "shoes": "#1a1020",
+            "skin": "#e8c4a0",
+            "hair": "long",
+            "hairColor": "#f2f2f2",
+            "hat": "wizard",
+            "hatColor": "#4a2a6a",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#4a2a6a",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#2a1440",
+            "faceStyle": {
+              "glasses": "#e2b33c"
+            }
+          },
+          "rook": {
+            "build": "kid",
+            "shirt": "#c0392b",
+            "front": "star",
+            "frontAcc": "#ffd23f",
+            "pants": "#1a1a1a",
+            "shoes": "#c0392b",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#ffb000",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#8a1a10"
+          },
+          "pip": {
+            "build": "small",
+            "shirt": "#2e6a4a",
+            "front": "buttons",
+            "frontAcc": "#ffd23f",
+            "sleeves": "#2e6a4a",
+            "pants": "#2a1a4a",
+            "shoes": "#1a1a1a",
+            "skin": "#8d5524",
+            "hat": "wizard",
+            "hatColor": "#2e8b57",
+            "hatAcc": "#ffd23f",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#2a5a3a",
+            "robeAcc": "#ffd23f",
+            "hair": "pony",
+            "hairColor": "#2a1a10"
+          }
+        },
+        "voices": {
+          "quill": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": -10,
+            "pitch": -12
+          },
+          "rook": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 8,
+            "pitch": 4
+          },
+          "pip": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          }
+        },
+        "music": "fun",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part two",
+            "PART 2"
+          ],
+          [
+            "one thousand three hundred forty",
+            "1,340"
+          ],
+          [
+            "one thousand two hundred",
+            "1,200"
+          ],
+          [
+            "Eighty-two",
+            "82"
+          ],
+          [
+            "sixteen",
+            "16"
+          ],
+          [
+            "Sixteen",
+            "16"
+          ],
+          [
+            "nine thousand",
+            "9,000"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "At this academy, on Awakening Day, you touch the crystal, and your magic power floats over your head for a whole week.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Touch it, and the rings spin, and a number climbs out of the light. Big number? Big week. Small number? Long week.",
+            "mood": "playful"
+          },
+          {
+            "text": "The record belongs to Val the Mage. One thousand three hundred forty. Val still mentions it at every meal.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So for seven days, the number does the talking. Big numbers get the good seats. Small numbers carry the trays.",
+            "mood": "playful"
+          },
+          {
+            "text": "This year, Headmaster Quill ran the ceremony, with his cat asleep at the foot of the crystal.",
+            "mood": "light"
+          },
+          {
+            "text": "One touch each. Only one. Never two.",
+            "mood": "light",
+            "speaker": "quill"
+          },
+          {
+            "text": "Rook went first. Circles, a column of fire, and the number climbed to one thousand two hundred.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Beat that, glasses.",
+            "mood": "wonder",
+            "speaker": "rook",
+            "emotion": "proud"
+          },
+          {
+            "text": "Little Pip from my dorm went next, shaking so hard her hat fell off. Eighty-two. She was thrilled.",
+            "mood": "light"
+          },
+          {
+            "text": "Then me. Hand on the crystal. The rings spun. The light rose. And then it stopped. At sixteen.",
+            "mood": "hush"
+          },
+          {
+            "text": "A sad little spark popped over my head. The hall gasped, and the baker's boy dropped his bread.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Sixteen. Great. Very round.",
+            "mood": "light",
+            "speaker": "me",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Rook laughed so hard he slapped the crystal. A second touch.",
+            "mood": "trouble"
+          },
+          {
+            "text": "The rings went wild. Every number in the hall started spinning like a wheel at the fair.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Rook dropped to three. Pip shot up to nine thousand, and the crystal turned to face the biggest number.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Why is it looking at me?",
+            "mood": "trouble",
+            "speaker": "pip",
+            "emotion": "scared"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "opener": "pov"
+          },
+          "id": "s01"
+        },
+        {
+          "at": "you touch the crystal",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "determined",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "circle",
+              "at": "crystal",
+              "on": "folk1",
+              "color": "#3fa7ff",
+              "rise": true
+            }
+          ],
+          "id": "s02"
+        },
+        {
+          "at": "floats over your head",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk1",
+              "count": [
+                0,
+                640
+              ],
+              "dur": 1.2,
+              "at": "floats"
+            }
+          ],
+          "id": "s03"
+        },
+        {
+          "at": "for a whole week",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk1",
+              "text": "640"
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "Touch it and the rings spin",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "center",
+              "face": "wow",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "circle",
+              "at": "Touch",
+              "on": "folk2",
+              "color": "#2ec27e",
+              "rise": true
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "a number climbs",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "center",
+              "face": "happy",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "hud": [
+            {
+              "type": "counter",
+              "from": 0,
+              "to": 900,
+              "title": "AWAKENING",
+              "label": "MAGIC POWER",
+              "at": "number"
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "Big number",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "proud",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk3",
+              "text": "900"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "wow",
+            "do": "clap"
+          },
+          "id": "s07"
+        },
+        {
+          "at": "Small number",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk4",
+              "text": "40"
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "Long week",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk4",
+              "text": "40"
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "The record belongs",
+          "place": "awakening",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "look": "flashback",
+          "hud": [
+            {
+              "type": "counter",
+              "from": 0,
+              "to": 1340,
+              "title": "THE RECORD",
+              "label": "VAL THE MAGE",
+              "at": "record"
+            }
+          ],
+          "id": "s10"
+        },
+        {
+          "at": "Val still mentions it",
+          "place": "hall",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "banner",
+              "at": [
+                0,
+                -3
+              ],
+              "text": "RECORD: VAL 1,340"
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "So for seven days",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "left",
+              "face": "smug",
+              "do": "idle"
+            },
+            {
+              "who": "folk6",
+              "at": "right",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk5",
+              "text": "1,100"
+            },
+            {
+              "type": "label",
+              "on": "folk6",
+              "text": "30"
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "Big numbers get the good seats",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "center",
+              "face": "smug",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk5",
+              "text": "1,100"
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "Small numbers carry the trays",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "center",
+              "face": "meh",
+              "do": "carry"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "folk6"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk6",
+              "text": "30"
+            }
+          ],
+          "id": "s14"
+        },
+        {
+          "at": "This year Headmaster Quill",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "center",
+              "face": "proud",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "at": [
+                3.2,
+                0.5
+              ],
+              "color": "#1a1a1a",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "his cat asleep",
+          "place": "awakening",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "on": "prop:cat"
+          },
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "at": [
+                3.2,
+                0.5
+              ],
+              "color": "#1a1a1a",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "asleep",
+              "on": "prop:cat"
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "One touch each",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "center",
+              "face": "meh",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s17"
+        },
+        {
+          "at": "Never two",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "center",
+              "face": "determined",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s18"
+        },
+        {
+          "at": "Rook went first",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "left",
+              "face": "smug",
+              "do": "idle",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s19"
+        },
+        {
+          "at": "Circles",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "determined",
+              "do": "castUp"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "circle",
+              "at": "Circles",
+              "on": "rook",
+              "color": "#ff5a1f",
+              "rise": true
+            }
+          ],
+          "id": "s20"
+        },
+        {
+          "at": "a column of fire",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "shout",
+              "do": "castUp"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "pillar",
+              "at": "column",
+              "on": "rook",
+              "color": "#ff7a1a"
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "the number climbed",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "hud": [
+            {
+              "type": "counter",
+              "from": 0,
+              "to": 1200,
+              "title": "ROOK",
+              "label": "MAGIC POWER",
+              "at": "climbed"
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "Beat that glasses",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "smug",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "rook",
+              "text": "1,200"
+            }
+          ],
+          "id": "s23"
+        },
+        {
+          "at": "Little Pip from my dorm",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "scared",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "id": "s24"
+        },
+        {
+          "at": "her hat fell off",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "drop",
+              "at": "hat",
+              "on": "pip",
+              "item": "hat"
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "Eighty-two",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "pip",
+              "count": [
+                0,
+                82
+              ],
+              "dur": 0.8,
+              "at": "Eighty-two"
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "She was thrilled",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "love",
+              "do": "jump"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "pip",
+              "text": "82"
+            },
+            {
+              "type": "hearts",
+              "at": "thrilled",
+              "on": "pip"
+            }
+          ],
+          "id": "s27"
+        },
+        {
+          "at": "Then me",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s28"
+        },
+        {
+          "at": "Hand on the crystal",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "circle",
+              "at": "hand",
+              "on": "me",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s29"
+        },
+        {
+          "at": "The rings spun",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "ring",
+              "at": "spun",
+              "on": "me",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "The light rose",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "light",
+              "on": "me",
+              "part": "body",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "And then it stopped",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "hud": [
+            {
+              "type": "counter",
+              "from": 0,
+              "to": 16,
+              "title": "HOODIE",
+              "label": "MAGIC POWER",
+              "at": "stopped"
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "A sad little spark",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "spark",
+              "on": "me",
+              "part": "above",
+              "n": 3,
+              "color": "#9a9aa2"
+            },
+            {
+              "type": "label",
+              "on": "me",
+              "text": "16",
+              "at": "spark"
+            }
+          ],
+          "id": "s33"
+        },
+        {
+          "at": "The hall gasped",
+          "place": "awakening",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "gasp",
+            "do": "shock"
+          },
+          "id": "s34"
+        },
+        {
+          "at": "the baker's boy dropped",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "folk7",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "fx": [
+            {
+              "type": "drop",
+              "at": "dropped",
+              "on": "folk7",
+              "item": "bread"
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "Sixteen Great",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "16"
+            }
+          ],
+          "id": "s36"
+        },
+        {
+          "at": "Very round",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "16"
+            }
+          ],
+          "id": "s37"
+        },
+        {
+          "at": "Rook laughed so hard",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "laugh",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "rook",
+              "text": "1,200"
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "he slapped the crystal",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "laugh",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "slapped",
+              "amount": 0.4
+            }
+          ],
+          "sfx": [
+            {
+              "at": "slapped",
+              "s": "slam"
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "A second touch",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "fx": [
+            {
+              "type": "shock",
+              "at": "second",
+              "on": "rook"
+            }
+          ],
+          "id": "s40"
+        },
+        {
+          "at": "The rings went wild",
+          "place": "awakening",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "shake",
+              "at": "wild",
+              "amount": 0.6
+            },
+            {
+              "type": "air",
+              "kind": "sparkles"
+            }
+          ],
+          "id": "s41"
+        },
+        {
+          "at": "Every number in the hall",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "folk8",
+              "at": "left",
+              "face": "gasp",
+              "do": "shock"
+            },
+            {
+              "who": "folk9",
+              "at": "right",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk8",
+              "count": [
+                300,
+                4000
+              ],
+              "dur": 1.2,
+              "at": "number"
+            },
+            {
+              "type": "label",
+              "on": "folk9",
+              "count": [
+                700,
+                5
+              ],
+              "dur": 1.2,
+              "at": "number"
+            }
+          ],
+          "id": "s42"
+        },
+        {
+          "at": "like a wheel at the fair",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "count": [
+                16,
+                777
+              ],
+              "dur": 1.0,
+              "at": "wheel"
+            }
+          ],
+          "id": "s43"
+        },
+        {
+          "at": "Rook dropped to three",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "sad",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "rook",
+              "count": [
+                1200,
+                3
+              ],
+              "dur": 0.8,
+              "at": "dropped"
+            }
+          ],
+          "id": "s44"
+        },
+        {
+          "at": "Pip shot up",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "scared",
+              "do": "float"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "pip",
+              "count": [
+                82,
+                9000
+              ],
+              "dur": 1.0,
+              "at": "shot"
+            },
+            {
+              "type": "aura",
+              "at": "up",
+              "on": "pip",
+              "color": "#ffffff"
+            }
+          ],
+          "id": "s45"
+        },
+        {
+          "at": "the crystal turned to face",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "pip",
+              "text": "9,000"
+            },
+            {
+              "type": "glow",
+              "at": "turned",
+              "on": "pip",
+              "part": "body",
+              "color": "#ffffff"
+            }
+          ],
+          "id": "s46"
+        },
+        {
+          "at": "Why is it looking at me",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "pip",
+              "text": "9,000"
+            }
+          ],
+          "id": "s47"
+        },
+        {
+          "at": "Want part two",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "16"
+            }
+          ],
+          "id": "s48"
+        },
+        {
+          "at": "Comment part two",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 2",
+              "sub": "SIXTEEN"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "16"
+            }
+          ],
+          "id": "s49"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 2,
+      "story": {
+        "title": "At this academy, your power number floats over your head",
+        "rule": "At this academy, on Awakening Day, you touch the crystal, and your magic power floats over your head for a whole week.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "quill": {
+            "build": "round",
+            "shirt": "#4a2a6a",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#3a2050",
+            "shoes": "#1a1020",
+            "skin": "#e8c4a0",
+            "hair": "long",
+            "hairColor": "#f2f2f2",
+            "hat": "wizard",
+            "hatColor": "#4a2a6a",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#4a2a6a",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#2a1440",
+            "faceStyle": {
+              "glasses": "#e2b33c"
+            }
+          },
+          "rook": {
+            "build": "kid",
+            "shirt": "#c0392b",
+            "front": "star",
+            "frontAcc": "#ffd23f",
+            "pants": "#1a1a1a",
+            "shoes": "#c0392b",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#ffb000",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#8a1a10"
+          },
+          "pip": {
+            "build": "small",
+            "shirt": "#2e6a4a",
+            "front": "buttons",
+            "frontAcc": "#ffd23f",
+            "sleeves": "#2e6a4a",
+            "pants": "#2a1a4a",
+            "shoes": "#1a1a1a",
+            "skin": "#8d5524",
+            "hat": "wizard",
+            "hatColor": "#2e8b57",
+            "hatAcc": "#ffd23f",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#2a5a3a",
+            "robeAcc": "#ffd23f",
+            "hair": "pony",
+            "hairColor": "#2a1a10"
+          }
+        },
+        "voices": {
+          "quill": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": -10,
+            "pitch": -12
+          },
+          "rook": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 8,
+            "pitch": 4
+          },
+          "pip": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          }
+        },
+        "music": "fun",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "Ten thousand",
+            "10,000"
+          ],
+          [
+            "twelve hundred",
+            "1,200"
+          ],
+          [
+            "eighty-two",
+            "82"
+          ],
+          [
+            "sixteen",
+            "16"
+          ],
+          [
+            "Sixteen",
+            "16"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "Previously, at this academy, Rook touched the crystal twice. Every number went wild, and the crystal aimed at Pip.",
+            "mood": "flashback"
+          },
+          {
+            "text": "The crystal fired. A bolt of white light, straight at the biggest number in the room.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Quill threw a shield over Pip. It held, barely. His cat woke up and left.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Everyone, out of the hall. Slowly.",
+            "mood": "chaos",
+            "speaker": "quill"
+          },
+          {
+            "text": "Rook tried fire. With a power of three, he made a spark the size of a candle.",
+            "mood": "light"
+          },
+          {
+            "text": "That's not fair. I'm a three.",
+            "mood": "light",
+            "speaker": "rook",
+            "emotion": "angry"
+          },
+          {
+            "text": "The crystal charged again. Pip's number kept climbing. Ten thousand. Eleven.",
+            "mood": "trouble"
+          },
+          {
+            "text": "And nobody looked at me, because who looks at a sixteen? So I walked right up to the crystal.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "Up close, through my glasses, I saw writing on the brass rings. Tiny golden letters nobody else could see.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Two hands at once, and I forget.",
+            "mood": "wonder",
+            "speaker": "me",
+            "emotion": "whisper"
+          },
+          {
+            "text": "One touch each. Rook touched it twice. So the second touch needed a partner.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Rook. Hold my hand.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "excited"
+          },
+          {
+            "text": "Absolutely not.",
+            "mood": "trouble",
+            "speaker": "rook",
+            "emotion": "angry"
+          },
+          {
+            "text": "The crystal fired at Pip again, and Quill's shield cracked.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Fine. Don't tell anyone.",
+            "mood": "chaos",
+            "speaker": "rook",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Two hands at once. The rings slowed. The light went soft. Every number floated back where it belonged.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Rook got his twelve hundred. Pip got her eighty-two, and hugged it. I got my sixteen back.",
+            "mood": "love"
+          },
+          {
+            "text": "For a whole week, people called me Sixteen. And Rook never told anyone about the hand thing. Follow for more towns.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously at this academy",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "laugh",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "crystal",
+              "amount": 0.4
+            }
+          ],
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "Every number went wild",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "folk8",
+              "at": "left",
+              "face": "gasp",
+              "do": "shock"
+            },
+            {
+              "who": "folk9",
+              "at": "right",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk8",
+              "count": [
+                300,
+                4000
+              ],
+              "dur": 1.2
+            },
+            {
+              "type": "label",
+              "on": "folk9",
+              "count": [
+                700,
+                5
+              ],
+              "dur": 1.2
+            }
+          ],
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "the crystal aimed at Pip",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "pip",
+              "text": "9,000"
+            }
+          ],
+          "look": "flashback",
+          "id": "s03"
+        },
+        {
+          "at": "The crystal fired",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "pip",
+              "at": [
+                2.5,
+                1.5
+              ],
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "pip",
+              "text": "9,000"
+            },
+            {
+              "type": "storm",
+              "at": "fired"
+            },
+            {
+              "type": "flash",
+              "at": "fired",
+              "amount": 0.5
+            },
+            {
+              "type": "shock",
+              "at": "fired",
+              "on": "pip"
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "straight at the biggest number",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "pip",
+              "text": "9,000"
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "Quill threw a shield",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "farLeft",
+              "face": "determined",
+              "do": "cast",
+              "look": "pip"
+            },
+            {
+              "who": "pip",
+              "at": "farRight",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "fx": [
+            {
+              "type": "shield",
+              "at": "shield",
+              "on": "pip",
+              "color": "#6a4cff"
+            },
+            {
+              "type": "label",
+              "on": "pip",
+              "text": "9,000"
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "It held barely",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "shield",
+              "on": "pip",
+              "color": "#6a4cff"
+            },
+            {
+              "type": "shake",
+              "at": "barely",
+              "amount": 0.5
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "His cat woke up",
+          "place": "awakening",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "on": "prop:cat"
+          },
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "at": [
+                3.2,
+                0.5
+              ],
+              "color": "#1a1a1a",
+              "eyes": "#ffd23f"
+            }
+          ],
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "left",
+              "on": "prop:cat"
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "Everyone out of the hall",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "center",
+              "face": "determined",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s09"
+        },
+        {
+          "at": "Slowly",
+          "place": "awakening",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "crowd": {
+            "n": 10,
+            "where": "sides",
+            "face": "scared",
+            "do": "sneak"
+          },
+          "id": "s10"
+        },
+        {
+          "at": "Rook tried fire",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "determined",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "orb",
+              "at": "fire",
+              "on": "rook",
+              "color": "#ff5a1f",
+              "size": 0.3
+            },
+            {
+              "type": "label",
+              "on": "rook",
+              "text": "3"
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "a spark the size of a candle",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "meh",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "spark",
+              "on": "rook",
+              "part": "hand",
+              "n": 3,
+              "color": "#ff5a1f"
+            },
+            {
+              "type": "label",
+              "on": "rook",
+              "text": "3"
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "That's not fair",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "angry",
+              "do": "angry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "rook",
+              "text": "3"
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "The crystal charged again",
+          "place": "awakening",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "storm",
+              "at": "charged"
+            },
+            {
+              "type": "shake",
+              "at": "again",
+              "amount": 0.4
+            }
+          ],
+          "id": "s14"
+        },
+        {
+          "at": "Pip's number kept climbing",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "scared",
+              "do": "float"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "pip",
+              "count": [
+                9000,
+                11000
+              ],
+              "dur": 2,
+              "at": "climbing"
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "Ten thousand",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "hud": [
+            {
+              "type": "counter",
+              "from": 9000,
+              "to": 11000,
+              "title": "PIP",
+              "label": "MAGIC POWER",
+              "at": "Ten"
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "nobody looked at me",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "16"
+            }
+          ],
+          "id": "s17"
+        },
+        {
+          "at": "who looks at a sixteen",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "16"
+            }
+          ],
+          "id": "s18"
+        },
+        {
+          "at": "So I walked right up",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "sneak",
+              "to": "center",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "16"
+            }
+          ],
+          "id": "s19"
+        },
+        {
+          "at": "Up close through my glasses",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "look"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s20"
+        },
+        {
+          "at": "I saw writing on the brass rings",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "readrule",
+              "at": "writing",
+              "on": "me",
+              "text": "TWO HANDS AT ONCE, AND I FORGET."
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "Tiny golden letters",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "golden",
+              "on": "me",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "nobody else could see",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "left",
+              "face": "worried",
+              "do": "cast"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s23"
+        },
+        {
+          "at": "Two hands at once and I forget",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s24"
+        },
+        {
+          "at": "One touch each",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "center",
+              "face": "determined",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "look": "flashback",
+          "id": "s25"
+        },
+        {
+          "at": "Rook touched it twice",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "laugh",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "look": "flashback",
+          "id": "s26"
+        },
+        {
+          "at": "the second touch needed a partner",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s27"
+        },
+        {
+          "at": "Rook Hold my hand",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "grin",
+              "do": "present",
+              "look": "rook"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "angry",
+              "do": "idle",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "rook",
+              "text": "3"
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "Absolutely not",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "angry",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "rook",
+              "text": "3"
+            }
+          ],
+          "id": "s29"
+        },
+        {
+          "at": "The crystal fired at Pip again",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "pip",
+              "at": [
+                2.5,
+                1.5
+              ],
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "storm",
+              "at": "fired"
+            },
+            {
+              "type": "flash",
+              "at": "fired",
+              "amount": 0.5
+            },
+            {
+              "type": "shock",
+              "at": "fired",
+              "on": "pip"
+            },
+            {
+              "type": "label",
+              "on": "pip",
+              "text": "11,000"
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "Quill's shield cracked",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "center",
+              "face": "gasp",
+              "do": "hurt"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "shield",
+              "on": "quill",
+              "color": "#6a4cff"
+            },
+            {
+              "type": "shake",
+              "at": "cracked",
+              "amount": 0.7
+            }
+          ],
+          "sfx": [
+            {
+              "at": "cracked",
+              "s": "crunch"
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "Fine",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s32"
+        },
+        {
+          "at": "Don't tell anyone",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "worried",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s33"
+        },
+        {
+          "at": "Two hands at once",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "present",
+              "look": "rook"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "determined",
+              "do": "present",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "fx": [
+            {
+              "type": "circle",
+              "at": "hands",
+              "on": "me",
+              "color": "#ffd23f"
+            },
+            {
+              "type": "glow",
+              "at": "once",
+              "on": "rook",
+              "part": "hand",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "The rings slowed",
+          "place": "awakening",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "ring",
+              "at": "slowed",
+              "on": [
+                0,
+                2,
+                -2
+              ],
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "The light went soft",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "wow",
+              "do": "present"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "wow",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "air",
+              "kind": "sparkles"
+            }
+          ],
+          "id": "s36"
+        },
+        {
+          "at": "Every number floated back",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "folk8",
+              "at": "left",
+              "face": "happy",
+              "do": "cheer"
+            },
+            {
+              "who": "folk9",
+              "at": "right",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "folk8",
+              "count": [
+                4000,
+                300
+              ],
+              "dur": 1.2,
+              "at": "floated"
+            },
+            {
+              "type": "label",
+              "on": "folk9",
+              "count": [
+                5,
+                700
+              ],
+              "dur": 1.2,
+              "at": "floated"
+            },
+            {
+              "type": "sparkle",
+              "at": "back",
+              "on": "folk9",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s37"
+        },
+        {
+          "at": "Rook got his twelve hundred",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "rook",
+              "count": [
+                3,
+                1200
+              ],
+              "dur": 0.8,
+              "at": "twelve"
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "Pip got her eighty-two",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "love",
+              "do": "hug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "pip",
+              "count": [
+                11000,
+                82
+              ],
+              "dur": 0.6,
+              "at": "eighty-two"
+            },
+            {
+              "type": "hearts",
+              "at": "hugged",
+              "on": "pip"
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "I got my sixteen back",
+          "place": "awakening",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "count": [
+                777,
+                16
+              ],
+              "dur": 0.6,
+              "at": "sixteen"
+            }
+          ],
+          "id": "s40"
+        },
+        {
+          "at": "For a whole week",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "carry"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "16"
+            }
+          ],
+          "id": "s41"
+        },
+        {
+          "at": "people called me Sixteen",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk10",
+              "at": "left",
+              "face": "laugh",
+              "do": "point",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "16"
+            }
+          ],
+          "id": "s42"
+        },
+        {
+          "at": "And Rook never told anyone",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "left",
+              "face": "meh",
+              "do": "idle",
+              "look": "away"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "smile",
+              "do": "idle",
+              "look": "rook"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "rook",
+              "text": "1,200"
+            },
+            {
+              "type": "label",
+              "on": "me",
+              "text": "16"
+            }
+          ],
+          "id": "s43"
+        },
+        {
+          "at": "about the hand thing",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "rook",
+              "text": "1,200"
+            }
+          ],
+          "id": "s44"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "label",
+              "on": "me",
+              "text": "16"
+            }
+          ],
+          "id": "s45"
+        }
+      ]
+    }
+  ]
+}
