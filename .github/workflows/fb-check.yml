@@ -1,0 +1,26 @@
+name: fb-check
+on:
+  workflow_dispatch:
+    inputs:
+      video: { description: "id del video", required: true }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check
+        env:
+          VID: ${{ inputs.video }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.parse
+          t = os.environ["FB_PAGE_TOKEN"].strip(); G = "https://graph.facebook.com/v25.0"
+          def get(p, **q):
+              q["access_token"] = t
+              try: return json.load(urllib.request.urlopen(f"{G}/{p}?{urllib.parse.urlencode(q)}"))
+              except urllib.error.HTTPError as e: return json.loads(e.read() or b"{}")
+          print("page:", get(os.environ["FB_PAGE_ID"].strip(), fields="name,link"))
+          print("video:", get(os.environ["VID"], fields="status,permalink_url,from,published,description,length,created_time"))
+          print("reels:", get(os.environ["FB_PAGE_ID"].strip() + "/video_reels", fields="id,permalink_url,description,created_time", limit=3))
+          PY
