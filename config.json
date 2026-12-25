@@ -19,7 +19,7 @@
     "youtube": true,
     "instagram": true,
     "tiktok": true,
-    "facebook": false,
+    "facebook": true,
     "threads": false
   },
   "youtube": {
