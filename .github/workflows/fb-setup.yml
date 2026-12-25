@@ -1,0 +1,45 @@
+name: fb-setup
+# Facebook Reels setup: turns the user token saved in the secret FB_USER_TOKEN into a Page token that does not expire,
+# and saves FB_PAGE_ID and FB_PAGE_TOKEN. Nothing secret is printed.
+on: { workflow_dispatch: {} }
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - name: Make the Page token
+        env:
+          FB_USER_TOKEN: ${{ secrets.FB_USER_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os, subprocess, requests
+          G = "https://graph.facebook.com/v25.0"
+          ut, a, s = os.environ["FB_USER_TOKEN"].strip(), os.environ["META_APP_ID"].strip(), os.environ["META_APP_SECRET"].strip()
+          def tg(t): requests.post(f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/sendMessage", data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": t})
+          r = requests.get(f"{G}/oauth/access_token", params={"grant_type": "fb_exchange_token", "client_id": a, "client_secret": s, "fb_exchange_token": ut}).json()
+          lt = r.get("access_token") or ut
+          d = requests.get(f"{G}/debug_token", params={"input_token": lt, "access_token": f"{a}|{s}"}).json().get("data", {})
+          print("user token valid:", d.get("is_valid"), "scopes:", d.get("scopes"))
+          need = {"pages_manage_posts", "pages_read_engagement", "pages_show_list"}
+          miss = need - set(d.get("scopes") or [])
+          pages = requests.get(f"{G}/me/accounts", params={"fields": "id,name,access_token,instagram_business_account", "access_token": lt}).json().get("data", [])
+          ig = os.environ.get("IG_USER_ID", "").strip()
+          page = next((p for p in pages if (p.get("instagram_business_account") or {}).get("id") == ig), pages[0] if len(pages) == 1 else None)
+          if miss or not page:
+              msg = f"⚠️ Facebook Reels: configurazione non riuscita. Permessi mancanti: {', '.join(sorted(miss)) or 'nessuno'}. Pagine trovate: {', '.join(p['name'] for p in pages) or 'nessuna'}."
+              print(msg); tg(msg); raise SystemExit(1)
+          pd = requests.get(f"{G}/debug_token", params={"input_token": page["access_token"], "access_token": f"{a}|{s}"}).json().get("data", {})
+          print("page:", page["name"], "| page token expires_at:", pd.get("expires_at"), "(0 = never)")
+          subprocess.run(["gh", "secret", "set", "FB_PAGE_ID", "--body", page["id"]], check=True)
+          subprocess.run(["gh", "secret", "set", "FB_PAGE_TOKEN", "--body", page["access_token"]], check=True)
+          tg(f"✅ Facebook Reels configurati sulla pagina \"{page['name']}\". Scrivi a Claude di attivare la pubblicazione su Facebook.")
+          PY
