@@ -265,6 +265,12 @@
         1
       ],
       "discarded": false
+    },
+    "SX001": {
+      "published": [
+        1
+      ],
+      "discarded": false
     }
   },
   "pending": [
@@ -279,41 +285,29 @@
       "clean": true,
       "thumb_t": 1.8,
       "impacts": null
-    },
-    {
-      "vid": "SX001_p1",
-      "story": "SX001",
-      "part": 1,
-      "seed": 0,
-      "message_id": 332,
-      "title": "Merry Christmas from Hoodie! A surprise starts tomorrow 🎄",
-      "created": "2026-12-25T10:18:26+00:00",
-      "clean": true,
-      "thumb_t": 10.55,
-      "impacts": null
     }
   ],
   "produced": {
-    "2026-12-20": 8,
+    "2026-12-10": 4,
+    "2026-12-15": 3,
+    "2026-12-17": 3,
+    "2026-12-12": 3,
+    "2026-12-16": 3,
+    "2026-12-22": 3,
     "2026-12-08": 2,
     "2026-12-23": 3,
-    "2026-12-17": 3,
-    "2026-12-16": 3,
-    "2026-12-12": 3,
-    "2026-12-22": 3,
-    "2026-12-18": 3,
-    "2026-12-10": 4,
-    "2026-12-19": 4,
     "2026-12-11": 3,
-    "2026-12-15": 3,
-    "2026-12-13": 3,
-    "2026-12-09": 4,
-    "2026-12-21": 3,
     "2026-12-14": 3,
+    "2026-12-24": 5,
+    "2026-12-09": 4,
+    "2026-12-20": 8,
+    "2026-12-21": 3,
+    "2026-12-13": 3,
+    "2026-12-18": 3,
     "2026-12-25": 2,
-    "2026-12-24": 5
+    "2026-12-19": 4
   },
-  "telegram_offset": 444748023,
+  "telegram_offset": 444748024,
   "log": [
     {
       "t": "2026-12-08T11:21:49+00:00",
@@ -1897,6 +1891,31 @@
       "t": "2026-12-25T11:34:55+00:00",
       "event": "discarded",
       "vid": "S0000_p1"
+    },
+    {
+      "t": "2026-12-25T11:37:12+00:00",
+      "event": "published",
+      "vid": "SX001_p1",
+      "res": {
+        "youtube": {
+          "id": "350l1xn0wVE",
+          "url": "https://youtube.com/shorts/350l1xn0wVE",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18140807335679206",
+          "url": "https://www.instagram.com/reel/DhXrxlOsylg/",
+          "comment": true
+        },
+        "facebook_error": "start: 400 {'error': {'message': \"Unsupported post request. Object with ID 'video_reels' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", 'type': 'GraphMethodException', 'code': 100, 'error_subcode': 33, 'fbtrace_id': 'AYCEUfNEa7ImWVpebsJras6'}}",
+        "tiktok": {
+          "id": "v_inbox_file~v2.7723204082789287958",
+          "url": "",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX"
+        }
+      }
     }
   ],
   "slot_runs": {
