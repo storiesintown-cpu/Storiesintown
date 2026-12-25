@@ -583,3 +583,22 @@
     T.hudTouch(); return true;
   };
 })();
+
+/* Christmas tree: layered pine, golden star, twinkling lights, presents underneath (o.s scale) */
+(function () {
+  const T = window.TOWN, X = T.EXTRA, M = (c, o) => T.mat(c, o);
+  X.props.xmastree = (g, o) => {
+    const s = o.s || 1, t = T.group(g, 0, 0, 0); t.scale.setScalar(s);
+    t.add(T.mesh(T.cyl(0.5, 0.6, 1.4, 8), M("#5a3a1a"), 0, 0.7, 0));
+    const green = M("#1f6a3a", { r: 0.85, flat: true });
+    for (let k = 0; k < 4; k++) t.add(T.mesh(new THREE.ConeGeometry(3.2 - k * 0.7, 2.6, 8), green, 0, 2.2 + k * 1.5, 0));
+    const star = T.mesh(new THREE.OctahedronGeometry(0.55, 0), M("#ffd23f", { e: "#ffd23f", ei: 2.5 }), 0, 8.3, 0); t.add(star);
+    const cols = ["#ff3b3b", "#ffd23f", "#3fa7ff", "#ff8fd8", "#9bff6a"], bulbs = [];
+    for (let k = 0; k < 36; k++) { const h = 1.6 + (k / 36) * 5.6, r = (3.0 - (h - 1.6) * 0.48) * 0.95, a = k * 2.4;
+      const b = T.mesh(T.sph(0.17, 8, 6), M(cols[k % 5], { e: cols[k % 5], ei: 2 }), Math.cos(a) * r, h, Math.sin(a) * r); t.add(b); bulbs.push(b); }
+    for (const [x, z, c, w] of [[-1.6, 1.4, "#e23b3b", 1.2], [1.4, 1.6, "#2e5fb0", 1.0], [0.2, 2.2, "#2e7d32", 0.9], [-0.4, -1.8, "#ffd23f", 1.1]]) {
+      t.add(T.mesh(T.rbox(w, w * 0.8, w, 0.08, 2), M(c, { r: 0.6 }), x, w * 0.4, z)); t.add(T.mesh(T.box(w + 0.02, 0.18, 0.2), M("#ffffff"), x, w * 0.8, z)); }
+    const L = new THREE.PointLight("#ffd890", 25, 18, 1.6); L.position.set(0, 4, 2); t.add(L);
+    T.animate(g, (tt) => { star.rotation.y = tt * 1.5; bulbs.forEach((b, k) => b.material.emissiveIntensity = 1 + 1.5 * (0.5 + 0.5 * Math.sin(tt * 3 + k))); });
+  };
+})();

@@ -1,0 +1,532 @@
+{
+ "id": "SX001",
+ "engine": "kit",
+ "pilot": true,
+ "rule": "In this town, Christmas comes with a secret.",
+ "title": "Merry Christmas from Hoodie! A surprise starts tomorrow 🎄",
+ "description": "Hoodie wishes you a Merry Christmas and reveals the secret: tomorrow the real story begins. Rules of Everything, new episodes every day.",
+ "hashtags": [
+  "#merrychristmas",
+  "#christmas",
+  "#rulesofeverything",
+  "#fantasy",
+  "#animation",
+  "#magic",
+  "#story"
+ ],
+ "parts": [
+  {
+   "part": 1,
+   "parts": 1,
+   "story": {
+    "title": "Merry Christmas from Hoodie",
+    "rule": "In this town, Christmas comes with a secret.",
+    "era": "medieval",
+    "cast": {
+     "me": {
+      "build": "kid",
+      "shirt": "#f77f00",
+      "front": "hoodie",
+      "frontAcc": "#ffffff",
+      "pants": "#343a40",
+      "shoes": "#ffffff",
+      "skin": "#f1c27d",
+      "hair": "messy",
+      "hairColor": "#3b2414",
+      "faceStyle": {
+       "glasses": "#111111",
+       "freckles": 1
+      }
+     },
+     "val": {
+      "build": "tall",
+      "shirt": "#1f7a8c",
+      "front": "suit",
+      "frontAcc": "#e2b33c",
+      "pants": "#145566",
+      "shoes": "#0e2a33",
+      "skin": "#f1c27d",
+      "hair": "fringe",
+      "hairColor": "#9fd0ff",
+      "hat": "wizard",
+      "hatColor": "#1f7a8c",
+      "hatAcc": "#e2b33c",
+      "extras": [
+       "robe",
+       "mantle"
+      ],
+      "robeColor": "#1f7a8c",
+      "robeAcc": "#e2b33c",
+      "capeColor": "#3fb7c9",
+      "faceStyle": {
+       "glasses": "#e2b33c"
+      }
+     },
+     "rook": {
+      "build": "kid",
+      "shirt": "#c0392b",
+      "front": "star",
+      "frontAcc": "#ffd23f",
+      "pants": "#1a1a1a",
+      "shoes": "#c0392b",
+      "skin": "#f1c27d",
+      "hair": "spiky",
+      "hairColor": "#ffb000",
+      "extras": [
+       "mantle"
+      ],
+      "capeColor": "#8a1a10"
+     }
+    },
+    "voices": {
+     "val": {
+      "name": "en-AU-WilliamMultilingualNeural",
+      "rate": 0,
+      "pitch": -4
+     },
+     "rook": {
+      "name": "en-US-AndrewMultilingualNeural",
+      "rate": 8,
+      "pitch": 4
+     }
+    },
+    "music": "fun",
+    "tail": 1.0,
+    "paragraphs": [
+     {
+      "text": "Hi! It's me. The kid with the orange hoodie.",
+      "pause": 0.3
+     },
+     {
+      "text": "Merry Christmas from the whole town!",
+      "pause": 0.3,
+      "emotion": "happy"
+     },
+     {
+      "text": "Happy holidays, everyone!",
+      "pause": 0.3,
+      "speaker": "val",
+      "emotion": "happy"
+     },
+     {
+      "text": "Yeah, yeah. Merry Christmas.",
+      "pause": 0.3,
+      "speaker": "rook",
+      "emotion": "deadpan"
+     },
+     {
+      "text": "This year you laughed at a lot of absurd rules. Thank you. Really.",
+      "pause": 0.3
+     },
+     {
+      "text": "But I have a secret.",
+      "pause": 0.6,
+      "emotion": "whisper"
+     },
+     {
+      "text": "Somewhere, there is a book. The book that wrote every rule of the world.",
+      "pause": 0.3
+     },
+     {
+      "text": "And someone just tore out its pages.",
+      "pause": 0.3,
+      "emotion": "scared"
+     },
+     {
+      "text": "Now every page is a new rule. And every rule comes true.",
+      "pause": 0.3
+     },
+     {
+      "text": "Starting tomorrow, the real story begins.",
+      "pause": 0.3,
+      "emotion": "excited"
+     },
+     {
+      "text": "Welcome to... Rules of Everything!",
+      "pause": 0.5,
+      "emotion": "excited"
+     },
+     {
+      "text": "New episodes, four times a day. Merry Christmas! And remember: no sneezing on Tuesdays.",
+      "pause": 0.3,
+      "emotion": "happy"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "at": "right",
+       "face": "smile",
+       "do": "wave",
+       "look": "cam"
+      }
+     ],
+     "props": [
+      {
+       "id": "xt",
+       "kind": "xmastree",
+       "at": "left",
+       "s": 1.0
+      }
+     ],
+     "fx": [
+      {
+       "type": "air",
+       "kind": "snow"
+      }
+     ],
+     "cam": {
+      "opener": "street",
+      "size": "medium"
+     }
+    },
+    {
+     "at": "Merry Christmas from",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "grin",
+       "do": "cheer",
+       "look": "cam"
+      }
+     ],
+     "fx": [
+      {
+       "type": "air",
+       "kind": "snow"
+      },
+      {
+       "type": "confetti",
+       "at": "Christmas"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "lens": "wide",
+      "height": "low"
+     }
+    },
+    {
+     "at": "Happy holidays",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "val",
+       "at": "center",
+       "face": "smile",
+       "do": "wave",
+       "look": "cam"
+      }
+     ],
+     "fx": [
+      {
+       "type": "air",
+       "kind": "snow"
+      },
+      {
+       "type": "mana",
+       "on": "val",
+       "color": "#3fb7c9"
+      }
+     ],
+     "cam": {
+      "size": "medium"
+     }
+    },
+    {
+     "at": "Yeah, yeah",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "rook",
+       "at": "center",
+       "face": "bored",
+       "do": "arms",
+       "look": "cam"
+      }
+     ],
+     "fx": [
+      {
+       "type": "air",
+       "kind": "snow"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": -15
+     }
+    },
+    {
+     "at": "This year",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "smile",
+       "do": "idle",
+       "look": "cam"
+      },
+      {
+       "who": "val",
+       "at": "left",
+       "face": "smile",
+       "do": "idle",
+       "look": "cam"
+      },
+      {
+       "who": "rook",
+       "at": "right",
+       "face": "smug",
+       "do": "arms",
+       "look": "cam"
+      }
+     ],
+     "props": [
+      {
+       "id": "xt2",
+       "kind": "xmastree",
+       "at": [
+        0,
+        -6
+       ],
+       "s": 1.3
+      }
+     ],
+     "fx": [
+      {
+       "type": "air",
+       "kind": "snow"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "move": "push"
+     }
+    },
+    {
+     "at": "Thank you",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "smile",
+       "do": "bow",
+       "look": "cam"
+      }
+     ],
+     "fx": [
+      {
+       "type": "air",
+       "kind": "snow"
+      }
+     ],
+     "cam": {
+      "size": "medium"
+     }
+    },
+    {
+     "at": "But I have",
+     "place": "study",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "smug",
+       "do": "idle",
+       "look": "cam"
+      }
+     ],
+     "fx": [
+      {
+       "type": "air",
+       "kind": "sparkles"
+      }
+     ],
+     "cam": {
+      "size": "close",
+      "move": "push"
+     }
+    },
+    {
+     "at": "Somewhere",
+     "place": "royallib",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "wow",
+       "do": "present",
+       "look": "cam"
+      }
+     ],
+     "fx": [
+      {
+       "type": "relic",
+       "kind": "book",
+       "on": "me"
+      }
+     ],
+     "cam": {
+      "size": "medium"
+     }
+    },
+    {
+     "at": "tore out",
+     "place": "ruins",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "scared",
+       "do": "shock",
+       "look": "cam"
+      }
+     ],
+     "fx": [
+      {
+       "type": "air",
+       "kind": "ash"
+      },
+      {
+       "type": "shock",
+       "on": "me"
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "angle": 20
+     }
+    },
+    {
+     "at": "Now every page",
+     "place": "awakening",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "determined",
+       "do": "idle",
+       "look": "cam"
+      }
+     ],
+     "fx": [
+      {
+       "type": "readrule",
+       "on": "me",
+       "text": "Rule 1: Every rule comes true."
+      }
+     ],
+     "cam": {
+      "size": "close"
+     }
+    },
+    {
+     "at": "Starting tomorrow",
+     "place": "glade",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "determined",
+       "do": "cast",
+       "look": "cam"
+      }
+     ],
+     "fx": [
+      {
+       "type": "circles",
+       "on": "me",
+       "n": 8,
+       "every": 0.08
+      }
+     ],
+     "cam": {
+      "size": "medium",
+      "lens": "wide",
+      "height": "low"
+     }
+    },
+    {
+     "at": "Welcome to",
+     "place": "castle",
+     "sky": "nightmagic",
+     "look": "nightmagic",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "grin",
+       "do": "cast",
+       "look": "cam"
+      }
+     ],
+     "fx": [
+      {
+       "type": "skycircle",
+       "on": "me",
+       "beam": true
+      }
+     ],
+     "hud": [
+      {
+       "type": "end",
+       "top": "STARTING TOMORROW",
+       "title": "RULES OF",
+       "sub": "EVERYTHING",
+       "at": "Rules"
+      }
+     ],
+     "cam": {
+      "size": "wide",
+      "height": "low"
+     }
+    },
+    {
+     "at": "New episodes",
+     "place": "plaza",
+     "cast": [
+      {
+       "who": "me",
+       "at": "center",
+       "face": "grin",
+       "do": "wave",
+       "look": "cam"
+      }
+     ],
+     "props": [
+      {
+       "id": "xt3",
+       "kind": "xmastree",
+       "at": [
+        -4.5,
+        -3
+       ],
+       "s": 1.0
+      }
+     ],
+     "fx": [
+      {
+       "type": "air",
+       "kind": "snow"
+      },
+      {
+       "type": "confetti",
+       "at": "Merry"
+      }
+     ],
+     "cam": {
+      "size": "medium"
+     }
+    }
+   ]
+  }
+ ]
+}
