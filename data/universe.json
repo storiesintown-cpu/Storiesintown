@@ -682,13 +682,23 @@
    "story": "S0060",
    "who": "bridge_troll",
    "note": "introduced: came through the summoning portal for Hoodie's shared lunch, knocked Val into a pillar, now guards the academy bridge"
+  },
+  {
+   "story": "S0061",
+   "who": "tobia",
+   "note": "tried a no-laughing day to shrink the giant Hoodie; lost his hat to Hoodie sneeze; laughed with him in the end"
+  },
+  {
+   "story": "S0061",
+   "who": "granny_pell",
+   "note": "her snort started it; revealed laughing WITH someone shrinks them; she was the funniest girl in town and Sir Bumble (the tallest, clumsiest knight) was her husband; got the cake again"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 14,
+  "episodes_in_book": 15,
   "last_milestone": null,
   "shown": [
    {

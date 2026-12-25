@@ -1,0 +1,3843 @@
+{
+  "id": "S0061",
+  "engine": "kit",
+  "rule": "In this town, every time someone laughs at you, you grow a little taller.",
+  "title": "In this town, every laugh at you makes you taller",
+  "description": "Every time someone laughs at you, you grow. I fell face first in the fair cake, and the whole town laughed.",
+  "hashtags": [
+    "#giant",
+    "#laughter",
+    "#comedy",
+    "#fair",
+    "#fantasy",
+    "#animation"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 3,
+      "story": {
+        "title": "In this town, every laugh at you makes you taller",
+        "rule": "In this town, every time someone laughs at you, you grow a little taller.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "tobia": {
+            "build": "round",
+            "shirt": "#f0ead8",
+            "front": "buttons",
+            "frontAcc": "#c9a227",
+            "pants": "#6b4a2b",
+            "shoes": "#3a2614",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#6b4a2b",
+            "hat": "chef",
+            "hatColor": "#ffffff",
+            "extras": [
+              "sash"
+            ]
+          },
+          "granny_pell": {
+            "build": "small",
+            "shirt": "#8a5a9a",
+            "front": "buttons",
+            "frontAcc": "#f2e2c2",
+            "pants": "#5a3a6a",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e8e8e8",
+            "extras": [
+              "sash"
+            ],
+            "faceStyle": {
+              "glasses": "#6a4a2a",
+              "blush": 1
+            }
+          },
+          "herald": {
+            "build": "adult",
+            "shirt": "#a3141e",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#e2b33c",
+            "shoes": "#3a2614",
+            "skin": "#f1c27d",
+            "hair": "curly",
+            "hairColor": "#3a2614",
+            "hat": "cap",
+            "hatColor": "#a3141e",
+            "extras": [
+              "mantle",
+              "sash"
+            ],
+            "capeColor": "#23395b"
+          },
+          "bard": {
+            "build": "adult",
+            "shirt": "#9b5cff",
+            "front": "suit",
+            "frontAcc": "#e8b030",
+            "pants": "#e8b030",
+            "shoes": "#3a2614",
+            "skin": "#f5d0b0",
+            "hair": "long",
+            "hairColor": "#e8b030",
+            "hat": "cap",
+            "hatColor": "#9b5cff",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#e8b030"
+          },
+          "bumble": {
+            "build": "adult",
+            "shirt": "#a9b1bd",
+            "front": "armor",
+            "frontAcc": "#a3141e",
+            "pants": "#8a929e",
+            "shoes": "#5a606a",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#a3141e"
+          },
+          "guard1": {
+            "build": "adult",
+            "shirt": "#8a929e",
+            "front": "armor",
+            "frontAcc": "#a3141e",
+            "pants": "#5a606a",
+            "shoes": "#3a3e46",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons"
+            ]
+          },
+          "guard2": {
+            "build": "adult",
+            "shirt": "#8a929e",
+            "front": "armor",
+            "frontAcc": "#a3141e",
+            "pants": "#5a606a",
+            "shoes": "#3a3e46",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons"
+            ]
+          }
+        },
+        "voices": {
+          "tobia": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": -5,
+            "pitch": -6
+          },
+          "granny_pell": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "herald": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-4Hz",
+            "rate": "+0%"
+          },
+          "bard": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "+4Hz",
+            "rate": "+6%"
+          }
+        },
+        "music": "fun",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part two",
+            "PART 2"
+          ],
+          [
+            "Twenty",
+            "20"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "In this town, every time someone laughs at you, you grow a little taller.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Trip on a cobble? Somebody giggles, and you're one finger taller. Sing off key at a wedding? A whole hand.",
+            "mood": "playful"
+          },
+          {
+            "text": "The tallest man in history was Sir Bumble, the clumsiest knight who ever lived. He slept in the field with his feet in the next village.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So everybody here is very, very careful. Nobody tells jokes about themselves, and the comedians are the shortest people in town.",
+            "mood": "playful"
+          },
+          {
+            "text": "And me? I'm the clumsiest kid in town. But I'm still short, because I only fall over when nobody is looking. It's a talent.",
+            "mood": "light"
+          },
+          {
+            "text": "Tobia the baker knows my secret. Every morning he saves me a honey loaf and pretends not to see me trip on his step.",
+            "mood": "light"
+          },
+          {
+            "text": "Morning, Hoodie. Mind the step.",
+            "mood": "light",
+            "speaker": "tobia",
+            "emotion": "happy"
+          },
+          {
+            "text": "I always mind the step.",
+            "mood": "light",
+            "speaker": "me",
+            "emotion": "proud"
+          },
+          {
+            "text": "Then came the Harvest Fair. The whole town in the square, a stage, a bard, and a cake as big as a cart wheel.",
+            "mood": "wonder"
+          },
+          {
+            "text": "My job was simple. Carry the cake from the bakery to the stage. Twenty steps, in front of everyone.",
+            "mood": "light"
+          },
+          {
+            "text": "Don't drop it, boy.",
+            "mood": "light",
+            "speaker": "herald",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "I didn't drop it. I stepped on my own lace, flew, and landed face first in the cake.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Silence. Then Granny Pell snorted, and the whole square laughed.",
+            "mood": "chaos"
+          },
+          {
+            "text": "I felt my knees stretch. My hood rose past the awning. The cake was now down at my ankles.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Oh no. Please stop laughing.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "scared"
+          },
+          {
+            "text": "That only made it funnier.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "opener": "street"
+          },
+          "id": "s01"
+        },
+        {
+          "at": "every time someone laughs",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "laugh",
+              "do": "point",
+              "look": "folk2"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s02"
+        },
+        {
+          "at": "a little taller",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "grow",
+              "at": "taller",
+              "on": "folk2",
+              "amount": 1.2,
+              "dur": 0.6
+            }
+          ],
+          "id": "s03"
+        },
+        {
+          "at": "Trip on a cobble",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "scared",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s04"
+        },
+        {
+          "at": "Somebody giggles",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "left",
+              "face": "laugh",
+              "do": "laugh"
+            },
+            {
+              "who": "folk3",
+              "at": "right",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "grow",
+              "at": "finger",
+              "on": "folk3",
+              "amount": 1.15,
+              "dur": 0.5
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "Sing off key",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "center",
+              "face": "happy",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "notes",
+              "at": "Sing",
+              "on": "folk5"
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "A whole hand",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "laugh",
+            "do": "laugh"
+          },
+          "fx": [
+            {
+              "type": "grow",
+              "at": "hand",
+              "on": "folk5",
+              "amount": 1.3,
+              "dur": 0.6
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "The tallest man in history",
+          "place": "field",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "proud",
+              "do": "hips",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "look": "flashback",
+          "id": "s08"
+        },
+        {
+          "at": "the clumsiest knight",
+          "place": "field",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "scared",
+              "do": "fall",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "look": "flashback",
+          "id": "s09"
+        },
+        {
+          "at": "He slept in the field",
+          "place": "field",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sleepy",
+              "do": "sleep",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "slept",
+              "on": "bumble"
+            }
+          ],
+          "id": "s10"
+        },
+        {
+          "at": "So everybody here",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "left",
+              "face": "worried",
+              "do": "sneak"
+            },
+            {
+              "who": "folk7",
+              "at": "right",
+              "face": "worried",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 10
+          },
+          "id": "s11"
+        },
+        {
+          "at": "Nobody tells jokes",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk8",
+              "at": "center",
+              "face": "sheepish",
+              "do": "talk",
+              "then": [
+                {
+                  "at": "themselves",
+                  "face": "meh",
+                  "do": "no"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s12"
+        },
+        {
+          "at": "the comedians are the shortest",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk9",
+              "at": "left",
+              "face": "sad",
+              "do": "idle",
+              "s": 0.55
+            },
+            {
+              "who": "folk10",
+              "at": "right",
+              "face": "sad",
+              "do": "idle",
+              "s": 0.55
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "high"
+          },
+          "id": "s13"
+        },
+        {
+          "at": "And me",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "id": "s14"
+        },
+        {
+          "at": "the clumsiest kid in town",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s15"
+        },
+        {
+          "at": "only fall over",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "id": "s16"
+        },
+        {
+          "at": "It's a talent",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s17"
+        },
+        {
+          "at": "Tobia the baker",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "do": "idle"
+            },
+            {
+              "who": "tobia",
+              "at": "right",
+              "face": "smile",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10
+          },
+          "id": "s18"
+        },
+        {
+          "at": "saves me a honey loaf",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "counter",
+              "face": "happy",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "tobia"
+            }
+          ],
+          "id": "s19"
+        },
+        {
+          "at": "pretends not to see",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "fall"
+            },
+            {
+              "who": "tobia",
+              "at": "right",
+              "face": "smile",
+              "do": "idle",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s20"
+        },
+        {
+          "at": "Morning Hoodie",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s21"
+        },
+        {
+          "at": "I always mind",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s22"
+        },
+        {
+          "at": "Then came the Harvest Fair",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "happy",
+            "do": "cheer"
+          },
+          "props": [
+            {
+              "kind": "stage",
+              "at": [
+                0,
+                -4
+              ],
+              "text": "HARVEST FAIR"
+            }
+          ],
+          "id": "s23"
+        },
+        {
+          "at": "a bard",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bard",
+              "at": "center",
+              "face": "happy",
+              "do": "dance"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "notes",
+              "at": "bard",
+              "on": "bard"
+            }
+          ],
+          "id": "s24"
+        },
+        {
+          "at": "a cake as big",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "on": "prop:cake"
+          },
+          "props": [
+            {
+              "id": "cake",
+              "kind": "cake",
+              "at": [
+                0,
+                0
+              ],
+              "s": 2.4,
+              "key": true
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "My job was simple",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "carry"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "me",
+              "s": 1.3
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "Twenty steps",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "carry",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "follow"
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "me",
+              "s": 1.3
+            }
+          ],
+          "id": "s27"
+        },
+        {
+          "at": "in front of everyone",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "carry"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "me",
+              "s": 1.3
+            }
+          ],
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "wow",
+            "do": "idle"
+          },
+          "id": "s28"
+        },
+        {
+          "at": "Don't drop it",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "herald",
+              "at": "center",
+              "face": "meh",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s29"
+        },
+        {
+          "at": "I didn't drop it",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "proud",
+              "do": "carry"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "me",
+              "s": 1.3
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "I stepped on my own lace",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s31"
+        },
+        {
+          "at": "flew",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "jump"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "flew",
+              "on": "me"
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "landed face first",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                0.8,
+                1.2
+              ],
+              "s": 1.3
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "cake",
+              "on": "me",
+              "part": "face"
+            }
+          ],
+          "id": "s33"
+        },
+        {
+          "at": "Silence",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "meh",
+            "do": "idle"
+          },
+          "sfx": [
+            {
+              "at": "Silence",
+              "s": "crickets"
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "Granny Pell snorted",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "laugh",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s35"
+        },
+        {
+          "at": "the whole square laughed",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "laugh",
+            "do": "laugh"
+          },
+          "id": "s36"
+        },
+        {
+          "at": "I felt my knees stretch",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "grow",
+              "at": "stretch",
+              "on": "me",
+              "amount": 1.6,
+              "dur": 1.2
+            }
+          ],
+          "id": "s37"
+        },
+        {
+          "at": "My hood rose",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "idle",
+              "s": 1.8
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s38"
+        },
+        {
+          "at": "The cake was now",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                2.2,
+                1.5
+              ],
+              "s": 1.3
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "Oh no",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s40"
+        },
+        {
+          "at": "Please stop laughing",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "no",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "laugh",
+            "do": "laugh"
+          },
+          "id": "s41"
+        },
+        {
+          "at": "That only made it",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "left",
+              "face": "laugh",
+              "do": "laugh"
+            },
+            {
+              "who": "granny_pell",
+              "at": "right",
+              "face": "laugh",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "id": "s42"
+        },
+        {
+          "at": "funnier",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "grow",
+              "at": "funnier",
+              "on": "me",
+              "amount": 1.1,
+              "dur": 0.5
+            }
+          ],
+          "id": "s43"
+        },
+        {
+          "at": "Want part two",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s44"
+        },
+        {
+          "at": "Comment part two",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 2",
+              "sub": "THE GIANT"
+            }
+          ],
+          "id": "s45"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 3,
+      "story": {
+        "title": "In this town, every laugh at you makes you taller",
+        "rule": "In this town, every time someone laughs at you, you grow a little taller.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "tobia": {
+            "build": "round",
+            "shirt": "#f0ead8",
+            "front": "buttons",
+            "frontAcc": "#c9a227",
+            "pants": "#6b4a2b",
+            "shoes": "#3a2614",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#6b4a2b",
+            "hat": "chef",
+            "hatColor": "#ffffff",
+            "extras": [
+              "sash"
+            ]
+          },
+          "granny_pell": {
+            "build": "small",
+            "shirt": "#8a5a9a",
+            "front": "buttons",
+            "frontAcc": "#f2e2c2",
+            "pants": "#5a3a6a",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e8e8e8",
+            "extras": [
+              "sash"
+            ],
+            "faceStyle": {
+              "glasses": "#6a4a2a",
+              "blush": 1
+            }
+          },
+          "herald": {
+            "build": "adult",
+            "shirt": "#a3141e",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#e2b33c",
+            "shoes": "#3a2614",
+            "skin": "#f1c27d",
+            "hair": "curly",
+            "hairColor": "#3a2614",
+            "hat": "cap",
+            "hatColor": "#a3141e",
+            "extras": [
+              "mantle",
+              "sash"
+            ],
+            "capeColor": "#23395b"
+          },
+          "bard": {
+            "build": "adult",
+            "shirt": "#9b5cff",
+            "front": "suit",
+            "frontAcc": "#e8b030",
+            "pants": "#e8b030",
+            "shoes": "#3a2614",
+            "skin": "#f5d0b0",
+            "hair": "long",
+            "hairColor": "#e8b030",
+            "hat": "cap",
+            "hatColor": "#9b5cff",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#e8b030"
+          },
+          "bumble": {
+            "build": "adult",
+            "shirt": "#a9b1bd",
+            "front": "armor",
+            "frontAcc": "#a3141e",
+            "pants": "#8a929e",
+            "shoes": "#5a606a",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#a3141e"
+          },
+          "guard1": {
+            "build": "adult",
+            "shirt": "#8a929e",
+            "front": "armor",
+            "frontAcc": "#a3141e",
+            "pants": "#5a606a",
+            "shoes": "#3a3e46",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons"
+            ]
+          },
+          "guard2": {
+            "build": "adult",
+            "shirt": "#8a929e",
+            "front": "armor",
+            "frontAcc": "#a3141e",
+            "pants": "#5a606a",
+            "shoes": "#3a3e46",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons"
+            ]
+          }
+        },
+        "voices": {
+          "tobia": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": -5,
+            "pitch": -6
+          },
+          "granny_pell": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "herald": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-4Hz",
+            "rate": "+0%"
+          },
+          "bard": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "+4Hz",
+            "rate": "+6%"
+          }
+        },
+        "music": "fun",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part three",
+            "PART 3"
+          ],
+          [
+            "nine seconds",
+            "9 seconds"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, every laugh at you makes you taller. I fell in the fair cake, and now I'm huge.",
+            "mood": "flashback"
+          },
+          {
+            "text": "By lunch, I was taller than the bakery. By dinner, I could see the castle on the hill, and the castle could see me.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Being a giant sounds great. It isn't. I slept in the field, like Sir Bumble.",
+            "mood": "light"
+          },
+          {
+            "text": "In the morning, the whole town came to help. Tobia had a plan.",
+            "mood": "light"
+          },
+          {
+            "text": "Nobody laughs today. Not even a smile.",
+            "mood": "light",
+            "speaker": "tobia"
+          },
+          {
+            "text": "So they stood in the square, very serious, staring at a boy as tall as the bell tower.",
+            "mood": "hush"
+          },
+          {
+            "text": "It worked for nine seconds. Then I sneezed, and my sneeze blew Tobia's hat over the roofs.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Sorry. Sorry. Bless me.",
+            "mood": "chaos",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Granny Pell started wheezing. I grew another arm's length.",
+            "mood": "chaos"
+          },
+          {
+            "text": "The bard tried next. He would sing the saddest song in the realm, so nobody could even think of laughing.",
+            "mood": "light"
+          },
+          {
+            "text": "Ahem. A ballad of woe.",
+            "mood": "light",
+            "speaker": "bard",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "He sang about a lost sock and a cold bun. People cried. It was working.",
+            "mood": "hush"
+          },
+          {
+            "text": "Then his voice cracked on the high note, like a squeaky door. Everyone held it in. Everyone except Granny Pell.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Ha. Squeak.",
+            "mood": "trouble",
+            "speaker": "granny_pell",
+            "emotion": "happy"
+          },
+          {
+            "text": "The whole town burst. My head went into the clouds, and a pigeon tried to land on it.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Then a horn blew on the hill. Knights in silver, under the King's banner.",
+            "mood": "trouble"
+          },
+          {
+            "text": "By royal order, the giant leaves by sunset.",
+            "mood": "trouble",
+            "speaker": "herald",
+            "emotion": "shout"
+          },
+          {
+            "text": "Leave? But I live here.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "sad"
+          },
+          {
+            "text": "Want part three? Comment part three!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously in this town",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "carry"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "me",
+              "s": 1.3
+            }
+          ],
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "I fell in the fair cake",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                0.8,
+                1.2
+              ],
+              "s": 1.3
+            }
+          ],
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "now I'm huge",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "crowd": {
+            "n": 8,
+            "where": "around",
+            "face": "laugh",
+            "do": "laugh"
+          },
+          "look": "flashback",
+          "id": "s03"
+        },
+        {
+          "at": "By lunch",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "idle",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "id": "s04"
+        },
+        {
+          "at": "By dinner",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "look",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "id": "s05"
+        },
+        {
+          "at": "the castle could see me",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "wave",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "id": "s06"
+        },
+        {
+          "at": "Being a giant sounds great",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "proud",
+              "do": "hips",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "id": "s07"
+        },
+        {
+          "at": "It isn't",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "idle",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s08"
+        },
+        {
+          "at": "I slept in the field",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sleepy",
+              "do": "sleep",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "slept",
+              "on": "me"
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "like Sir Bumble",
+          "place": "field",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sleepy",
+              "do": "sleep",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "Bumble",
+              "on": "bumble"
+            }
+          ],
+          "id": "s10"
+        },
+        {
+          "at": "In the morning",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "sky": "morning",
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "determined",
+            "do": "idle"
+          },
+          "id": "s11"
+        },
+        {
+          "at": "Tobia had a plan",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "determined",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "morning",
+          "id": "s12"
+        },
+        {
+          "at": "Nobody laughs today",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "angry",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "morning",
+          "id": "s13"
+        },
+        {
+          "at": "Not even a smile",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "meh",
+              "do": "idle"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "meh",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "morning",
+          "id": "s14"
+        },
+        {
+          "at": "So they stood in the square",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                0,
+                -8
+              ],
+              "face": "sheepish",
+              "do": "idle",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 10,
+            "height": "low"
+          },
+          "sky": "morning",
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "meh",
+            "do": "idle"
+          },
+          "id": "s15"
+        },
+        {
+          "at": "staring at a boy",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "idle",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "morning",
+          "id": "s16"
+        },
+        {
+          "at": "It worked for nine seconds",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "meh",
+              "do": "idle"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "morning",
+          "hud": [
+            {
+              "type": "counter",
+              "from": 0,
+              "to": 9,
+              "title": "NO LAUGHS",
+              "label": "SECONDS",
+              "until": "sneezed"
+            }
+          ],
+          "id": "s17"
+        },
+        {
+          "at": "Then I sneezed",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "shout",
+              "do": "shock",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "morning",
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sneezed",
+              "on": "me",
+              "part": "face",
+              "size": 2
+            },
+            {
+              "type": "shake",
+              "at": "sneezed",
+              "amount": 0.6
+            }
+          ],
+          "id": "s18"
+        },
+        {
+          "at": "blew Tobia's hat",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "morning",
+          "fx": [
+            {
+              "type": "drop",
+              "at": "hat",
+              "on": "tobia",
+              "item": "hat"
+            }
+          ],
+          "id": "s19"
+        },
+        {
+          "at": "Sorry Sorry",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "talk",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "morning",
+          "id": "s20"
+        },
+        {
+          "at": "Granny Pell started wheezing",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "laugh",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "morning",
+          "id": "s21"
+        },
+        {
+          "at": "I grew another",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "morning",
+          "fx": [
+            {
+              "type": "grow",
+              "at": "grew",
+              "on": "me",
+              "amount": 1.15,
+              "dur": 0.6
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "The bard tried next",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bard",
+              "at": "center",
+              "face": "determined",
+              "do": "bow"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s23"
+        },
+        {
+          "at": "the saddest song",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bard",
+              "at": "center",
+              "face": "sad",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "notes",
+              "at": "saddest",
+              "on": "bard"
+            }
+          ],
+          "id": "s24"
+        },
+        {
+          "at": "Ahem A ballad",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bard",
+              "at": "center",
+              "face": "meh",
+              "do": "cough"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s25"
+        },
+        {
+          "at": "He sang about a lost sock",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bard",
+              "at": "center",
+              "face": "sad",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "notes",
+              "at": "sang",
+              "on": "bard"
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "People cried",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "cry",
+              "do": "cry"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "cry",
+            "do": "cry"
+          },
+          "id": "s27"
+        },
+        {
+          "at": "It was working",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "idle",
+              "s": 2.6
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s28"
+        },
+        {
+          "at": "Then his voice cracked",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bard",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "fx": [
+            {
+              "type": "shock",
+              "at": "cracked",
+              "on": "bard"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "squeaky",
+              "s": "squeak"
+            }
+          ],
+          "id": "s29"
+        },
+        {
+          "at": "Everyone held it in",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "worried",
+            "do": "idle"
+          },
+          "id": "s30"
+        },
+        {
+          "at": "Everyone except Granny Pell",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s31"
+        },
+        {
+          "at": "Ha Squeak",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "laugh",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s32"
+        },
+        {
+          "at": "The whole town burst",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "laugh",
+            "do": "laugh"
+          },
+          "id": "s33"
+        },
+        {
+          "at": "My head went into the clouds",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle",
+              "s": 3.0
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "grow",
+              "at": "clouds",
+              "on": "me",
+              "amount": 1.15,
+              "dur": 0.6
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "a pigeon tried",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "sheepish",
+              "do": "idle",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "kind": "pigeon",
+              "at": [
+                2.2,
+                0
+              ],
+              "y": 7,
+              "fly": true
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "Then a horn blew",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "look",
+              "s": 3.2,
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s36"
+        },
+        {
+          "at": "Knights in silver",
+          "place": "street",
+          "cast": [
+            {
+              "who": "guard1",
+              "at": "front",
+              "face": "determined",
+              "do": "idle"
+            },
+            {
+              "who": "herald",
+              "at": "left",
+              "face": "determined",
+              "do": "idle"
+            },
+            {
+              "who": "guard2",
+              "at": "right",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "props": [
+            {
+              "kind": "banner",
+              "at": [
+                0,
+                -3
+              ],
+              "text": "BY ORDER OF THE KING"
+            }
+          ],
+          "id": "s37"
+        },
+        {
+          "at": "By royal order",
+          "place": "street",
+          "cast": [
+            {
+              "who": "herald",
+              "at": "center",
+              "face": "shout",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s38"
+        },
+        {
+          "at": "leaves by sunset",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shock",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "id": "s39"
+        },
+        {
+          "at": "Leave But I live here",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "cry",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "dusk",
+          "id": "s40"
+        },
+        {
+          "at": "Want part three",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "id": "s41"
+        },
+        {
+          "at": "Comment part three",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 3",
+              "sub": "SUNSET"
+            }
+          ],
+          "sky": "dusk",
+          "id": "s42"
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "parts": 3,
+      "story": {
+        "title": "In this town, every laugh at you makes you taller",
+        "rule": "In this town, every time someone laughs at you, you grow a little taller.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "tobia": {
+            "build": "round",
+            "shirt": "#f0ead8",
+            "front": "buttons",
+            "frontAcc": "#c9a227",
+            "pants": "#6b4a2b",
+            "shoes": "#3a2614",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#6b4a2b",
+            "hat": "chef",
+            "hatColor": "#ffffff",
+            "extras": [
+              "sash"
+            ]
+          },
+          "granny_pell": {
+            "build": "small",
+            "shirt": "#8a5a9a",
+            "front": "buttons",
+            "frontAcc": "#f2e2c2",
+            "pants": "#5a3a6a",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e8e8e8",
+            "extras": [
+              "sash"
+            ],
+            "faceStyle": {
+              "glasses": "#6a4a2a",
+              "blush": 1
+            }
+          },
+          "herald": {
+            "build": "adult",
+            "shirt": "#a3141e",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#e2b33c",
+            "shoes": "#3a2614",
+            "skin": "#f1c27d",
+            "hair": "curly",
+            "hairColor": "#3a2614",
+            "hat": "cap",
+            "hatColor": "#a3141e",
+            "extras": [
+              "mantle",
+              "sash"
+            ],
+            "capeColor": "#23395b"
+          },
+          "bard": {
+            "build": "adult",
+            "shirt": "#9b5cff",
+            "front": "suit",
+            "frontAcc": "#e8b030",
+            "pants": "#e8b030",
+            "shoes": "#3a2614",
+            "skin": "#f5d0b0",
+            "hair": "long",
+            "hairColor": "#e8b030",
+            "hat": "cap",
+            "hatColor": "#9b5cff",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#e8b030"
+          },
+          "bumble": {
+            "build": "adult",
+            "shirt": "#a9b1bd",
+            "front": "armor",
+            "frontAcc": "#a3141e",
+            "pants": "#8a929e",
+            "shoes": "#5a606a",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#a3141e"
+          },
+          "guard1": {
+            "build": "adult",
+            "shirt": "#8a929e",
+            "front": "armor",
+            "frontAcc": "#a3141e",
+            "pants": "#5a606a",
+            "shoes": "#3a3e46",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons"
+            ]
+          },
+          "guard2": {
+            "build": "adult",
+            "shirt": "#8a929e",
+            "front": "armor",
+            "frontAcc": "#a3141e",
+            "pants": "#5a606a",
+            "shoes": "#3a3e46",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons"
+            ]
+          }
+        },
+        "voices": {
+          "tobia": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": -5,
+            "pitch": -6
+          },
+          "granny_pell": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "herald": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-4Hz",
+            "rate": "+0%"
+          },
+          "bard": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "+4Hz",
+            "rate": "+6%"
+          }
+        },
+        "music": "fun",
+        "tail": 1.2,
+        "captionMerge": [],
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, the whole square laughed at me, and the King's knights gave the giant until sunset.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So I sat on the hill outside town, as big as a house, and very small inside.",
+            "mood": "hush"
+          },
+          {
+            "text": "Somebody climbed up the hill. Tiny steps. Granny Pell.",
+            "mood": "light"
+          },
+          {
+            "text": "You grow when they laugh at you.",
+            "mood": "light",
+            "speaker": "granny_pell"
+          },
+          {
+            "text": "Thanks. I noticed.",
+            "mood": "light",
+            "speaker": "me",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "But nobody told you the other half.",
+            "mood": "wonder",
+            "speaker": "granny_pell",
+            "emotion": "whisper"
+          },
+          {
+            "text": "When they laugh at you, you grow. When they laugh with you, you shrink. That's why she's so tiny. She was the funniest girl in town.",
+            "mood": "wonder"
+          },
+          {
+            "text": "And Sir Bumble? He was her husband. She made him laugh every night, so he could fit through the door.",
+            "mood": "love"
+          },
+          {
+            "text": "The sun was going down. The knights were climbing the hill. I had one minute.",
+            "mood": "trouble"
+          },
+          {
+            "text": "I ran back to the square, every step a small earthquake, and climbed onto the stage. Well, I sat on it. It broke.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Hello, town. Did you hear about my cake?",
+            "mood": "playful",
+            "speaker": "me",
+            "emotion": "excited"
+          },
+          {
+            "text": "I told them everything. The lace. The flight. The face full of cream. Then I did the fall again, on purpose, with a bow.",
+            "mood": "playful"
+          },
+          {
+            "text": "And they laughed. Not at me. With me.",
+            "mood": "love"
+          },
+          {
+            "text": "I shrank. Past the bell tower. Past the awning. Back to my own size, right as the knights reached the stage.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Where is the giant?",
+            "mood": "light",
+            "speaker": "herald",
+            "emotion": "surprised"
+          },
+          {
+            "text": "Which giant?",
+            "mood": "light",
+            "speaker": "me",
+            "emotion": "proud"
+          },
+          {
+            "text": "Now I do comedy every Friday night, to stay the right size. Granny Pell sits in the front row, and she still gets the cake.",
+            "mood": "playful"
+          },
+          {
+            "text": "Follow for more towns.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously in this town",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                0,
+                -8
+              ],
+              "face": "scared",
+              "do": "scared",
+              "s": 2.4
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "laugh",
+            "do": "laugh"
+          },
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "the King's knights",
+          "place": "street",
+          "cast": [
+            {
+              "who": "guard1",
+              "at": "front",
+              "face": "determined",
+              "do": "idle"
+            },
+            {
+              "who": "herald",
+              "at": "left",
+              "face": "shout",
+              "do": "point"
+            },
+            {
+              "who": "guard2",
+              "at": "right",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "until sunset",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "cry",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "look": "flashback",
+          "id": "s03"
+        },
+        {
+          "at": "So I sat on the hill",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "sit",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "sky": "dusk",
+          "id": "s04"
+        },
+        {
+          "at": "very small inside",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "sit",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "id": "s05"
+        },
+        {
+          "at": "Somebody climbed up",
+          "place": "field",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "left",
+              "face": "smile",
+              "do": "idle",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "follow"
+          },
+          "sky": "dusk",
+          "id": "s06"
+        },
+        {
+          "at": "Granny Pell",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                2.5,
+                -3
+              ],
+              "face": "meh",
+              "do": "sit",
+              "s": 3.2
+            },
+            {
+              "who": "granny_pell",
+              "at": [
+                -1.5,
+                1
+              ],
+              "face": "smile",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "id": "s07"
+        },
+        {
+          "at": "You grow when they laugh",
+          "place": "field",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "smug",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "dusk",
+          "id": "s08"
+        },
+        {
+          "at": "Thanks I noticed",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "sit",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "id": "s09"
+        },
+        {
+          "at": "But nobody told you",
+          "place": "field",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "smug",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "id": "s10"
+        },
+        {
+          "at": "When they laugh at you",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "laugh",
+              "do": "point",
+              "look": "folk2"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "grow",
+              "at": "grow",
+              "on": "folk2",
+              "amount": 1.2,
+              "dur": 0.5
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "When they laugh with you",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "laugh",
+              "do": "laugh"
+            },
+            {
+              "who": "folk3",
+              "at": "right",
+              "face": "laugh",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "shrink",
+              "at": "shrink",
+              "on": "folk3",
+              "amount": 0.8,
+              "dur": 0.5
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "That's why she's so tiny",
+          "place": "field",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "id": "s13"
+        },
+        {
+          "at": "the funniest girl in town",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "laugh",
+              "do": "dance"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "look": "flashback",
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "laugh",
+            "do": "laugh"
+          },
+          "id": "s14"
+        },
+        {
+          "at": "And Sir Bumble",
+          "place": "field",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "left",
+              "face": "laugh",
+              "do": "laugh",
+              "s": 2.4
+            },
+            {
+              "who": "granny_pell",
+              "at": "right",
+              "face": "love",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "look": "flashback",
+          "id": "s15"
+        },
+        {
+          "at": "He was her husband",
+          "place": "field",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "love",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "husband",
+              "on": "granny_pell"
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "so he could fit",
+          "place": "home",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "look": "flashback",
+          "id": "s17"
+        },
+        {
+          "at": "The sun was going down",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "sit",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "id": "s18"
+        },
+        {
+          "at": "The knights were climbing",
+          "place": "field",
+          "cast": [
+            {
+              "who": "guard1",
+              "at": "farLeft",
+              "face": "determined",
+              "do": "idle",
+              "to": "left",
+              "move": "walk"
+            },
+            {
+              "who": "guard2",
+              "at": "farRight",
+              "face": "determined",
+              "do": "idle",
+              "to": "right",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "dusk",
+          "id": "s19"
+        },
+        {
+          "at": "I had one minute",
+          "place": "field",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "fist",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "dusk",
+          "id": "s20"
+        },
+        {
+          "at": "I ran back to the square",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "idle",
+              "s": 3.2,
+              "to": "center",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low",
+            "move": "follow"
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "shake",
+              "at": "earthquake",
+              "amount": 0.5
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "climbed onto the stage",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                0,
+                -11
+              ],
+              "face": "proud",
+              "do": "idle",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "props": [
+            {
+              "kind": "stage",
+              "at": [
+                0,
+                -4
+              ],
+              "text": "HARVEST FAIR"
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "I sat on it",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                0,
+                -11
+              ],
+              "face": "sheepish",
+              "do": "sit",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "puff",
+              "at": "broke",
+              "on": "me",
+              "part": "feet",
+              "size": 2
+            }
+          ],
+          "sfx": [
+            {
+              "at": "broke",
+              "s": "crunch"
+            }
+          ],
+          "id": "s23"
+        },
+        {
+          "at": "Hello town",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "wave",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "id": "s24"
+        },
+        {
+          "at": "Did you hear about my cake",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "talk",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "dusk",
+          "id": "s25"
+        },
+        {
+          "at": "I told them everything",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "sky": "dusk",
+          "crowd": {
+            "n": 10,
+            "where": "around",
+            "face": "wow",
+            "do": "idle"
+          },
+          "id": "s26"
+        },
+        {
+          "at": "The lace",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "id": "s27"
+        },
+        {
+          "at": "The face full of cream",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "tongue",
+              "do": "talk",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "dusk",
+          "id": "s28"
+        },
+        {
+          "at": "Then I did the fall again",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "fall",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "shake",
+              "at": "fall",
+              "amount": 0.5
+            }
+          ],
+          "id": "s29"
+        },
+        {
+          "at": "with a bow",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "proud",
+              "do": "bow",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "id": "s30"
+        },
+        {
+          "at": "And they laughed",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "left",
+              "face": "laugh",
+              "do": "laugh"
+            },
+            {
+              "who": "folk4",
+              "at": "right",
+              "face": "laugh",
+              "do": "clap"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "dusk",
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "laugh",
+            "do": "clap"
+          },
+          "id": "s31"
+        },
+        {
+          "at": "Not at me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "id": "s32"
+        },
+        {
+          "at": "With me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "laugh",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "With",
+              "on": "me",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s33"
+        },
+        {
+          "at": "I shrank",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock",
+              "s": 3.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "shrink",
+              "at": "shrank",
+              "on": "me",
+              "amount": 0.6,
+              "dur": 0.8
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "Past the awning",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle",
+              "s": 1.6
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "shrink",
+              "at": "awning",
+              "on": "me",
+              "amount": 0.62,
+              "dur": 0.6
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "Back to my own size",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "size",
+              "on": "me",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s36"
+        },
+        {
+          "at": "right as the knights",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "do": "idle"
+            },
+            {
+              "who": "herald",
+              "at": "front",
+              "face": "determined",
+              "do": "idle"
+            },
+            {
+              "who": "guard1",
+              "at": "farRight",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "id": "s37"
+        },
+        {
+          "at": "Where is the giant",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "herald",
+              "at": "center",
+              "face": "gasp",
+              "do": "look",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "dusk",
+          "id": "s38"
+        },
+        {
+          "at": "Which giant",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "id": "s39"
+        },
+        {
+          "at": "Now I do comedy",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                0,
+                -4.5
+              ],
+              "face": "grin",
+              "do": "talk",
+              "y": 1.1
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "stage",
+              "at": [
+                0,
+                -4
+              ],
+              "text": "FRIDAY COMEDY"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "front",
+            "face": "laugh",
+            "do": "clap"
+          },
+          "id": "s40"
+        },
+        {
+          "at": "to stay the right size",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "proud",
+              "do": "bow"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "id": "s41"
+        },
+        {
+          "at": "Granny Pell sits in the front",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "laugh",
+              "do": "clap"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "id": "s42"
+        },
+        {
+          "at": "she still gets the cake",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "smug",
+              "do": "eat"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                1.6,
+                0.8
+              ]
+            }
+          ],
+          "id": "s43"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s44"
+        }
+      ]
+    }
+  ]
+}
