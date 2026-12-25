@@ -251,7 +251,7 @@
       else { g.add(T.mesh(T.rbox(1.1, 1.1, 1.1, 0.12, 2), M("#ffd23f", { e: "#ffb000", ei: 1.4, m: 0.4, r: 0.3 }), 0, 0, 0)); } } }
     const g = X._relic[f.kind || "book"] || X._relic.book; g.visible = true; g.position.set(P2[0], P2[1], P2[2]); g.rotation.y = t * 0.8; g.scale.setScalar(0.6 + 0.4 * k);
     T.FX.sprite("glow", P2, 3.4 * k * (0.9 + 0.1 * Math.sin(t * 8)), 0.9, 0, cc); T.FX.twinkle(t, P2, { n: 8, r: 1.3, h: 1.4, size: 0.3, seed: f.seed, op: k, color: cc });
-    light(P2, cc, 24 * k, 12); };
+    light(P2, cc, 24 * k * (f.light ?? 1), 12); };
   T.onFrame((c, ph) => { if (ph === "pre" && X._relic) for (const k in X._relic) X._relic[k].visible = false; });
   // Hoodie reads a rule: his glasses flash and the hidden line floats out in golden letters ("text")
   const ruleTexCache = {};
@@ -531,7 +531,7 @@
       const P = new THREE.Vector3(H[0], H[1] + 1.2, H[2]).addScaledVector(right, Math.sin(a) * R).add(new THREE.Vector3(0, Math.cos(a) * R * 0.7, 0)).addScaledVector(camR, 1.5 + ring);
       const m = quad(CIRC[i % 3], cc, [P.x, P.y, P.z], sz, k); m.quaternion.copy(T.cam.quaternion); m.rotateZ(t * (i % 2 ? 0.6 : -0.6));
       T.FX.sprite("glow", [P.x, P.y, P.z], sz * 0.55, k, 0, core); T.FX.sprite("star", [P.x, P.y, P.z], sz * 0.25, k * (0.6 + 0.4 * Math.sin(t * 9 + i)), t, "#ffffff"); }
-    light([H[0], H[1] + 2, H[2] - 1], core, 30, 20); c.post({ bloom: 1.0 }); };
+    light([H[0], H[1] + 2, H[2] - 1], core, 30 * (f.light ?? 1), 20); c.post({ bloom: 1.0 }); };
   // shield bubble around "on" with a circle under the feet
   X.fx.shield = ({ t, f, on, tp, light }) => { if (!on) return; const k = k01(t, f.t0, f.t0 + 0.3), P = tp(f.on, "feet", t), cc = f.color || "#8fd8ff";
     T.FX.dome(t, [P[0], P[1], P[2]], { r: 3.4 * (f.size || 1), k: 0.5 + 0.5 * k, color: cc, op: 1.4 });
