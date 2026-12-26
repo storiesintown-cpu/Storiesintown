@@ -1102,7 +1102,7 @@
     if (d.look === "flashback") c.post({ sepia: 0.85, grain: 0.05, vig: 0.42 });
     if (d.look === "inferno") c.post({ sat: 1.32, vig: 0.55, bloom: 1.0, grain: 0.03, tint: "#ffd2b4" });      // red sunset, burning
     if (d.look === "nightmagic") c.post({ sat: 1.25, vig: 0.5, bloom: 1.05, grain: 0.025, tint: "#c4d2ff" });   // blue night, glowing magic
-    if (d.look === "epic") c.post({ bars: 0.085, sat: 1.22, vig: 0.55, grain: 0.035, bloom: 0.9 });   // cinematic: bars, deep vignette, strong glow
+    if (d.look === "epic") c.post({ sat: 1.22, vig: 0.55, grain: 0.035, bloom: 0.9 });   // cinematic: deep vignette, strong glow (no black bars: the videos stay full 9:16)
     if (d.post) c.post(d.post);
     const fp = s.cast.length ? posAt(s.cast[0], c.T).p : A.toWorld(s.place, [0, 0]);
     c.focus(fp[0], fp[1], Math.min(60, Math.max(14, s.solved.d * 0.9)));
