@@ -1174,27 +1174,24 @@
         },
         {
           "at": "Guard school sent him",
-          "place": "classroom",
+          "place": "school",
           "cast": [
             {
               "who": "teacher",
-              "at": "board",
+              "at": "left",
               "face": "meh",
               "do": "talk",
               "look": "biscuit"
             },
             {
               "who": "biscuit",
-              "at": [
-                0,
-                4
-              ],
+              "at": "right",
               "face": "sleepy"
             }
           ],
           "cam": {
             "size": "medium",
-            "angle": -70
+            "angle": -30
           }
         },
         {
