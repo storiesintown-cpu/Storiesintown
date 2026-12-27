@@ -273,6 +273,12 @@
         1
       ],
       "discarded": false
+    },
+    "S0047": {
+      "published": [
+        1
+      ],
+      "discarded": false
     }
   },
   "pending": [
@@ -329,43 +335,28 @@
       "impacts": null,
       "batch": "2026-12-27",
       "publish_at": "2026-12-27T22:30:00+00:00"
-    },
-    {
-      "vid": "S0047_p1",
-      "story": "S0047",
-      "part": 1,
-      "seed": 0,
-      "message_id": 357,
-      "title": "In this town, every hiccup makes you float higher",
-      "created": "2026-12-27T05:47:39+00:00",
-      "clean": true,
-      "thumb_t": 5.8,
-      "impacts": null,
-      "batch": "2026-12-27",
-      "publish_at": "2026-12-27T10:50:00+00:00",
-      "reminded": true
     }
   ],
   "produced": {
-    "2026-12-13": 3,
+    "2026-12-14": 3,
     "2026-12-18": 3,
-    "2026-12-15": 3,
     "2026-12-27": 4,
+    "2026-12-20": 8,
+    "2026-12-12": 3,
+    "2026-12-24": 5,
     "2026-12-25": 3,
+    "2026-12-10": 4,
+    "2026-12-13": 3,
+    "2026-12-08": 2,
     "2026-12-19": 4,
     "2026-12-21": 3,
     "2026-12-11": 3,
-    "2026-12-20": 8,
-    "2026-12-16": 3,
-    "2026-12-17": 3,
     "2026-12-22": 3,
-    "2026-12-10": 4,
-    "2026-12-14": 3,
     "2026-12-23": 3,
-    "2026-12-12": 3,
-    "2026-12-08": 2,
-    "2026-12-24": 5,
-    "2026-12-09": 4
+    "2026-12-17": 3,
+    "2026-12-09": 4,
+    "2026-12-16": 3,
+    "2026-12-15": 3
   },
   "telegram_offset": 444748026,
   "log": [
@@ -2041,6 +2032,33 @@
       "t": "2026-12-27T10:42:00+00:00",
       "event": "rebooked",
       "why": "bookings lost by the state merge; first video moved to 11:50"
+    },
+    {
+      "t": "2026-12-27T10:55:12+00:00",
+      "event": "published",
+      "vid": "S0047_p1",
+      "res": {
+        "youtube": {
+          "id": "ML0yDbBgU2M",
+          "url": "https://youtube.com/shorts/ML0yDbBgU2M",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18670408954038317",
+          "url": "https://www.instagram.com/reel/DhcweuaO6vP/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "facebook": {
+          "id": "1148323938036889",
+          "url": "https://www.facebook.com/reel/1148323938036889",
+          "status": "ready"
+        }
+      }
     }
   ],
   "slot_runs": {
