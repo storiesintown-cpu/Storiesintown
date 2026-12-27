@@ -282,7 +282,8 @@
     },
     "S0048": {
       "published": [
-        1
+        1,
+        2
       ],
       "discarded": false
     }
@@ -301,21 +302,6 @@
       "impacts": null
     },
     {
-      "vid": "S0048_p2",
-      "story": "S0048",
-      "part": 2,
-      "seed": 0,
-      "message_id": 347,
-      "title": "At this academy, a candle decides your rank (Part 2/2)",
-      "created": "2026-12-27T05:18:13+00:00",
-      "clean": true,
-      "thumb_t": 5.55,
-      "impacts": null,
-      "batch": "2026-12-27",
-      "publish_at": "2026-12-27T19:30:00+00:00",
-      "reminded": true
-    },
-    {
       "vid": "S0049_p1",
       "story": "S0049",
       "part": 1,
@@ -331,25 +317,25 @@
     }
   ],
   "produced": {
-    "2026-12-09": 4,
-    "2026-12-21": 3,
-    "2026-12-08": 2,
-    "2026-12-13": 3,
-    "2026-12-19": 4,
-    "2026-12-15": 3,
-    "2026-12-23": 3,
-    "2026-12-27": 4,
-    "2026-12-24": 5,
-    "2026-12-12": 3,
-    "2026-12-11": 3,
-    "2026-12-20": 8,
-    "2026-12-10": 4,
     "2026-12-17": 3,
-    "2026-12-14": 3,
-    "2026-12-22": 3,
-    "2026-12-16": 3,
+    "2026-12-19": 4,
+    "2026-12-12": 3,
+    "2026-12-09": 4,
+    "2026-12-15": 3,
     "2026-12-18": 3,
-    "2026-12-25": 3
+    "2026-12-10": 4,
+    "2026-12-21": 3,
+    "2026-12-23": 3,
+    "2026-12-13": 3,
+    "2026-12-27": 4,
+    "2026-12-16": 3,
+    "2026-12-24": 5,
+    "2026-12-25": 3,
+    "2026-12-22": 3,
+    "2026-12-11": 3,
+    "2026-12-14": 3,
+    "2026-12-20": 8,
+    "2026-12-08": 2
   },
   "telegram_offset": 444748026,
   "log": [
@@ -2076,6 +2062,33 @@
         "facebook": {
           "id": "1168271989454347",
           "url": "https://www.facebook.com/reel/1168271989454347",
+          "status": "ready"
+        }
+      }
+    },
+    {
+      "t": "2026-12-27T19:35:49+00:00",
+      "event": "published",
+      "vid": "S0048_p2",
+      "res": {
+        "youtube": {
+          "id": "DUQRzF1ImmQ",
+          "url": "https://youtube.com/shorts/DUQRzF1ImmQ",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18137377489865118",
+          "url": "https://www.instagram.com/reel/DhdsE6GzGYK/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "facebook": {
+          "id": "1518267896937084",
+          "url": "https://www.facebook.com/reel/1518267896937084",
           "status": "ready"
         }
       }
