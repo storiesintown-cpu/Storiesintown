@@ -17,7 +17,8 @@ for src in (theirs.get("stories", {}), mine.get("stories", {})):
 out["stories"] = st
 done = {f"{sid}_p{n}" for sid, x in st.items() for n in x["published"]} | {f"{sid}_p{n}" for sid, x in st.items() if x["discarded"] for n in range(1, 9)}
 # a video that one side removed from the waiting list (published, discarded, redone) stays removed;
-# a new one that only this run added is kept; for the same video, the entry with more data wins
+# a new one that only this run added is kept; for the same video the fields are joined (this run's values win:
+# a booking time or a 'reminded' flag set here must not be lost)
 tv = {q["vid"]: q for q in theirs.get("pending", [])}; mv = {q["vid"]: q for q in mine.get("pending", [])}
 base = set()
 if len(sys.argv) > 4:
@@ -27,7 +28,10 @@ pend = []
 for vid in list(tv) + [v for v in mv if v not in tv]:
     if vid in done or (vid in base and (vid not in tv or vid not in mv)): continue
     a, b = tv.get(vid), mv.get(vid)
-    pend.append(a if b is None else b if a is None else (b if (b.get("message_id") and not a.get("message_id")) else a))
+    if a is None or b is None: pend.append(a or b); continue
+    m = {**a, **{k: v for k, v in b.items() if v is not None}}   # same video: keep every field, this run's values win
+    if a.get("message_id") and not b.get("message_id"): m["message_id"] = a["message_id"]
+    pend.append(m)
 out["pending"] = pend
 out["produced"] = {d: max(theirs.get("produced", {}).get(d, 0), mine.get("produced", {}).get(d, 0)) for d in set(theirs.get("produced", {})) | set(mine.get("produced", {}))}
 out["telegram_offset"] = max(theirs.get("telegram_offset", 0) or 0, mine.get("telegram_offset", 0) or 0)
