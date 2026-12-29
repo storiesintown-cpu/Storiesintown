@@ -318,6 +318,12 @@
         1
       ],
       "discarded": false
+    },
+    "S0054": {
+      "published": [
+        1
+      ],
+      "discarded": false
     }
   },
   "pending": [
@@ -345,44 +351,29 @@
       "thumb_t": 5.55,
       "impacts": null,
       "batch": "2026-12-29"
-    },
-    {
-      "vid": "S0054_p1",
-      "story": "S0054",
-      "part": 1,
-      "seed": 0,
-      "message_id": 423,
-      "title": "At this academy, late library books come for you (Part 1/2)",
-      "created": "2026-12-29T13:25:09+00:00",
-      "clean": true,
-      "thumb_t": 7.3,
-      "impacts": null,
-      "batch": "2026-12-29",
-      "publish_at": "2026-12-29T22:30:00+00:00",
-      "reminded": true
     }
   ],
   "produced": {
-    "2026-12-24": 5,
-    "2026-12-13": 3,
-    "2026-12-10": 4,
-    "2026-12-21": 3,
-    "2026-12-28": 4,
-    "2026-12-23": 3,
-    "2026-12-16": 3,
-    "2026-12-18": 3,
-    "2026-12-08": 2,
-    "2026-12-25": 3,
-    "2026-12-09": 4,
-    "2026-12-27": 4,
-    "2026-12-15": 3,
-    "2026-12-17": 3,
     "2026-12-11": 3,
+    "2026-12-18": 3,
     "2026-12-12": 3,
-    "2026-12-29": 4,
-    "2026-12-14": 3,
+    "2026-12-10": 4,
+    "2026-12-23": 3,
+    "2026-12-13": 3,
+    "2026-12-15": 3,
     "2026-12-22": 3,
+    "2026-12-29": 4,
+    "2026-12-28": 4,
+    "2026-12-21": 3,
+    "2026-12-14": 3,
+    "2026-12-25": 3,
+    "2026-12-08": 2,
     "2026-12-19": 4,
+    "2026-12-17": 3,
+    "2026-12-27": 4,
+    "2026-12-16": 3,
+    "2026-12-09": 4,
+    "2026-12-24": 5,
     "2026-12-20": 8
   },
   "telegram_offset": 444748027,
@@ -2371,6 +2362,33 @@
         "facebook": {
           "id": "1708744014371135",
           "url": "https://www.facebook.com/reel/1708744014371135",
+          "status": "ready"
+        }
+      }
+    },
+    {
+      "t": "2026-12-29T22:35:09+00:00",
+      "event": "published",
+      "vid": "S0054_p1",
+      "res": {
+        "youtube": {
+          "id": "JwsGfaYO1kY",
+          "url": "https://youtube.com/shorts/JwsGfaYO1kY",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18079343489593814",
+          "url": "https://www.instagram.com/reel/DhjKLfChWQI/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "facebook": {
+          "id": "1184045827813130",
+          "url": "https://www.facebook.com/reel/1184045827813130",
           "status": "ready"
         }
       }
