@@ -306,6 +306,12 @@
         3
       ],
       "discarded": false
+    },
+    "S0052": {
+      "published": [
+        1
+      ],
+      "discarded": false
     }
   },
   "pending": [
@@ -336,21 +342,6 @@
       "publish_at": "2026-12-29T19:30:00+00:00"
     },
     {
-      "vid": "S0052_p1",
-      "story": "S0052",
-      "part": 1,
-      "seed": 0,
-      "message_id": 412,
-      "title": "In these caves, never be the first to yawn",
-      "created": "2026-12-29T05:37:12+00:00",
-      "clean": true,
-      "thumb_t": 4.8,
-      "impacts": null,
-      "batch": "2026-12-29",
-      "publish_at": "2026-12-29T12:35:00+00:00",
-      "reminded": true
-    },
-    {
       "vid": "S0054_p2",
       "story": "S0054",
       "part": 2,
@@ -365,27 +356,27 @@
     }
   ],
   "produced": {
-    "2026-12-28": 4,
-    "2026-12-16": 3,
-    "2026-12-15": 3,
-    "2026-12-14": 3,
-    "2026-12-20": 8,
-    "2026-12-11": 3,
     "2026-12-21": 3,
-    "2026-12-08": 2,
-    "2026-12-29": 3,
+    "2026-12-18": 3,
+    "2026-12-16": 3,
+    "2026-12-22": 3,
+    "2026-12-20": 8,
+    "2026-12-15": 3,
+    "2026-12-17": 3,
+    "2026-12-25": 3,
     "2026-12-09": 4,
-    "2026-12-23": 3,
-    "2026-12-19": 4,
-    "2026-12-27": 4,
     "2026-12-10": 4,
     "2026-12-12": 3,
-    "2026-12-25": 3,
+    "2026-12-24": 5,
+    "2026-12-08": 2,
+    "2026-12-29": 3,
+    "2026-12-23": 3,
+    "2026-12-14": 3,
     "2026-12-13": 3,
-    "2026-12-17": 3,
-    "2026-12-18": 3,
-    "2026-12-22": 3,
-    "2026-12-24": 5
+    "2026-12-27": 4,
+    "2026-12-19": 4,
+    "2026-12-11": 3,
+    "2026-12-28": 4
   },
   "telegram_offset": 444748027,
   "log": [
@@ -2317,6 +2308,33 @@
       "t": "2026-12-29T12:28:00+00:00",
       "event": "rebooked",
       "why": "user's phone down: S0052 now, S0053 20:30, S0054_p1 23:30 after re-render"
+    },
+    {
+      "t": "2026-12-29T12:39:47+00:00",
+      "event": "published",
+      "vid": "S0052_p1",
+      "res": {
+        "youtube": {
+          "id": "L0pmIHbT-fk",
+          "url": "https://youtube.com/shorts/L0pmIHbT-fk",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18109443488395333",
+          "url": "https://www.instagram.com/reel/DhiGERKpkf-/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "facebook": {
+          "id": "1711500663796077",
+          "url": "https://www.facebook.com/reel/1711500663796077",
+          "status": "ready"
+        }
+      }
     }
   ],
   "slot_runs": {
