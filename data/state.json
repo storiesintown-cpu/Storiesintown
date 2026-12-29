@@ -312,6 +312,12 @@
         1
       ],
       "discarded": false
+    },
+    "S0053": {
+      "published": [
+        1
+      ],
+      "discarded": false
     }
   },
   "pending": [
@@ -326,21 +332,6 @@
       "clean": true,
       "thumb_t": 1.8,
       "impacts": null
-    },
-    {
-      "vid": "S0053_p1",
-      "story": "S0053",
-      "part": 1,
-      "seed": 0,
-      "message_id": 409,
-      "title": "In this town, bread only rises for someone you love",
-      "created": "2026-12-29T05:36:57+00:00",
-      "clean": true,
-      "thumb_t": 5.3,
-      "impacts": null,
-      "batch": "2026-12-29",
-      "publish_at": "2026-12-29T19:30:00+00:00",
-      "reminded": true
     },
     {
       "vid": "S0054_p2",
@@ -371,27 +362,27 @@
     }
   ],
   "produced": {
-    "2026-12-20": 8,
-    "2026-12-22": 3,
+    "2026-12-21": 3,
     "2026-12-15": 3,
     "2026-12-09": 4,
-    "2026-12-27": 4,
     "2026-12-12": 3,
-    "2026-12-28": 4,
-    "2026-12-10": 4,
-    "2026-12-24": 5,
     "2026-12-16": 3,
     "2026-12-11": 3,
     "2026-12-18": 3,
     "2026-12-29": 4,
     "2026-12-13": 3,
-    "2026-12-14": 3,
+    "2026-12-27": 4,
     "2026-12-23": 3,
+    "2026-12-22": 3,
     "2026-12-17": 3,
-    "2026-12-21": 3,
-    "2026-12-08": 2,
+    "2026-12-20": 8,
     "2026-12-19": 4,
-    "2026-12-25": 3
+    "2026-12-28": 4,
+    "2026-12-14": 3,
+    "2026-12-25": 3,
+    "2026-12-24": 5,
+    "2026-12-08": 2,
+    "2026-12-10": 4
   },
   "telegram_offset": 444748027,
   "log": [
@@ -2355,6 +2346,33 @@
       "t": "2026-12-29T13:25:09+00:00",
       "event": "produced",
       "vid": "S0054_p1"
+    },
+    {
+      "t": "2026-12-29T19:34:28+00:00",
+      "event": "published",
+      "vid": "S0053_p1",
+      "res": {
+        "youtube": {
+          "id": "qIRSo7IuenY",
+          "url": "https://youtube.com/shorts/qIRSo7IuenY",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18139707712679588",
+          "url": "https://www.instagram.com/reel/Dhi1ghnPre0/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "facebook": {
+          "id": "1708744014371135",
+          "url": "https://www.facebook.com/reel/1708744014371135",
+          "status": "ready"
+        }
+      }
     }
   ],
   "slot_runs": {
