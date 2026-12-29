@@ -435,6 +435,7 @@
     s.drawFrom = w(d.drawFrom, d.drawFromNth, "drawFrom");
     s.drawTo = d.drawTo ? w(d.drawTo, d.drawToNth, "drawTo") : s.end - 0.1;
     s.cam0 = parseCam(d.cam || (d.tpl === "paper" ? "top" : undefined));
+    if (!s.cam0.size) s.cam0.size = s.cam0.opener ? "wide" : "medium";   // an opening camera or a cam with no size: a sensible default instead of a failed render
     if (!SIZES[s.cam0.size]) throw new Error(`shot ${s.id}: unknown camera size "${s.cam0.size}" (sizes: ${Object.keys(SIZES).join(", ")})`);
   }
   A.build = build;
