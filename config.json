@@ -77,7 +77,11 @@
     "rest_days": [
       "2026-12-25",
       "2026-12-26"
-    ]
+    ],
+    "auto_book": [
+      "2026-12-30"
+    ],
+    "auto_book_after": "07:00"
   },
   "facebook": {
     "graph_version": "v25.0"

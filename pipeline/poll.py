@@ -201,8 +201,9 @@ def book_all(cb, st, day):
     items = [p for p in st.get("pending", []) if not p.get("publish_at") and p.get("batch") == day]
     items += [p for p in st.get("pending", []) if not p.get("publish_at") and p.get("batch") and p not in items]
     if not items:
-        telegram.answer(cb["id"], "Niente da prenotare: sono già tutti prenotati."); return
-    telegram.answer(cb["id"], "Prenoto…")
+        if cb: telegram.answer(cb["id"], "Niente da prenotare: sono già tutti prenotati.")
+        return
+    if cb: telegram.answer(cb["id"], "Prenoto…")
     lines = []
     for p in sorted(items, key=lambda p: (p["story"], p["part"])):   # story order, a series in its order
         t = schedule.book(p, st)
@@ -210,7 +211,7 @@ def book_all(cb, st, day):
         telegram.edit_caption(p["message_id"], f"✅ APPROVATO: esce {when(t)}\n{p['title']}")
         lines.append(f"• {when(t)} → {p['title']}")
     m = C.schedule_cfg().get("tiktok_reminder_min", 5)
-    telegram.send("📤 Prenotati:\n" + "\n".join(lines) + f"\n\nYouTube, Instagram, Facebook e Threads partono da soli. Per TikTok ti scrivo {m} minuti prima di ogni orario, con il video pronto.")
+    telegram.send(("🤖 Approvati in automatico" if not cb else "📤 Prenotati") + ":\n" + "\n".join(lines) + f"\n\nYouTube, Instagram, Facebook e Threads partono da soli. Per TikTok ti scrivo {m} minuti prima di ogni orario, con il video pronto.")
 
 def tiktok_reminder(item, st):
     """A few minutes before the publishing time: the finished video (with its music) and the TikTok text, to post by hand."""
@@ -231,6 +232,12 @@ def check_due():
     """Saga mode: TikTok reminders and publications whose time has come (called by the listener every minute or so)."""
     from . import schedule
     st = C.fresh_state()
+    # auto-approval (config schedule.auto_book: a list of dates, or true for every day): once the morning videos are
+    # all there (after auto_book_after, default 07:00), they are booked like "Pubblica tutto"
+    sc = C.schedule_cfg(); ab = sc.get("auto_book"); now = C.local_now(); day = now.strftime("%Y-%m-%d")
+    if (ab is True or (isinstance(ab, list) and day in ab)) and now.strftime("%H:%M") >= sc.get("auto_book_after", "07:00") \
+            and any(p.get("batch") == day and not p.get("publish_at") for p in st.get("pending", [])):
+        book_all(None, st, day); C.save_state(st); C.commit_state(); st = C.fresh_state()
     rem, pub = schedule.due(st)
     if not rem and not pub: return
     for it in rem:
