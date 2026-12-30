@@ -682,6 +682,43 @@
     "pitch": "-18Hz",
     "rate": "-12%"
    }
+  },
+  "murk": {
+   "name": "Old Mother Murk",
+   "class": "Swamp witch",
+   "rank": "?",
+   "who": "The swamp witch of the Mirewood: her goblins bring her whatever is shiny, warm or tasty; wanted Ember's egg for soup; turns people into toads; her own toad spell bounced off Hoodie's glasses and she is a toad until it wears off.",
+   "spec": {
+    "build": "tall",
+    "shirt": "#3a4a2a",
+    "front": "dress",
+    "frontAcc": "#9bff6a",
+    "pants": "#2a3a1a",
+    "shoes": "#1a1a10",
+    "skin": "#9aa86a",
+    "hair": "long",
+    "hairColor": "#2a2a2a",
+    "hat": "wizard",
+    "hatColor": "#2a3a1a",
+    "extras": [
+     "mantle"
+    ],
+    "capeColor": "#1a2a10"
+   },
+   "voice": {
+    "name": "en-US-AvaMultilingualNeural",
+    "pitch": "-14Hz",
+    "rate": "-10%",
+    "fx": "villain"
+   },
+   "powers": [
+    "green blast / beam #7bd84a",
+    "toad curse",
+    "summons the swamp slime",
+    "goblin servants"
+   ],
+   "element": "swamp",
+   "magic_color": "#7bd84a"
   }
  },
  "log": [
@@ -864,13 +901,43 @@
    "story": "S0066",
    "who": "granny_pell",
    "note": "knits by the window on full moons and pretends she is not listening"
+  },
+  {
+   "story": "S0067",
+   "who": "rook",
+   "note": "field exam: camped alone with the tallest gold banner; followed Hoodie after the stolen egg, set the wisps' bush on fire, lost a clash to Murk and was turned into a toad; banner fell, failed the exam (\"Don't tell anyone I was a toad.\")"
+  },
+  {
+   "story": "S0067",
+   "who": "blaze",
+   "note": "first on screen: Rook's chimera cub (s 0.4); its tiny roar split the giant swamp slime into ten little ones; sneezed at toad-Rook"
+  },
+  {
+   "story": "S0067",
+   "who": "pip",
+   "note": "Hoodie's field-exam partner (\"Small numbers. Big banner.\"); held their crooked stained banner alone all night with her eyes shut: the only banner standing at dawn, both passed"
+  },
+  {
+   "story": "S0067",
+   "who": "brann",
+   "note": "field exam night watch: swore he never sleeps on duty, snored all night, swore he watched the whole thing"
+  },
+  {
+   "story": "S0067",
+   "who": "ember",
+   "note": "the egg was stolen by Murk's goblins and put on her green fire; it would not burn (stolen things won't cook); back in Hoodie's bag it is warm, with a first tiny crack, and something purple blinked through it"
+  },
+  {
+   "story": "S0067",
+   "who": "murk",
+   "note": "introduced: Old Mother Murk, swamp witch of the Mirewood; turned Rook into a toad; her toad spell bounced off Hoodie's glasses and made her a toad"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 20,
+  "episodes_in_book": 21,
   "last_milestone": null,
   "shown": [
    {
@@ -932,6 +999,11 @@
     "story": "S0066",
     "thread": "the Seeing Lenses",
     "detail": "Through the crack in his left lens Hoodie sees, for one second, two pointy grey wolf ears on Tobia; he blinks, they are gone, and he decides he needs new glasses (the crack shows something too)."
+   },
+   {
+    "story": "S0067",
+    "thread": "Ember the dragon",
+    "detail": "Mother Murk says the purple egg hatches on the first snow; the egg will not burn in her fire, and after that night it has a first tiny crack with something purple blinking inside."
    }
   ],
   "open_threads": [
@@ -948,7 +1020,10 @@
    "the crack across Hoodie's left lens (Mira can't heal glass)",
    "Ironjaw's warm grey pebble in Hoodie's pocket",
    "the cracked lens showed wolf ears on Tobia for a second",
-   "Hoodie opens his door on full moons and gets honey bread from the Beast"
+   "Hoodie opens his door on full moons and gets honey bread from the Beast",
+   "the egg hatches on the first snow (Murk) and has a first crack",
+   "the half-read rule of the Mirewood: EVERY SPELL THAT HITS GLASS... (the end hidden by the crack)",
+   "Murk is a toad, for now"
   ],
   "note": "Read writer/saga.md. After each story append to 'shown' {story, thread, detail}; set last_milestone when one is reached; move book when its last milestone is done."
  },

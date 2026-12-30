@@ -1,0 +1,6701 @@
+{
+  "id": "S0067",
+  "engine": "kit",
+  "rule": "At this academy, the winter field exam is one night in the forest camp, and if your banner is still standing at dawn, you pass.",
+  "title": "At this academy, your banner must survive the night",
+  "description": "The field exam is one night in the forest camp: keep your banner standing until dawn. At midnight the goblins ignored every banner and stole my egg.",
+  "hashtags": [
+    "#fieldexam",
+    "#goblins",
+    "#swampwitch",
+    "#dragonegg",
+    "#magicschool",
+    "#fantasy"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 5,
+      "story": {
+        "title": "At this academy, your banner must survive the night",
+        "rule": "At this academy, the winter field exam is one night in the forest camp, and if your banner is still standing at dawn, you pass.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "pip": {
+            "build": "small",
+            "shirt": "#2e6a4a",
+            "front": "buttons",
+            "frontAcc": "#ffd23f",
+            "sleeves": "#2e6a4a",
+            "pants": "#2a1a4a",
+            "shoes": "#1a1a1a",
+            "skin": "#8d5524",
+            "hat": "wizard",
+            "hatColor": "#2e8b57",
+            "hatAcc": "#ffd23f",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#2a5a3a",
+            "robeAcc": "#ffd23f",
+            "hair": "pony",
+            "hairColor": "#2a1a10"
+          },
+          "rook": {
+            "build": "kid",
+            "shirt": "#c0392b",
+            "front": "star",
+            "frontAcc": "#ffd23f",
+            "pants": "#1a1a1a",
+            "shoes": "#c0392b",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#ffb000",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#8a1a10"
+          },
+          "brann": {
+            "build": "tall",
+            "shirt": "#c9d0da",
+            "front": "armor",
+            "frontAcc": "#e2b33c",
+            "sleeves": "#c9d0da",
+            "pants": "#8a929e",
+            "shoes": "#5a606a",
+            "gloves": "#a9b1bd",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#a0401a",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#23395b"
+          },
+          "murk": {
+            "build": "tall",
+            "shirt": "#3a4a2a",
+            "front": "dress",
+            "frontAcc": "#9bff6a",
+            "pants": "#2a3a1a",
+            "shoes": "#1a1a10",
+            "skin": "#9aa86a",
+            "hair": "long",
+            "hairColor": "#2a2a2a",
+            "hat": "wizard",
+            "hatColor": "#2a3a1a",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#1a2a10"
+          }
+        },
+        "voices": {
+          "pip": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "rook": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 8,
+            "pitch": 4
+          },
+          "brann": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 4,
+            "pitch": -6
+          },
+          "murk": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-14Hz",
+            "rate": "-10%",
+            "fx": "villain"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part two",
+            "PART 2"
+          ],
+          [
+            "eighty-two",
+            "82"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "At this academy, the winter field exam is one night in the forest camp, and if your banner is still standing at dawn, you pass.",
+            "mood": "night"
+          },
+          {
+            "text": "Wolves knock banners down. Wind knocks them down. Last year a bear took one home as a blanket.",
+            "mood": "playful"
+          },
+          {
+            "text": "Nobody from rank F has ever passed. Legend says one tried in the year of the long winter. They found his banner. Not him. He's fine. He just lives in the forest now.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So first-years train for weeks. Holding poles. Sleeping standing up. Glaring at bears.",
+            "mood": "playful"
+          },
+          {
+            "text": "And me? Rank F. My partner, Pip, power eighty-two. The two smallest numbers in the school.",
+            "mood": "light"
+          },
+          {
+            "text": "Small numbers. Big banner.",
+            "mood": "light",
+            "speaker": "pip",
+            "emotion": "proud"
+          },
+          {
+            "text": "I also brought my purple egg. It goes ice cold if I leave it alone, so it sleeps in my bag.",
+            "mood": "light"
+          },
+          {
+            "text": "Captain Brann was on night watch. He promised he would not sleep.",
+            "mood": "light"
+          },
+          {
+            "text": "I never sleep on duty. Never.",
+            "mood": "light",
+            "speaker": "brann",
+            "emotion": "proud"
+          },
+          {
+            "text": "Rook camped alone, with his new chimera cub, Blaze, and the tallest banner in camp.",
+            "mood": "light"
+          },
+          {
+            "text": "Mine has gold thread. Yours has a stain.",
+            "mood": "light",
+            "speaker": "rook",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Pip and I raised ours first. It was crooked, but it stood. Brann even clapped.",
+            "mood": "light"
+          },
+          {
+            "text": "Midnight. Brann was snoring. And little green shapes came out of the trees.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "Goblins. Six of them, with sacks. They ran past Rook's banner. They ran past ours.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Then one of them looked straight at my bag.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Hey! That's mine!",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "shout"
+          },
+          {
+            "text": "Too late. The goblin grabbed the egg, and the whole gang ran into the forest.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "camp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "opener": "hero"
+          },
+          "id": "s01"
+        },
+        {
+          "at": "one night in the forest camp",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "left",
+              "face": "worried",
+              "do": "idle"
+            },
+            {
+              "who": "folk1",
+              "at": "right",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "id": "s02"
+        },
+        {
+          "at": "if your banner is still standing",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "left",
+              "face": "proud",
+              "do": "hips",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "rb",
+              "kind": "banner",
+              "text": "FIRST YEARS",
+              "w": 6,
+              "h": 7,
+              "color": "#8a1a10",
+              "at": [
+                3,
+                -1
+              ]
+            }
+          ],
+          "id": "s03"
+        },
+        {
+          "at": "you pass",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "center",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "hud": [
+            {
+              "type": "stamp",
+              "text": "PASS",
+              "color": "#2ec27e",
+              "at": "pass"
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "Wolves knock banners down",
+          "place": "camp",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "wolf",
+              "at": [
+                0,
+                -2
+              ],
+              "run": true
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "Wind knocks them down",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "tornado",
+              "at": "Wind",
+              "on": "folk3"
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "a bear took one home",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "sad",
+              "do": "cry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s07"
+        },
+        {
+          "at": "as a blanket",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s08"
+        },
+        {
+          "at": "Nobody from rank F",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "center",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "label",
+              "at": "rank F",
+              "on": "folk5",
+              "text": "RANK F"
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "the year of the long winter",
+          "place": "ice",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "look": "flashback",
+          "id": "s10"
+        },
+        {
+          "at": "They found his banner",
+          "place": "camp",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "id": "ours",
+              "kind": "banner",
+              "text": "RANK F",
+              "w": 5,
+              "h": 5,
+              "color": "#1b3f8e",
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "Not him",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "look": "flashback",
+          "id": "s12"
+        },
+        {
+          "at": "He's fine",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "center",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s13"
+        },
+        {
+          "at": "He just lives in the forest now",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "center",
+              "face": "grin",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "owl",
+              "at": [
+                2.4,
+                0.5
+              ]
+            }
+          ],
+          "id": "s14"
+        },
+        {
+          "at": "So first-years train",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "determined",
+              "do": "hold"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "determined",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "stick",
+              "hold": "folk1"
+            },
+            {
+              "kind": "stick",
+              "hold": "folk2"
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "Sleeping standing up",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "sleepy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "Sleeping",
+              "on": "folk3"
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "Glaring at bears",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "angry",
+              "do": "angry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s17"
+        },
+        {
+          "at": "And me Rank F",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "Rank F",
+              "on": "me",
+              "text": "RANK F"
+            }
+          ],
+          "id": "s18"
+        },
+        {
+          "at": "My partner Pip",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "staff",
+              "style": "candy",
+              "hold": "pip"
+            }
+          ],
+          "hud": [
+            {
+              "type": "counter",
+              "from": 0,
+              "to": 82,
+              "label": "MAGIC POWER",
+              "at": "power"
+            }
+          ],
+          "id": "s19"
+        },
+        {
+          "at": "The two smallest numbers",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "meh",
+              "do": "idle"
+            },
+            {
+              "who": "pip",
+              "at": "right",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s20"
+        },
+        {
+          "at": "Small numbers Big banner",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "proud",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "height": "low"
+          },
+          "id": "s21"
+        },
+        {
+          "at": "I also brought my purple egg",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "love",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "hold": "me"
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "It goes ice cold",
+          "place": "camp",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "on": "prop:egg"
+          },
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                0,
+                0
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "cold",
+              "on": "prop:egg",
+              "color": "#7fd8ff"
+            }
+          ],
+          "id": "s23"
+        },
+        {
+          "at": "it sleeps in my bag",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s24"
+        },
+        {
+          "at": "Captain Brann was on night watch",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "brann",
+              "hand": "L"
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "I never sleep on duty",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "proud",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s26"
+        },
+        {
+          "at": "Rook camped alone",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "left",
+              "face": "smug",
+              "do": "hips",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "blz",
+              "kind": "chimera",
+              "s": 0.4,
+              "at": [
+                2.6,
+                0.5
+              ]
+            },
+            {
+              "id": "rb",
+              "kind": "banner",
+              "text": "ROOK",
+              "w": 6,
+              "h": 7,
+              "color": "#8a1a10",
+              "at": [
+                0,
+                -4
+              ]
+            }
+          ],
+          "id": "s27"
+        },
+        {
+          "at": "his new chimera cub Blaze",
+          "place": "camp",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": "prop:blz"
+          },
+          "props": [
+            {
+              "id": "blz",
+              "kind": "chimera",
+              "s": 0.4,
+              "at": [
+                0,
+                0
+              ],
+              "roar": true
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "the tallest banner in camp",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "smug",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "rb",
+              "kind": "banner",
+              "text": "ROOK",
+              "w": 6,
+              "h": 9,
+              "color": "#8a1a10",
+              "at": [
+                0,
+                -4
+              ]
+            }
+          ],
+          "id": "s29"
+        },
+        {
+          "at": "Mine has gold thread",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "smug",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s30"
+        },
+        {
+          "at": "Yours has a stain",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s31"
+        },
+        {
+          "at": "Pip and I raised ours first",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "carry"
+            },
+            {
+              "who": "pip",
+              "at": "right",
+              "face": "determined",
+              "do": "carry"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "props": [
+            {
+              "id": "ours",
+              "kind": "banner",
+              "text": "PIP + HOODIE",
+              "w": 5,
+              "h": 5,
+              "color": "#1b3f8e",
+              "at": [
+                0,
+                -3
+              ]
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "It was crooked but it stood",
+          "place": "camp",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 25,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "ours",
+              "kind": "banner",
+              "text": "PIP + HOODIE",
+              "w": 5,
+              "h": 5,
+              "color": "#1b3f8e",
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "stood",
+              "on": "prop:ours"
+            }
+          ],
+          "id": "s33"
+        },
+        {
+          "at": "Brann even clapped",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "happy",
+              "do": "clap"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s34"
+        },
+        {
+          "at": "Midnight Brann was snoring",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "sleepy",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "snoring",
+              "on": "brann"
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "little green shapes came out",
+          "place": "camp",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "props": [
+            {
+              "id": "g1",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                -4,
+                -10
+              ],
+              "run": true
+            },
+            {
+              "id": "g2",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                3,
+                -12
+              ],
+              "run": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "green",
+              "on": "prop:g1",
+              "color": "#7bd84a"
+            }
+          ],
+          "id": "s36"
+        },
+        {
+          "at": "Goblins Six of them",
+          "place": "camp",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "g1",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                -2,
+                -2
+              ]
+            },
+            {
+              "id": "g2",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                2,
+                -3
+              ]
+            },
+            {
+              "id": "g3",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                0,
+                -6
+              ]
+            }
+          ],
+          "id": "s37"
+        },
+        {
+          "at": "They ran past Rook's banner",
+          "place": "camp",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "rb",
+              "kind": "banner",
+              "text": "ROOK",
+              "w": 6,
+              "h": 7,
+              "color": "#8a1a10",
+              "at": [
+                0,
+                -6
+              ]
+            },
+            {
+              "id": "g1",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                -3,
+                -2
+              ],
+              "run": true
+            },
+            {
+              "id": "g2",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                3,
+                -1
+              ],
+              "run": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ran",
+              "on": "prop:g1"
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "They ran past ours",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "scared",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "props": [
+            {
+              "id": "ours",
+              "kind": "banner",
+              "text": "PIP + HOODIE",
+              "w": 5,
+              "h": 5,
+              "color": "#1b3f8e",
+              "at": [
+                0,
+                -4
+              ]
+            },
+            {
+              "id": "g3",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                3.5,
+                0
+              ],
+              "run": true
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "Then one of them looked",
+          "place": "camp",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": "prop:g1"
+          },
+          "props": [
+            {
+              "id": "g1",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "looked",
+              "on": "prop:g1",
+              "part": "face",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s40"
+        },
+        {
+          "at": "straight at my bag",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s41"
+        },
+        {
+          "at": "Hey That's mine",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "shout",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s42"
+        },
+        {
+          "at": "The goblin grabbed the egg",
+          "place": "camp",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "props": [
+            {
+              "id": "g1",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                0,
+                0
+              ],
+              "run": true
+            },
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                0,
+                0.6
+              ],
+              "y": 2
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "grabbed",
+              "on": "prop:g1"
+            }
+          ],
+          "id": "s43"
+        },
+        {
+          "at": "the whole gang ran into the forest",
+          "place": "forest",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "g1",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                -2,
+                -8
+              ],
+              "run": true
+            },
+            {
+              "id": "g2",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                2,
+                -10
+              ],
+              "run": true
+            },
+            {
+              "id": "g3",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                0,
+                -14
+              ],
+              "run": true
+            }
+          ],
+          "whoosh": true,
+          "id": "s44"
+        },
+        {
+          "at": "Want part two",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s45"
+        },
+        {
+          "at": "Comment part two",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 2",
+              "sub": "THE GOBLINS"
+            }
+          ],
+          "id": "s46"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 5,
+      "story": {
+        "title": "At this academy, your banner must survive the night",
+        "rule": "At this academy, the winter field exam is one night in the forest camp, and if your banner is still standing at dawn, you pass.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "pip": {
+            "build": "small",
+            "shirt": "#2e6a4a",
+            "front": "buttons",
+            "frontAcc": "#ffd23f",
+            "sleeves": "#2e6a4a",
+            "pants": "#2a1a4a",
+            "shoes": "#1a1a1a",
+            "skin": "#8d5524",
+            "hat": "wizard",
+            "hatColor": "#2e8b57",
+            "hatAcc": "#ffd23f",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#2a5a3a",
+            "robeAcc": "#ffd23f",
+            "hair": "pony",
+            "hairColor": "#2a1a10"
+          },
+          "rook": {
+            "build": "kid",
+            "shirt": "#c0392b",
+            "front": "star",
+            "frontAcc": "#ffd23f",
+            "pants": "#1a1a1a",
+            "shoes": "#c0392b",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#ffb000",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#8a1a10"
+          },
+          "brann": {
+            "build": "tall",
+            "shirt": "#c9d0da",
+            "front": "armor",
+            "frontAcc": "#e2b33c",
+            "sleeves": "#c9d0da",
+            "pants": "#8a929e",
+            "shoes": "#5a606a",
+            "gloves": "#a9b1bd",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#a0401a",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#23395b"
+          },
+          "murk": {
+            "build": "tall",
+            "shirt": "#3a4a2a",
+            "front": "dress",
+            "frontAcc": "#9bff6a",
+            "pants": "#2a3a1a",
+            "shoes": "#1a1a10",
+            "skin": "#9aa86a",
+            "hair": "long",
+            "hairColor": "#2a2a2a",
+            "hat": "wizard",
+            "hatColor": "#2a3a1a",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#1a2a10"
+          }
+        },
+        "voices": {
+          "pip": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "rook": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 8,
+            "pitch": 4
+          },
+          "brann": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 4,
+            "pitch": -6
+          },
+          "murk": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-14Hz",
+            "rate": "-10%",
+            "fx": "villain"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part three",
+            "PART 3"
+          ],
+          [
+            "eighty-two",
+            "82"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "Previously, at this academy, goblins ran into our field-exam camp at midnight and stole my purple egg.",
+            "mood": "flashback"
+          },
+          {
+            "text": "Brann was still snoring. Our banner was still standing. And the rule is the rule: leave your banner, and it might fall.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Go. I'll hold it.",
+            "mood": "trouble",
+            "speaker": "pip",
+            "emotion": "proud"
+          },
+          {
+            "text": "Pip is the size of a chair. The banner is the size of a tree. She grabbed it with both hands.",
+            "mood": "light"
+          },
+          {
+            "text": "I ran into the forest. Two steps later, I heard footsteps behind me. Rook. And Blaze.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "If anyone gets a dragon, it's me.",
+            "mood": "sneaky",
+            "speaker": "rook",
+            "emotion": "angry"
+          },
+          {
+            "text": "It's an egg. And it's mine.",
+            "mood": "sneaky",
+            "speaker": "me",
+            "emotion": "angry"
+          },
+          {
+            "text": "The goblins were fast. Every time we got close, they split up and laughed from three trees at once.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Then the wisps came. Little lights that float in front of you and say this way. They are always lying.",
+            "mood": "night"
+          },
+          {
+            "text": "We followed one. Then another. Then we were lost.",
+            "mood": "night"
+          },
+          {
+            "text": "Rook lost his temper and set a bush on fire. All the wisps ran away screaming. Honestly, it helped.",
+            "mood": "chaos"
+          },
+          {
+            "text": "In the light I saw the goblins' trail, and something on the ground: their sack, torn open. Empty.",
+            "mood": "trouble"
+          },
+          {
+            "text": "They gave it to someone.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "scared"
+          },
+          {
+            "text": "Green footprints led down the hill, past the dead trees, into the fog of the Mirewood.",
+            "mood": "night"
+          },
+          {
+            "text": "Nobody goes into the Mirewood at night. Except for one person, who lives there.",
+            "mood": "night"
+          },
+          {
+            "text": "Far away, in a crooked hut, a green fire was burning. And someone was humming a cooking song.",
+            "mood": "hush"
+          },
+          {
+            "text": "Want part three? Comment part three!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously at this academy",
+          "place": "camp",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "id": "g1",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                0,
+                -2
+              ],
+              "run": true
+            },
+            {
+              "id": "g2",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                3,
+                -4
+              ],
+              "run": true
+            }
+          ],
+          "id": "s01"
+        },
+        {
+          "at": "stole my purple egg",
+          "place": "camp",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "id": "g1",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                0,
+                0
+              ],
+              "run": true
+            },
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                0,
+                0.6
+              ],
+              "y": 2
+            }
+          ],
+          "id": "s02"
+        },
+        {
+          "at": "Brann was still snoring",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "sleepy",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "snoring",
+              "on": "brann"
+            }
+          ],
+          "id": "s03"
+        },
+        {
+          "at": "Our banner was still standing",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "left",
+              "face": "worried",
+              "do": "idle",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "ours",
+              "kind": "banner",
+              "text": "PIP + HOODIE",
+              "w": 5,
+              "h": 5,
+              "color": "#1b3f8e",
+              "at": [
+                2.5,
+                -2
+              ]
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "leave your banner",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s05"
+        },
+        {
+          "at": "Go I'll hold it",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s06"
+        },
+        {
+          "at": "Pip is the size of a chair",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "left",
+              "face": "determined",
+              "do": "idle",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "ours",
+              "kind": "banner",
+              "text": "PIP + HOODIE",
+              "w": 5,
+              "h": 5,
+              "color": "#1b3f8e",
+              "at": [
+                2.5,
+                -1
+              ]
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "The banner is the size of a tree",
+          "place": "camp",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "ours",
+              "kind": "banner",
+              "text": "PIP + HOODIE",
+              "w": 5,
+              "h": 8,
+              "color": "#1b3f8e",
+              "at": [
+                0,
+                -2
+              ]
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "She grabbed it with both hands",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "determined",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "ours",
+              "kind": "banner",
+              "text": "PIP + HOODIE",
+              "w": 5,
+              "h": 5,
+              "color": "#1b3f8e",
+              "at": [
+                0,
+                -1.5
+              ]
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "I ran into the forest",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "idle",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "follow"
+          },
+          "id": "s10"
+        },
+        {
+          "at": "I heard footsteps behind me",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s11"
+        },
+        {
+          "at": "Rook And Blaze",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "left",
+              "face": "angry",
+              "do": "hips",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "blz",
+              "kind": "chimera",
+              "s": 0.4,
+              "at": [
+                2.5,
+                0.5
+              ],
+              "run": true
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "If anyone gets a dragon",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "angry",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s13"
+        },
+        {
+          "at": "It's an egg",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s14"
+        },
+        {
+          "at": "The goblins were fast",
+          "place": "forest",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "g1",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                -3,
+                -8
+              ],
+              "run": true
+            },
+            {
+              "id": "g2",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                3,
+                -10
+              ],
+              "run": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "fast",
+              "on": "prop:g1"
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "they split up",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "look",
+              "look": "right"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "angry",
+              "do": "look",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "id": "s16"
+        },
+        {
+          "at": "laughed from three trees at once",
+          "place": "forest",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "g1",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                -5,
+                -6
+              ],
+              "y": 4
+            },
+            {
+              "id": "g2",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                0,
+                -8
+              ],
+              "y": 5
+            },
+            {
+              "id": "g3",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                5,
+                -6
+              ],
+              "y": 4
+            }
+          ],
+          "sfx": [
+            {
+              "at": "laughed",
+              "s": "crowd",
+              "gain": -12
+            }
+          ],
+          "id": "s17"
+        },
+        {
+          "at": "Then the wisps came",
+          "place": "forest",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "w1",
+              "kind": "wisp",
+              "at": [
+                -2,
+                -2
+              ],
+              "y": 2,
+              "color": "#7fd8ff"
+            },
+            {
+              "id": "w2",
+              "kind": "wisp",
+              "at": [
+                2,
+                -3
+              ],
+              "y": 3,
+              "color": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "air",
+              "kind": "fireflies"
+            }
+          ],
+          "id": "s18"
+        },
+        {
+          "at": "say this way",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "wow",
+              "do": "point",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "w1",
+              "kind": "wisp",
+              "at": [
+                2.5,
+                0
+              ],
+              "y": 3,
+              "color": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "this way",
+              "on": "prop:w1",
+              "text": "THIS WAY!"
+            }
+          ],
+          "id": "s19"
+        },
+        {
+          "at": "They are always lying",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s20"
+        },
+        {
+          "at": "We followed one",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "worried",
+              "do": "idle",
+              "move": "walk"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "id": "s21"
+        },
+        {
+          "at": "Then we were lost",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "shrug"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "angry",
+              "do": "angry"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "high"
+          },
+          "id": "s22"
+        },
+        {
+          "at": "Rook lost his temper",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "shout",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "orb",
+              "at": "temper",
+              "on": "rook",
+              "color": "#ff5a1f"
+            }
+          ],
+          "id": "s23"
+        },
+        {
+          "at": "set a bush on fire",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "left",
+              "face": "angry",
+              "do": "cast",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "bush",
+              "kind": "tree",
+              "at": [
+                3,
+                -1
+              ],
+              "s": 0.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "prop:bush"
+            }
+          ],
+          "id": "s24"
+        },
+        {
+          "at": "All the wisps ran away screaming",
+          "place": "forest",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "w1",
+              "kind": "wisp",
+              "at": [
+                -2,
+                -2
+              ],
+              "y": 2,
+              "color": "#7fd8ff"
+            },
+            {
+              "id": "w2",
+              "kind": "wisp",
+              "at": [
+                2,
+                -3
+              ],
+              "y": 3,
+              "color": "#7fd8ff"
+            }
+          ],
+          "fx": [
+            {
+              "type": "vanish",
+              "at": "screaming",
+              "on": "prop:w1"
+            },
+            {
+              "type": "vanish",
+              "at": "screaming",
+              "on": "prop:w2"
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "Honestly it helped",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s26"
+        },
+        {
+          "at": "In the light I saw",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "look",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "height": "high"
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": [
+                3,
+                0,
+                -2
+              ]
+            }
+          ],
+          "id": "s27"
+        },
+        {
+          "at": "their sack torn open",
+          "place": "forest",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "on": "prop:sk"
+          },
+          "props": [
+            {
+              "id": "sk",
+              "kind": "bag",
+              "text": "",
+              "at": [
+                0,
+                0
+              ],
+              "key": true
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "Empty",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s29"
+        },
+        {
+          "at": "They gave it to someone",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s30"
+        },
+        {
+          "at": "Green footprints led down the hill",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "point",
+              "look": "away"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "worried",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "high"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Green",
+              "on": [
+                0,
+                0.1,
+                -3
+              ],
+              "color": "#7bd84a"
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "past the dead trees",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "id": "s32"
+        },
+        {
+          "at": "into the fog of the Mirewood",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "sneak"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "worried",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "whoosh": true,
+          "id": "s33"
+        },
+        {
+          "at": "Nobody goes into the Mirewood",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "w3",
+              "kind": "wisp",
+              "at": [
+                0,
+                -4
+              ],
+              "y": 2,
+              "color": "#7bd84a"
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "Except for one person",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "look",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s35"
+        },
+        {
+          "at": "who lives there",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "scared",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s36"
+        },
+        {
+          "at": "Far away in a crooked hut",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "lens": "tele"
+          },
+          "id": "s37"
+        },
+        {
+          "at": "a green fire was burning",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": [
+                0,
+                0,
+                -4
+              ],
+              "color": "#7bd84a",
+              "size": 2
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "someone was humming",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": [
+                0,
+                -4
+              ],
+              "face": "evil",
+              "do": "talk",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "notes",
+              "at": "humming",
+              "on": "murk"
+            }
+          ],
+          "whoosh": true,
+          "id": "s39"
+        },
+        {
+          "at": "a cooking song",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s40"
+        },
+        {
+          "at": "Want part three",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s41"
+        },
+        {
+          "at": "Comment part three",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 3",
+              "sub": "THE MIREWOOD"
+            }
+          ],
+          "id": "s42"
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "parts": 5,
+      "story": {
+        "title": "At this academy, your banner must survive the night",
+        "rule": "At this academy, the winter field exam is one night in the forest camp, and if your banner is still standing at dawn, you pass.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "pip": {
+            "build": "small",
+            "shirt": "#2e6a4a",
+            "front": "buttons",
+            "frontAcc": "#ffd23f",
+            "sleeves": "#2e6a4a",
+            "pants": "#2a1a4a",
+            "shoes": "#1a1a1a",
+            "skin": "#8d5524",
+            "hat": "wizard",
+            "hatColor": "#2e8b57",
+            "hatAcc": "#ffd23f",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#2a5a3a",
+            "robeAcc": "#ffd23f",
+            "hair": "pony",
+            "hairColor": "#2a1a10"
+          },
+          "rook": {
+            "build": "kid",
+            "shirt": "#c0392b",
+            "front": "star",
+            "frontAcc": "#ffd23f",
+            "pants": "#1a1a1a",
+            "shoes": "#c0392b",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#ffb000",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#8a1a10"
+          },
+          "brann": {
+            "build": "tall",
+            "shirt": "#c9d0da",
+            "front": "armor",
+            "frontAcc": "#e2b33c",
+            "sleeves": "#c9d0da",
+            "pants": "#8a929e",
+            "shoes": "#5a606a",
+            "gloves": "#a9b1bd",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#a0401a",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#23395b"
+          },
+          "murk": {
+            "build": "tall",
+            "shirt": "#3a4a2a",
+            "front": "dress",
+            "frontAcc": "#9bff6a",
+            "pants": "#2a3a1a",
+            "shoes": "#1a1a10",
+            "skin": "#9aa86a",
+            "hair": "long",
+            "hairColor": "#2a2a2a",
+            "hat": "wizard",
+            "hatColor": "#2a3a1a",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#1a2a10"
+          }
+        },
+        "voices": {
+          "pip": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "rook": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 8,
+            "pitch": 4
+          },
+          "brann": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 4,
+            "pitch": -6
+          },
+          "murk": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-14Hz",
+            "rate": "-10%",
+            "fx": "villain"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part four",
+            "PART 4"
+          ],
+          [
+            "eighty-two",
+            "82"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "Previously, at this academy, the goblins gave my egg to someone in the Mirewood, where a green fire was burning.",
+            "mood": "flashback"
+          },
+          {
+            "text": "The swamp was all fog and mud. Slimes bubbled under the water. Rook stepped on one. It said hello.",
+            "mood": "night"
+          },
+          {
+            "text": "Outside the hut, on a green fire, was my egg. And next to it, a tall woman stirring the air with a ladle.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Ah. The owner. Late for dinner.",
+            "mood": "trouble",
+            "speaker": "murk",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Old Mother Murk, the swamp witch. Her goblins bring her whatever is shiny, warm, or tasty. My egg is all three.",
+            "mood": "trouble"
+          },
+          {
+            "text": "This one hatches on the first snow. Unless it's soup first.",
+            "mood": "trouble",
+            "speaker": "murk",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Give it back. Please.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "She laughed. Then she tapped the mud with her ladle, and the whole swamp stood up.",
+            "mood": "chaos"
+          },
+          {
+            "text": "A slime as big as a house. Green, wobbly, with my reflection in it.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Finally, something I can burn.",
+            "mood": "chaos",
+            "speaker": "rook",
+            "emotion": "excited"
+          },
+          {
+            "text": "Rook threw fire. The slime swallowed it. Rook threw more. The slime got bigger.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Then Blaze, the smallest chimera alive, ran right up to it and roared.",
+            "mood": "chaos"
+          },
+          {
+            "text": "It was a tiny roar. But the slime had never been roared at. It shook, it split, and it melted into ten little slimes that hopped away.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Rook looked so proud he forgot to be rude.",
+            "mood": "light"
+          },
+          {
+            "text": "Murk stopped laughing. She picked up my egg and held it over the fire.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Then we'll cook it now.",
+            "mood": "trouble",
+            "speaker": "murk",
+            "emotion": "creepy"
+          },
+          {
+            "text": "Want part four? Comment part four!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously at this academy",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "point",
+              "look": "away"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "a green fire was burning",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "fire",
+              "on": [
+                0,
+                0,
+                -4
+              ],
+              "color": "#7bd84a",
+              "size": 2
+            }
+          ],
+          "id": "s02"
+        },
+        {
+          "at": "The swamp was all fog",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "sneak"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "meh",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "id": "s03"
+        },
+        {
+          "at": "Slimes bubbled",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "high"
+          },
+          "props": [
+            {
+              "id": "s1",
+              "kind": "slime",
+              "color": "#4a9a3a",
+              "at": [
+                -2,
+                0
+              ],
+              "hop": true
+            },
+            {
+              "id": "s2",
+              "kind": "slime",
+              "color": "#6bd16b",
+              "at": [
+                2,
+                -1
+              ],
+              "hop": true
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "Rook stepped on one",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "props": [
+            {
+              "id": "s1",
+              "kind": "slime",
+              "color": "#4a9a3a",
+              "at": [
+                2.4,
+                0.6
+              ],
+              "s": 0.6
+            }
+          ],
+          "sfx": [
+            {
+              "at": "stepped",
+              "s": "squeak"
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "It said hello",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": "prop:s1"
+          },
+          "props": [
+            {
+              "id": "s1",
+              "kind": "slime",
+              "color": "#4a9a3a",
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "hello",
+              "on": "prop:s1",
+              "text": "HELLO"
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "Outside the hut",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                0,
+                0
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": [
+                0,
+                0,
+                0
+              ],
+              "color": "#7bd84a",
+              "size": 1.5
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "was my egg",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "on": "prop:egg"
+          },
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                0,
+                0
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "egg",
+              "on": "prop:egg",
+              "color": "#9b5cff"
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "a tall woman stirring",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "smug",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "kind": "stick",
+              "hold": "murk"
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "Ah The owner",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "evil",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s10"
+        },
+        {
+          "at": "Late for dinner",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "evil",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s11"
+        },
+        {
+          "at": "Old Mother Murk",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "aura",
+              "at": "Murk",
+              "on": "murk",
+              "color": "#7bd84a"
+            }
+          ],
+          "hud": [
+            {
+              "type": "versus",
+              "left": "HOODIE (F)",
+              "right": "MOTHER MURK (?)",
+              "at": "witch"
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "Her goblins bring her",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "left",
+              "face": "smug",
+              "do": "idle",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "props": [
+            {
+              "id": "g1",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                2.5,
+                0.5
+              ]
+            },
+            {
+              "id": "g2",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                4.5,
+                -1
+              ]
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "shiny warm or tasty",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "on": "prop:g1"
+          },
+          "props": [
+            {
+              "id": "g1",
+              "kind": "goblin",
+              "sack": true,
+              "at": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "gd",
+              "kind": "gold",
+              "at": [
+                1.6,
+                0.6
+              ]
+            }
+          ],
+          "id": "s14"
+        },
+        {
+          "at": "My egg is all three",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s15"
+        },
+        {
+          "at": "This one hatches on the first snow",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "left",
+              "face": "smug",
+              "do": "present",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                2.4,
+                0.4
+              ],
+              "y": 2.2
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "Unless it's soup first",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "evil",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "soup",
+              "on": [
+                2,
+                0,
+                -1
+              ],
+              "color": "#9bd88a"
+            }
+          ],
+          "id": "s17"
+        },
+        {
+          "at": "Give it back Please",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s18"
+        },
+        {
+          "at": "She laughed",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "laugh",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s19"
+        },
+        {
+          "at": "she tapped the mud",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "evil",
+              "do": "castUp"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "circle",
+              "at": "tapped",
+              "on": "murk",
+              "color": "#7bd84a"
+            },
+            {
+              "type": "shake",
+              "at": "mud",
+              "amount": 0.5
+            }
+          ],
+          "id": "s20"
+        },
+        {
+          "at": "the whole swamp stood up",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "shock",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "slm",
+              "kind": "slime",
+              "color": "#4a9a3a",
+              "at": [
+                3,
+                -10
+              ],
+              "s": 4
+            }
+          ],
+          "whoosh": true,
+          "id": "s21"
+        },
+        {
+          "at": "A slime as big as a house",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low",
+            "on": "prop:slm"
+          },
+          "props": [
+            {
+              "id": "slm",
+              "kind": "slime",
+              "color": "#4a9a3a",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 4
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "with my reflection in it",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s23"
+        },
+        {
+          "at": "Finally something I can burn",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "grin",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "orb",
+              "at": "burn",
+              "on": "rook",
+              "color": "#ff5a1f"
+            }
+          ],
+          "id": "s24"
+        },
+        {
+          "at": "Rook threw fire",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "left",
+              "face": "angry",
+              "do": "cast",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "props": [
+            {
+              "id": "slm",
+              "kind": "slime",
+              "color": "#4a9a3a",
+              "at": [
+                4,
+                -10
+              ],
+              "s": 4
+            }
+          ],
+          "fx": [
+            {
+              "type": "beam",
+              "at": "fire",
+              "on": "rook",
+              "to": "prop:slm",
+              "color": "#ff7a1a"
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "The slime swallowed it",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low",
+            "on": "prop:slm"
+          },
+          "props": [
+            {
+              "id": "slm",
+              "kind": "slime",
+              "color": "#4a9a3a",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 4
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "swallowed",
+              "on": "prop:slm",
+              "color": "#ff5a1f"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "swallowed",
+              "s": "chomp"
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "Rook threw more",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "shout",
+              "do": "castUp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "pillar",
+              "at": "more",
+              "on": "rook",
+              "color": "#ff5a1f"
+            }
+          ],
+          "id": "s27"
+        },
+        {
+          "at": "The slime got bigger",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low",
+            "on": "prop:slm"
+          },
+          "props": [
+            {
+              "id": "slm",
+              "kind": "slime",
+              "color": "#4a9a3a",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 4
+            }
+          ],
+          "fx": [
+            {
+              "type": "grow",
+              "at": "bigger",
+              "on": "prop:slm",
+              "amount": 1.3,
+              "dur": 0.8
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "Then Blaze",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": "prop:blz"
+          },
+          "props": [
+            {
+              "id": "blz",
+              "kind": "chimera",
+              "s": 0.4,
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "id": "s29"
+        },
+        {
+          "at": "ran right up to it and roared",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "blz",
+              "kind": "chimera",
+              "s": 0.4,
+              "at": [
+                0,
+                2
+              ],
+              "run": true,
+              "roar": true
+            },
+            {
+              "id": "slm",
+              "kind": "slime",
+              "color": "#4a9a3a",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 4
+            }
+          ],
+          "sfx": [
+            {
+              "at": "roared",
+              "s": "roar",
+              "gain": -6
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "It was a tiny roar",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": "prop:blz"
+          },
+          "props": [
+            {
+              "id": "blz",
+              "kind": "chimera",
+              "s": 0.4,
+              "at": [
+                0,
+                0
+              ],
+              "roar": true
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "the slime had never been roared at",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "on": "prop:slm"
+          },
+          "props": [
+            {
+              "id": "slm",
+              "kind": "slime",
+              "color": "#4a9a3a",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 4
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "roared",
+              "amount": 0.4
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "It shook it split",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "on": "prop:slm"
+          },
+          "props": [
+            {
+              "id": "slm",
+              "kind": "slime",
+              "color": "#4a9a3a",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 4,
+              "vanish": "split"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "split",
+              "on": "prop:slm",
+              "size": 4,
+              "color": "#7bd84a"
+            }
+          ],
+          "id": "s33"
+        },
+        {
+          "at": "ten little slimes that hopped away",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "t0",
+              "kind": "slime",
+              "color": "#6bd16b",
+              "at": [
+                -3,
+                0
+              ],
+              "s": 0.5,
+              "hop": true
+            },
+            {
+              "id": "t1",
+              "kind": "slime",
+              "color": "#6bd16b",
+              "at": [
+                -1,
+                -2
+              ],
+              "s": 0.5,
+              "hop": true
+            },
+            {
+              "id": "t2",
+              "kind": "slime",
+              "color": "#6bd16b",
+              "at": [
+                1,
+                0
+              ],
+              "s": 0.5,
+              "hop": true
+            },
+            {
+              "id": "t3",
+              "kind": "slime",
+              "color": "#6bd16b",
+              "at": [
+                3,
+                -1
+              ],
+              "s": 0.5,
+              "hop": true
+            },
+            {
+              "id": "t4",
+              "kind": "slime",
+              "color": "#6bd16b",
+              "at": [
+                0,
+                1
+              ],
+              "s": 0.5,
+              "hop": true
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "Rook looked so proud",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "front",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "blz",
+              "kind": "chimera",
+              "s": 0.4,
+              "at": [
+                2.4,
+                0.6
+              ]
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "he forgot to be rude",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s36"
+        },
+        {
+          "at": "Murk stopped laughing",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "angry",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "id": "s37"
+        },
+        {
+          "at": "She picked up my egg",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "evil",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "hold": "murk"
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "held it over the fire",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "left",
+              "face": "evil",
+              "do": "present",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                2.4,
+                0.2
+              ],
+              "y": 2.4
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": [
+                2.5,
+                0,
+                -1
+              ],
+              "color": "#7bd84a",
+              "size": 1.5
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "Then we'll cook it now",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "evil",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "cook",
+              "on": "murk",
+              "part": "face",
+              "color": "#7bd84a"
+            }
+          ],
+          "id": "s40"
+        },
+        {
+          "at": "Want part four",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s41"
+        },
+        {
+          "at": "Comment part four",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 4",
+              "sub": "MOTHER MURK"
+            }
+          ],
+          "id": "s42"
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "parts": 5,
+      "story": {
+        "title": "At this academy, your banner must survive the night",
+        "rule": "At this academy, the winter field exam is one night in the forest camp, and if your banner is still standing at dawn, you pass.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "pip": {
+            "build": "small",
+            "shirt": "#2e6a4a",
+            "front": "buttons",
+            "frontAcc": "#ffd23f",
+            "sleeves": "#2e6a4a",
+            "pants": "#2a1a4a",
+            "shoes": "#1a1a1a",
+            "skin": "#8d5524",
+            "hat": "wizard",
+            "hatColor": "#2e8b57",
+            "hatAcc": "#ffd23f",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#2a5a3a",
+            "robeAcc": "#ffd23f",
+            "hair": "pony",
+            "hairColor": "#2a1a10"
+          },
+          "rook": {
+            "build": "kid",
+            "shirt": "#c0392b",
+            "front": "star",
+            "frontAcc": "#ffd23f",
+            "pants": "#1a1a1a",
+            "shoes": "#c0392b",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#ffb000",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#8a1a10"
+          },
+          "brann": {
+            "build": "tall",
+            "shirt": "#c9d0da",
+            "front": "armor",
+            "frontAcc": "#e2b33c",
+            "sleeves": "#c9d0da",
+            "pants": "#8a929e",
+            "shoes": "#5a606a",
+            "gloves": "#a9b1bd",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#a0401a",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#23395b"
+          },
+          "murk": {
+            "build": "tall",
+            "shirt": "#3a4a2a",
+            "front": "dress",
+            "frontAcc": "#9bff6a",
+            "pants": "#2a3a1a",
+            "shoes": "#1a1a10",
+            "skin": "#9aa86a",
+            "hair": "long",
+            "hairColor": "#2a2a2a",
+            "hat": "wizard",
+            "hatColor": "#2a3a1a",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#1a2a10"
+          }
+        },
+        "voices": {
+          "pip": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "rook": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 8,
+            "pitch": 4
+          },
+          "brann": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 4,
+            "pitch": -6
+          },
+          "murk": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-14Hz",
+            "rate": "-10%",
+            "fx": "villain"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part five",
+            "PART 5"
+          ],
+          [
+            "eighty-two",
+            "82"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "Previously, at this academy, the swamp witch held my egg over her green fire.",
+            "mood": "flashback"
+          },
+          {
+            "text": "I ran at her. She flicked one finger, and a green blast threw me into the mud.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Rook stepped in front of me. Fire in both hands. The witch lifted her ladle.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Nobody throws him in the mud except me.",
+            "mood": "trouble",
+            "speaker": "rook",
+            "emotion": "angry"
+          },
+          {
+            "text": "Fire against green. The spells met in the middle and pushed. For a second, Rook was winning.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Then she pushed harder. The green swallowed the fire and hit Rook in the chest.",
+            "mood": "chaos"
+          },
+          {
+            "text": "There was a puff of smoke. Where Rook had been, there was a toad. A very angry toad.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Blaze sniffed it and sneezed.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Give me the egg, boy. Or your friend stays a toad.",
+            "mood": "trouble",
+            "speaker": "murk",
+            "emotion": "creepy"
+          },
+          {
+            "text": "The egg sat in the fire, but it wasn't burning. The flames bent away from it, like they were scared.",
+            "mood": "hush"
+          },
+          {
+            "text": "Then my glasses flashed, and I saw golden writing on the fire, on the hut, on the whole swamp.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Two lines. The first said: stolen things won't cook. That's why she needed me to give it to her.",
+            "mood": "wonder"
+          },
+          {
+            "text": "The second line was cracked, like my lens. Every spell that hits glass...",
+            "mood": "wonder"
+          },
+          {
+            "text": "Goes where? I couldn't read the end.",
+            "mood": "hush"
+          },
+          {
+            "text": "Last chance. The egg, or the toad.",
+            "mood": "trouble",
+            "speaker": "murk",
+            "emotion": "creepy"
+          },
+          {
+            "text": "So I took a breath, picked the egg out of the fire, and walked toward her.",
+            "mood": "hush"
+          },
+          {
+            "text": "Okay. You win.",
+            "mood": "hush",
+            "speaker": "me",
+            "emotion": "sad"
+          },
+          {
+            "text": "Want part five? Comment part five!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously at this academy",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "left",
+              "face": "evil",
+              "do": "present",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                2.4,
+                0.2
+              ],
+              "y": 2.4
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": [
+                2.5,
+                0,
+                -1
+              ],
+              "color": "#7bd84a",
+              "size": 1.5
+            }
+          ],
+          "id": "s01"
+        },
+        {
+          "at": "I ran at her",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "idle",
+              "to": "center",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ran",
+              "on": "me"
+            }
+          ],
+          "id": "s02"
+        },
+        {
+          "at": "She flicked one finger",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "evil",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "orb",
+              "at": "finger",
+              "on": "murk",
+              "color": "#7bd84a"
+            }
+          ],
+          "id": "s03"
+        },
+        {
+          "at": "a green blast",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "farLeft",
+              "face": "evil",
+              "do": "cast",
+              "look": "right"
+            },
+            {
+              "who": "me",
+              "at": "farRight",
+              "face": "scared",
+              "do": "hurt",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "beam",
+              "at": "blast",
+              "on": "murk",
+              "to": "me",
+              "color": "#7bd84a"
+            },
+            {
+              "type": "impact",
+              "at": "blast",
+              "on": "me"
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "threw me into the mud",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "scared",
+              "do": "knockback"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "id": "s05"
+        },
+        {
+          "at": "Rook stepped in front of me",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s06"
+        },
+        {
+          "at": "Fire in both hands",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "angry",
+              "do": "castUp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "at": "Fire",
+              "on": "rook",
+              "part": "hand"
+            },
+            {
+              "type": "aura",
+              "at": "hands",
+              "on": "rook",
+              "color": "#ff5a1f"
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "The witch lifted her ladle",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "smug",
+              "do": "castUp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "stick",
+              "hold": "murk"
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "Nobody throws him",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "angry",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "low"
+          },
+          "hud": [
+            {
+              "type": "versus",
+              "left": "ROOK (B)",
+              "right": "MOTHER MURK (?)"
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "Fire against green",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "farLeft",
+              "face": "shout",
+              "do": "cast",
+              "look": "right"
+            },
+            {
+              "who": "murk",
+              "at": "farRight",
+              "face": "evil",
+              "do": "cast",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "fx": [
+            {
+              "type": "clash",
+              "at": "Fire",
+              "on": "rook",
+              "to": "murk",
+              "color": "#ff5a1f",
+              "color2": "#7bd84a",
+              "win": "on"
+            }
+          ],
+          "id": "s10"
+        },
+        {
+          "at": "For a second Rook was winning",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "grin",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s11"
+        },
+        {
+          "at": "Then she pushed harder",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "farLeft",
+              "face": "scared",
+              "do": "cast",
+              "look": "right"
+            },
+            {
+              "who": "murk",
+              "at": "farRight",
+              "face": "evil",
+              "do": "cast",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "clash",
+              "at": "pushed",
+              "on": "rook",
+              "to": "murk",
+              "color": "#ff5a1f",
+              "color2": "#7bd84a",
+              "win": "to"
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "hit Rook in the chest",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "farLeft",
+              "face": "evil",
+              "do": "cast",
+              "look": "right"
+            },
+            {
+              "who": "rook",
+              "at": "farRight",
+              "face": "scared",
+              "do": "hurt",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "beam",
+              "at": "hit",
+              "on": "murk",
+              "to": "rook",
+              "color": "#7bd84a"
+            },
+            {
+              "type": "impact",
+              "at": "chest",
+              "on": "rook"
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "There was a puff of smoke",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "scared",
+              "do": "hurt"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "puff",
+              "on": "rook",
+              "size": 3,
+              "color": "#7bd84a"
+            },
+            {
+              "type": "vanish",
+              "at": "smoke",
+              "on": "rook"
+            }
+          ],
+          "id": "s14"
+        },
+        {
+          "at": "there was a toad",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": "prop:toad"
+          },
+          "props": [
+            {
+              "id": "toad",
+              "kind": "toad",
+              "s": 1.2,
+              "at": [
+                0,
+                0
+              ],
+              "appear": "toad"
+            }
+          ],
+          "fx": [
+            {
+              "type": "appear",
+              "at": "toad",
+              "on": "prop:toad"
+            }
+          ],
+          "whoosh": true,
+          "id": "s15"
+        },
+        {
+          "at": "A very angry toad",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "xclose",
+            "angle": 20,
+            "on": "prop:toad"
+          },
+          "props": [
+            {
+              "id": "toad",
+              "kind": "toad",
+              "s": 1.2,
+              "at": [
+                0,
+                0
+              ],
+              "talk": true
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "Blaze sniffed it",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "toad",
+              "kind": "toad",
+              "s": 1.2,
+              "at": [
+                -1.2,
+                0
+              ]
+            },
+            {
+              "id": "blz",
+              "kind": "chimera",
+              "s": 0.4,
+              "at": [
+                1.4,
+                0
+              ]
+            }
+          ],
+          "id": "s17"
+        },
+        {
+          "at": "and sneezed",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": "prop:blz"
+          },
+          "props": [
+            {
+              "id": "blz",
+              "kind": "chimera",
+              "s": 0.4,
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sneezed",
+              "on": "prop:blz",
+              "size": 1
+            }
+          ],
+          "id": "s18"
+        },
+        {
+          "at": "Give me the egg boy",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "evil",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "egg",
+              "on": "murk",
+              "part": "hand",
+              "color": "#7bd84a"
+            }
+          ],
+          "id": "s19"
+        },
+        {
+          "at": "Or your friend stays a toad",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "idle",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "toad",
+              "kind": "toad",
+              "s": 1.2,
+              "at": [
+                2.5,
+                0.5
+              ]
+            }
+          ],
+          "id": "s20"
+        },
+        {
+          "at": "The egg sat in the fire",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "on": "prop:egg"
+          },
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                0,
+                0
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "prop:egg",
+              "color": "#7bd84a"
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "it wasn't burning",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "on": "prop:egg"
+          },
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                0,
+                0
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "burning",
+              "on": "prop:egg",
+              "color": "#9b5cff"
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "The flames bent away",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s23"
+        },
+        {
+          "at": "like they were scared",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                0,
+                0
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "prop:egg",
+              "color": "#7bd84a"
+            }
+          ],
+          "id": "s24"
+        },
+        {
+          "at": "Then my glasses flashed",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "flashed"
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "I saw golden writing on the fire",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "fire",
+              "on": [
+                0,
+                0,
+                -1
+              ],
+              "color": "#7bd84a",
+              "size": 1.5
+            },
+            {
+              "type": "air",
+              "kind": "sparkles"
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "on the hut on the whole swamp",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "look",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "air",
+              "kind": "sparkles"
+            }
+          ],
+          "id": "s27"
+        },
+        {
+          "at": "Two lines",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "readrule",
+              "at": "lines",
+              "on": "me",
+              "text": "STOLEN THINGS WON'T COOK."
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "stolen things won't cook",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s29"
+        },
+        {
+          "at": "That's why she needed me",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "smug",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s30"
+        },
+        {
+          "at": "The second line was cracked",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15
+          },
+          "fx": [
+            {
+              "type": "readrule",
+              "at": "second",
+              "on": "me",
+              "text": "EVERY SPELL THAT HITS GLASS..."
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "Every spell that hits glass",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s32"
+        },
+        {
+          "at": "Goes where",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s33"
+        },
+        {
+          "at": "I couldn't read the end",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "rub"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s34"
+        },
+        {
+          "at": "Last chance",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "angry",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "darkorb",
+              "at": "chance",
+              "on": "murk",
+              "color": "#7bd84a"
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "The egg or the toad",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "idle",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "toad",
+              "kind": "toad",
+              "s": 1.2,
+              "at": [
+                2.5,
+                0.5
+              ]
+            }
+          ],
+          "id": "s36"
+        },
+        {
+          "at": "So I took a breath",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s37"
+        },
+        {
+          "at": "picked the egg out of the fire",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10
+          },
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "hold": "me"
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "walked toward her",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "sad",
+              "do": "present",
+              "to": "center",
+              "move": "walk"
+            },
+            {
+              "who": "murk",
+              "at": "farRight",
+              "face": "evil",
+              "do": "present",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "hold": "me"
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "Okay",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "evil",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "shift": 0,
+          "id": "s40"
+        },
+        {
+          "at": "You win",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -10
+          },
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "hold": "me"
+            }
+          ],
+          "id": "s41"
+        },
+        {
+          "at": "Want part five",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s42"
+        },
+        {
+          "at": "Comment part five",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 5",
+              "sub": "THE GLASS"
+            }
+          ],
+          "id": "s43"
+        }
+      ]
+    },
+    {
+      "part": 5,
+      "parts": 5,
+      "story": {
+        "title": "At this academy, your banner must survive the night",
+        "rule": "At this academy, the winter field exam is one night in the forest camp, and if your banner is still standing at dawn, you pass.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "pip": {
+            "build": "small",
+            "shirt": "#2e6a4a",
+            "front": "buttons",
+            "frontAcc": "#ffd23f",
+            "sleeves": "#2e6a4a",
+            "pants": "#2a1a4a",
+            "shoes": "#1a1a1a",
+            "skin": "#8d5524",
+            "hat": "wizard",
+            "hatColor": "#2e8b57",
+            "hatAcc": "#ffd23f",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#2a5a3a",
+            "robeAcc": "#ffd23f",
+            "hair": "pony",
+            "hairColor": "#2a1a10"
+          },
+          "rook": {
+            "build": "kid",
+            "shirt": "#c0392b",
+            "front": "star",
+            "frontAcc": "#ffd23f",
+            "pants": "#1a1a1a",
+            "shoes": "#c0392b",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#ffb000",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#8a1a10"
+          },
+          "brann": {
+            "build": "tall",
+            "shirt": "#c9d0da",
+            "front": "armor",
+            "frontAcc": "#e2b33c",
+            "sleeves": "#c9d0da",
+            "pants": "#8a929e",
+            "shoes": "#5a606a",
+            "gloves": "#a9b1bd",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#a0401a",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#23395b"
+          },
+          "murk": {
+            "build": "tall",
+            "shirt": "#3a4a2a",
+            "front": "dress",
+            "frontAcc": "#9bff6a",
+            "pants": "#2a3a1a",
+            "shoes": "#1a1a10",
+            "skin": "#9aa86a",
+            "hair": "long",
+            "hairColor": "#2a2a2a",
+            "hat": "wizard",
+            "hatColor": "#2a3a1a",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#1a2a10"
+          }
+        },
+        "voices": {
+          "pip": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          },
+          "rook": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 8,
+            "pitch": 4
+          },
+          "brann": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 4,
+            "pitch": -6
+          },
+          "murk": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-14Hz",
+            "rate": "-10%",
+            "fx": "villain"
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "eighty-two",
+            "82"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "Previously, at this academy, the witch turned Rook into a toad, and I walked toward her with my egg.",
+            "mood": "flashback"
+          },
+          {
+            "text": "Her smile was huge. Her hands were open. And I was thinking about my glasses.",
+            "mood": "hush"
+          },
+          {
+            "text": "Every spell that hits glass goes... somewhere. I needed to find out where.",
+            "mood": "hush"
+          },
+          {
+            "text": "So, one step before her hands, I stopped and stuck out my tongue.",
+            "mood": "playful"
+          },
+          {
+            "text": "Changed my mind.",
+            "mood": "playful",
+            "speaker": "me",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Then be a toad too!",
+            "mood": "chaos",
+            "speaker": "murk",
+            "emotion": "shout"
+          },
+          {
+            "text": "The green spell flew straight at my face. I didn't duck. It hit my glasses.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Flash. The spell bounced off the lenses and went right back where it came from.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Into Murk. Puff of smoke. A second toad. A very surprised toad.",
+            "mood": "chaos"
+          },
+          {
+            "text": "And with the witch a toad, her curse broke. Rook popped back up, covered in mud, still angry.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Don't tell anyone I was a toad.",
+            "mood": "wonder",
+            "speaker": "rook",
+            "emotion": "sad"
+          },
+          {
+            "text": "Deal.",
+            "mood": "wonder",
+            "speaker": "me",
+            "emotion": "happy"
+          },
+          {
+            "text": "We ran all the way back. The sky was getting pink. Dawn.",
+            "mood": "trouble"
+          },
+          {
+            "text": "In the camp, every banner had fallen. Rook's gold one too. Only one was still standing, crooked, with a stain.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Pip. Holding it with both arms, eyes shut, where I left her. She hadn't let go all night.",
+            "mood": "love"
+          },
+          {
+            "text": "Did we pass?",
+            "mood": "love",
+            "speaker": "pip",
+            "emotion": "nervous"
+          },
+          {
+            "text": "We passed. Brann woke up, saw the banner, and swore he'd watched the whole thing.",
+            "mood": "light"
+          },
+          {
+            "text": "And in my bag, the egg was warm. There was a tiny crack in the shell, and through it, something purple blinked at me. Follow for more towns.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously at this academy",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": "prop:toad"
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "id": "toad",
+              "kind": "toad",
+              "s": 1.2,
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "id": "s01"
+        },
+        {
+          "at": "walked toward her with my egg",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "sad",
+              "do": "present",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "hold": "me"
+            }
+          ],
+          "id": "s02"
+        },
+        {
+          "at": "Her smile was huge",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "evil",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s03"
+        },
+        {
+          "at": "Her hands were open",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "smug",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s04"
+        },
+        {
+          "at": "thinking about my glasses",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glasses",
+              "on": "me",
+              "part": "face",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "Every spell that hits glass",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s06"
+        },
+        {
+          "at": "I needed to find out where",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s07"
+        },
+        {
+          "at": "one step before her hands",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "present",
+              "look": "right"
+            },
+            {
+              "who": "murk",
+              "at": "right",
+              "face": "smug",
+              "do": "present",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "hold": "me"
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "stuck out my tongue",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "tongue",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "hold": "me"
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "Changed my mind",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s10"
+        },
+        {
+          "at": "Then be a toad too",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "shout",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "orb",
+              "at": "toad",
+              "on": "murk",
+              "color": "#7bd84a"
+            },
+            {
+              "type": "cracks",
+              "at": "toad",
+              "on": "murk",
+              "color": "#7bd84a"
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "The green spell flew",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "evil",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "orb",
+              "on": "murk",
+              "color": "#7bd84a"
+            },
+            {
+              "type": "speed",
+              "at": "flew",
+              "on": "murk"
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "I didn't duck",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s13"
+        },
+        {
+          "at": "It hit my glasses",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "hurt"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "impact",
+              "at": "glasses",
+              "on": "me"
+            },
+            {
+              "type": "glow",
+              "at": "hit",
+              "on": "me",
+              "part": "face",
+              "color": "#7bd84a"
+            }
+          ],
+          "id": "s14"
+        },
+        {
+          "at": "Flash",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "flash",
+              "at": "Flash"
+            },
+            {
+              "type": "shield",
+              "at": "Flash",
+              "on": "me",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "The spell bounced off the lenses",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                -4,
+                7
+              ],
+              "face": "determined",
+              "do": "idle",
+              "look": "right"
+            },
+            {
+              "who": "murk",
+              "at": [
+                4,
+                7
+              ],
+              "face": "gasp",
+              "do": "hurt",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "bounced",
+              "on": "me",
+              "part": "face",
+              "color": "#7bd84a"
+            },
+            {
+              "type": "ring",
+              "at": "lenses",
+              "on": "me",
+              "color": "#7bd84a"
+            },
+            {
+              "type": "impact",
+              "at": "back",
+              "on": "murk"
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "where it came from",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "front",
+              "face": "scared",
+              "do": "hurt"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s17"
+        },
+        {
+          "at": "Into Murk",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "front",
+              "face": "scared",
+              "do": "knockback"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "id": "s18"
+        },
+        {
+          "at": "Puff of smoke",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "murk",
+              "at": "center",
+              "face": "scared",
+              "do": "hurt"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "Puff",
+              "on": "murk",
+              "size": 3,
+              "color": "#7bd84a"
+            },
+            {
+              "type": "vanish",
+              "at": "smoke",
+              "on": "murk"
+            }
+          ],
+          "id": "s19"
+        },
+        {
+          "at": "A second toad",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": "prop:mt"
+          },
+          "props": [
+            {
+              "id": "mt",
+              "kind": "toad",
+              "s": 1.2,
+              "at": [
+                0,
+                0
+              ],
+              "color": "#4a6a2a",
+              "appear": "toad"
+            }
+          ],
+          "fx": [
+            {
+              "type": "appear",
+              "at": "toad",
+              "on": "prop:mt"
+            }
+          ],
+          "whoosh": true,
+          "id": "s20"
+        },
+        {
+          "at": "A very surprised toad",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "xclose",
+            "angle": 15,
+            "on": "prop:mt"
+          },
+          "props": [
+            {
+              "id": "mt",
+              "kind": "toad",
+              "s": 1.2,
+              "at": [
+                0,
+                0
+              ],
+              "color": "#4a6a2a"
+            }
+          ],
+          "fx": [
+            {
+              "type": "exclaim",
+              "at": "surprised",
+              "on": "prop:mt"
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "her curse broke",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": "prop:toad"
+          },
+          "props": [
+            {
+              "id": "toad",
+              "kind": "toad",
+              "s": 1.2,
+              "at": [
+                0,
+                0
+              ],
+              "vanish": "broke"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "broke",
+              "on": "prop:toad"
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "Rook popped back up",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "angry",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "appear",
+              "at": "popped",
+              "on": "rook"
+            }
+          ],
+          "id": "s23"
+        },
+        {
+          "at": "covered in mud still angry",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "angry",
+              "do": "angry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s24"
+        },
+        {
+          "at": "Don't tell anyone",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "sad",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s25"
+        },
+        {
+          "at": "Deal",
+          "place": "swamp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "do": "nod",
+              "look": "right"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "sheepish",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "id": "s26"
+        },
+        {
+          "at": "We ran all the way back",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farLeft",
+              "face": "determined",
+              "do": "idle",
+              "to": "center",
+              "move": "run"
+            },
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "determined",
+              "do": "idle",
+              "to": "farRight",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          },
+          "sky": "dawn",
+          "id": "s27"
+        },
+        {
+          "at": "The sky was getting pink",
+          "place": "forest",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "dawn",
+          "id": "s28"
+        },
+        {
+          "at": "In the camp every banner had fallen",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "sad",
+              "do": "cry"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "sky": "dawn",
+          "id": "s29"
+        },
+        {
+          "at": "Rook's gold one too",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "sad",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "dawn",
+          "id": "s30"
+        },
+        {
+          "at": "Only one was still standing",
+          "place": "camp",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "id": "ours",
+              "kind": "banner",
+              "text": "PIP + HOODIE",
+              "w": 5,
+              "h": 5,
+              "color": "#1b3f8e",
+              "at": [
+                0,
+                -2
+              ]
+            }
+          ],
+          "whoosh": true,
+          "id": "s31"
+        },
+        {
+          "at": "crooked with a stain",
+          "place": "camp",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "id": "ours",
+              "kind": "banner",
+              "text": "PIP + HOODIE",
+              "w": 5,
+              "h": 5,
+              "color": "#1b3f8e",
+              "at": [
+                0,
+                -1
+              ]
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "Pip Holding it",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "sleepy",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "id": "ours",
+              "kind": "banner",
+              "text": "PIP + HOODIE",
+              "w": 5,
+              "h": 5,
+              "color": "#1b3f8e",
+              "at": [
+                0,
+                -1.5
+              ]
+            }
+          ],
+          "id": "s33"
+        },
+        {
+          "at": "She hadn't let go all night",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "sleepy",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "dawn",
+          "id": "s34"
+        },
+        {
+          "at": "Did we pass",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "worried",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "sky": "dawn",
+          "id": "s35"
+        },
+        {
+          "at": "We passed",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "happy",
+              "do": "cheer"
+            },
+            {
+              "who": "pip",
+              "at": "right",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "dawn",
+          "hud": [
+            {
+              "type": "stamp",
+              "text": "PASS",
+              "color": "#2ec27e",
+              "at": "passed"
+            }
+          ],
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "passed"
+            }
+          ],
+          "id": "s36"
+        },
+        {
+          "at": "Brann woke up",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "sleepy",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "dawn",
+          "id": "s37"
+        },
+        {
+          "at": "swore he'd watched the whole thing",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "proud",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "dawn",
+          "id": "s38"
+        },
+        {
+          "at": "And in my bag the egg was warm",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "love",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "hold": "me"
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "a tiny crack in the shell",
+          "place": "camp",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "on": "prop:egg"
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                0,
+                0
+              ],
+              "key": true,
+              "shake": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "crack",
+              "on": "prop:egg",
+              "color": "#ffd27a"
+            }
+          ],
+          "id": "s40"
+        },
+        {
+          "at": "something purple blinked at me",
+          "place": "camp",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "on": "prop:egg"
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                0,
+                0
+              ],
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "blinked",
+              "on": "prop:egg",
+              "color": "#9b5cff"
+            }
+          ],
+          "whoosh": true,
+          "id": "s41"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "camp",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "dawn",
+          "id": "s42"
+        }
+      ]
+    }
+  ]
+}
