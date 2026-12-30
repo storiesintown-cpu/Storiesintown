@@ -1,0 +1,1795 @@
+{
+  "id": "S0068",
+  "engine": "kit",
+  "rule": "At this academy, on the last night before winter break, every student lights a lantern with one wish, and it flies to whoever can make it come true.",
+  "title": "At this academy, your wish flies to who can grant it",
+  "description": "On the last night before winter break, every wish lantern flies to whoever can make it come true. A lantern the size of a thimble landed in my hands.",
+  "hashtags": [
+    "#wish",
+    "#lanterns",
+    "#potions",
+    "#magicschool",
+    "#winterbreak",
+    "#fantasy"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "At this academy, your wish flies to who can grant it",
+        "rule": "At this academy, on the last night before winter break, every student lights a lantern with one wish, and it flies to whoever can make it come true.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "fizz": {
+            "build": "round",
+            "shirt": "#3f7a3a",
+            "front": "buttons",
+            "frontAcc": "#9bff6a",
+            "pants": "#2a3a2a",
+            "shoes": "#1a1a1a",
+            "skin": "#c68642",
+            "hair": "spiky",
+            "hairColor": "#ff7a1a",
+            "extras": [
+              "goggles",
+              "robe"
+            ],
+            "robeColor": "#2f5a2a"
+          },
+          "quill": {
+            "build": "round",
+            "shirt": "#4a2a6a",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#3a2050",
+            "shoes": "#1a1020",
+            "skin": "#e8c4a0",
+            "hair": "long",
+            "hairColor": "#f2f2f2",
+            "hat": "wizard",
+            "hatColor": "#4a2a6a",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#4a2a6a",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#2a1440",
+            "faceStyle": {
+              "glasses": "#e2b33c"
+            }
+          },
+          "king": {
+            "build": "round",
+            "shirt": "#7a1f2a",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#4a1018",
+            "shoes": "#2a1010",
+            "skin": "#f1c27d",
+            "hair": "short",
+            "hairColor": "#8a5a2a",
+            "hat": "crown",
+            "hatColor": "#e2b33c",
+            "extras": [
+              "mantle",
+              "cape"
+            ],
+            "capeColor": "#a3141e"
+          }
+        },
+        "voices": {
+          "fizz": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "+2Hz",
+            "rate": "+4%"
+          },
+          "quill": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": -10,
+            "pitch": -12
+          }
+        },
+        "music": "calm",
+        "tail": 1.2,
+        "captionMerge": [],
+        "paragraphs": [
+          {
+            "text": "At this academy, on the last night before winter break, every student lights a lantern with one wish, and it flies to whoever can make it come true.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Wish for top marks? It floats to the library. Wish for a puppy? It lands on your mum.",
+            "mood": "playful"
+          },
+          {
+            "text": "Once, a lantern flew for three days and landed on the King's crown. He won't say why.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So everybody writes carefully. And the seniors bet on where theirs will land.",
+            "mood": "light"
+          },
+          {
+            "text": "And me? I wished to stop being rank F. My lantern went up, turned around, and landed on my own head.",
+            "mood": "playful"
+          },
+          {
+            "text": "Rude.",
+            "mood": "playful",
+            "speaker": "me",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Then a tiny lantern, the size of a thimble, landed in my hands. In tiny letters: make me big again.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Master Fizzwick. Since my sneeze in potions class, our teacher is the size of a teacup and rides around on the headmaster's cat.",
+            "mood": "light"
+          },
+          {
+            "text": "You shrank me, Hoodie. You fix me.",
+            "mood": "light",
+            "speaker": "fizz",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "So I brewed all night. Potion one: nothing. Potion two: he grew so tall his head went through the roof. Potion three: he turned purple and floated.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Smaller! Smaller!",
+            "mood": "chaos",
+            "speaker": "fizz",
+            "emotion": "scared"
+          },
+          {
+            "text": "At dawn, I mixed the last drop very slowly. No sneezing. I held my nose the whole time.",
+            "mood": "hush"
+          },
+          {
+            "text": "He drank it. He grew. And he stopped at exactly the right size.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Hoodie. You did it.",
+            "mood": "love",
+            "speaker": "fizz",
+            "emotion": "happy"
+          },
+          {
+            "text": "Everyone cheered, except Inchiostro the cat, staring at her empty back.",
+            "mood": "love"
+          },
+          {
+            "text": "She misses her passenger.",
+            "mood": "love",
+            "speaker": "quill",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "So now, every Sunday, Master Fizzwick drinks one small potion and goes for a ride. Follow for more towns.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "opener": "street"
+          },
+          "sky": "night",
+          "id": "s01"
+        },
+        {
+          "at": "every student lights a lantern",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "happy",
+              "do": "present"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "smile",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "l1",
+              "kind": "ball",
+              "color": "#ffb050",
+              "s": 0.9,
+              "hold": "folk1"
+            },
+            {
+              "id": "l2",
+              "kind": "ball",
+              "color": "#ffb050",
+              "s": 0.9,
+              "hold": "folk2"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "lights",
+              "on": "prop:l1",
+              "color": "#ffb050"
+            },
+            {
+              "type": "glow",
+              "at": "lantern",
+              "on": "prop:l2",
+              "color": "#ffb050"
+            }
+          ],
+          "id": "s02"
+        },
+        {
+          "at": "with one wish",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "love",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "l1",
+              "kind": "ball",
+              "color": "#ffb050",
+              "s": 0.9,
+              "hold": "folk1"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:l1",
+              "color": "#ffb050"
+            }
+          ],
+          "id": "s03"
+        },
+        {
+          "at": "it flies to whoever",
+          "place": "castle",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "l1",
+              "kind": "ball",
+              "color": "#ffb050",
+              "s": 0.9,
+              "at": [
+                -3,
+                -4
+              ],
+              "y": 8
+            },
+            {
+              "id": "l2",
+              "kind": "ball",
+              "color": "#ffb050",
+              "s": 0.9,
+              "at": [
+                2,
+                -6
+              ],
+              "y": 11
+            },
+            {
+              "id": "l3",
+              "kind": "ball",
+              "color": "#ffb050",
+              "s": 0.9,
+              "at": [
+                5,
+                -3
+              ],
+              "y": 6
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:l1",
+              "color": "#ffb050"
+            },
+            {
+              "type": "glow",
+              "on": "prop:l2",
+              "color": "#ffb050"
+            },
+            {
+              "type": "glow",
+              "on": "prop:l3",
+              "color": "#ffb050"
+            },
+            {
+              "type": "float",
+              "at": "flies",
+              "on": "prop:l1",
+              "amount": 4,
+              "dur": 2
+            },
+            {
+              "type": "air",
+              "kind": "fireflies"
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "can make it come true",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "center",
+              "face": "wow",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s05"
+        },
+        {
+          "at": "Wish for top marks",
+          "place": "library",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "l1",
+              "kind": "ball",
+              "color": "#ffb050",
+              "s": 0.9,
+              "at": [
+                2,
+                0
+              ],
+              "y": 3
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:l1",
+              "color": "#ffb050"
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "It floats to the library",
+          "place": "library",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "l1",
+              "kind": "ball",
+              "color": "#ffb050",
+              "s": 0.9,
+              "at": [
+                0,
+                0
+              ],
+              "y": 2
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:l1",
+              "color": "#ffb050"
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "Wish for a puppy",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "love",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "puppy",
+              "on": "folk4"
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "It lands on your mum",
+          "place": "home",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "door",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "l1",
+              "kind": "ball",
+              "color": "#ffb050",
+              "s": 0.9,
+              "at": [
+                0,
+                0
+              ],
+              "y": 5
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:l1",
+              "color": "#ffb050"
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "Once a lantern flew",
+          "place": "skyland",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "id": "l1",
+              "kind": "ball",
+              "color": "#ffb050",
+              "s": 0.9,
+              "at": [
+                0,
+                -4
+              ],
+              "y": 8
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:l1",
+              "color": "#ffb050"
+            }
+          ],
+          "id": "s10"
+        },
+        {
+          "at": "landed on the King's crown",
+          "place": "throne",
+          "cast": [
+            {
+              "who": "king",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "id": "l1",
+              "kind": "ball",
+              "color": "#ffb050",
+              "s": 0.6,
+              "at": [
+                0,
+                0
+              ],
+              "y": 6.5
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:l1",
+              "color": "#ffb050"
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "He won't say why",
+          "place": "throne",
+          "cast": [
+            {
+              "who": "king",
+              "at": "center",
+              "face": "sheepish",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "look": "flashback",
+          "id": "s12"
+        },
+        {
+          "at": "So everybody writes carefully",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "worried",
+              "do": "think"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "determined",
+              "do": "drawDesk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night",
+          "id": "s13"
+        },
+        {
+          "at": "the seniors bet",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "left",
+              "face": "smug",
+              "do": "present"
+            },
+            {
+              "who": "folk7",
+              "at": "right",
+              "face": "grin",
+              "do": "point",
+              "look": "folk6"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "coin",
+              "hold": "folk6"
+            }
+          ],
+          "id": "s14"
+        },
+        {
+          "at": "And me",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "l1",
+              "kind": "ball",
+              "color": "#ffb050",
+              "s": 0.9,
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:l1",
+              "color": "#ffb050"
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "I wished to stop being rank F",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "label",
+              "at": "rank F",
+              "on": "me",
+              "text": "RANK F"
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "My lantern went up",
+          "place": "castle",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "l1",
+              "kind": "ball",
+              "color": "#ffb050",
+              "s": 0.9,
+              "at": [
+                0,
+                -1
+              ],
+              "y": 4
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:l1",
+              "color": "#ffb050"
+            },
+            {
+              "type": "float",
+              "at": "up",
+              "on": "prop:l1",
+              "amount": 5,
+              "dur": 1.2
+            }
+          ],
+          "id": "s17"
+        },
+        {
+          "at": "turned around",
+          "place": "castle",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "height": "low",
+            "on": "prop:l1"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "l1",
+              "kind": "ball",
+              "color": "#ffb050",
+              "s": 0.9,
+              "at": [
+                0,
+                0
+              ],
+              "y": 8
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:l1",
+              "color": "#ffb050"
+            },
+            {
+              "type": "spin",
+              "at": "turned",
+              "on": "prop:l1",
+              "amount": 1
+            }
+          ],
+          "id": "s18"
+        },
+        {
+          "at": "landed on my own head",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "l1",
+              "kind": "ball",
+              "color": "#ffb050",
+              "s": 0.9,
+              "at": [
+                0,
+                0
+              ],
+              "y": 4.8
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:l1",
+              "color": "#ffb050"
+            },
+            {
+              "type": "shake",
+              "at": "head",
+              "amount": 0.3
+            }
+          ],
+          "sfx": [
+            {
+              "at": "head",
+              "s": "boing"
+            }
+          ],
+          "id": "s19"
+        },
+        {
+          "at": "Rude",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "id": "s20"
+        },
+        {
+          "at": "Then a tiny lantern",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "tl",
+              "kind": "ball",
+              "color": "#ffb050",
+              "s": 0.3,
+              "at": [
+                1.2,
+                0.6
+              ],
+              "y": 4
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:tl",
+              "color": "#ffb050"
+            },
+            {
+              "type": "twinkle",
+              "at": "tiny",
+              "on": "prop:tl"
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "landed in my hands",
+          "place": "castle",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "on": "prop:tl"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "tl",
+              "kind": "ball",
+              "color": "#ffb050",
+              "s": 0.3,
+              "at": [
+                0,
+                0
+              ],
+              "y": 1,
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:tl",
+              "color": "#ffb050"
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "make me big again",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "big",
+              "on": "me",
+              "text": "MAKE ME BIG AGAIN"
+            }
+          ],
+          "id": "s23"
+        },
+        {
+          "at": "Master Fizzwick",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "fizz",
+              "at": [
+                1.8,
+                0.5
+              ],
+              "face": "proud",
+              "do": "hips",
+              "s": 0.25,
+              "y": 1.3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "s": 1.0,
+              "at": [
+                1.8,
+                0.5
+              ]
+            }
+          ],
+          "id": "s24"
+        },
+        {
+          "at": "Since my sneeze",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sneeze",
+              "on": "me",
+              "part": "face"
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "the size of a teacup",
+          "place": "classroom",
+          "cast": [
+            {
+              "who": "fizz",
+              "at": [
+                0,
+                1
+              ],
+              "face": "sad",
+              "do": "idle",
+              "s": 0.25
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": [
+              "fizz"
+            ]
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "kind": "cup",
+              "at": [
+                0.8,
+                1
+              ]
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "rides around on the headmaster's cat",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "fizz",
+              "at": [
+                0,
+                0.5
+              ],
+              "face": "happy",
+              "do": "cheer",
+              "s": 0.25,
+              "y": 1.3
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "s": 1.0,
+              "at": [
+                0,
+                0.5
+              ]
+            }
+          ],
+          "id": "s27"
+        },
+        {
+          "at": "You shrank me Hoodie",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "fizz",
+              "at": [
+                0,
+                0.5
+              ],
+              "face": "angry",
+              "do": "point",
+              "s": 0.25,
+              "y": 1.3
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": [
+              "fizz"
+            ]
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "s": 1.0,
+              "at": [
+                0,
+                0.5
+              ]
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "You fix me",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "nod"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night",
+          "id": "s29"
+        },
+        {
+          "at": "So I brewed all night",
+          "place": "study",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "mana",
+              "at": "brewed",
+              "on": "me",
+              "color": "#9bff6a"
+            },
+            {
+              "type": "smoke",
+              "at": "night",
+              "on": [
+                2,
+                1,
+                0
+              ],
+              "color": "#9bff6a"
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "Potion one nothing",
+          "place": "study",
+          "cast": [
+            {
+              "who": "fizz",
+              "at": [
+                1.5,
+                1
+              ],
+              "face": "meh",
+              "do": "shrug",
+              "s": 0.25
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": [
+              "fizz"
+            ]
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "kind": "cup",
+              "at": [
+                2.2,
+                1
+              ]
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "Potion two",
+          "place": "study",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "present",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "kind": "cup",
+              "hold": "me"
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "he grew so tall",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "fizz",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock",
+              "s": 1.0
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "grow",
+              "at": "tall",
+              "on": "fizz",
+              "amount": 3,
+              "dur": 1
+            }
+          ],
+          "sfx": [
+            {
+              "at": "tall",
+              "s": "slideup"
+            }
+          ],
+          "id": "s33"
+        },
+        {
+          "at": "his head went through the roof",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "fizz",
+              "at": "center",
+              "face": "worried",
+              "do": "idle",
+              "s": 3
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "shake",
+              "at": "roof",
+              "amount": 0.6
+            }
+          ],
+          "sfx": [
+            {
+              "at": "roof",
+              "s": "crunch"
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "Potion three",
+          "place": "study",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "kind": "cup",
+              "hold": "me"
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "he turned purple and floated",
+          "place": "study",
+          "cast": [
+            {
+              "who": "fizz",
+              "at": "center",
+              "face": "wow",
+              "do": "float"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "purple",
+              "on": "fizz",
+              "color": "#9b5cff"
+            },
+            {
+              "type": "float",
+              "at": "floated",
+              "on": "fizz",
+              "amount": 2,
+              "dur": 1.2
+            }
+          ],
+          "id": "s36"
+        },
+        {
+          "at": "Smaller Smaller",
+          "place": "study",
+          "cast": [
+            {
+              "who": "fizz",
+              "at": "center",
+              "face": "scared",
+              "do": "scared",
+              "y": 2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "fizz",
+              "color": "#9b5cff"
+            }
+          ],
+          "id": "s37"
+        },
+        {
+          "at": "At dawn",
+          "place": "study",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sleepy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "room",
+          "fx": [
+            {
+              "type": "air",
+              "kind": "sparkles"
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "I mixed the last drop",
+          "place": "study",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "props": [
+            {
+              "id": "cp",
+              "kind": "cup",
+              "hold": "me"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "drop",
+              "on": "prop:cp",
+              "color": "#9bff6a"
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "No sneezing",
+          "place": "study",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "rub"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "id": "s40"
+        },
+        {
+          "at": "I held my nose",
+          "place": "study",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s41"
+        },
+        {
+          "at": "He drank it",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "fizz",
+              "at": [
+                0,
+                1
+              ],
+              "face": "determined",
+              "do": "present",
+              "s": 0.25
+            }
+          ],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "on": [
+              "fizz"
+            ]
+          },
+          "props": [
+            {
+              "kind": "cup",
+              "at": [
+                0.8,
+                1
+              ]
+            }
+          ],
+          "id": "s42"
+        },
+        {
+          "at": "He grew",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "fizz",
+              "at": "center",
+              "face": "wow",
+              "do": "idle",
+              "s": 0.25
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "grow",
+              "at": "grew",
+              "on": "fizz",
+              "amount": 4,
+              "dur": 1.2
+            },
+            {
+              "type": "ascend",
+              "at": "grew",
+              "on": "fizz",
+              "color": "#9bff6a"
+            }
+          ],
+          "id": "s43"
+        },
+        {
+          "at": "exactly the right size",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "fizz",
+              "at": "center",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "whoosh": true,
+          "id": "s44"
+        },
+        {
+          "at": "Hoodie You did it",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "fizz",
+              "at": "left",
+              "face": "love",
+              "do": "hug",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "happy",
+              "do": "laugh",
+              "look": "fizz"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "happy",
+            "do": "cheer"
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "did"
+            }
+          ],
+          "id": "s45"
+        },
+        {
+          "at": "except Inchiostro the cat",
+          "place": "hall",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "on": "prop:cat"
+          },
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "s": 1.0,
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "id": "s46"
+        },
+        {
+          "at": "staring at her empty back",
+          "place": "hall",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "on": "prop:cat"
+          },
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "s": 1.0,
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "id": "s47"
+        },
+        {
+          "at": "She misses her passenger",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "left",
+              "face": "smile",
+              "do": "talk",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "s": 1.0,
+              "at": [
+                2.6,
+                0.5
+              ]
+            }
+          ],
+          "id": "s48"
+        },
+        {
+          "at": "So now every Sunday",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "fizz",
+              "at": "left",
+              "face": "grin",
+              "do": "present",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "day",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "s": 1.0,
+              "at": [
+                2.6,
+                0.5
+              ]
+            },
+            {
+              "kind": "cup",
+              "hold": "fizz"
+            }
+          ],
+          "id": "s49"
+        },
+        {
+          "at": "goes for a ride",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "fizz",
+              "at": [
+                0,
+                0.5
+              ],
+              "face": "laugh",
+              "do": "cheer",
+              "s": 0.25,
+              "y": 1.3
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "follow"
+          },
+          "sky": "day",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "s": 1.0,
+              "at": [
+                0,
+                0.5
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "ride",
+              "on": "prop:cat"
+            }
+          ],
+          "id": "s50"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "day",
+          "id": "s51"
+        }
+      ]
+    }
+  ]
+}

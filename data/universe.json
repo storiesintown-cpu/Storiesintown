@@ -931,13 +931,23 @@
    "story": "S0067",
    "who": "murk",
    "note": "introduced: Old Mother Murk, swamp witch of the Mirewood; turned Rook into a toad; her toad spell bounced off Hoodie's glasses and made her a toad"
+  },
+  {
+   "story": "S0068",
+   "who": "fizzwick",
+   "note": "his thimble-sized wish lantern (MAKE ME BIG AGAIN) flew to Hoodie; after three wrong potions (nothing, head through the roof, purple and floating) Hoodie's last drop, brewed holding his nose, made him normal size; now drinks a small potion every Sunday to ride Inchiostro"
+  },
+  {
+   "story": "S0068",
+   "who": "quill",
+   "note": "cameo at dawn in the great hall: \"She misses her passenger.\" (Inchiostro)"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 21,
+  "episodes_in_book": 22,
   "last_milestone": null,
   "shown": [
    {
