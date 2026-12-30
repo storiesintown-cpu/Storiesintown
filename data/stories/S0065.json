@@ -1,0 +1,1428 @@
+{
+  "id": "S0065",
+  "engine": "kit",
+  "rule": "At this academy, every Friday, the cafeteria serves whatever the cook dreamed about the night before.",
+  "title": "At this academy, lunch is the cook's dream",
+  "description": "Every Friday the cafeteria serves whatever Madame Gristle dreamed. I told her a bedtime story about a hungry dragon. Lunch ate lunch.",
+  "hashtags": [
+    "#dreams",
+    "#cafeteria",
+    "#dragon",
+    "#magicschool",
+    "#bedtimestory",
+    "#fantasy"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 1,
+      "story": {
+        "title": "At this academy, lunch is the cook's dream",
+        "rule": "At this academy, every Friday, the cafeteria serves whatever the cook dreamed about the night before.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "gristle": {
+            "build": "round",
+            "shirt": "#f4f4f4",
+            "front": "armor",
+            "frontAcc": "#ffffff",
+            "pants": "#5a5a64",
+            "shoes": "#2a2a2a",
+            "skin": "#e0ac69",
+            "hair": "bun",
+            "hairColor": "#9a9a9a",
+            "hat": "chef",
+            "extras": [
+              "pauldrons"
+            ],
+            "metal": true,
+            "faceStyle": {
+              "brow": "#5a5a5a"
+            }
+          },
+          "senior": {
+            "build": "adult",
+            "shirt": "#7a1f2a",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#3a1a20",
+            "shoes": "#1a1010",
+            "skin": "#c68642",
+            "hair": "short",
+            "hairColor": "#1a1010",
+            "hat": "wizard",
+            "hatColor": "#7a1f2a",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#5a1420",
+            "robeAcc": "#e2b33c"
+          }
+        },
+        "voices": {
+          "gristle": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-6Hz",
+            "rate": "+0%"
+          },
+          "senior": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 4,
+            "pitch": 0
+          }
+        },
+        "music": "fun",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "twelve years ago",
+            "12 years ago"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "At this academy, every Friday, the cafeteria serves whatever the cook dreamed about the night before.",
+            "mood": "playful"
+          },
+          {
+            "text": "Madame Gristle dreams big. One Friday she dreamed of flying, and every cup floated to the ceiling.",
+            "mood": "playful"
+          },
+          {
+            "text": "Another Friday she dreamed of her wedding, and the cake made the whole school dance.",
+            "mood": "playful"
+          },
+          {
+            "text": "Legend says the Tuesday pudding was born from one bad dream about dessert, twelve years ago.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So on Thursday nights, the whole school sends her nice thoughts. Students sing under her window. Somebody leaves warm milk.",
+            "mood": "light"
+          },
+          {
+            "text": "And me? I'm on Thursday duty. I tell her a bedtime story. A boring one, so she dreams about soup.",
+            "mood": "light"
+          },
+          {
+            "text": "The pudding comes too. Since I beat it at rock, paper, scissors, it follows me everywhere.",
+            "mood": "light"
+          },
+          {
+            "text": "This Thursday, I got bored of boring. I told her about a dragon. A very hungry one.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "And then? What did the dragon eat?",
+            "mood": "sneaky",
+            "speaker": "gristle",
+            "emotion": "excited"
+          },
+          {
+            "text": "Um. Lunch?",
+            "mood": "sneaky",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Friday at noon, lunch walked in. Lunch was a dragon. And it was hungry for lunch.",
+            "mood": "chaos"
+          },
+          {
+            "text": "It ate the bread. It ate the tables. Gristle threw her ladle. It ate the ladle.",
+            "mood": "chaos"
+          },
+          {
+            "text": "A senior threw a fireball. The dragon ate that too, and burped.",
+            "mood": "chaos"
+          },
+          {
+            "text": "That was my best spell.",
+            "mood": "chaos",
+            "speaker": "senior",
+            "emotion": "sad"
+          },
+          {
+            "text": "Then I understood. A dream ends when the story ends. I had to finish mine.",
+            "mood": "wonder"
+          },
+          {
+            "text": "And then the dragon got very, very sleepy!",
+            "mood": "wonder",
+            "speaker": "me",
+            "emotion": "shout"
+          },
+          {
+            "text": "It yawned, curled up, and turned into the biggest cake ever baked.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Best Friday ever. Tonight she wants a story about a pudding.",
+            "mood": "ending",
+            "speaker": "gristle",
+            "emotion": "happy"
+          },
+          {
+            "text": "The pudding hasn't stopped shaking. Follow for more towns.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "opener": "hero"
+          },
+          "id": "s01"
+        },
+        {
+          "at": "every Friday",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "happy",
+            "do": "idle"
+          },
+          "id": "s02"
+        },
+        {
+          "at": "whatever the cook dreamed",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "center",
+              "face": "sleepy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "dreamed",
+              "on": "gristle"
+            }
+          ],
+          "id": "s03"
+        },
+        {
+          "at": "Madame Gristle dreams big",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "center",
+              "face": "proud",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "height": "low"
+          },
+          "id": "s04"
+        },
+        {
+          "at": "dreamed of flying",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "wow",
+              "do": "shock"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "gasp",
+              "do": "point",
+              "look": "center"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "c1",
+              "kind": "cup",
+              "at": [
+                -1,
+                0
+              ]
+            },
+            {
+              "id": "c2",
+              "kind": "cup",
+              "at": [
+                1,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "float",
+              "at": "every cup",
+              "on": "prop:c1",
+              "amount": 4,
+              "dur": 1.5
+            },
+            {
+              "type": "float",
+              "at": "every cup",
+              "on": "prop:c2",
+              "amount": 5,
+              "dur": 1.8
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "to the ceiling",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "wow",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25,
+            "height": "low"
+          },
+          "id": "s06"
+        },
+        {
+          "at": "Another Friday",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "left",
+              "face": "love",
+              "do": "present",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "at": [
+                2.6,
+                0.5
+              ],
+              "s": 1.4
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "wedding",
+              "on": "gristle"
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "the cake made",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "front",
+              "face": "laugh",
+              "do": "dance"
+            },
+            {
+              "who": "folk4",
+              "at": "left",
+              "face": "happy",
+              "do": "dance"
+            },
+            {
+              "who": "folk5",
+              "at": "right",
+              "face": "grin",
+              "do": "dance"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s08"
+        },
+        {
+          "at": "school dance",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "laugh",
+              "do": "dance"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "fx": [
+            {
+              "type": "notes",
+              "at": "dance",
+              "on": "folk3"
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "Legend says",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "look": "flashback",
+          "sky": "roomNight",
+          "id": "s10"
+        },
+        {
+          "at": "the Tuesday pudding was born",
+          "place": "hall",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "on": "prop:pud"
+          },
+          "props": [
+            {
+              "id": "pud",
+              "kind": "slime",
+              "color": "#6bd16b",
+              "s": 2.2,
+              "at": [
+                0,
+                0
+              ],
+              "hop": true
+            }
+          ],
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "appear",
+              "at": "born",
+              "on": "prop:pud"
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "twelve years ago",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "left",
+              "face": "scared",
+              "do": "shock",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "pud",
+              "kind": "slime",
+              "color": "#6bd16b",
+              "s": 2.2,
+              "at": [
+                3,
+                -1
+              ]
+            }
+          ],
+          "look": "flashback",
+          "id": "s12"
+        },
+        {
+          "at": "So on Thursday nights",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "left",
+              "face": "happy",
+              "do": "talk"
+            },
+            {
+              "who": "folk7",
+              "at": "right",
+              "face": "smile",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "nice thoughts",
+              "on": "folk6"
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "Students sing",
+          "place": "castle",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "front",
+              "face": "happy",
+              "do": "dance"
+            },
+            {
+              "who": "folk7",
+              "at": "left",
+              "face": "laugh",
+              "do": "dance"
+            },
+            {
+              "who": "folk8",
+              "at": "right",
+              "face": "happy",
+              "do": "dance"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "notes",
+              "at": "sing",
+              "on": "folk7"
+            }
+          ],
+          "id": "s14"
+        },
+        {
+          "at": "Somebody leaves warm milk",
+          "place": "castle",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "on": "prop:milk"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "milk",
+              "kind": "cup",
+              "at": [
+                0,
+                0
+              ],
+              "s": 1.5,
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "warm",
+              "on": "prop:milk",
+              "color": "#ffffff"
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "And me",
+          "place": "study",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "sky": "roomNight",
+          "id": "s16"
+        },
+        {
+          "at": "I'm on Thursday duty",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "talk",
+              "do": "talk",
+              "look": "gristle"
+            },
+            {
+              "who": "gristle",
+              "at": "bed",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 55
+          },
+          "sky": "roomNight",
+          "id": "s17"
+        },
+        {
+          "at": "A boring one",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "id": "s18"
+        },
+        {
+          "at": "dreams about soup",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "bed",
+              "face": "smile",
+              "do": "sleep"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "soup",
+              "on": "gristle"
+            }
+          ],
+          "id": "s19"
+        },
+        {
+          "at": "The pudding comes too",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smile",
+              "do": "idle",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "pud",
+              "kind": "slime",
+              "color": "#6bd16b",
+              "s": 0.9,
+              "at": [
+                3,
+                0
+              ],
+              "hop": true
+            }
+          ],
+          "id": "s20"
+        },
+        {
+          "at": "rock paper scissors",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "on": "prop:pud"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "pud",
+              "kind": "slime",
+              "color": "#6bd16b",
+              "s": 0.9,
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "follows",
+              "on": "prop:pud"
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "I got bored of boring",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "id": "s22"
+        },
+        {
+          "at": "I told her about a dragon",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "grin",
+              "do": "talk"
+            },
+            {
+              "who": "gristle",
+              "at": "bed",
+              "face": "wow",
+              "do": "sleep"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "sky": "roomNight",
+          "id": "s23"
+        },
+        {
+          "at": "A very hungry one",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "evil",
+              "do": "castUp"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "roomNight",
+          "id": "s24"
+        },
+        {
+          "at": "And then What did",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "bed",
+              "face": "wow",
+              "do": "sleep"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "exclaim",
+              "at": "eat",
+              "on": "gristle"
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "Um Lunch",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "roomNight",
+          "id": "s26"
+        },
+        {
+          "at": "Friday at noon",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "happy",
+              "do": "eat"
+            },
+            {
+              "who": "folk2",
+              "at": "right",
+              "face": "smile",
+              "do": "eat"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "id": "s27"
+        },
+        {
+          "at": "Lunch was a dragon",
+          "place": "hall",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low",
+            "on": "prop:dr"
+          },
+          "props": [
+            {
+              "id": "dr",
+              "kind": "dragon",
+              "color": "#2e8b57",
+              "color2": "#e8c46a",
+              "at": [
+                0,
+                -12
+              ],
+              "s": 0.9
+            }
+          ],
+          "whoosh": true,
+          "fx": [
+            {
+              "type": "shake",
+              "at": "dragon",
+              "amount": 0.6
+            }
+          ],
+          "sfx": [
+            {
+              "at": "dragon",
+              "s": "roar"
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "hungry for lunch",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s29"
+        },
+        {
+          "at": "It ate the bread",
+          "place": "hall",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "on": "prop:dr"
+          },
+          "props": [
+            {
+              "id": "dr",
+              "kind": "dragon",
+              "color": "#2e8b57",
+              "color2": "#e8c46a",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 0.9
+            }
+          ],
+          "sfx": [
+            {
+              "at": "bread",
+              "s": "chomp"
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "It ate the tables",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "dr",
+              "kind": "dragon",
+              "color": "#2e8b57",
+              "color2": "#e8c46a",
+              "at": [
+                4,
+                -12
+              ],
+              "s": 0.8
+            }
+          ],
+          "sfx": [
+            {
+              "at": "tables",
+              "s": "crunch"
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "Gristle threw her ladle",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "center",
+              "face": "angry",
+              "do": "throw"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "ladle",
+              "on": "gristle"
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "It ate the ladle",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s33"
+        },
+        {
+          "at": "A senior threw a fireball",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "senior",
+              "at": [
+                -4.5,
+                3
+              ],
+              "face": "determined",
+              "do": "cast"
+            },
+            {
+              "who": "folk4",
+              "at": [
+                4.5,
+                3
+              ],
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -70
+          },
+          "fx": [
+            {
+              "type": "orb",
+              "at": "senior",
+              "on": "senior",
+              "color": "#ff5a1f"
+            },
+            {
+              "type": "fire",
+              "at": "fireball",
+              "on": "senior",
+              "part": "hand"
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "and burped",
+          "place": "hall",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low",
+            "on": "prop:dr"
+          },
+          "props": [
+            {
+              "id": "dr",
+              "kind": "dragon",
+              "color": "#2e8b57",
+              "color2": "#e8c46a",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 0.9
+            }
+          ],
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "burped",
+              "on": "prop:dr"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "burped",
+              "s": "womp"
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "That was my best spell",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "senior",
+              "at": "center",
+              "face": "sad",
+              "do": "cry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s36"
+        },
+        {
+          "at": "Then I understood",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "ring",
+              "at": "understood",
+              "on": "me",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s37"
+        },
+        {
+          "at": "I had to finish mine",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s38"
+        },
+        {
+          "at": "And then the dragon got very",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "shout",
+              "do": "pointUp",
+              "y": 1.1
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "kind": "table",
+              "at": "center"
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "very sleepy",
+          "place": "hall",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "on": "prop:dr"
+          },
+          "props": [
+            {
+              "id": "dr",
+              "kind": "dragon",
+              "color": "#2e8b57",
+              "color2": "#e8c46a",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 0.9
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "sleepy",
+              "on": "prop:dr"
+            }
+          ],
+          "id": "s40"
+        },
+        {
+          "at": "It yawned curled up",
+          "place": "hall",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "on": "prop:dr"
+          },
+          "props": [
+            {
+              "id": "dr",
+              "kind": "dragon",
+              "color": "#2e8b57",
+              "color2": "#e8c46a",
+              "at": [
+                0,
+                -10
+              ],
+              "s": 0.9,
+              "vanish": "turned"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "turned",
+              "on": "prop:dr",
+              "size": 3
+            }
+          ],
+          "id": "s41"
+        },
+        {
+          "at": "the biggest cake",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "wow",
+              "do": "shock",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "ck",
+              "kind": "cake",
+              "at": [
+                3,
+                -6
+              ],
+              "s": 5,
+              "key": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "biggest",
+              "on": "prop:ck"
+            },
+            {
+              "type": "confetti",
+              "at": "baked"
+            }
+          ],
+          "whoosh": true,
+          "id": "s42"
+        },
+        {
+          "at": "Best Friday ever",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "center",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "laugh",
+            "do": "cheer"
+          },
+          "id": "s43"
+        },
+        {
+          "at": "a story about a pudding",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "id": "s44"
+        },
+        {
+          "at": "The pudding hasn't stopped shaking",
+          "place": "hall",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": "prop:pud"
+          },
+          "props": [
+            {
+              "id": "pud",
+              "kind": "slime",
+              "color": "#6bd16b",
+              "s": 1.2,
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "shaking",
+              "amount": 0.4
+            }
+          ],
+          "id": "s45"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s46"
+        }
+      ]
+    }
+  ]
+}

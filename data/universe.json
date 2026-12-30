@@ -834,13 +834,23 @@
    "story": "S0064",
    "who": "ironjaw",
    "note": "introduced: the golem of the bestiary's last page; obeyed when Hoodie said his true name (drowned by thunder), knelt, crumbled into pebbles; one warm pebble is in Hoodie's pocket"
+  },
+  {
+   "story": "S0065",
+   "who": "gristle",
+   "note": "Friday dream lunch: Hoodie told her a bedtime story about a hungry dragon, lunch was a dragon that ate lunch (and her ladle); the story's ending turned it into a giant cake; now wants a story about a pudding"
+  },
+  {
+   "story": "S0065",
+   "who": "pudding",
+   "note": "goes with Hoodie on Thursday bedtime-story duty; shaking since Gristle asked for a story about a pudding"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 18,
+  "episodes_in_book": 19,
   "last_milestone": null,
   "shown": [
    {
