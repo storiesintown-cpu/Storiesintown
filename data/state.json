@@ -325,6 +325,12 @@
         2
       ],
       "discarded": false
+    },
+    "S0055": {
+      "published": [
+        1
+      ],
+      "discarded": false
     }
   },
   "pending": [
@@ -381,45 +387,30 @@
       "impacts": null,
       "batch": "2026-12-30",
       "publish_at": "2026-12-30T19:30:00+00:00"
-    },
-    {
-      "vid": "S0055_p1",
-      "story": "S0055",
-      "part": 1,
-      "seed": 0,
-      "message_id": 445,
-      "title": "In this town, every argument ends in a dance-off",
-      "created": "2026-12-30T06:00:13+00:00",
-      "clean": true,
-      "thumb_t": 4.05,
-      "impacts": null,
-      "batch": "2026-12-30",
-      "publish_at": "2026-12-30T13:00:00+00:00",
-      "reminded": true
     }
   ],
   "produced": {
-    "2026-12-20": 8,
-    "2026-12-29": 4,
-    "2026-12-18": 3,
-    "2026-12-16": 3,
     "2026-12-27": 4,
+    "2026-12-20": 8,
+    "2026-12-30": 4,
+    "2026-12-15": 3,
+    "2026-12-17": 3,
+    "2026-12-21": 3,
+    "2026-12-29": 4,
+    "2026-12-12": 3,
+    "2026-12-14": 3,
+    "2026-12-23": 3,
+    "2026-12-25": 3,
+    "2026-12-19": 4,
+    "2026-12-18": 3,
+    "2026-12-09": 4,
+    "2026-12-24": 5,
+    "2026-12-08": 2,
+    "2026-12-10": 4,
+    "2026-12-16": 3,
+    "2026-12-13": 3,
     "2026-12-28": 4,
     "2026-12-22": 3,
-    "2026-12-15": 3,
-    "2026-12-24": 5,
-    "2026-12-09": 4,
-    "2026-12-13": 3,
-    "2026-12-14": 3,
-    "2026-12-17": 3,
-    "2026-12-08": 2,
-    "2026-12-30": 4,
-    "2026-12-21": 3,
-    "2026-12-19": 4,
-    "2026-12-12": 3,
-    "2026-12-10": 4,
-    "2026-12-25": 3,
-    "2026-12-23": 3,
     "2026-12-11": 3
   },
   "telegram_offset": 444748027,
@@ -2487,6 +2478,33 @@
         "facebook": {
           "id": "1493536802988736",
           "url": "https://www.facebook.com/reel/1493536802988736",
+          "status": "ready"
+        }
+      }
+    },
+    {
+      "t": "2026-12-30T13:05:19+00:00",
+      "event": "published",
+      "vid": "S0055_p1",
+      "res": {
+        "youtube": {
+          "id": "J1bmjwQUYxk",
+          "url": "https://youtube.com/shorts/J1bmjwQUYxk",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18014559759006805",
+          "url": "https://www.instagram.com/reel/DhktxBFKecz/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "facebook": {
+          "id": "1215433201156148",
+          "url": "https://www.facebook.com/reel/1215433201156148",
           "status": "ready"
         }
       }
