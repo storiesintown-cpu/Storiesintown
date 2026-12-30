@@ -844,13 +844,33 @@
    "story": "S0065",
    "who": "pudding",
    "note": "goes with Hoodie on Thursday bedtime-story duty; shaking since Gristle asked for a story about a pudding"
+  },
+  {
+   "story": "S0066",
+   "who": "tobia",
+   "note": "full-moon Beast (only the viewer knows): knocks on every door to give bread, nobody opens; offered Hoodie the honey loaf, howled Gorm into the flour sacks, fled at sunrise; walked in yawning in a torn apron, remembers nothing"
+  },
+  {
+   "story": "S0066",
+   "who": "gorm",
+   "note": "forged triple locks for every door; hunted the Beast with the guards, hit the bench with his chain, was howled into the flour sacks"
+  },
+  {
+   "story": "S0066",
+   "who": "mum",
+   "note": "pushes the table against the door on full moons; whispered \"Don't you dare\" at the knocks"
+  },
+  {
+   "story": "S0066",
+   "who": "granny_pell",
+   "note": "knits by the window on full moons and pretends she is not listening"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 19,
+  "episodes_in_book": 20,
   "last_milestone": null,
   "shown": [
    {
@@ -907,6 +927,11 @@
     "story": "S0064",
     "thread": "the Seeing Lenses",
     "detail": "First Exam: Ironjaw's foot cracks Hoodie's left lens (a little lightning bolt); through the crack he reads only half of the golem's golden rule (SAY YOUR TRUE ...), then guesses NAME; the lens stays cracked."
+   },
+   {
+    "story": "S0066",
+    "thread": "the Seeing Lenses",
+    "detail": "Through the crack in his left lens Hoodie sees, for one second, two pointy grey wolf ears on Tobia; he blinks, they are gone, and he decides he needs new glasses (the crack shows something too)."
    }
   ],
   "open_threads": [
@@ -921,7 +946,9 @@
    "Val's grey candle stub",
    "Nonna's MISSING poster (round glasses drawn on it) now in Hoodie's room",
    "the crack across Hoodie's left lens (Mira can't heal glass)",
-   "Ironjaw's warm grey pebble in Hoodie's pocket"
+   "Ironjaw's warm grey pebble in Hoodie's pocket",
+   "the cracked lens showed wolf ears on Tobia for a second",
+   "Hoodie opens his door on full moons and gets honey bread from the Beast"
   ],
   "note": "Read writer/saga.md. After each story append to 'shown' {story, thread, detail}; set last_milestone when one is reached; move book when its last milestone is done."
  },

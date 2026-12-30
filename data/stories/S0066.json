@@ -1,0 +1,3835 @@
+{
+  "id": "S0066",
+  "engine": "kit",
+  "rule": "In this town, on full-moon nights, something knocks three times on every door, and nobody has ever opened.",
+  "title": "In this town, never open the door on a full moon",
+  "description": "On full moons something knocks on every door and nobody opens. I looked through the keyhole, and two yellow eyes looked back.",
+  "hashtags": [
+    "#fullmoon",
+    "#werewolf",
+    "#spooky",
+    "#baker",
+    "#knock",
+    "#fantasy"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 3,
+      "story": {
+        "title": "In this town, never open the door on a full moon",
+        "rule": "In this town, on full-moon nights, something knocks three times on every door, and nobody has ever opened.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "tobia": {
+            "build": "round",
+            "shirt": "#f0ead8",
+            "front": "buttons",
+            "frontAcc": "#c9a227",
+            "pants": "#6b4a2b",
+            "shoes": "#3a2614",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#6b4a2b",
+            "hat": "chef",
+            "hatColor": "#ffffff",
+            "extras": [
+              "sash"
+            ]
+          },
+          "gorm": {
+            "build": "round",
+            "shirt": "#5a4a40",
+            "front": "buttons",
+            "frontAcc": "#2a1a10",
+            "pants": "#3a2a20",
+            "shoes": "#1a1010",
+            "skin": "#c68642",
+            "hair": "short",
+            "hairColor": "#1a1010",
+            "extras": [
+              "goggles"
+            ]
+          },
+          "mum": {
+            "build": "adult",
+            "shirt": "#4a7ab0",
+            "front": "dress",
+            "frontAcc": "#ffffff",
+            "pants": "#2a4a70",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#5a3a1a",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "granny_pell": {
+            "build": "small",
+            "shirt": "#8a5a9a",
+            "front": "buttons",
+            "frontAcc": "#f2e2c2",
+            "pants": "#5a3a6a",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e8e8e8",
+            "extras": [
+              "sash"
+            ],
+            "faceStyle": {
+              "glasses": "#6a4a2a",
+              "blush": 1
+            }
+          },
+          "innkeeper": {
+            "build": "round",
+            "shirt": "#e8d8b4",
+            "front": "buttons",
+            "frontAcc": "#7a1f2a",
+            "pants": "#5a3a1a",
+            "shoes": "#3a2614",
+            "skin": "#f1c27d",
+            "hair": "curly",
+            "hairColor": "#a0401a",
+            "extras": [
+              "sash"
+            ]
+          },
+          "guard": {
+            "build": "adult",
+            "shirt": "#8a929e",
+            "front": "armor",
+            "frontAcc": "#a3141e",
+            "pants": "#5a606a",
+            "shoes": "#3a3e46",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons"
+            ]
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "guard2": {
+            "build": "adult",
+            "shirt": "#8a929e",
+            "front": "armor",
+            "frontAcc": "#23395b",
+            "pants": "#5a606a",
+            "shoes": "#3a3e46",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons"
+            ]
+          }
+        },
+        "voices": {
+          "tobia": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": -5,
+            "pitch": -6
+          },
+          "gorm": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-4%"
+          },
+          "mum": {
+            "name": "en-US-EmmaMultilingualNeural"
+          },
+          "guard": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 6,
+            "pitch": 4
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "In this town, on full-moon nights, something knocks three times on every door, and nobody has ever opened.",
+            "mood": "night"
+          },
+          {
+            "text": "Knock. Knock. Knock. Then heavy footsteps, to the next house. And the next. Every door in town, until the moon goes down.",
+            "mood": "night"
+          },
+          {
+            "text": "Forty years ago, old Mayor Pumble opened his door. In the morning they found him in the square, holding a loaf of bread. He never said one word about it.",
+            "mood": "flashback"
+          },
+          {
+            "text": "So on full moons, the Town locks up. Gorm the blacksmith forges triple locks for every house.",
+            "mood": "light"
+          },
+          {
+            "text": "Three locks. Nothing gets through.",
+            "mood": "light",
+            "speaker": "gorm",
+            "emotion": "proud"
+          },
+          {
+            "text": "Mum pushes the table against the door. The innkeeper sleeps with a sword. Granny Pell knits by the window and pretends she's not listening.",
+            "mood": "light"
+          },
+          {
+            "text": "And me? I've always wanted to know what's out there. My bedroom window looks straight at our door.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "The only one who isn't scared is Tobia the baker. On full moons he closes early and goes straight to bed.",
+            "mood": "light"
+          },
+          {
+            "text": "Full moon. Early night for me.",
+            "mood": "light",
+            "speaker": "tobia",
+            "emotion": "happy"
+          },
+          {
+            "text": "Tonight, the knocks reached our street. Number three. Number five. Then our door.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Knock. Knock. Knock.",
+            "mood": "hush"
+          },
+          {
+            "text": "Don't you dare.",
+            "mood": "hush",
+            "speaker": "mum",
+            "emotion": "whisper"
+          },
+          {
+            "text": "I didn't open it. I just crept downstairs and put my eye to the keyhole.",
+            "mood": "hush"
+          },
+          {
+            "text": "Then came a fourth knock. Nobody had ever heard a fourth knock.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Hello?",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "whisper"
+          },
+          {
+            "text": "And two yellow eyes looked back at me through the keyhole.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "opener": "rooftops"
+          },
+          "sky": "night",
+          "id": "s01"
+        },
+        {
+          "at": "on full-moon nights",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "sky": "night",
+          "id": "s02"
+        },
+        {
+          "at": "something knocks three times",
+          "place": "home",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "knocks",
+              "s": "knock"
+            }
+          ],
+          "id": "s03"
+        },
+        {
+          "at": "nobody has ever opened",
+          "place": "living",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "id": "s04"
+        },
+        {
+          "at": "Knock Knock Knock",
+          "place": "neighbor",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "Knock",
+              "s": "knock"
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "Then heavy footsteps",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                5,
+                -14
+              ],
+              "walk": true
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "And the next",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                -4,
+                -12
+              ],
+              "walk": true
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "Every door in town",
+          "place": "plazaSouth",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -25
+          },
+          "sky": "night",
+          "id": "s08"
+        },
+        {
+          "at": "until the moon goes down",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s09"
+        },
+        {
+          "at": "Forty years ago",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night",
+          "look": "flashback",
+          "id": "s10"
+        },
+        {
+          "at": "opened his door",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "look": "flashback",
+          "id": "s11"
+        },
+        {
+          "at": "they found him in the square",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "center",
+              "face": "meh",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "mayor"
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "holding a loaf of bread",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "center",
+              "face": "meh",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "mayor"
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "He never said one word",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "mayor",
+              "at": "center",
+              "face": "meh",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "look": "flashback",
+          "id": "s14"
+        },
+        {
+          "at": "So on full moons",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "dusk",
+          "id": "s15"
+        },
+        {
+          "at": "the Town locks up",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "door",
+              "face": "scared",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "dusk",
+          "sfx": [
+            {
+              "at": "up",
+              "s": "slam"
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "Gorm the blacksmith forges",
+          "place": "street",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "left",
+              "face": "proud",
+              "do": "present",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "lockbox",
+              "at": [
+                2.6,
+                0.5
+              ]
+            }
+          ],
+          "id": "s17"
+        },
+        {
+          "at": "for every house",
+          "place": "street",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "left",
+              "face": "proud",
+              "do": "point",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s18"
+        },
+        {
+          "at": "Three locks",
+          "place": "street",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "proud",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s19"
+        },
+        {
+          "at": "Mum pushes the table",
+          "place": "living",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "front",
+              "face": "determined",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "kind": "table",
+              "at": [
+                3,
+                0
+              ]
+            }
+          ],
+          "id": "s20"
+        },
+        {
+          "at": "The innkeeper sleeps",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "innkeeper",
+              "at": "bed",
+              "face": "scared",
+              "do": "sleep"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "kind": "sword",
+              "at": [
+                2.5,
+                1
+              ]
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "Granny Pell knits",
+          "place": "living",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "sofa",
+              "face": "smug",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "id": "s22"
+        },
+        {
+          "at": "pretends she's not listening",
+          "place": "living",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "sofa",
+              "face": "smug",
+              "do": "sit",
+              "then": [
+                {
+                  "at": "listening",
+                  "face": "blink"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "id": "s23"
+        },
+        {
+          "at": "And me",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "sky": "roomNight",
+          "id": "s24"
+        },
+        {
+          "at": "what's out there",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 25
+          },
+          "sky": "roomNight",
+          "id": "s25"
+        },
+        {
+          "at": "My bedroom window looks",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle",
+              "y": 4
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night",
+          "id": "s26"
+        },
+        {
+          "at": "straight at our door",
+          "place": "home",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s27"
+        },
+        {
+          "at": "The only one who isn't scared",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "door",
+              "face": "happy",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "Tobia",
+                  "do": "wave",
+                  "face": "grin"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "dusk",
+          "id": "s28"
+        },
+        {
+          "at": "he closes early",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "door",
+              "face": "sleepy",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "id": "s29"
+        },
+        {
+          "at": "Full moon Early night",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "sleepy",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "night",
+              "on": "tobia"
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "Tonight the knocks reached",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -12
+              ],
+              "walk": true
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "Number three",
+          "place": "neighbor",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "three",
+              "s": "knock"
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "Then our door",
+          "place": "home",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "whoosh": true,
+          "id": "s33"
+        },
+        {
+          "at": "Knock Knock Knock",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared"
+            },
+            {
+              "who": "mum",
+              "at": "right",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "roomNight",
+          "sfx": [
+            {
+              "at": "Knock",
+              "s": "knock"
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "Don't you dare",
+          "place": "living",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "center",
+              "face": "worried",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "id": "s35"
+        },
+        {
+          "at": "I didn't open it",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "id": "s36"
+        },
+        {
+          "at": "I just crept downstairs",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "sneak",
+              "to": "right",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "move": "follow"
+          },
+          "sky": "roomNight",
+          "id": "s37"
+        },
+        {
+          "at": "put my eye to the keyhole",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "look"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15
+          },
+          "sky": "roomNight",
+          "id": "s38"
+        },
+        {
+          "at": "Then came a fourth knock",
+          "place": "home",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "fourth",
+              "s": "knock"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "fourth",
+              "amount": 0.5
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "Nobody had ever heard",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock",
+              "then": [
+                {
+                  "at": "Hello",
+                  "face": "worried",
+                  "do": "talk"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "roomNight",
+          "id": "s40"
+        },
+        {
+          "at": "And two yellow eyes",
+          "place": "home",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "on": "prop:wolf"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "whoosh": true,
+          "fx": [
+            {
+              "type": "glow",
+              "at": "eyes",
+              "on": "prop:wolf",
+              "part": "face",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s41"
+        },
+        {
+          "at": "looked back at me",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "roomNight",
+          "id": "s42"
+        },
+        {
+          "at": "Want part two",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "id": "s43"
+        },
+        {
+          "at": "Comment part two",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 2",
+              "sub": "THE FOURTH KNOCK"
+            }
+          ],
+          "id": "s44"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 3,
+      "story": {
+        "title": "In this town, never open the door on a full moon",
+        "rule": "In this town, on full-moon nights, something knocks three times on every door, and nobody has ever opened.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "tobia": {
+            "build": "round",
+            "shirt": "#f0ead8",
+            "front": "buttons",
+            "frontAcc": "#c9a227",
+            "pants": "#6b4a2b",
+            "shoes": "#3a2614",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#6b4a2b",
+            "hat": "chef",
+            "hatColor": "#ffffff",
+            "extras": [
+              "sash"
+            ]
+          },
+          "gorm": {
+            "build": "round",
+            "shirt": "#5a4a40",
+            "front": "buttons",
+            "frontAcc": "#2a1a10",
+            "pants": "#3a2a20",
+            "shoes": "#1a1010",
+            "skin": "#c68642",
+            "hair": "short",
+            "hairColor": "#1a1010",
+            "extras": [
+              "goggles"
+            ]
+          },
+          "mum": {
+            "build": "adult",
+            "shirt": "#4a7ab0",
+            "front": "dress",
+            "frontAcc": "#ffffff",
+            "pants": "#2a4a70",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#5a3a1a",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "granny_pell": {
+            "build": "small",
+            "shirt": "#8a5a9a",
+            "front": "buttons",
+            "frontAcc": "#f2e2c2",
+            "pants": "#5a3a6a",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e8e8e8",
+            "extras": [
+              "sash"
+            ],
+            "faceStyle": {
+              "glasses": "#6a4a2a",
+              "blush": 1
+            }
+          },
+          "innkeeper": {
+            "build": "round",
+            "shirt": "#e8d8b4",
+            "front": "buttons",
+            "frontAcc": "#7a1f2a",
+            "pants": "#5a3a1a",
+            "shoes": "#3a2614",
+            "skin": "#f1c27d",
+            "hair": "curly",
+            "hairColor": "#a0401a",
+            "extras": [
+              "sash"
+            ]
+          },
+          "guard": {
+            "build": "adult",
+            "shirt": "#8a929e",
+            "front": "armor",
+            "frontAcc": "#a3141e",
+            "pants": "#5a606a",
+            "shoes": "#3a3e46",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons"
+            ]
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "guard2": {
+            "build": "adult",
+            "shirt": "#8a929e",
+            "front": "armor",
+            "frontAcc": "#23395b",
+            "pants": "#5a606a",
+            "shoes": "#3a3e46",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons"
+            ]
+          }
+        },
+        "voices": {
+          "tobia": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": -5,
+            "pitch": -6
+          },
+          "gorm": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-4%"
+          },
+          "mum": {
+            "name": "en-US-EmmaMultilingualNeural"
+          },
+          "guard": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 6,
+            "pitch": 4
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part three",
+            "PART 3"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, something knocked four times on our door, and two yellow eyes looked through the keyhole.",
+            "mood": "flashback"
+          },
+          {
+            "text": "Then it was gone. Big, furry, on two legs, running down the street faster than a horse.",
+            "mood": "chaos"
+          },
+          {
+            "text": "In the morning, nobody's door was open. But every door had three claw marks, and the whole street smelled of cinnamon.",
+            "mood": "light"
+          },
+          {
+            "text": "It scratched my lock. Nobody scratches my lock.",
+            "mood": "light",
+            "speaker": "gorm",
+            "emotion": "angry"
+          },
+          {
+            "text": "Full moons last three nights here. So on night two, Gorm and the guards set a trap in the square.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "The plan: a giant ham in the middle, a net up on the roof, Gorm hiding behind the bench.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "And me? I wasn't invited. So I watched from behind a barrel.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "Midnight. The Beast came. It sniffed the ham. It walked right past the ham.",
+            "mood": "trouble"
+          },
+          {
+            "text": "It went to the nearest guard and knocked on his helmet. Three times.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Uh. Nobody's home?",
+            "mood": "trouble",
+            "speaker": "guard",
+            "emotion": "scared"
+          },
+          {
+            "text": "The net fell. The Beast jumped onto a roof. Gorm swung his chain and hit the bench. The Beast was gone.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Everyone went home angry. But I'd seen something on the cobbles. White footprints.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "Paw prints made of flour?",
+            "mood": "sneaky",
+            "speaker": "me",
+            "emotion": "whisper"
+          },
+          {
+            "text": "I followed them. Past the inn. Around the town hall. Across the square. Straight to the bakery.",
+            "mood": "night"
+          },
+          {
+            "text": "The door was open. A candle was lit. And something huge was kneading dough.",
+            "mood": "hush"
+          },
+          {
+            "text": "It stopped. It sniffed. And it turned around.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Want part three? Comment part three!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously in this town",
+          "place": "home",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night",
+          "look": "flashback",
+          "sfx": [
+            {
+              "at": "knocked",
+              "s": "knock"
+            }
+          ],
+          "id": "s01"
+        },
+        {
+          "at": "two yellow eyes",
+          "place": "home",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": "prop:wolf"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "eyes",
+              "on": "prop:wolf",
+              "part": "face",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s02"
+        },
+        {
+          "at": "Then it was gone",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -8
+              ],
+              "run": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "gone",
+              "on": "prop:wolf"
+            }
+          ],
+          "id": "s03"
+        },
+        {
+          "at": "on two legs",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low",
+            "on": "prop:wolf"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -4
+              ],
+              "run": true
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "faster than a horse",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                -6,
+                -14
+              ],
+              "run": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "faster",
+              "on": "prop:wolf"
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "In the morning",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "door",
+              "face": "worried",
+              "do": "look",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "morning",
+          "id": "s06"
+        },
+        {
+          "at": "every door had three claw marks",
+          "place": "home",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "door",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "morning",
+          "sfx": [
+            {
+              "at": "claw",
+              "s": "scratch"
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "smelled of cinnamon",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "left",
+              "face": "love",
+              "do": "idle"
+            },
+            {
+              "who": "folk3",
+              "at": "right",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "morning",
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "cinnamon",
+              "on": "folk2",
+              "color": "#e8a050"
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "It scratched my lock",
+          "place": "street",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "left",
+              "face": "angry",
+              "do": "angry"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "props": [
+            {
+              "kind": "lockbox",
+              "at": [
+                2.4,
+                0.5
+              ]
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "Nobody scratches my lock",
+          "place": "street",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "shout",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "low"
+          },
+          "id": "s10"
+        },
+        {
+          "at": "Full moons last three nights",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "sky": "night",
+          "id": "s11"
+        },
+        {
+          "at": "Gorm and the guards",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "frontLeft",
+              "face": "determined",
+              "do": "fist"
+            },
+            {
+              "who": "guard",
+              "at": "farLeft",
+              "face": "determined",
+              "do": "idle"
+            },
+            {
+              "who": "guard2",
+              "at": "farRight",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "night",
+          "id": "s12"
+        },
+        {
+          "at": "a giant ham in the middle",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "guard",
+              "at": "left",
+              "face": "meh",
+              "do": "point",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "ham",
+              "kind": "loaf",
+              "at": [
+                2.5,
+                0
+              ],
+              "s": 2.5,
+              "color": "#c0605a"
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "a net up on the roof",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "guard2",
+              "at": "center",
+              "face": "worried",
+              "do": "idle",
+              "y": 9
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s14"
+        },
+        {
+          "at": "Gorm hiding behind the bench",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "bench",
+              "face": "determined",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "night",
+          "id": "s15"
+        },
+        {
+          "at": "And me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "sky": "night",
+          "id": "s16"
+        },
+        {
+          "at": "I watched from behind a barrel",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "sneak",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "night",
+          "id": "s17"
+        },
+        {
+          "at": "Midnight The Beast came",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -10
+              ],
+              "walk": true
+            }
+          ],
+          "clock": [
+            0,
+            0
+          ],
+          "id": "s18"
+        },
+        {
+          "at": "It sniffed the ham",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "on": "prop:wolf"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -2
+              ]
+            },
+            {
+              "id": "ham",
+              "kind": "loaf",
+              "at": [
+                2,
+                0
+              ],
+              "s": 2.5,
+              "color": "#c0605a"
+            }
+          ],
+          "id": "s19"
+        },
+        {
+          "at": "right past the ham",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "id": "s20"
+        },
+        {
+          "at": "It went to the nearest guard",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "guard",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                3.5,
+                -1
+              ]
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "knocked on his helmet",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "guard",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "helmet",
+              "s": "knock"
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "Three times",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "guard",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "times",
+              "s": "knock"
+            }
+          ],
+          "id": "s23"
+        },
+        {
+          "at": "Uh Nobody's home",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "guard",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "id": "s24"
+        },
+        {
+          "at": "The net fell",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "guard2",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "shake",
+              "at": "fell",
+              "amount": 0.4
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "The Beast jumped onto a roof",
+          "place": "plazaWest",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -8
+              ],
+              "y": 9
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "jumped",
+              "on": "prop:wolf"
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "Gorm swung his chain",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "angry",
+              "do": "throw"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "speed",
+              "at": "swung",
+              "on": "gorm"
+            }
+          ],
+          "id": "s27"
+        },
+        {
+          "at": "and hit the bench",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "gasp",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "impact",
+              "at": "hit",
+              "on": "gorm"
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "The Beast was gone",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -10
+          },
+          "sky": "night",
+          "id": "s29"
+        },
+        {
+          "at": "Everyone went home angry",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "left",
+              "face": "angry",
+              "do": "angry"
+            },
+            {
+              "who": "guard",
+              "at": "right",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "id": "s30"
+        },
+        {
+          "at": "I'd seen something on the cobbles",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "look",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s31"
+        },
+        {
+          "at": "White footprints",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "high"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "footprints",
+              "on": [
+                0,
+                0.1,
+                2
+              ],
+              "color": "#ffffff"
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "Paw prints made of flour",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "id": "s33"
+        },
+        {
+          "at": "I followed them",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "sneak",
+              "to": "right",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "follow"
+          },
+          "sky": "night",
+          "id": "s34"
+        },
+        {
+          "at": "Around the town hall",
+          "place": "townhall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "clock": [
+            0,
+            20
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "Across the square",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "sneak",
+              "to": "center",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "sky": "night",
+          "id": "s36"
+        },
+        {
+          "at": "Straight to the bakery",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "move": "push"
+          },
+          "sky": "night",
+          "whoosh": true,
+          "id": "s37"
+        },
+        {
+          "at": "The door was open",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "sneak",
+              "look": "door"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "id": "s38"
+        },
+        {
+          "at": "A candle was lit",
+          "place": "bakeryIn",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "candle",
+              "on": [
+                0,
+                3,
+                -2
+              ],
+              "color": "#ffb050"
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "something huge was kneading dough",
+          "place": "bakeryIn",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "on": "prop:wolf"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -1
+              ],
+              "ry": 180
+            }
+          ],
+          "id": "s40"
+        },
+        {
+          "at": "It stopped",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "sky": "roomNight",
+          "id": "s41"
+        },
+        {
+          "at": "It sniffed",
+          "place": "bakeryIn",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "on": "prop:wolf"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -1
+              ],
+              "ry": 150
+            }
+          ],
+          "id": "s42"
+        },
+        {
+          "at": "And it turned around",
+          "place": "bakeryIn",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "height": "low",
+            "on": "prop:wolf"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -1
+              ]
+            }
+          ],
+          "whoosh": true,
+          "fx": [
+            {
+              "type": "glow",
+              "at": "turned",
+              "on": "prop:wolf",
+              "part": "face",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s43"
+        },
+        {
+          "at": "Want part three",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s44"
+        },
+        {
+          "at": "Comment part three",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 3",
+              "sub": "THE BAKERY"
+            }
+          ],
+          "id": "s45"
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "parts": 3,
+      "story": {
+        "title": "In this town, never open the door on a full moon",
+        "rule": "In this town, on full-moon nights, something knocks three times on every door, and nobody has ever opened.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "tobia": {
+            "build": "round",
+            "shirt": "#f0ead8",
+            "front": "buttons",
+            "frontAcc": "#c9a227",
+            "pants": "#6b4a2b",
+            "shoes": "#3a2614",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#6b4a2b",
+            "hat": "chef",
+            "hatColor": "#ffffff",
+            "extras": [
+              "sash"
+            ]
+          },
+          "gorm": {
+            "build": "round",
+            "shirt": "#5a4a40",
+            "front": "buttons",
+            "frontAcc": "#2a1a10",
+            "pants": "#3a2a20",
+            "shoes": "#1a1010",
+            "skin": "#c68642",
+            "hair": "short",
+            "hairColor": "#1a1010",
+            "extras": [
+              "goggles"
+            ]
+          },
+          "mum": {
+            "build": "adult",
+            "shirt": "#4a7ab0",
+            "front": "dress",
+            "frontAcc": "#ffffff",
+            "pants": "#2a4a70",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#5a3a1a",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "granny_pell": {
+            "build": "small",
+            "shirt": "#8a5a9a",
+            "front": "buttons",
+            "frontAcc": "#f2e2c2",
+            "pants": "#5a3a6a",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e8e8e8",
+            "extras": [
+              "sash"
+            ],
+            "faceStyle": {
+              "glasses": "#6a4a2a",
+              "blush": 1
+            }
+          },
+          "innkeeper": {
+            "build": "round",
+            "shirt": "#e8d8b4",
+            "front": "buttons",
+            "frontAcc": "#7a1f2a",
+            "pants": "#5a3a1a",
+            "shoes": "#3a2614",
+            "skin": "#f1c27d",
+            "hair": "curly",
+            "hairColor": "#a0401a",
+            "extras": [
+              "sash"
+            ]
+          },
+          "guard": {
+            "build": "adult",
+            "shirt": "#8a929e",
+            "front": "armor",
+            "frontAcc": "#a3141e",
+            "pants": "#5a606a",
+            "shoes": "#3a3e46",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons"
+            ]
+          },
+          "mayor": {
+            "preset": "mayor"
+          },
+          "guard2": {
+            "build": "adult",
+            "shirt": "#8a929e",
+            "front": "armor",
+            "frontAcc": "#23395b",
+            "pants": "#5a606a",
+            "shoes": "#3a3e46",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons"
+            ]
+          }
+        },
+        "voices": {
+          "tobia": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": -5,
+            "pitch": -6
+          },
+          "gorm": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-4%"
+          },
+          "mum": {
+            "name": "en-US-EmmaMultilingualNeural"
+          },
+          "guard": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 6,
+            "pitch": 4
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [],
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, flour paw prints led me to the bakery, and the Beast turned around.",
+            "mood": "flashback"
+          },
+          {
+            "text": "Up close, it was taller than the oven. Grey fur. Yellow eyes. And a torn white apron.",
+            "mood": "trouble"
+          },
+          {
+            "text": "It growled. I froze. Then it picked up a honey loaf and held it out to me.",
+            "mood": "wonder"
+          },
+          {
+            "text": "For... me?",
+            "mood": "wonder",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Then I understood. The knocks. It was bringing bread to every house in town. And nobody ever opened.",
+            "mood": "wonder"
+          },
+          {
+            "text": "That's why the shelves are full of old bread every full-moon morning.",
+            "mood": "wonder"
+          },
+          {
+            "text": "That's when Gorm and the guards burst in with the net.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Get behind me, Hoodie!",
+            "mood": "chaos",
+            "speaker": "gorm",
+            "emotion": "shout"
+          },
+          {
+            "text": "Stop! It only wants to give you bread!",
+            "mood": "chaos",
+            "speaker": "me",
+            "emotion": "shout"
+          },
+          {
+            "text": "Gorm didn't stop. He charged. The Beast threw back its head and howled.",
+            "mood": "chaos"
+          },
+          {
+            "text": "The howl hit like a wall. Gorm flew backwards into the flour sacks. The guards dropped the net.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Then the sun came up. The Beast looked at the window, jumped, and was gone.",
+            "mood": "trouble"
+          },
+          {
+            "text": "A minute later, Tobia walked in the back door, yawning, in a torn apron.",
+            "mood": "light"
+          },
+          {
+            "text": "Why is everyone in my bakery?",
+            "mood": "light",
+            "speaker": "tobia",
+            "emotion": "surprised"
+          },
+          {
+            "text": "Gorm told him everything. Tobia just laughed and scratched behind his ear.",
+            "mood": "light"
+          },
+          {
+            "text": "And for one second, through the crack in my left lens, Tobia had two pointy grey ears. I blinked. Gone.",
+            "mood": "hush"
+          },
+          {
+            "text": "I need new glasses.",
+            "mood": "hush"
+          },
+          {
+            "text": "Now, every full moon, one door in town opens. Mine. Fresh honey bread. Follow for more towns.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously in this town",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "night",
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "led me to the bakery",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "sneak",
+              "look": "door"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night",
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "the Beast turned around",
+          "place": "bakeryIn",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "height": "low",
+            "on": "prop:wolf"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -1
+              ]
+            }
+          ],
+          "look": "flashback",
+          "id": "s03"
+        },
+        {
+          "at": "Up close",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "scared",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                3.5,
+                -1
+              ]
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "taller than the oven",
+          "place": "bakeryIn",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low",
+            "on": "prop:wolf"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -2
+              ]
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "Grey fur",
+          "place": "bakeryIn",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "on": "prop:wolf"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -1
+              ]
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "Yellow eyes",
+          "place": "bakeryIn",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "on": "prop:wolf"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -1
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "eyes",
+              "on": "prop:wolf",
+              "part": "face",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "a torn white apron",
+          "place": "bakeryIn",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": 25,
+            "height": "high",
+            "on": "prop:wolf"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -1
+              ]
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "It growled",
+          "place": "bakeryIn",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "height": "low",
+            "on": "prop:wolf"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -1
+              ],
+              "howl": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "growled",
+              "amount": 0.4
+            }
+          ],
+          "sfx": [
+            {
+              "at": "growled",
+              "s": "roar",
+              "gain": -8
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "I froze",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "roomNight",
+          "id": "s10"
+        },
+        {
+          "at": "it picked up a honey loaf",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "wow",
+              "do": "idle",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                3.5,
+                -1
+              ]
+            },
+            {
+              "id": "hl",
+              "kind": "loaf",
+              "at": [
+                2,
+                0.5
+              ],
+              "y": 2.6,
+              "color": "#e8a83a"
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "honey",
+              "on": "prop:hl",
+              "color": "#ffd27a"
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "held it out to me",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "hl",
+              "kind": "loaf",
+              "at": [
+                1.6,
+                0.8
+              ],
+              "y": 2.6,
+              "color": "#e8a83a"
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "For me",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me",
+              "color": "#e8a83a"
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "Then I understood",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "ring",
+              "at": "understood",
+              "on": "me",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s14"
+        },
+        {
+          "at": "It was bringing bread",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "look": "flashback",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -6
+              ],
+              "walk": true
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "And nobody ever opened",
+          "place": "neighbor",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night",
+          "look": "flashback",
+          "sfx": [
+            {
+              "at": "nobody",
+              "s": "knock"
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "the shelves are full of old bread",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "counter",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "roomNight",
+          "id": "s17"
+        },
+        {
+          "at": "That's when Gorm",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "front",
+              "face": "angry",
+              "do": "fist"
+            },
+            {
+              "who": "guard",
+              "at": "left",
+              "face": "determined",
+              "do": "idle"
+            },
+            {
+              "who": "guard2",
+              "at": "right",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "shake",
+              "at": "burst",
+              "amount": 0.5
+            }
+          ],
+          "sfx": [
+            {
+              "at": "burst",
+              "s": "slam"
+            }
+          ],
+          "whoosh": true,
+          "id": "s18"
+        },
+        {
+          "at": "Get behind me Hoodie",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "shout",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "roomNight",
+          "id": "s19"
+        },
+        {
+          "at": "Stop It only wants",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "shout",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "roomNight",
+          "id": "s20"
+        },
+        {
+          "at": "Gorm didn't stop",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "angry",
+              "do": "angry"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "id": "s21"
+        },
+        {
+          "at": "He charged",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "left",
+              "face": "angry",
+              "do": "fist",
+              "to": "center",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "speed",
+              "at": "charged",
+              "on": "gorm"
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "threw back its head and howled",
+          "place": "bakeryIn",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "height": "low",
+            "on": "prop:wolf"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -1
+              ],
+              "howl": true
+            }
+          ],
+          "sfx": [
+            {
+              "at": "howled",
+              "s": "roar"
+            }
+          ],
+          "id": "s23"
+        },
+        {
+          "at": "The howl hit like a wall",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "shout",
+              "do": "hurt"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "impact",
+              "at": "hit",
+              "on": "gorm"
+            },
+            {
+              "type": "shockwave",
+              "at": "wall",
+              "on": "gorm",
+              "color": "#cfd8ff"
+            }
+          ],
+          "id": "s24"
+        },
+        {
+          "at": "Gorm flew backwards",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "front",
+              "face": "scared",
+              "do": "knockback"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sacks",
+              "on": "gorm",
+              "color": "#ffffff",
+              "size": 3
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "The guards dropped the net",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "guard",
+              "at": "left",
+              "face": "scared",
+              "do": "scared"
+            },
+            {
+              "who": "guard2",
+              "at": "right",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "id": "s26"
+        },
+        {
+          "at": "Then the sun came up",
+          "place": "bakery",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "sky": "dawn",
+          "id": "s27"
+        },
+        {
+          "at": "The Beast looked at the window",
+          "place": "bakeryIn",
+          "cast": [],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "on": "prop:wolf"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -1
+              ],
+              "ry": 40
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "jumped and was gone",
+          "place": "bakeryIn",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "on": "prop:wolf"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -1
+              ],
+              "vanish": "gone"
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "gone",
+              "on": "prop:wolf",
+              "size": 3
+            }
+          ],
+          "id": "s29"
+        },
+        {
+          "at": "A minute later",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "wow",
+              "do": "idle",
+              "look": "right"
+            },
+            {
+              "who": "gorm",
+              "at": "right",
+              "face": "meh",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "room",
+          "id": "s30"
+        },
+        {
+          "at": "Tobia walked in the back door",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "counter",
+              "face": "sleepy",
+              "do": "stretch"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "room",
+          "id": "s31"
+        },
+        {
+          "at": "in a torn apron",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "counter",
+              "face": "sleepy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "high"
+          },
+          "sky": "room",
+          "id": "s32"
+        },
+        {
+          "at": "Why is everyone",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "counter",
+              "face": "wow",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "room",
+          "id": "s33"
+        },
+        {
+          "at": "Gorm told him everything",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "left",
+              "face": "angry",
+              "do": "talk",
+              "look": "tobia"
+            },
+            {
+              "who": "tobia",
+              "at": "right",
+              "face": "smile",
+              "do": "idle",
+              "look": "gorm"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "room",
+          "id": "s34"
+        },
+        {
+          "at": "Tobia just laughed",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "laugh",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "room",
+          "id": "s35"
+        },
+        {
+          "at": "scratched behind his ear",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "sheepish",
+              "do": "rub"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "room",
+          "id": "s36"
+        },
+        {
+          "at": "And for one second",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "look",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "room",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "crack",
+              "on": "me",
+              "part": "face",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s37"
+        },
+        {
+          "at": "Tobia had two pointy grey ears",
+          "place": "bakeryIn",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "on": "prop:wolf"
+          },
+          "sky": "room",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -1
+              ]
+            }
+          ],
+          "look": "flashback",
+          "whoosh": true,
+          "id": "s38"
+        },
+        {
+          "at": "I blinked Gone",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "sky": "room",
+          "id": "s39"
+        },
+        {
+          "at": "I need new glasses",
+          "place": "bakeryIn",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "room",
+          "id": "s40"
+        },
+        {
+          "at": "Now every full moon",
+          "place": "home",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "moon",
+              "s": "knock"
+            }
+          ],
+          "id": "s41"
+        },
+        {
+          "at": "one door in town opens",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "door",
+              "face": "happy",
+              "do": "wave"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "wolf",
+              "kind": "werewolf",
+              "color": "#6b5a4a",
+              "apron": true,
+              "eyes": "#ffd23f",
+              "at": [
+                3.5,
+                1
+              ]
+            }
+          ],
+          "id": "s42"
+        },
+        {
+          "at": "Fresh honey bread",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "door",
+              "face": "love",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me",
+              "color": "#e8a83a"
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "honey",
+              "on": "me"
+            }
+          ],
+          "id": "s43"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s44"
+        }
+      ]
+    }
+  ]
+}
