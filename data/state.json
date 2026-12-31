@@ -340,7 +340,8 @@
     },
     "S0057": {
       "published": [
-        1
+        1,
+        2
       ],
       "discarded": false
     }
@@ -357,21 +358,6 @@
       "clean": true,
       "thumb_t": 1.8,
       "impacts": null
-    },
-    {
-      "vid": "S0057_p2",
-      "story": "S0057",
-      "part": 2,
-      "seed": 0,
-      "message_id": 435,
-      "title": "In this town, whatever falls from the sky is yours (Part 2/3)",
-      "created": "2026-12-30T05:13:33+00:00",
-      "clean": true,
-      "thumb_t": 3.3,
-      "impacts": null,
-      "batch": "2026-12-30",
-      "publish_at": "2026-12-31T10:00:00+00:00",
-      "reminded": true
     },
     {
       "vid": "S0060_p1",
@@ -431,29 +417,29 @@
     }
   ],
   "produced": {
-    "2026-12-17": 3,
-    "2026-12-22": 3,
-    "2026-12-29": 4,
-    "2026-12-19": 4,
-    "2026-12-28": 4,
     "2026-12-18": 3,
+    "2026-12-30": 4,
+    "2026-12-10": 4,
+    "2026-12-25": 3,
     "2026-12-27": 4,
+    "2026-12-12": 3,
+    "2026-12-29": 4,
+    "2026-12-09": 4,
+    "2026-12-17": 3,
+    "2026-12-16": 3,
+    "2026-12-08": 2,
+    "2026-12-13": 3,
+    "2026-12-14": 3,
     "2026-12-21": 3,
     "2026-12-15": 3,
     "2026-12-23": 3,
     "2026-12-31": 4,
-    "2026-12-25": 3,
-    "2026-12-12": 3,
-    "2026-12-10": 4,
-    "2026-12-13": 3,
     "2026-12-11": 3,
     "2026-12-20": 8,
-    "2026-12-14": 3,
-    "2026-12-16": 3,
-    "2026-12-08": 2,
+    "2026-12-22": 3,
+    "2026-12-28": 4,
     "2026-12-24": 5,
-    "2026-12-30": 4,
-    "2026-12-09": 4
+    "2026-12-19": 4
   },
   "telegram_offset": 444748028,
   "log": [
@@ -2624,6 +2610,33 @@
       "t": "2026-12-31T05:56:00+00:00",
       "event": "produced",
       "vid": "S0058_p1"
+    },
+    {
+      "t": "2026-12-31T10:04:20+00:00",
+      "event": "published",
+      "vid": "S0057_p2",
+      "res": {
+        "youtube": {
+          "id": "BLHR2J7hmVc",
+          "url": "https://youtube.com/shorts/BLHR2J7hmVc",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18116076947294780",
+          "url": "https://www.instagram.com/reel/Dhm93N4IkIr/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "facebook": {
+          "id": "1604668878128359",
+          "url": "https://www.facebook.com/reel/1604668878128359",
+          "status": "ready"
+        }
+      }
     }
   ],
   "slot_runs": {
