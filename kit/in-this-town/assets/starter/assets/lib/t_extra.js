@@ -990,3 +990,118 @@
     if (sh.fov) { T.cam.fov = sh.fov; T.cam.updateProjectionMatrix(); } c._tgt = [w.x, w.y + sh.ty, w.z]; });
 })();
 
+
+/* Batch 5 (set dressing): every place gets small detail around where the action is, found by looking at the set itself.
+   Rays from above find the floors: grass gets tufts of blocky blades, flowers and clover; sand gets pebbles, clumps and
+   footprint dents; stone and tiles get pebbles, moss between the slabs, broken chips and cracks; wood gets planks' nails and dust;
+   snow gets lumps and ice chips. Rays sideways find the walls: loose bricks sticking out, moss, ivy strands and cracks.
+   Dust motes float in the light everywhere. Off with T.DRESS = false or "dress": false on a shot. */
+(function () {
+  const T = window.TOWN, M = (c, o) => T.mat(c, o);
+  const done = new Map();
+  const merge = (parts) => {   // [[geometry, x, y, z, rx, ry, rz, sx, sy, sz]] -> one geometry
+    const pos = [], nor = [], idx = []; let off = 0; const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), nm = new THREE.Matrix3();
+    for (const [g0, x, y, z, rx = 0, ry = 0, rz = 0, sx = 1, sy = 1, sz = 1] of parts) { const g = g0.index ? g0 : g0; q.setFromEuler(e.set(rx, ry, rz)); m4.compose(new THREE.Vector3(x, y, z), q, new THREE.Vector3(sx, sy, sz)); nm.getNormalMatrix(m4);
+      const p = g.attributes.position, n = g.attributes.normal, v = new THREE.Vector3();
+      for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i).applyMatrix4(m4); pos.push(v.x, v.y, v.z); v.fromBufferAttribute(n, i).applyMatrix3(nm).normalize(); nor.push(v.x, v.y, v.z); }
+      const ix = g.index ? g.index.array : [...Array(p.count).keys()]; for (const i of ix) idx.push(i + off); off += p.count; }
+    const out = new THREE.BufferGeometry(); out.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); out.setAttribute("normal", new THREE.Float32BufferAttribute(nor, 3)); out.setIndex(idx); return out; };
+  const B = (w, h, d) => new THREE.BoxGeometry(w, h, d);
+  // the pieces (each one geometry, drawn many times with a colour per copy)
+  let G = null;
+  const geos = () => G || (G = {
+    tuft: merge([[B(0.06, 0.5, 0.06), 0, 0.25, 0, 0, 0, 0.18], [B(0.06, 0.4, 0.06), 0.08, 0.2, 0.04, 0.1, 0, -0.3], [B(0.06, 0.36, 0.06), -0.07, 0.18, -0.05, -0.2, 0, 0.35], [B(0.05, 0.3, 0.05), 0.02, 0.15, -0.09, 0.3, 0, 0.1], [B(0.05, 0.42, 0.05), -0.03, 0.21, 0.08, -0.25, 0, -0.12]]),
+    flower: merge([[B(0.04, 0.34, 0.04), 0, 0.17, 0], [B(0.16, 0.05, 0.16), 0, 0.35, 0, 0, 0.78, 0], [B(0.1, 0.07, 0.1), 0, 0.37, 0]]),
+    clover: merge([[B(0.12, 0.03, 0.12), 0.06, 0.03, 0], [B(0.12, 0.03, 0.12), -0.05, 0.03, 0.05, 0, 0.6, 0], [B(0.12, 0.03, 0.12), -0.02, 0.03, -0.07, 0, 1.1, 0]]),
+    pebble: new THREE.DodecahedronGeometry(0.12, 0),
+    chip: merge([[B(0.3, 0.06, 0.22), 0, 0.03, 0, 0, 0.3, 0.05]]),
+    clump: merge([[B(0.28, 0.1, 0.24), 0, 0.05, 0], [B(0.16, 0.14, 0.14), 0.05, 0.09, 0.02, 0, 0.5, 0]]),
+    moss: merge([[B(0.5, 0.025, 0.36), 0, 0.012, 0], [B(0.3, 0.03, 0.22), 0.18, 0.015, 0.1, 0, 0.7, 0]]),
+    crack: merge([[B(0.5, 0.012, 0.035), 0, 0.006, 0, 0, 0.3, 0], [B(0.35, 0.012, 0.03), 0.38, 0.006, 0.12, 0, -0.5, 0], [B(0.25, 0.012, 0.025), -0.32, 0.006, -0.05, 0, 0.9, 0]]),
+    leaf: merge([[B(0.16, 0.015, 0.1), 0, 0.008, 0, 0, 0.4, 0]]),
+    snow: merge([[B(0.4, 0.14, 0.34), 0, 0.07, 0], [B(0.2, 0.1, 0.2), 0.12, 0.15, 0.05]]),
+    brick: B(0.5, 0.22, 0.22),
+    wallmoss: merge([[B(0.5, 0.36, 0.03), 0, 0, 0], [B(0.3, 0.24, 0.035), 0.24, -0.2, 0.004]]),
+    ivy: merge([[B(0.05, 1.6, 0.04), 0, -0.8, 0], [B(0.2, 0.14, 0.04), 0.08, -0.3, 0.01], [B(0.18, 0.13, 0.04), -0.09, -0.7, 0.01], [B(0.2, 0.14, 0.04), 0.07, -1.1, 0.01], [B(0.16, 0.12, 0.04), -0.07, -1.45, 0.01]]),
+    wcrack: merge([[B(0.03, 0.5, 0.02), 0, 0, 0, 0, 0, 0.3], [B(0.03, 0.35, 0.02), 0.1, -0.35, 0, 0, 0, -0.4], [B(0.025, 0.25, 0.02), -0.08, 0.3, 0, 0, 0, 0.8]]),
+  });
+  const matCache = {}; const baseM = (k, rough) => matCache[k] || (matCache[k] = new THREE.MeshStandardMaterial({ color: "#ffffff", roughness: rough }));
+  // what a floor is made of, from its colour
+  const avgCache = new WeakMap();
+  const texAvg = (tx) => { if (avgCache.has(tx)) return avgCache.get(tx); let c = null; try { const im = tx.image; const cv = T.canvas(8, 8), g = cv.getContext("2d"); g.drawImage(im, 0, 0, 8, 8); const d = g.getImageData(0, 0, 8, 8).data; let r = 0, gg = 0, b = 0; for (let i = 0; i < d.length; i += 4) { r += d[i]; gg += d[i + 1]; b += d[i + 2]; } c = new THREE.Color(r / 16320, gg / 16320, b / 16320); } catch (e) { c = null; } avgCache.set(tx, c); return c; };
+  const kindOf = (mat) => { if (!mat || !mat.color) return null; const c = mat.color.clone(); if (mat.map && mat.map.image) { const a = texAvg(mat.map); if (a) c.multiply(a); }
+    const hsl = {}; c.getHSL(hsl); const h = hsl.h * 360, s = hsl.s, l = hsl.l;
+    if (l > 0.82 && s < 0.25) return "snow";
+    if (h > 65 && h < 190 && s > 0.15 && l > 0.08) return "grass";
+    if (h > 30 && h < 60 && s > 0.3 && l > 0.45) return "sand";
+    if (h > 15 && h < 45 && s > 0.25 && l < 0.45) return "wood";
+    if (s < 0.22) return "stone";
+    return null; };
+  const blocked = (o) => { for (let p = o; p; p = p.parent) { if (!p.visible) return true; const u = p.userData || {}; if (u.actor || u.prop || u.dress) return true; if (p === T.sky || p === T.clouds || p === T.stars || p === T.moon) return true; } return false; };
+  const candidates = (center, R) => { const list = [], v = new THREE.Vector3(), bx = new THREE.Box3();
+    T.scene.traverse((o) => { if (!o.isMesh || o.isInstancedMesh) return; const m = Array.isArray(o.material) ? o.material[0] : o.material; if (!m || m.transparent || m.blending === THREE.AdditiveBlending || m.isMeshBasicMaterial) return;
+      if (!o.geometry.boundingSphere) o.geometry.computeBoundingSphere(); v.copy(o.geometry.boundingSphere.center).applyMatrix4(o.matrixWorld); const rr = o.geometry.boundingSphere.radius * o.matrixWorld.getMaxScaleOnAxis();
+      if (Math.hypot(v.x - center.x, v.z - center.z) - rr > R) return; if (blocked(o)) return; list.push(o); });
+    return list; };
+  const palette = {
+    grass: ["#4f8f3a", "#5fa544", "#3f7a31", "#6bb04c", "#4a8a2e"], flower: ["#ffd23f", "#ff6b9a", "#ffffff", "#9b7bff", "#ff8a3d"], sand: ["#c9a66b", "#b8925a", "#d8bb82", "#a98850"],
+    stone: ["#8b8780", "#9a968f", "#77736c", "#a7a39b"], moss: ["#4f6b3a", "#5d7d40", "#3f5a30"], dark: ["#2b2724", "#3a342f"], wood: ["#6b4a2e", "#5a3d25"], snow: ["#f4f8ff", "#e6eefa"], leaf: ["#b5651d", "#d4a017", "#8b4513", "#a0522d"] };
+  const pick = (arr, r) => arr[Math.floor(r * arr.length) % arr.length];
+  const INDOOR = new Set(["hall", "library", "throne", "study", "royallib", "shopIn", "jewelIn", "classroom", "living", "office", "awakening"]);
+  function dress(shotKey, center, placeName) {
+    const grp = new THREE.Group(); grp.userData.dress = 1; T.scene.add(grp);
+    const R = 26, meshes = candidates(center, R + 4); if (!meshes.length) return grp;
+    const rc = new THREE.Raycaster(), rng = T.rng(7 + shotKey.length * 31 + Math.round(center.x * 7 + center.z * 13));
+    const inst = {}; const put = (kind, mat, m4, col) => { (inst[kind] || (inst[kind] = { mat, list: [] })).list.push([m4.clone(), new THREE.Color(col)]); };
+    const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), up = new THREE.Vector3(0, 1, 0), tmpN = new THREE.Vector3(), sc = new THREE.Vector3();
+    const place = (kind, mat, p, n, s, yaw, col, tilt = 0) => { q.setFromUnitVectors(up, n); const qy = new THREE.Quaternion().setFromAxisAngle(up, yaw); q.multiply(qy); if (tilt) q.multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), tilt)); sc.set(s, s, s); m4.compose(p, q, sc); put(kind, mat, m4, col); };
+    // indoors = something overhead: no moss, leaves or grass there
+    rc.set(new THREE.Vector3(center.x, center.y + 2.5, center.z), new THREE.Vector3(0, 1, 0)); rc.far = 40; const indoor = INDOOR.has(placeName) || rc.intersectObjects(meshes, false).length > 0;
+    // floors
+    const N = 900;
+    for (let i = 0; i < N; i++) { const a = rng() * 6.283, r = Math.sqrt(rng()) * R, x = center.x + Math.cos(a) * r, z = center.z + Math.sin(a) * r;
+      rc.set(new THREE.Vector3(x, center.y + 40, z), new THREE.Vector3(0, -1, 0)); rc.far = 80; const hit = rc.intersectObjects(meshes, false)[0]; if (!hit || !hit.face) continue;
+      tmpN.copy(hit.face.normal).transformDirection(hit.object.matrixWorld); if (tmpN.y < 0.85) continue;
+      const mat = Array.isArray(hit.object.material) ? hit.object.material[hit.face.materialIndex || 0] : hit.object.material; const k = kindOf(mat); if (!k) continue;
+      const p = hit.point.clone(); p.y += 0.005; const yaw = rng() * 6.283, u = rng();
+      if (k === "grass") { if (u < 0.7) place("tuft", baseM("tuft", 0.8), p, tmpN, 0.7 + rng() * 0.8, yaw, pick(palette.grass, rng())); else if (u < 0.82) place("flower", baseM("flower", 0.6), p, tmpN, 0.8 + rng() * 0.6, yaw, pick(palette.flower, rng()));
+        else if (u < 0.93) place("clover", baseM("clover", 0.8), p, tmpN, 1 + rng(), yaw, pick(palette.grass, rng())); else place("pebble", baseM("pebble", 0.9), p, tmpN, 0.6 + rng() * 0.9, yaw, pick(palette.stone, rng()), rng()); }
+      else if (k === "sand") { if (u < 0.55) place("pebble", baseM("pebble", 0.9), p, tmpN, 0.5 + rng() * 0.8, yaw, pick(palette.stone, rng()), rng()); else if (u < 0.9) place("clump", baseM("clump", 0.95), p, tmpN, 0.6 + rng() * 0.8, yaw, pick(palette.sand, rng())); else place("tuft", baseM("tuft", 0.8), p, tmpN, 0.5 + rng() * 0.4, yaw, "#9a8a4a"); }
+      else if (k === "stone") { if (indoor && rng() < 0.55) continue;
+        if (u < 0.4) place("pebble", baseM("pebble", 0.9), p, tmpN, 0.5 + rng() * 0.8, yaw, pick(palette.stone, rng()), rng()); else if (u < 0.66) place("chip", baseM("chip", 0.9), p, tmpN, 0.7 + rng() * 0.8, yaw, pick(palette.stone, rng()));
+        else if (indoor ? u < 0.9 : u < 0.8) { if (indoor) place("chip", baseM("chip", 0.9), p, tmpN, 0.5 + rng() * 0.5, yaw, pick(palette.stone, rng())); else place("moss", baseM("moss", 1), p, tmpN, 0.6 + rng() * 1.0, yaw, pick(palette.moss, rng())); } else place("crack", baseM("crack", 1), p, tmpN, 0.8 + rng() * 1.2, yaw, pick(palette.dark, rng())); }
+      else if (k === "wood") { if (indoor && rng() < 0.6) continue;
+        if (u < 0.5 && !indoor) place("leaf", baseM("leaf", 0.9), p, tmpN, 1 + rng(), yaw, pick(palette.leaf, rng())); else if (u < 0.75) place("crack", baseM("crack", 1), p, tmpN, 0.6 + rng() * 0.6, yaw, pick(palette.dark, rng())); else place("chip", baseM("chip", 0.9), p, tmpN, 0.4 + rng() * 0.4, yaw, pick(palette.wood, rng())); }
+      else if (k === "snow") { if (u < 0.7) place("snow", baseM("snow", 0.9), p, tmpN, 0.6 + rng() * 0.9, yaw, pick(palette.snow, rng())); else place("pebble", baseM("pebble", 0.2), p, tmpN, 0.5 + rng() * 0.6, yaw, "#cfe8ff", rng()); } }
+    // walls: rays outwards from the middle at several heights
+    for (let i = 0; i < 360; i++) { const a = rng() * 6.283, y = center.y + 0.4 + rng() * 7, dir = new THREE.Vector3(Math.cos(a), 0, Math.sin(a));
+      rc.set(new THREE.Vector3(center.x, y, center.z), dir); rc.far = R + 6; const hit = rc.intersectObjects(meshes, false)[0]; if (!hit || !hit.face) continue;
+      tmpN.copy(hit.face.normal).transformDirection(hit.object.matrixWorld); if (Math.abs(tmpN.y) > 0.3) continue;
+      const mat = Array.isArray(hit.object.material) ? hit.object.material[hit.face.materialIndex || 0] : hit.object.material; const k = kindOf(mat); if (k !== "stone" && k !== "sand" && k !== "wood") continue;
+      const p = hit.point.clone().addScaledVector(tmpN, 0.01), yaw = Math.atan2(tmpN.x, tmpN.z), u = rng();
+      q.setFromAxisAngle(up, yaw); const s = 0.8 + rng() * 0.7; sc.set(s, s, s);
+      if (u < 0.35) { const pb = p.clone().addScaledVector(tmpN, 0.06); m4.compose(pb, q, sc.set(1, 1, 1)); const c = mat.color.clone(); if (mat.map) { const av = texAvg(mat.map); if (av) c.multiply(av); } c.multiplyScalar(0.85 + rng() * 0.3); put("brick", baseM("brick", 0.9), m4, c.getStyle()); }
+      else if (u < 0.6 && !indoor) { m4.compose(p, q, sc); put("wallmoss", baseM("wallmoss", 1), m4, pick(palette.moss, rng())); }
+      else if (u < 0.78 && y > center.y + 2.5 && !indoor) { m4.compose(p, q, sc); put("ivy", baseM("ivy", 0.8), m4, pick(palette.grass, rng())); }
+      else { m4.compose(p, q, sc); put("wcrack", baseM("wcrack", 1), m4, pick(palette.dark, rng())); } }
+    const gg = geos();
+    for (const [k, v] of Object.entries(inst)) { const im = new THREE.InstancedMesh(gg[k], v.mat, v.list.length); v.list.forEach(([mm, c], i) => { im.setMatrixAt(i, mm); im.setColorAt(i, c); });
+      im.instanceMatrix.needsUpdate = true; if (im.instanceColor) im.instanceColor.needsUpdate = true; im.castShadow = k === "brick" || k === "tuft" || k === "pebble" || k === "clump" || k === "snow"; im.receiveShadow = true; im.frustumCulled = false; grp.add(im); }
+    return grp;
+  }
+  // dust motes drifting in the light near the camera
+  const motes = []; let moteG = null;
+  T.onBoot(() => { moteG = new THREE.Group(); moteG.userData.dress = 1; T.scene.add(moteG); const mm = new THREE.MeshBasicMaterial({ color: "#fff6dc", transparent: true, opacity: 0.35, depthWrite: false, blending: THREE.AdditiveBlending });
+    for (let i = 0; i < 45; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.014, 0.014, 0.014), mm); m.userData.k = i; moteG.add(m); motes.push(m); } });
+  const fw = new THREE.Vector3();
+  T.onFrame((c, ph) => { if (ph !== "post") return; const s = c.shot; if (!s) return;
+    const off = T.DRESS === false || (s.data && s.data.dress === false);
+    for (const [k, g] of done) g.visible = false;
+    if (moteG) moteG.visible = !off;
+    if (off) return;
+    const key = s.id || String(s.idx);
+    if (!done.has(key)) { const tg = c._tgt ? new THREE.Vector3(c._tgt[0], 0, c._tgt[2]) : new THREE.Vector3(); tg.y = 0; T.scene.updateMatrixWorld(true); done.set(key, dress(key, tg, s.data && s.data.place)); }
+    done.get(key).visible = true;
+    if (moteG) { T.cam.getWorldDirection(fw); const base = T.cam.position.clone().addScaledVector(fw, 6); const t = c.T;
+      for (const m of motes) { const k = m.userData.k; m.position.set(base.x + (T.hash(k, 1) - 0.5) * 9 + Math.sin(t * 0.3 + k) * 0.4, base.y + (T.hash(k, 2) - 0.5) * 7 + Math.sin(t * 0.21 + k * 2) * 0.5, base.z + (T.hash(k, 3) - 0.5) * 9 + Math.cos(t * 0.25 + k) * 0.4); m.rotation.set(t + k, t * 0.7, 0); } } });
+})();

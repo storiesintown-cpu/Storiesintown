@@ -416,8 +416,9 @@
     for (const [i, p] of (d.props || []).entries()) {
       const id = p.id || p.kind + i;
       if (p.key === undefined && T.CREATURES && T.CREATURES[p.kind]) p.key = true;   // creatures are in the picture by default
+      if (p.key === undefined && ["greatdragon", "stonegolem", "greatgriffin"].includes(p.kind)) p.key = true;
       if (!PROPS[p.kind]) throw new Error(`shot ${s.id}: unknown prop "${p.kind}" (props: ${Object.keys(PROPS).join(", ")})`);
-      const holder = T.group(g);
+      const holder = T.group(g); holder.userData.prop = 1;
       if (p.rise) p.riseT = typeof p.rise === "string" ? w(p.rise, p.riseNth, "prop rise") : s.start;   // bone dragon assembles from this word
       if (p.awake) p.awakeT = typeof p.awake === "string" ? w(p.awake, p.awakeNth, "prop awake") : s.start;   // golem lights up from this word
       if (p.screech) p.screechT = typeof p.screech === "string" ? w(p.screech, p.screechNth, "prop screech") : s.start;
