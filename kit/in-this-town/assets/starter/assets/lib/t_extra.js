@@ -1071,7 +1071,7 @@
       if (k === "grass") { if (u < 0.7) place("tuft", baseM("tuft", 0.8), p, tmpN, 0.7 + rng() * 0.8, yaw, pick(palette.grass, rng())); else if (u < 0.82) place("flower", baseM("flower", 0.6), p, tmpN, 0.8 + rng() * 0.6, yaw, pick(palette.flower, rng()));
         else if (u < 0.93) place("clover", baseM("clover", 0.8), p, tmpN, 1 + rng(), yaw, pick(palette.grass, rng())); else place("pebble", baseM("pebble", 0.9), p, tmpN, 0.6 + rng() * 0.9, yaw, pick(palette.stone, rng()), rng()); }
       else if (k === "sand") { if (u < 0.55) place("pebble", baseM("pebble", 0.9), p, tmpN, 0.5 + rng() * 0.8, yaw, pick(palette.stone, rng()), rng()); else if (u < 0.9) place("clump", baseM("clump", 0.95), p, tmpN, 0.6 + rng() * 0.8, yaw, pick(palette.sand, rng())); else place("tuft", baseM("tuft", 0.8), p, tmpN, 0.5 + rng() * 0.4, yaw, "#9a8a4a"); }
-      else if (k === "stone") { if (indoor && rng() < 0.8) continue;
+      else if (k === "stone") { if (indoor && rng() < 0.92) continue;
         if (u < 0.4) place("pebble", baseM("pebble", 0.9), p, tmpN, 0.5 + rng() * 0.8, yaw, pick(palette.stone, rng()), rng()); else if (u < 0.66) place("chip", baseM("chip", 0.9), p, tmpN, 0.7 + rng() * 0.8, yaw, pick(palette.stone, rng()));
         else if (indoor ? u < 0.9 : u < 0.8) { if (indoor) place("chip", baseM("chip", 0.9), p, tmpN, 0.5 + rng() * 0.5, yaw, pick(palette.stone, rng())); else place("moss", baseM("moss", 1), p, tmpN, 0.6 + rng() * 1.0, yaw, pick(palette.moss, rng())); } else place("crack", baseM("crack", 1), p, tmpN, 0.8 + rng() * 1.2, yaw, pick(palette.dark, rng())); }
       else if (k === "wood") { if (indoor && rng() < 0.6) continue;
