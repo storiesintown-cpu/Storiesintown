@@ -17,6 +17,9 @@
     study: { room: "study", at: [0, 3], yaw: 0, range: [-50, 50], sky: "study", desc: "a young mage's attic study: wooden beams, an arched window at sunset, a rune circle painted on the floor, a chalkboard of spell diagrams, bookshelves, potions and candles" },
     royallib: { room: "royallib", at: [0, 6], yaw: 0, range: [-60, 60], sky: "royallib", desc: "the Royal Library: white and blue hall with gold trims, a blue compass star on the floor, blue banners, towering shelves, crystals on pedestals, the sealed blue door with a glowing magic lock" },
     camp: { room: "camp", at: [0, 6], yaw: 0, range: [-70, 70], sky: "camp", desc: "night field camp in a forest clearing: blue-and-white striped tents, a crackling campfire with logs, banners on poles, the full moon" },
+    greathall: { room: "greathall", at: [0, 8], yaw: 0, range: [-60, 60], sky: "greathall", desc: "the castle's great dining hall: brick walls with stone pilasters, arched stained-glass windows with sun shafts, exposed wooden beams, torches, banners, long tables with candles, gold plates and goblets, a fireplace" },
+    dungeon: { room: "dungeon", at: [0, 6], yaw: 0, range: [-50, 50], sky: "dungeon", desc: "the castle dungeon: vaulted stone corridor, iron-barred cells with straw and chains, torches, puddles, barrels, a heavy door with a glowing rune" },
+    portalroom: { room: "portalroom", at: [0, 5], yaw: 0, range: [-70, 70], sky: "portalroom", desc: "the portal chamber: round hall of fluted columns and violet braziers, a stepped rune dais, a great stone arch with a swirling violet portal, floating crystals, light from a high oculus" },
     awakening: { room: "awakening", at: [0, 2], yaw: 0, range: [-70, 70], sky: "awakening", desc: "Hall of Awakening: stained-glass sun windows, chandeliers, students on balconies, a glowing crystal in brass rings on a rune dais" },
     capital: { room: "capital", at: [0, 4], yaw: 0, range: [-60, 60], sky: "capital", desc: "the capital Aurel: white houses with blue roofs along an avenue to a palace of white towers, airships in the sky" },
     glade: { room: "glade", at: [0, 0], yaw: 0, range: [-80, 80], sky: "glade", desc: "night glade of glowing flowers under giant trees, fireflies, a pool that holds the moon" },
@@ -117,12 +120,48 @@
     return { armR: arm, armL: [arm[0] * 0.8, arm[1] * 0.5 + 0.2], twist: tw, lean: [lean, 0], _back: -step };
   };
   // a blade effect moves the arm of whoever cuts and knocks back whoever is cut, in time with the hit
+  // ================================================================ attack timeline ("type": "attack"): one chain of shared events drives the caster's pose,
+  // the effect and the target's reaction. castStart = f.t0 (the spoken word) -> release -> impact -> (sustain) -> end -> gone -> recoverEnd.
+  // kind: beam | bolt | orb; from: staff | hand (default: staff if one is held); defend: shield (dome) | block (held shield) | none; weight 0.7-1.6; hold = sustain s
+  A.atkTL = (f) => { if (f._tl) return f._tl; const w = f.weight || 1, W = 0.34 * w, R = 0.1, TR = f.travel ?? (f.kind === "bolt" ? 0.25 : 0.38);
+    const hold = f.hold ?? (f.kind === "orb" ? 0 : 0.85), tRel = f.t0 + W, tFire = tRel + R, tImp = tFire + TR, tEnd = tImp + hold, tGone = tEnd + (f.kind === "orb" ? 0.05 : 0.2);
+    return (f._tl = { w, W, R, TR, hold, tRel, tFire, tImp, tEnd, tGone, tRecov: tGone + 0.5 }); };
+  const L2 = (a, b, k) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k];
+  const live = (t, ph, heavy = 0) => ({ bob: (0.04 + heavy * 0.03) * Math.sin(t * (3.4 + heavy * 2.5) + ph), lean: [0.04 * Math.sin(t * 1.3 + ph), 0.06 * Math.sin(t * 0.9 + ph * 2)], twist: 0.08 * Math.sin(t * 1.1 + ph), head: [0.04 * Math.sin(t * 1.7 + ph), 0.08 * Math.sin(t * 0.8 + ph), 0] });   // guard alive: breathing, weight shift
+  A.atkPose = (s, f, who, t) => { const L = A.atkTL(f), E3 = (x) => 1 - Math.pow(1 - x, 3), io = (x) => x * x * (3 - 2 * x);
+    if (f.on === who) {
+      const guard = { armR: [0.75, 0.22], armL: [0.55, 0.28] }, ready = { armR: [0.95, 0.18], armL: [0.7, 0.24] };
+      if (t < f.t0) return Object.assign(live(t, 0), guard);
+      if (t < L.tRel) { const k = io(T.prog(t, f.t0, L.tRel));   // anticipation: weight back, torso wound, weapon raised and pulled back
+        return { armR: L2(guard.armR, [2.0, 0.42], k), armL: L2(guard.armL, [1.2, 0.5], k), lean: [-0.16 * k, 0], twist: -0.32 * k, _back: 0.12 * k }; }
+      if (t < L.tFire + 0.06) { const k = E3(T.prog(t, L.tRel, L.tFire));   // release: snap forward, small recoil after
+        return { armR: L2([2.0, 0.42], [1.5, 0.04], k), armL: L2([1.2, 0.5], [1.35, 0.14], k), lean: [-0.16 + 0.38 * k, 0], twist: -0.32 + 0.44 * k, _back: 0.12 - 0.42 * k }; }
+      if (t < L.tEnd) { const push = 0.5 + 0.5 * Math.sin(t * 9);   // sustain: pushing, vibrating
+        return { armR: [1.5, 0.04], armL: [1.38, 0.12], lean: [0.2 + 0.04 * push, 0], twist: 0.1, _back: -0.3 + 0.08 * (1 - push), bob: 0.025 * Math.sin(t * 46) }; }
+      const k = io(T.prog(t, L.tEnd, L.tRecov));   // follow-through and recovery into a new ready stance (one step forward, no reset)
+      return Object.assign(live(t, 0, 0.6 * (1 - k) + 0.3), { armR: L2([1.5, 0.04], ready.armR, k), armL: L2([1.38, 0.12], ready.armL, k), lean: [0.2 - 0.14 * k, 0], twist: 0.1 * (1 - k), _back: -0.3 + 0.08 * k });
+    }
+    if (f.to === who) {
+      const sh = f.defend === "block" || f.defend === "shield", guard = { armL: [0.6, 0.3], armR: [0.55, 0.22] };
+      const tA = L.tImp - 0.36;   // the target sees it coming
+      if (t < tA) return Object.assign(live(t, 1.7), guard);
+      if (t < L.tImp) { const k = io(T.prog(t, tA, L.tImp));
+        return sh ? { armL: L2(guard.armL, [1.55, -0.25], k), armR: L2(guard.armR, [0.8, 0.35], k), lean: [-0.08 * k, 0], jump: -0.06 * k } : { armL: L2(guard.armL, [1.3, 0.6], k), armR: L2(guard.armR, [1.3, 0.6], k), lean: [-0.12 * k, 0] }; }
+      const hit = T.prog(t, L.tImp, L.tImp + 0.14), pushK = T.prog(t, L.tImp, L.tEnd + 0.05);
+      const back = 0.35 * E3(hit) + (sh ? 0.75 : 1.6) * io(pushK);
+      if (t < L.tEnd) return { armL: sh ? [1.55, -0.25] : [1.5, 0.9], armR: sh ? [0.8, 0.35] : [1.5, 0.9], lean: [-0.24 * E3(hit) + 0.04 * Math.sin(t * 7), 0.03 * Math.sin(t * 11)], head: [-0.15 * E3(hit), 0, 0.1], _back: back, bob: 0.02 * Math.sin(t * 52) };
+      const k = T.prog(t, L.tEnd, L.tEnd + 0.55), e = io(k), stag = Math.sin(Math.min(1, k) * Math.PI);   // stagger, then a new posture: pushed back, tired, guard low
+      return Object.assign(live(t, 1.7, 1), { armL: L2(sh ? [1.55, -0.25] : [1.5, 0.9], [0.75, 0.32], e), armR: L2(sh ? [0.8, 0.35] : [1.5, 0.9], [0.4, 0.2], e),
+        lean: [-0.24 + 0.36 * e, 0.06 * stag], head: [-0.15 + 0.35 * stag * 0.6 + 0.08 * e, 0, 0.1 * (1 - e)], _back: back + 0.25 * E3(k), jump: -0.08 * stag });
+    }
+    return null; };
   A.fxPose = (s, who, t) => {
+    for (const f of s.fx || []) if (f.type === "attack" && (f.on === who || f.to === who)) { const pz = A.atkPose(s, f, who, t); if (pz) return pz; }
     for (const f of s.fx || []) {
       if (f.type !== "blade") continue;
       const dt = t - f.t0;
       if (f.on === who && dt > -0.45 && dt < 0.95) return A.swing(dt, f.dir === "up");
-      if (f.to === who && dt > 0.03 && dt < 1.5) return DO.hurt(dt - 0.03);
+      if (f.to === who && dt > 0.03 && dt < 1.5) { const cs = s.cast.find((x) => x.who === who); if (cs && curState(cs.states, t).do === "block") return DO.block(dt + 0.4); return DO.hurt(dt - 0.03); }
     }
     return null;
   };
@@ -147,6 +186,8 @@
     castUp: (ta) => { const k = E.out(Math.min(1, ta / 0.25)); return { armR: [2.2 + 0.7 * k, 0.15], armL: [2.2 + 0.7 * k, 0.15], lean: [-0.06 * k, 0] }; },
     // sword swing: wind-up over the shoulder, fast cut down and across, follow-through (the hit lands at ta = 0.45)
     slash: (ta) => A.swing(ta - 0.45),
+    // shield up: the left forearm across the chest, braced; a small push back when a blow lands (ta ~ 0.45)
+    block: (ta) => { const k = T.bump(ta, 0.35, 0.7); return { armL: [1.55, -0.25], armR: [0.5, 0.2], lean: [-0.08 - 0.12 * k, 0], _back: 0.35 * k }; },
     hurt: (ta) => { const k = T.bump(ta, 0, 0.45); return { armL: [0.6, 0.9], armR: [0.6, 0.9], lean: [-0.35 * k, 0], jump: 0.5 * T.bump(ta, 0, 0.3), head: [-0.25 * k, 0, 0.15 * k], _back: 1.2 * E.out(Math.min(1, ta / 0.35)) }; },
     // thrown back by a hit: flies ~5 back in an arc, lands flat and stays down
     knockback: (ta) => { const f = Math.min(1, ta / 0.55), land = T.prog(ta, 0.45, 0.65);
@@ -191,7 +232,7 @@
   A.FACES = FACES;
 
   // ================================================================ effects: names, and the sound each makes (tools/audio.py reads FX_SFX)
-  A.FX_TYPES = ["sparkle", "twinkle", "puff", "smoke", "hearts", "confetti", "zzz", "notes", "fire", "glow", "ring", "flash", "dark", "shake",
+  A.FX_TYPES = ["attack", "sparkle", "twinkle", "puff", "smoke", "hearts", "confetti", "zzz", "notes", "fire", "glow", "ring", "flash", "dark", "shake",
     "label", "bubble", "question", "exclaim", "grow", "shrink", "float", "spin", "vanish", "appear", "speed",
     "lightning", "beam", "orb", "aura", "pillar", "shield", "portal", "storm", "glitch", "clash", "impact", "shockwave"].concat(T.EXTRA ? T.EXTRA.FX_TYPES : []);
 
@@ -416,9 +457,13 @@
     for (const [i, p] of (d.props || []).entries()) {
       const id = p.id || p.kind + i;
       if (p.key === undefined && T.CREATURES && T.CREATURES[p.kind]) p.key = true;   // creatures are in the picture by default
+      if (p.key === undefined && ["greatdragon", "stonegolem", "greatgriffin"].includes(p.kind)) p.key = true;
       if (!PROPS[p.kind]) throw new Error(`shot ${s.id}: unknown prop "${p.kind}" (props: ${Object.keys(PROPS).join(", ")})`);
-      const holder = T.group(g);
+      const holder = T.group(g); holder.userData.prop = 1;
       if (p.rise) p.riseT = typeof p.rise === "string" ? w(p.rise, p.riseNth, "prop rise") : s.start;   // bone dragon assembles from this word
+      if (p.awake) p.awakeT = typeof p.awake === "string" ? w(p.awake, p.awakeNth, "prop awake") : s.start;   // golem lights up from this word
+      if (p.screech) p.screechT = typeof p.screech === "string" ? w(p.screech, p.screechNth, "prop screech") : s.start;
+      if (p.roar) p.roarT = typeof p.roar === "string" ? w(p.roar, p.roarNth, "prop roar") : s.start;   // dragon roars on this word
       PROPS[p.kind](holder, p);
       T.shadowAll(holder);
       const wp = p.hold ? [0, 0] : A.toWorld(pl, p.at !== undefined ? p.at : [0, 1.5]);
@@ -435,6 +480,7 @@
     // on-screen titles (t_extra.js): counter, spell, versus, chapter, end
     for (const h of d.hud || []) T.hud.items.push(Object.assign({}, h, { t0: h.at !== undefined ? w(h.at, h.nth, "hud") : s.start, t1: h.until ? w(h.until, h.untilNth, "hud until") : s.end }));
     for (const f of s.fx) if (f.type === "impact" && f.hold !== 0) T.WARPS.push([f.t0, f.hold ?? 0.3]);   // hit-stop
+    for (const f of s.fx) if (f.type === "attack") T.WARPS.push([A.atkTL(f).tImp, 0.1 * (f.weight || 1)]);   // attack hit-stop (2-3 frames)
     // labels and bubbles need textures
     for (const f of s.fx) {
       if (f.type === "label" && Array.isArray(f.count)) {
@@ -620,6 +666,7 @@
         pr.g.position.set(hp.x, hp.y + (pr.p.dy ?? -0.2) + m.y, hp.z);
         pr.g.rotation.y = a.root.rotation.y + (pr.p.ry || 0) * DEG;
         pr.g.rotation.x = pr.p.kind === "book" ? -1.15 : 0; // a held book shows its cover
+        if (pr.p.kind === "shield") { const ry = a.root.rotation.y; pr.g.position.x += Math.sin(ry) * 0.45; pr.g.position.z += Math.cos(ry) * 0.45; pr.g.position.y += 0.1; }   // a shield rides in front of the forearm
         if (pr.p.kind === "katana") { const q = new THREE.Quaternion(); hand.getWorldQuaternion(q); pr.g.quaternion.copy(q); pr.g.rotateX(Math.PI * 0.82); }   // a blade follows the wrist
       } else pr.g.position.set(pr.base.x, pr.base.y + m.y, pr.base.z);
       pr.g.scale.setScalar(pr.base.s * m.s);
@@ -1006,6 +1053,57 @@
         case "flash": c.post({ flash: (f.amount || 0.5) * (1 - T.prog(t, f.t0, f.t0 + 0.3)) * (t < f.t0 + 0.3 ? 1 : 0) }); break;
         case "dark": c.post({ dark: (f.amount || 0.7) * E.io(T.prog(t, f.t0, f.t0 + (f.dur || 0.5))) }); break;
         // ---- magic (t_fantasy.js): "on" = who casts it (from the hand), "to" = who or where it hits
+        case "attack": if (FX.beam) {
+          const L = A.atkTL(f), col = f.color || "#9b5cff", w = L.w;
+          // sockets, recomputed every frame: the staff tip or the palm -> the shield, the dome surface or the body
+          const sock = () => { const st = Object.values(s.props).find((pr) => pr.p.hold === f.on && pr.p.kind === "staff");
+            if (st && f.from !== "hand") { st.g.updateWorldMatrix(true, true); const v = st.g.localToWorld(new THREE.Vector3(0, 4.9, 0)); return [v.x, v.y, v.z]; }
+            const h = targetPos(s, f.on, "hand", t), cs = s.cast.find((x) => x.who === f.on), ry = cs ? cs.a.root.rotation.y : 0; return [h[0] + Math.sin(ry) * 0.35, h[1], h[2] + Math.cos(ry) * 0.35]; };
+          const A0 = sock(), body = targetPos(s, f.to, "body", t);
+          const dir = [body[0] - A0[0], body[1] - A0[1], body[2] - A0[2]], dl = Math.hypot(...dir) || 1, dn = dir.map((x) => x / dl);
+          let B0 = body;
+          const held = Object.values(s.props).find((pr) => pr.p.hold === f.to && pr.p.kind === "shield");
+          if (f.defend === "block" && held) { held.g.updateWorldMatrix(true, true); const v = held.g.getWorldPosition(new THREE.Vector3()); B0 = [v.x, v.y, v.z]; }
+          if (f.defend === "shield") B0 = [body[0] - dn[0] * 3.0, body[1] - dn[1] * 3.0, body[2] - dn[2] * 3.0];
+          const lerp3 = (a, b, k) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
+          const rnd = (i, k) => T.hash(f.seed + i, k);
+          c.post({ bloom: Math.min(c._post.bloom ?? 0.55, 0.35) });   // keep faces readable
+          // 1. anticipation: energy converges on the socket
+          if (t < L.tRel + 0.05) { const k = T.prog(t, f.t0, L.tRel);
+            for (let i = 0; i < 14; i++) { const ph = (k * 1.4 + rnd(i, 1)) % 1, r = (1 - ph) * 1.8 * w, a = rnd(i, 2) * 6.283 + ph * 4, el = (rnd(i, 3) - 0.5) * 2;
+              FX.sprite("star", [A0[0] + Math.cos(a) * r, A0[1] + el * r * 0.6, A0[2] + Math.sin(a) * r], 0.35 + 0.3 * ph, Math.min(1, k * 2) * ph, 0, col); }
+            FX.sprite("glow", A0, (0.5 + 1.6 * k) * w, 0.5 + 0.5 * k, 0, col); if (lightSlot < 2) c.point(lightSlot++, A0, col, 30 * k, 12); }
+          // 2. release: muzzle flash
+          if (t >= L.tRel && t < L.tFire + 0.1) { const k = T.prog(t, L.tRel, L.tFire + 0.1); FX.sprite("glow", A0, (3.2 - 1.8 * k) * w, 1 - k * 0.7, 0, "#ffffff"); FX.sprite("star", A0, 2.2 * (1 - k) * w, 1 - k, t * 3, col); }
+          // 3. travel: a glowing head runs from the socket to the hit point, the light runs along the floor with it
+          if (t >= L.tFire && t < L.tImp) { const k = T.prog(t, L.tFire, L.tImp), e = k * (0.6 + 0.4 * k), head = lerp3(A0, B0, e);
+            if (f.kind === "orb") { for (let j = 1; j <= 6; j++) { const kj = Math.max(0, e - j * 0.05); FX.sprite("glow", lerp3(A0, B0, kj), (1.3 - j * 0.15) * w, 0.6 - j * 0.08, 0, col); } }
+            else if (f.kind === "bolt" && FX.bolt) FX.bolt(t, A0, head, { color: col, size: 0.8 * w, n: 7, jit: 0.6 });
+            else FX.beam(t, A0, head, { color: col, size: 0.55 * w, op: 0.8 });
+            FX.sprite("glow", head, 2.2 * w, 1, 0, col); FX.sprite("star", head, 1.4 * w, 1, t * 8, "#ffffff");
+            if (lightSlot < 2) c.point(lightSlot++, head, col, 45 * w, 16); }
+          // 4. impact + sustain: flash, sparks sprayed back along the blow, ripples on the shield, camera shake
+          if (t >= L.tImp && t < L.tGone) { const k = T.prog(t, L.tImp, L.tEnd), tail = t < L.tEnd ? A0 : lerp3(A0, B0, T.prog(t, L.tEnd, L.tGone));
+            const pul = 0.75 + 0.25 * Math.sin(t * 17), fade = t < L.tEnd ? 1 : 1 - T.prog(t, L.tEnd, L.tGone);
+            if (f.kind !== "orb") { if (f.kind === "bolt" && FX.bolt) FX.bolt(t, tail, B0, { color: col, size: 0.8 * w * fade, n: 7, jit: 0.6 }); else FX.beam(t, tail, B0, { color: col, size: 0.55 * w * (0.9 + 0.2 * pul) * fade, op: 0.8 * fade }); }
+            const fl = T.prog(t, L.tImp, L.tImp + 0.09); FX.sprite("glow", B0, (2.6 - 1.2 * fl) * w * (t < L.tImp + 0.09 ? 1 : 0.4 * pul * fade + 0.15), t < L.tImp + 0.09 ? 0.9 : 0.6, 0, "#ffffff");
+            if (t < L.tImp + 0.08) c.post({ flash: 0.18 * (1 - T.prog(t, L.tImp, L.tImp + 0.08)) });
+            c.shake && c.shake(0.16 * w * (1 - T.prog(t, L.tImp, L.tImp + 0.35)) + 0.03 * fade);
+            // sparks: out of the hit point, backwards along the blow and to the sides, with gravity
+            const perp = [-dn[2], 0, dn[0]];
+            for (let i = 0; i < 18; i++) { const life = 0.45, ph = ((t - L.tImp) / life + rnd(i, 7)) % 1; if (t > L.tEnd && (t - L.tEnd) / life + rnd(i, 7) > 1.4) continue;
+              const sp = (2.5 + 3 * rnd(i, 8)) * ph, side = (rnd(i, 9) - 0.5) * 2.4, up = (rnd(i, 10) - 0.2) * 1.6;
+              FX.sprite("star", [B0[0] + (-dn[0] + perp[0] * side) * sp, B0[1] + up * sp - 3 * ph * ph, B0[2] + (-dn[2] + perp[2] * side) * sp], 0.3 * (1 - ph) + 0.1, (1 - ph) * fade, 0, i % 3 ? col : "#ffffff"); }
+            if (f.defend) for (let j = 0; j < 3; j++) { const ph = ((t - L.tImp) * 3 + j / 3) % 1; FX.sprite("glow", B0, (0.8 + ph * 3.2) * w, (1 - ph) * 0.5 * fade, 0, col); }   // ripples where it lands
+            if (lightSlot < 2) c.point(lightSlot++, B0, col, (60 * (t < L.tImp + 0.1 ? 1.4 : pul)) * fade * w, 18); }
+          // 5. residue: smoke and embers that fade after the blow
+          if (t >= L.tEnd && t < L.tGone + 1.4) { const k = T.prog(t, L.tEnd, L.tGone + 1.4);
+            for (let i = 0; i < 8; i++) { const ph = Math.min(1, k + rnd(i, 11) * 0.3); FX.sprite("puff", [B0[0] + (rnd(i, 12) - 0.5) * 1.5, B0[1] - 0.5 + ph * 2.5, B0[2] + (rnd(i, 13) - 0.5) * 1.5], 0.8 + ph * 1.6, 0.35 * (1 - ph), 0, "#cfc8d8");
+              FX.sprite("star", [B0[0] + (rnd(i, 14) - 0.5) * 2, B0[1] + ph * 3, B0[2] + (rnd(i, 15) - 0.5) * 2], 0.18, (1 - ph), 0, col); } }
+          // the target's dome opens before the impact, flares when hit, closes after
+          if (f.defend === "shield" && FX.dome) { const o1 = L.tImp - 0.3, c1 = L.tGone + 0.35;
+            if (t >= o1 && t < c1 + 0.25) { const k = t < c1 ? E.pop(T.prog(t, o1, o1 + 0.22)) : 1 - T.prog(t, c1, c1 + 0.25); FX.dome(t, [body[0], body[1] - 1.2, body[2]], { r: 3.4, k, color: col, op: t >= L.tImp && t < L.tEnd ? 1.6 : 0.8 }); } }
+        } break;
         case "lightning": case "beam": if (on && FX.bolt) {
           const k = E.out(T.prog(t, f.t0, f.t0 + 0.12)), A0 = f.on ? targetPos(s, f.on, f.part || "hand", t) : null;
           const B0 = f.to ? targetPos(s, f.to, "body", t) : A0 ? [A0[0] + Math.sin(-s.place.yaw * DEG) * 0 + 8, A0[1], A0[2]] : P;

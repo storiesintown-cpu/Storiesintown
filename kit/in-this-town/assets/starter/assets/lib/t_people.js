@@ -157,7 +157,7 @@
     constructor(spec) {
       this.spec = spec;
       const b = (this.b = Object.assign({}, BUILDS[spec.build || "adult"], spec.dims || {}));
-      const root = (this.root = new THREE.Group());
+      const root = (this.root = new THREE.Group()); root.userData.actor = 1;
       const body = (this.body = T.group(root, 0, b.legH, 0));
       const shirt = T.mat(spec.shirt || "#2f7de1", { r: 0.7 }), skin = T.mat(spec.skin || "#f6c79a", { r: 0.6 });
       const pants = T.mat(spec.pants || "#33384a", { r: 0.8 }), shoes = T.mat(spec.shoes || "#24262c", { r: 0.7 });
@@ -429,7 +429,7 @@
   class Dog {
     constructor(o = {}) {
       const coat = T.mat(o.coat || "#c8874a", { r: 0.75 }), dark = T.mat(o.ears || "#7e4a22", { r: 0.8 }), white = T.mat(o.patch || "#fbf3e6", { r: 0.8 });
-      const root = (this.root = new THREE.Group());
+      const root = (this.root = new THREE.Group()); root.userData.actor = 1;
       const body = (this.body = T.group(root, 0, 1.55, 0));
       body.add(T.mesh(T.rbox(1.35, 1.2, 2.5, 0.3), coat, 0, 0, 0));
       body.add(T.mesh(T.rbox(0.95, 0.9, 0.2, 0.08), white, 0, -0.05, 1.2));

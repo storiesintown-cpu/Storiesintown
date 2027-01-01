@@ -196,15 +196,15 @@
     T.HQ = !T.HEADLESS && typeof window !== "undefined" && !!window.TOWN_FX;
     const SS = T.HQ ? 1.5 : 1;
     T.rt = T.HEADLESS ? { texture: null } : new THREE.WebGLRenderTarget(Math.round(T.W * SS), Math.round(T.H * SS), { samples: 4, type: THREE.HalfFloatType });
+    if (!T.HEADLESS) T.rt.depthTexture = new THREE.DepthTexture(T.rt.width, T.rt.height, THREE.FloatType);   // depth for AO + depth of field
     if (T.HQ) {
-      T.rt.depthTexture = new THREE.DepthTexture(T.rt.width, T.rt.height, THREE.FloatType);
       sun.shadow.mapSize.set(4096, 4096); sun.shadow.radius = 4; T.spot.shadow.mapSize.set(2048, 2048);
     }
     T.post = new THREE.ShaderMaterial({
       depthTest: false, depthWrite: false, toneMapped: false,
-      uniforms: { src: { value: T.rt.texture }, exposure: { value: 1 }, sepia: { value: 0 }, sat: { value: 1.08 }, vig: { value: 0.22 }, flash: { value: 0 }, dark: { value: 0 }, grain: { value: 0 }, seed: { value: 0 }, tint: { value: new THREE.Color(1, 1, 1) }, bloomTex: { value: null }, bloom: { value: 0 }, fx: { value: T.HQ ? 1 : 0 }, aoT: { value: null }, aoAmt: { value: 1.0 }, spx: { value: new THREE.Vector2(0.5 / (T.W * SS), 0.5 / (T.H * SS)) }, bars: { value: 0 }, glitch: { value: 0 }, impact: { value: 0 }, impactMode: { value: 1 }, impactPos: { value: new THREE.Vector2(0.5, 0.5) }, impactCol: { value: new THREE.Color(1, 0.2, 0.3) }, look: { value: (typeof window !== "undefined" && window.__LOOK !== undefined) ? window.__LOOK : 1 } },
+      uniforms: { src: { value: T.rt.texture }, exposure: { value: 1 }, sepia: { value: 0 }, sat: { value: 1.08 }, vig: { value: 0.22 }, flash: { value: 0 }, dark: { value: 0 }, grain: { value: 0 }, seed: { value: 0 }, tint: { value: new THREE.Color(1, 1, 1) }, bloomTex: { value: null }, bloom: { value: 0 }, fx: { value: T.HQ ? 1 : 0 }, aoT: { value: null }, aoAmt: { value: T.HQ ? 1.0 : 0.75 }, dep: { value: T.HEADLESS ? null : T.rt.depthTexture }, camNF: { value: new THREE.Vector2(0.1, 1000) }, focusZ: { value: 20 }, dof: { value: 0 }, spx: { value: new THREE.Vector2(0.5 / (T.W * SS), 0.5 / (T.H * SS)) }, bars: { value: 0 }, glitch: { value: 0 }, impact: { value: 0 }, impactMode: { value: 1 }, impactPos: { value: new THREE.Vector2(0.5, 0.5) }, impactCol: { value: new THREE.Color(1, 0.2, 0.3) }, look: { value: (typeof window !== "undefined" && window.__LOOK !== undefined) ? window.__LOOK : 1 } },
       vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }",
-      fragmentShader: `uniform sampler2D src; uniform sampler2D bloomTex, aoT; uniform float fx, aoAmt; uniform vec2 spx; uniform float exposure, sepia, sat, vig, flash, dark, grain, seed, look, bloom, bars, glitch, impact, impactMode; uniform vec2 impactPos; uniform vec3 impactCol; uniform vec3 tint; varying vec2 vUv;
+      fragmentShader: `uniform sampler2D src; uniform sampler2D bloomTex, aoT, dep; uniform vec2 camNF; uniform float focusZ, dof; uniform float fx, aoAmt; uniform vec2 spx; uniform float exposure, sepia, sat, vig, flash, dark, grain, seed, look, bloom, bars, glitch, impact, impactMode; uniform vec2 impactPos; uniform vec3 impactCol; uniform vec3 tint; varying vec2 vUv;
         vec3 fit(vec3 v){ vec3 a = v*(v+0.0245786)-0.000090537; vec3 b = v*(0.983729*v+0.4329510)+0.238081; return a/b; }
         vec3 aces(vec3 c){ const mat3 I = mat3(vec3(0.59719,0.07600,0.02840), vec3(0.35458,0.90834,0.13383), vec3(0.04823,0.01566,0.83777));
           const mat3 O = mat3(vec3(1.60475,-0.10208,-0.00327), vec3(-0.53108,1.10813,-0.07276), vec3(-0.07367,-0.00605,1.07602));
@@ -215,12 +215,30 @@
           vec2 uv = vUv;
           if (glitch > 0.0) { float band = floor(vUv.y * 24.0 + seed * 7.0); float r = fract(sin(band * 91.7 + seed * 13.1) * 43758.5);
             if (r < glitch * 0.6) uv.x += (fract(r * 17.3) - 0.5) * 0.18 * glitch; }
+          float zv = camNF.x * camNF.y / (camNF.y - texture2D(dep, uv).x * (camNF.y - camNF.x));
           vec3 c0 = fx > 0.5 ? (texture2D(src, uv + spx*vec2(-1.0,-1.0)).rgb + texture2D(src, uv + spx*vec2(1.0,-1.0)).rgb + texture2D(src, uv + spx*vec2(-1.0,1.0)).rgb + texture2D(src, uv + spx*vec2(1.0,1.0)).rgb) * 0.25 : texture2D(src, uv).rgb;
+          if (dof > 0.0) {   // depth of field: what is nearer or farther than the subject goes soft (background more than foreground)
+            float coc = zv > focusZ ? clamp((1.0 - focusZ / zv) * 1.6, 0.0, 1.0) : clamp((focusZ / zv - 1.0) * 0.5, 0.0, 1.0);
+            coc *= dof;
+            if (coc > 0.02) { vec3 acc = c0; float wsum = 1.0;
+              for (int i = 0; i < 12; i++) { float fi = float(i); float a = fi * 2.39996; float rr = sqrt((fi + 0.5) / 12.0);
+                vec2 o = vec2(cos(a), sin(a)) * rr * coc * vec2(9.0 / 1080.0, 9.0 / 1920.0);
+                float zt = camNF.x * camNF.y / (camNF.y - texture2D(dep, uv + o).x * (camNF.y - camNF.x));
+                float w = zt > focusZ * 0.92 || zv < focusZ ? 1.0 : 0.15;          // keep the sharp subject from smearing into the blur
+                acc += texture2D(src, uv + o).rgb * w; wsum += w; }
+              c0 = mix(c0, acc / wsum, smoothstep(0.02, 0.35, coc)); } }
+          if (impact > 0.0 && impactMode > 3.5 && impactMode < 5.5) {   // speed: a real blur instead of drawn lines (4 = zoom toward the hit, 5 = sideways dash)
+            vec3 acc = vec3(0.0);
+            for (int i = 0; i < 12; i++) { float k = float(i) / 11.0 - 0.5; vec2 o;
+              if (impactMode > 4.5) o = vec2(k * 0.07 * impact * smoothstep(0.12, 0.4, abs(uv.x - impactPos.x)), 0.0);
+              else o = (uv - impactPos) * k * 0.14 * impact;
+              acc += texture2D(src, uv + o).rgb; }
+            c0 = acc / 12.0 * (1.0 + 0.12 * impact); }
           { vec2 ca = (uv - 0.5) * 0.0022 * look; c0.r = mix(c0.r, texture2D(src, uv + ca).r, 0.6); c0.b = mix(c0.b, texture2D(src, uv - ca).b, 0.6); }   // faint lens fringes at the edges
           if (glitch > 0.0) { c0.r = texture2D(src, uv + vec2(0.012 * glitch, 0.0)).r; c0.b = texture2D(src, uv - vec2(0.012 * glitch, 0.0)).b; }
           vec3 nb = (texture2D(src, vUv+vec2(px.x,0.0)).rgb + texture2D(src, vUv-vec2(px.x,0.0)).rgb + texture2D(src, vUv+vec2(0.0,px.y)).rgb + texture2D(src, vUv-vec2(0.0,px.y)).rgb) * 0.25;
           vec3 c = max(c0 + (c0 - nb) * 0.45 * look, vec3(0.0)) * tint;   // crisper block edges (survives the platforms' compression)
-          if (fx > 0.5) c *= mix(1.0, texture2D(aoT, vUv).r, aoAmt);      // TOWN_FX: contact shadows in corners and under people
+          if (aoAmt > 0.0 && fx > -0.5) c *= mix(1.0, texture2D(aoT, vUv).r, aoAmt);      // TOWN_FX: contact shadows in corners and under people
           if (bloom > 0.0) c += texture2D(bloomTex, vUv).rgb * bloom;      // glow around bright lights, magic and fire
           c = aces(c); c = oetf(c);
           float l = dot(c, vec3(0.299,0.587,0.114)); c = mix(vec3(l), c, sat);
@@ -231,7 +249,7 @@
           vec3 sp = vec3(l*1.07+0.06, l*0.93+0.03, l*0.72); c = mix(c, sp, sepia);
           vec2 q = vUv - 0.5; q.x *= 0.62; c *= 1.0 - vig * smoothstep(0.18, 0.62, length(q)) ;
           c += (h(vUv*vec2(1080.0,1920.0)) - 0.5) * grain;
-          c = mix(c, vec3(1.0), flash); c = mix(c, vec3(0.0), dark);
+          c = mix(c, vec3(1.0, 0.97, 0.92), min(flash, 0.62));   // a flash never burns the frame to white c = mix(c, vec3(0.0), dark);
           if (impact > 0.0) {   // impact frame: the picture turns into a stark two-tone negative with speed lines from the hit
             float L = dot(c, vec3(0.299,0.587,0.114));
             float ink = step(0.42, L);
@@ -248,6 +266,7 @@
             if (impactMode > 3.5) neg = mix(c * 1.08, vec3(1.0), lines * 0.85);   // mode 4: colours kept, white speed lines (comic shock)
             if (impactMode > 4.5) { float st = step(0.86, fract(vUv.y * 38.0 + h(vec2(floor(vUv.y * 38.0), seed)) * 5.0)) * smoothstep(0.0, 0.35, abs(vUv.x - impactPos.x));
               neg = mix(c * 1.05, vec3(1.0), st * 0.8); }                                                         // mode 5: dash, horizontal speed streaks
+            if (impactMode > 3.5 && impactMode < 5.5) neg = c;   // blur modes: no 2D lines
             if (impactMode > 5.5) neg = mix(vec3(0.02), min(impactCol * 1.5 + 0.35, vec3(1.0)), step(0.5, L));      // mode 6: black silhouettes on a blaze of colour
             c = mix(c, neg, impact);
           }
@@ -283,7 +302,7 @@
         }
       };
     }
-    if (T.HQ) {  // ambient occlusion from the depth buffer, half size, blurred
+    if (!T.HEADLESS) {  // ambient occlusion from the depth buffer, half size, blurred
       const vs2 = "varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }";
       T.aoA = new THREE.WebGLRenderTarget(Math.round(T.W / 2), Math.round(T.H / 2), { type: THREE.HalfFloatType });
       T.aoB = new THREE.WebGLRenderTarget(Math.round(T.W / 2), Math.round(T.H / 2), { type: THREE.HalfFloatType });
@@ -478,6 +497,9 @@
     if (P.exp !== undefined) T.post.uniforms.exposure.value *= P.exp;
     if (P.tint) T.post.uniforms.tint.value.set(P.tint);
     T.post.uniforms.seed.value = T.frameOf(time) % 97;
+    { const u = T.post.uniforms, tg = c._tgt; u.camNF.value.set(T.cam.near, T.cam.far);
+      u.focusZ.value = tg ? Math.max(2, T.cam.position.distanceTo(new THREE.Vector3(tg[0], tg[1], tg[2]))) : 20;
+      u.dof.value = P.dof ?? s.dof ?? T.DOF ?? Math.min(1, Math.max(0.25, 0.55 * 40 / (T.cam.fov || 40))); }
     // sun + shadow camera follow the action
     const f = c._focus || (c._tgt ? [c._tgt[0], c._tgt[2], 26] : [0, 0, 26]);
     const d = T.sunDir || [0.5, 0.9, 0.4], L = Math.hypot(d[0], d[1], d[2]);
