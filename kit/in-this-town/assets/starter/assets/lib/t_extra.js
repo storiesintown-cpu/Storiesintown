@@ -783,42 +783,73 @@
   if (!X.FX_TYPES.includes("mist")) X.FX_TYPES.push("mist");
 
   // ---------------------------------------------------------------- shared bits for creatures
-  const facetHorn = (len, r, sides = 5, bend = 0.35) => {   // a curved horn or claw made of stacked faceted rings
-    const g = new THREE.Group(); let y = 0, rr = r, ang = 0;
-    for (let k = 0; k < 4; k++) { const h = len / 4, top = k === 3 ? 0.001 : rr * 0.72;
-      const m = new THREE.Mesh(new THREE.CylinderGeometry(top, rr, h, sides), null); m.position.set(0, y + h / 2, Math.sin(ang) * len * 0.1); m.rotation.x = ang;
-      g.add(m); y += h * Math.cos(ang); ang += bend; rr = top; }
-    return g; };
-  const paint = (g, mat) => g.traverse((o) => { if (o.isMesh && !o.material) { o.material = mat; o.castShadow = true; } });
+  // a curved horn, claw or talon: faceted rings, each one sitting on the tip of the one before (a continuous curve)
+  const facetHorn = (len, r, sides = 5, bend = 0.35, segs = 5) => {
+    const root = new THREE.Group(); let par = root, rr = r;
+    for (let k = 0; k < segs; k++) { const h = len / segs, top = k === segs - 1 ? 0.002 : rr * 0.74;
+      const m = new THREE.Mesh(new THREE.CylinderGeometry(top, rr, h, sides), null); m.position.y = h / 2; par.add(m);
+      const nx = new THREE.Group(); nx.position.y = h; nx.rotation.x = bend; par.add(nx); par = nx; rr = top; }
+    return root; };
+  const paint = (g, mat) => g.traverse((o) => { if (o.isMesh && !o.material) o.material = mat; if (o.isMesh) o.castShadow = true; });
+  // a block stretched from point A to point B (bones, fingers, veins); thick = [w, h]
+  const bar = (par, A, B, w, h, mat, rb) => {
+    const a = new THREE.Vector3(...A), b = new THREE.Vector3(...B), d = b.clone().sub(a), L = d.length();
+    const m = T.mesh(rb ? T.rbox(L, h, w, Math.min(w, h) * 0.3, 3) : T.box(L, h, w), mat, 0, 0, 0);
+    m.position.copy(a).addScaledVector(d, 0.5); m.quaternion.setFromUnitVectors(new THREE.Vector3(1, 0, 0), d.normalize()); par.add(m); return m; };
+  // a flat membrane from a list of points (a fan around the first one)
+  const membrane = (par, pts, mat) => { const v = []; pts.forEach((q) => v.push(q[0], q[1], q[2])); const idx = [];
+    for (let i = 1; i < pts.length - 1; i++) idx.push(0, i, i + 1);
+    const gg = new THREE.BufferGeometry(); gg.setAttribute("position", new THREE.Float32BufferAttribute(v, 3)); gg.setIndex(idx); gg.computeVertexNormals();
+    const m = new THREE.Mesh(gg, mat); m.castShadow = true; par.add(m); return m; };
+  const backlit = (mat, base = 0.12, gain = 0.9) => { const cd = new THREE.Vector3(), sd = new THREE.Vector3();
+    return () => { T.cam.getWorldDirection(cd); if (T.sun) sd.copy(T.sun.position).sub(T.sun.target.position).normalize(); else sd.set(0, 1, 0);
+      mat.emissiveIntensity = base + gain * Math.max(0, cd.dot(sd)); }; };
 
-  // ---------------------------------------------------------------- stone golem: blocks split into plates with gaps, rocks set in, a molten core
-  // o: color (stone), glow (seams, "#ff7a1a" lava | "#7cf3ff" arcane), size, awake ("<word>": eyes and seams light up), embers (false = none)
+  // ---------------------------------------------------------------- stone golem: every body part = a molten core wrapped in 8-16 stone plates with gaps,
+  // set-in rocks, glowing runes on the chest, crystal shards on the shoulders, three-fingered hands, knee and elbow guards, embers and ash.
+  // o: color (stone), glow (seams, "#ff7a1a" lava | "#7cf3ff" arcane), crystal, size, awake ("<phrase>": eyes, seams and runes light up), embers (false = none)
   X.props.stonegolem = (g, o) => {
-    const S = o.size || 1, stone = M(o.color || "#7d776e", { r: 0.92 }), dark = M("#4d4842", { r: 0.95 }), gc = o.glow || "#ff7a1a";
-    const core = M("#2a1408", { e: gc, ei: 4, r: 0.6 }), body = T.group(g, 0, 0, 0); body.scale.setScalar(S * 1.4);
-    const rng = T.rng(o.seed || 7), seams = [];
-    const chunk = (p, w, h, d, x, y, z) => {   // one body part = a glowing core + 5-9 stone plates around it with 4-8 cm gaps + a few set-in rocks
+    const S = o.size || 1, stone = M(o.color || "#7d776e", { r: 0.92 }), dark = M(new THREE.Color(o.color || "#7d776e").multiplyScalar(0.62).getStyle(), { r: 0.95 });
+    const moss = M("#4f6b3a", { r: 1 }), gc = o.glow || "#ff7a1a";
+    const core = M("#2a1408", { e: gc, ei: 4, r: 0.6 }), rune = M("#000", { e: gc, ei: 5 }), cry = M(o.crystal || "#8fe3ff", { e: o.crystal || "#3fb7ff", ei: 1.6, r: 0.1, m: 0.1 });
+    const body = T.group(g, 0, 0, 0); body.scale.setScalar(S * 1.4);
+    const rng = T.rng(o.seed || 7);
+    const chunk = (p, w, h, d, x, y, z) => {
       const grp = T.group(p, x, y, z); grp.add(T.mesh(T.box(w * 0.86, h * 0.86, d * 0.86), core, 0, 0, 0));
-      const gap = 0.06;
+      const gap = 0.05, size = [w, h, d];
       for (const [ax, sgn] of [[0, 1], [0, -1], [1, 1], [1, -1], [2, 1], [2, -1]]) {
-        const nU = 1 + Math.floor(rng() * 2), size = [w, h, d];
-        for (let u = 0; u < nU; u++) { const s2 = size.slice(); s2[ax] = 0.16 + rng() * 0.06; const along = ax === 1 ? 0 : 1; s2[along] = size[along] / nU - gap;
-          const pos = [0, 0, 0]; pos[ax] = sgn * (size[ax] / 2 - s2[ax] / 2 + 0.02 + rng() * 0.03); pos[along] = -size[along] / 2 + (u + 0.5) * size[along] / nU;
-          const pl = T.mesh(T.rbox(s2[0], s2[1], s2[2], 0.04, 4), rng() < 0.25 ? dark : stone, pos[0], pos[1], pos[2]); pl.rotation.set((rng() - 0.5) * 0.08, (rng() - 0.5) * 0.08, (rng() - 0.5) * 0.08); pl.castShadow = true; grp.add(pl); } }
-      for (let k = 0; k < 3; k++) { const r0 = 0.12 + rng() * 0.16, rk = T.mesh(new THREE.DodecahedronGeometry(r0, 0), rng() < 0.5 ? dark : stone, (rng() - 0.5) * w, (rng() - 0.5) * h, (rng() < 0.5 ? -1 : 1) * (d / 2 + r0 * 0.3)); rk.castShadow = true; grp.add(rk); }
-      seams.push(grp); return grp; };
-    const legs = [-0.75, 0.75].map((x) => chunk(body, 0.9, 1.6, 0.9, x, 0.8, 0));
-    const hip = chunk(body, 2.2, 0.7, 1.2, 0, 1.9, 0), torso = chunk(body, 2.8, 2.0, 1.6, 0, 3.3, 0), head = chunk(body, 1.1, 0.9, 1.0, 0, 4.9, 0.15);
-    const arms = [-1, 1].map((sx) => { const sh = T.group(body, sx * 1.85, 4.0, 0); chunk(sh, 1.0, 1.0, 1.0, sx * 0.15, 0, 0); chunk(sh, 0.8, 1.5, 0.8, sx * 0.2, -1.3, 0); chunk(sh, 1.2, 1.0, 1.1, sx * 0.2, -2.5, 0.1); return sh; });
+        const a1 = (ax + 1) % 3, a2 = (ax + 2) % 3, n1 = size[a1] > 1.2 ? 3 : 2, n2 = size[a2] > 1.2 ? 2 : 1;
+        for (let u = 0; u < n1; u++) for (let v2 = 0; v2 < n2; v2++) { if (rng() < 0.08) continue;   // a missing plate shows the core
+          const s2 = [0, 0, 0]; s2[ax] = 0.14 + rng() * 0.08; s2[a1] = size[a1] / n1 - gap; s2[a2] = size[a2] / n2 - gap;
+          const pos = [0, 0, 0]; pos[ax] = sgn * (size[ax] / 2 - s2[ax] / 2 + 0.02 + rng() * 0.04);
+          pos[a1] = -size[a1] / 2 + (u + 0.5) * size[a1] / n1; pos[a2] = -size[a2] / 2 + (v2 + 0.5) * size[a2] / n2;
+          const pl = T.mesh(T.rbox(s2[0], s2[1], s2[2], 0.035, 3), rng() < 0.22 ? dark : stone, pos[0], pos[1], pos[2]);
+          pl.rotation.set((rng() - 0.5) * 0.1, (rng() - 0.5) * 0.1, (rng() - 0.5) * 0.1); grp.add(pl);
+          if (ax === 1 && sgn > 0 && rng() < 0.35) { const ms = T.mesh(T.box(s2[0] * 0.7, 0.05, s2[2] * 0.6), moss, pos[0], pos[1] + s2[1] / 2 + 0.02, pos[2]); grp.add(ms); } } }
+      for (let k = 0; k < 4; k++) { const r0 = 0.1 + rng() * 0.15, rk = T.mesh(new THREE.DodecahedronGeometry(r0, 0), rng() < 0.5 ? dark : stone, (rng() - 0.5) * w, (rng() - 0.5) * h, (rng() < 0.5 ? -1 : 1) * (d / 2 + r0 * 0.3)); rk.rotation.set(rng() * 3, rng() * 3, 0); grp.add(rk); }
+      return grp; };
+    const legs = [-0.75, 0.75].map((x) => { const L = T.group(body, x, 0, 0); chunk(L, 0.95, 0.9, 1.0, 0, 0.45, 0.05); chunk(L, 0.9, 1.0, 0.9, 0, 1.35, 0);
+      L.add(T.mesh(T.rbox(0.7, 0.5, 0.2, 0.05, 3), dark, 0, 0.95, 0.55)); return L; });   // knee guard
+    chunk(body, 2.2, 0.7, 1.2, 0, 2.2, 0); const torso = chunk(body, 2.8, 2.0, 1.6, 0, 3.6, 0); const head = chunk(body, 1.1, 0.9, 1.0, 0, 5.2, 0.15);
+    head.add(T.mesh(T.rbox(1.3, 0.25, 0.5, 0.06, 3), dark, 0, 0.32, 0.4));   // brow ridge
+    // runes on the chest: short glowing strokes in a ring
+    for (let k = 0; k < 7; k++) { const a = k / 7 * 6.283, st = T.mesh(T.box(0.08, 0.32, 0.03), rune, Math.cos(a) * 0.45, Math.sin(a) * 0.45 + 0.1, 0.83); st.rotation.z = a; torso.add(st); }
+    torso.add(T.mesh(new THREE.OctahedronGeometry(0.2, 0), rune, 0, 0.1, 0.86));
+    const arms = [-1, 1].map((sx) => { const sh = T.group(body, sx * 1.85, 4.3, 0); chunk(sh, 1.1, 1.0, 1.1, sx * 0.15, 0, 0);
+      for (let k = 0; k < 4; k++) { const c = T.mesh(new THREE.OctahedronGeometry(0.16 + rng() * 0.14, 0), cry, sx * (0.2 + rng() * 0.4), 0.55 + rng() * 0.3, (rng() - 0.5) * 0.7); c.scale.y = 2.2; c.rotation.z = -sx * (0.2 + rng() * 0.4); sh.add(c); }
+      chunk(sh, 0.8, 1.5, 0.8, sx * 0.2, -1.3, 0); sh.add(T.mesh(T.rbox(0.25, 0.6, 0.6, 0.05, 3), dark, sx * 0.62, -1.3, 0));   // elbow guard
+      const hand = chunk(sh, 1.2, 0.9, 1.1, sx * 0.2, -2.5, 0.1);
+      for (let f = -1; f <= 1; f++) { const fg = T.group(hand, f * 0.35, -0.5, 0.35); fg.add(T.mesh(T.rbox(0.28, 0.5, 0.3, 0.05, 3), stone, 0, -0.2, 0)); fg.add(T.mesh(T.rbox(0.24, 0.4, 0.26, 0.05, 3), dark, 0, -0.62, 0.05)); }
+      return sh; });
     const eyeM = M("#000", { e: gc, ei: 6 }); for (const sx of [-1, 1]) head.add(T.mesh(T.box(0.22, 0.12, 0.05), eyeM, sx * 0.25, 0.08, 0.53));
-    const lamp = new THREE.PointLight(gc, 0, 14, 1.6); lamp.position.set(0, 3.3 * 1.4 * S, 1.6 * S); g.add(lamp);
-    const embers = []; if (o.embers !== false) for (let i = 0; i < 36; i++) { const e = T.mesh(T.box(0.07, 0.07, 0.07), M("#000", { e: i % 3 ? gc : "#ffd27a", ei: 5 }), 0, 0, 0); e.userData.k = i; g.add(e); embers.push(e); }
-    const ash = M("#2b2b2b", { r: 1 }); for (let i = 0; i < 24; i++) { const a = T.mesh(T.box(0.05, 0.05, 0.05), ash, 0, 0, 0); a.userData.k = 100 + i; a.userData.ash = 1; g.add(a); embers.push(a); }
+    const lamp = new THREE.PointLight(gc, 0, 14, 1.6); lamp.position.set(0, 3.6 * 1.4 * S, 1.8 * S); g.add(lamp);
+    const embers = []; if (o.embers !== false) for (let i = 0; i < 40; i++) { const e = T.mesh(T.box(0.07, 0.07, 0.07), M("#000", { e: i % 3 ? gc : "#ffd27a", ei: 5 }), 0, 0, 0); e.userData.k = i; g.add(e); embers.push(e); }
+    const ash = M("#2b2b2b", { r: 1 }); for (let i = 0; i < 28; i++) { const a = T.mesh(T.box(0.05, 0.05, 0.05), ash, 0, 0, 0); a.userData.k = 100 + i; a.userData.ash = 1; g.add(a); embers.push(a); }
+    body.traverse((m) => { if (m.isMesh) m.castShadow = true; });
     T.animate(g, (t) => {
-      const aw = o.awake ? Math.min(1, Math.max(0, (t - (o.awakeT ?? 0)) / 1.2)) : 1;
-      const pulse = (0.75 + 0.25 * Math.sin(t * 3.1)) * aw;
-      core.emissiveIntensity = 4.5 * pulse; eyeM.emissiveIntensity = 7 * aw; lamp.intensity = 22 * pulse;
-      torso.position.y = 3.3 + 0.04 * Math.sin(t * 1.3); head.rotation.y = 0.15 * Math.sin(t * 0.5);
+      const aw = o.awake ? Math.min(1, Math.max(0, (t - (o.awakeT ?? 0)) / 1.2)) : 1, pulse = (0.75 + 0.25 * Math.sin(t * 3.1)) * aw;
+      core.emissiveIntensity = 4.5 * pulse; rune.emissiveIntensity = 6 * pulse; eyeM.emissiveIntensity = 7 * aw; lamp.intensity = 22 * pulse;
+      torso.position.y = 3.6 + 0.04 * Math.sin(t * 1.3); head.rotation.y = 0.15 * Math.sin(t * 0.5);
       arms.forEach((a, i) => { a.rotation.x = 0.1 * Math.sin(t * 1.1 + i * 2); });
       for (const e of embers) { const k = e.userData.k, life = e.userData.ash ? 5 : 2.4, ph = ((t + T.hash(k, 3) * life) % life) / life;
         const r = (e.userData.ash ? 3.5 : 2.2) * S * T.hash(k, 5), a = T.hash(k, 7) * 6.283 + ph * 1.5;
@@ -826,69 +857,136 @@
         e.scale.setScalar((e.userData.ash ? 1 : 1 - ph) * aw + 1e-3); e.rotation.set(t * 2 + k, t * 3, 0); } });
   };
 
-  // ---------------------------------------------------------------- dragon: overlapping plates along the back and flanks, faceted horns and claws, a glowing
-  // throat, wings whose membrane glows when the light is behind them. o: color, belly, wing (membrane), glow (fire), size, flap (speed), roar ("<word>")
+  // ---------------------------------------------------------------- dragon: a chain of body segments, each with 5 overlapping back plates, two rows of flank
+  // scales, belly bands and a spine spike; a head with brow ridges, cheek frills, nostrils, teeth and faceted horns; four-toed clawed legs; wings built
+  // bone by bone (arm, forearm, 4 fingers, thumb claw) with a membrane panel between each pair of fingers, scalloped trailing edge and veins.
+  // o: color, belly, wing (membrane), glow (fire), size, flap (speed), fly, roar ("<phrase>")
   X.props.greatdragon = (g, o) => {
-    const S = o.size || 1, col = o.color || "#2f6f4a", skin = M(col, { r: 0.55 }), plateM = M(new THREE.Color(col).multiplyScalar(0.72).getStyle(), { r: 0.45, m: 0.15 });
+    const S = o.size || 1, col = new THREE.Color(o.color || "#2f6f4a"), skin = M(col.getStyle(), { r: 0.55 });
+    const plateM = M(col.clone().multiplyScalar(0.7).getStyle(), { r: 0.42, m: 0.15 }), scaleM = M(col.clone().multiplyScalar(1.18).getStyle(), { r: 0.5 });
     const belly = M(o.belly || "#d9c38a", { r: 0.7 }), hornM = M("#e8dcc0", { r: 0.5 }), gc = o.glow || "#ff8a2a";
-    const fire = M("#331000", { e: gc, ei: 3, r: 0.5 }), eyeM = M("#000", { e: "#ffd84a", ei: 6 });
-    const memCol = new THREE.Color(o.wing || col).lerp(new THREE.Color("#ff9a5a"), 0.25);
-    const mem = new THREE.MeshStandardMaterial({ color: memCol, emissive: memCol, emissiveIntensity: 0, roughness: 0.6, side: THREE.DoubleSide, transparent: true, opacity: 0.92 });
+    const fire = M("#331000", { e: gc, ei: 3, r: 0.5 }), eyeM = M("#000", { e: "#ffd84a", ei: 6 }), dk = M("#15110c", { r: 0.8 });
+    const memCol = new THREE.Color(o.wing || col.getStyle()).lerp(new THREE.Color("#ff9a5a"), 0.25);
+    const mem = new THREE.MeshStandardMaterial({ color: memCol, emissive: memCol, emissiveIntensity: 0, roughness: 0.6, side: THREE.DoubleSide });
+    const glowMem = backlit(mem);
     const root = T.group(g, 0, 0, 0); root.scale.setScalar(S * 1.2);
-    // body: a chain of segments from tail to neck, each with 3 overlapping back plates and 2 flank plates
-    const seg = [], path = (u) => [0, 3.2 + Math.sin(u * 3.1) * 0.6 + (u > 0.62 ? (u - 0.62) * 9 : 0), -7 + u * 14 - (u > 0.62 ? (u - 0.62) * 4 : 0)];
-    const N = 18;
-    for (let i = 0; i < N; i++) { const u = i / (N - 1), p = path(u), thick = u < 0.35 ? 0.4 + u * 2.4 : u < 0.62 ? 1.25 : 1.25 - (u - 0.62) * 1.6;
+    const path = (u) => [0, 3.2 + Math.sin(u * 3.1) * 0.6 + (u > 0.62 ? (u - 0.62) * 9 : 0), -7 + u * 14 - (u > 0.62 ? (u - 0.62) * 4 : 0)];
+    const seg = [], N = 22;
+    for (let i = 0; i < N; i++) { const u = i / (N - 1), p = path(u), th = u < 0.35 ? 0.35 + u * 2.6 : u < 0.62 ? 1.25 : 1.25 - (u - 0.62) * 1.6;
       const sg = T.group(root, p[0], p[1], p[2]); seg.push([sg, p, u]);
-      sg.add(T.mesh(T.rbox(thick * 1.5, thick * 1.2, 1.1, 0.12, 4), skin, 0, 0, 0)); sg.add(T.mesh(T.rbox(thick * 1.1, thick * 0.5, 1.0, 0.08, 4), belly, 0, -thick * 0.45, 0.05));
-      for (let k = 0; k < 3; k++) { const pl = T.mesh(T.rbox(thick * (0.9 - k * 0.22), 0.1, 0.55, 0.03, 3), plateM, 0, thick * 0.6 + k * 0.07, -0.25 + k * 0.22); pl.rotation.x = -0.35; sg.add(pl); }
-      if (u > 0.05 && u < 0.9) { const sp = T.mesh(new THREE.ConeGeometry(0.12 + thick * 0.12, 0.35 + thick * 0.45, 4), hornM, 0, thick * 0.78 + 0.25, -0.1); sp.rotation.x = -0.5; sg.add(sp); }
-      for (const sx of [-1, 1]) { const fp = T.mesh(T.rbox(0.08, thick * 0.6, 0.7, 0.03, 3), plateM, sx * thick * 0.76, 0.1, 0); fp.rotation.z = sx * 0.2; sg.add(fp); } }
-    const chest = seg[Math.round(N * 0.55)][0]; for (const sx of [-1, 1]) chest.add(T.mesh(T.box(0.05, 0.9, 0.5), fire, sx * 0.98, -0.1, 0));   // glowing seams between the chest plates
+      sg.add(T.mesh(T.rbox(th * 1.5, th * 1.2, 0.95, 0.12, 4), skin, 0, 0, 0));
+      sg.add(T.mesh(T.rbox(th * 1.1, th * 0.45, 0.8, 0.08, 3), belly, 0, -th * 0.45, 0.05)); sg.add(T.mesh(T.box(th * 1.0, 0.05, 0.08), dk, 0, -th * 0.67, -0.38));   // belly band
+      for (let k = 0; k < 5; k++) { const pl = T.mesh(T.rbox(th * (1.05 - k * 0.17), 0.09, 0.4, 0.03, 3), k % 2 ? plateM : scaleM, 0, th * 0.58 + k * 0.045, -0.32 + k * 0.16); pl.rotation.x = -0.32; sg.add(pl); }
+      if (u > 0.04 && u < 0.92) { const sp = facetHorn(0.35 + th * 0.5, 0.1 + th * 0.1, 4, -0.18, 3); paint(sp, hornM); sp.position.set(0, th * 0.66, -0.05); sp.rotation.x = -0.55; sg.add(sp); }
+      for (const sx of [-1, 1]) for (let r = 0; r < 2; r++) { const fp = T.mesh(T.rbox(0.07, th * 0.32, 0.42, 0.02, 3), r ? scaleM : plateM, sx * th * (0.76 - r * 0.02), th * (0.22 - r * 0.32), -0.1 + r * 0.2); fp.rotation.set(0, sx * 0.08, sx * 0.18); sg.add(fp); } }
+    const chest = seg[Math.round(N * 0.56)][0]; for (const sx of [-1, 1]) for (let k = 0; k < 3; k++) chest.add(T.mesh(T.box(0.04, 0.8, 0.12), fire, sx * 0.97, -0.1, -0.3 + k * 0.3));   // glowing seams
+    { const tp = path(0); const tail = T.group(root, tp[0], tp[1], tp[2] - 0.5);
+      for (const [x, ry] of [[0, 0], [0.45, 0.6], [-0.45, -0.6]]) { const bl = T.mesh(new THREE.OctahedronGeometry(0.55, 0), plateM, x, 0, -0.3); bl.scale.set(0.9, 0.22, 1.6); bl.rotation.y = ry; tail.add(bl); } }
     // head
     const hp = path(1), head = T.group(root, hp[0], hp[1] + 0.4, hp[2] + 0.9);
-    head.add(T.mesh(T.rbox(1.5, 1.2, 1.8, 0.12, 4), skin, 0, 0, 0)); const snout = T.mesh(T.rbox(1.1, 0.7, 1.4, 0.1, 4), skin, 0, -0.15, 1.4); head.add(snout);
+    head.add(T.mesh(T.rbox(1.5, 1.2, 1.8, 0.12, 4), skin, 0, 0, 0)); head.add(T.mesh(T.rbox(1.1, 0.7, 1.4, 0.1, 4), skin, 0, -0.15, 1.4));
+    head.add(T.mesh(T.rbox(1.0, 0.12, 1.3, 0.04, 3), plateM, 0, 0.22, 1.35));   // snout plate
+    for (const sx of [-1, 1]) { head.add(T.mesh(T.box(0.12, 0.1, 0.05), dk, sx * 0.25, 0.05, 2.11));   // nostrils
+      head.add(T.mesh(T.rbox(0.55, 0.18, 0.5, 0.05, 3), plateM, sx * 0.48, 0.45, 0.7));   // brow ridge
+      head.add(T.mesh(T.box(0.26, 0.14, 0.05), eyeM, sx * 0.45, 0.22, 0.91));
+      for (let k = 0; k < 3; k++) { const fr = facetHorn(0.6 - k * 0.12, 0.08, 4, 0.2, 3); paint(fr, plateM); fr.position.set(sx * 0.75, -0.1 - k * 0.22, -0.3 - k * 0.15); fr.rotation.set(-1.9, 0, sx * 1.2); head.add(fr); }   // cheek frill
+      const hn = facetHorn(1.8, 0.2, 6, 0.22, 6); paint(hn, hornM); hn.position.set(sx * 0.5, 0.5, -0.6); hn.rotation.set(-1.2, 0, sx * 0.3); head.add(hn);
+      const hn2 = facetHorn(0.9, 0.12, 5, 0.25, 4); paint(hn2, hornM); hn2.position.set(sx * 0.78, 0.2, -0.4); hn2.rotation.set(-1.35, 0, sx * 0.7); head.add(hn2); }
     const jaw = T.group(head, 0, -0.45, 0.3); jaw.add(T.mesh(T.rbox(1.0, 0.3, 2.0, 0.06, 3), belly, 0, -0.1, 0.9)); jaw.add(T.mesh(T.box(0.8, 0.12, 1.6), fire, 0, 0.08, 0.9));
-    for (const sx of [-1, 1]) { head.add(T.mesh(T.box(0.26, 0.14, 0.05), eyeM, sx * 0.45, 0.22, 0.91));
-      const hn = facetHorn(1.6, 0.2, 5, 0.32); paint(hn, hornM); hn.position.set(sx * 0.5, 0.5, -0.6); hn.rotation.set(-1.1, 0, sx * 0.25); head.add(hn);
-      const hn2 = facetHorn(0.8, 0.12, 5, 0.25); paint(hn2, hornM); hn2.position.set(sx * 0.78, 0.2, -0.4); hn2.rotation.set(-1.3, 0, sx * 0.6); head.add(hn2);
-      for (let k = 0; k < 3; k++) { const tooth = T.mesh(new THREE.ConeGeometry(0.06, 0.22, 4), hornM, sx * 0.4, -0.55, 1.2 + k * 0.4); tooth.rotation.x = Math.PI; head.add(tooth); } }
-    // legs with faceted claws
+    for (const sx of [-1, 1]) for (let k = 0; k < 5; k++) { const up = T.mesh(new THREE.ConeGeometry(0.05, 0.2, 4), hornM, sx * 0.42, -0.52, 0.9 + k * 0.28); up.rotation.x = Math.PI; head.add(up);
+      jaw.add(T.mesh(new THREE.ConeGeometry(0.045, 0.16, 4), hornM, sx * 0.38, 0.1, 0.3 + k * 0.3)); }
+    // legs: thigh, shin, foot, four faceted claws
     const legs = [];
-    for (const [sx, u] of [[1, 0.45], [-1, 0.45], [1, 0.62], [-1, 0.62]]) { const p = path(u), L = T.group(root, sx * 1.1, p[1] - 0.4, p[2]); legs.push(L);
-      L.add(T.mesh(T.rbox(0.7, 1.6, 0.8, 0.1, 4), skin, 0, -0.6, 0)); L.add(T.mesh(T.rbox(0.55, 1.4, 0.6, 0.08, 4), skin, 0, -1.9, 0.2)); L.add(T.mesh(T.rbox(0.8, 0.35, 0.9, 0.06, 3), skin, 0, -2.6, 0.35));
-      for (let k = -1; k <= 1; k++) { const cl = facetHorn(0.45, 0.08, 4, 0.5); paint(cl, hornM); cl.position.set(k * 0.24, -2.72, 0.78); cl.rotation.x = 1.2; L.add(cl); } }
-    // wings: finger bones + a membrane between them (each panel glows when the light comes from behind it) + veins
+    for (const [sx, u] of [[1, 0.45], [-1, 0.45], [1, 0.64], [-1, 0.64]]) { const p = path(u), L = T.group(root, sx * 1.1, p[1] - 0.4, p[2]); legs.push(L);
+      L.add(T.mesh(T.rbox(0.75, 1.6, 0.85, 0.1, 4), skin, 0, -0.6, 0)); L.add(T.mesh(T.rbox(0.8, 0.5, 0.15, 0.04, 3), plateM, 0, -0.3, 0.45));
+      L.add(T.mesh(T.rbox(0.55, 1.4, 0.6, 0.08, 4), skin, 0, -1.9, 0.2)); L.add(T.mesh(T.rbox(0.85, 0.35, 0.95, 0.06, 3), skin, 0, -2.6, 0.35));
+      for (let k = -1.5; k <= 1.5; k++) { const cl = facetHorn(0.5, 0.08, 4, 0.45, 4); paint(cl, hornM); cl.position.set(k * 0.2, -2.72, 0.8); cl.rotation.x = 1.25; L.add(cl); } }
+    // wings: bones from the shoulder, a membrane panel between each pair of fingers, scalloped trailing edge, veins
     const wings = [];
-    for (const sx of [-1, 1]) { const p = path(0.55), W = T.group(root, sx * 1.0, p[1] + 0.8, p[2]); wings.push([W, sx]);
-      const arm = T.mesh(T.rbox(3.2, 0.3, 0.3, 0.08, 3), skin, sx * 1.6, 0, 0); W.add(arm);
-      const tips = [[6.2, 1.6, -0.6], [6.6, -0.2, -2.0], [5.6, -1.4, -3.6], [3.8, -2.0, -4.8]];
-      for (const [x, y, z] of tips) { const len = Math.hypot(x - 3.2, y, z), b = T.mesh(T.box(len, 0.14, 0.14), skin, 0, 0, 0);
-        b.position.set(sx * (3.2 + (x - 3.2) / 2), y / 2, z / 2); b.lookAt(W.localToWorld(new THREE.Vector3(sx * x, y, z))); b.rotateY(Math.PI / 2); W.add(b); }
-      const pts = [[0, 0, 0], [sx * 3.2, 0, 0]].concat(tips.map(([x, y, z]) => [sx * x, y, z])).concat([[sx * 1.2, -1.4, -4.2], [0, -0.8, -2.6]]);
-      const v = [], idx = []; pts.forEach((q) => v.push(q[0], q[1], q[2]));
-      for (let i = 1; i < pts.length - 1; i++) idx.push(1, i, i + 1); idx.push(0, 1, pts.length - 1);
-      const mg = new THREE.BufferGeometry(); mg.setAttribute("position", new THREE.Float32BufferAttribute(v, 3)); mg.setIndex(idx); mg.computeVertexNormals();
-      const mm = new THREE.Mesh(mg, mem); mm.castShadow = true; W.add(mm);
-      for (const [x, y, z] of tips) { const vein = T.mesh(T.box(0.04, 0.04, 1), plateM, 0, 0, 0); vein.position.set(sx * (3.2 + x) / 2 * 0.7, y * 0.35, z * 0.45); vein.lookAt(W.localToWorld(new THREE.Vector3(sx * x, y, z))); vein.scale.z = Math.hypot(x, y, z) * 0.45; W.add(vein); } }
-    // tail spade
-    { const tp = path(0), sp = T.mesh(new THREE.OctahedronGeometry(0.6, 0), plateM, tp[0], tp[1], tp[2] - 0.6); sp.scale.set(1, 0.3, 1.4); root.add(sp); }
+    for (const sx of [-1, 1]) { const p = path(0.56), W = T.group(root, sx * 0.95, p[1] + 0.7, p[2]); wings.push([W, sx]);
+      const sh = [0, 0, 0], el = [sx * 2.6, 0.9, 0.3], wr = [sx * 4.6, 0.4, -0.2];
+      bar(W, sh, el, 0.34, 0.34, skin, true); bar(W, el, wr, 0.26, 0.26, skin, true); W.add(T.mesh(new THREE.SphereGeometry(0.2, 6, 4), skin, ...el));
+      const thumb = facetHorn(0.45, 0.08, 4, 0.5, 3); paint(thumb, hornM); thumb.position.set(...wr); thumb.rotation.set(0.3, 0, -sx * 0.6); W.add(thumb);
+      const tips = [[sx * 8.4, 1.2, -0.9], [sx * 8.0, -0.3, -2.6], [sx * 6.6, -1.3, -4.2], [sx * 4.6, -1.8, -5.2]];
+      tips.forEach((tp, i) => { const mid = [wr[0] + (tp[0] - wr[0]) * 0.5, wr[1] + (tp[1] - wr[1]) * 0.5 + 0.15, wr[2] + (tp[2] - wr[2]) * 0.5];
+        bar(W, wr, mid, 0.16 - i * 0.015, 0.16 - i * 0.015, skin, true); bar(W, mid, tp, 0.12 - i * 0.015, 0.12 - i * 0.015, skin, true); });
+      // panels: wrist -> tip i -> scallop -> tip i+1; the last one closes back to the body
+      const edge = [[sx * 2.2, -0.9, -3.4], [sx * 0.4, -0.3, -2.2]];
+      const inner = (A, B, k) => [A[0] + (B[0] - A[0]) * 0.5 + (wr[0] - (A[0] + B[0]) / 2) * k, A[1] + (B[1] - A[1]) * 0.5 + (wr[1] - (A[1] + B[1]) / 2) * k, A[2] + (B[2] - A[2]) * 0.5 + (wr[2] - (A[2] + B[2]) / 2) * k];
+      for (let i = 0; i < tips.length - 1; i++) membrane(W, [wr, tips[i], inner(tips[i], tips[i + 1], 0.18), tips[i + 1]], mem);
+      membrane(W, [wr, tips[3], inner(tips[3], edge[0], 0.15), edge[0], edge[1], sh, el], mem);
+      for (const tp of tips) { const v1 = [wr[0] + (tp[0] - wr[0]) * 0.3, wr[1] + (tp[1] - wr[1]) * 0.3 - 0.02, wr[2] + (tp[2] - wr[2]) * 0.3];   // veins branching off each finger
+        const off = [(tp[0] - wr[0]) * 0.75 + wr[0], tp[1] * 0.6 - 0.35, (tp[2] - wr[2]) * 0.75 + wr[2] - 0.5]; bar(W, v1, off, 0.04, 0.04, plateM); }
+      for (const tp of tips) { const cl = facetHorn(0.3, 0.06, 4, 0.4, 3); paint(cl, hornM); cl.position.set(...tp); cl.rotation.set(-0.6, 0, -sx * 1.3); W.add(cl); } }
     const throat = new THREE.PointLight(gc, 0, 10, 1.6); head.add(throat); throat.position.set(0, -0.3, 1.4);
     root.traverse((m) => { if (m.isMesh) m.castShadow = true; });
-    const cd = new THREE.Vector3(), sd = new THREE.Vector3();
     T.animate(g, (t) => {
       const fl = o.flap ?? 1, wa = Math.sin(t * 2.2 * fl);
-      for (const [W, sx] of wings) W.rotation.set(0.1, sx * 0.15, sx * (0.25 + 0.45 * wa));
-      root.position.y = (o.fly ? 1.2 + 0.5 * -wa : 0) + 0.06 * Math.sin(t * 1.4);
-      for (const [sg, p, u] of seg) { sg.position.x = p[0] + Math.sin(t * 1.3 - u * 5) * 0.35 * (1 - u); sg.rotation.y = Math.cos(t * 1.3 - u * 5) * 0.12 * (1 - u); }
+      for (const [W, sx] of wings) W.rotation.set(0.05, sx * 0.1, sx * (o.fly ? 0.2 + 0.55 * wa : 0.35 + 0.12 * wa));
+      root.position.y = (o.fly ? 1.5 + 0.5 * -wa : 0) + 0.06 * Math.sin(t * 1.4);
+      for (const [sg, p, u] of seg) { sg.position.x = p[0] + Math.sin(t * 1.3 - u * 5) * 0.3 * (1 - u); sg.rotation.y = Math.cos(t * 1.3 - u * 5) * 0.1 * (1 - u); }
       head.rotation.set(-0.1 + 0.06 * Math.sin(t * 0.9), 0.18 * Math.sin(t * 0.6), 0);
       const rr = o.roar ? Math.max(0, Math.sin(Math.min(Math.PI, Math.max(0, t - (o.roarT ?? 0)) * 2.2))) : 0;
       jaw.rotation.x = 0.1 + 0.55 * rr; throat.intensity = 8 + 40 * rr; fire.emissiveIntensity = 2.5 + 4 * rr + 0.6 * Math.sin(t * 4);
-      legs.forEach((L, i) => { L.rotation.x = 0.06 * Math.sin(t * 1.1 + i); });
-      // backlit membrane: the more the sun sits behind the wing (facing the camera), the more it glows
-      T.cam.getWorldDirection(cd); if (T.sun) sd.copy(T.sun.position).sub(T.sun.target.position).normalize(); else sd.set(0, 1, 0);
-      const back = Math.max(0, cd.dot(sd));
-      mem.emissiveIntensity = 0.12 + 0.9 * back; });
+      legs.forEach((L, i) => { L.rotation.x = 0.06 * Math.sin(t * 1.1 + i); }); glowMem(); });
   };
-  // a creature prop that appears with "awake"/"roar" on a word: t_auto turns <word> into riseT; mirror it for these props
+
+  // ---------------------------------------------------------------- griffin: eagle front (faceted beak, feather crest, chest feather plates, talons) and lion back
+  // (paws, tail with a tuft), wings made of three layers of blocky feathers (coverts, secondaries, long primaries) that fan out.
+  // o: color (feathers), color2 (lion body), beak, size, flap, fly, screech ("<phrase>")
+  X.props.greatgriffin = (g, o) => {
+    const S = o.size || 1, fc = new THREE.Color(o.color || "#8a5a2b"), feather = M(fc.getStyle(), { r: 0.75 }), featherD = M(fc.clone().multiplyScalar(0.7).getStyle(), { r: 0.75 });
+    const white = M("#f1ece0", { r: 0.8 }), lion = M(o.color2 || "#c9a15a", { r: 0.8 }), lionD = M(new THREE.Color(o.color2 || "#c9a15a").multiplyScalar(0.75).getStyle(), { r: 0.85 });
+    const beak = M(o.beak || "#f2b632", { r: 0.4 }), claw = M("#2a2520", { r: 0.5 }), eyeM = M("#000", { e: "#ffcc33", ei: 4 });
+    const root = T.group(g, 0, 0, 0); root.scale.setScalar(S * 1.3);
+    // lion body and back legs
+    const bodyG = T.group(root, 0, 2.6, 0);
+    bodyG.add(T.mesh(T.rbox(2.0, 1.7, 3.6, 0.3, 4), lion, 0, 0, -0.6)); bodyG.add(T.mesh(T.rbox(1.6, 0.4, 3.0, 0.1, 3), lionD, 0, -0.8, -0.6));
+    for (let k = 0; k < 6; k++) bodyG.add(T.mesh(T.rbox(1.8 - k * 0.05, 0.12, 0.3, 0.04, 3), lionD, 0, 0.86, -2 + k * 0.5));   // fur ridges
+    const legs = [];
+    for (const sx of [-1, 1]) { const L = T.group(bodyG, sx * 0.75, -0.6, -1.8); legs.push(L); L.add(T.mesh(T.rbox(0.7, 1.4, 1.0, 0.15, 4), lion, 0, -0.5, 0));
+      L.add(T.mesh(T.rbox(0.45, 1.0, 0.5, 0.1, 3), lion, 0, -1.5, 0.15)); L.add(T.mesh(T.rbox(0.6, 0.3, 0.75, 0.08, 3), lion, 0, -2.0, 0.35));
+      for (let k = -1; k <= 1; k++) L.add(T.mesh(T.box(0.14, 0.12, 0.12), claw, k * 0.2, -2.1, 0.75)); }
+    const tail = T.group(bodyG, 0, 0.3, -2.4); for (let k = 0; k < 7; k++) tail.add(T.mesh(T.rbox(0.22, 0.22, 0.5, 0.05, 3), lion, 0, -k * 0.18, -k * 0.42));
+    for (let k = 0; k < 5; k++) { const tf = T.mesh(T.rbox(0.18, 0.5, 0.18, 0.04, 3), featherD, (k - 2) * 0.1, -1.35, -3.0 - (k % 2) * 0.1); tf.rotation.z = (k - 2) * 0.3; tail.add(tf); }   // tuft
+    // eagle chest: overlapping feather plates
+    const chestG = T.group(root, 0, 3.0, 1.2);
+    for (let r = 0; r < 5; r++) for (let c = -2; c <= 2; c++) { const fp = T.mesh(T.rbox(0.45, 0.42, 0.12, 0.05, 3), r < 2 ? white : (c + r) % 2 ? feather : featherD, c * 0.36, 0.9 - r * 0.38, 0.55 + Math.abs(c) * -0.08 - r * 0.02); fp.rotation.x = 0.25; chestG.add(fp); }
+    chestG.add(T.mesh(T.rbox(1.9, 2.2, 1.2, 0.3, 4), feather, 0, 0.2, -0.1));
+    // front legs with talons
+    for (const sx of [-1, 1]) { const L = T.group(root, sx * 0.7, 2.2, 1.3); legs.push(L); L.add(T.mesh(T.rbox(0.55, 1.2, 0.6, 0.12, 4), feather, 0, -0.3, 0));
+      L.add(T.mesh(T.rbox(0.3, 1.1, 0.3, 0.06, 3), beak, 0, -1.3, 0.05));
+      for (let k = -1; k <= 1; k++) { const tl = facetHorn(0.4, 0.06, 4, 0.5, 4); paint(tl, claw); tl.position.set(k * 0.16, -1.85, 0.15); tl.rotation.x = 1.3; L.add(tl); }
+      const back = facetHorn(0.3, 0.05, 4, 0.5, 3); paint(back, claw); back.position.set(0, -1.85, -0.1); back.rotation.x = -1.3; L.add(back); }
+    // head: white feathers, faceted hooked beak, crest
+    const head = T.group(root, 0, 5.0, 1.6);
+    head.add(T.mesh(T.rbox(1.1, 1.1, 1.2, 0.2, 4), white, 0, 0, 0));
+    for (let k = 0; k < 6; k++) { const cr = T.mesh(T.rbox(0.16, 0.6 - k * 0.05, 0.12, 0.04, 3), k % 2 ? white : feather, (k - 2.5) * 0.15, 0.55, -0.45 - Math.abs(k - 2.5) * 0.05); cr.rotation.x = -0.7; head.add(cr); }   // crest
+    const bk = facetHorn(0.8, 0.28, 4, 0.5, 4); paint(bk, beak); bk.position.set(0, -0.05, 0.55); bk.rotation.x = 1.45; head.add(bk);
+    head.add(T.mesh(T.rbox(0.5, 0.2, 0.45, 0.05, 3), beak, 0, -0.32, 0.7));
+    for (const sx of [-1, 1]) { head.add(T.mesh(T.box(0.2, 0.18, 0.05), eyeM, sx * 0.35, 0.15, 0.6)); head.add(T.mesh(T.box(0.3, 0.08, 0.06), featherD, sx * 0.35, 0.3, 0.6)); }
+    // wings: three layers of feathers fanned along an arm
+    const wings = [];
+    for (const sx of [-1, 1]) { const W = T.group(root, sx * 0.9, 3.8, 0.6); wings.push([W, sx]);
+      bar(W, [0, 0, 0], [sx * 2.4, 0.5, -0.3], 0.4, 0.3, feather, true); bar(W, [sx * 2.4, 0.5, -0.3], [sx * 4.4, 0.3, -0.8], 0.3, 0.22, feather, true);
+      const layers = [[9, 1.0, white, 0.18], [10, 1.8, feather, 0.1], [9, 3.0, featherD, 0.02]];   // [count, length, mat, y]
+      layers.forEach(([n, len, mat, yy], li) => { for (let k = 0; k < n; k++) { const u = k / (n - 1), ax = sx * (0.5 + u * 3.9), az = -0.2 - u * 0.6;
+        const ang = (li === 2 ? -0.2 - u * 0.9 : -0.1 - u * 0.5), L2 = len * (li === 2 ? 0.7 + u * 0.6 : 1);
+        const fg = T.group(W, ax, 0.45 - u * 0.15 + yy, az); fg.rotation.set(-0.45 - li * 0.1, sx * ang, 0, 'YXZ');
+        fg.add(T.mesh(T.rbox(0.5, 0.07, L2, 0.025, 2), mat, 0, 0, -L2 / 2)); fg.add(T.mesh(T.box(0.04, 0.07, L2 * 0.9), featherD, 0, 0.01, -L2 / 2)); } }); }
+    root.traverse((m) => { if (m.isMesh) m.castShadow = true; });
+    T.animate(g, (t) => {
+      const wa = Math.sin(t * 2.6 * (o.flap ?? 1));
+      for (const [W, sx] of wings) W.rotation.set(0, sx * 0.15, sx * (o.fly ? 0.15 + 0.6 * wa : 0.45 + 0.1 * wa));
+      root.position.y = (o.fly ? 1.5 - 0.5 * wa : 0) + 0.05 * Math.sin(t * 1.5);
+      const sc = o.screech ? Math.max(0, Math.sin(Math.min(Math.PI, Math.max(0, t - (o.screechT ?? 0)) * 2.5))) : 0;
+      head.rotation.set(-0.15 * sc + 0.05 * Math.sin(t * 0.8), 0.25 * Math.sin(t * 0.5), 0); tail.rotation.y = 0.3 * Math.sin(t * 1.2);
+      legs.forEach((L, i) => { L.rotation.x = 0.05 * Math.sin(t * 1.2 + i); }); });
+  };
+  // showcase camera for creature test renders (tools only): window.__SHOW = {id, r, h, ty, ang, fov} orbits the prop <id> of the current shot
+  T.onFrame((c, ph) => { const sh = typeof window !== "undefined" && window.__SHOW; if (ph !== "post" || !sh) return;
+    const pr = (c.shot && c.shot.props && c.shot.props[sh.id]) || (T.ctx && T.ctx.s && T.ctx.s.props && T.ctx.s.props[sh.id]); if (!pr) return; const w = new THREE.Vector3(); pr.g.getWorldPosition(w);
+    T.cam.position.set(w.x + Math.sin(sh.ang) * sh.r, w.y + sh.h, w.z + Math.cos(sh.ang) * sh.r); T.cam.lookAt(w.x, w.y + sh.ty, w.z);
+    if (sh.fov) { T.cam.fov = sh.fov; T.cam.updateProjectionMatrix(); } c._tgt = [w.x, w.y + sh.ty, w.z]; });
 })();
+

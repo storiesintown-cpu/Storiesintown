@@ -420,6 +420,7 @@
       const holder = T.group(g);
       if (p.rise) p.riseT = typeof p.rise === "string" ? w(p.rise, p.riseNth, "prop rise") : s.start;   // bone dragon assembles from this word
       if (p.awake) p.awakeT = typeof p.awake === "string" ? w(p.awake, p.awakeNth, "prop awake") : s.start;   // golem lights up from this word
+      if (p.screech) p.screechT = typeof p.screech === "string" ? w(p.screech, p.screechNth, "prop screech") : s.start;
       if (p.roar) p.roarT = typeof p.roar === "string" ? w(p.roar, p.roarNth, "prop roar") : s.start;   // dragon roars on this word
       PROPS[p.kind](holder, p);
       T.shadowAll(holder);
