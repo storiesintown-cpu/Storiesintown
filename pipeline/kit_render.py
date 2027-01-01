@@ -44,7 +44,7 @@ def _js_keys(fname, start):
 ALIAS_DO = {"walk": "idle", "run": "idle", "stand": "idle", "move": "idle", "wait": "idle", "speak": "talk",
             "shout": "angry", "yell": "angry", "scream": "scared", "panic": "scared", "gasp": "shock", "surprised": "shock",
             "smile": "idle", "happy": "cheer", "celebrate": "cheer", "sad": "cry", "lie": "sleep", "fly": "float",
-            "punch": "fist", "grab": "hold", "give": "present", "show": "present", "wave_left": "waveL", "hide": "sneak"}
+            "punch": "fist", "grab": "hold", "give": "present", "show": "present", "wave_left": "waveL", "hide": "sneak", "swing": "slash", "strike": "slash", "attack": "slash", "cut": "slash"}
 ALIAS_FACE = {"neutral": "meh", "mad": "angry", "surprised": "wow", "shock": "gasp", "shocked": "gasp", "fear": "scared", "afraid": "scared", "confused": "worried", "excited": "wow", "bored": "meh", "tired": "sleepy", "embarrassed": "sheepish", "think": "meh", "thinking": "meh"}
 
 def sanitize(shots):

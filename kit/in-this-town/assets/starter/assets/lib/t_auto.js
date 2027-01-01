@@ -104,6 +104,28 @@
     }
     if (T.CAST.pickle) T.CAST.pickle.isDog = true;
   });
+  // pose of a blade swing, dt = seconds from the moment of the hit (negative = wind-up); up = an upward cut
+  A.swing = (dt, up) => {
+    if (dt < -0.45 || dt > 0.95) return {};
+    const L = (a, b, k) => a + (b - a) * k;
+    const hi = [2.95, 0.55], lo = [0.35, -0.75], rest = [0.55, 0.15];
+    const from = up ? lo : hi, to = up ? hi : lo;
+    let arm, tw, lean, step;
+    if (dt < -0.1) { const k = E.out(T.prog(dt, -0.45, -0.12)); arm = [L(rest[0], from[0], k), L(rest[1], from[1], k)]; tw = -0.35 * k; lean = -0.08 * k; step = 0; }
+    else if (dt < 0.06) { const k = E.out(T.prog(dt, -0.1, 0.05)); arm = [L(from[0], to[0], k), L(from[1], to[1], k)]; tw = L(-0.35, 0.35, k); lean = L(-0.08, 0.24, k); step = 0.7 * k; }
+    else { const k = E.io(T.prog(dt, 0.45, 0.95)); arm = [L(to[0], rest[0], k), L(to[1], rest[1], k)]; tw = 0.35 * (1 - k); lean = 0.24 * (1 - k); step = 0.7; }
+    return { armR: arm, armL: [arm[0] * 0.8, arm[1] * 0.5 + 0.2], twist: tw, lean: [lean, 0], _back: -step };
+  };
+  // a blade effect moves the arm of whoever cuts and knocks back whoever is cut, in time with the hit
+  A.fxPose = (s, who, t) => {
+    for (const f of s.fx || []) {
+      if (f.type !== "blade") continue;
+      const dt = t - f.t0;
+      if (f.on === who && dt > -0.45 && dt < 0.95) return A.swing(dt, f.dir === "up");
+      if (f.to === who && dt > 0.03 && dt < 1.5) return DO.hurt(dt - 0.03);
+    }
+    return null;
+  };
   A.actor = (name) => {
     const a = A.ROLES[name] || T.CAST[name] || (/^folk\d+$/.test(name) ? T.FOLK[+name.slice(4)] : null);
     if (!a) throw new Error(`unknown cast member "${name}"`);
@@ -123,6 +145,8 @@
     // spell casting: arms forward with a short wind-up, braced lean (the effect comes out of the right hand)
     cast: (ta, t) => { const k = E.out(Math.min(1, ta / 0.22)); return { armR: [1.25 + 0.3 * k, 0.1], armL: [1.05 + 0.3 * k, 0.28], lean: [0.12 * k, 0], bob: 0.02 * Math.sin(t * 30) }; },
     castUp: (ta) => { const k = E.out(Math.min(1, ta / 0.25)); return { armR: [2.2 + 0.7 * k, 0.15], armL: [2.2 + 0.7 * k, 0.15], lean: [-0.06 * k, 0] }; },
+    // sword swing: wind-up over the shoulder, fast cut down and across, follow-through (the hit lands at ta = 0.45)
+    slash: (ta) => A.swing(ta - 0.45),
     hurt: (ta) => { const k = T.bump(ta, 0, 0.45); return { armL: [0.6, 0.9], armR: [0.6, 0.9], lean: [-0.35 * k, 0], jump: 0.5 * T.bump(ta, 0, 0.3), head: [-0.25 * k, 0, 0.15 * k], _back: 1.2 * E.out(Math.min(1, ta / 0.35)) }; },
     // thrown back by a hit: flies ~5 back in an arc, lands flat and stays down
     knockback: (ta) => { const f = Math.min(1, ta / 0.55), land = T.prog(ta, 0.45, 0.65);
@@ -549,7 +573,7 @@
       let ry;
       if (mv) ry = Math.atan2(mv.b[0] - mv.a[0], mv.b[1] - mv.a[1]);
       else ry = faceDir(cs, st.look, p, camPos, center, s, t);
-      const pose = DO[st.do](ta, t) || {};
+      const pose = Object.assign(DO[st.do](ta, t) || {}, A.fxPose(s, cs.who, t) || {});
       let face = st.face;
       if (speaking(cs.who, t)) face = "talk";
       const sc = cs.s * m.s;
