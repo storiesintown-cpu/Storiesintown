@@ -710,3 +710,185 @@
     if (o.color && o.color !== "none") { const gl = T.mesh(T.box(0.08, L, 0.08), M(o.color, { e: o.color, ei: 2.2 }), 0.1, 0.65 + L / 2, 0); s.add(gl); } };
   for (const k of ["blade", "shatter", "afterimage", "dash"]) if (!X.FX_TYPES.includes(k)) X.FX_TYPES.push(k);
 })();
+
+/* Batch 4 (technical-art pass): image-based reflections on every surface (metal shines, block edges catch light), relief on
+   bricks, sand, stone and tiles, a low mist effect, and two detailed creatures in the blocky style: a stone golem with glowing
+   seams and embers, a dragon with overlapping plates, faceted horns and claws, and wings that glow when the light is behind them. */
+(function () {
+  const T = window.TOWN, X = T.EXTRA, M = (c, o) => T.mat(c, o);
+  // ---------------------------------------------------------------- reflections + relief, applied to every material once it exists
+  let envTex = null; const mats = []; const seen = new WeakSet(); let frameN = 0;
+  T.onBoot(() => {
+    if (T.HEADLESS || !T.R) return;
+    const es = new THREE.Scene(), geo = new THREE.SphereGeometry(50, 32, 16), col = [], p = geo.attributes.position;
+    const top = new THREE.Color("#9cc4ff"), hor = new THREE.Color("#ffe3bf"), gnd = new THREE.Color("#4a4038"), tmp = new THREE.Color();
+    for (let i = 0; i < p.count; i++) { const y = p.getY(i) / 50; if (y > 0) tmp.copy(hor).lerp(top, Math.pow(y, 0.6)); else tmp.copy(hor).lerp(gnd, Math.min(1, -y * 3)); col.push(tmp.r, tmp.g, tmp.b); }
+    geo.setAttribute("color", new THREE.Float32BufferAttribute(col, 3));
+    es.add(new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.BackSide })));
+    for (const [x, y, z, w, h, c] of [[30, 30, 25, 26, 14, "#fff6e8"], [-35, 18, -20, 18, 10, "#cfe0ff"], [0, 40, -30, 30, 8, "#ffffff"]]) {   // bright panels = crisp highlights on edges
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: new THREE.Color(c).multiplyScalar(3.5), side: THREE.DoubleSide })); m.position.set(x, y, z); m.lookAt(0, 0, 0); es.add(m); }
+    const pm = new THREE.PMREMGenerator(T.R); envTex = pm.fromScene(es, 0.02).texture; pm.dispose();
+  });
+  // world-space stone grain: colour variation + relief computed in the shader from the surface position (no UVs needed, works on any block)
+  const GRAIN = `
+    float gH(vec3 p){ return fract(sin(dot(p, vec3(127.1, 311.7, 74.7))) * 43758.5453); }
+    float gN(vec3 p){ vec3 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f);
+      return mix(mix(mix(gH(i), gH(i + vec3(1,0,0)), f.x), mix(gH(i + vec3(0,1,0)), gH(i + vec3(1,1,0)), f.x), f.y),
+                 mix(mix(gH(i + vec3(0,0,1)), gH(i + vec3(1,0,1)), f.x), mix(gH(i + vec3(0,1,1)), gH(i + vec3(1,1,1)), f.x), f.y), f.z); }
+    float gF(vec3 p){ return gN(p * 0.7) * 0.6 + gN(p * 2.3) * 0.4; }`;
+  const grain = (m, amt) => {
+    m.onBeforeCompile = (sh) => {
+      sh.uniforms.gAmt = { value: amt };
+      sh.vertexShader = "varying vec3 vGW;\n" + sh.vertexShader.replace("#include <project_vertex>", "#include <project_vertex>\n vGW = (modelMatrix * vec4(transformed, 1.0)).xyz;");
+      sh.fragmentShader = "varying vec3 vGW; uniform float gAmt;\n" + GRAIN + "\n" + sh.fragmentShader
+        .replace("#include <color_fragment>", "#include <color_fragment>\n float gv = gF(vGW); diffuseColor.rgb *= 1.0 + (gv - 0.5) * 0.1 * gAmt;")
+        .replace("#include <normal_fragment_maps>", `#include <normal_fragment_maps>
+          { float hh = gF(vGW * 1.2) * gAmt; vec3 dpx = dFdx(-vViewPosition), dpy = dFdy(-vViewPosition); float dhx = dFdx(hh), dhy = dFdy(hh);
+            vec3 r1 = cross(dpy, normal), r2 = cross(normal, dpx); float det = dot(dpx, r1);
+            vec3 gr = sign(det) * (dhx * r1 + dhy * r2); normal = normalize(abs(det) * normal - gr * 0.3); }`);
+    };
+    m.customProgramCacheKey = () => "grain" + amt;
+  };
+  const actorMats = new WeakSet();
+  const touch = (m, actor) => {
+    if (!m || !m.isMeshStandardMaterial) return;
+    if (actor) actorMats.add(m);
+    if (seen.has(m)) return; seen.add(m);
+    if (T.LOOK4 === false) return;
+    const metal = m.metalness || 0, rough = m.roughness ?? 0.7;
+    m.envMap = envTex; m.userData.env = metal > 0.35 ? 1.1 : (0.35 * (1 - rough * 0.55));
+    if (metal > 0.35) m.roughness = Math.min(rough, 0.32);
+    if (!actor && m.map && m.map.userData && m.map.userData.surf && !m.bumpMap) { m.bumpMap = m.map; m.bumpScale = 0.9; }   // mortar, grain, cracks sink in
+    if (!actor && !m.map && rough > 0.55 && !m.transparent && metal < 0.3 && (!m.emissive || m.emissiveIntensity < 0.5 || m.emissive.getHex() === 0)) grain(m, rough > 0.85 ? 1.0 : 0.6);
+    m.needsUpdate = true; mats.push(m);
+  };
+  const walk = (o, actor) => {
+    const a = actor || !!(o.userData && o.userData.actor);
+    const tm = (m) => { if (!a && actorMats.has(m)) return; touch(m, a); };
+    if (o.material) { if (Array.isArray(o.material)) for (const m of o.material) tm(m); else tm(o.material); }
+    for (const ch of o.children) walk(ch, a); };
+  T.onFrame((c, ph) => { if (ph !== "post" || !envTex) return;
+    if (frameN++ % 24 === 0) { const act = []; (function f(o) { if (o.userData && o.userData.actor) act.push(o); else for (const ch of o.children) f(ch); })(T.scene);
+      for (const a of act) walk(a, true); walk(T.scene, false); }
+    const hk = T.hemi ? Math.min(1.3, T.hemi.intensity * (0.35 + 0.65 * Math.max(T.hemi.color.r, T.hemi.color.g, T.hemi.color.b))) : 1;   // night scenes reflect less
+    for (const m of mats) m.envMapIntensity = m.userData.env * hk; });
+
+  // ---------------------------------------------------------------- low mist: soft drifting haze near the ground ("color", "op", "size" = radius)
+  X.fx.mist = ({ t, f, tp }) => {
+    const at = f.on ? tp(f.on, "feet", t) : [0, 0, 0], R = f.size || 9, n = f.n || 14, col = f.color || "#d9d2ff";
+    const fade = Math.min(1, (t - f.t0) / 0.8) * Math.min(1, (f.t1 - t) / 0.6);
+    for (let i = 0; i < n; i++) { const a = T.hash(i, 11) * 6.283, r = R * (0.25 + 0.75 * T.hash(i, 13)), dr = t * (0.15 + T.hash(i, 17) * 0.2);
+      T.FX.sprite("puff", [at[0] + Math.cos(a + dr) * r, at[1] + 0.25 + T.hash(i, 19) * 0.5, at[2] + Math.sin(a + dr) * r], 5 + T.hash(i, 23) * 4, (f.op ?? 0.28) * fade, t * 0.05 * (i % 2 ? 1 : -1), col); }
+  };
+  if (!X.FX_TYPES.includes("mist")) X.FX_TYPES.push("mist");
+
+  // ---------------------------------------------------------------- shared bits for creatures
+  const facetHorn = (len, r, sides = 5, bend = 0.35) => {   // a curved horn or claw made of stacked faceted rings
+    const g = new THREE.Group(); let y = 0, rr = r, ang = 0;
+    for (let k = 0; k < 4; k++) { const h = len / 4, top = k === 3 ? 0.001 : rr * 0.72;
+      const m = new THREE.Mesh(new THREE.CylinderGeometry(top, rr, h, sides), null); m.position.set(0, y + h / 2, Math.sin(ang) * len * 0.1); m.rotation.x = ang;
+      g.add(m); y += h * Math.cos(ang); ang += bend; rr = top; }
+    return g; };
+  const paint = (g, mat) => g.traverse((o) => { if (o.isMesh && !o.material) { o.material = mat; o.castShadow = true; } });
+
+  // ---------------------------------------------------------------- stone golem: blocks split into plates with gaps, rocks set in, a molten core
+  // o: color (stone), glow (seams, "#ff7a1a" lava | "#7cf3ff" arcane), size, awake ("<word>": eyes and seams light up), embers (false = none)
+  X.props.stonegolem = (g, o) => {
+    const S = o.size || 1, stone = M(o.color || "#7d776e", { r: 0.92 }), dark = M("#4d4842", { r: 0.95 }), gc = o.glow || "#ff7a1a";
+    const core = M("#2a1408", { e: gc, ei: 4, r: 0.6 }), body = T.group(g, 0, 0, 0); body.scale.setScalar(S * 1.4);
+    const rng = T.rng(o.seed || 7), seams = [];
+    const chunk = (p, w, h, d, x, y, z) => {   // one body part = a glowing core + 5-9 stone plates around it with 4-8 cm gaps + a few set-in rocks
+      const grp = T.group(p, x, y, z); grp.add(T.mesh(T.box(w * 0.86, h * 0.86, d * 0.86), core, 0, 0, 0));
+      const gap = 0.06;
+      for (const [ax, sgn] of [[0, 1], [0, -1], [1, 1], [1, -1], [2, 1], [2, -1]]) {
+        const nU = 1 + Math.floor(rng() * 2), size = [w, h, d];
+        for (let u = 0; u < nU; u++) { const s2 = size.slice(); s2[ax] = 0.16 + rng() * 0.06; const along = ax === 1 ? 0 : 1; s2[along] = size[along] / nU - gap;
+          const pos = [0, 0, 0]; pos[ax] = sgn * (size[ax] / 2 - s2[ax] / 2 + 0.02 + rng() * 0.03); pos[along] = -size[along] / 2 + (u + 0.5) * size[along] / nU;
+          const pl = T.mesh(T.rbox(s2[0], s2[1], s2[2], 0.04, 4), rng() < 0.25 ? dark : stone, pos[0], pos[1], pos[2]); pl.rotation.set((rng() - 0.5) * 0.08, (rng() - 0.5) * 0.08, (rng() - 0.5) * 0.08); pl.castShadow = true; grp.add(pl); } }
+      for (let k = 0; k < 3; k++) { const r0 = 0.12 + rng() * 0.16, rk = T.mesh(new THREE.DodecahedronGeometry(r0, 0), rng() < 0.5 ? dark : stone, (rng() - 0.5) * w, (rng() - 0.5) * h, (rng() < 0.5 ? -1 : 1) * (d / 2 + r0 * 0.3)); rk.castShadow = true; grp.add(rk); }
+      seams.push(grp); return grp; };
+    const legs = [-0.75, 0.75].map((x) => chunk(body, 0.9, 1.6, 0.9, x, 0.8, 0));
+    const hip = chunk(body, 2.2, 0.7, 1.2, 0, 1.9, 0), torso = chunk(body, 2.8, 2.0, 1.6, 0, 3.3, 0), head = chunk(body, 1.1, 0.9, 1.0, 0, 4.9, 0.15);
+    const arms = [-1, 1].map((sx) => { const sh = T.group(body, sx * 1.85, 4.0, 0); chunk(sh, 1.0, 1.0, 1.0, sx * 0.15, 0, 0); chunk(sh, 0.8, 1.5, 0.8, sx * 0.2, -1.3, 0); chunk(sh, 1.2, 1.0, 1.1, sx * 0.2, -2.5, 0.1); return sh; });
+    const eyeM = M("#000", { e: gc, ei: 6 }); for (const sx of [-1, 1]) head.add(T.mesh(T.box(0.22, 0.12, 0.05), eyeM, sx * 0.25, 0.08, 0.53));
+    const lamp = new THREE.PointLight(gc, 0, 14, 1.6); lamp.position.set(0, 3.3 * 1.4 * S, 1.6 * S); g.add(lamp);
+    const embers = []; if (o.embers !== false) for (let i = 0; i < 36; i++) { const e = T.mesh(T.box(0.07, 0.07, 0.07), M("#000", { e: i % 3 ? gc : "#ffd27a", ei: 5 }), 0, 0, 0); e.userData.k = i; g.add(e); embers.push(e); }
+    const ash = M("#2b2b2b", { r: 1 }); for (let i = 0; i < 24; i++) { const a = T.mesh(T.box(0.05, 0.05, 0.05), ash, 0, 0, 0); a.userData.k = 100 + i; a.userData.ash = 1; g.add(a); embers.push(a); }
+    T.animate(g, (t) => {
+      const aw = o.awake ? Math.min(1, Math.max(0, (t - (o.awakeT ?? 0)) / 1.2)) : 1;
+      const pulse = (0.75 + 0.25 * Math.sin(t * 3.1)) * aw;
+      core.emissiveIntensity = 4.5 * pulse; eyeM.emissiveIntensity = 7 * aw; lamp.intensity = 22 * pulse;
+      torso.position.y = 3.3 + 0.04 * Math.sin(t * 1.3); head.rotation.y = 0.15 * Math.sin(t * 0.5);
+      arms.forEach((a, i) => { a.rotation.x = 0.1 * Math.sin(t * 1.1 + i * 2); });
+      for (const e of embers) { const k = e.userData.k, life = e.userData.ash ? 5 : 2.4, ph = ((t + T.hash(k, 3) * life) % life) / life;
+        const r = (e.userData.ash ? 3.5 : 2.2) * S * T.hash(k, 5), a = T.hash(k, 7) * 6.283 + ph * 1.5;
+        e.position.set(Math.cos(a) * r, (1 + T.hash(k, 9) * 5) * S + ph * (e.userData.ash ? 4 : 3) * S, Math.sin(a) * r);
+        e.scale.setScalar((e.userData.ash ? 1 : 1 - ph) * aw + 1e-3); e.rotation.set(t * 2 + k, t * 3, 0); } });
+  };
+
+  // ---------------------------------------------------------------- dragon: overlapping plates along the back and flanks, faceted horns and claws, a glowing
+  // throat, wings whose membrane glows when the light is behind them. o: color, belly, wing (membrane), glow (fire), size, flap (speed), roar ("<word>")
+  X.props.greatdragon = (g, o) => {
+    const S = o.size || 1, col = o.color || "#2f6f4a", skin = M(col, { r: 0.55 }), plateM = M(new THREE.Color(col).multiplyScalar(0.72).getStyle(), { r: 0.45, m: 0.15 });
+    const belly = M(o.belly || "#d9c38a", { r: 0.7 }), hornM = M("#e8dcc0", { r: 0.5 }), gc = o.glow || "#ff8a2a";
+    const fire = M("#331000", { e: gc, ei: 3, r: 0.5 }), eyeM = M("#000", { e: "#ffd84a", ei: 6 });
+    const memCol = new THREE.Color(o.wing || col).lerp(new THREE.Color("#ff9a5a"), 0.25);
+    const mem = new THREE.MeshStandardMaterial({ color: memCol, emissive: memCol, emissiveIntensity: 0, roughness: 0.6, side: THREE.DoubleSide, transparent: true, opacity: 0.92 });
+    const root = T.group(g, 0, 0, 0); root.scale.setScalar(S * 1.2);
+    // body: a chain of segments from tail to neck, each with 3 overlapping back plates and 2 flank plates
+    const seg = [], path = (u) => [0, 3.2 + Math.sin(u * 3.1) * 0.6 + (u > 0.62 ? (u - 0.62) * 9 : 0), -7 + u * 14 - (u > 0.62 ? (u - 0.62) * 4 : 0)];
+    const N = 18;
+    for (let i = 0; i < N; i++) { const u = i / (N - 1), p = path(u), thick = u < 0.35 ? 0.4 + u * 2.4 : u < 0.62 ? 1.25 : 1.25 - (u - 0.62) * 1.6;
+      const sg = T.group(root, p[0], p[1], p[2]); seg.push([sg, p, u]);
+      sg.add(T.mesh(T.rbox(thick * 1.5, thick * 1.2, 1.1, 0.12, 4), skin, 0, 0, 0)); sg.add(T.mesh(T.rbox(thick * 1.1, thick * 0.5, 1.0, 0.08, 4), belly, 0, -thick * 0.45, 0.05));
+      for (let k = 0; k < 3; k++) { const pl = T.mesh(T.rbox(thick * (0.9 - k * 0.22), 0.1, 0.55, 0.03, 3), plateM, 0, thick * 0.6 + k * 0.07, -0.25 + k * 0.22); pl.rotation.x = -0.35; sg.add(pl); }
+      if (u > 0.05 && u < 0.9) { const sp = T.mesh(new THREE.ConeGeometry(0.12 + thick * 0.12, 0.35 + thick * 0.45, 4), hornM, 0, thick * 0.78 + 0.25, -0.1); sp.rotation.x = -0.5; sg.add(sp); }
+      for (const sx of [-1, 1]) { const fp = T.mesh(T.rbox(0.08, thick * 0.6, 0.7, 0.03, 3), plateM, sx * thick * 0.76, 0.1, 0); fp.rotation.z = sx * 0.2; sg.add(fp); } }
+    const chest = seg[Math.round(N * 0.55)][0]; for (const sx of [-1, 1]) chest.add(T.mesh(T.box(0.05, 0.9, 0.5), fire, sx * 0.98, -0.1, 0));   // glowing seams between the chest plates
+    // head
+    const hp = path(1), head = T.group(root, hp[0], hp[1] + 0.4, hp[2] + 0.9);
+    head.add(T.mesh(T.rbox(1.5, 1.2, 1.8, 0.12, 4), skin, 0, 0, 0)); const snout = T.mesh(T.rbox(1.1, 0.7, 1.4, 0.1, 4), skin, 0, -0.15, 1.4); head.add(snout);
+    const jaw = T.group(head, 0, -0.45, 0.3); jaw.add(T.mesh(T.rbox(1.0, 0.3, 2.0, 0.06, 3), belly, 0, -0.1, 0.9)); jaw.add(T.mesh(T.box(0.8, 0.12, 1.6), fire, 0, 0.08, 0.9));
+    for (const sx of [-1, 1]) { head.add(T.mesh(T.box(0.26, 0.14, 0.05), eyeM, sx * 0.45, 0.22, 0.91));
+      const hn = facetHorn(1.6, 0.2, 5, 0.32); paint(hn, hornM); hn.position.set(sx * 0.5, 0.5, -0.6); hn.rotation.set(-1.1, 0, sx * 0.25); head.add(hn);
+      const hn2 = facetHorn(0.8, 0.12, 5, 0.25); paint(hn2, hornM); hn2.position.set(sx * 0.78, 0.2, -0.4); hn2.rotation.set(-1.3, 0, sx * 0.6); head.add(hn2);
+      for (let k = 0; k < 3; k++) { const tooth = T.mesh(new THREE.ConeGeometry(0.06, 0.22, 4), hornM, sx * 0.4, -0.55, 1.2 + k * 0.4); tooth.rotation.x = Math.PI; head.add(tooth); } }
+    // legs with faceted claws
+    const legs = [];
+    for (const [sx, u] of [[1, 0.45], [-1, 0.45], [1, 0.62], [-1, 0.62]]) { const p = path(u), L = T.group(root, sx * 1.1, p[1] - 0.4, p[2]); legs.push(L);
+      L.add(T.mesh(T.rbox(0.7, 1.6, 0.8, 0.1, 4), skin, 0, -0.6, 0)); L.add(T.mesh(T.rbox(0.55, 1.4, 0.6, 0.08, 4), skin, 0, -1.9, 0.2)); L.add(T.mesh(T.rbox(0.8, 0.35, 0.9, 0.06, 3), skin, 0, -2.6, 0.35));
+      for (let k = -1; k <= 1; k++) { const cl = facetHorn(0.45, 0.08, 4, 0.5); paint(cl, hornM); cl.position.set(k * 0.24, -2.72, 0.78); cl.rotation.x = 1.2; L.add(cl); } }
+    // wings: finger bones + a membrane between them (each panel glows when the light comes from behind it) + veins
+    const wings = [];
+    for (const sx of [-1, 1]) { const p = path(0.55), W = T.group(root, sx * 1.0, p[1] + 0.8, p[2]); wings.push([W, sx]);
+      const arm = T.mesh(T.rbox(3.2, 0.3, 0.3, 0.08, 3), skin, sx * 1.6, 0, 0); W.add(arm);
+      const tips = [[6.2, 1.6, -0.6], [6.6, -0.2, -2.0], [5.6, -1.4, -3.6], [3.8, -2.0, -4.8]];
+      for (const [x, y, z] of tips) { const len = Math.hypot(x - 3.2, y, z), b = T.mesh(T.box(len, 0.14, 0.14), skin, 0, 0, 0);
+        b.position.set(sx * (3.2 + (x - 3.2) / 2), y / 2, z / 2); b.lookAt(W.localToWorld(new THREE.Vector3(sx * x, y, z))); b.rotateY(Math.PI / 2); W.add(b); }
+      const pts = [[0, 0, 0], [sx * 3.2, 0, 0]].concat(tips.map(([x, y, z]) => [sx * x, y, z])).concat([[sx * 1.2, -1.4, -4.2], [0, -0.8, -2.6]]);
+      const v = [], idx = []; pts.forEach((q) => v.push(q[0], q[1], q[2]));
+      for (let i = 1; i < pts.length - 1; i++) idx.push(1, i, i + 1); idx.push(0, 1, pts.length - 1);
+      const mg = new THREE.BufferGeometry(); mg.setAttribute("position", new THREE.Float32BufferAttribute(v, 3)); mg.setIndex(idx); mg.computeVertexNormals();
+      const mm = new THREE.Mesh(mg, mem); mm.castShadow = true; W.add(mm);
+      for (const [x, y, z] of tips) { const vein = T.mesh(T.box(0.04, 0.04, 1), plateM, 0, 0, 0); vein.position.set(sx * (3.2 + x) / 2 * 0.7, y * 0.35, z * 0.45); vein.lookAt(W.localToWorld(new THREE.Vector3(sx * x, y, z))); vein.scale.z = Math.hypot(x, y, z) * 0.45; W.add(vein); } }
+    // tail spade
+    { const tp = path(0), sp = T.mesh(new THREE.OctahedronGeometry(0.6, 0), plateM, tp[0], tp[1], tp[2] - 0.6); sp.scale.set(1, 0.3, 1.4); root.add(sp); }
+    const throat = new THREE.PointLight(gc, 0, 10, 1.6); head.add(throat); throat.position.set(0, -0.3, 1.4);
+    root.traverse((m) => { if (m.isMesh) m.castShadow = true; });
+    const cd = new THREE.Vector3(), sd = new THREE.Vector3();
+    T.animate(g, (t) => {
+      const fl = o.flap ?? 1, wa = Math.sin(t * 2.2 * fl);
+      for (const [W, sx] of wings) W.rotation.set(0.1, sx * 0.15, sx * (0.25 + 0.45 * wa));
+      root.position.y = (o.fly ? 1.2 + 0.5 * -wa : 0) + 0.06 * Math.sin(t * 1.4);
+      for (const [sg, p, u] of seg) { sg.position.x = p[0] + Math.sin(t * 1.3 - u * 5) * 0.35 * (1 - u); sg.rotation.y = Math.cos(t * 1.3 - u * 5) * 0.12 * (1 - u); }
+      head.rotation.set(-0.1 + 0.06 * Math.sin(t * 0.9), 0.18 * Math.sin(t * 0.6), 0);
+      const rr = o.roar ? Math.max(0, Math.sin(Math.min(Math.PI, Math.max(0, t - (o.roarT ?? 0)) * 2.2))) : 0;
+      jaw.rotation.x = 0.1 + 0.55 * rr; throat.intensity = 8 + 40 * rr; fire.emissiveIntensity = 2.5 + 4 * rr + 0.6 * Math.sin(t * 4);
+      legs.forEach((L, i) => { L.rotation.x = 0.06 * Math.sin(t * 1.1 + i); });
+      // backlit membrane: the more the sun sits behind the wing (facing the camera), the more it glows
+      T.cam.getWorldDirection(cd); if (T.sun) sd.copy(T.sun.position).sub(T.sun.target.position).normalize(); else sd.set(0, 1, 0);
+      const back = Math.max(0, cd.dot(sd));
+      mem.emissiveIntensity = 0.12 + 0.9 * back; });
+  };
+  // a creature prop that appears with "awake"/"roar" on a word: t_auto turns <word> into riseT; mirror it for these props
+})();

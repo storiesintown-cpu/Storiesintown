@@ -14,7 +14,7 @@
     g.fillStyle = base; g.fillRect(0, 0, size, size);
     for (let i = 0; i < n; i++) { g.fillStyle = spots[i % spots.length]; g.globalAlpha = 0.18 + r() * 0.25; g.beginPath(); g.ellipse(r() * size, r() * size, 6 + r() * 26, 4 + r() * 16, r() * 3, 0, 7); g.fill(); }
     g.globalAlpha = 1;
-    return T.tex(c, { repeat: rep });
+    { const tx = T.tex(c, { repeat: rep }); tx.userData.surf = 1; return tx; }
   }
   function tilesTex(base, grout, tw, th, size = 512, rep = [1, 1], seed = 2, vary = 0.08) {
     const c = T.canvas(size, size), g = c.getContext("2d"), r = T.rng(seed);
@@ -27,7 +27,7 @@
     g.strokeStyle = grout; g.lineWidth = 3;
     for (let y = 0; y <= size; y += th) { g.beginPath(); g.moveTo(0, y); g.lineTo(size, y); g.stroke(); }
     for (let y = 0; y < size; y += th) { const off = (Math.floor(y / th) % 2) * tw / 2; for (let x = off; x <= size + tw; x += tw) { g.beginPath(); g.moveTo(x, y); g.lineTo(x, y + th); g.stroke(); } }
-    return T.tex(c, { repeat: rep });
+    { const tx = T.tex(c, { repeat: rep }); tx.userData.surf = 1; return tx; }
   }
   function planksTex(base, size = 512, rep = [1, 1]) {
     const c = T.canvas(size, size), g = c.getContext("2d"), r = T.rng(4);
@@ -36,7 +36,7 @@
     g.strokeStyle = "rgba(60,30,10,0.35)"; g.lineWidth = 4;
     for (let i = 0; i <= 6; i++) { g.beginPath(); g.moveTo(i * pw, 0); g.lineTo(i * pw, size); g.stroke(); }
     for (let i = 0; i < 6; i++) { const y = r() * size; g.beginPath(); g.moveTo(i * pw, y); g.lineTo((i + 1) * pw, y); g.stroke(); }
-    return T.tex(c, { repeat: rep });
+    { const tx = T.tex(c, { repeat: rep }); tx.userData.surf = 1; return tx; }
   }
   function stripesTex(a, b, n = 8, vertical = true) {
     const c = T.canvas(256, 256), g = c.getContext("2d");
