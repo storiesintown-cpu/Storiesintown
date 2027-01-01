@@ -323,25 +323,33 @@ def attack_element(f):
 
 def attack_layers(f, t0, cast_do):
     """Sounds of one "attack" on the same events as the picture (t_auto.js A.atkTL): charge, release, travel, impact, sustain, end."""
-    w = f.get("weight", 1) or 1; kind = f.get("kind", "beam")
-    W = (0.42 if kind == "spikes" else 0.34) * w; R = 0.1; TR = f.get("travel", 0.25 if kind == "bolt" else 0.45 if kind == "spikes" else 0.38)
-    hold = f.get("hold", 0 if kind in ("orb", "spikes") else 0.85)
+    pw = max(1, min(3, int(f.get("power", 1) or 1))); w = f.get("weight") or [0.9, 1.15, 1.5][pw - 1]; kind = f.get("kind", "beam")
+    W = {"spikes": 0.42, "meteor": 0.55, "rain": 0.55, "spiral": 0.42}.get(kind, 0.34) * w * (0.85 + 0.15 * pw); R = 0.1
+    TR = f.get("travel", {"bolt": 0.25, "spikes": 0.45, "meteor": 0.7, "rain": 0.6, "jet": 0.28, "spiral": 0.55}.get(kind, 0.38))
+    hold = f.get("hold", {"orb": 0, "spikes": 0, "meteor": 0, "spiral": 0, "rain": 0.9 + 0.3 * pw, "jet": 1.0}.get(kind, 0.85))
     tRel = t0 + W; tFire = tRel + R; tImp = tFire + TR; tEnd = tImp + hold
-    el = attack_element(f); out = []
+    el = attack_element(f); out = []; big = 3 * (pw - 1)   # louder with power
     add = lambda name, t, g: out.append((t, name, g, 0.0))
-    add("charge" if el != "lightning" else "zap", t0, -16); add("suck", tRel - 0.14, -17)
+    add("charge" if el != "lightning" else "zap", t0, -16 + big); add("suck", tRel - 0.14, -17 + big)
+    if pw >= 3: add("rise", t0, -14)
     add("whoosh", tRel, -10)
     for n, g, o in ATK_RELEASE.get(el, []): add(n, tRel + o, g)
     if kind == "spikes":
         add("slam", tFire, -8)
         for i in range(1, 8): add("knock" if i % 2 else "crunch", tFire + (tImp - tFire) * i / 7, -17 + i)
-    add("hit", tImp, -6); add("impact", tImp, -9)
+    if kind in ("meteor", "rain"):
+        add("whoosh", tImp - 0.35, -8)   # the fall
+    if kind == "jet":
+        add("fire" if el == "fire" else "wind", tFire, -11)
+    add("hit", tImp, -6); add("impact", tImp, -9 + big / 2)
     if f.get("defend") in ("block", "shield") or cast_do.get(f.get("to")) == "block":
         add("clink", tImp, -9); add("ding", tImp + 0.02, -20)
-    if w >= 1.3: add("revboom", tImp, -9)
+    if w >= 1.3 or pw >= 2 or kind in ("meteor", "rain"): add("revboom", tImp, -9 + big / 2)
     for n, g, o in ATK_TAIL.get(el, []): add(n, tImp + o, g)
+    if kind == "rain":   # the other stones landing around
+        for i in range(1, 3 + 3 * pw): add("blast" if i % 2 else "crunch", tImp + 0.15 + (hold - 0.1) * i / (3 + 3 * pw), -13)
     if str(f.get("to", "")).startswith("prop:"): add("roar", tImp + 0.2, -12)   # the creature growls after the hit
-    if hold > 0: add("beam", tImp, -15); add("blast", tEnd, -17)
+    if hold > 0 and kind in ("beam", "bolt"): add("beam", tImp, -15); add("blast", tEnd, -17)
     if el == "fire": add("fire", tEnd + 0.1, -21)
     return out, tImp
 

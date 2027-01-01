@@ -127,15 +127,24 @@
   // element of an attack, for its sprites and sounds: explicit, or guessed from its colour
   A.element = (f) => { if (f.element) return f.element; const c = new THREE.Color(f.color || "#9b5cff"), h = {}; c.getHSL(h); const d = h.h * 360;
     if (f.kind === "bolt") return "lightning"; if (h.l < 0.25) return "shadow"; if (d < 40 || d > 345) return "fire"; if (d < 65) return "holy"; if (d < 160) return "nature"; if (d < 215) return "ice"; return "arcane"; };
-  A.atkTL = (f) => { if (f._tl) return f._tl; const w = f.weight || 1, W = (f.kind === "spikes" ? 0.42 : 0.34) * w, R = 0.1, TR = f.travel ?? (f.kind === "bolt" ? 0.25 : f.kind === "spikes" ? 0.45 : 0.38);
-    const hold = f.hold ?? (f.kind === "orb" || f.kind === "spikes" ? 0 : 0.85), tRel = f.t0 + W, tFire = tRel + R, tImp = tFire + TR, tEnd = tImp + hold, tGone = tEnd + (f.kind === "orb" ? 0.05 : 0.2);
-    return (f._tl = { w, W, R, TR, hold, tRel, tFire, tImp, tEnd, tGone, tRecov: tGone + 0.5 }); };
+  // power 1 minor, 2 major, 3 monumental: longer wind-up, bigger everything. kinds: beam bolt orb jet spiral spikes meteor rain
+  A.atkTL = (f) => { if (f._tl) return f._tl; const pw = Math.max(1, Math.min(3, f.power || 1)), w = f.weight || [0.9, 1.15, 1.5][pw - 1], kd = f.kind || "beam";
+    const W = ({ spikes: 0.42, meteor: 0.55, rain: 0.55, spiral: 0.42 }[kd] || 0.34) * w * (0.85 + 0.15 * pw), R = 0.1;
+    const TR = f.travel ?? ({ bolt: 0.25, spikes: 0.45, meteor: 0.7, rain: 0.6, jet: 0.28, spiral: 0.55 }[kd] || 0.38);
+    const hold = f.hold ?? ({ orb: 0, spikes: 0, meteor: 0, spiral: 0, rain: 0.9 + 0.3 * pw, jet: 1.0 }[kd] ?? 0.85), tRel = f.t0 + W, tFire = tRel + R, tImp = tFire + TR, tEnd = tImp + hold, tGone = tEnd + (kd === "beam" || kd === "bolt" || kd === "jet" ? 0.2 : 0.05);
+    return (f._tl = { w, pw, W, R, TR, hold, tRel, tFire, tImp, tEnd, tGone, tRecov: tGone + 0.5 }); };
   const L2 = (a, b, k) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k];
   const live = (t, ph, heavy = 0) => ({ bob: (0.04 + heavy * 0.03) * Math.sin(t * (3.4 + heavy * 2.5) + ph), lean: [0.04 * Math.sin(t * 1.3 + ph), 0.06 * Math.sin(t * 0.9 + ph * 2)], twist: 0.08 * Math.sin(t * 1.1 + ph), head: [0.04 * Math.sin(t * 1.7 + ph), 0.08 * Math.sin(t * 0.8 + ph), 0] });   // guard alive: breathing, weight shift
   A.atkPose = (s, f, who, t) => { const L = A.atkTL(f), E3 = (x) => 1 - Math.pow(1 - x, 3), io = (x) => x * x * (3 - 2 * x);
     if (f.on === who) {
       const guard = { armR: [0.75, 0.22], armL: [0.55, 0.28] }, ready = { armR: [0.95, 0.18], armL: [0.7, 0.24] };
       if (t < f.t0) return Object.assign(live(t, 0), guard);
+      if ((f.kind === "meteor" || f.kind === "rain") && t >= f.t0 && t < L.tRecov) {   // call it down: both arms to the sky, then bring them down towards the target
+        if (t < L.tRel) { const k = io(T.prog(t, f.t0, L.tRel)); return { armR: L2(guard.armR, [3.0, 0.55], k), armL: L2(guard.armL, [3.0, 0.55], k), lean: [-0.22 * k, 0], head: [-0.35 * k, 0, 0], jump: 0.1 * k }; }
+        if (t < L.tImp) { const k = E3(T.prog(t, L.tRel, L.tRel + 0.18)); return { armR: L2([3.0, 0.55], [1.6, 0.25], k), armL: L2([3.0, 0.55], [1.6, 0.25], k), lean: [-0.22 + 0.36 * k, 0], head: [-0.35 + 0.35 * k, 0, 0], _back: -0.2 * k }; }
+        const k = io(T.prog(t, L.tEnd, L.tRecov)); return Object.assign(live(t, 0, 0.5), { armR: L2([1.6, 0.25], ready.armR, k), armL: L2([1.6, 0.25], ready.armL, k), lean: [0.14 * (1 - k), 0], _back: -0.2 }); }
+      if (f.kind === "spiral" && t >= f.t0 && t < L.tRel) { const k = io(T.prog(t, f.t0, L.tRel)), a2 = k * 6.283;   // stir the element round before throwing it
+        return { armR: [1.2 + 0.6 * Math.sin(a2), 0.3 + 0.3 * Math.cos(a2)], armL: [1.2 + 0.6 * Math.cos(a2), 0.3 + 0.3 * Math.sin(a2)], twist: -0.35 * k, lean: [-0.1 * k, 0] }; }
       if (f.kind === "spikes" && t >= f.t0 && t < L.tRecov) {   // ground strike: raise high, slam down, stay low while the ground erupts, rise
         if (t < L.tRel) { const k = io(T.prog(t, f.t0, L.tRel)); return { armR: L2(guard.armR, [2.9, 0.1], k), armL: L2(guard.armL, [2.6, 0.2], k), lean: [-0.12 * k, 0], jump: 0.15 * k }; }
         if (t < L.tFire + 0.05) { const k = E3(T.prog(t, L.tRel, L.tFire)); return { armR: L2([2.9, 0.1], [0.9, 0.05], k), armL: L2([2.6, 0.2], [0.8, 0.15], k), lean: [-0.12 + 0.42 * k, 0], jump: 0.15 - 0.45 * k }; }
@@ -476,7 +485,7 @@
       if (p.awake) p.awakeT = typeof p.awake === "string" ? w(p.awake, p.awakeNth, "prop awake") : s.start;   // golem lights up from this word
       if (p.screech) p.screechT = typeof p.screech === "string" ? w(p.screech, p.screechNth, "prop screech") : s.start;
       if (p.roar) p.roarT = typeof p.roar === "string" ? w(p.roar, p.roarNth, "prop roar") : s.start;   // dragon roars on this word
-      PROPS[p.kind](holder, p);
+      PROPS[p.kind](holder, p); holder.updateMatrixWorld(true);
       T.shadowAll(holder);
       const wp = p.hold ? [0, 0] : A.toWorld(pl, p.at !== undefined ? p.at : [0, 1.5]);
       holder.position.set(wp[0], p.y || 0, wp[1]);
@@ -706,7 +715,7 @@
     if (look === "away") return front + Math.PI;
     if (look === "left" || look === "right") { const B = A.placeBasis(pl), sg = look === "left" ? -1 : 1; return Math.atan2(B.r[0] * sg, B.r[1] * sg); }
     if (typeof look === "number") return front + look * DEG;
-    if (typeof look === "string" && look.startsWith("prop:") && s.props && s.props[look.slice(5)]) { const pr = s.props[look.slice(5)]; const v = pr._base || pr.g.position; const w = pr.g.parent ? pr.g.parent.localToWorld(v.clone()) : v; return toward(w.x, w.z); }   // square up to a creature
+    if (typeof look === "string" && look.startsWith("prop:") && s.props && s.props[look.slice(5)]) { const pr = s.props[look.slice(5)]; const v = pr._base || pr.g.position; return toward(v.x, v.z); }   // square up to a creature
     const other = s.cast.find((x) => x.who === look);
     if (other) { const q = posAt(other, t).p, ry = toward(q[0], q[1]); return camPos ? angLerp(ry, toward(camPos.x, camPos.z), 0.35) : ry; }
     return front;
@@ -1049,7 +1058,10 @@
   function targetPos(s, on, part, t) {
     if (Array.isArray(on)) { const p = A.toWorld(s.place, [on[0], on[2] ?? on[1]]); return [p[0], on.length > 2 ? on[1] : 3, p[1]]; }
     if (!on) { const p = A.toWorld(s.place, [0, 0]); return [p[0], 4, p[1]]; }
-    if (on.startsWith("prop:")) { const pr = s.props[on.slice(5)]; const b = new THREE.Box3().setFromObject(pr.g), cc = b.getCenter(V()); return [cc.x, part === "above" ? b.max.y + 1 : cc.y, cc.z]; }
+    if (on.startsWith("prop:")) { const pr = s.props[on.slice(5)];
+      let so = null; pr.g.traverse((o) => { if (!so && o.userData && o.userData.sockets) so = o.userData.sockets; });   // creatures expose mouth / head / chest / hand sockets
+      if (so && so[part]) { const v = so[part].getWorldPosition(V()); return [v.x, v.y, v.z]; }
+      const b = new THREE.Box3().setFromObject(pr.g), cc = b.getCenter(V()); return [cc.x, part === "above" ? b.max.y + 1 : part === "feet" ? b.min.y + 0.1 : cc.y, cc.z]; }
     const cs = s.cast.find((x) => x.who === on), a = cs ? cs.a : A.actor(on);
     const h = headOf(a), sc = a.root.scale.x;
     if (part === "hand" && a.hand) { const p = V(); a.hand.R.getWorldPosition(p); return [p.x, p.y, p.z]; }
@@ -1086,73 +1098,87 @@
         case "flash": c.post({ flash: (f.amount || 0.5) * (1 - T.prog(t, f.t0, f.t0 + 0.3)) * (t < f.t0 + 0.3 ? 1 : 0) }); break;
         case "dark": c.post({ dark: (f.amount || 0.7) * E.io(T.prog(t, f.t0, f.t0 + (f.dur || 0.5))) }); break;
         // ---- magic (t_fantasy.js): "on" = who casts it (from the hand), "to" = who or where it hits
-        case "attack": if (FX.beam) {
-          const L = A.atkTL(f), col = f.color || "#9b5cff", w = L.w;
-          // sockets, recomputed every frame: the staff tip or the palm -> the shield, the dome surface or the body
-          const sock = () => { const st = Object.values(s.props).find((pr) => pr.p.hold === f.on && pr.p.kind === "staff");
+        case "attack": if (FX.beam && T.SPELL) {
+          const L = A.atkTL(f), w = L.w, pw = L.pw, el = A.element(f), SP = T.SPELL, E0 = SP.el(el), col = f.color || E0.glow, kd = f.kind || "beam";
+          const lerp3 = (a, b, k) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
+          const rnd = (i, k) => T.hash(f.seed + i, k);
+          // sockets, every frame: staff tip | palm | a creature's mouth -> shield | dome surface | body
+          const sock = () => { if (String(f.on).startsWith("prop:")) return targetPos(s, f.on, f.part || "mouth", t);
+            const st = Object.values(s.props).find((pr) => pr.p.hold === f.on && pr.p.kind === "staff");
             if (st && f.from !== "hand") { st.g.updateWorldMatrix(true, true); const v = st.g.localToWorld(new THREE.Vector3(0, 4.9, 0)); return [v.x, v.y, v.z]; }
             const h = targetPos(s, f.on, "hand", t), cs = s.cast.find((x) => x.who === f.on), ry = cs ? cs.a.root.rotation.y : 0; return [h[0] + Math.sin(ry) * 0.35, h[1], h[2] + Math.cos(ry) * 0.35]; };
-          const A0 = sock(), body = targetPos(s, f.to, "body", t);
+          const A0 = sock(), body = targetPos(s, f.to, "body", t), feet = targetPos(s, f.to, "feet", t);
+          // size of what is hit: a person ~1.6, a creature from its bounding box
+          let Rt = 1.6; if (String(f.to).startsWith("prop:")) { const pr = s.props[String(f.to).slice(5)]; if (pr) { const bb = new THREE.Box3().setFromObject(pr.g), sz = bb.getSize(new THREE.Vector3()); Rt = Math.max(2, Math.min(9, Math.max(sz.x, sz.y, sz.z) * 0.38)); } }
           const dir = [body[0] - A0[0], body[1] - A0[1], body[2] - A0[2]], dl = Math.hypot(...dir) || 1, dn = dir.map((x) => x / dl);
           let B0 = body;
           const held = Object.values(s.props).find((pr) => pr.p.hold === f.to && pr.p.kind === "shield");
           if (f.defend === "block" && held) { held.g.updateWorldMatrix(true, true); const v = held.g.getWorldPosition(new THREE.Vector3()); B0 = [v.x, v.y, v.z]; }
           if (f.defend === "shield") B0 = [body[0] - dn[0] * 3.0, body[1] - dn[1] * 3.0, body[2] - dn[2] * 3.0];
-          const lerp3 = (a, b, k) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
-          const rnd = (i, k) => T.hash(f.seed + i, k);
-          c.post({ bloom: Math.min(c._post.bloom ?? 0.55, 0.35) });   // keep faces readable
-          const el = A.element(f), SH = T.FX.sheet, age = (x) => t - x;
-          if (String(f.to).startsWith("prop:")) { const pr = s.props[String(f.to).slice(5)];   // a creature takes the hit too: recoils along the blow, shakes, settles a bit further back
+          const G = [B0[0], feet[1], B0[2]], Rh = f.defend ? 1.4 : Rt;
+          if (String(f.to).startsWith("prop:")) { const pr = s.props[String(f.to).slice(5)];   // a creature takes the hit: recoils along the blow, shakes, settles a bit further back
             if (pr) { if (!pr._base) pr._base = pr.g.position.clone(); const k = T.prog(t, L.tImp, L.tImp + 0.5), sh2 = t >= L.tImp && t < L.tGone ? 0.12 * Math.sin(t * 60) : 0;
               const back = (t < L.tImp ? 0 : 1.2 * w * (1 - Math.pow(1 - k, 3)) - 0.5 * w * T.prog(t, L.tImp + 0.5, L.tImp + 1.2));
               pr.g.position.set(pr._base.x + dn[0] * back + sh2, pr._base.y + (t >= L.tImp && t < L.tImp + 0.3 ? 0.25 * Math.sin(T.prog(t, L.tImp, L.tImp + 0.3) * Math.PI) : 0), pr._base.z + dn[2] * back); } }
-          const IMP = f.defend === "block" || (f.defend === "shield") ? "impacts/parry" : { arcane: "arcane/mana-burst", fire: "explosions/small-explosion", ice: "ice/ice-shatter", lightning: "lightning/zap-hit", holy: "holy/smite", shadow: "shadow/dark-explosion", nature: "nature/earth-spike" }[el] || "impacts/crit-hit";
-          if (SH) { if (t < L.tRel + 0.2) SH(el === "lightning" ? "lightning/charge-up" : "arcane/spell-charge", A0, age(f.t0), { size: 0.55 * w, center: true, add: true, color: el === "arcane" ? "#ffffff" : col, loop: true, op: Math.min(1, T.prog(t, f.t0, f.t0 + 0.15)) });
-            if (t >= L.tRel) SH("impacts/hit-flash", A0, age(L.tRel), { size: 0.7 * w, center: true, add: true });
-            if (t >= L.tImp) { SH(IMP, el === "holy" || f.kind === "spikes" ? targetPos(s, f.to, "feet", t) : B0, age(L.tImp), { size: (f.kind === "spikes" ? 1.0 : 0.85) * w, center: !(el === "holy" || f.kind === "spikes"), flip: dn[0] < 0 });
-              SH("impacts/hit-spark", B0, age(L.tImp), { size: 0.8 * w, center: true, flip: dn[0] < 0, add: true });
-              if (w >= 1.3) SH("impacts/ground-slam", targetPos(s, f.to, "feet", t), age(L.tImp), { size: 0.8 * w, depthTest: true }); } }
-          if (f.kind === "spikes") {   // the ground erupts in a line from the caster's feet to the target, one spike after another
-            const F0 = targetPos(s, f.on, "feet", t), F1 = targetPos(s, f.to, "feet", t), n = 7;
-            if (t >= L.tFire) { SH && SH("impacts/ground-slam", F0, age(L.tFire), { size: 0.6 * w, depthTest: true });
-              for (let i = 1; i <= n; i++) { const ti = L.tFire + (L.tImp - L.tFire) * i / n, P2 = lerp3(F0, F1, i / n); if (t < ti) break;
-                if (!(SH && SH("nature/earth-spike", P2, age(ti), { size: 0.45 + 0.08 * i, depthTest: true }))) FX.sprite("star", P2, 1, 1 - T.prog(t, ti, ti + 0.4), 0, col);
-                if (FX.burst) FX.burst(t, ti, P2, { n: 6, speed: 3, up: 3, life: 0.5, size: 0.5, seed: f.seed + i, color: "#8a7a62" }); }
-              if (t < L.tImp + 0.3 && lightSlot < 2) c.point(lightSlot++, lerp3(F0, F1, T.prog(t, L.tFire, L.tImp)), col, 30, 10); }
-            if (t >= L.tImp && t < L.tImp + 0.25) c.shake && c.shake(0.22 * w * (1 - T.prog(t, L.tImp, L.tImp + 0.25)));
-            break; }
-          // 1. anticipation: energy converges on the socket
-          if (t < L.tRel + 0.05) { const k = T.prog(t, f.t0, L.tRel);
-            for (let i = 0; i < 14; i++) { const ph = (k * 1.4 + rnd(i, 1)) % 1, r = (1 - ph) * 1.8 * w, a = rnd(i, 2) * 6.283 + ph * 4, el = (rnd(i, 3) - 0.5) * 2;
-              FX.sprite("star", [A0[0] + Math.cos(a) * r, A0[1] + el * r * 0.6, A0[2] + Math.sin(a) * r], 0.35 + 0.3 * ph, Math.min(1, k * 2) * ph, 0, col); }
-            FX.sprite("glow", A0, (0.5 + 1.6 * k) * w, 0.5 + 0.5 * k, 0, col); if (lightSlot < 2) c.point(lightSlot++, A0, col, 30 * k, 12); }
-          // 2. release: muzzle flash
-          if (t >= L.tRel && t < L.tFire + 0.1) { const k = T.prog(t, L.tRel, L.tFire + 0.1); FX.sprite("glow", A0, (3.2 - 1.8 * k) * w, 1 - k * 0.7, 0, "#ffffff"); FX.sprite("star", A0, 2.2 * (1 - k) * w, 1 - k, t * 3, col); }
-          // 3. travel: a glowing head runs from the socket to the hit point, the light runs along the floor with it
-          if (t >= L.tFire && t < L.tImp) { const k = T.prog(t, L.tFire, L.tImp), e = k * (0.6 + 0.4 * k), head = lerp3(A0, B0, e);
-            if (f.kind === "orb") { for (let j = 1; j <= 6; j++) { const kj = Math.max(0, e - j * 0.05); FX.sprite("glow", lerp3(A0, B0, kj), (1.3 - j * 0.15) * w, 0.6 - j * 0.08, 0, col); } }
-            else if (f.kind === "bolt" && FX.bolt) FX.bolt(t, A0, head, { color: col, size: 0.8 * w, n: 7, jit: 0.6 });
-            else FX.beam(t, A0, head, { color: col, size: 0.55 * w, op: 0.8 });
-            FX.sprite("glow", head, 2.2 * w, 1, 0, col); FX.sprite("star", head, 1.4 * w, 1, t * 8, "#ffffff");
-            if (lightSlot < 2) c.point(lightSlot++, head, col, 45 * w, 16); }
-          // 4. impact + sustain: flash, sparks sprayed back along the blow, ripples on the shield, camera shake
-          if (t >= L.tImp && t < L.tGone) { const k = T.prog(t, L.tImp, L.tEnd), tail = t < L.tEnd ? A0 : lerp3(A0, B0, T.prog(t, L.tEnd, L.tGone));
-            const pul = 0.75 + 0.25 * Math.sin(t * 17), fade = t < L.tEnd ? 1 : 1 - T.prog(t, L.tEnd, L.tGone);
-            if (f.kind !== "orb") { if (f.kind === "bolt" && FX.bolt) FX.bolt(t, tail, B0, { color: col, size: 0.8 * w * fade, n: 7, jit: 0.6 }); else FX.beam(t, tail, B0, { color: col, size: 0.55 * w * (0.9 + 0.2 * pul) * fade, op: 0.8 * fade }); }
-            const fl = T.prog(t, L.tImp, L.tImp + 0.09); FX.sprite("glow", B0, (2.6 - 1.2 * fl) * w * (t < L.tImp + 0.09 ? 1 : 0.4 * pul * fade + 0.15), t < L.tImp + 0.09 ? 0.9 : 0.6, 0, "#ffffff");
-            if (t < L.tImp + 0.08) c.post({ flash: 0.18 * (1 - T.prog(t, L.tImp, L.tImp + 0.08)) });
-            c.shake && c.shake(0.16 * w * (1 - T.prog(t, L.tImp, L.tImp + 0.35)) + 0.03 * fade);
-            // sparks: out of the hit point, backwards along the blow and to the sides, with gravity
-            const perp = [-dn[2], 0, dn[0]];
-            for (let i = 0; i < 18; i++) { const life = 0.45, ph = ((t - L.tImp) / life + rnd(i, 7)) % 1; if (t > L.tEnd && (t - L.tEnd) / life + rnd(i, 7) > 1.4) continue;
-              const sp = (2.5 + 3 * rnd(i, 8)) * ph, side = (rnd(i, 9) - 0.5) * 2.4, up = (rnd(i, 10) - 0.2) * 1.6;
-              FX.sprite("star", [B0[0] + (-dn[0] + perp[0] * side) * sp, B0[1] + up * sp - 3 * ph * ph, B0[2] + (-dn[2] + perp[2] * side) * sp], 0.3 * (1 - ph) + 0.1, (1 - ph) * fade, 0, i % 3 ? col : "#ffffff"); }
-            if (f.defend) for (let j = 0; j < 3; j++) { const ph = ((t - L.tImp) * 3 + j / 3) % 1; FX.sprite("glow", B0, (0.8 + ph * 3.2) * w, (1 - ph) * 0.5 * fade, 0, col); }   // ripples where it lands
-            if (lightSlot < 2) c.point(lightSlot++, B0, col, (60 * (t < L.tImp + 0.1 ? 1.4 : pul)) * fade * w, 18); }
-          // 5. residue: smoke and embers that fade after the blow
-          if (t >= L.tEnd && t < L.tGone + 1.4) { const k = T.prog(t, L.tEnd, L.tGone + 1.4);
-            for (let i = 0; i < 8; i++) { const ph = Math.min(1, k + rnd(i, 11) * 0.3); FX.sprite("puff", [B0[0] + (rnd(i, 12) - 0.5) * 1.5, B0[1] - 0.5 + ph * 2.5, B0[2] + (rnd(i, 13) - 0.5) * 1.5], 0.8 + ph * 1.6, 0.35 * (1 - ph), 0, "#cfc8d8");
-              FX.sprite("star", [B0[0] + (rnd(i, 14) - 0.5) * 2, B0[1] + ph * 3, B0[2] + (rnd(i, 15) - 0.5) * 2], 0.18, (1 - ph), 0, col); } }
+          c.post({ bloom: Math.min(c._post.bloom ?? 0.55, 0.35) });
+          if (pw >= 3 && t >= f.t0 - 0.2 && t < L.tGone + 0.6) c.post({ exposure: 1 - 0.18 * Math.min(1, T.prog(t, f.t0, L.tRel)) * (1 - T.prog(t, L.tGone, L.tGone + 0.6)) });   // the world darkens for a monumental spell
+          // 1. charge
+          const SKY = kd === "meteor" || kd === "rain";
+          if (t < L.tRel + 0.05) { const k = T.prog(t, f.t0, L.tRel); SP.charge(t, k, SKY ? [A0[0], A0[1] + 1.2, A0[2]] : A0, el, pw, f.seed);
+            if (SKY) { const top = [G[0] - dn[0] * 6, G[1] + 30 + 8 * pw, G[2] - dn[2] * 6]; FX.sprite("glow", top, (5 + 3 * pw) * k, 0.45 * k, 0, col); if (FX.ring) FX.ring(t, f.t0, [top[0], top[1] - 2, top[2]], { r: 6 + 4 * pw, life: L.W + 0.6, flat: true, color: col, op: 0.5 }); }
+            if (lightSlot < 2) c.point(lightSlot++, A0, col, (20 + 10 * pw) * k, 12); }
+          // 2. release flash
+          if (t >= L.tRel && t < L.tFire + 0.1) { const k = T.prog(t, L.tRel, L.tFire + 0.1); FX.sprite("glow", A0, (2.6 - 1.4 * k) * w, 1 - k * 0.7, 0, "#ffffff"); FX.sprite("star", A0, 1.8 * (1 - k) * w, 1 - k, t * 3, col); }
+          // 3. travel
+          const rain = [];
+          if (kd === "rain") for (let i = 0; i < 3 + 3 * pw; i++) { const ti = L.tFire + (i === 0 ? 0 : 0.15 + (L.hold + L.TR - 0.3) * rnd(i, 21)), az = rnd(i, 22) * 6.283, rr = i === 0 ? 0 : Rt * (0.8 + 1.8 * rnd(i, 23));
+            rain.push({ main: i === 0, ti, tl: ti + L.TR, P: [G[0] + Math.cos(az) * rr, G[1], G[2] + Math.sin(az) * rr], sz: (i === 0 ? 1.1 : 0.5 + 0.3 * rnd(i, 24)) * (0.8 + 0.2 * pw) }); }
+          if (SKY) { const list = kd === "meteor" ? [{ ti: L.tFire, tl: L.tImp, P: G, sz: (1.2 + 0.6 * pw) }] : rain;
+            for (const m of list) { if (t < m.ti || t > m.tl + 2.6) continue; const top = [m.P[0] - dn[0] * 9, m.P[1] + 34 + 8 * pw, m.P[2] - dn[2] * 9];
+              if (t < m.tl) { const k = T.prog(t, m.ti, m.tl), e = k * k, P = lerp3(top, [m.P[0], m.P[1] + 0.5, m.P[2]], e), dd = [m.P[0] - top[0], m.P[1] - top[1], m.P[2] - top[2]];
+                const prevs = []; for (let j = 1; j <= 8; j++) prevs.push(lerp3(top, [m.P[0], m.P[1] + 0.5, m.P[2]], Math.max(0, e - j * 0.04)));
+                SP.projectile(t, P, dd.map((x) => x / Math.hypot(...dd)), el, m.sz * 1.2, f.seed, prevs); if (lightSlot < 2) c.point(lightSlot++, P, col, 50 * m.sz, 24); }
+              else SP.impact(t, m.tl, [m.P[0], m.P[1] + 0.6 * m.sz, m.P[2]], m.P, Math.min(3, (m.P === G || m.main ? Rt : 1.2) * m.sz * 0.7), el, pw, [0, -1, 0], f.seed + Math.round(m.ti * 100), c); } }
+          if (!SKY && t >= L.tFire && t < L.tImp) { const k = T.prog(t, L.tFire, L.tImp), e = k * (0.6 + 0.4 * k), head = lerp3(A0, B0, e);
+            if (kd === "orb") { const prevs = []; for (let j = 1; j <= 7; j++) prevs.push(lerp3(A0, B0, Math.max(0, e - j * 0.045))); SP.projectile(t, head, dn, el, (0.9 + 0.35 * pw) * w, f.seed, prevs); }
+            else if (kd === "bolt" && FX.bolt) FX.bolt(t, A0, head, { color: col, size: 0.8 * w, n: 7, jit: 0.6 });
+            else if (kd === "spiral") { for (let st2 = 0; st2 < 3; st2++) for (let j = 0; j < 14; j++) { const u = e * j / 13, P = lerp3(A0, B0, u), rr = (0.6 + 0.5 * pw) * Math.sin(u * Math.PI) + 0.2, a2 = u * 14 - t * 9 + st2 * 2.094;
+                const up = [0, 1, 0], px = -dn[2], pz = dn[0]; const Q = [P[0] + (px * Math.cos(a2)) * rr, P[1] + Math.sin(a2) * rr, P[2] + (pz * Math.cos(a2)) * rr];
+                if (j % 3 === 0 && E0.frag !== "cube") T.SPELL.frag(E0.frag, Q, 0.18 * (0.6 + 0.4 * pw), [u * 9, a2, 0], E0.fc[j % E0.fc.length], E0.emis); else FX.sprite(E0.trail === "dust" ? "dust" : "glow", Q, 0.7 + 0.3 * pw, 0.85, 0, j % 2 ? col : E0.core); }
+              FX.sprite("glow", head, (1.8 + 0.5 * pw) * w, 1, 0, col); }
+            else if (kd === "jet" || kd === "spikes") { /* drawn below */ }
+            else FX.beam(t, A0, head, { color: col, size: 0.5 * w * (0.8 + 0.25 * pw), op: 0.8 });
+            if (kd !== "spikes" && kd !== "jet") { FX.sprite("glow", head, 1.8 * w, 1, 0, col); if (lightSlot < 2) c.point(lightSlot++, head, col, 45 * w, 16); } }
+          // jets: a cone of the element pouring from the socket, reaching the target at the impact and held
+          if (kd === "jet" && t >= L.tFire && t < L.tGone + 0.3) { const reach = Math.min(1, T.prog(t, L.tFire, L.tImp)), fade = t < L.tEnd ? 1 : 1 - T.prog(t, L.tEnd, L.tGone + 0.3);
+            const Bj = lerp3(A0, B0, reach), tail0 = t < L.tEnd ? 0 : T.prog(t, L.tEnd, L.tGone + 0.3);
+            FX.beam(t, lerp3(A0, B0, tail0), Bj, { color: E0.core, size: (0.35 + 0.12 * pw) * fade, op: 0.95 * fade });   // hot core of the stream
+            for (let q = 0; q < 40 + 12 * pw; q++) { const u = tail0 + ((t * 2.6 + rnd(q, 31)) % 1) * (reach - tail0), sp = 0.2 + u * (1.4 + 0.7 * pw), P = lerp3(A0, B0, u);
+              const Q = [P[0] + (rnd(q, 32) - 0.5) * sp, P[1] + (rnd(q, 33) - 0.5) * sp + u * u * 0.6, P[2] + (rnd(q, 34) - 0.5) * sp];
+              if (q % 5 === 0 && E0.frag !== "cube") T.SPELL.frag(E0.frag, Q, 0.2 * (1 + u), [u * 8, q, 0], E0.fc[q % E0.fc.length], E0.emis);
+              else if (q % 5 === 1 && u > 0.4) FX.sprite("puff", Q, (1.0 + u * 2.6) * (0.8 + 0.2 * pw), 0.45 * fade, q, E0.smoke || "#3a2a22");   // dark smoke at the edges: the flame reads against a bright floor
+              else FX.sprite(E0.puff === "puff" ? "puff" : E0.puff, Q, (0.7 + u * 2.6) * (0.8 + 0.2 * pw), Math.min(1, (1.15 - u * 0.5)) * fade, q, u < 0.25 ? E0.core : q % 2 ? col : E0.glow); }
+            FX.sprite("glow", A0, (1.6 + 0.4 * pw) * fade, 0.9 * fade, 0, E0.core);
+            if (lightSlot < 2) c.point(lightSlot++, lerp3(A0, B0, reach * 0.5), col, 80 * fade, 24); }
+          // spikes: the ground erupts from the caster's feet to the target, one after another, pieces of the element
+          if (kd === "spikes" && t >= L.tFire) { const F0 = targetPos(s, f.on, "feet", t), F1 = G, n = 7 + 2 * pw;
+            for (let i = 1; i <= n; i++) { const ti = L.tFire + (L.tImp - L.tFire) * i / n, P2 = lerp3(F0, F1, i / n); if (t < ti) break; const a = t - ti, grow = Math.min(1, a / 0.1), sink = a > 0.9 ? 1 - Math.min(1, (a - 0.9) / 0.5) : 1, hh = Math.min(2.6, (0.5 + 0.1 * i) * (0.8 + 0.25 * pw)) * grow * sink;
+              if (hh > 0.02) for (let j = 0; j < 3; j++) { const ox = (rnd(i * 3 + j, 41) - 0.5) * 1.2, oz = (rnd(i * 3 + j, 42) - 0.5) * 1.2;
+                if (el === "fire") FX.sprite("fire", [P2[0] + ox, P2[1] + hh, P2[2] + oz], hh * 2.2, sink, 0, col);
+                else T.SPELL.frag(E0.frag === "cube" ? "shard" : E0.frag === "ember" ? "rock" : E0.frag, [P2[0] + ox, P2[1] + hh * 0.45, P2[2] + oz], hh * (j ? 0.55 : 0.8), [ox * 0.6, i + j, oz * 0.6], E0.fc[(i + j) % E0.fc.length], E0.emis); }
+              if (FX.burst) FX.burst(t, ti, P2, { n: 5, speed: 3, up: 3, life: 0.5, size: 0.5, seed: f.seed + i, tex: "dust", color: E0.smoke }); }
+            if (t < L.tImp + 0.3 && lightSlot < 2) c.point(lightSlot++, lerp3(F0, F1, T.prog(t, L.tFire, L.tImp)), col, 30, 10); }
+          // 4. impact + sustain
+          if (!SKY && t >= L.tImp && t < L.tGone + 2.6) {
+            SP.impact(t, L.tImp, B0, G, Rh, el, pw, dn, f.seed, c);
+            if (t < L.tGone) { const tail = t < L.tEnd ? A0 : lerp3(A0, B0, T.prog(t, L.tEnd, L.tGone)), pul = 0.75 + 0.25 * Math.sin(t * 17), fade = t < L.tEnd ? 1 : 1 - T.prog(t, L.tEnd, L.tGone);
+              if (kd === "beam") FX.beam(t, tail, B0, { color: col, size: 0.5 * w * (0.8 + 0.25 * pw) * (0.9 + 0.2 * pul) * fade, op: 0.8 * fade });
+              if (kd === "bolt" && FX.bolt) FX.bolt(t, tail, B0, { color: col, size: 0.8 * w * fade, n: 7, jit: 0.6 });
+              if (kd === "beam" || kd === "bolt" || kd === "jet") { for (let i = 0; i < 12; i++) { const ph = ((t - L.tImp) / 0.45 + rnd(i, 7)) % 1, sp = (2.5 + 3 * rnd(i, 8)) * ph, side = (rnd(i, 9) - 0.5) * 2.4, px = -dn[2], pz = dn[0];
+                  FX.sprite("star", [B0[0] + (-dn[0] + px * side) * sp, B0[1] + (rnd(i, 10) - 0.2) * 1.6 * sp - 3 * ph * ph, B0[2] + (-dn[2] + pz * side) * sp], 0.3 * (1 - ph) + 0.1, (1 - ph) * fade, 0, i % 3 ? col : "#ffffff"); }
+                if (f.defend) for (let j = 0; j < 3; j++) { const ph = ((t - L.tImp) * 3 + j / 3) % 1; FX.sprite("glow", B0, (0.8 + ph * 3.2) * w, (1 - ph) * 0.5 * fade, 0, col); }
+                if (lightSlot < 2) c.point(lightSlot++, B0, col, 60 * pul * fade * w, 18); } } }
+          if (kd === "rain" && t >= L.tImp && t < L.tEnd) c.shake && c.shake(0.06 * pw);
           // the target's dome opens before the impact, flares when hit, closes after
           if (f.defend === "shield" && FX.dome) { const o1 = L.tImp - 0.3, c1 = L.tGone + 0.35;
             if (t >= o1 && t < c1 + 0.25) { const k = t < c1 ? E.pop(T.prog(t, o1, o1 + 0.22)) : 1 - T.prog(t, c1, c1 + 0.25); FX.dome(t, [body[0], body[1] - 1.2, body[2]], { r: 3.4, k, color: col, op: t >= L.tImp && t < L.tEnd ? 1.6 : 0.8 }); } }
