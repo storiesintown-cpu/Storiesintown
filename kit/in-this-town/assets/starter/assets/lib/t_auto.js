@@ -706,6 +706,7 @@
     if (look === "away") return front + Math.PI;
     if (look === "left" || look === "right") { const B = A.placeBasis(pl), sg = look === "left" ? -1 : 1; return Math.atan2(B.r[0] * sg, B.r[1] * sg); }
     if (typeof look === "number") return front + look * DEG;
+    if (typeof look === "string" && look.startsWith("prop:") && s.props && s.props[look.slice(5)]) { const pr = s.props[look.slice(5)]; const v = pr._base || pr.g.position; const w = pr.g.parent ? pr.g.parent.localToWorld(v.clone()) : v; return toward(w.x, w.z); }   // square up to a creature
     const other = s.cast.find((x) => x.who === look);
     if (other) { const q = posAt(other, t).p, ry = toward(q[0], q[1]); return camPos ? angLerp(ry, toward(camPos.x, camPos.z), 0.35) : ry; }
     return front;
@@ -1016,8 +1017,28 @@
     else { const k = 1 - 0.02 * e; pos = tgt.clone().addScaledVector(sol.f, -sol.d * k); }
     return { pos, tgt, fov };
   }
+  // fight with a big creature: a high, wide, three-quarter view across the two of them, the hero in the near corner, the creature
+  // in the far one, both squared up to each other. cam.versus: true | [hero, "prop:<id>"]; cam.side: 1 | -1; cam.high: 0.5-1.6
+  A.versusCam = (s, cam, c) => {
+    const vs = Array.isArray(cam.versus) ? cam.versus : [];
+    const heroW = vs[0] || (s.cast[0] && s.cast[0].who), pid = String(vs[1] || Object.keys(s.props).map((k) => "prop:" + k).find((k) => ["greatdragon", "stonegolem", "greatgriffin", "dragon", "golem", "griffin"].includes(s.props[k.slice(5)].p.kind)) || "").slice(5);
+    const hero = s.cast.find((x) => x.who === heroW), pr = s.props[pid]; if (!hero || !pr) return null;
+    const H = hero.a.root.position, bx = new THREE.Box3().setFromObject(pr.g), C = bx.getCenter(new THREE.Vector3()), hC = Math.max(3, bx.max.y - bx.min.y);
+    const dx = C.x - H.x, dz = C.z - H.z, D = Math.hypot(dx, dz) || 1, ux = dx / D, uz = dz / D, side = cam.side || 1, e = c.dur > 0 ? c.t / c.dur : 0;
+    const drift = (e - 0.5) * 10 * DEG * side, cs = Math.cos(drift), sn = Math.sin(drift), px0 = -uz * side, pz0 = ux * side, px = px0 * cs - pz0 * sn, pz = px0 * sn + pz0 * cs;
+    const hi = (cam.high ?? 1) * 1.25, back = 0.38 * D + 8, lat = 0.5 * D + 7;
+    const pos = [H.x - ux * back + px * lat, H.y + (0.42 * hC + 6) * hi, H.z - uz * back + pz * lat];
+    const tgt = [H.x + ux * D * 0.42, H.y + 0.28 * hC + 1.2, H.z + uz * D * 0.42];
+    const rm = s.place && s.place.room && T.WORLD.rooms[s.place.room], rh = rm && rm.userData.size && rm.userData.size[2];
+    if (rh && rh < 30) pos[1] = Math.min(pos[1], rh * 0.62);   // under a vault or a ceiling: stay below it
+    return { pos, tgt, fov: cam.fov || 64 }; };
+  // creatures in a fight turn to face whoever they fight (set cam.versus, or "faceTo" on the prop)
+  A.faceCreatures = (s) => { const cam = s.cam0 || {}; for (const pr of Object.values(s.props)) { const to = pr.p.faceTo || (cam.versus && ["greatdragon", "stonegolem", "greatgriffin", "dragon", "golem", "griffin"].includes(pr.p.kind) ? (Array.isArray(cam.versus) ? cam.versus[0] : s.cast[0] && s.cast[0].who) : null); if (!to) continue;
+      const h = s.cast.find((x) => x.who === to); if (!h) continue; const w = pr.g.getWorldPosition(new THREE.Vector3()), H = h.a.root.position; const wy = Math.atan2(H.x - w.x, H.z - w.z);
+      const pq = pr.g.parent ? pr.g.parent.getWorldQuaternion(new THREE.Quaternion()) : new THREE.Quaternion(); const pe = new THREE.Euler().setFromQuaternion(pq, "YXZ"); pr.g.rotation.y = wy - pe.y; } };
   function moveCam(c, sol) {
     const s = c.shot, cam = s.cam0, mv = moveOf(s);
+    if (cam.versus) { const vp = A.versusCam(s, cam, c); if (vp) { c.cam(vp.pos, vp.tgt, vp.fov); if (cam.shake || mv === "shake") c.shake(cam.shake || 0.12); return; } }
     const { pos, tgt, fov } = camPose(s, sol, c.dur > 0 ? c.t / c.dur : 0, c.T);
     c.cam([pos.x, pos.y, pos.z], [tgt.x, tgt.y, tgt.z], fov);
     if (cam.shake || mv === "shake") c.shake(cam.shake || 0.12);
@@ -1254,6 +1275,7 @@
       }
     }
     stage(c, c.T);
+    A.faceCreatures(s);
     moveCam(c, s.solved);
     T.cam.updateMatrixWorld(true);
     drawFx(c);
