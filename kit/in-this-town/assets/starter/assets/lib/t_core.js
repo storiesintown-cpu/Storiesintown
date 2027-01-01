@@ -216,6 +216,7 @@
           if (glitch > 0.0) { float band = floor(vUv.y * 24.0 + seed * 7.0); float r = fract(sin(band * 91.7 + seed * 13.1) * 43758.5);
             if (r < glitch * 0.6) uv.x += (fract(r * 17.3) - 0.5) * 0.18 * glitch; }
           vec3 c0 = fx > 0.5 ? (texture2D(src, uv + spx*vec2(-1.0,-1.0)).rgb + texture2D(src, uv + spx*vec2(1.0,-1.0)).rgb + texture2D(src, uv + spx*vec2(-1.0,1.0)).rgb + texture2D(src, uv + spx*vec2(1.0,1.0)).rgb) * 0.25 : texture2D(src, uv).rgb;
+          { vec2 ca = (uv - 0.5) * 0.0022 * look; c0.r = mix(c0.r, texture2D(src, uv + ca).r, 0.6); c0.b = mix(c0.b, texture2D(src, uv - ca).b, 0.6); }   // faint lens fringes at the edges
           if (glitch > 0.0) { c0.r = texture2D(src, uv + vec2(0.012 * glitch, 0.0)).r; c0.b = texture2D(src, uv - vec2(0.012 * glitch, 0.0)).b; }
           vec3 nb = (texture2D(src, vUv+vec2(px.x,0.0)).rgb + texture2D(src, vUv-vec2(px.x,0.0)).rgb + texture2D(src, vUv+vec2(0.0,px.y)).rgb + texture2D(src, vUv-vec2(0.0,px.y)).rgb) * 0.25;
           vec3 c = max(c0 + (c0 - nb) * 0.45 * look, vec3(0.0)) * tint;   // crisper block edges (survives the platforms' compression)
@@ -245,6 +246,9 @@
             neg = mix(neg, vec3(0.0), lines * (1.0 - ink) * 0.9);
             neg = mix(neg, vec3(1.0), lines * ink * 0.9);
             if (impactMode > 3.5) neg = mix(c * 1.08, vec3(1.0), lines * 0.85);   // mode 4: colours kept, white speed lines (comic shock)
+            if (impactMode > 4.5) { float st = step(0.86, fract(vUv.y * 38.0 + h(vec2(floor(vUv.y * 38.0), seed)) * 5.0)) * smoothstep(0.0, 0.35, abs(vUv.x - impactPos.x));
+              neg = mix(c * 1.05, vec3(1.0), st * 0.8); }                                                         // mode 5: dash, horizontal speed streaks
+            if (impactMode > 5.5) neg = mix(vec3(0.02), min(impactCol * 1.5 + 0.35, vec3(1.0)), step(0.5, L));      // mode 6: black silhouettes on a blaze of colour
             c = mix(c, neg, impact);
           }
           if (bars > 0.0 && (vUv.y < bars || vUv.y > 1.0 - bars)) c = vec3(0.0);       // cinema bars

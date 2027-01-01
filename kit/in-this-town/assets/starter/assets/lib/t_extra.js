@@ -602,3 +602,111 @@
     T.animate(g, (tt) => { star.rotation.y = tt * 1.5; bulbs.forEach((b, k) => b.material.emissiveIntensity = 1 + 1.5 * (0.5 + 0.5 * Math.sin(tt * 3 + k))); });
   };
 })();
+
+/* Batch 3 (VFX lessons): rim light behind the subject; slashes with torn strands, petals and a ground bloom; explosions that
+   pull in, flash, shoot crystal spikes, crack the floor and throw debris; afterimages for dashes and teleports; dash streaks;
+   katana and other blades to hold. Every effect works for swordsmen and for mages (pick a style and a colour). */
+(function () {
+  const T = window.TOWN, X = T.EXTRA, M = (c, o) => T.mat(c, o), ADD = THREE.AdditiveBlending;
+  const k01 = (t, a, b) => Math.min(1, Math.max(0, (t - a) / Math.max(1e-4, b - a)));
+  const ease = (k) => 1 - Math.pow(1 - k, 3);
+  // ---------------------------------------------------------------- rim light: a cool light from behind the subject, so the blocks get a bright edge
+  let rim = null;
+  T.onBoot(() => { rim = new THREE.DirectionalLight("#d8e6ff", 0); rim.castShadow = false; T.scene.add(rim); T.scene.add(rim.target); });
+  const fw = new THREE.Vector3(), tg = new THREE.Vector3();
+  T.onFrame((c, ph) => { if (ph !== "post" || !rim) return;
+    T.cam.getWorldDirection(fw); tg.copy(T.cam.position).addScaledVector(fw, 18);
+    rim.target.position.copy(tg); rim.position.copy(tg).addScaledVector(fw, 40).add(new THREE.Vector3(0, 28, 0));
+    rim.intensity = (T.RIM ?? 2.4) * Math.min(1.2, (T.sun ? T.sun.intensity : 2) / 2.2 + 0.35);
+    const sk = typeof T.ctx?.s?.sky === "string" ? T.SKIES[T.ctx.s.sky] : null; rim.color.set(sk && sk.hemi ? sk.hemi[0] : "#d8e6ff"); });
+  // ---------------------------------------------------------------- textures
+  T.onBoot(() => {
+    const mk = (name, w, h, draw) => { const c = T.canvas(w, h), g = c.getContext("2d"); draw(g, w, h); T.FX.tex[name] = T.tex(c); };
+    mk("petal", 128, 128, (g) => { g.fillStyle = "#ffffff"; g.beginPath(); g.moveTo(64, 118); g.bezierCurveTo(8, 80, 20, 14, 52, 10); g.lineTo(64, 26); g.lineTo(76, 10); g.bezierCurveTo(108, 14, 120, 80, 64, 118); g.fill(); });
+    mk("shard", 128, 128, (g) => { g.fillStyle = "#ffffff"; g.beginPath(); g.moveTo(64, 4); g.lineTo(84, 64); g.lineTo(64, 124); g.lineTo(44, 64); g.closePath(); g.fill(); });
+    mk("leaf", 128, 128, (g) => { g.fillStyle = "#ffffff"; g.beginPath(); g.ellipse(64, 64, 18, 54, 0.6, 0, 7); g.fill(); });
+  });
+  // the crescent of a slash: a bright core and torn strands that thin out toward the tail
+  const slashTex = (() => { let t = null; return () => { if (t) return t; const W = 1024, H = 256, c = T.canvas(W, H), g = c.getContext("2d"), r = T.rng(5);
+    for (let i = 0; i < 90; i++) { const y = H * (0.18 + r() * 0.64), len = W * (0.35 + r() * 0.65), w = 1 + r() * 7; const gr = g.createLinearGradient(W - len, 0, W, 0);
+      gr.addColorStop(0, "rgba(255,255,255,0)"); gr.addColorStop(0.8, `rgba(255,255,255,${0.35 + r() * 0.5})`); gr.addColorStop(1, "rgba(255,255,255,0.9)"); g.fillStyle = gr; g.fillRect(W - len, y - w / 2, len, w); }
+    const core = g.createLinearGradient(0, 0, W, 0); core.addColorStop(0, "rgba(255,255,255,0)"); core.addColorStop(0.55, "rgba(255,255,255,0.7)"); core.addColorStop(1, "rgba(255,255,255,1)");
+    g.fillStyle = core; g.fillRect(0, H * 0.42, W, H * 0.16); t = T.tex(c); return t; }; })();
+  const slashes = []; let nS = 0;
+  T.onFrame((c, ph) => { if (ph === "pre") { nS = 0; for (const m of slashes) m.visible = false; } });
+  function crescent(center, r, width, a0, sweep, normal, col, op) {   // a partial ring facing `normal`
+    if (nS >= slashes.length) { const m = new THREE.Mesh(new THREE.RingGeometry(0.75, 1, 48, 1, 0, Math.PI), new THREE.MeshBasicMaterial({ map: slashTex(), transparent: true, blending: ADD, depthWrite: false, depthTest: false, side: THREE.DoubleSide }));
+      m.frustumCulled = false; m.renderOrder = 6; T.scene.add(m); slashes.push(m); }
+    const m = slashes[nS++]; m.visible = true;
+    m.geometry.dispose(); m.geometry = new THREE.RingGeometry(1 - width, 1, 48, 1, a0, sweep);
+    // map u along the arc: tail (start) transparent, head (end) bright
+    const uv = m.geometry.attributes.uv, pos = m.geometry.attributes.position;
+    for (let i = 0; i < pos.count; i++) { const x = pos.getX(i), y = pos.getY(i), a = Math.atan2(y, x), rr = Math.hypot(x, y);
+      let u = (a - a0) / sweep; u = u - Math.floor(u); uv.setXY(i, u, (rr - (1 - width)) / width); }
+    uv.needsUpdate = true;
+    m.position.set(center[0], center[1], center[2]); m.scale.setScalar(r); m.lookAt(center[0] + normal[0], center[1] + normal[1], center[2] + normal[2]);
+    m.material.color.set(col); m.material.opacity = op; return m;
+  }
+  const STYLE = { petals: ["#ff7eb6", "petal", "#ffd1e6"], wind: ["#6affc8", "leaf", "#d8fff0"], fire: ["#ff7a1a", "fire", "#ffd27a"], magic: ["#b07bff", "shard", "#e6d4ff"], steel: ["#cfe6ff", "star", "#ffffff"], ice: ["#8fd8ff", "shard", "#e8f8ff"] };
+  // blade: one cutting slash by "on" (toward "to"): a white crescent with torn strands, a white hit, sparks, petals / leaves / embers / shards
+  // and a bloom on the ground at the target. "style": petals | wind | fire | magic | steel | ice; "color" overrides; "big": true for a finisher
+  X.fx.blade = ({ t, f, tp, light, c }) => { const dt = t - f.t0; if (dt < -0.2 || dt > 1.4) return;
+    const [cc0, tex, soft] = STYLE[f.style || "steel"] || STYLE.steel, cc = f.color || cc0, big = f.big ? 1.6 : 1;
+    const A = tp(f.on, "body", t), B = f.to ? tp(f.to, "body", f.t0) : [A[0], A[1], A[2] + 4];
+    if (dt < 0) { T.FX.sprite("star", [A[0] + 0.6, A[1] + 1.2, A[2] + 0.4], 1.4 * (1 + dt / 0.2), 1, t * 6, "#ffffff"); return; }   // the blade gleams
+    const mid = [A[0] * 0.15 + B[0] * 0.85, B[1] - 0.2, A[2] * 0.15 + B[2] * 0.85], toCam = new THREE.Vector3().subVectors(T.cam.position, new THREE.Vector3(...mid)).normalize();
+    const n = [toCam.x, 0.25, toCam.z], sw = ease(k01(dt, 0, 0.12)), fade = 1 - k01(dt, 0.18, 0.6);
+    if (fade > 0) { crescent(mid, 3.6 * big, 0.5, -0.6 + (f.dir === "up" ? Math.PI : 0), 2.6 * sw, n, cc, fade); crescent(mid, 3.4 * big, 0.16, -0.5 + (f.dir === "up" ? Math.PI : 0), 2.4 * sw, n, "#ffffff", fade * 0.9); }
+    if (dt > 0.1 && dt < 0.22) T.FX.sprite("glow", B, 7 * big * (1 - (dt - 0.1) / 0.12), 1, 0, "#ffffff");                   // white hit
+    T.FX.burst(t, f.t0 + 0.1, B, { n: 16, speed: 14, up: 2, life: 0.4, size: 0.5, seed: f.seed, color: "#fff4c0" });                         // sparks
+    T.FX.burst(t, f.t0 + 0.08, B, { tex, n: 26, speed: 7 * big, up: 4, grav: 3, life: 1.2, size: 0.8, seed: (f.seed || 1) + 5, color: cc, spin: 4 });   // petals / leaves / embers
+    const G = [B[0], 0.05, B[2]], kb = k01(dt, 0.15, 0.55);                                                                               // the ground blooms
+    if (kb > 0 && kb < 1) for (let i = 0; i < 14; i++) { const a = i / 14 * 6.283, rr = 0.6 + kb * 3.2 * big;
+      const s2 = T.FX.sprite(tex === "fire" ? "fire" : "shard", [G[0] + Math.cos(a) * rr, 0.6 + kb * 1.6 * Math.abs(Math.sin(i * 1.7)), G[2] + Math.sin(a) * rr], 1.4 * big * (1 - kb * 0.5), 1 - kb, a + Math.PI / 2, i % 2 ? cc : soft); }
+    if (dt < 0.5) light(B, cc, 70 * (1 - dt / 0.5) * big, 24);
+    if (dt < 0.1) c.shake && c.shake(0.12 * big); };
+  // shatter: the big explosion. Pull in (0.35 s), white flash, crystal spikes shoot out of the ground, the floor cracks, debris flies, then settles.
+  const spikes = [], debris = [];
+  T.onFrame((c, ph) => { if (ph === "pre") { for (const m of spikes) m.visible = false; for (const m of debris) m.visible = false; } });
+  X.fx.shatter = ({ t, f, tp, light, c }) => { const dt = t - f.t0, cc = f.color || "#b07bff", S = f.size || 1; if (dt < -0.4 || dt > 2.4) return;
+    const P = tp(f.on, "feet", f.t0);
+    if (!spikes.length) { for (let i = 0; i < 18; i++) { const m = T.mesh(new THREE.ConeGeometry(0.5, 1, 5), new THREE.MeshStandardMaterial({ color: "#ffffff", emissive: "#ffffff", emissiveIntensity: 2.2, roughness: 0.2, transparent: true, opacity: 0.9 }), 0, 0, 0); m.visible = false; T.scene.add(m); spikes.push(m); }
+      for (let i = 0; i < 24; i++) { const m = T.mesh(T.box(0.5, 0.5, 0.5), M("#6e6a78", { r: 0.9, flat: true }), 0, 0, 0); m.visible = false; T.scene.add(m); debris.push(m); } }
+    if (dt < 0) { const k = 1 + dt / 0.4; for (let i = 0; i < 20; i++) { const a = i * 2.4 + t, r = (1 - k) * 7 * S + 0.3;   // pull it in
+        T.FX.sprite("glow", [P[0] + Math.cos(a) * r, 1.2 + Math.sin(i) * r * 0.3, P[2] + Math.sin(a) * r], 0.5, k, 0, cc); } light([P[0], 1.5, P[2]], cc, 30 * k, 14); return; }
+    if (dt < 0.12) c.post({ flash: 0.85 * (1 - dt / 0.12) });                                                                              // white flash
+    const grow = ease(k01(dt, 0, 0.18)), gone = k01(dt, 1.1, 1.6);
+    spikes.forEach((m, i) => { if (gone >= 1) return; m.visible = true; m.material.color.set(cc); m.material.emissive.set(cc); m.material.opacity = 0.92 * (1 - gone);
+      const a = i / spikes.length * 6.283 + T.hash(i, 3), tilt = 0.45 + T.hash(i, 5) * 0.5, L = (3.5 + T.hash(i, 7) * 5) * S * grow, d = (0.8 + T.hash(i, 9) * 1.8) * S;
+      m.position.set(P[0] + Math.cos(a) * d, L * 0.4, P[2] + Math.sin(a) * d); m.scale.set(1.6 * S, L, 1.6 * S); m.rotation.set(0, -a, 0); m.rotateZ(-tilt); });
+    if (gone > 0 && gone < 1) T.FX.burst(t, f.t0 + 1.1, [P[0], 2, P[2]], { tex: "shard", n: 30, speed: 9, up: 3, life: 0.9, size: 0.8, seed: f.seed, color: cc, spin: 6 });   // spikes break into shards
+    debris.forEach((m, i) => { const tau = dt - T.hash(i, 11) * 0.08; if (tau < 0 || tau > 1.8) return; m.visible = true;                        // chunks of floor fly and land
+      const a = T.hash(i, 13) * 6.283, v = (5 + T.hash(i, 17) * 7) * S, vy = 6 + T.hash(i, 19) * 6, yy = Math.max(0.25, 0.3 + vy * tau - 9 * tau * tau), k = Math.min(tau, vy / 9 * 1.9);
+      m.position.set(P[0] + Math.cos(a) * v * k * 0.5, yy, P[2] + Math.sin(a) * v * k * 0.5); m.rotation.set(tau * 7 * (i % 2 ? 1 : -1), tau * 5, 0); m.scale.setScalar((0.5 + T.hash(i, 23)) * S); });
+    if (X.fx.cracks) X.fx.cracks({ t, f: { ...f, t0: f.t0, size: 1.2 * S, color: cc }, on: true, tp, light: () => {} });
+    if (dt < 0.6) { c.shake && c.shake(0.3 * (1 - dt / 0.6)); light([P[0], 2, P[2]], cc, 120 * (1 - dt / 0.6), 40); } };
+  // afterimage: see-through copies of "on" trailing behind, for dashes and teleports ("n" copies, "color", "dur")
+  const ghosts = {};
+  T.onFrame((c, ph) => { if (ph === "pre") for (const k in ghosts) for (const g of ghosts[k]) g.visible = false; });
+  function syncPose(src, dst) { dst.position.copy(src.position); dst.quaternion.copy(src.quaternion); dst.scale.copy(src.scale); for (let i = 0; i < src.children.length && i < dst.children.length; i++) syncPose(src.children[i], dst.children[i]); }
+  X.fx.afterimage = ({ t, f, tp }) => { const dt = t - f.t0, dur = f.dur || 0.6; if (dt < 0 || dt > dur) return;
+    let a; try { a = T.AUTO.actor(f.on); } catch (e) { return; } if (!a || !a.root) return;
+    const n = f.n || 3, cc = f.color || "#b07bff", key = f.on + ":" + n;
+    if (!ghosts[key]) { ghosts[key] = []; for (let i = 0; i < n; i++) { const g = a.root.clone(true); g.traverse((o) => { if (o.isMesh) { o.material = new THREE.MeshBasicMaterial({ color: cc, transparent: true, opacity: 0.4, blending: ADD, depthWrite: false }); o.castShadow = false; } }); g.visible = false; T.scene.add(g); ghosts[key].push(g); } }
+    const from = f.from ? tp(f.from, "feet", f.t0) : null, P = tp(f.on, "feet", t);
+    const dir = from ? new THREE.Vector3(from[0] - P[0], 0, from[2] - P[2]).normalize() : new THREE.Vector3().crossVectors(new THREE.Vector3(0, 1, 0), T.cam.getWorldDirection(new THREE.Vector3())).normalize();
+    ghosts[key].forEach((g, i) => { syncPose(a.root, g); g.visible = true; const d = (i + 1) * (f.step || 1.1) * (1 - 0.3 * dt / dur);
+      g.position.addScaledVector(dir, d); g.traverse((o) => { if (o.isMesh) { o.material.color.set(cc); o.material.opacity = 0.42 * (1 - i / n) * (1 - dt / dur); } }); }); };
+  // dash: horizontal speed streaks over the frame and dust at the feet ("on"), colours kept
+  X.fx.dash = ({ t, f, tp, c }) => { const dt = t - f.t0, dur = f.dur || 0.45; if (dt < 0 || dt > dur) return;
+    const F = f.on ? tp(f.on, "feet", t) : null;
+    if (F) { const v = new THREE.Vector3(F[0], F[1] + 1, F[2]).project(T.cam); T.post.uniforms.impactPos.value.set(v.x * 0.5 + 0.5, v.y * 0.5 + 0.5);
+      T.FX.burst(t, f.t0, F, { tex: "dust", n: 10, speed: 4, up: 1, life: 0.6, size: 2, seed: f.seed, color: "#e8dcc8", grow: true, op: 0.7 }); }
+    T.post.uniforms.impactMode.value = 5; c.post({ impact: 1 - dt / dur }); };
+  // a katana (or "kind": sword | greatsword | staff-blade) to hold: "hold": "<who>", "color" = blade glow ("none" = plain steel)
+  X.props.katana = (g, o) => { const s = T.group(g, 0, -0.2, 0), steel = M("#e8eef6", { m: 0.9, r: 0.15 }), L = o.kind === "greatsword" ? 4.4 : 3.2;
+    s.add(T.mesh(T.box(0.2, 1.1, 0.2), M(o.grip || "#2a1a2e"), 0, 0, 0)); s.add(T.mesh(T.box(0.6, 0.1, 0.5), M("#c9a227", { m: 0.7, r: 0.3 }), 0, 0.6, 0));
+    const bl = T.mesh(T.box(o.kind === "greatsword" ? 0.5 : 0.18, L, 0.06), steel, 0, 0.65 + L / 2, 0); if (o.kind !== "greatsword") bl.rotation.z = -0.06; s.add(bl);
+    if (o.color && o.color !== "none") { const gl = T.mesh(T.box(0.08, L, 0.08), M(o.color, { e: o.color, ei: 2.2 }), 0.1, 0.65 + L / 2, 0); s.add(gl); } };
+  for (const k of ["blade", "shatter", "afterimage", "dash"]) if (!X.FX_TYPES.includes(k)) X.FX_TYPES.push(k);
+})();

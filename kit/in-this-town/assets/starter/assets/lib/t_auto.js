@@ -596,6 +596,7 @@
         pr.g.position.set(hp.x, hp.y + (pr.p.dy ?? -0.2) + m.y, hp.z);
         pr.g.rotation.y = a.root.rotation.y + (pr.p.ry || 0) * DEG;
         pr.g.rotation.x = pr.p.kind === "book" ? -1.15 : 0; // a held book shows its cover
+        if (pr.p.kind === "katana") { const q = new THREE.Quaternion(); hand.getWorldQuaternion(q); pr.g.quaternion.copy(q); pr.g.rotateX(Math.PI * 0.82); }   // a blade follows the wrist
       } else pr.g.position.set(pr.base.x, pr.base.y + m.y, pr.base.z);
       pr.g.scale.setScalar(pr.base.s * m.s);
       if (pr.g.userData.puppet) pr.g.userData.puppet.boil(t);
@@ -1022,7 +1023,11 @@
           if (dt >= 0 && dt < 1.0) {
             const v = new THREE.Vector3(B0[0], B0[1], B0[2]).project(T.cam); T.post.uniforms.impactPos.value.set(v.x * 0.5 + 0.5, v.y * 0.5 + 0.5); T.post.uniforms.impactCol.value.set(cc);
             // the flicker, ~2 frames each: negative, coloured, flash, negative, white-ink, coloured, back to normal
-            const SEQ = [[0.13, 1], [0.27, 2], [0.33, 0, 0.8], [0.47, 1], [0.6, 3], [0.73, 2]];   // ~4 frames each: readable
+            // several looks so the hits do not all feel the same: "classic" (negative flicker), "silhouette" (black figures on the
+            // spell's colour), "lines" (colours kept, white speed lines), "flash" (white pop and shake only). Default: picked from the seed.
+            const st = f.style || ["classic", "silhouette", "lines", "classic", "flash", "silhouette"][Math.floor(T.hash(f.seed || 1, 77) * 6)];
+            const SEQ = st === "silhouette" ? [[0.1, 0, 0.9], [0.3, 6], [0.36, 0, 0.5]] : st === "lines" ? [[0.06, 0, 0.6], [0.34, 4]]
+              : st === "flash" ? [[0.08, 0, 1.0], [0.16, 0, 0.5]] : [[0.13, 1], [0.27, 2], [0.33, 0, 0.8], [0.47, 1], [0.6, 3], [0.73, 2]];
             let mode = 0, fl = 0; for (const [end, m, flv] of SEQ) if (dt < end) { mode = m; fl = flv || 0; break; }
             T.post.uniforms.impactMode.value = mode || 1;
             c.post({ impact: mode ? (f.amount ?? 1) : 0, flash: fl });
