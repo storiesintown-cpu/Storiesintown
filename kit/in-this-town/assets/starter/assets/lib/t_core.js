@@ -335,6 +335,7 @@
     if (!T.HEADLESS) try {
       const ff = new FontFace("TownDisplay", "url(assets/fonts/InterDisplay-Black.otf)", { weight: "900" });
       await ff.load(); document.fonts.add(ff);
+      try { for (const fn of T._preload || []) await fn(); } catch (e) { console.warn("preload", e); }
       try { const fs = new FontFace("TownSerif", "url(assets/fonts/CrimsonText-BoldItalic.ttf)", { weight: "900", style: "italic" }); await fs.load(); document.fonts.add(fs); } catch (e) { console.warn("serif font", e); }
     } catch (e) { console.warn("font", e); }
     for (const fn of T._builders) fn(T);

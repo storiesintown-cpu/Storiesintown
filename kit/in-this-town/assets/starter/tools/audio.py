@@ -289,7 +289,81 @@ FX_SFX = {
     "circles": [("shimmer", -11, 0.0), ("charge", -14, 0.1), ("sparkle", -14, 0.4)], "shield": [("whoosh", -12, 0.0), ("shimmer", -12, 0.05)],
     "tornado": [("whoosh", -8, 0.0), ("whoosh", -12, 0.5)], "cracks": [("crunch", -10, 0.0), ("charge", -14, 0.1)], "mana": [("sparkle", -13, 0.0)],
     "skycircle": [("charge", -10, 0.0), ("rise", -11, 0.3), ("blast", -9, 1.0)],
+    # technical-art pass: cuts, crystal bursts, dashes (the "attack" effect has its own layered handler below)
+    "shatter": [("suck", -12, -0.35), ("impact", -8, 0.0), ("crunch", -9, 0.05), ("revboom", -10, 0.02), ("sparkle", -16, 0.25)],
+    "afterimage": [("whoosh", -12, 0.0)], "dash": [("whoosh", -9, 0.0), ("swish", -13, 0.05)], "mist": [("wind", -22, 0.0)],
+    "pfx": [("impact", -12, 0.0)],
 }
+# attack layers (the way a heavy hit is built: swing, element, hit, boom, tail), by element
+ATK_RELEASE = {"fire": [("fire", -13, 0.0)], "ice": [("sparkle", -15, 0.0)], "lightning": [("zap", -10, 0.0)], "holy": [("shimmer", -14, 0.0)],
+               "shadow": [("suck", -13, -0.05)], "nature": [("crunch", -10, 0.0)], "arcane": [("shimmer", -16, 0.0)]}
+ATK_TAIL = {"fire": [("fire", -14, 0.05), ("blast", -12, 0.0)], "ice": [("crunch", -11, 0.0), ("sparkle", -16, 0.08)], "lightning": [("blast", -10, 0.0), ("zap", -15, 0.1)],
+            "holy": [("bell", -21, 0.05), ("blast", -13, 0.0)], "shadow": [("revboom", -11, 0.0)], "nature": [("crunch", -8, 0.0), ("knock", -12, 0.08)],
+            "arcane": [("blast", -12, 0.0), ("shimmer", -18, 0.1)]}
+
+
+def attack_element(f):
+    if f.get("element"):
+        return f["element"]
+    if f.get("kind") == "bolt":
+        return "lightning"
+    import colorsys
+    c = str(f.get("color") or "#9b5cff").lstrip("#")
+    if len(c) == 3:
+        c = "".join(ch * 2 for ch in c)
+    r, g, b = (int(c[i:i + 2], 16) / 255 for i in (0, 2, 4))
+    h, l, _ = colorsys.rgb_to_hls(r, g, b); d = h * 360
+    if l < 0.25: return "shadow"
+    if d < 40 or d > 345: return "fire"
+    if d < 65: return "holy"
+    if d < 160: return "nature"
+    if d < 215: return "ice"
+    return "arcane"
+
+
+def attack_layers(f, t0, cast_do):
+    """Sounds of one "attack" on the same events as the picture (t_auto.js A.atkTL): charge, release, travel, impact, sustain, end."""
+    pw = max(1, min(3, int(f.get("power", 1) or 1))); w = f.get("weight") or [0.9, 1.15, 1.5][pw - 1]; kind = f.get("kind", "beam")
+    W = {"spikes": 0.42, "meteor": 0.55, "rain": 0.55, "spiral": 0.42}.get(kind, 0.34) * w * (0.85 + 0.15 * pw); R = 0.1
+    TR = f.get("travel", {"bolt": 0.25, "spikes": 0.45, "meteor": 0.7, "rain": 0.6, "jet": 0.28, "spiral": 0.55}.get(kind, 0.38))
+    hold = f.get("hold", {"orb": 0, "spikes": 0, "meteor": 0, "spiral": 0, "rain": 0.9 + 0.3 * pw, "jet": 1.0}.get(kind, 0.85))
+    tRel = t0 + W; tFire = tRel + R; tImp = tFire + TR; tEnd = tImp + hold
+    el = attack_element(f); out = []; big = 3 * (pw - 1)   # louder with power
+    add = lambda name, t, g: out.append((t, name, g, 0.0))
+    add("charge" if el != "lightning" else "zap", t0, -16 + big); add("suck", tRel - 0.14, -17 + big)
+    if pw >= 3: add("rise", t0, -14)
+    add("whoosh", tRel, -10)
+    for n, g, o in ATK_RELEASE.get(el, []): add(n, tRel + o, g)
+    if kind == "spikes":
+        add("slam", tFire, -8)
+        for i in range(1, 8): add("knock" if i % 2 else "crunch", tFire + (tImp - tFire) * i / 7, -17 + i)
+    if kind in ("meteor", "rain"):
+        add("whoosh", tImp - 0.35, -8)   # the fall
+    if kind == "jet":
+        add("fire" if el == "fire" else "wind", tFire, -11)
+    add("hit", tImp, -6); add("impact", tImp, -9 + big / 2)
+    if f.get("defend") in ("block", "shield") or cast_do.get(f.get("to")) == "block":
+        add("clink", tImp, -9); add("ding", tImp + 0.02, -20)
+    if w >= 1.3 or pw >= 2 or kind in ("meteor", "rain"): add("revboom", tImp, -9 + big / 2)
+    for n, g, o in ATK_TAIL.get(el, []): add(n, tImp + o, g)
+    if kind == "rain":   # the other stones landing around
+        for i in range(1, 3 + 3 * pw): add("blast" if i % 2 else "crunch", tImp + 0.15 + (hold - 0.1) * i / (3 + 3 * pw), -13)
+    if str(f.get("to", "")).startswith("prop:"): add("roar", tImp + 0.2, -12)   # the creature growls after the hit
+    if hold > 0 and kind in ("beam", "bolt"): add("beam", tImp, -15); add("blast", tEnd, -17)
+    if el == "fire": add("fire", tEnd + 0.1, -21)
+    return out, tImp
+
+
+def blade_layers(f, t0, cast_do):
+    out = [(t0 - 0.12, "swish", -9, 0.0), (t0, "hit", -6, 0.0)]
+    if cast_do.get(f.get("to")) == "block":
+        out += [(t0, "clink", -8, 0.0), (t0 + 0.02, "ding", -19, 0.0)]
+    else:
+        out += [(t0 + 0.01, "impact", -12, 0.0)]
+    if f.get("big"):
+        out += [(t0, "revboom", -10, 0.0)]
+    out += [(t0 + 0.06, "sparkle", -19, 0.0)]
+    return out
 # on-screen titles (shot "hud") -> sound when they appear
 HUD_SFX = {"counter": [("rise", -12, 0.0), ("ding", -10, 1.6)], "spell": [("shimmer", -13, 0.0)], "versus": [("slam", -10, 0.0)],
            "chapter": [("whoosh", -14, 0.0)], "end": [("slam", -9, 0.0), ("bell", -16, 0.05)],
@@ -334,7 +408,7 @@ IMPACTS = []   # hit times of "impact" effects: the whole mix ducks around them 
 
 def build_sfx(TL, N, shots, find, W, END):
     x = np.zeros((N, 2), np.float32)
-    events = []; IMPACTS.clear()
+    events = []; layered = []; IMPACTS.clear()   # layered: sounds built to sit on top of each other (not thinned)
     put = lambda name, t, g=-10.0, pan=0.0: events.append((t, name, g, pan))
     put("whoosh", 0.05, -14)
     for s in shots:
@@ -355,6 +429,11 @@ def build_sfx(TL, N, shots, find, W, END):
                 continue
             if f.get("type") == "impact":
                 IMPACTS.append(t); continue
+            cast_do = {c.get("who"): c.get("do") for c in s.get("cast", []) if isinstance(c, dict)}
+            if f.get("type") == "attack":
+                lay, ti = attack_layers(f, t, cast_do); layered.extend(lay); IMPACTS.append(ti); continue
+            if f.get("type") == "blade":
+                layered.extend(blade_layers(f, t, cast_do)); continue
             for name, g, off in FX_SFX.get(f.get("type"), []):
                 put(name, t + off, g)
         for h in s.get("hud", []):
@@ -406,6 +485,7 @@ def build_sfx(TL, N, shots, find, W, END):
                 kept[-1] = ev
             continue
         kept.append(ev)
+    kept += layered
     for t, name, g, pan in kept:
         if t < 0 or t > END:
             continue

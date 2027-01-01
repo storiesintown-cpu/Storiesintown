@@ -842,6 +842,7 @@
       for (let f = -1; f <= 1; f++) { const fg = T.group(hand, f * 0.35, -0.5, 0.35); fg.add(T.mesh(T.rbox(0.28, 0.5, 0.3, 0.05, 3), stone, 0, -0.2, 0)); fg.add(T.mesh(T.rbox(0.24, 0.4, 0.26, 0.05, 3), dark, 0, -0.62, 0.05)); }
       return sh; });
     const eyeM = M("#000", { e: gc, ei: 6 }); for (const sx of [-1, 1]) head.add(T.mesh(T.box(0.22, 0.12, 0.05), eyeM, sx * 0.25, 0.08, 0.53));
+    g.userData.sockets = { mouth: T.group(head, 0, -0.2, 0.6), head, chest: T.group(torso, 0, 0.1, 0.9), hand: T.group(arms[1], 0.4, -2.8, 0.4) };
     const lamp = new THREE.PointLight(gc, 0, 14, 1.6); lamp.position.set(0, 3.6 * 1.4 * S, 1.8 * S); g.add(lamp);
     const embers = []; if (o.embers !== false) for (let i = 0; i < 40; i++) { const e = T.mesh(T.box(0.07, 0.07, 0.07), M("#000", { e: i % 3 ? gc : "#ffd27a", ei: 5 }), 0, 0, 0); e.userData.k = i; g.add(e); embers.push(e); }
     const ash = M("#2b2b2b", { r: 1 }); for (let i = 0; i < 28; i++) { const a = T.mesh(T.box(0.05, 0.05, 0.05), ash, 0, 0, 0); a.userData.k = 100 + i; a.userData.ash = 1; g.add(a); embers.push(a); }
@@ -919,6 +920,7 @@
         const off = [(tp[0] - wr[0]) * 0.75 + wr[0], tp[1] * 0.6 - 0.35, (tp[2] - wr[2]) * 0.75 + wr[2] - 0.5]; bar(W, v1, off, 0.04, 0.04, plateM); }
       for (const tp of tips) { const cl = facetHorn(0.3, 0.06, 4, 0.4, 3); paint(cl, hornM); cl.position.set(...tp); cl.rotation.set(-0.6, 0, -sx * 1.3); W.add(cl); } }
     const throat = new THREE.PointLight(gc, 0, 10, 1.6); head.add(throat); throat.position.set(0, -0.3, 1.4);
+    const mouthS = T.group(head, 0, -0.35, 2.4); g.userData.sockets = { mouth: mouthS, head, chest };
     root.traverse((m) => { if (m.isMesh) m.castShadow = true; });
     T.animate(g, (t) => {
       const fl = o.flap ?? 1, wa = Math.sin(t * 2.2 * fl);
@@ -974,6 +976,7 @@
         const ang = (li === 2 ? -0.2 - u * 0.9 : -0.1 - u * 0.5), L2 = len * (li === 2 ? 0.7 + u * 0.6 : 1);
         const fg = T.group(W, ax, 0.45 - u * 0.15 + yy, az); fg.rotation.set(-0.45 - li * 0.1, sx * ang, 0, 'YXZ');
         fg.add(T.mesh(T.rbox(0.5, 0.07, L2, 0.025, 2), mat, 0, 0, -L2 / 2)); fg.add(T.mesh(T.box(0.04, 0.07, L2 * 0.9), featherD, 0, 0.01, -L2 / 2)); } }); }
+    g.userData.sockets = { mouth: T.group(head, 0, -0.2, 1.3), head, chest: T.group(chestG, 0, 0, 0.6) };
     root.traverse((m) => { if (m.isMesh) m.castShadow = true; });
     T.animate(g, (t) => {
       const wa = Math.sin(t * 2.6 * (o.flap ?? 1));
@@ -1241,12 +1244,12 @@
     {
       const w = 22, d = 56, h = 12, g = set("dungeon", 5400, [w, d, h]);
       const stone = M("#ffffff", { map: lib.tilesTex("#6f6a63", "#3e3a36", 110, 64, 512, [4, 3], 23, 0.2), r: 0.9 }), dark = M("#4a4540", { r: 0.95 }), wet = M("#2e2b28", { r: 0.2, m: 0.1 });
-      const floor = T.mesh(T.plane(w, d), M("#ffffff", { map: lib.tilesTex("#6a655e", "#35312d", 90, 90, 512, [5, 12], 29, 0.2), r: 0.85 }), 0, 0, 0, { cast: false }); floor.rotation.x = -Math.PI / 2; g.add(floor);
-      box(g, w, h, 1, stone, 0, h / 2, -d / 2, 0); for (const sx of [-1, 1]) box(g, 1, h, d, stone, sx * w / 2, h / 2, 0, 0);
+      const floor = T.mesh(T.plane(w, d + 50), M("#ffffff", { map: lib.tilesTex("#6a655e", "#35312d", 90, 90, 512, [5, 22], 29, 0.2), r: 0.85 }), 0, 0, 25, { cast: false }); floor.rotation.x = -Math.PI / 2; g.add(floor);
+      box(g, w, h, 1, stone, 0, h / 2, -d / 2, 0); for (const sx of [-1, 1]) box(g, 1, h, d + 50, stone, sx * w / 2, h / 2, 25, 0);   // the corridor runs on behind the camera
       // barrel vault: ribs of stone blocks over the corridor
       for (let k = 0; k < 8; k++) { const z = -d / 2 + 3 + k * 7; for (let i = 0; i <= 10; i++) { const a = Math.PI * i / 10, R = w / 2 - 0.4; const vb = box(g, 1.2, 0.8, 1.2, i % 2 ? dark : stone, Math.cos(a) * R, 7 + Math.sin(a) * (h - 7) * 0.9, z, 0.08); vb.rotation.z = a - Math.PI / 2; }
         for (const sx of [-1, 1]) { box(g, 1.4, 7, 1.4, stone, sx * (w / 2 - 0.9), 3.5, z, 0.08); box(g, 1.7, 0.5, 1.7, dark, sx * (w / 2 - 0.9), 0.25, z, 0.05); } }
-      const ceil = T.mesh(T.plane(w, d), M("#3a3632", { r: 1 }), 0, h - 0.5, 0, { cast: false }); ceil.rotation.x = Math.PI / 2; g.add(ceil);
+      const ceil = T.mesh(T.plane(w, d + 50), M("#3a3632", { r: 1 }), 0, h - 0.5, 25, { cast: false }); ceil.rotation.x = Math.PI / 2; g.add(ceil);
       // cells with iron bars on both sides
       const iron = M("#2d2a28", { m: 0.7, r: 0.45 });
       for (const sx of [-1, 1]) for (let k = 0; k < 3; k++) { const z = -d / 2 + 6.5 + k * 14, x = sx * (w / 2 - 3.2);
@@ -1308,7 +1311,7 @@
   });
   Object.assign(T.SKIES, {
     greathall: { sat: 1.12, top: "#8fb8e8", mid: "#c9dcf0", bot: "#f0e6d0", fog: "#e8dcc8", fogN: 80, fogF: 300, hemi: ["#fff0dc", "#8a6a50", 1.25], sun: ["#ffe6b8", 2.4], sunDir: [-0.9, 0.7, 0.2], fill: 0.55, exp: 1.08, stars: 0, moon: 0, win: 1, lamps: 1, clouds: 0 },
-    dungeon: { sat: 1.05, top: "#1a1c24", mid: "#24262e", bot: "#2e2a26", fog: "#2a2824", fogN: 30, fogF: 160, hemi: ["#c8d4ff", "#4a3a2a", 0.85], sun: ["#ffd8a8", 0.5], sunDir: [0.2, 0.9, 0.3], fill: 0.4, exp: 1.2, stars: 0, moon: 0, win: 0, lamps: 1, clouds: 0 },
+    dungeon: { sat: 1.05, top: "#1a1c24", mid: "#24262e", bot: "#2e2a26", fog: "#2a2824", fogN: 40, fogF: 180, hemi: ["#c8d4ff", "#6a5a48", 1.2], sun: ["#ffd8a8", 0.9], sunDir: [0.2, 0.9, 0.3], fill: 0.55, exp: 1.35, stars: 0, moon: 0, win: 0, lamps: 1, clouds: 0 },
     portalroom: { sat: 1.18, top: "#2a1f4a", mid: "#3a2e66", bot: "#4a3a70", fog: "#3a2e5a", fogN: 60, fogF: 240, hemi: ["#e8dcff", "#3a2a50", 1.05], sun: ["#e8d8ff", 1.2], sunDir: [0.1, 1, 0.2], fill: 0.5, exp: 1.12, stars: 0, moon: 0, win: 0, lamps: 1, clouds: 0 },
   });
 })();
@@ -1340,4 +1343,76 @@
       const gem = T.mesh(new THREE.OctahedronGeometry(0.14, 0), M("#ffffff", { e: acc, ei: 1.2 }), 0, 0.35, 0.18); s.add(gem); }
     s.scale.setScalar(o.big ? 1.2 : 0.85);
   };
+})();
+
+
+
+/* Spell kit (T.SPELL): element looks built from 3D pieces in the blocky style (embers, ice shards, rocks, crystals, dark cubes) plus soft glows,
+   scaled to the size of what is hit and to the power of the caster (1 minor, 2 major, 3 monumental). Used by the "attack" effect. */
+(function () {
+  const T = window.TOWN, FX = T.FX;
+  const EL = {
+    fire: { core: "#fff1c0", glow: "#ff6a1a", frag: "ember", fc: ["#ffb347", "#ff6a1a", "#ffe08a"], emis: 3, puff: "fire", smoke: "#3a2c28", trail: "fire" },
+    ice: { core: "#f2fdff", glow: "#7fd8ff", frag: "shard", fc: ["#d8f6ff", "#9fe4ff", "#ffffff"], emis: 0.9, puff: "puff", smoke: "#e6f8ff", trail: "glow" },
+    nature: { core: "#fff0c8", glow: "#d9b46b", frag: "rock", fc: ["#7a6a55", "#8e7c62", "#5e5244", "#6b7a3a"], emis: 0, puff: "dust", smoke: "#c9b48f", trail: "dust" },
+    lightning: { core: "#ffffff", glow: "#7cf3ff", frag: "cube", fc: ["#e8ffff", "#9ff8ff"], emis: 4, puff: "glow", smoke: "#cfe8ff", trail: "star" },
+    arcane: { core: "#f6ecff", glow: "#9b5cff", frag: "shard", fc: ["#d9b8ff", "#9b5cff", "#f2e4ff"], emis: 2, puff: "glow", smoke: "#cdb8f0", trail: "star" },
+    holy: { core: "#fffbe8", glow: "#ffd84a", frag: "shard", fc: ["#fff0b0", "#ffd84a", "#ffffff"], emis: 2.5, puff: "glow", smoke: "#fff4d0", trail: "star" },
+    shadow: { core: "#e8d4ff", glow: "#6a2aa8", frag: "cube", fc: ["#1c1226", "#3a1f5a", "#5a2a8a"], emis: 0.6, puff: "puff", smoke: "#1a1024", trail: "puff" },
+  };
+  EL.earth = EL.nature;
+  // pooled 3D pieces
+  const GEO = {}, POOL = {}, USED = {}, MATS = {};
+  const geo = (k) => GEO[k] || (GEO[k] = k === "shard" ? new THREE.OctahedronGeometry(0.5, 0).scale(0.55, 1.6, 0.55) : k === "rock" ? new THREE.DodecahedronGeometry(0.5, 0) : k === "ember" ? new THREE.BoxGeometry(0.5, 0.5, 0.5) : new THREE.BoxGeometry(0.6, 0.6, 0.6));
+  const mat = (col, emis) => { const key = col + "|" + emis; return MATS[key] || (MATS[key] = new THREE.MeshStandardMaterial({ color: col, emissive: emis > 0 ? col : "#000000", emissiveIntensity: emis, roughness: 0.35, metalness: 0.05, flatShading: true })); };
+  T.onFrame((c, ph) => { if (ph === "pre") for (const k in POOL) { USED[k] = 0; for (const m of POOL[k]) m.visible = false; } });
+  const frag = (k, P, size, rot, col, emis) => { const pool = POOL[k] || (POOL[k] = []); let i = USED[k] || 0; if (i >= 420) return;
+    let m = pool[i]; if (!m) { m = new THREE.Mesh(geo(k), mat(col, emis)); m.castShadow = false; T.scene.add(m); pool.push(m); } USED[k] = i + 1;
+    m.material = mat(col, emis); m.visible = true; m.position.set(P[0], P[1], P[2]); m.scale.setScalar(size); m.rotation.set(rot[0], rot[1], rot[2]); };
+  const H = (a, b) => T.hash(a, b);
+  const S = (T.SPELL = { EL, frag });
+  S.el = (name) => EL[name] || EL.arcane;
+  // a glowing projectile with its element's body and trail: fire ball, ice spear, boulder, spark, crystal, holy light, shadow mass
+  S.projectile = (t, P, dir, el, size, seed, prevs) => { const E = S.el(el);
+    FX.sprite("glow", P, 2.2 * size, 0.95, 0, E.glow); FX.sprite("glow", P, 1.0 * size, 1, 0, E.core);
+    if (E.frag === "rock") frag("rock", P, 0.9 * size, [t * 6, t * 4, 0], E.fc[0], 0);
+    else if (E.frag === "shard") { const yaw = Math.atan2(dir[0], dir[2]); frag("shard", P, 0.8 * size, [Math.PI / 2, yaw, t * 8], E.fc[0], E.emis); }
+    else if (el === "shadow") for (let i = 0; i < 5; i++) frag("cube", [P[0] + (H(seed, i) - 0.5) * size, P[1] + (H(seed, i + 9) - 0.5) * size, P[2] + (H(seed, i + 19) - 0.5) * size], 0.5 * size, [t * 3 + i, t * 2, i], E.fc[i % 3], E.emis);
+    (prevs || []).forEach((Q, j) => { const k = 1 - j / prevs.length; FX.sprite(E.trail, Q, (1.6 - j * 0.12) * size, 0.7 * k, t * 2 + j, j % 2 ? E.glow : E.core);
+      if (E.frag === "ember" && j % 2 === 0) frag("ember", [Q[0] + (H(seed + j, 3) - 0.5) * size, Q[1] + (H(seed + j, 5) - 0.5) * size, Q[2] + (H(seed + j, 7) - 0.5) * size], 0.18 * size * k, [j, t * 5, 0], E.fc[j % 3], E.emis); });
+  };
+  // the hit: flash, a ring on the ground as wide as the target, pieces and smoke flying out, then the element's signature, all scaled to R and power
+  S.impact = (t, t0, P, G, R, el, pw, dir, seed, c) => { const a = t - t0; if (a < 0 || a > 2.6) return; const E = S.el(el), sc = 0.75 + 0.35 * pw, k = Math.min(1, a / 0.9), Rv = Math.min(R, 2.2);   // Rv: glows and smoke never swallow the frame
+    if (a < 0.16) { FX.sprite("glow", P, Rv * 2.2 * sc * (1 - a / 0.16 * 0.4), 0.85, 0, "#ffffff"); FX.sprite("glow", P, Rv * 2.8 * sc, 0.6, 0, E.glow); }
+    FX.sprite("glow", P, Rv * 1.6 * sc * (1 - k * 0.6), 0.55 * (1 - k), 0, E.glow);
+    if (FX.ring) { FX.ring(t, t0, [G[0], G[1] + 0.08, G[2]], { r: R * 2.4 * sc, life: 0.55 + 0.15 * pw, flat: true, color: E.glow, op: 0.9 });
+      if (pw >= 2) FX.ring(t, t0 + 0.08, [G[0], G[1] + 0.1, G[2]], { r: R * 4 * sc, life: 0.8, flat: true, color: E.core, op: 0.6 });
+      if (pw >= 3) FX.ring(t, t0 + 0.05, P, { r: R * 5 * sc, life: 0.6, color: E.core, op: 0.7 }); }
+    const n = 8 + 7 * pw, life = 0.9 + 0.2 * pw;
+    for (let i = 0; i < n; i++) { const tau = a - H(seed, i) * 0.08; if (tau < 0 || tau > life) continue; const q = tau / life;
+      const az = H(seed, i + 100) * 6.283, el2 = 0.2 + H(seed, i + 200) * 1.1, v = R * (3 + 4 * H(seed, i + 300)) * sc;
+      const bx = Math.cos(az) * Math.cos(el2) - dir[0] * 0.6, bz = Math.sin(az) * Math.cos(el2) - dir[2] * 0.6;
+      const x = P[0] + bx * v * tau, y = P[1] + Math.sin(el2) * v * tau - 9 * tau * tau, z = P[2] + bz * v * tau;
+      if (y < G[1] + 0.1) continue;
+      frag(E.frag, [x, y, z], Math.min(1.1, R * (0.12 + 0.1 * H(seed, i + 400)) * sc) * (E.frag === "ember" ? 1 - q : 1), [tau * 7 + i, tau * 5, i], E.fc[i % E.fc.length], E.emis * (E.frag === "ember" ? 1 - q * 0.5 : 1)); }
+    const np = 4 + 2 * pw;
+    for (let i = 0; i < np; i++) { const q = Math.min(1, (a - H(seed, i + 500) * 0.15) / (1.2 + 0.3 * pw)); if (q < 0) continue; const az = H(seed, i + 600) * 6.283, rr = R * (0.6 + 1.6 * q) * sc;
+      FX.sprite(E.puff === "fire" && q > 0.45 ? "puff" : E.puff, [G[0] + Math.cos(az) * rr, G[1] + 0.4 + q * Rv * 1.4 + H(seed, i) * Rv * 0.6, G[2] + Math.sin(az) * rr], Rv * (1.0 + 1.4 * q) * sc, 0.45 * (1 - q), q, q > 0.45 && el === "fire" ? E.smoke : E.puff === "fire" ? "#ffffff" : E.smoke); }
+    // signatures
+    if (el === "ice" || el === "nature" || el === "earth") { const m = 6 + 3 * pw, grow = Math.min(1, a / 0.18), melt = a > 1.4 ? 1 - Math.min(1, (a - 1.4) / 0.8) : 1;   // a crown of ice spears or rock spikes round the target
+      for (let i = 0; i < m; i++) { const az = i / m * 6.283 + H(seed, i) * 0.4, rr = R * (0.9 + 0.5 * H(seed, i + 50)), hh = Math.min(4.5, Rv * (0.8 + 0.8 * H(seed, i + 60)) * sc) * grow * melt;
+        if (hh <= 0.01) continue; frag(el === "ice" ? "shard" : "rock", [G[0] + Math.cos(az) * rr, G[1] + hh * 0.45, G[2] + Math.sin(az) * rr], hh * (el === "ice" ? 0.62 : 0.8), [Math.cos(az) * 0.5, az, Math.sin(az) * 0.5], E.fc[i % E.fc.length], E.emis); } }
+    if (el === "holy" && FX.column) FX.column(t, G, { color: E.glow, r: Rv * 0.45 * sc, h: 14 + 6 * pw, k: Math.min(1, a / 0.12) * (1 - Math.max(0, (a - 0.5) / 0.6)), op: a < 1.1 ? 0.55 : 0 });
+    if (el === "lightning" && FX.bolt && a < 0.5) for (let i = 0; i < 2 + pw; i++) { const az = H(seed, i + 70) * 6.283; FX.bolt(t, P, [P[0] + Math.cos(az) * R * 2.2 * sc, G[1] + 0.2, P[2] + Math.sin(az) * R * 2.2 * sc], { color: E.glow, n: 5, jit: 0.5, size: 0.5, w: 0.25, branches: 0 }); }
+    if (el === "lightning" && pw >= 3 && FX.bolt && a < 0.35) FX.bolt(t, [P[0], P[1] + 40, P[2]], P, { color: "#ffffff", n: 10, jit: 1.6, size: 1.6, w: 0.9 });
+    if (el === "fire") for (let i = 0; i < 6 + 4 * pw; i++) { const q = ((a * 0.7 + H(seed, i + 800)) % 1); if (a < 0.2) break; frag("ember", [G[0] + (H(seed, i + 810) - 0.5) * R * 3, G[1] + q * R * 3, G[2] + (H(seed, i + 820) - 0.5) * R * 3], 0.12 * (1 - q) * sc, [q * 9, i, 0], E.fc[i % 3], 3 * (1 - q)); }
+    if (el === "shadow" && a < 0.5) for (let i = 0; i < 10; i++) { const q = a / 0.5, az = i / 10 * 6.283; FX.sprite("puff", [P[0] + Math.cos(az) * Rv * 2.5 * (1 - q), P[1] + Math.sin(az * 2) * Rv * 0.5, P[2] + Math.sin(az) * Rv * 2.5 * (1 - q)], Rv * 1.2, 0.6 * q, 0, E.smoke); }   // dark pulls in first
+    if (c) { if (a < 0.08) c.post({ flash: (0.12 + 0.08 * pw) * (1 - a / 0.08) }); c.shake && c.shake(Rv * 0.05 * pw * Math.max(0, 1 - a / (0.3 + 0.1 * pw))); }
+  };
+  // energy gathering: pieces and motes of the element spiral into the socket; bigger and louder with power
+  S.charge = (t, k, A0, el, pw, seed) => { const E = S.el(el);
+    for (let i = 0; i < 10 + 5 * pw; i++) { const ph = (k * 1.3 + H(seed, i)) % 1, r = (1 - ph) * (1.4 + 0.8 * pw), az = H(seed, i + 2) * 6.283 + ph * 5, y = (H(seed, i + 3) - 0.5) * r;
+      const P = [A0[0] + Math.cos(az) * r, A0[1] + y, A0[2] + Math.sin(az) * r];
+      if (i % 3 === 0 && E.frag !== "cube") frag(E.frag === "rock" ? "rock" : E.frag, P, 0.14 * (0.5 + ph), [ph * 6, i, 0], E.fc[i % E.fc.length], E.emis); else FX.sprite("star", P, 0.3 + 0.3 * ph, Math.min(1, k * 2) * ph, 0, E.glow); }
+    FX.sprite("glow", A0, (0.5 + (1.2 + 0.5 * pw) * k), 0.5 + 0.5 * k, 0, E.glow); FX.sprite("glow", A0, 0.5 + 0.6 * k, k, 0, E.core); };
 })();
