@@ -360,7 +360,8 @@
     },
     "S0060": {
       "published": [
-        1
+        1,
+        2
       ],
       "discarded": false
     }
@@ -393,21 +394,6 @@
       "publish_at": "2027-01-01T19:30:00+00:00"
     },
     {
-      "vid": "S0060_p2",
-      "story": "S0060",
-      "part": 2,
-      "seed": 0,
-      "message_id": 503,
-      "title": "At this academy, whatever you summon follows you home (Part 2/2)",
-      "created": "2027-01-01T05:36:57+00:00",
-      "clean": true,
-      "thumb_t": 7.8,
-      "impacts": null,
-      "batch": "2027-01-01",
-      "publish_at": "2027-01-01T13:00:00+00:00",
-      "reminded": true
-    },
-    {
       "vid": "S0061_p3",
       "story": "S0061",
       "part": 3,
@@ -437,29 +423,29 @@
     }
   ],
   "produced": {
-    "2026-12-19": 4,
+    "2026-12-17": 3,
+    "2026-12-09": 4,
+    "2026-12-21": 3,
+    "2026-12-31": 4,
     "2026-12-20": 8,
     "2026-12-08": 2,
-    "2026-12-09": 4,
     "2027-01-01": 4,
-    "2026-12-13": 3,
-    "2026-12-10": 4,
-    "2026-12-11": 3,
-    "2026-12-16": 3,
+    "2026-12-22": 3,
+    "2026-12-14": 3,
     "2026-12-30": 4,
-    "2026-12-18": 3,
-    "2026-12-17": 3,
+    "2026-12-28": 4,
     "2026-12-25": 3,
     "2026-12-29": 4,
-    "2026-12-27": 4,
-    "2026-12-28": 4,
-    "2026-12-14": 3,
-    "2026-12-23": 3,
-    "2026-12-21": 3,
-    "2026-12-12": 3,
-    "2026-12-22": 3,
-    "2026-12-31": 4,
     "2026-12-24": 5,
+    "2026-12-10": 4,
+    "2026-12-13": 3,
+    "2026-12-11": 3,
+    "2026-12-16": 3,
+    "2026-12-12": 3,
+    "2026-12-19": 4,
+    "2026-12-23": 3,
+    "2026-12-18": 3,
+    "2026-12-27": 4,
     "2026-12-15": 3
   },
   "telegram_offset": 444748029,
@@ -2779,6 +2765,33 @@
         "facebook": {
           "id": "1216524617469848",
           "url": "https://www.facebook.com/reel/1216524617469848",
+          "status": "ready"
+        }
+      }
+    },
+    {
+      "t": "2027-01-01T13:04:36+00:00",
+      "event": "published",
+      "vid": "S0060_p2",
+      "res": {
+        "youtube": {
+          "id": "tmXYi5UbzWQ",
+          "url": "https://youtube.com/shorts/tmXYi5UbzWQ",
+          "privacy": "public",
+          "comment": true
+        },
+        "instagram": {
+          "id": "18126035179954601",
+          "url": "https://www.instagram.com/reel/Dhp3Tx2BBQT/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "facebook": {
+          "id": "2587776635063866",
+          "url": "https://www.facebook.com/reel/2587776635063866",
           "status": "ready"
         }
       }
