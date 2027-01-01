@@ -1241,12 +1241,12 @@
     {
       const w = 22, d = 56, h = 12, g = set("dungeon", 5400, [w, d, h]);
       const stone = M("#ffffff", { map: lib.tilesTex("#6f6a63", "#3e3a36", 110, 64, 512, [4, 3], 23, 0.2), r: 0.9 }), dark = M("#4a4540", { r: 0.95 }), wet = M("#2e2b28", { r: 0.2, m: 0.1 });
-      const floor = T.mesh(T.plane(w, d), M("#ffffff", { map: lib.tilesTex("#6a655e", "#35312d", 90, 90, 512, [5, 12], 29, 0.2), r: 0.85 }), 0, 0, 0, { cast: false }); floor.rotation.x = -Math.PI / 2; g.add(floor);
-      box(g, w, h, 1, stone, 0, h / 2, -d / 2, 0); for (const sx of [-1, 1]) box(g, 1, h, d, stone, sx * w / 2, h / 2, 0, 0);
+      const floor = T.mesh(T.plane(w, d + 50), M("#ffffff", { map: lib.tilesTex("#6a655e", "#35312d", 90, 90, 512, [5, 22], 29, 0.2), r: 0.85 }), 0, 0, 25, { cast: false }); floor.rotation.x = -Math.PI / 2; g.add(floor);
+      box(g, w, h, 1, stone, 0, h / 2, -d / 2, 0); for (const sx of [-1, 1]) box(g, 1, h, d + 50, stone, sx * w / 2, h / 2, 25, 0);   // the corridor runs on behind the camera
       // barrel vault: ribs of stone blocks over the corridor
       for (let k = 0; k < 8; k++) { const z = -d / 2 + 3 + k * 7; for (let i = 0; i <= 10; i++) { const a = Math.PI * i / 10, R = w / 2 - 0.4; const vb = box(g, 1.2, 0.8, 1.2, i % 2 ? dark : stone, Math.cos(a) * R, 7 + Math.sin(a) * (h - 7) * 0.9, z, 0.08); vb.rotation.z = a - Math.PI / 2; }
         for (const sx of [-1, 1]) { box(g, 1.4, 7, 1.4, stone, sx * (w / 2 - 0.9), 3.5, z, 0.08); box(g, 1.7, 0.5, 1.7, dark, sx * (w / 2 - 0.9), 0.25, z, 0.05); } }
-      const ceil = T.mesh(T.plane(w, d), M("#3a3632", { r: 1 }), 0, h - 0.5, 0, { cast: false }); ceil.rotation.x = Math.PI / 2; g.add(ceil);
+      const ceil = T.mesh(T.plane(w, d + 50), M("#3a3632", { r: 1 }), 0, h - 0.5, 25, { cast: false }); ceil.rotation.x = Math.PI / 2; g.add(ceil);
       // cells with iron bars on both sides
       const iron = M("#2d2a28", { m: 0.7, r: 0.45 });
       for (const sx of [-1, 1]) for (let k = 0; k < 3; k++) { const z = -d / 2 + 6.5 + k * 14, x = sx * (w / 2 - 3.2);
@@ -1308,7 +1308,7 @@
   });
   Object.assign(T.SKIES, {
     greathall: { sat: 1.12, top: "#8fb8e8", mid: "#c9dcf0", bot: "#f0e6d0", fog: "#e8dcc8", fogN: 80, fogF: 300, hemi: ["#fff0dc", "#8a6a50", 1.25], sun: ["#ffe6b8", 2.4], sunDir: [-0.9, 0.7, 0.2], fill: 0.55, exp: 1.08, stars: 0, moon: 0, win: 1, lamps: 1, clouds: 0 },
-    dungeon: { sat: 1.05, top: "#1a1c24", mid: "#24262e", bot: "#2e2a26", fog: "#2a2824", fogN: 30, fogF: 160, hemi: ["#c8d4ff", "#4a3a2a", 0.85], sun: ["#ffd8a8", 0.5], sunDir: [0.2, 0.9, 0.3], fill: 0.4, exp: 1.2, stars: 0, moon: 0, win: 0, lamps: 1, clouds: 0 },
+    dungeon: { sat: 1.05, top: "#1a1c24", mid: "#24262e", bot: "#2e2a26", fog: "#2a2824", fogN: 40, fogF: 180, hemi: ["#c8d4ff", "#6a5a48", 1.2], sun: ["#ffd8a8", 0.9], sunDir: [0.2, 0.9, 0.3], fill: 0.55, exp: 1.35, stars: 0, moon: 0, win: 0, lamps: 1, clouds: 0 },
     portalroom: { sat: 1.18, top: "#2a1f4a", mid: "#3a2e66", bot: "#4a3a70", fog: "#3a2e5a", fogN: 60, fogF: 240, hemi: ["#e8dcff", "#3a2a50", 1.05], sun: ["#e8d8ff", 1.2], sunDir: [0.1, 1, 0.2], fill: 0.5, exp: 1.12, stars: 0, moon: 0, win: 0, lamps: 1, clouds: 0 },
   });
 })();
@@ -1340,4 +1340,43 @@
       const gem = T.mesh(new THREE.OctahedronGeometry(0.14, 0), M("#ffffff", { e: acc, ei: 1.2 }), 0, 0.35, 0.18); s.add(gem); }
     s.scale.setScalar(o.big ? 1.2 : 0.85);
   };
+})();
+
+/* Pixel-art effect sheets (assets/fxsheets, rendered from pixelfx, MIT): T.FX.sheet(name, pos, age, {size, color, flip, op, add})
+   plays one as a billboard in the 3D scene: crisp pixels (nearest filter), anchored on its pivot (ground point or centre).
+   "pfx" effect for stories: {"type": "pfx", "name": "impacts/crit-hit", "on": "<who>|prop:<id>", "part": "body", "size": 1, "color"}. */
+(function () {
+  const T = window.TOWN, X = T.EXTRA; let IDX = null; const TEX = {}; const pool = []; let used = 0;
+  (T._preload = T._preload || []).push(async () => {
+    if (T.HEADLESS) return;
+    try { IDX = await (await fetch("assets/fxsheets/index.json")).json(); } catch (e) { IDX = {}; return; }
+    await Promise.all(Object.keys(IDX).map((k) => new Promise((res) => { const im = new Image(); im.onload = () => {
+      const tx = new THREE.Texture(im); tx.magFilter = THREE.NearestFilter; tx.minFilter = THREE.NearestFilter; tx.generateMipmaps = false; tx.colorSpace = THREE.SRGBColorSpace; tx.needsUpdate = true; TEX[k] = tx; res(); };
+      im.onerror = () => res(); im.src = "assets/fxsheets/" + k + ".png"; })));
+  });
+  T.onFrame((c, ph) => { if (ph === "pre") { used = 0; for (const s of pool) s.visible = false; } });
+  T.FX.sheetInfo = (name) => IDX && IDX[String(name).replace("/", "-")];
+  T.FX.sheet = (name, pos, age, o = {}) => {
+    const key = String(name).replace("/", "-"), m = IDX && IDX[key], tx0 = TEX[key]; if (!m || !tx0 || age < 0) return false;
+    let fr = Math.floor(age * m.fps * (o.speed || 1)); if (fr >= m.n) { if (!m.loop && !o.loop) return false; fr %= m.n; }
+    let sp = pool[used]; if (!sp) { sp = new THREE.Sprite(new THREE.SpriteMaterial({ transparent: true, depthWrite: false, toneMapped: false, fog: false })); sp.renderOrder = 20; T.scene.add(sp); pool.push(sp); }
+    used++;
+    const mat = sp.material; if (!mat.map || mat.map.source !== tx0.source) { mat.map = tx0.clone(); mat.map.needsUpdate = true; mat.needsUpdate = true; }
+    const rows = Math.ceil(m.n / m.cols), W = m.fs[0] * m.cols, H = m.fs[1] * rows, col = fr % m.cols, row = Math.floor(fr / m.cols);
+    mat.map.repeat.set((o.flip ? -1 : 1) * m.fs[0] / W, m.fs[1] / H); mat.map.offset.set((col + (o.flip ? 1 : 0)) * m.fs[0] / W, 1 - (row + 1) * m.fs[1] / H);
+    mat.blending = o.add ? THREE.AdditiveBlending : THREE.NormalBlending; mat.opacity = o.op ?? 1; mat.color.set(o.color || "#ffffff"); mat.depthTest = o.depthTest ?? false;
+    const px = (o.size || 1) * 0.09; sp.scale.set(m.fs[0] * px, m.fs[1] * px, 1);
+    const pv = o.center ? [0.5, 0.5] : [m.pivot[0] / m.fs[0], 1 - m.pivot[1] / m.fs[1]]; sp.center.set(o.flip ? 1 - pv[0] : pv[0], pv[1]);
+    sp.position.set(pos[0], pos[1], pos[2]); sp.visible = true; return true; };
+  X.fx.pfx = ({ t, f, tp }) => { const P = tp(f.on, f.part || "body", t); T.FX.sheet(f.name, P, t - f.t0, { size: f.size, color: f.color, flip: f.flip, add: f.add, center: f.center }); };
+  if (!X.FX_TYPES.includes("pfx")) X.FX_TYPES.push("pfx");
+})();
+
+/* sprite accents on sword cuts: a spark on every hit, a critical burst on a finisher, a parry flash on a block */
+(function () {
+  const T = window.TOWN, X = T.EXTRA, ob = X.fx.blade; if (!ob) return;
+  X.fx.blade = (a) => { ob(a); const { t, f, tp, s } = a, dt = t - f.t0; if (dt < 0 || dt > 1.4 || !T.FX.sheet || !f.to) return;
+    const B = tp(f.to, "body", t), A0 = tp(f.on, "body", t), flip = B[0] < A0[0], blocked = T.AUTO.curDo && s && T.AUTO.curDo(s, f.to, t) === "block";
+    T.FX.sheet(blocked ? "impacts/parry" : "impacts/hit-spark", B, dt, { size: 0.8, center: true, flip, add: true });
+    if (f.big && !blocked) T.FX.sheet("impacts/crit-hit", B, dt, { size: 0.9, center: true, flip }); };
 })();
