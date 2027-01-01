@@ -367,7 +367,8 @@
     },
     "S0061": {
       "published": [
-        1
+        1,
+        2
       ],
       "discarded": false
     }
@@ -398,47 +399,32 @@
       "impacts": null,
       "batch": "2027-01-01",
       "publish_at": "2027-01-02T10:00:00+00:00"
-    },
-    {
-      "vid": "S0061_p2",
-      "story": "S0061",
-      "part": 2,
-      "seed": 0,
-      "message_id": 509,
-      "title": "In this town, every laugh at you makes you taller (Part 2/3)",
-      "created": "2027-01-01T05:48:27+00:00",
-      "clean": true,
-      "thumb_t": 11.55,
-      "impacts": null,
-      "batch": "2027-01-01",
-      "publish_at": "2027-01-01T22:30:00+00:00",
-      "reminded": true
     }
   ],
   "produced": {
-    "2026-12-08": 2,
+    "2026-12-17": 3,
+    "2026-12-30": 4,
+    "2026-12-19": 4,
+    "2026-12-11": 3,
+    "2026-12-09": 4,
     "2026-12-15": 3,
+    "2026-12-20": 8,
+    "2026-12-23": 3,
+    "2026-12-13": 3,
+    "2026-12-08": 2,
+    "2026-12-22": 3,
+    "2026-12-14": 3,
+    "2026-12-27": 4,
+    "2026-12-24": 5,
+    "2026-12-10": 4,
+    "2026-12-16": 3,
     "2027-01-01": 4,
     "2026-12-25": 3,
     "2026-12-18": 3,
-    "2026-12-19": 4,
     "2026-12-28": 4,
-    "2026-12-22": 3,
-    "2026-12-17": 3,
     "2026-12-21": 3,
-    "2026-12-23": 3,
-    "2026-12-09": 4,
-    "2026-12-11": 3,
-    "2026-12-16": 3,
     "2026-12-31": 4,
-    "2026-12-20": 8,
-    "2026-12-27": 4,
-    "2026-12-13": 3,
-    "2026-12-24": 5,
-    "2026-12-30": 4,
     "2026-12-12": 3,
-    "2026-12-10": 4,
-    "2026-12-14": 3,
     "2026-12-29": 4
   },
   "telegram_offset": 444748029,
@@ -2812,6 +2798,33 @@
         "facebook": {
           "id": "1709308650667670",
           "url": "https://www.facebook.com/reel/1709308650667670",
+          "status": "ready"
+        }
+      }
+    },
+    {
+      "t": "2027-01-01T22:34:57+00:00",
+      "event": "published",
+      "vid": "S0061_p2",
+      "res": {
+        "youtube": {
+          "id": "1u_DvmuC-ag",
+          "url": "https://youtube.com/shorts/1u_DvmuC-ag",
+          "privacy": "public",
+          "comment_error": "youtube comment 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The specified video couldn't be found. Check the value of the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads#CommentThrea"
+        },
+        "instagram": {
+          "id": "17908837962375478",
+          "url": "https://www.instagram.com/reel/Dhq4lJRBh4T/",
+          "retried": [
+            "file: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+            "hosted: upload 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+          ],
+          "comment": true
+        },
+        "facebook": {
+          "id": "1896962964881577",
+          "url": "https://www.facebook.com/reel/1896962964881577",
           "status": "ready"
         }
       }
