@@ -1029,7 +1029,11 @@
   // what a floor is made of, from its colour
   const avgCache = new WeakMap();
   const texAvg = (tx) => { if (avgCache.has(tx)) return avgCache.get(tx); let c = null; try { const im = tx.image; const cv = T.canvas(8, 8), g = cv.getContext("2d"); g.drawImage(im, 0, 0, 8, 8); const d = g.getImageData(0, 0, 8, 8).data; let r = 0, gg = 0, b = 0; for (let i = 0; i < d.length; i += 4) { r += d[i]; gg += d[i + 1]; b += d[i + 2]; } c = new THREE.Color(r / 16320, gg / 16320, b / 16320); } catch (e) { c = null; } avgCache.set(tx, c); return c; };
-  const kindOf = (mat) => { if (!mat || !mat.color) return null; const c = mat.color.clone(); if (mat.map && mat.map.image) { const a = texAvg(mat.map); if (a) c.multiply(a); }
+  const pixCache = new WeakMap();   // the texture's colour where the ray landed (a floor texture can paint both a path and grass)
+  const texAt = (tx, uv) => { let P = pixCache.get(tx); if (P === undefined) { try { const cv = T.canvas(64, 64), g = cv.getContext("2d"); g.drawImage(tx.image, 0, 0, 64, 64); P = g.getImageData(0, 0, 64, 64).data; } catch (e) { P = null; } pixCache.set(tx, P); }
+    if (!P || !uv) return null; const u0 = uv.clone(); tx.updateMatrix(); u0.applyMatrix3(tx.matrix); let u = u0.x - Math.floor(u0.x), v = u0.y - Math.floor(u0.y); if (tx.flipY) v = 1 - v;
+    const i = (Math.min(63, Math.floor(v * 64)) * 64 + Math.min(63, Math.floor(u * 64))) * 4; return new THREE.Color(P[i] / 255, P[i + 1] / 255, P[i + 2] / 255); };
+  const kindOf = (mat, uv) => { if (!mat || !mat.color) return null; const c = mat.color.clone(); if (mat.map && mat.map.image) { const a = (uv && texAt(mat.map, uv)) || texAvg(mat.map); if (a) c.multiply(a); }
     const hsl = {}; c.getHSL(hsl); const h = hsl.h * 360, s = hsl.s, l = hsl.l;
     if (l > 0.82 && s < 0.25) return "snow";
     if (h > 65 && h < 190 && s > 0.15 && l > 0.08) return "grass";
@@ -1047,7 +1051,7 @@
     grass: ["#4f8f3a", "#5fa544", "#3f7a31", "#6bb04c", "#4a8a2e"], flower: ["#ffd23f", "#ff6b9a", "#ffffff", "#9b7bff", "#ff8a3d"], sand: ["#c9a66b", "#b8925a", "#d8bb82", "#a98850"],
     stone: ["#8b8780", "#9a968f", "#77736c", "#a7a39b"], moss: ["#4f6b3a", "#5d7d40", "#3f5a30"], dark: ["#2b2724", "#3a342f"], wood: ["#6b4a2e", "#5a3d25"], snow: ["#f4f8ff", "#e6eefa"], leaf: ["#b5651d", "#d4a017", "#8b4513", "#a0522d"] };
   const pick = (arr, r) => arr[Math.floor(r * arr.length) % arr.length];
-  const INDOOR = new Set(["hall", "library", "throne", "study", "royallib", "shopIn", "jewelIn", "classroom", "living", "office", "awakening"]);
+  const INDOOR = new Set(["greathall", "dungeon", "portalroom", "hall", "library", "throne", "study", "royallib", "shopIn", "jewelIn", "classroom", "living", "office", "awakening"]);
   function dress(shotKey, center, placeName) {
     const grp = new THREE.Group(); grp.userData.dress = 1; T.scene.add(grp);
     const R = 26, meshes = candidates(center, R + 4); if (!meshes.length) return grp;
@@ -1062,12 +1066,12 @@
     for (let i = 0; i < N; i++) { const a = rng() * 6.283, r = Math.sqrt(rng()) * R, x = center.x + Math.cos(a) * r, z = center.z + Math.sin(a) * r;
       rc.set(new THREE.Vector3(x, center.y + 40, z), new THREE.Vector3(0, -1, 0)); rc.far = 80; const hit = rc.intersectObjects(meshes, false)[0]; if (!hit || !hit.face) continue;
       tmpN.copy(hit.face.normal).transformDirection(hit.object.matrixWorld); if (tmpN.y < 0.85) continue;
-      const mat = Array.isArray(hit.object.material) ? hit.object.material[hit.face.materialIndex || 0] : hit.object.material; const k = kindOf(mat); if (!k) continue;
+      const mat = Array.isArray(hit.object.material) ? hit.object.material[hit.face.materialIndex || 0] : hit.object.material; const k = kindOf(mat, hit.uv); if (!k) continue;
       const p = hit.point.clone(); p.y += 0.005; const yaw = rng() * 6.283, u = rng();
       if (k === "grass") { if (u < 0.7) place("tuft", baseM("tuft", 0.8), p, tmpN, 0.7 + rng() * 0.8, yaw, pick(palette.grass, rng())); else if (u < 0.82) place("flower", baseM("flower", 0.6), p, tmpN, 0.8 + rng() * 0.6, yaw, pick(palette.flower, rng()));
         else if (u < 0.93) place("clover", baseM("clover", 0.8), p, tmpN, 1 + rng(), yaw, pick(palette.grass, rng())); else place("pebble", baseM("pebble", 0.9), p, tmpN, 0.6 + rng() * 0.9, yaw, pick(palette.stone, rng()), rng()); }
       else if (k === "sand") { if (u < 0.55) place("pebble", baseM("pebble", 0.9), p, tmpN, 0.5 + rng() * 0.8, yaw, pick(palette.stone, rng()), rng()); else if (u < 0.9) place("clump", baseM("clump", 0.95), p, tmpN, 0.6 + rng() * 0.8, yaw, pick(palette.sand, rng())); else place("tuft", baseM("tuft", 0.8), p, tmpN, 0.5 + rng() * 0.4, yaw, "#9a8a4a"); }
-      else if (k === "stone") { if (indoor && rng() < 0.55) continue;
+      else if (k === "stone") { if (indoor && rng() < 0.8) continue;
         if (u < 0.4) place("pebble", baseM("pebble", 0.9), p, tmpN, 0.5 + rng() * 0.8, yaw, pick(palette.stone, rng()), rng()); else if (u < 0.66) place("chip", baseM("chip", 0.9), p, tmpN, 0.7 + rng() * 0.8, yaw, pick(palette.stone, rng()));
         else if (indoor ? u < 0.9 : u < 0.8) { if (indoor) place("chip", baseM("chip", 0.9), p, tmpN, 0.5 + rng() * 0.5, yaw, pick(palette.stone, rng())); else place("moss", baseM("moss", 1), p, tmpN, 0.6 + rng() * 1.0, yaw, pick(palette.moss, rng())); } else place("crack", baseM("crack", 1), p, tmpN, 0.8 + rng() * 1.2, yaw, pick(palette.dark, rng())); }
       else if (k === "wood") { if (indoor && rng() < 0.6) continue;
@@ -1104,4 +1108,236 @@
     done.get(key).visible = true;
     if (moteG) { T.cam.getWorldDirection(fw); const base = T.cam.position.clone().addScaledVector(fw, 6); const t = c.T;
       for (const m of motes) { const k = m.userData.k; m.position.set(base.x + (T.hash(k, 1) - 0.5) * 9 + Math.sin(t * 0.3 + k) * 0.4, base.y + (T.hash(k, 2) - 0.5) * 7 + Math.sin(t * 0.21 + k * 2) * 0.5, base.z + (T.hash(k, 3) - 0.5) * 9 + Math.cos(t * 0.25 + k) * 0.4); m.rotation.set(t + k, t * 0.7, 0); } } });
+})();
+
+/* Batch 6 (showcase interiors): three castle/dungeon sets built like modern showcase builds: bevelled blocks, stone trims,
+   fluted pilasters, exposed beams, deep window reveals with stained glass and light shafts, warm torches and candles,
+   and lived-in clutter. greathall (X 5200): the castle dining hall. dungeon (X 5400): vaulted cells under the castle.
+   portalroom (X 5600): a round chamber around a great rune portal. */
+(function () {
+  const T = window.TOWN, X = T.EXTRA, M = (c, o) => T.mat(c, o), ADD = THREE.AdditiveBlending;
+  const box = (p, w, h, d, mat, x, y, z, r = 0.06) => { const m = T.mesh(r > 0 ? T.rbox(w, h, d, r, 2) : T.box(w, h, d), mat, x, y, z); p.add(m); return m; };
+  const cyl = (p, rt, rb, h, mat, x, y, z, s = 12) => { const m = T.mesh(T.cyl(rt, rb, h, s), mat, x, y, z); p.add(m); return m; };
+  function set(name, Xpos, size) { const g = T.group(T.scene, Xpos, 0, 0); T.reg(g); g.userData.size = size; g.userData.furniture = []; T.WORLD.rooms[name] = g; return g; }
+  const solid = (g, o) => { g.updateMatrixWorld(true); g.userData.furniture.push(new THREE.Box3().setFromObject(o)); return o; };
+  const glowTex = (() => { const c = T.canvas(128, 128), g = c.getContext("2d"), r = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+    r.addColorStop(0, "rgba(255,255,255,1)"); r.addColorStop(0.35, "rgba(255,255,255,0.4)"); r.addColorStop(1, "rgba(255,255,255,0)"); g.fillStyle = r; g.fillRect(0, 0, 128, 128); return T.tex(c); })();
+  const glow = (p, col, x, y, z, s, op = 1) => { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex, color: col, blending: ADD, depthWrite: false, transparent: true, opacity: op })); sp.position.set(x, y, z); sp.scale.set(s, s, 1); p.add(sp); return sp; };
+  const shaftTex = (() => { const c = T.canvas(64, 256), g = c.getContext("2d"), gr = g.createLinearGradient(0, 0, 0, 256);
+    gr.addColorStop(0, "rgba(255,255,255,0.9)"); gr.addColorStop(0.6, "rgba(255,255,255,0.35)"); gr.addColorStop(1, "rgba(255,255,255,0)"); g.fillStyle = gr; g.fillRect(0, 0, 64, 256);
+    const sg = g.createLinearGradient(0, 0, 64, 0); sg.addColorStop(0, "rgba(0,0,0,1)"); sg.addColorStop(0.2, "rgba(0,0,0,0)"); sg.addColorStop(0.8, "rgba(0,0,0,0)"); sg.addColorStop(1, "rgba(0,0,0,1)");
+    g.globalCompositeOperation = "destination-out"; g.fillStyle = sg; g.fillRect(0, 0, 64, 256); return T.tex(c); })();
+  // a beam of light from a window: a long soft quad, crossed with a second one so it reads from any side
+  const shaft = (p, from, to, w, col, op = 0.22) => { const a = new THREE.Vector3(...from), b = new THREE.Vector3(...to), d = b.clone().sub(a), L = d.length();
+    const mat = new THREE.MeshBasicMaterial({ map: shaftTex, color: col, transparent: true, opacity: op, blending: ADD, depthWrite: false, side: THREE.DoubleSide, fog: false });
+    const gg = T.group(p, 0, 0, 0); gg.position.copy(a).addScaledVector(d, 0.5); gg.quaternion.setFromUnitVectors(new THREE.Vector3(0, -1, 0), d.normalize());
+    for (const ry of [0, Math.PI / 2]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, L), mat); m.rotation.y = ry; gg.add(m); } return gg; };
+  // a torch with an animated flame; real light only when light = true (lights are expensive)
+  const flames = [];
+  const flame = (p, x, y, z, s = 1, light = false, col = "#ffb347") => { const fg = T.group(p, x, y, z);
+    const inner = T.mesh(new THREE.OctahedronGeometry(0.16 * s, 0), M("#fff2c0", { e: "#ffe08a", ei: 4 }), 0, 0.12 * s, 0); fg.add(inner);
+    const outer = T.mesh(new THREE.OctahedronGeometry(0.26 * s, 0), new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: 0.75, blending: ADD, depthWrite: false }), 0, 0.2 * s, 0); fg.add(outer);
+    glow(fg, col, 0, 0.25 * s, 0, 2.2 * s, 0.9); let l = null; if (light) { l = new THREE.PointLight(col, 18 * s, 14 * s, 1.6); l.position.set(0, 0.4 * s, 0); fg.add(l); }
+    flames.push([inner, outer, l, flames.length, s]); return fg; };
+  const sconce = (p, x, y, z, ry, light) => { const sg = T.group(p, x, y, z); sg.rotation.y = ry; const iron = M("#2b2622", { m: 0.6, r: 0.5 });
+    box(sg, 0.3, 0.6, 0.12, iron, 0, 0, 0, 0.02); box(sg, 0.1, 0.1, 0.7, iron, 0, -0.1, 0.35, 0.02); box(sg, 0.1, 0.5, 0.1, iron, 0, 0.12, 0.68, 0.02);
+    cyl(sg, 0.22, 0.14, 0.3, iron, 0, 0.45, 0.68, 8); for (const a of [0, 1.57, 3.14, 4.71]) box(sg, 0.04, 0.3, 0.04, iron, Math.cos(a) * 0.2, 0.62, 0.68 + Math.sin(a) * 0.2, 0);
+    flame(sg, 0, 0.62, 0.68, 1.1, light); return sg; };
+  const candle = (p, x, y, z, h = 0.45, light = false) => { cyl(p, 0.07, 0.08, h, M("#f4ecd8", { r: 0.7 }), x, y + h / 2, z, 8); flame(p, x, y + h + 0.02, z, 0.35, light); };
+  T.onFrame((c, ph) => { if (ph !== "post") return; const t = c.T || 0;
+    for (const [a, b, l, k, s] of flames) { const f = 1 + 0.18 * Math.sin(t * 13 + k * 1.7) + 0.1 * Math.sin(t * 23 + k); a.scale.set(1, f * 1.4, 1); b.scale.set(1 / f, f * 1.6, 1 / f); b.rotation.y = t * 2 + k; if (l) l.intensity = 18 * s * (0.85 + 0.15 * f); } });
+  // fluted pilaster / column: core + shallow grooves + base and capital
+  const pilaster = (p, x, z, h, ry, stone, dark) => { const pg = T.group(p, x, 0, z); pg.rotation.y = ry;
+    box(pg, 1.6, 0.6, 0.9, stone, 0, 0.3, 0, 0.05); box(pg, 1.4, 0.3, 0.8, dark, 0, 0.75, 0, 0.04);
+    box(pg, 1.1, h - 2.2, 0.6, stone, 0, h / 2, 0, 0.04); for (const gx of [-0.3, 0, 0.3]) box(pg, 0.1, h - 2.6, 0.08, dark, gx, h / 2, 0.31, 0);
+    box(pg, 1.5, 0.35, 0.85, dark, 0, h - 0.95, 0, 0.04); box(pg, 1.7, 0.45, 0.95, stone, 0, h - 0.55, 0, 0.05); return pg; };
+  const column = (p, x, z, h, r, stone, dark) => { const cg = T.group(p, x, 0, z);
+    box(cg, r * 2.6, 0.5, r * 2.6, stone, 0, 0.25, 0, 0.05); cyl(cg, r * 1.15, r * 1.2, 0.4, dark, 0, 0.7, 0, 16);
+    cyl(cg, r, r, h - 2, stone, 0, h / 2, 0, 16); for (let k = 0; k < 12; k++) { const a = k / 12 * 6.283; box(cg, 0.08, h - 2.4, 0.08, dark, Math.cos(a) * r * 0.98, h / 2, Math.sin(a) * r * 0.98, 0); }
+    cyl(cg, r * 1.25, r * 1.05, 0.5, dark, 0, h - 0.75, 0, 16); box(cg, r * 2.8, 0.45, r * 2.8, stone, 0, h - 0.25, 0, 0.05); return cg; };
+  // arched stone window in a wall facing +z (local): jambs, sill, voussoirs, stained glass, lead cames
+  const glassTex = (cols, seed) => { const c = T.canvas(128, 256), x = c.getContext("2d"), r = T.rng(seed);
+    for (let i = 0; i < 4; i++) for (let j = 0; j < 8; j++) { x.fillStyle = cols[Math.floor(r() * cols.length)]; x.fillRect(i * 32, j * 32, 32, 32); }
+    x.fillStyle = "#ffe27a"; x.beginPath(); x.arc(64, 70, 22, 0, 7); x.fill(); x.strokeStyle = "#1a1420"; x.lineWidth = 4;
+    for (let i = 0; i <= 4; i++) { x.beginPath(); x.moveTo(i * 32, 0); x.lineTo(i * 32, 256); x.stroke(); } for (let j = 0; j <= 8; j++) { x.beginPath(); x.moveTo(0, j * 32); x.lineTo(128, j * 32); x.stroke(); }
+    x.beginPath(); x.arc(64, 70, 22, 0, 7); x.stroke(); return T.tex(c); };
+  const archWindow = (p, x, y, z, ry, w, h, stone, dark, gtex) => { const wg = T.group(p, x, y, z); wg.rotation.y = ry; const r = w / 2;
+    box(wg, w + 1.2, 0.35, 0.9, stone, 0, -0.15, 0.2, 0.05); box(wg, w + 0.9, 0.2, 0.7, dark, 0, -0.42, 0.15, 0.03);   // sill
+    for (const sx of [-1, 1]) { for (let k = 0; k < 4; k++) box(wg, 0.6, h / 4 - 0.06, 0.8, k % 2 ? dark : stone, sx * (r + 0.3), (k + 0.5) * h / 4, 0.1, 0.05); }   // jamb blocks
+    for (let k = 0; k <= 8; k++) { const a = Math.PI * k / 8; const vb = box(wg, 0.62, 0.5, 0.8, k % 2 ? dark : stone, Math.cos(a) * (r + 0.3), h + Math.sin(a) * (r + 0.3), 0.1, 0.05); vb.rotation.z = a - Math.PI / 2; }   // voussoirs
+    const gm = M("#ffffff", { map: gtex, e: "#ffffff", ei: 1.25, r: 0.2 });
+    const pane = T.mesh(T.plane(w, h), gm, 0, h / 2, -0.15, { cast: false }); wg.add(pane);
+    const top = T.mesh(new THREE.CircleGeometry(r, 20, 0, Math.PI), gm, 0, h, -0.15, { cast: false }); wg.add(top);
+    box(wg, 0.08, h + r, 0.08, M("#2a2420", { m: 0.5 }), 0, (h + r) / 2, -0.1, 0); box(wg, w, 0.08, 0.08, M("#2a2420", { m: 0.5 }), 0, h * 0.55, -0.1, 0);
+    return wg; };
+  const banner = (p, x, y, z, ry, col, acc) => { const bg = T.group(p, x, y, z); bg.rotation.y = ry; const c = T.canvas(128, 256), g = c.getContext("2d");
+    g.fillStyle = col; g.fillRect(0, 0, 128, 256); g.fillStyle = acc; g.fillRect(0, 0, 128, 14); g.fillRect(0, 0, 10, 256); g.fillRect(118, 0, 10, 256);
+    g.beginPath(); g.moveTo(34, 70); g.lineTo(94, 70); g.lineTo(94, 130); g.lineTo(64, 160); g.lineTo(34, 130); g.closePath(); g.fill();
+    g.fillStyle = col; g.beginPath(); g.moveTo(64, 85); g.lineTo(80, 110); g.lineTo(64, 140); g.lineTo(48, 110); g.closePath(); g.fill();
+    const cm = T.mesh(T.plane(1.6, 3.2), M("#ffffff", { map: T.tex(c), r: 0.9, side: THREE.DoubleSide }), 0, -1.7, 0.02, { cast: false }); bg.add(cm);
+    for (const sx of [-1, 0, 1]) { const tip = T.mesh(new THREE.ConeGeometry(0.28, 0.5, 4), M(col, { r: 0.9 }), sx * 0.53, -3.5, 0.02); tip.rotation.z = Math.PI; tip.rotation.y = Math.PI / 4; bg.add(tip); }
+    box(bg, 2.0, 0.12, 0.12, M("#c9a227", { m: 0.7, r: 0.35 }), 0, 0, 0.05, 0.02); for (const sx of [-1, 1]) cyl(bg, 0.1, 0.1, 0.1, M("#c9a227", { m: 0.7, r: 0.35 }), sx * 1.05, 0, 0.05, 8); return bg; };
+  const books = (p, x, y, z, n, ry = 0) => { const bg = T.group(p, x, y, z); bg.rotation.y = ry; const cols = ["#7a1f1f", "#1f3f7a", "#2e6b3a", "#6b4a1f", "#4a2e6b"];
+    let yy = 0; for (let k = 0; k < n; k++) { const h = 0.12 + (k % 3) * 0.03; const b = box(bg, 0.7 - (k % 2) * 0.1, h, 0.5, M(cols[k % cols.length], { r: 0.8 }), (k % 2) * 0.05, yy + h / 2, 0, 0.02); b.rotation.y = (k % 3 - 1) * 0.15; yy += h; } return bg; };
+  const barrel = (p, x, z, s = 1) => { const bg = T.group(p, x, 0, z); bg.scale.setScalar(s); const wood = M("#7a5230", { r: 0.8 }), iron = M("#3a3430", { m: 0.6, r: 0.5 });
+    for (let k = 0; k < 10; k++) { const a = k / 10 * 6.283; const st = box(bg, 0.34, 1.6, 0.12, wood, Math.cos(a) * 0.55, 0.8, Math.sin(a) * 0.55, 0.02); st.rotation.y = -a + Math.PI / 2; }
+    cyl(bg, 0.55, 0.55, 0.05, wood, 0, 1.58, 0, 12); for (const y of [0.25, 1.35]) { const rg = T.mesh(new THREE.TorusGeometry(0.6, 0.04, 4, 16), iron, 0, y, 0); rg.rotation.x = Math.PI / 2; bg.add(rg); } return bg; };
+  const crate = (p, x, y, z, s = 1, ry = 0) => { const cg = T.group(p, x, y, z); cg.rotation.y = ry; cg.scale.setScalar(s); const w1 = M("#8a6238", { r: 0.85 }), w2 = M("#6b4a2a", { r: 0.85 });
+    box(cg, 1.2, 1.2, 1.2, w1, 0, 0.6, 0, 0.03); for (const sx of [-1, 1]) for (const sz of [-1, 1]) box(cg, 0.14, 1.24, 0.14, w2, sx * 0.55, 0.6, sz * 0.55, 0.02);
+    for (const sy of [0.08, 1.12]) { box(cg, 1.24, 0.14, 0.14, w2, 0, sy, 0.55, 0.02); box(cg, 1.24, 0.14, 0.14, w2, 0, sy, -0.55, 0.02); } const dg = box(cg, 1.5, 0.12, 0.05, w2, 0, 0.6, 0.62, 0.02); dg.rotation.z = 0.8; return cg; };
+
+  T.onBoot(() => {
+    const lib = T.texLib;
+    // ============================================================ GREAT DINING HALL (X 5200)
+    {
+      const w = 34, d = 56, h = 16, g = set("greathall", 5200, [w, d, h]);
+      const stone = M("#ffffff", { map: lib.tilesTex("#d9d4cc", "#a8a298", 128, 128, 512, [1, 1], 5, 0.06), r: 0.85 }), dark = M("#a9a39a", { r: 0.9 });
+      const floor = T.mesh(T.plane(w, d), M("#ffffff", { map: lib.tilesTex("#dcd8d0", "#9d978d", 170, 110, 512, [5, 8], 21, 0.09), r: 0.8 }), 0, 0, 0, { cast: false }); floor.rotation.x = -Math.PI / 2; g.add(floor);
+      const brick = M("#ffffff", { map: lib.tilesTex("#c67a4a", "#8e5232", 96, 44, 512, [4, 3], 17, 0.16), r: 0.85 });
+      box(g, w, h, 1, brick, 0, h / 2, -d / 2, 0); for (const sx of [-1, 1]) box(g, 1, h, d, brick, sx * w / 2, h / 2, 0, 0);
+      // trims: plinth and cornice all round
+      for (const sx of [-1, 1]) { box(g, 0.5, 1.0, d, dark, sx * (w / 2 - 0.7), 0.5, 0, 0.04); box(g, 0.7, 0.6, d, stone, sx * (w / 2 - 0.8), h - 1.4, 0, 0.05); }
+      box(g, w, 1.0, 0.5, dark, 0, 0.5, -d / 2 + 0.7, 0.04); box(g, w, 0.6, 0.7, stone, 0, h - 1.4, -d / 2 + 0.8, 0.05);
+      // ceiling with exposed beams and corbels
+      const wood = M("#6b4526", { r: 0.75 }), woodD = M("#4e321c", { r: 0.8 });
+      const ceil = T.mesh(T.plane(w, d), M("#e8e0d0", { r: 0.95 }), 0, h, 0, { cast: false }); ceil.rotation.x = Math.PI / 2; g.add(ceil);
+      for (let k = 0; k < 9; k++) { const z = -d / 2 + 3 + k * 6.2; box(g, w - 1, 0.9, 0.9, wood, 0, h - 0.55, z, 0.08); for (const sx of [-1, 1]) { box(g, 0.9, 1.6, 1.0, woodD, sx * (w / 2 - 1.1), h - 1.6, z, 0.06); const br = box(g, 0.35, 2.4, 0.5, woodD, sx * (w / 2 - 2.1), h - 2.0, z, 0.03); br.rotation.z = sx * 0.7; } }
+      for (const sx of [-1, 0, 1]) box(g, 0.7, 0.6, d - 1, woodD, sx * 7, h - 1.25, 0, 0.05);
+      // pilasters between the windows, arched windows with light shafts, sconces
+      const gcols = ["#3f7fd6", "#c23b3b", "#e8b830", "#3aa065", "#8a4fc4", "#5cb8e6"];
+      for (let k = 0; k < 4; k++) { const z = -d / 2 + 9 + k * 11;
+        pilaster(g, -w / 2 + 0.9, z - 5.5, h - 1, Math.PI / 2, stone, dark); pilaster(g, w / 2 - 0.9, z - 5.5, h - 1, -Math.PI / 2, stone, dark);
+        archWindow(g, -w / 2 + 0.6, 3.2, z, Math.PI / 2, 3.0, 5.5, stone, dark, glassTex(gcols, 11 + k));
+        shaft(g, [-w / 2 + 1, 7.5, z], [-w / 2 + 11, 0, z + 3], 3.2, "#ffe2a8", 0.2);
+        sconce(g, w / 2 - 0.6, 5.2, z, -Math.PI / 2, k % 2 === 0); sconce(g, -w / 2 + 0.6, 5.2, z - 5.5 + 0.0, Math.PI / 2, false); }
+      banner(g, 0, 11.5, -d / 2 + 0.7, 0, "#8e1c22", "#e2b33c"); banner(g, -8, 11.5, -d / 2 + 0.7, 0, "#1f3f8e", "#e2b33c"); banner(g, 8, 11.5, -d / 2 + 0.7, 0, "#1f3f8e", "#e2b33c");
+      // fireplace on the back wall
+      { const fp = T.group(g, 0, 0, -d / 2 + 0.6); box(fp, 7, 0.6, 2.2, dark, 0, 0.3, 1.0, 0.05); for (const sx of [-1, 1]) { box(fp, 1.2, 4.2, 1.6, stone, sx * 3.0, 2.7, 0.8, 0.06); box(fp, 1.0, 0.5, 1.4, dark, sx * 3.0, 0.85, 0.8, 0.05); }
+        box(fp, 8, 1.0, 2.0, stone, 0, 5.2, 0.9, 0.08); box(fp, 8.6, 0.4, 2.3, dark, 0, 5.85, 1.0, 0.05); box(fp, 4.8, 3.6, 0.4, M("#1a1410", { r: 1 }), 0, 2.4, 0.2, 0);
+        for (let k = 0; k < 3; k++) { const lg = box(fp, 2.4, 0.35, 0.35, woodD, (k - 1) * 0.3, 0.8 + k * 0.25, 1.0, 0.04); lg.rotation.y = (k - 1) * 0.6; }
+        flame(fp, -0.5, 1.0, 1.0, 2.2, true, "#ff9a3c"); flame(fp, 0.5, 1.0, 1.1, 1.8, false, "#ffb347"); }
+      // long tables with benches, plates, goblets, candles
+      const gold = M("#d9a93a", { m: 0.85, r: 0.3 }), plateM = M("#e0c070", { m: 0.7, r: 0.35 });
+      for (const tx of [-7.5, 7.5]) for (const tz of [-9, 7]) { const tg = T.group(g, tx, 0, tz);
+        solid(g, box(tg, 3.2, 0.25, 12, wood, 0, 2.3, 0, 0.06)); box(tg, 3.0, 0.1, 11.8, woodD, 0, 2.13, 0, 0.02);
+        for (const sz of [-5, 0, 5]) for (const sx of [-1, 1]) box(tg, 0.35, 2.1, 0.35, woodD, sx * 1.2, 1.05, sz, 0.04);
+        box(tg, 0.2, 0.2, 10.5, woodD, 0, 0.5, 0, 0.02);
+        for (const sx of [-1, 1]) { box(tg, 1.0, 0.18, 11, wood, sx * 2.6, 1.3, 0, 0.05); for (const sz of [-4.5, 0, 4.5]) box(tg, 0.2, 1.2, 0.8, woodD, sx * 2.6, 0.6, sz, 0.03); }
+        for (let k = 0; k < 5; k++) for (const sx of [-1, 1]) { const pz = -4.6 + k * 2.3;
+          cyl(tg, 0.42, 0.38, 0.05, plateM, sx * 0.9, 2.45, pz, 14); const gx = sx * 0.9 + sx * -0.55, gz = pz + 0.6;
+          cyl(tg, 0.08, 0.16, 0.1, gold, gx, 2.48, gz, 8); cyl(tg, 0.04, 0.04, 0.3, gold, gx, 2.68, gz, 6); cyl(tg, 0.2, 0.1, 0.3, gold, gx, 2.98, gz, 10); }
+        for (const cz of [-3.5, 0, 3.5]) { cyl(tg, 0.22, 0.28, 0.12, gold, 0, 2.48, cz, 10); candle(tg, 0, 2.54, cz, 0.55, cz === 0 && tx < 0); }
+        box(tg, 0.9, 0.3, 0.5, M("#b07a3a", { r: 0.8 }), 0.3, 2.55, -1.6, 0.12); const sc = box(tg, 0.9, 0.06, 0.7, M("#efe3c2", { r: 0.9 }), -0.4, 2.46, 2.0, 0.02); sc.rotation.y = 0.3; }
+      // rug with fringe down the aisle, clutter
+      const rug = T.mesh(T.plane(4.4, 30), M("#8e1c22", { r: 0.95 }), 0, 0.02, -1, { cast: false }); rug.rotation.x = -Math.PI / 2; g.add(rug);
+      for (const sx of [-1, 1]) { const bd = T.mesh(T.plane(0.35, 30), M("#e2b33c", { r: 0.9 }), sx * 1.85, 0.025, -1, { cast: false }); bd.rotation.x = -Math.PI / 2; g.add(bd); }
+      for (const ez of [-16, 14]) for (let k = 0; k < 18; k++) box(g, 0.06, 0.03, 0.35, M("#e8d8a8", { r: 1 }), -2.1 + k * 0.25, 0.02, ez + (ez < 0 ? -0.15 : 0.15), 0);
+      barrel(g, w / 2 - 2.2, -d / 2 + 3, 1); barrel(g, w / 2 - 3.6, -d / 2 + 2.6, 0.9); crate(g, -w / 2 + 2.4, 0, -d / 2 + 2.6, 1.1, 0.3); crate(g, -w / 2 + 2.3, 1.32, -d / 2 + 2.7, 0.8, -0.2);
+      books(g, -w / 2 + 4.2, 0, -d / 2 + 2.4, 6, 0.4);
+      for (let k = 0; k < 6; k++) { const pl = box(g, 1.4 - k * 0.1, 0.1, 0.35, woodD, -10 + k * 4, 0.05, 14 + (k % 3) * 2, 0.02); pl.rotation.y = k * 1.1; }
+      g.updateMatrixWorld(true);
+    }
+    // ============================================================ DUNGEON (X 5400)
+    {
+      const w = 22, d = 56, h = 12, g = set("dungeon", 5400, [w, d, h]);
+      const stone = M("#ffffff", { map: lib.tilesTex("#6f6a63", "#3e3a36", 110, 64, 512, [4, 3], 23, 0.2), r: 0.9 }), dark = M("#4a4540", { r: 0.95 }), wet = M("#2e2b28", { r: 0.2, m: 0.1 });
+      const floor = T.mesh(T.plane(w, d), M("#ffffff", { map: lib.tilesTex("#6a655e", "#35312d", 90, 90, 512, [5, 12], 29, 0.2), r: 0.85 }), 0, 0, 0, { cast: false }); floor.rotation.x = -Math.PI / 2; g.add(floor);
+      box(g, w, h, 1, stone, 0, h / 2, -d / 2, 0); for (const sx of [-1, 1]) box(g, 1, h, d, stone, sx * w / 2, h / 2, 0, 0);
+      // barrel vault: ribs of stone blocks over the corridor
+      for (let k = 0; k < 8; k++) { const z = -d / 2 + 3 + k * 7; for (let i = 0; i <= 10; i++) { const a = Math.PI * i / 10, R = w / 2 - 0.4; const vb = box(g, 1.2, 0.8, 1.2, i % 2 ? dark : stone, Math.cos(a) * R, 7 + Math.sin(a) * (h - 7) * 0.9, z, 0.08); vb.rotation.z = a - Math.PI / 2; }
+        for (const sx of [-1, 1]) { box(g, 1.4, 7, 1.4, stone, sx * (w / 2 - 0.9), 3.5, z, 0.08); box(g, 1.7, 0.5, 1.7, dark, sx * (w / 2 - 0.9), 0.25, z, 0.05); } }
+      const ceil = T.mesh(T.plane(w, d), M("#3a3632", { r: 1 }), 0, h - 0.5, 0, { cast: false }); ceil.rotation.x = Math.PI / 2; g.add(ceil);
+      // cells with iron bars on both sides
+      const iron = M("#2d2a28", { m: 0.7, r: 0.45 });
+      for (const sx of [-1, 1]) for (let k = 0; k < 3; k++) { const z = -d / 2 + 6.5 + k * 14, x = sx * (w / 2 - 3.2);
+        for (let b = 0; b < 9; b++) cyl(g, 0.07, 0.07, 6.2, iron, x, 3.1, z - 2.4 + b * 0.6, 6); box(g, 0.18, 0.2, 5.4, iron, x, 6.1, z, 0.02); box(g, 0.18, 0.2, 5.4, iron, x, 0.2, z, 0.02); box(g, 0.18, 0.2, 5.4, iron, x, 3.2, z, 0.02);
+        box(g, 0.3, 0.5, 0.25, M("#6b5a2a", { m: 0.8, r: 0.35 }), x + sx * -0.15, 3.3, z + 1.2, 0.03);   // lock
+        const st = box(g, 2.2, 0.35, 1.6, M("#a8924a", { r: 1 }), sx * (w / 2 - 1.5), 0.18, z - 1.5, 0.1); st.rotation.y = 0.4;   // straw
+        for (let c = 0; c < 2; c++) { const chg = T.group(g, sx * (w / 2 - 0.7), 5.5, z + c * 1.6); for (let L = 0; L < 7; L++) { const lk = T.mesh(new THREE.TorusGeometry(0.12, 0.035, 4, 8), iron, 0, -L * 0.2, 0); lk.rotation.y = L % 2 ? Math.PI / 2 : 0; chg.add(lk); }
+          box(chg, 0.35, 0.2, 0.35, iron, 0, -1.5, 0, 0.04); } }
+      // torches (some lit), puddles, barrels, crates, rubble, moss
+      for (let k = 0; k < 8; k++) { const z = -d / 2 + 3 + k * 7; sconce(g, (k % 2 ? 1 : -1) * (w / 2 - 1.7), 4.6, z + 1.0, k % 2 ? -Math.PI / 2 : Math.PI / 2, k % 2 === 0 && k < 7); }
+      for (const [x, z, s] of [[-2, -6, 3], [2.5, 4, 2], [-1, 14, 2.6], [1.5, -18, 2]]) { const pd = T.mesh(new THREE.CircleGeometry(s, 10), wet, x, 0.015, z, { cast: false }); pd.rotation.x = -Math.PI / 2; pd.scale.y = 0.6; g.add(pd); }
+      barrel(g, -w / 2 + 2.2, d / 2 - 6, 1); barrel(g, -w / 2 + 3.5, d / 2 - 5, 0.85); crate(g, w / 2 - 2.5, 0, d / 2 - 5, 1.2, 0.4); crate(g, w / 2 - 2.4, 1.45, d / 2 - 5.1, 0.8, -0.3);
+      const rr = T.rng(77); for (let k = 0; k < 40; k++) { const rk = T.mesh(new THREE.DodecahedronGeometry(0.15 + rr() * 0.35, 0), k % 3 ? dark : stone, (rr() - 0.5) * (w - 4), 0.1, (rr() - 0.5) * (d - 6)); rk.rotation.set(rr() * 3, rr() * 3, 0); g.add(rk); }
+      // the heavy door at the far end with iron straps and a glowing rune above
+      { const dg = T.group(g, 0, 0, -d / 2 + 0.6); box(dg, 5, 7, 0.5, M("#4e321c", { r: 0.85 }), 0, 3.5, 0.2, 0.05); for (const y of [1.2, 3.5, 5.8]) box(dg, 5.2, 0.35, 0.2, iron, 0, y, 0.5, 0.03);
+        for (let i = 0; i <= 8; i++) { const a = Math.PI * i / 8; const vb = box(dg, 0.9, 0.7, 1.0, i % 2 ? dark : stone, Math.cos(a) * 3.3, 7 + Math.sin(a) * 2.0, 0.3, 0.05); vb.rotation.z = a - Math.PI / 2; }
+        for (const sx of [-1, 1]) for (let k = 0; k < 5; k++) box(dg, 0.9, 1.35, 1.0, k % 2 ? dark : stone, sx * 3.0, 0.7 + k * 1.4, 0.3, 0.05);
+        box(dg, 0.6, 0.6, 0.1, M("#000", { e: "#7cf3ff", ei: 3 }), 0, 9.6, 0.82, 0.02); glow(dg, "#7cf3ff", 0, 9.6, 1.0, 2.5); }
+      const cold = new THREE.PointLight("#7fa8ff", 14, 40, 1.4); cold.position.set(0, 9, 0); g.add(cold);
+      g.updateMatrixWorld(true);
+    }
+    // ============================================================ PORTAL CHAMBER (X 5600)
+    {
+      const R = 25, h = 22, g = set("portalroom", 5600, [R * 2, R * 2, h]);
+      const stone = M("#ffffff", { map: lib.tilesTex("#c9c3d6", "#8a839c", 128, 70, 512, [2, 2], 31, 0.1), r: 0.8 }), dark = M("#7a7390", { r: 0.85 }), gold = M("#d9a93a", { m: 0.8, r: 0.3 });
+      const floor = T.mesh(new THREE.CircleGeometry(R + 2, 48), M("#ffffff", { map: lib.tilesTex("#b8b2c8", "#6e6884", 128, 128, 512, [8, 8], 37, 0.08), r: 0.6 }), 0, 0, 0, { cast: false }); floor.rotation.x = -Math.PI / 2; g.add(floor);
+      // round wall of blocks with fluted columns in front of it
+      const segs = 40; for (let k = 0; k < segs; k++) { const a = k / segs * 6.283; const wb = box(g, 2 * Math.PI * R / segs + 0.05, h, 1.2, stone, Math.sin(a) * (R + 0.6), h / 2, Math.cos(a) * (R + 0.6), 0); wb.rotation.y = a; }
+      for (let k = 0; k < 14; k++) { const a = (k + 0.5) / 14 * 6.283; if (Math.abs(Math.cos(a) + 1) < 0.25) continue; column(g, Math.sin(a) * (R - 1.6), Math.cos(a) * (R - 1.6), h - 2, 0.7, stone, dark);
+        flame(g, Math.sin(a) * (R - 3.2), 2.6, Math.cos(a) * (R - 3.2), 1.6, k % 3 === 0, "#b07bff");
+        const br = T.group(g, Math.sin(a) * (R - 3.2), 0, Math.cos(a) * (R - 3.2)); cyl(br, 0.15, 0.3, 1.6, M("#2b2622", { m: 0.6, r: 0.5 }), 0, 0.8, 0, 8); cyl(br, 0.7, 0.3, 0.6, gold, 0, 1.9, 0, 10); }
+      const ring = T.mesh(new THREE.TorusGeometry(R - 1, 0.5, 6, 48), dark, 0, h - 2.5, 0); ring.rotation.x = Math.PI / 2; g.add(ring);
+      // stepped dais with a glowing rune ring
+      for (let s = 0; s < 3; s++) { const st = cyl(g, 7.5 - s * 1.4, 7.8 - s * 1.4, 0.4, s % 2 ? dark : stone, 0, 0.2 + s * 0.4, -4, 40); solid(g, st); }
+      const rc = T.canvas(512, 512), x = rc.getContext("2d"); x.translate(256, 256); x.strokeStyle = "#fff"; x.fillStyle = "#fff";
+      for (const [r0, lw] of [[240, 8], [225, 3], [160, 5], [100, 3]]) { x.lineWidth = lw; x.beginPath(); x.arc(0, 0, r0, 0, 7); x.stroke(); }
+      x.font = "bold 28px serif"; x.textAlign = "center"; const G = "ᚠᚢᚦᚨᚱᚲᚷᚹᚺᚾᛁᛃᛇᛈᛉᛊᛏᛒᛖᛗᛚᛜᛞᛟ"; for (let k = 0; k < 24; k++) { x.save(); x.rotate(k / 24 * 6.283); x.fillText(G[k], 0, -186); x.restore(); }
+      x.lineWidth = 4; x.beginPath(); for (let k = 0; k <= 6; k++) { const a = k / 6 * 6.283; x[k ? "lineTo" : "moveTo"](Math.cos(a) * 160, Math.sin(a) * 160); } x.stroke();
+      const rune = T.mesh(T.plane(12, 12), new THREE.MeshBasicMaterial({ map: T.tex(rc), color: "#b48cff", transparent: true, blending: ADD, depthWrite: false }), 0, 1.23, -4, { cast: false }); rune.rotation.x = -Math.PI / 2; g.add(rune);
+      // the portal: a great arch of voussoirs with gold keystone, a swirling energy disc, floating crystals
+      const pg = T.group(g, 0, 1.2, -8); const PR = 4.2;
+      for (const sx of [-1, 1]) for (let k = 0; k < 6; k++) box(pg, 1.3, 1.0, 1.4, k % 2 ? dark : stone, sx * (PR + 0.65), 0.5 + k * 1.02, 0, 0.08);
+      for (let k = 0; k <= 12; k++) { const a = Math.PI * k / 12; const vb = box(pg, 1.35, 1.0, 1.45, k === 6 ? gold : k % 2 ? dark : stone, Math.cos(a) * (PR + 0.65), 6.1 + Math.sin(a) * (PR + 0.65), 0, 0.08); vb.rotation.z = a - Math.PI / 2; }
+      const swirl = (() => { const c = T.canvas(256, 256), y = c.getContext("2d"); y.translate(128, 128); for (let k = 0; k < 7; k++) { y.rotate(0.9); const gr = y.createLinearGradient(0, 0, 120, 0); gr.addColorStop(0, "rgba(255,255,255,0.9)"); gr.addColorStop(1, "rgba(255,255,255,0)"); y.strokeStyle = gr; y.lineWidth = 14 - k; y.beginPath(); y.arc(0, 0, 30 + k * 13, 0, 2.2); y.stroke(); } return T.tex(c); })();
+      const discs = []; for (const [col, op, s] of [["#5a2aa8", 0.95, 1], ["#b07bff", 0.7, 0.85], ["#ffffff", 0.5, 0.55]]) { const dm = new THREE.Mesh(new THREE.CircleGeometry(PR, 40), new THREE.MeshBasicMaterial({ map: swirl, color: col, transparent: true, opacity: op, blending: ADD, depthWrite: false, side: THREE.DoubleSide }));
+        dm.position.set(0, 6.1 - PR * 0.15, 0.05 + discs.length * 0.02); dm.scale.set(s, s * 1.35, 1); pg.add(dm); discs.push(dm); }
+      const pl = new THREE.PointLight("#b07bff", 60, 30, 1.5); pl.position.set(0, 5, 2.5); pg.add(pl); glow(pg, "#b07bff", 0, 5.5, 0.5, 14, 0.6);
+      const crys = []; for (let k = 0; k < 6; k++) { const cm = T.mesh(new THREE.OctahedronGeometry(0.45, 0), M("#cfa8ff", { e: "#9b5cff", ei: 2, r: 0.1 }), 0, 0, 0); cm.scale.y = 1.8; pg.add(cm); crys.push(cm); }
+      banner(g, -9, 16, -13.5, 0.55, "#4a2a8a", "#e2b33c"); banner(g, 9, 16, -13.5, -0.55, "#4a2a8a", "#e2b33c");
+      // shafts of light from a high oculus
+      shaft(g, [0, h, 2], [0, 0, 3], 6, "#e8d8ff", 0.16);
+      const dome = T.mesh(new THREE.CircleGeometry(R + 1, 48), M("#3a3450", { r: 1 }), 0, h, 0, { cast: false }); dome.rotation.x = Math.PI / 2; g.add(dome);
+      const oc = T.mesh(new THREE.CircleGeometry(2.5, 24), M("#ffffff", { e: "#e8d8ff", ei: 2 }), 0, h - 0.05, 2, { cast: false }); oc.rotation.x = Math.PI / 2; g.add(oc);
+      for (let k = 0; k < 4; k++) books(g, -12 + k * 0.2 + (k % 2) * 24, 0, 4 + k * 2, 4 + k, k);
+      T.animate(g, (t) => { discs.forEach((dm, i) => { dm.rotation.z = t * (0.8 + i * 0.5) * (i % 2 ? -1 : 1); }); rune.rotation.z = t * 0.12; pl.intensity = 55 + 10 * Math.sin(t * 3);
+        crys.forEach((cm, k) => { const a = t * 0.6 + k / 6 * 6.283; cm.position.set(Math.cos(a) * (PR + 2.4), 6 + Math.sin(a) * (PR + 2.4) * 0.9, 0.8); cm.rotation.y = t * 2 + k; }); });
+      g.updateMatrixWorld(true);
+    }
+  });
+  Object.assign(T.SKIES, {
+    greathall: { sat: 1.12, top: "#8fb8e8", mid: "#c9dcf0", bot: "#f0e6d0", fog: "#e8dcc8", fogN: 80, fogF: 300, hemi: ["#fff0dc", "#8a6a50", 1.25], sun: ["#ffe6b8", 2.4], sunDir: [-0.9, 0.7, 0.2], fill: 0.55, exp: 1.08, stars: 0, moon: 0, win: 1, lamps: 1, clouds: 0 },
+    dungeon: { sat: 1.05, top: "#1a1c24", mid: "#24262e", bot: "#2e2a26", fog: "#2a2824", fogN: 30, fogF: 160, hemi: ["#c8d4ff", "#4a3a2a", 0.85], sun: ["#ffd8a8", 0.5], sunDir: [0.2, 0.9, 0.3], fill: 0.4, exp: 1.2, stars: 0, moon: 0, win: 0, lamps: 1, clouds: 0 },
+    portalroom: { sat: 1.18, top: "#2a1f4a", mid: "#3a2e66", bot: "#4a3a70", fog: "#3a2e5a", fogN: 60, fogF: 240, hemi: ["#e8dcff", "#3a2a50", 1.05], sun: ["#e8d8ff", 1.2], sunDir: [0.1, 1, 0.2], fill: 0.5, exp: 1.12, stars: 0, moon: 0, win: 0, lamps: 1, clouds: 0 },
+  });
+})();
+
+/* Shields to hold in the left hand ({"kind": "shield", "hold": "<who>", "hand": "L"}): "style" round (wooden planks, iron rim and
+   boss), kite (knight's shield with an emblem), tower (big rectangular), rune (a mage's crystal buckler that glows); color, emblem colour "acc". */
+(function () {
+  const T = window.TOWN, X = T.EXTRA, M = (c, o) => T.mat(c, o);
+  X.props.shield = (g, o) => {
+    const s = T.group(g, 0, 0, 0), col = o.color || "#8e1c22", acc = o.acc || "#e2b33c", iron = M("#8a8f96", { m: 0.85, r: 0.3 }), st = o.style || "kite";
+    if (st === "round") { const wood = M("#8a5a32", { r: 0.75 }), woodD = M("#6b4526", { r: 0.8 });
+      for (let k = -3; k <= 3; k++) { const L = 2 * Math.sqrt(Math.max(0.01, 1.1 * 1.1 - (k * 0.3) ** 2)); s.add(T.mesh(T.rbox(0.29, L, 0.12, 0.02, 2), k % 2 ? wood : woodD, k * 0.3, 0, 0)); }
+      const rim = T.mesh(new THREE.TorusGeometry(1.1, 0.07, 6, 28), iron, 0, 0, 0.02); s.add(rim);
+      const boss = T.mesh(new THREE.SphereGeometry(0.28, 10, 6, 0, 6.283, 0, 1.6), iron, 0, 0, 0.06); boss.rotation.x = Math.PI / 2; s.add(boss);
+      for (let k = 0; k < 8; k++) { const a = k / 8 * 6.283; s.add(T.mesh(T.cyl(0.05, 0.05, 0.05, 6), iron, Math.cos(a) * 0.95, Math.sin(a) * 0.95, 0.08)); } }
+    else if (st === "tower") { s.add(T.mesh(T.rbox(1.5, 2.4, 0.16, 0.06, 2), M(col, { r: 0.6 }), 0, 0, 0)); s.add(T.mesh(T.rbox(1.62, 0.14, 0.2, 0.03, 2), iron, 0, 1.2, 0.02)); s.add(T.mesh(T.rbox(1.62, 0.14, 0.2, 0.03, 2), iron, 0, -1.2, 0.02));
+      for (const sx of [-1, 1]) s.add(T.mesh(T.rbox(0.14, 2.5, 0.2, 0.03, 2), iron, sx * 0.78, 0, 0.02)); s.add(T.mesh(T.rbox(0.18, 2.0, 0.06, 0.02, 2), M(acc, { m: 0.6, r: 0.35 }), 0, 0, 0.1)); s.add(T.mesh(T.rbox(1.2, 0.18, 0.06, 0.02, 2), M(acc, { m: 0.6, r: 0.35 }), 0, 0.3, 0.1)); }
+    else if (st === "rune") { const gm = M(o.color || "#8fd8ff", { e: o.color || "#3fb7ff", ei: 1.5, r: 0.15, m: 0.1 });
+      const hex = T.mesh(new THREE.CylinderGeometry(0.85, 0.85, 0.12, 6), gm, 0, 0, 0); hex.rotation.x = Math.PI / 2; s.add(hex);
+      const fr = T.mesh(new THREE.TorusGeometry(0.9, 0.08, 4, 6), M("#d9a93a", { m: 0.8, r: 0.3 }), 0, 0, 0.04); s.add(fr);
+      s.add(T.mesh(new THREE.OctahedronGeometry(0.22, 0), M("#ffffff", { e: "#ffffff", ei: 2 }), 0, 0, 0.12)); }
+    else {   // kite
+      const shape = new THREE.Shape(); shape.moveTo(-0.85, 0.9); shape.lineTo(0.85, 0.9); shape.quadraticCurveTo(0.9, -0.3, 0, -1.4); shape.quadraticCurveTo(-0.9, -0.3, -0.85, 0.9);
+      const body = new THREE.Mesh(new THREE.ExtrudeGeometry(shape, { depth: 0.12, bevelEnabled: true, bevelThickness: 0.04, bevelSize: 0.05, bevelSegments: 1 }), M(col, { r: 0.55 })); body.position.z = -0.06; s.add(body);
+      const rimS = new THREE.Shape(); rimS.moveTo(-0.95, 1.0); rimS.lineTo(0.95, 1.0); rimS.quadraticCurveTo(1.0, -0.35, 0, -1.55); rimS.quadraticCurveTo(-1.0, -0.35, -0.95, 1.0);
+      const hole = new THREE.Path(); hole.moveTo(-0.85, 0.9); hole.quadraticCurveTo(-0.9, -0.3, 0, -1.4); hole.quadraticCurveTo(0.9, -0.3, 0.85, 0.9); hole.lineTo(-0.85, 0.9); rimS.holes.push(hole);
+      const rim = new THREE.Mesh(new THREE.ExtrudeGeometry(rimS, { depth: 0.16, bevelEnabled: false }), iron); rim.position.z = -0.06; s.add(rim);
+      const em = M(acc, { m: 0.7, r: 0.35 }); s.add(T.mesh(T.rbox(0.2, 1.6, 0.06, 0.02, 2), em, 0, -0.1, 0.13)); s.add(T.mesh(T.rbox(1.2, 0.2, 0.06, 0.02, 2), em, 0, 0.35, 0.13));
+      const gem = T.mesh(new THREE.OctahedronGeometry(0.14, 0), M("#ffffff", { e: acc, ei: 1.2 }), 0, 0.35, 0.18); s.add(gem); }
+    s.scale.setScalar(o.big ? 1.2 : 0.85);
+  };
 })();

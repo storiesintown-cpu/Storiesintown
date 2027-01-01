@@ -17,6 +17,9 @@
     study: { room: "study", at: [0, 3], yaw: 0, range: [-50, 50], sky: "study", desc: "a young mage's attic study: wooden beams, an arched window at sunset, a rune circle painted on the floor, a chalkboard of spell diagrams, bookshelves, potions and candles" },
     royallib: { room: "royallib", at: [0, 6], yaw: 0, range: [-60, 60], sky: "royallib", desc: "the Royal Library: white and blue hall with gold trims, a blue compass star on the floor, blue banners, towering shelves, crystals on pedestals, the sealed blue door with a glowing magic lock" },
     camp: { room: "camp", at: [0, 6], yaw: 0, range: [-70, 70], sky: "camp", desc: "night field camp in a forest clearing: blue-and-white striped tents, a crackling campfire with logs, banners on poles, the full moon" },
+    greathall: { room: "greathall", at: [0, 8], yaw: 0, range: [-60, 60], sky: "greathall", desc: "the castle's great dining hall: brick walls with stone pilasters, arched stained-glass windows with sun shafts, exposed wooden beams, torches, banners, long tables with candles, gold plates and goblets, a fireplace" },
+    dungeon: { room: "dungeon", at: [0, 6], yaw: 0, range: [-50, 50], sky: "dungeon", desc: "the castle dungeon: vaulted stone corridor, iron-barred cells with straw and chains, torches, puddles, barrels, a heavy door with a glowing rune" },
+    portalroom: { room: "portalroom", at: [0, 5], yaw: 0, range: [-70, 70], sky: "portalroom", desc: "the portal chamber: round hall of fluted columns and violet braziers, a stepped rune dais, a great stone arch with a swirling violet portal, floating crystals, light from a high oculus" },
     awakening: { room: "awakening", at: [0, 2], yaw: 0, range: [-70, 70], sky: "awakening", desc: "Hall of Awakening: stained-glass sun windows, chandeliers, students on balconies, a glowing crystal in brass rings on a rune dais" },
     capital: { room: "capital", at: [0, 4], yaw: 0, range: [-60, 60], sky: "capital", desc: "the capital Aurel: white houses with blue roofs along an avenue to a palace of white towers, airships in the sky" },
     glade: { room: "glade", at: [0, 0], yaw: 0, range: [-80, 80], sky: "glade", desc: "night glade of glowing flowers under giant trees, fireflies, a pool that holds the moon" },
@@ -122,7 +125,7 @@
       if (f.type !== "blade") continue;
       const dt = t - f.t0;
       if (f.on === who && dt > -0.45 && dt < 0.95) return A.swing(dt, f.dir === "up");
-      if (f.to === who && dt > 0.03 && dt < 1.5) return DO.hurt(dt - 0.03);
+      if (f.to === who && dt > 0.03 && dt < 1.5) { const cs = s.cast.find((x) => x.who === who); if (cs && curState(cs.states, t).do === "block") return DO.block(dt + 0.4); return DO.hurt(dt - 0.03); }
     }
     return null;
   };
@@ -147,6 +150,8 @@
     castUp: (ta) => { const k = E.out(Math.min(1, ta / 0.25)); return { armR: [2.2 + 0.7 * k, 0.15], armL: [2.2 + 0.7 * k, 0.15], lean: [-0.06 * k, 0] }; },
     // sword swing: wind-up over the shoulder, fast cut down and across, follow-through (the hit lands at ta = 0.45)
     slash: (ta) => A.swing(ta - 0.45),
+    // shield up: the left forearm across the chest, braced; a small push back when a blow lands (ta ~ 0.45)
+    block: (ta) => { const k = T.bump(ta, 0.35, 0.7); return { armL: [1.55, -0.25], armR: [0.5, 0.2], lean: [-0.08 - 0.12 * k, 0], _back: 0.35 * k }; },
     hurt: (ta) => { const k = T.bump(ta, 0, 0.45); return { armL: [0.6, 0.9], armR: [0.6, 0.9], lean: [-0.35 * k, 0], jump: 0.5 * T.bump(ta, 0, 0.3), head: [-0.25 * k, 0, 0.15 * k], _back: 1.2 * E.out(Math.min(1, ta / 0.35)) }; },
     // thrown back by a hit: flies ~5 back in an arc, lands flat and stays down
     knockback: (ta) => { const f = Math.min(1, ta / 0.55), land = T.prog(ta, 0.45, 0.65);
@@ -624,6 +629,7 @@
         pr.g.position.set(hp.x, hp.y + (pr.p.dy ?? -0.2) + m.y, hp.z);
         pr.g.rotation.y = a.root.rotation.y + (pr.p.ry || 0) * DEG;
         pr.g.rotation.x = pr.p.kind === "book" ? -1.15 : 0; // a held book shows its cover
+        if (pr.p.kind === "shield") { const ry = a.root.rotation.y; pr.g.position.x += Math.sin(ry) * 0.45; pr.g.position.z += Math.cos(ry) * 0.45; pr.g.position.y += 0.1; }   // a shield rides in front of the forearm
         if (pr.p.kind === "katana") { const q = new THREE.Quaternion(); hand.getWorldQuaternion(q); pr.g.quaternion.copy(q); pr.g.rotateX(Math.PI * 0.82); }   // a blade follows the wrist
       } else pr.g.position.set(pr.base.x, pr.base.y + m.y, pr.base.z);
       pr.g.scale.setScalar(pr.base.s * m.s);
