@@ -115,9 +115,9 @@ def has_comment(media_id, text, cfg):
 
 def refresh_token():
     """Return a renewed long-lived token, or '' if it cannot be renewed automatically."""
-    tok = os.environ["IG_ACCESS_TOKEN"]
+    tok = os.environ["IG_ACCESS_TOKEN"].strip()   # secrets pasted with a trailing newline broke the request (400)
     if tok.startswith("EAA"):
-        app_id, secret = os.environ.get("META_APP_ID"), os.environ.get("META_APP_SECRET")
+        app_id, secret = (os.environ.get("META_APP_ID") or "").strip(), (os.environ.get("META_APP_SECRET") or "").strip()
         if not (app_id and secret): return ""
         r = requests.get("https://graph.facebook.com/v25.0/oauth/access_token", timeout=60, params={
             "grant_type": "fb_exchange_token", "client_id": app_id, "client_secret": secret, "fb_exchange_token": tok})
