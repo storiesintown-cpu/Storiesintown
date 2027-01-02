@@ -1,0 +1,2923 @@
+{
+  "id": "S0072",
+  "engine": "kit",
+  "rule": "At this academy, every new term, the Headmaster's cat picks one student to be her servant. Whatever she wants, you bring it.",
+  "title": "At this academy, the Headmaster's cat picks a servant",
+  "description": "Every term the Headmaster's cat picks one servant and you must bring her whatever she wants. She picked me, and at midnight she wanted my sock drawer.",
+  "hashtags": [
+    "#magicschool",
+    "#cat",
+    "#headmaster",
+    "#babydragon",
+    "#fantasy",
+    "#comedy"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 2,
+      "story": {
+        "title": "At this academy, the Headmaster's cat picks a servant",
+        "rule": "At this academy, every new term, the Headmaster's cat picks one student to be her servant. Whatever she wants, you bring it.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "quill": {
+            "build": "round",
+            "shirt": "#4a2a6a",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#3a2050",
+            "shoes": "#1a1020",
+            "skin": "#e8c4a0",
+            "hair": "long",
+            "hairColor": "#f2f2f2",
+            "hat": "wizard",
+            "hatColor": "#4a2a6a",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#4a2a6a",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#2a1440",
+            "faceStyle": {
+              "glasses": "#e2b33c"
+            }
+          },
+          "fizzwick": {
+            "build": "round",
+            "shirt": "#3f7a3a",
+            "front": "buttons",
+            "frontAcc": "#9bff6a",
+            "pants": "#2a3a2a",
+            "shoes": "#1a1a1a",
+            "skin": "#c68642",
+            "hair": "spiky",
+            "hairColor": "#ff7a1a",
+            "extras": [
+              "goggles",
+              "robe"
+            ],
+            "robeColor": "#2f5a2a"
+          },
+          "gristle": {
+            "build": "round",
+            "shirt": "#f4f4f4",
+            "front": "armor",
+            "frontAcc": "#ffffff",
+            "pants": "#5a5a64",
+            "shoes": "#2a2a2a",
+            "skin": "#e0ac69",
+            "hair": "bun",
+            "hairColor": "#9a9a9a",
+            "hat": "chef",
+            "extras": [
+              "pauldrons"
+            ],
+            "metal": true,
+            "faceStyle": {
+              "brow": "#5a5a5a"
+            }
+          },
+          "pip": {
+            "build": "small",
+            "shirt": "#2e6a4a",
+            "front": "buttons",
+            "frontAcc": "#ffd23f",
+            "sleeves": "#2e6a4a",
+            "pants": "#2a1a4a",
+            "shoes": "#1a1a1a",
+            "skin": "#8d5524",
+            "hat": "wizard",
+            "hatColor": "#2e8b57",
+            "hatAcc": "#ffd23f",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#2a5a3a",
+            "robeAcc": "#ffd23f",
+            "hair": "pony",
+            "hairColor": "#2a1a10"
+          },
+          "student": {
+            "build": "kid",
+            "shirt": "#4a2e7a",
+            "front": "buttons",
+            "frontAcc": "#ffd23f",
+            "sleeves": "#4a2e7a",
+            "pants": "#2a1a4a",
+            "shoes": "#1a1a1a",
+            "skin": "#e8b48a",
+            "hat": "wizard",
+            "hatColor": "#2e3f8e",
+            "hatAcc": "#ffd23f",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#3a2268",
+            "robeAcc": "#ffd23f",
+            "hair": "fringe",
+            "hairColor": "#5a2a8a"
+          },
+          "prefect": {
+            "build": "tall",
+            "shirt": "#2a2024",
+            "front": "tie",
+            "frontAcc": "#8a8a96",
+            "sleeves": "#2a2024",
+            "pants": "#1e1a1c",
+            "shoes": "#0e0c0c",
+            "skin": "#f1c27d",
+            "hair": "swept",
+            "hairColor": "#3a2418",
+            "extras": [
+              "belt"
+            ]
+          }
+        },
+        "voices": {
+          "quill": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": -10,
+            "pitch": -12
+          },
+          "fizzwick": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "+2Hz",
+            "rate": "+4%"
+          },
+          "gristle": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-6Hz",
+            "rate": "+0%"
+          },
+          "pip": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          }
+        },
+        "music": "fun",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "At this academy, every new term, the Headmaster's cat picks one student to be her servant. Whatever she wants, you bring it.",
+            "mood": "playful"
+          },
+          {
+            "text": "Her name is Inchiostro. She is black, she is round, and she has never said please.",
+            "mood": "playful"
+          },
+          {
+            "text": "Last term she picked a fifth-year. He carried her up the bell tower forty times. She didn't like the view.",
+            "mood": "playful"
+          },
+          {
+            "text": "The term before, a prefect had to warm her windowsill. By sitting on it. All winter.",
+            "mood": "playful"
+          },
+          {
+            "text": "So on the first day back, every student hides. Under the tables, behind the banners, inside the suits of armour.",
+            "mood": "chaos"
+          },
+          {
+            "text": "And me? I had the best reason of all to hide. In my sock drawer, in my dorm, there's a tiny purple dragon. Nobody can know.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "Inchiostro walked into the great hall. She looked at everyone. Then she sat on my foot.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Lucky boy. She bites.",
+            "mood": "trouble",
+            "speaker": "fizzwick",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "What does she want?",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Whatever she wants.",
+            "mood": "trouble",
+            "speaker": "quill"
+          },
+          {
+            "text": "First she wanted the warmest cushion in the academy. It was under the Headmaster.",
+            "mood": "playful"
+          },
+          {
+            "text": "Then she wanted the cook's new ladle. Madame Gristle wears armour to work.",
+            "mood": "playful"
+          },
+          {
+            "text": "Over my dead soup.",
+            "mood": "chaos",
+            "speaker": "gristle",
+            "emotion": "angry"
+          },
+          {
+            "text": "It cost me my lunch for a week. The cat didn't even use it. She just knocked it off a table.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Then at midnight, she sat outside my dorm door and meowed. Once. She was staring at my sock drawer.",
+            "mood": "hush"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "opener": "hero"
+          },
+          "id": "s01"
+        },
+        {
+          "at": "the Headmaster's cat",
+          "place": "hall",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "move": "push",
+            "on": "prop:cat"
+          },
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "whoosh": true,
+          "id": "s02"
+        },
+        {
+          "at": "one student to be her servant",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "student",
+              "at": "front",
+              "face": "scared",
+              "do": "carry"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                0.5
+              ],
+              "y": 3.6
+            }
+          ],
+          "id": "s03"
+        },
+        {
+          "at": "Whatever she wants",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "student",
+              "at": "center",
+              "face": "cry",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "move": "push"
+          },
+          "props": [
+            {
+              "kind": "cake",
+              "hold": "student"
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "Her name is Inchiostro",
+          "place": "hall",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "move": "push",
+            "on": "prop:cat"
+          },
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "hud": [
+            {
+              "type": "letter",
+              "title": "INCHIOSTRO",
+              "sub": "The Headmaster's cat",
+              "at": "Inchiostro"
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "She is black",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s06"
+        },
+        {
+          "at": "she is round",
+          "place": "hall",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 25,
+            "on": "prop:cat"
+          },
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                0
+              ],
+              "s": 1.4
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "never said please",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s08"
+        },
+        {
+          "at": "Last term she picked a fifth-year",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "prefect",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                1.5,
+                0.5
+              ]
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "up the bell tower forty times",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "prefect",
+              "at": "front",
+              "face": "sad",
+              "do": "carry"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "move": "up"
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                0
+              ],
+              "y": 3.4,
+              "s": 0.8
+            }
+          ],
+          "fx": [
+            {
+              "type": "label",
+              "at": "forty",
+              "on": "prefect",
+              "count": [
+                1,
+                40
+              ],
+              "dur": 1.2
+            }
+          ],
+          "id": "s10"
+        },
+        {
+          "at": "She didn't like the view",
+          "place": "plazaEast",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "on": "prop:cat"
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                0
+              ],
+              "y": 1
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "a prefect had to warm her windowsill",
+          "place": "study",
+          "cast": [
+            {
+              "who": "prefect",
+              "at": "center",
+              "face": "worried",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "dusk",
+          "look": "flashback",
+          "id": "s12"
+        },
+        {
+          "at": "By sitting on it",
+          "place": "study",
+          "cast": [
+            {
+              "who": "prefect",
+              "at": "center",
+              "face": "sad",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "sky": "dusk",
+          "look": "flashback",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                1.2,
+                0
+              ],
+              "y": 1.3
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "All winter",
+          "place": "study",
+          "cast": [
+            {
+              "who": "prefect",
+              "at": "center",
+              "face": "cry",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "winter",
+              "on": "prefect",
+              "part": "face",
+              "color": "#bfe8ff"
+            }
+          ],
+          "id": "s14"
+        },
+        {
+          "at": "every student hides",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "student",
+              "at": "left",
+              "face": "scared",
+              "do": "sneak",
+              "to": "right",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          },
+          "id": "s15"
+        },
+        {
+          "at": "Under the tables",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "scared",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -25,
+            "height": "low"
+          },
+          "id": "s16"
+        },
+        {
+          "at": "behind the banners",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "prefect",
+              "at": "center",
+              "face": "scared",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "id": "s17"
+        },
+        {
+          "at": "inside the suits of armour",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "student",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "question",
+              "at": "armour",
+              "on": "student"
+            }
+          ],
+          "id": "s18"
+        },
+        {
+          "at": "And me",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "id": "s19"
+        },
+        {
+          "at": "In my sock drawer",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "move": "push",
+            "on": "prop:box"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "box",
+              "kind": "crate",
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "drawer",
+              "on": "prop:box",
+              "color": "#9b5cff"
+            }
+          ],
+          "id": "s20"
+        },
+        {
+          "at": "a tiny purple dragon",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "move": "push",
+            "on": "prop:box"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "box",
+              "kind": "crate",
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "dragon",
+              "on": "prop:box",
+              "color": "#ffb000"
+            },
+            {
+              "type": "glow",
+              "on": "prop:box",
+              "color": "#9b5cff"
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "Nobody can know",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "id": "s22"
+        },
+        {
+          "at": "Inchiostro walked into the great hall",
+          "place": "hall",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "move": "follow",
+            "height": "low",
+            "on": "prop:cat"
+          },
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                -3,
+                0
+              ],
+              "walk": true
+            }
+          ],
+          "id": "s23"
+        },
+        {
+          "at": "She looked at everyone",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "left",
+              "face": "scared",
+              "do": "scared"
+            },
+            {
+              "who": "student",
+              "at": "right",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "scared",
+            "do": "idle"
+          },
+          "id": "s24"
+        },
+        {
+          "at": "she sat on my foot",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0.6,
+                1.2
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "shock",
+              "at": "foot",
+              "on": "me"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "gasp",
+            "do": "shock"
+          },
+          "id": "s25"
+        },
+        {
+          "at": "Lucky boy",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "fizzwick",
+              "at": "center",
+              "face": "smug",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s26"
+        },
+        {
+          "at": "She bites",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "fizzwick",
+              "at": "left",
+              "face": "smug",
+              "do": "talk",
+              "look": "right"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "scared",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -25
+          },
+          "id": "s27"
+        },
+        {
+          "at": "What does she want",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "id": "s28"
+        },
+        {
+          "at": "Whatever she wants",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "center",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "move": "push",
+            "height": "low"
+          },
+          "id": "s29"
+        },
+        {
+          "at": "First she wanted the warmest cushion",
+          "place": "hall",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "on": "prop:cat"
+          },
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "cushion",
+              "on": "prop:cat",
+              "text": "CUSHION"
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "It was under the Headmaster",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "center",
+              "face": "meh",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s31"
+        },
+        {
+          "at": "under the Headmaster",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "sheepish",
+              "do": "hold",
+              "look": "quill"
+            },
+            {
+              "who": "quill",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "rug",
+              "hold": "me"
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "the cook's new ladle",
+          "place": "hall",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "on": "prop:cat"
+          },
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "bubble",
+              "at": "ladle",
+              "on": "prop:cat",
+              "text": "LADLE"
+            }
+          ],
+          "id": "s33"
+        },
+        {
+          "at": "Madame Gristle wears armour",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "counter",
+              "face": "angry",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "id": "s34"
+        },
+        {
+          "at": "Over my dead soup",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "counter",
+              "face": "shout",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "height": "low"
+          },
+          "id": "s35"
+        },
+        {
+          "at": "It cost me my lunch",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "cry",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "me"
+            }
+          ],
+          "id": "s36"
+        },
+        {
+          "at": "for a week",
+          "place": "kitchen",
+          "cast": [
+            {
+              "who": "gristle",
+              "at": "front",
+              "face": "smug",
+              "do": "eat",
+              "look": "right"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "sad",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -10
+          },
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "gristle"
+            }
+          ],
+          "id": "s37"
+        },
+        {
+          "at": "The cat didn't even use it",
+          "place": "hall",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "on": "prop:cat"
+          },
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "knocked it off a table",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sfx": [
+            {
+              "at": "knocked",
+              "s": "clink"
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "Then at midnight",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "bed",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "high"
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "me"
+            }
+          ],
+          "id": "s40"
+        },
+        {
+          "at": "and meowed",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "roomNight",
+          "sfx": [
+            {
+              "at": "meowed",
+              "s": "squeak"
+            }
+          ],
+          "id": "s41"
+        },
+        {
+          "at": "Once",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:cat"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Once",
+              "on": "prop:cat",
+              "part": "face",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s42"
+        },
+        {
+          "at": "staring at my sock drawer",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 25,
+            "move": "push",
+            "on": "prop:box"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "box",
+              "kind": "crate",
+              "at": [
+                0,
+                -1
+              ]
+            },
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                1.5
+              ],
+              "ry": 180
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "on": "prop:box",
+              "color": "#9b5cff"
+            }
+          ],
+          "id": "s43"
+        },
+        {
+          "at": "Want part two",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "id": "s44"
+        },
+        {
+          "at": "Comment part two",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 2",
+              "sub": "THE SOCK DRAWER"
+            }
+          ],
+          "id": "s45"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 2,
+      "story": {
+        "title": "At this academy, the Headmaster's cat picks a servant",
+        "rule": "At this academy, every new term, the Headmaster's cat picks one student to be her servant. Whatever she wants, you bring it.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "quill": {
+            "build": "round",
+            "shirt": "#4a2a6a",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#3a2050",
+            "shoes": "#1a1020",
+            "skin": "#e8c4a0",
+            "hair": "long",
+            "hairColor": "#f2f2f2",
+            "hat": "wizard",
+            "hatColor": "#4a2a6a",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#4a2a6a",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#2a1440",
+            "faceStyle": {
+              "glasses": "#e2b33c"
+            }
+          },
+          "fizzwick": {
+            "build": "round",
+            "shirt": "#3f7a3a",
+            "front": "buttons",
+            "frontAcc": "#9bff6a",
+            "pants": "#2a3a2a",
+            "shoes": "#1a1a1a",
+            "skin": "#c68642",
+            "hair": "spiky",
+            "hairColor": "#ff7a1a",
+            "extras": [
+              "goggles",
+              "robe"
+            ],
+            "robeColor": "#2f5a2a"
+          },
+          "gristle": {
+            "build": "round",
+            "shirt": "#f4f4f4",
+            "front": "armor",
+            "frontAcc": "#ffffff",
+            "pants": "#5a5a64",
+            "shoes": "#2a2a2a",
+            "skin": "#e0ac69",
+            "hair": "bun",
+            "hairColor": "#9a9a9a",
+            "hat": "chef",
+            "extras": [
+              "pauldrons"
+            ],
+            "metal": true,
+            "faceStyle": {
+              "brow": "#5a5a5a"
+            }
+          },
+          "pip": {
+            "build": "small",
+            "shirt": "#2e6a4a",
+            "front": "buttons",
+            "frontAcc": "#ffd23f",
+            "sleeves": "#2e6a4a",
+            "pants": "#2a1a4a",
+            "shoes": "#1a1a1a",
+            "skin": "#8d5524",
+            "hat": "wizard",
+            "hatColor": "#2e8b57",
+            "hatAcc": "#ffd23f",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#2a5a3a",
+            "robeAcc": "#ffd23f",
+            "hair": "pony",
+            "hairColor": "#2a1a10"
+          },
+          "student": {
+            "build": "kid",
+            "shirt": "#4a2e7a",
+            "front": "buttons",
+            "frontAcc": "#ffd23f",
+            "sleeves": "#4a2e7a",
+            "pants": "#2a1a4a",
+            "shoes": "#1a1a1a",
+            "skin": "#e8b48a",
+            "hat": "wizard",
+            "hatColor": "#2e3f8e",
+            "hatAcc": "#ffd23f",
+            "extras": [
+              "robe"
+            ],
+            "robeColor": "#3a2268",
+            "robeAcc": "#ffd23f",
+            "hair": "fringe",
+            "hairColor": "#5a2a8a"
+          },
+          "prefect": {
+            "build": "tall",
+            "shirt": "#2a2024",
+            "front": "tie",
+            "frontAcc": "#8a8a96",
+            "sleeves": "#2a2024",
+            "pants": "#1e1a1c",
+            "shoes": "#0e0c0c",
+            "skin": "#f1c27d",
+            "hair": "swept",
+            "hairColor": "#3a2418",
+            "extras": [
+              "belt"
+            ]
+          }
+        },
+        "voices": {
+          "quill": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": -10,
+            "pitch": -12
+          },
+          "fizzwick": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "+2Hz",
+            "rate": "+4%"
+          },
+          "gristle": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-6Hz",
+            "rate": "+0%"
+          },
+          "pip": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "pitch": "+10Hz",
+            "rate": "+6%"
+          }
+        },
+        "music": "fun",
+        "tail": 1.2,
+        "captionMerge": [],
+        "paragraphs": [
+          {
+            "text": "Previously, at this academy, the Headmaster's cat chose me as her servant, and at midnight she wanted my sock drawer.",
+            "mood": "flashback"
+          },
+          {
+            "text": "The thing in my sock drawer is a baby dragon. You can't give a dragon to a cat. I checked. There's no rule, but still.",
+            "mood": "playful"
+          },
+          {
+            "text": "No. Anything else. Not that.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Inchiostro looked at me. Then she grew. And grew. Until her head touched the ceiling.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Headmaster's cat. Of course she's magic.",
+            "mood": "chaos"
+          },
+          {
+            "text": "I used the only spell I know.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Lux!",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "shout"
+          },
+          {
+            "text": "A grey spark. She ate it.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Then one paw. I flew across the dorm and landed on Pip's bed. Pip was in it.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Is this a dream? Is it a good one?",
+            "mood": "chaos",
+            "speaker": "pip",
+            "emotion": "whisper"
+          },
+          {
+            "text": "The cat sat in front of my drawer, huge and patient. And then I saw it. Letters on her collar, glowing, just for my glasses.",
+            "mood": "wonder"
+          },
+          {
+            "text": "A cat only wants what she can't have.",
+            "mood": "wonder"
+          },
+          {
+            "text": "So I did the bravest, stupidest thing of my life. I opened the drawer.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Fine. Take him. He's yours.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Inchiostro looked inside. She yawned. She shrank back to normal, climbed into the drawer, and fell asleep on my socks, next to a little warm purple glow.",
+            "mood": "love"
+          },
+          {
+            "text": "In the morning, the Headmaster was standing at my door. He hadn't knocked. He never knocks.",
+            "mood": "hush"
+          },
+          {
+            "text": "Keep whatever is in that drawer warm.",
+            "mood": "hush",
+            "speaker": "quill",
+            "emotion": "whisper"
+          },
+          {
+            "text": "Then he took his cat and left. I still don't know how much he knows.",
+            "mood": "hush"
+          },
+          {
+            "text": "Follow for more towns. And never give a cat what she wants.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously at this academy",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "look": "flashback",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0.6,
+                1.2
+              ]
+            }
+          ],
+          "id": "s01"
+        },
+        {
+          "at": "chose me as her servant",
+          "place": "hall",
+          "cast": [
+            {
+              "who": "fizzwick",
+              "at": "center",
+              "face": "smug",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "she wanted my sock drawer",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 25,
+            "on": "prop:box"
+          },
+          "sky": "roomNight",
+          "look": "flashback",
+          "props": [
+            {
+              "id": "box",
+              "kind": "crate",
+              "at": [
+                0,
+                -1
+              ]
+            },
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                1.5
+              ],
+              "ry": 180
+            }
+          ],
+          "id": "s03"
+        },
+        {
+          "at": "is a baby dragon",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "move": "push",
+            "on": "prop:box"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "box",
+              "kind": "crate",
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "dragon",
+              "on": "prop:box",
+              "color": "#ffb000"
+            },
+            {
+              "type": "glow",
+              "on": "prop:box",
+              "color": "#9b5cff"
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "You can't give a dragon to a cat",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "id": "s05"
+        },
+        {
+          "at": "I checked",
+          "place": "library",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "props": [
+            {
+              "kind": "book",
+              "hold": "me"
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "There's no rule but still",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "roomNight",
+          "id": "s07"
+        },
+        {
+          "at": "Anything else",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "scared",
+              "do": "no",
+              "look": "prop:cat"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                2,
+                0.5
+              ]
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "Inchiostro looked at me",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "move": "push",
+            "on": "prop:cat"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "Then she grew",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "frontLeft",
+              "face": "scared",
+              "do": "scared",
+              "look": "prop:cat"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "up",
+            "height": "low"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                1,
+                -1.5
+              ],
+              "s": 1.5
+            }
+          ],
+          "fx": [
+            {
+              "type": "grow",
+              "at": "grew",
+              "on": "prop:cat",
+              "amount": 1.8,
+              "dur": 1.0
+            },
+            {
+              "type": "aura",
+              "at": "grew",
+              "on": "prop:cat",
+              "color": "#6a4cff"
+            }
+          ],
+          "id": "s10"
+        },
+        {
+          "at": "Until her head touched the ceiling",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "frontLeft",
+              "face": "scared",
+              "do": "shock",
+              "look": "prop:cat"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "move": "up",
+            "height": "low",
+            "lens": "wide"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                1,
+                -2
+              ],
+              "s": 2.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "ceiling",
+              "amount": 0.5
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "Of course she's magic",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "id": "s12"
+        },
+        {
+          "at": "the only spell I know",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "circle",
+              "at": "spell",
+              "on": "me",
+              "color": "#9a9a9a"
+            },
+            {
+              "type": "mana",
+              "at": "Lux",
+              "on": "me",
+              "color": "#9a9a9a"
+            }
+          ],
+          "hud": [
+            {
+              "type": "spell",
+              "text": "Lux!",
+              "at": "Lux"
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "A grey spark",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "cast",
+              "look": "prop:cat"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -25
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                1.5,
+                -2
+              ],
+              "s": 2.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "attack",
+              "at": "spark",
+              "on": "me",
+              "to": "prop:cat",
+              "kind": "orb",
+              "power": 1,
+              "from": "hand",
+              "color": "#9a9a9a",
+              "element": "arcane"
+            }
+          ],
+          "id": "s14"
+        },
+        {
+          "at": "She ate it",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "on": "prop:cat"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -1
+              ],
+              "s": 2.6
+            }
+          ],
+          "sfx": [
+            {
+              "at": "ate",
+              "s": "chomp"
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "Then one paw",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "hurt"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "impact",
+              "at": "paw",
+              "on": "me",
+              "color": "#6a4cff",
+              "style": "lines"
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "I flew across the dorm",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                0,
+                2
+              ],
+              "face": "scared",
+              "do": "knockback",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "high"
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "flew",
+              "on": "me",
+              "color": "#6a4cff"
+            }
+          ],
+          "id": "s17"
+        },
+        {
+          "at": "landed on Pip's bed",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "bed",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "height": "high"
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "puff",
+              "at": "landed",
+              "on": "pip"
+            }
+          ],
+          "id": "s18"
+        },
+        {
+          "at": "Pip was in it",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "sleepy",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "id": "s19"
+        },
+        {
+          "at": "Is this a dream",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "sleepy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "zzz",
+              "on": "pip"
+            }
+          ],
+          "id": "s20"
+        },
+        {
+          "at": "Is it a good one",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "pip",
+              "at": "center",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "id": "s21"
+        },
+        {
+          "at": "The cat sat in front of my drawer",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "move": "up",
+            "height": "low"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "box",
+              "kind": "crate",
+              "at": [
+                0,
+                1.5
+              ]
+            },
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -2
+              ],
+              "s": 2.6
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "huge and patient",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "on": "prop:cat"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -1
+              ],
+              "s": 2.6
+            }
+          ],
+          "id": "s23"
+        },
+        {
+          "at": "And then I saw it",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "saw",
+              "on": "me",
+              "part": "face",
+              "color": "#ffd23f",
+              "until": "glasses"
+            }
+          ],
+          "id": "s24"
+        },
+        {
+          "at": "Letters on her collar",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "on": "prop:cat"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                0
+              ],
+              "s": 1.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "collar",
+              "on": "prop:cat",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "A cat only wants",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "readrule",
+              "at": "wants",
+              "on": "me",
+              "text": "A CAT WANTS ONLY WHAT SHE CAN'T HAVE"
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "the bravest stupidest thing",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "roomNight",
+          "id": "s27"
+        },
+        {
+          "at": "I opened the drawer",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "present",
+              "look": "prop:box"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "box",
+              "kind": "crate",
+              "at": [
+                2,
+                -0.5
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "opened",
+              "on": "prop:box",
+              "color": "#9b5cff"
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "Take him",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "id": "s29"
+        },
+        {
+          "at": "Inchiostro looked inside",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "on": "prop:cat"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "box",
+              "kind": "crate",
+              "at": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -1.5
+              ],
+              "s": 2.6
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "She yawned",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "on": "prop:cat"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                -1
+              ],
+              "s": 2.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "yawned",
+              "on": "prop:cat"
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "She shrank back to normal",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "gasp",
+              "do": "idle",
+              "look": "prop:cat"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                1.5,
+                -0.5
+              ],
+              "s": 2.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "shrink",
+              "at": "shrank",
+              "on": "prop:cat",
+              "amount": 0.38,
+              "dur": 0.8
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "climbed into the drawer",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "on": "prop:box"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "box",
+              "kind": "crate",
+              "at": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                0.2
+              ],
+              "y": 1.1
+            }
+          ],
+          "id": "s33"
+        },
+        {
+          "at": "fell asleep on my socks",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -20,
+            "move": "push",
+            "on": "prop:box"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "box",
+              "kind": "crate",
+              "at": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                0
+              ],
+              "y": 1.1
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "asleep",
+              "on": "prop:cat"
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "a little warm purple glow",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "move": "push",
+            "on": "prop:box"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "box",
+              "kind": "crate",
+              "at": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                0,
+                0
+              ],
+              "y": 1.1
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "purple",
+              "on": "prop:box",
+              "color": "#9b5cff"
+            },
+            {
+              "type": "hearts",
+              "at": "glow",
+              "on": "prop:box"
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "In the morning",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "bed",
+              "face": "sleepy",
+              "do": "sleep"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "high"
+          },
+          "id": "s36"
+        },
+        {
+          "at": "the Headmaster was standing at my door",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "quill",
+              "at": [
+                0,
+                1.5
+              ],
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "whoosh": true,
+          "id": "s37"
+        },
+        {
+          "at": "He hadn't knocked",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -25
+          },
+          "fx": [
+            {
+              "type": "question",
+              "at": "knocked",
+              "on": "me"
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "He never knocks",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "id": "s39"
+        },
+        {
+          "at": "Keep whatever is in that drawer",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "center",
+              "face": "smile",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "warm",
+              "on": "quill",
+              "color": "#6a4cff"
+            }
+          ],
+          "id": "s40"
+        },
+        {
+          "at": "he took his cat and left",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "quill",
+              "at": "front",
+              "face": "smile",
+              "do": "idle",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          },
+          "props": [
+            {
+              "id": "cat",
+              "kind": "cat",
+              "color": "#151515",
+              "eyes": "#ffd23f",
+              "at": [
+                1.5,
+                0.8
+              ],
+              "walk": true
+            }
+          ],
+          "id": "s41"
+        },
+        {
+          "at": "how much he knows",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "question",
+              "at": "knows",
+              "on": "me"
+            }
+          ],
+          "id": "s42"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s43"
+        },
+        {
+          "at": "never give a cat what she wants",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "wave",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s44"
+        }
+      ]
+    }
+  ]
+}

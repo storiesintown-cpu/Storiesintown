@@ -1047,13 +1047,38 @@
    "story": "S0071",
    "who": "frost_griffin",
    "note": "introduced: guardian of the Winter Crystal on White Peak; freezes every spell thrown at it; took Hoodie's bag, gave it back when Rook offered a gift of fire; bowed"
+  },
+  {
+   "story": "S0072",
+   "who": "quill",
+   "note": "new term: his cat chose Hoodie as her servant (\"Whatever she wants.\"); gave up his warmest cushion; at dawn, at Hoodie's dorm door without knocking: \"Keep whatever is in that drawer warm.\""
+  },
+  {
+   "story": "S0072",
+   "who": "inchiostro",
+   "note": "picked Hoodie as her term servant (cushion, Gristle's ladle); wanted his sock drawer, grew to the ceiling and swatted him across the dorm; lost interest when he offered it, slept on his socks next to Ember's purple glow"
+  },
+  {
+   "story": "S0072",
+   "who": "fizzwick",
+   "note": "first day of term in the great hall: \"Lucky boy. She bites.\""
+  },
+  {
+   "story": "S0072",
+   "who": "gristle",
+   "note": "refused the cat her new ladle (\"Over my dead soup.\"); traded it for Hoodie's lunch for a week"
+  },
+  {
+   "story": "S0072",
+   "who": "pip",
+   "note": "Hoodie landed on her bed in the middle of the night: \"Is this a dream? Is it a good one?\""
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 2,
   "book_name": "First Year",
-  "episodes_in_book": 0,
+  "episodes_in_book": 1,
   "last_milestone": "Book 1: the purple egg hatches (Ember) on the night of the first snow (S0071)",
   "shown": [
    {
@@ -1130,6 +1155,11 @@
     "story": "S0071",
     "thread": "Ember the dragon",
     "detail": "MILESTONE: on White Peak the Winter Crystal wakes for Rook's gift of fire (Hoodie read its golden rule I WAKE FOR A GIFT. NEVER FOR A BLOW.), the first snow falls on the whole Town and one flake hatches the cold purple egg: a tiny purple dragon, named Ember after its first sneeze."
+   },
+   {
+    "story": "S0072",
+    "thread": "Headmaster Quill",
+    "detail": "Quill's cat sleeps next to the purple glow in Hoodie's sock drawer (Ember hidden in the dorm); at dawn Quill, who never knocks, tells Hoodie: \"Keep whatever is in that drawer warm.\" Hoodie doesn't know how much he knows."
    }
   ],
   "open_threads": [
@@ -1151,7 +1181,8 @@
    "Murk is a toad, for now",
    "Granny Pell: only Nonna ever read Sir Bumble's plinth before Hoodie",
    "Ember hatched: a tiny purple dragon (s 0.4) that sneezes embers; must be hidden at the academy",
-   "Rook was gentle once (made his fire small for the Winter Crystal) and wants nobody to know"
+   "Rook was gentle once (made his fire small for the Winter Crystal) and wants nobody to know",
+   "Quill told Hoodie to keep whatever is in his sock drawer warm (he knows about Ember)"
   ],
   "note": "Read writer/saga.md. After each story append to 'shown' {story, thread, detail}; set last_milestone when one is reached; move book when its last milestone is done."
  },
