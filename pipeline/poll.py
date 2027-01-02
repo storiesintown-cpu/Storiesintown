@@ -5,6 +5,7 @@ press within seconds; the approvals workflow runs it back to back. Text commands
 /stato  – queue and pending videos      /nuovo – make the next video now (ignores the daily limit)
 """
 import os, sys, time, traceback
+import datetime as dt
 from . import common as C, planner, telegram, produce, captions
 
 def publish(item, st):
@@ -162,6 +163,12 @@ def handle_callback(cb, st):
         was = item.get("publish_at"); t = schedule.book(item, st)
         if not t:
             telegram.answer(cb["id"], "Nessun orario libero nei prossimi giorni."); return
+        moved = [p for p in schedule.reorder(st) if p is not item]   # a series stays in order even if approved out of order
+        t = dt.datetime.fromisoformat(item["publish_at"]).astimezone(C.local_now().tzinfo)
+        for p in moved:
+            telegram.edit_caption(p["message_id"], f"✅ APPROVATO: esce {when(dt.datetime.fromisoformat(p['publish_at']).astimezone(C.local_now().tzinfo))}\n{p['title']}")
+        if moved:
+            telegram.send("🔀 Ho riordinato gli orari per tenere le serie in ordine:\n" + "\n".join(f"• {when(dt.datetime.fromisoformat(p['publish_at']).astimezone(C.local_now().tzinfo))} → {p['title']}" for p in sorted(moved, key=lambda p: p['publish_at'])))
         telegram.answer(cb["id"], ("Già prenotato per " if was else "Prenotato per ") + t.strftime("%H:%M"))
         telegram.edit_caption(item["message_id"], f"✅ APPROVATO: esce {when(t)}\n{item['title']}")
         return
@@ -210,6 +217,9 @@ def book_all(cb, st, day):
         if not t: lines.append(f"• {p['title']}: nessun orario libero"); continue
         telegram.edit_caption(p["message_id"], f"✅ APPROVATO: esce {when(t)}\n{p['title']}")
         lines.append(f"• {when(t)} → {p['title']}")
+    for p in schedule.reorder(st):   # keep every series in its order
+        t2 = dt.datetime.fromisoformat(p["publish_at"]).astimezone(C.local_now().tzinfo)
+        telegram.edit_caption(p["message_id"], f"✅ APPROVATO: esce {when(t2)}\n{p['title']}"); lines.append(f"• (spostato) {when(t2)} → {p['title']}")
     m = C.schedule_cfg().get("tiktok_reminder_min", 5)
     telegram.send(("🤖 Approvati in automatico" if not cb else "📤 Prenotati") + ":\n" + "\n".join(lines) + f"\n\nYouTube, Instagram, Facebook e Threads partono da soli. Per TikTok ti scrivo {m} minuti prima di ogni orario, con il video pronto.")
 
@@ -238,6 +248,12 @@ def check_due():
     if (ab is True or (isinstance(ab, list) and day in ab)) and now.strftime("%H:%M") >= sc.get("auto_book_after", "07:00") \
             and any(p.get("batch") == day and not p.get("publish_at") for p in st.get("pending", [])):
         book_all(None, st, day); C.save_state(st); C.commit_state(); st = C.fresh_state()
+    moved = schedule.reorder(st)   # a part approved out of order: put the series back in order
+    if moved:
+        for p in moved:
+            telegram.edit_caption(p["message_id"], f"✅ APPROVATO: esce {when(dt.datetime.fromisoformat(p['publish_at']).astimezone(C.local_now().tzinfo))}\n{p['title']}")
+        telegram.send("🔀 Ho riordinato gli orari per tenere le serie in ordine:\n" + "\n".join(f"• {when(dt.datetime.fromisoformat(p['publish_at']).astimezone(C.local_now().tzinfo))} → {p['title']}" for p in sorted(moved, key=lambda p: p['publish_at'])))
+        C.save_state(st); C.commit_state(); st = C.fresh_state()
     rem, pub = schedule.due(st)
     if not rem and not pub: return
     for it in rem:

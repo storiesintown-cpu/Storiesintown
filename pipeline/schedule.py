@@ -42,6 +42,20 @@ def book(item, st, cfg=None):
     return t[0]
 
 
+def reorder(st, cfg=None):
+    """Keeps a series in its order whatever order the videos were approved in: the booked times still ahead (not yet
+    reminded, at least 15 minutes away) are given out again in story order. Returns the videos whose time changed."""
+    now = dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=15)
+    mov = [p for p in st.get("pending", []) if p.get("publish_at") and p.get("story") and not p.get("reminded")
+           and dt.datetime.fromisoformat(p["publish_at"]) > now]
+    times = sorted((p["publish_at"] for p in mov), key=dt.datetime.fromisoformat)
+    changed = []
+    for p, t in zip(sorted(mov, key=lambda p: (p["story"], p.get("part", 0))), times):
+        if p["publish_at"] != t:
+            p["publish_at"] = t; changed.append(p)
+    return changed
+
+
 def due(st, cfg=None):
     """(reminders, publications): pending videos whose TikTok reminder or publishing time has come."""
     cfg = cfg or C.config(); now = dt.datetime.now(dt.timezone.utc)
