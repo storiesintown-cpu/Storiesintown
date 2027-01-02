@@ -1,0 +1,4516 @@
+{
+  "id": "S0071",
+  "engine": "kit",
+  "rule": "In this town, the first snow never falls by itself. Someone has to climb White Peak and wake the Winter Crystal.",
+  "title": "In this town, someone has to wake the first snow",
+  "description": "The first snow only falls when someone wakes the Winter Crystal on White Peak. My purple egg needs that snow, and the only one who can help me is Rook.",
+  "hashtags": [
+    "#firstsnow",
+    "#griffin",
+    "#dragonegg",
+    "#hatching",
+    "#fantasy",
+    "#rivals"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 3,
+      "story": {
+        "title": "In this town, someone has to wake the first snow",
+        "rule": "In this town, the first snow never falls by itself. Someone has to climb White Peak and wake the Winter Crystal.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "rook": {
+            "build": "kid",
+            "shirt": "#c0392b",
+            "front": "star",
+            "frontAcc": "#ffd23f",
+            "pants": "#1a1a1a",
+            "shoes": "#c0392b",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#ffb000",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#8a1a10"
+          },
+          "brann": {
+            "build": "tall",
+            "shirt": "#c9d0da",
+            "front": "armor",
+            "frontAcc": "#e2b33c",
+            "sleeves": "#c9d0da",
+            "pants": "#8a929e",
+            "shoes": "#5a606a",
+            "gloves": "#a9b1bd",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#a0401a",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#23395b"
+          },
+          "herald": {
+            "build": "adult",
+            "shirt": "#a3141e",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#e2b33c",
+            "shoes": "#3a2614",
+            "skin": "#f1c27d",
+            "hair": "curly",
+            "hairColor": "#3a2614",
+            "hat": "cap",
+            "hatColor": "#a3141e",
+            "extras": [
+              "mantle",
+              "sash"
+            ],
+            "capeColor": "#23395b"
+          }
+        },
+        "voices": {
+          "rook": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 8,
+            "pitch": 4
+          },
+          "herald": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "+0Hz",
+            "rate": "+4%"
+          },
+          "brann": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 4,
+            "pitch": -6
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "In this town, the first snow never falls by itself. Someone has to climb White Peak and wake the Winter Crystal.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Wake it, and the sky turns white in one second. Every kid in town waits for it all year.",
+            "mood": "playful"
+          },
+          {
+            "text": "But the crystal only wakes if it's hit by a spell. And it has a guard. The Frost Griffin.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Last week Captain Brann went up with his shield. He came back frozen in a very brave pose.",
+            "mood": "playful"
+          },
+          {
+            "text": "No snow, no winter. Who will go?",
+            "mood": "trouble",
+            "speaker": "herald"
+          },
+          {
+            "text": "Nobody raised a hand. Except me. Because I had a reason nobody knew about.",
+            "mood": "hush"
+          },
+          {
+            "text": "In my bag there is a purple egg. A swamp witch told me it hatches on the first snow.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Every night without snow it gets colder. Tonight the little crack in the shell was closing.",
+            "mood": "night"
+          },
+          {
+            "text": "Hold on. I'm going.",
+            "mood": "hush",
+            "speaker": "me",
+            "emotion": "whisper"
+          },
+          {
+            "text": "Then a hand went up next to mine. A very rich, very annoying hand. Rook.",
+            "mood": "playful"
+          },
+          {
+            "text": "If anyone wakes that crystal, it's me.",
+            "mood": "trouble",
+            "speaker": "rook",
+            "emotion": "proud"
+          },
+          {
+            "text": "Great. We'll wake it together.",
+            "mood": "trouble",
+            "speaker": "me"
+          },
+          {
+            "text": "Never. I don't share.",
+            "mood": "trouble",
+            "speaker": "rook",
+            "emotion": "angry"
+          },
+          {
+            "text": "So we climbed White Peak. Side by side. Not talking. Blaze, his little chimera, was the only one being nice.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "At the top, under a broken arch, the crystal was sleeping. Taller than my house.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Then the wind stopped. Something huge and white landed on the arch, and looked at us with ice-blue eyes.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "opener": "street"
+          },
+          "sky": "dusk",
+          "id": "s01"
+        },
+        {
+          "at": "climb White Peak",
+          "place": "field",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "move": "up",
+            "height": "low",
+            "lens": "tele"
+          },
+          "sky": "dusk",
+          "id": "s02"
+        },
+        {
+          "at": "wake the Winter Crystal",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "push",
+            "on": "prop:cr"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "cr",
+              "kind": "crystal",
+              "at": [
+                0,
+                0
+              ],
+              "s": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "Crystal",
+              "on": "prop:cr",
+              "color": "#bfe8ff"
+            }
+          ],
+          "id": "s03"
+        },
+        {
+          "at": "Wake it and the sky turns white",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "left",
+              "face": "wow",
+              "do": "pointUp"
+            },
+            {
+              "who": "folk6",
+              "at": "right",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "move": "up"
+          },
+          "sky": "day",
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "air",
+              "kind": "snow"
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "in one second",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk6",
+              "at": "center",
+              "face": "wow",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 25,
+            "move": "push"
+          },
+          "sky": "day",
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "air",
+              "kind": "snow"
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "Every kid in town waits",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "girl",
+              "at": "center",
+              "face": "sad",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "dusk",
+          "id": "s06"
+        },
+        {
+          "at": "all year",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "girl",
+              "at": "center",
+              "face": "sleepy",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "year",
+              "on": "girl"
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "hit by a spell",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "front",
+              "face": "determined",
+              "do": "cast",
+              "look": "prop:cr"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "cr",
+              "kind": "crystal",
+              "at": [
+                2.5,
+                -2
+              ],
+              "s": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "orb",
+              "at": "spell",
+              "on": "folk1",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "And it has a guard",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "gg",
+              "kind": "greatgriffin",
+              "color": "#eef6ff",
+              "color2": "#cfdcea",
+              "beak": "#8fb8d8",
+              "at": [
+                0,
+                -10
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "mist",
+              "on": [
+                0,
+                0,
+                -8
+              ],
+              "color": "#bfe8ff"
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "The Frost Griffin",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "move": "up",
+            "height": "low",
+            "on": "prop:gg"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "gg",
+              "kind": "greatgriffin",
+              "color": "#eef6ff",
+              "color2": "#cfdcea",
+              "beak": "#8fb8d8",
+              "at": [
+                0,
+                -6
+              ],
+              "screech": "Griffin"
+            }
+          ],
+          "whoosh": true,
+          "id": "s10"
+        },
+        {
+          "at": "Last week Captain Brann",
+          "place": "field",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "proud",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "day",
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "brann",
+              "hand": "L",
+              "style": "kite",
+              "color": "#23395b"
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "He came back frozen",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "day",
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "brann",
+              "hand": "L",
+              "style": "kite",
+              "color": "#23395b"
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "frozen",
+              "on": "brann",
+              "part": "body",
+              "color": "#bfe8ff"
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "a very brave pose",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "brann",
+              "at": "center",
+              "face": "determined",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "day",
+          "fx": [
+            {
+              "type": "glow",
+              "on": "brann",
+              "part": "body",
+              "color": "#bfe8ff"
+            },
+            {
+              "type": "sparkle",
+              "at": "brave",
+              "on": "brann",
+              "color": "#bfe8ff"
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "No snow no winter",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "herald",
+              "at": "center",
+              "face": "worried",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "crowd": {
+            "n": 7,
+            "where": "front",
+            "face": "worried",
+            "do": "idle"
+          },
+          "id": "s14"
+        },
+        {
+          "at": "no winter",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "worried",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 25
+          },
+          "sky": "dusk",
+          "id": "s15"
+        },
+        {
+          "at": "Who will go",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "herald",
+              "at": "center",
+              "face": "worried",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "id": "s16"
+        },
+        {
+          "at": "Nobody raised a hand",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "front",
+              "face": "scared",
+              "do": "idle"
+            },
+            {
+              "who": "folk4",
+              "at": "left",
+              "face": "sheepish",
+              "do": "shrug"
+            },
+            {
+              "who": "folk5",
+              "at": "right",
+              "face": "scared",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 70
+          },
+          "sky": "dusk",
+          "id": "s17"
+        },
+        {
+          "at": "Except me",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "dusk",
+          "id": "s18"
+        },
+        {
+          "at": "Because I had",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "herald",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 25
+          },
+          "sky": "dusk",
+          "id": "s19"
+        },
+        {
+          "at": "a reason nobody knew about",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25
+          },
+          "sky": "dusk",
+          "id": "s20"
+        },
+        {
+          "at": "In my bag there is a purple egg",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:egg"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                0,
+                0
+              ],
+              "y": 1
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "purple",
+              "on": "prop:egg",
+              "color": "#9b5cff"
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "A swamp witch told me",
+          "place": "swamp",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "sky": "night",
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "mist",
+              "on": [
+                0,
+                0,
+                0
+              ],
+              "color": "#7bd84a"
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "it hatches on the first snow",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "hold": "me",
+              "s": 0.5,
+              "dy": -0.5
+            }
+          ],
+          "id": "s23"
+        },
+        {
+          "at": "Every night without snow",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "hold": "me",
+              "s": 0.5,
+              "dy": -0.5
+            }
+          ],
+          "id": "s24"
+        },
+        {
+          "at": "it gets colder",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 25,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "hold": "me",
+              "s": 0.5,
+              "dy": -0.5
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "colder",
+              "on": "me",
+              "part": "face",
+              "color": "#bfe8ff"
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "the little crack in the shell",
+          "place": "bedroom",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "move": "push",
+            "on": "prop:egg"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                0,
+                0
+              ],
+              "y": 1,
+              "shake": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "crack",
+              "on": "prop:egg",
+              "color": "#9b5cff",
+              "until": "closing"
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "was closing",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "hold": "me",
+              "s": 0.5,
+              "dy": -0.5
+            }
+          ],
+          "id": "s27"
+        },
+        {
+          "at": "Hold on I'm going",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "hold": "me",
+              "s": 0.5,
+              "dy": -0.5
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "Then a hand went up",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "gasp",
+              "do": "pointUp",
+              "look": "right"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "smug",
+              "do": "pointUp",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "id": "s29"
+        },
+        {
+          "at": "A very rich",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "smug",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "id": "s30"
+        },
+        {
+          "at": "very annoying hand",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "front",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "dusk",
+          "props": [
+            {
+              "id": "blaze",
+              "kind": "chimera",
+              "s": 0.4,
+              "color": "#ff7a1a",
+              "color2": "#8a1a10",
+              "at": [
+                1.5,
+                0.5
+              ]
+            }
+          ],
+          "whoosh": true,
+          "id": "s31"
+        },
+        {
+          "at": "If anyone wakes that crystal",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "proud",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "fire",
+              "at": "crystal",
+              "on": "rook",
+              "part": "hand",
+              "until": "together"
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "We'll wake it together",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "dusk",
+          "id": "s33"
+        },
+        {
+          "at": "I don't share",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "left",
+              "face": "angry",
+              "do": "no",
+              "look": "right"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25
+          },
+          "sky": "dusk",
+          "id": "s34"
+        },
+        {
+          "at": "So we climbed White Peak",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "left",
+              "face": "angry",
+              "do": "idle",
+              "to": "center",
+              "move": "walk"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "to": [
+                5,
+                -1
+              ],
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "move": "follow"
+          },
+          "sky": "night",
+          "id": "s35"
+        },
+        {
+          "at": "Side by side",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "left",
+              "face": "angry",
+              "do": "idle",
+              "look": "away"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s36"
+        },
+        {
+          "at": "Not talking",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "left",
+              "face": "angry",
+              "do": "idle",
+              "look": "away"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "id": "s37"
+        },
+        {
+          "at": "the only one being nice",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "idle",
+              "look": "prop:blaze"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "blaze",
+              "kind": "chimera",
+              "s": 0.4,
+              "color": "#ff7a1a",
+              "color2": "#8a1a10",
+              "at": [
+                1.5,
+                1
+              ],
+              "run": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "nice",
+              "on": "prop:blaze"
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "At the top under a broken arch",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "wow",
+              "do": "idle"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "move": "up",
+            "height": "low"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "cr",
+              "kind": "crystal",
+              "at": [
+                0,
+                -3
+              ],
+              "s": 1.6
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "Taller than my house",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "up",
+            "height": "low",
+            "on": "prop:cr"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "cr",
+              "kind": "crystal",
+              "at": [
+                0,
+                0
+              ],
+              "s": 2.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "Taller",
+              "on": "prop:cr",
+              "color": "#bfe8ff"
+            }
+          ],
+          "id": "s40"
+        },
+        {
+          "at": "Then the wind stopped",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "look",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s41"
+        },
+        {
+          "at": "Something huge and white landed",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "frontLeft",
+              "face": "scared",
+              "do": "scared",
+              "look": "prop:gg"
+            },
+            {
+              "who": "rook",
+              "at": "frontRight",
+              "face": "gasp",
+              "do": "shock",
+              "look": "prop:gg"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "shake"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "gg",
+              "kind": "greatgriffin",
+              "color": "#eef6ff",
+              "color2": "#cfdcea",
+              "beak": "#8fb8d8",
+              "at": [
+                0,
+                -14
+              ],
+              "fly": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "landed",
+              "on": "prop:gg",
+              "color": "#bfe8ff"
+            },
+            {
+              "type": "air",
+              "kind": "sparkles"
+            }
+          ],
+          "id": "s42"
+        },
+        {
+          "at": "looked at us",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "scared",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -25,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s43"
+        },
+        {
+          "at": "ice-blue eyes",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push",
+            "on": "prop:gg",
+            "speed": 1.4
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "gg",
+              "kind": "greatgriffin",
+              "color": "#eef6ff",
+              "color2": "#cfdcea",
+              "beak": "#8fb8d8",
+              "at": [
+                0,
+                -8
+              ],
+              "screech": "eyes"
+            }
+          ],
+          "id": "s44"
+        },
+        {
+          "at": "Want part two",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s45"
+        },
+        {
+          "at": "Comment part two",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 2",
+              "sub": "THE FROST GRIFFIN"
+            }
+          ],
+          "id": "s46"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 3,
+      "story": {
+        "title": "In this town, someone has to wake the first snow",
+        "rule": "In this town, the first snow never falls by itself. Someone has to climb White Peak and wake the Winter Crystal.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "rook": {
+            "build": "kid",
+            "shirt": "#c0392b",
+            "front": "star",
+            "frontAcc": "#ffd23f",
+            "pants": "#1a1a1a",
+            "shoes": "#c0392b",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#ffb000",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#8a1a10"
+          },
+          "brann": {
+            "build": "tall",
+            "shirt": "#c9d0da",
+            "front": "armor",
+            "frontAcc": "#e2b33c",
+            "sleeves": "#c9d0da",
+            "pants": "#8a929e",
+            "shoes": "#5a606a",
+            "gloves": "#a9b1bd",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#a0401a",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#23395b"
+          },
+          "herald": {
+            "build": "adult",
+            "shirt": "#a3141e",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#e2b33c",
+            "shoes": "#3a2614",
+            "skin": "#f1c27d",
+            "hair": "curly",
+            "hairColor": "#3a2614",
+            "hat": "cap",
+            "hatColor": "#a3141e",
+            "extras": [
+              "mantle",
+              "sash"
+            ],
+            "capeColor": "#23395b"
+          }
+        },
+        "voices": {
+          "rook": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 8,
+            "pitch": 4
+          },
+          "herald": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "+0Hz",
+            "rate": "+4%"
+          },
+          "brann": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 4,
+            "pitch": -6
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part three",
+            "PART 3"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, Rook and I climbed White Peak to wake the Winter Crystal, and the Frost Griffin landed in front of us.",
+            "mood": "flashback"
+          },
+          {
+            "text": "Rook didn't wait. He never waits.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Ignis... surge!",
+            "mood": "chaos",
+            "speaker": "rook",
+            "emotion": "shout"
+          },
+          {
+            "text": "A ball of fire flew at the crystal. The griffin opened one wing, and the fire turned into a snowflake.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Rook stared at his hand like it owed him money.",
+            "mood": "playful"
+          },
+          {
+            "text": "Rook threw bigger fire. The griffin breathed frost. Fire against ice, right over my head.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Ice won. Rook flew backwards into a bush. Blaze hid behind me.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Are you okay?",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Fine. That was a warm-up.",
+            "mood": "trouble",
+            "speaker": "rook",
+            "emotion": "angry"
+          },
+          {
+            "text": "While Rook warmed up more, I looked at the crystal. Through my glasses, something was written on it in golden letters.",
+            "mood": "wonder"
+          },
+          {
+            "text": "I wake for a gift. Never for a blow.",
+            "mood": "wonder"
+          },
+          {
+            "text": "That's why nobody woke it for a hundred years. Everybody kept hitting it harder. Nobody ever tried being nice.",
+            "mood": "playful"
+          },
+          {
+            "text": "Rook. Don't hit it. Give it fire.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "excited"
+          },
+          {
+            "text": "Give? I don't give things. I'm rich.",
+            "mood": "trouble",
+            "speaker": "rook",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "The griffin had had enough of us. It jumped down, grabbed my bag in its claws, and flew up to the top of the arch.",
+            "mood": "chaos"
+          },
+          {
+            "text": "My bag. With the egg inside.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Up there, in the icy wind, the last warm glow in the shell went out.",
+            "mood": "hush"
+          },
+          {
+            "text": "And the griffin looked down at me, as if it was waiting for something.",
+            "mood": "hush"
+          },
+          {
+            "text": "Want part three? Comment part three!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously in this town",
+          "place": "forest",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "left",
+              "face": "angry",
+              "do": "idle",
+              "to": "center",
+              "move": "walk"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "to": [
+                5,
+                -1
+              ],
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "move": "follow"
+          },
+          "sky": "night",
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "wake the Winter Crystal",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "on": "prop:cr"
+          },
+          "sky": "night",
+          "look": "flashback",
+          "props": [
+            {
+              "id": "cr",
+              "kind": "crystal",
+              "at": [
+                0,
+                0
+              ],
+              "s": 1.6
+            }
+          ],
+          "id": "s02"
+        },
+        {
+          "at": "the Frost Griffin landed",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "frontLeft",
+              "face": "scared",
+              "do": "scared",
+              "look": "prop:gg"
+            },
+            {
+              "who": "rook",
+              "at": "frontRight",
+              "face": "gasp",
+              "do": "shock",
+              "look": "prop:gg"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0
+          },
+          "sky": "night",
+          "look": "flashback",
+          "props": [
+            {
+              "id": "gg",
+              "kind": "greatgriffin",
+              "color": "#eef6ff",
+              "color2": "#cfdcea",
+              "beak": "#8fb8d8",
+              "at": [
+                0,
+                -14
+              ]
+            }
+          ],
+          "id": "s03"
+        },
+        {
+          "at": "Rook didn't wait",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "angry",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "circle",
+              "at": "wait",
+              "on": "rook",
+              "color": "#ff5a1f"
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "He never waits",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 25
+          },
+          "sky": "night",
+          "id": "s05"
+        },
+        {
+          "at": "Ignis surge",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "shout",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "orb",
+              "at": "Ignis",
+              "on": "rook",
+              "color": "#ff5a1f"
+            }
+          ],
+          "hud": [
+            {
+              "type": "spell",
+              "text": "Ignis... surge!",
+              "at": "Ignis"
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "A ball of fire flew",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "front",
+              "face": "shout",
+              "do": "idle",
+              "look": "prop:cr"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -25
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "cr",
+              "kind": "crystal",
+              "at": [
+                3,
+                -3
+              ],
+              "s": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "attack",
+              "at": "ball",
+              "on": "rook",
+              "to": "prop:cr",
+              "kind": "orb",
+              "power": 2,
+              "from": "hand",
+              "color": "#ff5a1f",
+              "element": "fire"
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "The griffin opened one wing",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "up",
+            "height": "low",
+            "on": "prop:gg"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "gg",
+              "kind": "greatgriffin",
+              "color": "#eef6ff",
+              "color2": "#cfdcea",
+              "beak": "#8fb8d8",
+              "at": [
+                0,
+                -6
+              ],
+              "fly": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "shield",
+              "at": "wing",
+              "on": "prop:gg",
+              "color": "#bfe8ff"
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "the fire turned",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "move": "push",
+            "on": "prop:cr"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "cr",
+              "kind": "crystal",
+              "at": [
+                0,
+                0
+              ],
+              "s": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "on": "prop:cr",
+              "color": "#ffffff"
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "turned into a snowflake",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "snowflake",
+              "on": "rook",
+              "part": "above",
+              "color": "#ffffff"
+            }
+          ],
+          "id": "s10"
+        },
+        {
+          "at": "Rook stared at his hand",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "angry",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s11"
+        },
+        {
+          "at": "Rook threw bigger fire",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "shout",
+              "do": "castUp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "pillar",
+              "at": "bigger",
+              "on": "rook",
+              "color": "#ff5a1f"
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "The griffin breathed frost",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": [
+                1,
+                4
+              ],
+              "face": "shout",
+              "do": "cast",
+              "look": "prop:gg"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 30,
+            "height": "high"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "gg",
+              "kind": "greatgriffin",
+              "color": "#eef6ff",
+              "color2": "#cfdcea",
+              "beak": "#8fb8d8",
+              "at": [
+                -2,
+                -15
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "attack",
+              "at": "breathed",
+              "on": "prop:gg",
+              "to": "rook",
+              "kind": "jet",
+              "power": 2,
+              "color": "#bfe8ff",
+              "element": "ice"
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "Fire against ice",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "shout",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 25,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "fire",
+              "at": "Fire",
+              "on": "rook",
+              "part": "hand"
+            }
+          ],
+          "id": "s14"
+        },
+        {
+          "at": "right over my head",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                0,
+                3
+              ],
+              "face": "scared",
+              "do": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "height": "high"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "shock",
+              "at": "over",
+              "on": "me"
+            },
+            {
+              "type": "air",
+              "kind": "sparkles"
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "Ice won",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "scared",
+              "do": "hurt"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "impact",
+              "at": "Ice",
+              "on": "rook",
+              "color": "#bfe8ff",
+              "style": "silhouette"
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "Rook flew backwards",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": [
+                1.5,
+                2
+              ],
+              "face": "scared",
+              "do": "knockback"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "high"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "backwards",
+              "on": "rook",
+              "color": "#bfe8ff"
+            }
+          ],
+          "id": "s17"
+        },
+        {
+          "at": "into a bush",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "cry",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -25
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "puff",
+              "at": "bush",
+              "on": "rook"
+            }
+          ],
+          "id": "s18"
+        },
+        {
+          "at": "Blaze hid behind me",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "blaze",
+              "kind": "chimera",
+              "s": 0.4,
+              "color": "#ff7a1a",
+              "color2": "#8a1a10",
+              "at": [
+                0.8,
+                -1.2
+              ]
+            }
+          ],
+          "id": "s19"
+        },
+        {
+          "at": "Are you okay",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "worried",
+              "do": "talk",
+              "look": "right"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "angry",
+              "do": "sit",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25
+          },
+          "sky": "night",
+          "id": "s20"
+        },
+        {
+          "at": "That was a warm-up",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "angry",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "smoke",
+              "on": "rook",
+              "part": "head"
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "While Rook warmed up more",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "angry",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "aura",
+              "at": "warmed",
+              "on": "rook",
+              "color": "#ff5a1f"
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "I looked at the crystal",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "worried",
+              "do": "look",
+              "look": "prop:cr"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "cr",
+              "kind": "crystal",
+              "at": [
+                2.5,
+                -2
+              ],
+              "s": 1.6
+            }
+          ],
+          "id": "s23"
+        },
+        {
+          "at": "Through my glasses",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 15,
+            "move": "push"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glasses",
+              "on": "me",
+              "part": "face",
+              "color": "#ffd23f",
+              "until": "letters"
+            }
+          ],
+          "id": "s24"
+        },
+        {
+          "at": "in golden letters",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -10,
+            "move": "push",
+            "on": "prop:cr"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "cr",
+              "kind": "crystal",
+              "at": [
+                0,
+                0
+              ],
+              "s": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "golden",
+              "on": "prop:cr",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "I wake for a gift",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "readrule",
+              "at": "wake",
+              "on": "me",
+              "text": "I WAKE FOR A GIFT. NEVER FOR A BLOW."
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "Never for a blow",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -25,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s27"
+        },
+        {
+          "at": "nobody woke it for a hundred years",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "front",
+              "face": "angry",
+              "do": "cast"
+            },
+            {
+              "who": "folk5",
+              "at": "right",
+              "face": "angry",
+              "do": "kick"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night",
+          "look": "flashback",
+          "props": [
+            {
+              "id": "cr",
+              "kind": "crystal",
+              "at": [
+                0,
+                -3
+              ],
+              "s": 1.6
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "Everybody kept hitting it harder",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "folk5",
+              "at": "center",
+              "face": "angry",
+              "do": "kick"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25,
+            "move": "shake"
+          },
+          "sky": "night",
+          "look": "flashback",
+          "id": "s29"
+        },
+        {
+          "at": "Nobody ever tried being nice",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night",
+          "id": "s30"
+        },
+        {
+          "at": "Don't hit it",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "happy",
+              "do": "point",
+              "look": "right"
+            },
+            {
+              "who": "rook",
+              "at": "right",
+              "face": "meh",
+              "do": "cast",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -25
+          },
+          "sky": "night",
+          "id": "s31"
+        },
+        {
+          "at": "Give it fire",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s32"
+        },
+        {
+          "at": "I don't give things",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "meh",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s33"
+        },
+        {
+          "at": "I'm rich",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "smug",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "id": "s34"
+        },
+        {
+          "at": "The griffin had had enough",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "move": "push",
+            "height": "low",
+            "on": "prop:gg"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "gg",
+              "kind": "greatgriffin",
+              "color": "#eef6ff",
+              "color2": "#cfdcea",
+              "beak": "#8fb8d8",
+              "at": [
+                0,
+                -7
+              ],
+              "screech": "enough"
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "grabbed my bag in its claws",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "move": "shake"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "gr",
+              "kind": "griffin",
+              "color": "#eef6ff",
+              "color2": "#cfdcea",
+              "at": [
+                0.5,
+                -1
+              ],
+              "y": 2.5,
+              "fly": true
+            }
+          ],
+          "fx": [
+            {
+              "type": "shock",
+              "at": "grabbed",
+              "on": "me"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "grabbed",
+              "s": "flap"
+            }
+          ],
+          "id": "s36"
+        },
+        {
+          "at": "in its claws",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "on": "prop:egg"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                0,
+                0
+              ],
+              "y": 2.5
+            }
+          ],
+          "id": "s37"
+        },
+        {
+          "at": "flew up to the top of the arch",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "move": "up",
+            "height": "low"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "gr",
+              "kind": "griffin",
+              "color": "#eef6ff",
+              "color2": "#cfdcea",
+              "at": [
+                0,
+                -6
+              ],
+              "y": 7,
+              "fly": true
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "With the egg inside",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "cry",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "id": "s39"
+        },
+        {
+          "at": "in the icy wind",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "move": "push",
+            "on": "prop:egg"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                0,
+                0
+              ],
+              "y": 6
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "icy",
+              "on": "prop:egg",
+              "color": "#9b5cff",
+              "until": "out"
+            },
+            {
+              "type": "air",
+              "kind": "sparkles"
+            }
+          ],
+          "id": "s40"
+        },
+        {
+          "at": "went out",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "move": "pull",
+            "on": "prop:egg"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#6a5a80",
+              "at": [
+                0,
+                0
+              ],
+              "y": 6
+            }
+          ],
+          "id": "s41"
+        },
+        {
+          "at": "the griffin looked down at me",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "sad",
+              "do": "idle",
+              "look": "prop:gg"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "up",
+            "height": "low"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "gg",
+              "kind": "greatgriffin",
+              "color": "#eef6ff",
+              "color2": "#cfdcea",
+              "beak": "#8fb8d8",
+              "at": [
+                0,
+                -10
+              ]
+            }
+          ],
+          "id": "s42"
+        },
+        {
+          "at": "waiting for something",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "on": "prop:gg"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "gg",
+              "kind": "greatgriffin",
+              "color": "#eef6ff",
+              "color2": "#cfdcea",
+              "beak": "#8fb8d8",
+              "at": [
+                0,
+                -8
+              ]
+            }
+          ],
+          "id": "s43"
+        },
+        {
+          "at": "Want part three",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s44"
+        },
+        {
+          "at": "Comment part three",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 3",
+              "sub": "THE FIRST SNOW"
+            }
+          ],
+          "id": "s45"
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "parts": 3,
+      "story": {
+        "title": "In this town, someone has to wake the first snow",
+        "rule": "In this town, the first snow never falls by itself. Someone has to climb White Peak and wake the Winter Crystal.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "rook": {
+            "build": "kid",
+            "shirt": "#c0392b",
+            "front": "star",
+            "frontAcc": "#ffd23f",
+            "pants": "#1a1a1a",
+            "shoes": "#c0392b",
+            "skin": "#f1c27d",
+            "hair": "spiky",
+            "hairColor": "#ffb000",
+            "extras": [
+              "mantle"
+            ],
+            "capeColor": "#8a1a10"
+          },
+          "brann": {
+            "build": "tall",
+            "shirt": "#c9d0da",
+            "front": "armor",
+            "frontAcc": "#e2b33c",
+            "sleeves": "#c9d0da",
+            "pants": "#8a929e",
+            "shoes": "#5a606a",
+            "gloves": "#a9b1bd",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#a0401a",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#23395b"
+          },
+          "herald": {
+            "build": "adult",
+            "shirt": "#a3141e",
+            "front": "buttons",
+            "frontAcc": "#e2b33c",
+            "pants": "#e2b33c",
+            "shoes": "#3a2614",
+            "skin": "#f1c27d",
+            "hair": "curly",
+            "hairColor": "#3a2614",
+            "hat": "cap",
+            "hatColor": "#a3141e",
+            "extras": [
+              "mantle",
+              "sash"
+            ],
+            "capeColor": "#23395b"
+          }
+        },
+        "voices": {
+          "rook": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 8,
+            "pitch": 4
+          },
+          "herald": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "+0Hz",
+            "rate": "+4%"
+          },
+          "brann": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": 4,
+            "pitch": -6
+          }
+        },
+        "music": "tense",
+        "tail": 1.2,
+        "captionMerge": [],
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, the Frost Griffin stole my bag with the egg inside, and the egg went cold.",
+            "mood": "flashback"
+          },
+          {
+            "text": "I started climbing the arch. The stones were ice. I slipped twice.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Below me, Rook was charging the biggest fireball of his life.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Hold on, Hoodie. I'll blast it.",
+            "mood": "chaos",
+            "speaker": "rook",
+            "emotion": "shout"
+          },
+          {
+            "text": "No. Not a blow. A gift.",
+            "mood": "chaos",
+            "speaker": "me",
+            "emotion": "shout"
+          },
+          {
+            "text": "Rook's fireball was as big as a cart. He looked at it. He looked at the crystal.",
+            "mood": "hush"
+          },
+          {
+            "text": "Then he did something I had never seen Rook do. He made his fire smaller.",
+            "mood": "wonder"
+          },
+          {
+            "text": "A tiny, gentle flame in his open hand. He held it out to the crystal, like a cup of tea.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Here. Don't get used to it.",
+            "mood": "wonder",
+            "speaker": "rook",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "The crystal drank the flame. It glowed. Then it cracked, with a sound like the whole sky breaking.",
+            "mood": "wonder"
+          },
+          {
+            "text": "And it snowed. On White Peak, on the Town, on every roof at once. The first snow.",
+            "mood": "wonder"
+          },
+          {
+            "text": "The griffin bowed its head, opened its claws, and let my bag fall right into my arms.",
+            "mood": "love"
+          },
+          {
+            "text": "The egg was cold. Then one snowflake landed on it.",
+            "mood": "hush"
+          },
+          {
+            "text": "Crack. A purple head. Two wings. Then a very small dragon, looking at me like I was its mum.",
+            "mood": "love"
+          },
+          {
+            "text": "It sneezed. A tiny ember shot out and landed on Rook's hair.",
+            "mood": "playful"
+          },
+          {
+            "text": "Don't tell anyone I was gentle.",
+            "mood": "playful",
+            "speaker": "rook",
+            "emotion": "angry"
+          },
+          {
+            "text": "So I didn't. I told everyone about his hair. And I named my dragon Ember.",
+            "mood": "love"
+          },
+          {
+            "text": "Follow for more towns. And if you see a purple dragon at the academy, you didn't.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously in this town",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "look": "flashback",
+          "props": [
+            {
+              "id": "gr",
+              "kind": "griffin",
+              "color": "#eef6ff",
+              "color2": "#cfdcea",
+              "at": [
+                0.5,
+                -1
+              ],
+              "y": 2.5,
+              "fly": true
+            }
+          ],
+          "id": "s01"
+        },
+        {
+          "at": "the egg went cold",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "on": "prop:egg"
+          },
+          "sky": "night",
+          "look": "flashback",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#6a5a80",
+              "at": [
+                0,
+                0
+              ],
+              "y": 6
+            }
+          ],
+          "id": "s02"
+        },
+        {
+          "at": "I started climbing the arch",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "carry",
+              "y": 2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "up",
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s03"
+        },
+        {
+          "at": "The stones were ice",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "scared",
+              "y": 3
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "move": "up"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "ice",
+              "on": "me",
+              "part": "feet",
+              "color": "#bfe8ff"
+            }
+          ],
+          "id": "s04"
+        },
+        {
+          "at": "I slipped twice",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock",
+              "y": 2.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "shake"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "shake",
+              "at": "slipped",
+              "amount": 0.5
+            }
+          ],
+          "id": "s05"
+        },
+        {
+          "at": "twice",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "carry",
+              "y": 3.5
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -25,
+            "move": "up",
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s06"
+        },
+        {
+          "at": "Below me",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "shout",
+              "do": "castUp"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "high"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "darkorb",
+              "at": "charging",
+              "on": "rook",
+              "color": "#ff5a1f"
+            },
+            {
+              "type": "cracks",
+              "at": "biggest",
+              "on": "rook",
+              "color": "#ff5a1f"
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "the biggest fireball of his life",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "evil",
+              "do": "castUp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "orb",
+              "at": "fireball",
+              "on": "rook",
+              "color": "#ff5a1f",
+              "size": 3
+            },
+            {
+              "type": "air",
+              "kind": "embers"
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "I'll blast it",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "shout",
+              "do": "castUp"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "aura",
+              "on": "rook",
+              "color": "#ff5a1f"
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "Not a blow",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "shout",
+              "do": "point",
+              "y": 2.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "height": "high"
+          },
+          "sky": "night",
+          "id": "s10"
+        },
+        {
+          "at": "as big as a cart",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "worried",
+              "do": "castUp"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "orb",
+              "on": "rook",
+              "color": "#ff5a1f",
+              "size": 3
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "He looked at it",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "worried",
+              "do": "castUp",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "orb",
+              "on": "rook",
+              "color": "#ff5a1f",
+              "size": 3
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "He looked at the crystal",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "front",
+              "face": "worried",
+              "do": "idle",
+              "look": "prop:cr"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -25
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "cr",
+              "kind": "crystal",
+              "at": [
+                3,
+                -2
+              ],
+              "s": 1.6
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "Then he did something",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle",
+              "y": 2.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s14"
+        },
+        {
+          "at": "He made his fire smaller",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "sad",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "mana",
+              "at": "smaller",
+              "on": "rook",
+              "color": "#ff5a1f"
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "A tiny gentle flame",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "smile",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "fire",
+              "at": "flame",
+              "on": "rook",
+              "part": "hand",
+              "size": 0.5
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "in his open hand",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "smile",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "fire",
+              "on": "rook",
+              "part": "hand",
+              "size": 0.5
+            }
+          ],
+          "id": "s17"
+        },
+        {
+          "at": "He held it out to the crystal",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "front",
+              "face": "smile",
+              "do": "present",
+              "look": "prop:cr"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "cr",
+              "kind": "crystal",
+              "at": [
+                2.5,
+                -2
+              ],
+              "s": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "fire",
+              "on": "rook",
+              "part": "hand",
+              "size": 0.5
+            }
+          ],
+          "id": "s18"
+        },
+        {
+          "at": "like a cup of tea",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle",
+              "y": 2.5
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s19"
+        },
+        {
+          "at": "Don't get used to it",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "meh",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "fire",
+              "on": "rook",
+              "part": "hand",
+              "size": 0.5
+            }
+          ],
+          "id": "s20"
+        },
+        {
+          "at": "The crystal drank the flame",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "push",
+            "on": "prop:cr"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "cr",
+              "kind": "crystal",
+              "at": [
+                0,
+                0
+              ],
+              "s": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "glow",
+              "at": "drank",
+              "on": "prop:cr",
+              "color": "#bfe8ff"
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "It glowed",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "front",
+              "face": "wow",
+              "do": "idle",
+              "look": "prop:cr"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "wow",
+              "do": "idle",
+              "look": "prop:cr"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "move": "up",
+            "height": "low"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "cr",
+              "kind": "crystal",
+              "at": [
+                0,
+                -3
+              ],
+              "s": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "ascend",
+              "at": "glowed",
+              "on": "prop:cr",
+              "color": "#bfe8ff"
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "Then it cracked",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "move": "shake",
+            "on": "prop:cr"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "cr",
+              "kind": "crystal",
+              "at": [
+                0,
+                0
+              ],
+              "s": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "shatter",
+              "at": "cracked",
+              "on": "prop:cr",
+              "color": "#bfe8ff"
+            }
+          ],
+          "whoosh": true,
+          "id": "s23"
+        },
+        {
+          "at": "a sound like",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "id": "s24"
+        },
+        {
+          "at": "the whole sky breaking",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "move": "up",
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "skycircle",
+              "at": "sky",
+              "on": [
+                0,
+                0,
+                -4
+              ],
+              "color": "#bfe8ff"
+            },
+            {
+              "type": "flash",
+              "at": "breaking"
+            }
+          ],
+          "id": "s25"
+        },
+        {
+          "at": "And it snowed",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "front",
+              "face": "wow",
+              "do": "pointUp"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "up"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "air",
+              "kind": "snow"
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "on the Town",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "left",
+              "face": "wow",
+              "do": "pointUp"
+            },
+            {
+              "who": "folk6",
+              "at": "right",
+              "face": "happy",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "move": "up"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "air",
+              "kind": "snow"
+            }
+          ],
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "happy",
+            "do": "cheer"
+          },
+          "id": "s27"
+        },
+        {
+          "at": "on every roof at once",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "move": "pull",
+            "height": "high"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "air",
+              "kind": "snow"
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "The griffin bowed its head",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "push",
+            "on": "prop:gg"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "gg",
+              "kind": "greatgriffin",
+              "color": "#eef6ff",
+              "color2": "#cfdcea",
+              "beak": "#8fb8d8",
+              "at": [
+                0,
+                -8
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "air",
+              "kind": "snow"
+            }
+          ],
+          "id": "s29"
+        },
+        {
+          "at": "opened its claws",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "move": "push",
+            "on": "prop:egg"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                0,
+                0
+              ],
+              "y": 4
+            }
+          ],
+          "fx": [
+            {
+              "type": "air",
+              "kind": "snow"
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "right into my arms",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#6a5a80",
+              "hold": "me",
+              "s": 0.5,
+              "dy": -0.5
+            }
+          ],
+          "fx": [
+            {
+              "type": "air",
+              "kind": "snow"
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "The egg was cold",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#6a5a80",
+              "hold": "me",
+              "s": 0.5,
+              "dy": -0.5
+            }
+          ],
+          "fx": [
+            {
+              "type": "air",
+              "kind": "snow"
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "one snowflake landed on it",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 0,
+            "move": "push",
+            "on": "prop:egg"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                0,
+                0
+              ],
+              "y": 1.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "snowflake",
+              "on": "prop:egg",
+              "color": "#ffffff"
+            },
+            {
+              "type": "glow",
+              "at": "landed",
+              "on": "prop:egg",
+              "color": "#9b5cff"
+            }
+          ],
+          "id": "s33"
+        },
+        {
+          "at": "Crack",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "move": "push",
+            "on": "prop:egg",
+            "speed": 1.4
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "egg",
+              "kind": "egg",
+              "color": "#9b5cff",
+              "at": [
+                0,
+                0
+              ],
+              "y": 1.2,
+              "shake": true,
+              "vanish": "head"
+            }
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "Crack",
+              "amount": 0.4
+            },
+            {
+              "type": "vanish",
+              "at": "head",
+              "on": "prop:egg"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "Crack",
+              "s": "crunch"
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "Two wings",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -15,
+            "move": "push",
+            "on": "prop:ember"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "ember",
+              "kind": "dragon",
+              "color": "#9b5cff",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f",
+              "s": 0.4,
+              "at": [
+                0,
+                0
+              ],
+              "y": 1.2
+            }
+          ],
+          "fx": [
+            {
+              "type": "appear",
+              "on": "prop:ember"
+            },
+            {
+              "type": "twinkle",
+              "at": "wings",
+              "on": "prop:ember",
+              "color": "#ffd27a"
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "a very small dragon",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "frontRight",
+              "face": "love",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "ember",
+              "kind": "dragon",
+              "color": "#9b5cff",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f",
+              "s": 0.4,
+              "at": [
+                0.6,
+                1.2
+              ],
+              "y": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "air",
+              "kind": "snow"
+            }
+          ],
+          "id": "s36"
+        },
+        {
+          "at": "like I was its mum",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "frontRight",
+              "face": "wow",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "ember",
+              "kind": "dragon",
+              "color": "#9b5cff",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f",
+              "s": 0.4,
+              "at": [
+                0.6,
+                1.2
+              ],
+              "y": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "mum",
+              "on": "prop:ember"
+            }
+          ],
+          "id": "s37"
+        },
+        {
+          "at": "It sneezed",
+          "place": "ruins",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 20,
+            "on": "prop:ember"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "ember",
+              "kind": "dragon",
+              "color": "#9b5cff",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f",
+              "s": 0.4,
+              "at": [
+                0,
+                0
+              ],
+              "y": 1.4
+            }
+          ],
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sneezed",
+              "on": "prop:ember"
+            },
+            {
+              "type": "breath",
+              "at": "sneezed",
+              "on": "prop:ember",
+              "to": [
+                3,
+                2,
+                2
+              ],
+              "color": "#ffb000"
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "landed on Rook's hair",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "fire",
+              "at": "hair",
+              "on": "rook",
+              "part": "head",
+              "size": 0.6
+            },
+            {
+              "type": "shock",
+              "at": "hair",
+              "on": "rook"
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "Don't tell anyone",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "rook",
+              "at": "center",
+              "face": "angry",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "smoke",
+              "on": "rook",
+              "part": "head"
+            },
+            {
+              "type": "air",
+              "kind": "snow"
+            }
+          ],
+          "id": "s40"
+        },
+        {
+          "at": "I was gentle",
+          "place": "ruins",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "laugh",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "air",
+              "kind": "snow"
+            }
+          ],
+          "id": "s41"
+        },
+        {
+          "at": "So I didn't",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "grin",
+              "do": "talk",
+              "look": "right"
+            },
+            {
+              "who": "folk3",
+              "at": "right",
+              "face": "laugh",
+              "do": "laugh",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "morning",
+          "fx": [
+            {
+              "type": "air",
+              "kind": "snow"
+            }
+          ],
+          "id": "s42"
+        },
+        {
+          "at": "I named my dragon Ember",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "frontRight",
+              "face": "love",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "ember",
+              "kind": "dragon",
+              "color": "#9b5cff",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f",
+              "s": 0.4,
+              "at": [
+                0.6,
+                1.2
+              ],
+              "y": 1.6
+            }
+          ],
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "Ember",
+              "on": "prop:ember"
+            }
+          ],
+          "whoosh": true,
+          "id": "s43"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "ember",
+              "kind": "dragon",
+              "color": "#9b5cff",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f",
+              "s": 0.4,
+              "at": [
+                1.2,
+                0.5
+              ],
+              "y": 1.8
+            }
+          ],
+          "id": "s44"
+        },
+        {
+          "at": "you didn't",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smug",
+              "do": "wave",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "props": [
+            {
+              "id": "ember",
+              "kind": "dragon",
+              "color": "#9b5cff",
+              "color2": "#ffd27a",
+              "eyes": "#ffd23f",
+              "s": 0.4,
+              "at": [
+                1.2,
+                0.5
+              ],
+              "y": 1.8
+            }
+          ],
+          "id": "s45"
+        }
+      ]
+    }
+  ]
+}
