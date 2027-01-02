@@ -941,13 +941,23 @@
    "story": "S0068",
    "who": "quill",
    "note": "cameo at dawn in the great hall: \"She misses her passenger.\" (Inchiostro)"
+  },
+  {
+   "story": "S0069",
+   "who": "val",
+   "note": "winter break in the Town: beat Hoodie at seven challenges (staring, one-finger arm wrestling, chess, a portal race), then lost the arena game of losing (can't fall, can't miss, can't get hit); had to teach him Lux, and his grey spark set Val's hat on fire"
+  },
+  {
+   "story": "S0069",
+   "who": "mira",
+   "note": "tried to stop Hoodie challenging Val, then whispered the idea of a losing contest; threw the green spark in round three and named Hoodie winner by losing"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 22,
+  "episodes_in_book": 23,
   "last_milestone": null,
   "shown": [
    {

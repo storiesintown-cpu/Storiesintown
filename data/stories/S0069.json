@@ -1,0 +1,2818 @@
+{
+  "id": "S0069",
+  "engine": "kit",
+  "rule": "In this town, if you beat a master mage at anything at all, they have to teach you one spell.",
+  "title": "In this town, beat a mage at anything, learn a spell",
+  "description": "Beat a master mage at anything and they must teach you a spell. I lost seven times to Val, so I picked the one game Val can't play: losing.",
+  "hashtags": [
+    "#magic",
+    "#mage",
+    "#challenge",
+    "#losing",
+    "#fantasy",
+    "#spell"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 2,
+      "story": {
+        "title": "In this town, beat a mage at anything, learn a spell",
+        "rule": "In this town, if you beat a master mage at anything at all, they have to teach you one spell.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "val": {
+            "build": "tall",
+            "shirt": "#1f7a8c",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#145566",
+            "shoes": "#0e2a33",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#9fd0ff",
+            "hat": "wizard",
+            "hatColor": "#1f7a8c",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#1f7a8c",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#3fb7c9"
+          },
+          "mira": {
+            "build": "kid",
+            "shirt": "#f4f4f4",
+            "front": "dress",
+            "frontAcc": "#4cd17a",
+            "pants": "#2e8b57",
+            "shoes": "#ffffff",
+            "skin": "#ffdbac",
+            "hair": "pony",
+            "hairColor": "#c0392b",
+            "extras": [
+              "cape"
+            ],
+            "capeColor": "#4cd17a"
+          },
+          "stormmage": {
+            "build": "tall",
+            "shirt": "#2a3a6a",
+            "front": "buttons",
+            "frontAcc": "#9fd3ff",
+            "pants": "#1a2a4a",
+            "shoes": "#111111",
+            "skin": "#e0a878",
+            "hair": "long",
+            "hairColor": "#c8c8d0",
+            "hat": "wizard",
+            "hatColor": "#2a3a6a",
+            "hatAcc": "#9fd3ff",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#2a3a6a",
+            "capeColor": "#1a2a4a"
+          },
+          "cobbler": {
+            "build": "round",
+            "shirt": "#8a6a42",
+            "front": "apron",
+            "frontAcc": "#5a3a22",
+            "pants": "#4a2e1a",
+            "shoes": "#2a1a10",
+            "skin": "#c68642",
+            "hair": "bald",
+            "hairColor": "#eeeeee",
+            "faceStyle": {
+              "mustache": "#eeeeee"
+            }
+          },
+          "girl": {
+            "preset": "girl"
+          }
+        },
+        "voices": {
+          "val": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "rate": 0,
+            "pitch": -4
+          },
+          "mira": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "rate": 6,
+            "pitch": 8
+          }
+        },
+        "music": "fun",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "In this town, if you beat a master mage at anything at all, they have to teach you one spell.",
+            "mood": "playful"
+          },
+          {
+            "text": "Anything. Last year a girl beat a storm mage at hopscotch. Now she flies to school.",
+            "mood": "playful"
+          },
+          {
+            "text": "The old cobbler won at arm wrestling. Now his hammer glows.",
+            "mood": "playful"
+          },
+          {
+            "text": "So master mages never play anything in this town. No cards. No dice. They don't even race to the door.",
+            "mood": "light"
+          },
+          {
+            "text": "And me? I'm rank F. I know zero spells. Even one would be a new record.",
+            "mood": "playful"
+          },
+          {
+            "text": "Then, on the first day of winter break, I saw Val the Mage at the market. Buying socks.",
+            "mood": "wonder"
+          },
+          {
+            "text": "My best friend Mira grabbed my sleeve.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "Don't. Whatever you're thinking, don't.",
+            "mood": "sneaky",
+            "speaker": "mira",
+            "emotion": "nervous"
+          },
+          {
+            "text": "Val. I challenge you.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "proud"
+          },
+          {
+            "text": "To what, exactly?",
+            "mood": "trouble",
+            "speaker": "val",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "I hadn't thought that far. So I said the first thing I saw. A staring contest.",
+            "mood": "playful"
+          },
+          {
+            "text": "Val didn't blink. Val's owl Lumen didn't blink. I blinked so hard my glasses fell off.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Arm wrestling? Val used one finger. Chess? Val won in three moves, and I'm still not sure how chess works.",
+            "mood": "chaos"
+          },
+          {
+            "text": "A race across the square? Val opened a portal and was waiting at the end, eating my apple.",
+            "mood": "chaos"
+          },
+          {
+            "text": "By sunset the whole market was watching. Seven challenges. Seven losses.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Enough. Tomorrow, in the arena. Pick anything you like.",
+            "mood": "trouble",
+            "speaker": "val",
+            "emotion": "proud"
+          },
+          {
+            "text": "Then Mira whispered the worst idea of my life. The one thing Val has never done. Not once. Not in front of anyone.",
+            "mood": "hush"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "opener": "hero"
+          },
+          "sky": "day",
+          "id": "s01"
+        },
+        {
+          "at": "master mage",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "stormmage",
+              "at": "center",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s02"
+        },
+        {
+          "at": "teach you one spell",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "stormmage",
+              "at": "left",
+              "face": "sad",
+              "do": "shrug",
+              "look": "right"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "grin",
+              "do": "cheer",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "id": "s03"
+        },
+        {
+          "at": "Last year a girl",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "girl",
+              "at": "left",
+              "face": "grin",
+              "do": "jump",
+              "look": "right"
+            },
+            {
+              "who": "stormmage",
+              "at": "right",
+              "face": "worried",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "id": "s04"
+        },
+        {
+          "at": "hopscotch",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "girl",
+              "at": "center",
+              "face": "grin",
+              "do": "jump"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s05"
+        },
+        {
+          "at": "Now she flies",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "girl",
+              "at": "center",
+              "face": "laugh",
+              "do": "float",
+              "y": 3
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "move": "up",
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "float",
+              "at": "flies",
+              "on": "girl",
+              "amount": 3,
+              "dur": 1.2
+            },
+            {
+              "type": "twinkle",
+              "at": "flies",
+              "on": "girl",
+              "color": "#9fd3ff"
+            }
+          ],
+          "id": "s06"
+        },
+        {
+          "at": "The old cobbler",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "cobbler",
+              "at": "center",
+              "face": "proud",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "id": "s07"
+        },
+        {
+          "at": "Now his hammer glows",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "cobbler",
+              "at": "center",
+              "face": "wow",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glows",
+              "on": "cobbler",
+              "part": "hand",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "So master mages never play",
+          "place": "street",
+          "cast": [
+            {
+              "who": "stormmage",
+              "at": "center",
+              "face": "worried",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "id": "s09"
+        },
+        {
+          "at": "No cards",
+          "place": "street",
+          "cast": [
+            {
+              "who": "stormmage",
+              "at": "left",
+              "face": "meh",
+              "do": "no",
+              "look": "right"
+            },
+            {
+              "who": "cobbler",
+              "at": "right",
+              "face": "grin",
+              "do": "present",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -25
+          },
+          "id": "s10"
+        },
+        {
+          "at": "race to the door",
+          "place": "street",
+          "cast": [
+            {
+              "who": "girl",
+              "at": "front",
+              "face": "grin",
+              "do": "idle",
+              "move": "run"
+            },
+            {
+              "who": "stormmage",
+              "at": "farRight",
+              "face": "meh",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 45,
+            "move": "follow"
+          },
+          "fx": [
+            {
+              "type": "speed",
+              "at": "race",
+              "on": "girl"
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "And me",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s12"
+        },
+        {
+          "at": "I'm rank F",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "rank",
+              "on": "me",
+              "text": "RANK F",
+              "until": "record"
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "I know zero spells",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -25
+          },
+          "fx": [
+            {
+              "type": "label",
+              "at": "zero",
+              "on": "me",
+              "text": "SPELLS: 0",
+              "until": "record"
+            }
+          ],
+          "id": "s14"
+        },
+        {
+          "at": "Even one would be",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "fist",
+              "then": [
+                {
+                  "at": "record",
+                  "face": "wow",
+                  "do": "cheer"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s15"
+        },
+        {
+          "at": "on the first day of winter break",
+          "place": "market",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "smile",
+              "do": "idle",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "move": "follow"
+          },
+          "sky": "dusk",
+          "extras": 3,
+          "id": "s16"
+        },
+        {
+          "at": "I saw Val the Mage",
+          "place": "market",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "dusk",
+          "props": [
+            {
+              "id": "lumen",
+              "kind": "owl",
+              "color": "#eeeeee",
+              "at": [
+                1.6,
+                -0.5
+              ],
+              "y": 2.4
+            }
+          ],
+          "whoosh": true,
+          "id": "s17"
+        },
+        {
+          "at": "Buying socks",
+          "place": "market",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "id": "s18"
+        },
+        {
+          "at": "My best friend Mira",
+          "place": "market",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "left",
+              "face": "worried",
+              "do": "hold",
+              "look": "right"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "determined",
+              "do": "idle",
+              "look": "val"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "sky": "dusk",
+          "id": "s19"
+        },
+        {
+          "at": "Whatever you're thinking",
+          "place": "market",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "scared",
+              "do": "no"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "id": "s20"
+        },
+        {
+          "at": "I challenge you",
+          "place": "market",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "point",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "gasp",
+            "do": "shock"
+          },
+          "id": "s21"
+        },
+        {
+          "at": "To what exactly",
+          "place": "market",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push",
+            "speed": 1.4
+          },
+          "sky": "dusk",
+          "props": [
+            {
+              "id": "lumen",
+              "kind": "owl",
+              "color": "#eeeeee",
+              "at": [
+                1.6,
+                -0.5
+              ],
+              "y": 2.4
+            }
+          ],
+          "id": "s22"
+        },
+        {
+          "at": "I hadn't thought that far",
+          "place": "market",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "dusk",
+          "id": "s23"
+        },
+        {
+          "at": "A staring contest",
+          "place": "market",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "idle",
+              "look": "right"
+            },
+            {
+              "who": "val",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10
+          },
+          "sky": "dusk",
+          "id": "s24"
+        },
+        {
+          "at": "Val didn't blink",
+          "place": "market",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -10,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "id": "s25"
+        },
+        {
+          "at": "Lumen didn't blink",
+          "place": "market",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 15,
+            "move": "push",
+            "on": "prop:lumen"
+          },
+          "sky": "dusk",
+          "props": [
+            {
+              "id": "lumen",
+              "kind": "owl",
+              "color": "#eeeeee",
+              "at": [
+                0,
+                0
+              ],
+              "y": 1.5
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "I blinked so hard",
+          "place": "market",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "blink",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "shock",
+              "at": "blinked",
+              "on": "me"
+            }
+          ],
+          "id": "s27"
+        },
+        {
+          "at": "Arm wrestling",
+          "place": "market",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "angry",
+              "do": "fist",
+              "look": "right"
+            },
+            {
+              "who": "val",
+              "at": "right",
+              "face": "smug",
+              "do": "point",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 10
+          },
+          "sky": "dusk",
+          "id": "s28"
+        },
+        {
+          "at": "Val used one finger",
+          "place": "market",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "finger",
+                  "do": "fall"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "puff",
+              "at": "finger",
+              "on": "me",
+              "part": "feet"
+            }
+          ],
+          "id": "s29"
+        },
+        {
+          "at": "Chess",
+          "place": "market",
+          "cast": [
+            {
+              "who": "val",
+              "at": "left",
+              "face": "smug",
+              "do": "present",
+              "look": "right"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "worried",
+              "do": "think",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "label",
+              "at": "three",
+              "on": "val",
+              "text": "CHECKMATE",
+              "until": "works"
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "still not sure how chess works",
+          "place": "market",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "question",
+              "at": "chess",
+              "on": "me"
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "A race across the square",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "idle",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "speed",
+              "at": "race",
+              "on": "me"
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "Val opened a portal",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "portal",
+              "at": "portal",
+              "on": "val",
+              "color": "#3fb7c9"
+            }
+          ],
+          "id": "s33"
+        },
+        {
+          "at": "eating my apple",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "val",
+              "at": "left",
+              "face": "smug",
+              "do": "eat",
+              "look": "right"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "gasp",
+              "do": "shock",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "props": [
+            {
+              "kind": "apple",
+              "hold": "val"
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "By sunset the whole market",
+          "place": "market",
+          "cast": [
+            {
+              "who": "me",
+              "at": "front",
+              "face": "sad",
+              "do": "idle"
+            },
+            {
+              "who": "val",
+              "at": "back",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "move": "pull"
+          },
+          "sky": "dusk",
+          "crowd": {
+            "n": 9,
+            "where": "around",
+            "face": "laugh",
+            "do": "laugh"
+          },
+          "id": "s35"
+        },
+        {
+          "at": "Seven challenges",
+          "place": "market",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "label",
+              "at": "Seven",
+              "on": "val",
+              "count": [
+                0,
+                7
+              ],
+              "dur": 1.0,
+              "suffix": " WINS"
+            }
+          ],
+          "id": "s36"
+        },
+        {
+          "at": "Seven losses",
+          "place": "market",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "cry",
+              "do": "cry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "label",
+              "at": "losses",
+              "on": "me",
+              "text": "7 LOSSES"
+            }
+          ],
+          "id": "s37"
+        },
+        {
+          "at": "Tomorrow in the arena",
+          "place": "market",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 25,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "props": [
+            {
+              "id": "lumen",
+              "kind": "owl",
+              "color": "#eeeeee",
+              "at": [
+                1.6,
+                -0.5
+              ],
+              "y": 2.4
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "Pick anything you like",
+          "place": "market",
+          "cast": [
+            {
+              "who": "val",
+              "at": "left",
+              "face": "smug",
+              "do": "hips",
+              "look": "right"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "worried",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10
+          },
+          "sky": "dusk",
+          "id": "s39"
+        },
+        {
+          "at": "Then Mira whispered",
+          "place": "market",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "left",
+              "face": "smug",
+              "do": "talk",
+              "look": "right"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "gasp",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -10,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s40"
+        },
+        {
+          "at": "The one thing Val has never done",
+          "place": "market",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "proud",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "move": "pull",
+            "lens": "tele"
+          },
+          "sky": "night",
+          "id": "s41"
+        },
+        {
+          "at": "Not once",
+          "place": "market",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "smug",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -25,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s42"
+        },
+        {
+          "at": "Not in front of anyone",
+          "place": "market",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "id": "s43"
+        },
+        {
+          "at": "Want part two",
+          "place": "market",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 25,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s44"
+        },
+        {
+          "at": "Comment part two",
+          "place": "market",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 2",
+              "sub": "THE CHALLENGE"
+            }
+          ],
+          "id": "s45"
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "parts": 2,
+      "story": {
+        "title": "In this town, beat a mage at anything, learn a spell",
+        "rule": "In this town, if you beat a master mage at anything at all, they have to teach you one spell.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "val": {
+            "build": "tall",
+            "shirt": "#1f7a8c",
+            "front": "suit",
+            "frontAcc": "#e2b33c",
+            "pants": "#145566",
+            "shoes": "#0e2a33",
+            "skin": "#f1c27d",
+            "hair": "fringe",
+            "hairColor": "#9fd0ff",
+            "hat": "wizard",
+            "hatColor": "#1f7a8c",
+            "hatAcc": "#e2b33c",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#1f7a8c",
+            "robeAcc": "#e2b33c",
+            "capeColor": "#3fb7c9"
+          },
+          "mira": {
+            "build": "kid",
+            "shirt": "#f4f4f4",
+            "front": "dress",
+            "frontAcc": "#4cd17a",
+            "pants": "#2e8b57",
+            "shoes": "#ffffff",
+            "skin": "#ffdbac",
+            "hair": "pony",
+            "hairColor": "#c0392b",
+            "extras": [
+              "cape"
+            ],
+            "capeColor": "#4cd17a"
+          },
+          "stormmage": {
+            "build": "tall",
+            "shirt": "#2a3a6a",
+            "front": "buttons",
+            "frontAcc": "#9fd3ff",
+            "pants": "#1a2a4a",
+            "shoes": "#111111",
+            "skin": "#e0a878",
+            "hair": "long",
+            "hairColor": "#c8c8d0",
+            "hat": "wizard",
+            "hatColor": "#2a3a6a",
+            "hatAcc": "#9fd3ff",
+            "extras": [
+              "robe",
+              "mantle"
+            ],
+            "robeColor": "#2a3a6a",
+            "capeColor": "#1a2a4a"
+          },
+          "cobbler": {
+            "build": "round",
+            "shirt": "#8a6a42",
+            "front": "apron",
+            "frontAcc": "#5a3a22",
+            "pants": "#4a2e1a",
+            "shoes": "#2a1a10",
+            "skin": "#c68642",
+            "hair": "bald",
+            "hairColor": "#eeeeee",
+            "faceStyle": {
+              "mustache": "#eeeeee"
+            }
+          },
+          "girl": {
+            "preset": "girl"
+          }
+        },
+        "voices": {
+          "val": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "rate": 0,
+            "pitch": -4
+          },
+          "mira": {
+            "name": "en-US-EmmaMultilingualNeural",
+            "rate": 6,
+            "pitch": 8
+          }
+        },
+        "music": "fun",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "Seven",
+            "7"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, I lost seven challenges in a row to Val the Mage. Tomorrow, the arena.",
+            "mood": "flashback"
+          },
+          {
+            "text": "The arena was full. Half the town came to watch me lose an eighth time.",
+            "mood": "light"
+          },
+          {
+            "text": "So, Hoodie. What's the game?",
+            "mood": "trouble",
+            "speaker": "val",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "Losing. Whoever loses best, wins.",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "proud"
+          },
+          {
+            "text": "The crowd went silent. Val's face did something I had never seen. It panicked.",
+            "mood": "hush"
+          },
+          {
+            "text": "Round one: fall over first. I dropped like a sack of bread. Val tried to fall, and a shield caught Val in mid-air.",
+            "mood": "chaos"
+          },
+          {
+            "text": "That's a reflex. It doesn't count.",
+            "mood": "chaos",
+            "speaker": "val",
+            "emotion": "angry"
+          },
+          {
+            "text": "Round two: miss the target. I missed by a mile. Val aimed at the sky. The spell curved back and hit the bullseye.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Round three, the big one: get hit by a spell. Mira stood in the middle and threw a tiny green spark at us.",
+            "mood": "trouble"
+          },
+          {
+            "text": "I jumped right into it. Perfect hit. Val's body dodged it on its own, like a cat avoiding a bath.",
+            "mood": "chaos"
+          },
+          {
+            "text": "I flew back and landed in the sand. Best loss of my life.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Winner, by losing... Hoodie.",
+            "mood": "light",
+            "speaker": "mira",
+            "emotion": "excited"
+          },
+          {
+            "text": "Val just stood there, holding a perfect record, looking miserable.",
+            "mood": "light"
+          },
+          {
+            "text": "The rule is the rule. Val had to teach me one spell. A small one. Light.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Lux. Say it like you mean it.",
+            "mood": "wonder",
+            "speaker": "val",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "I meant it. A tiny grey spark floated up and landed on Val's hat.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Val's hat caught fire. So now I know one spell, and Val knows how to lose one hat.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Follow for more towns. And never challenge me to losing.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously in this town",
+          "place": "market",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "blink",
+              "do": "shock",
+              "look": "right"
+            },
+            {
+              "who": "val",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "look": "flashback",
+          "sky": "dusk",
+          "id": "s01"
+        },
+        {
+          "at": "seven challenges in a row",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "val",
+              "at": "left",
+              "face": "smug",
+              "do": "eat",
+              "look": "right"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "gasp",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "look": "flashback",
+          "sky": "dusk",
+          "props": [
+            {
+              "kind": "apple",
+              "hold": "val"
+            }
+          ],
+          "id": "s02"
+        },
+        {
+          "at": "Tomorrow the arena",
+          "place": "market",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "look": "flashback",
+          "sky": "dusk",
+          "id": "s03"
+        },
+        {
+          "at": "The arena was full",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "pull"
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "laugh",
+            "do": "cheer"
+          },
+          "id": "s04"
+        },
+        {
+          "at": "Half the town came",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "proud",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "happy",
+            "do": "cheer"
+          },
+          "id": "s05"
+        },
+        {
+          "at": "lose an eighth time",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s06"
+        },
+        {
+          "at": "So Hoodie",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "smug",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "props": [
+            {
+              "id": "lumen",
+              "kind": "owl",
+              "color": "#eeeeee",
+              "at": [
+                1.8,
+                -0.5
+              ],
+              "y": 2.6
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "What's the game",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "left",
+              "face": "smug",
+              "do": "point",
+              "look": "right"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "grin",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -25
+          },
+          "id": "s08"
+        },
+        {
+          "at": "Whoever loses best",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "id": "s09"
+        },
+        {
+          "at": "The crowd went silent",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "grin",
+              "do": "idle",
+              "look": "right"
+            },
+            {
+              "who": "val",
+              "at": "right",
+              "face": "meh",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "crowd": {
+            "n": 10,
+            "where": "behind",
+            "face": "gasp",
+            "do": "idle"
+          },
+          "sfx": [
+            {
+              "at": "silent",
+              "s": "crickets"
+            }
+          ],
+          "id": "s10"
+        },
+        {
+          "at": "Val's face did something",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s11"
+        },
+        {
+          "at": "It panicked",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "idle",
+              "then": [
+                {
+                  "at": "panicked",
+                  "face": "scared",
+                  "do": "shock"
+                }
+              ]
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": 10,
+            "move": "push",
+            "speed": 1.6
+          },
+          "fx": [
+            {
+              "type": "shock",
+              "at": "panicked",
+              "on": "val"
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "Round one",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "determined",
+              "do": "idle",
+              "look": "right"
+            },
+            {
+              "who": "val",
+              "at": "right",
+              "face": "worried",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "hud": [
+            {
+              "type": "versus",
+              "left": "HOODIE (F)",
+              "right": "VAL (A)",
+              "at": "Round"
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "I dropped like a sack",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "happy",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "id": "s14"
+        },
+        {
+          "at": "Val tried to fall",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "determined",
+              "do": "fall"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "shield",
+              "at": "shield",
+              "on": "val",
+              "color": "#3fb7c9"
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "caught Val in mid-air",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "gasp",
+              "do": "float",
+              "y": 1.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "shield",
+              "on": "val",
+              "color": "#3fb7c9"
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "That's a reflex",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "angry",
+              "do": "angry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s17"
+        },
+        {
+          "at": "Round two",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "grin",
+              "do": "throw",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "props": [
+            {
+              "id": "tgt",
+              "kind": "sign",
+              "at": [
+                4,
+                -3
+              ],
+              "text": [
+                "TARGET"
+              ]
+            }
+          ],
+          "id": "s18"
+        },
+        {
+          "at": "I missed by a mile",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "puff",
+              "at": "mile",
+              "on": [
+                8,
+                2,
+                -8
+              ]
+            }
+          ],
+          "id": "s19"
+        },
+        {
+          "at": "Val aimed at the sky",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "determined",
+              "do": "castUp"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "orb",
+              "at": "aimed",
+              "on": "val",
+              "color": "#3fb7c9"
+            }
+          ],
+          "id": "s20"
+        },
+        {
+          "at": "curved back",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "left",
+              "face": "scared",
+              "do": "idle",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "props": [
+            {
+              "id": "tgt",
+              "kind": "sign",
+              "at": [
+                3,
+                -1
+              ],
+              "text": [
+                "TARGET"
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "beam",
+              "at": "curved",
+              "on": "val",
+              "to": "prop:tgt",
+              "color": "#3fb7c9"
+            }
+          ],
+          "id": "s21"
+        },
+        {
+          "at": "hit the bullseye",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "cry",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "bullseye",
+              "on": "val",
+              "part": "above",
+              "color": "#3fb7c9"
+            }
+          ],
+          "crowd": {
+            "n": 8,
+            "where": "behind",
+            "face": "happy",
+            "do": "clap"
+          },
+          "id": "s22"
+        },
+        {
+          "at": "Round three the big one",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "farLeft",
+              "face": "determined",
+              "do": "idle",
+              "look": "right"
+            },
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            },
+            {
+              "who": "val",
+              "at": "farRight",
+              "face": "worried",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "push"
+          },
+          "id": "s23"
+        },
+        {
+          "at": "get hit by a spell",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s24"
+        },
+        {
+          "at": "Mira stood in the middle",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -25
+          },
+          "id": "s25"
+        },
+        {
+          "at": "threw a tiny green spark",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "determined",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "fx": [
+            {
+              "type": "orb",
+              "at": "threw",
+              "on": "mira",
+              "color": "#4cd17a"
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "I jumped right into it",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "left",
+              "face": "worried",
+              "do": "cast",
+              "look": "right"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "grin",
+              "do": "jump",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "fx": [
+            {
+              "type": "attack",
+              "at": "jumped",
+              "on": "mira",
+              "to": "me",
+              "kind": "orb",
+              "power": 1,
+              "from": "hand",
+              "color": "#4cd17a",
+              "element": "nature"
+            }
+          ],
+          "id": "s27"
+        },
+        {
+          "at": "Perfect hit",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "hurt"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "fx": [
+            {
+              "type": "impact",
+              "at": "Perfect",
+              "on": "me",
+              "color": "#4cd17a",
+              "style": "flash"
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "Val's body dodged it",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "scared",
+              "do": "idle",
+              "to": "left",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25
+          },
+          "fx": [
+            {
+              "type": "afterimage",
+              "at": "dodged",
+              "on": "val",
+              "n": 3,
+              "color": "#3fb7c9"
+            },
+            {
+              "type": "dash",
+              "at": "dodged",
+              "on": "val"
+            }
+          ],
+          "id": "s29"
+        },
+        {
+          "at": "like a cat avoiding a bath",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "angry",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "id": "s30"
+        },
+        {
+          "at": "I flew back",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                1.5,
+                2
+              ],
+              "face": "happy",
+              "do": "knockback"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "high"
+          },
+          "fx": [
+            {
+              "type": "shockwave",
+              "at": "landed",
+              "on": "me",
+              "color": "#4cd17a"
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "Best loss of my life",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "id": "s32"
+        },
+        {
+          "at": "Winner by losing",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "mira",
+              "at": "center",
+              "face": "happy",
+              "do": "pointUp"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15
+          },
+          "hud": [
+            {
+              "type": "stamp",
+              "text": "WINNER",
+              "color": "#2ec27e",
+              "at": "Hoodie"
+            }
+          ],
+          "id": "s33"
+        },
+        {
+          "at": "Val just stood there",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "laugh",
+              "do": "cheer"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "crowd": {
+            "n": 12,
+            "where": "around",
+            "face": "happy",
+            "do": "cheer"
+          },
+          "fx": [
+            {
+              "type": "confetti",
+              "at": "stood",
+              "on": "me"
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "looking miserable",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "lens": "tele"
+          },
+          "props": [
+            {
+              "id": "lumen",
+              "kind": "owl",
+              "color": "#eeeeee",
+              "at": [
+                1.8,
+                -0.5
+              ],
+              "y": 2.6
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "The rule is the rule",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "left",
+              "face": "meh",
+              "do": "talk",
+              "look": "right"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "wow",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "id": "s36"
+        },
+        {
+          "at": "Val had to teach me",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "angry",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 25,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "id": "s37"
+        },
+        {
+          "at": "A small one",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "mana",
+              "at": "small",
+              "on": "val",
+              "color": "#3fb7c9"
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "Light",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "Light",
+              "on": "val",
+              "part": "hand",
+              "color": "#3fb7c9"
+            }
+          ],
+          "id": "s39"
+        },
+        {
+          "at": "Say it like you mean it",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "hud": [
+            {
+              "type": "spell",
+              "text": "Lux",
+              "at": "Lux"
+            }
+          ],
+          "id": "s40"
+        },
+        {
+          "at": "I meant it",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "determined",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "mana",
+              "at": "meant",
+              "on": "me",
+              "color": "#9a9a9a"
+            }
+          ],
+          "id": "s41"
+        },
+        {
+          "at": "A tiny grey spark",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "cast"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "spark",
+              "on": "me",
+              "part": "hand",
+              "color": "#b0b0b0"
+            }
+          ],
+          "id": "s42"
+        },
+        {
+          "at": "landed on Val's hat",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "meh",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "move": "up"
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "landed",
+              "on": "val",
+              "part": "head",
+              "color": "#b0b0b0"
+            }
+          ],
+          "id": "s43"
+        },
+        {
+          "at": "Val's hat caught fire",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "fire",
+              "at": "fire",
+              "on": "val",
+              "part": "head",
+              "until": "Follow"
+            },
+            {
+              "type": "shock",
+              "at": "fire",
+              "on": "val"
+            }
+          ],
+          "id": "s44"
+        },
+        {
+          "at": "So now I know one spell",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "grin",
+              "do": "fist",
+              "look": "right"
+            },
+            {
+              "who": "val",
+              "at": "right",
+              "face": "angry",
+              "do": "angry",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "spell",
+              "on": "val",
+              "part": "head"
+            }
+          ],
+          "id": "s45"
+        },
+        {
+          "at": "how to lose one hat",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "val",
+              "at": "center",
+              "face": "cry",
+              "do": "facepalm"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "smoke",
+              "on": "val",
+              "part": "head"
+            }
+          ],
+          "id": "s46"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "id": "s47"
+        },
+        {
+          "at": "never challenge me to losing",
+          "place": "arena",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "wave",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "dusk",
+          "id": "s48"
+        }
+      ]
+    }
+  ]
+}
