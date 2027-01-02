@@ -1,4138 +1,4138 @@
 {
- "id": "S0070",
- "engine": "kit",
- "rule": "In this town, on the coldest night of the year, the stone knight in the square wakes up and goes looking for someone.",
- "title": "In this town, the stone knight wakes up on the coldest night",
- "description": "On the coldest night, the stone knight in the square wakes up and asks every door for someone. This year he stopped in front of me.",
- "hashtags": [
-  "#statue",
-  "#knight",
-  "#love",
-  "#coldestnight",
-  "#fantasy",
-  "#medieval"
- ],
- "parts": [
-  {
-   "part": 1,
-   "parts": 3,
-   "story": {
-    "title": "In this town, the stone knight wakes up on the coldest night",
-    "rule": "In this town, on the coldest night of the year, the stone knight in the square wakes up and goes looking for someone.",
-    "era": "medieval",
-    "cast": {
-     "me": {
-      "build": "kid",
-      "shirt": "#f77f00",
-      "front": "hoodie",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#ffffff",
-      "skin": "#f1c27d",
-      "hair": "messy",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "glasses": "#111111",
-       "freckles": 1
-      }
-     },
-     "bumble": {
-      "build": "tall",
-      "shirt": "#8f8f8f",
-      "front": "armor",
-      "frontAcc": "#6f6f6f",
-      "sleeves": "#8f8f8f",
-      "pants": "#7a7a7a",
-      "shoes": "#5f5f5f",
-      "gloves": "#8a8a8a",
-      "skin": "#a7a7a7",
-      "hair": "short",
-      "hairColor": "#7a7a7a",
-      "extras": [
-       "pauldrons",
-       "cape"
-      ],
-      "capeColor": "#7f7f7f",
-      "faceStyle": {
-       "mustache": "#8a8a8a",
-       "brow": "#6a6a6a"
-      }
-     },
-     "granny_pell": {
-      "build": "small",
-      "shirt": "#8a5a9a",
-      "front": "buttons",
-      "frontAcc": "#f2e2c2",
-      "pants": "#5a3a6a",
-      "shoes": "#3a2a1a",
-      "skin": "#f1c27d",
-      "hair": "bun",
-      "hairColor": "#e8e8e8",
-      "extras": [
-       "sash"
-      ],
-      "faceStyle": {
-       "glasses": "#6a4a2a",
-       "blush": 1
-      }
-     },
-     "gorm": {
-      "build": "round",
-      "shirt": "#5a4a40",
-      "front": "buttons",
-      "frontAcc": "#2a1a10",
-      "pants": "#3a2a20",
-      "shoes": "#1a1010",
-      "skin": "#c68642",
-      "hair": "short",
-      "hairColor": "#1a1010",
-      "extras": [
-       "goggles"
+  "id": "S0070",
+  "engine": "kit",
+  "rule": "In this town, on the coldest night of the year, the stone knight in the square wakes up and goes looking for someone.",
+  "title": "In this town, the stone knight wakes up on the coldest night",
+  "description": "On the coldest night, the stone knight in the square wakes up and asks every door for someone. This year he stopped in front of me.",
+  "hashtags": [
+    "#statue",
+    "#knight",
+    "#love",
+    "#coldestnight",
+    "#fantasy",
+    "#medieval"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "parts": 3,
+      "story": {
+        "title": "In this town, the stone knight wakes up on the coldest night",
+        "rule": "In this town, on the coldest night of the year, the stone knight in the square wakes up and goes looking for someone.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "bumble": {
+            "build": "tall",
+            "shirt": "#8f8f8f",
+            "front": "armor",
+            "frontAcc": "#6f6f6f",
+            "sleeves": "#8f8f8f",
+            "pants": "#7a7a7a",
+            "shoes": "#5f5f5f",
+            "gloves": "#8a8a8a",
+            "skin": "#a7a7a7",
+            "hair": "short",
+            "hairColor": "#7a7a7a",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#7f7f7f",
+            "faceStyle": {
+              "mustache": "#8a8a8a",
+              "brow": "#6a6a6a"
+            }
+          },
+          "granny_pell": {
+            "build": "small",
+            "shirt": "#8a5a9a",
+            "front": "buttons",
+            "frontAcc": "#f2e2c2",
+            "pants": "#5a3a6a",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e8e8e8",
+            "extras": [
+              "sash"
+            ],
+            "faceStyle": {
+              "glasses": "#6a4a2a",
+              "blush": 1
+            }
+          },
+          "gorm": {
+            "build": "round",
+            "shirt": "#5a4a40",
+            "front": "buttons",
+            "frontAcc": "#2a1a10",
+            "pants": "#3a2a20",
+            "shoes": "#1a1010",
+            "skin": "#c68642",
+            "hair": "short",
+            "hairColor": "#1a1010",
+            "extras": [
+              "goggles"
+            ]
+          },
+          "tobia": {
+            "build": "round",
+            "shirt": "#f0ead8",
+            "front": "buttons",
+            "frontAcc": "#c9a227",
+            "pants": "#6b4a2b",
+            "shoes": "#3a2614",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#6b4a2b",
+            "hat": "chef",
+            "hatColor": "#ffffff",
+            "extras": [
+              "sash"
+            ]
+          },
+          "mum": {
+            "build": "adult",
+            "shirt": "#4a7ab0",
+            "front": "dress",
+            "frontAcc": "#ffffff",
+            "pants": "#2a4a70",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#5a3a1a",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "guard": {
+            "build": "adult",
+            "shirt": "#8a929e",
+            "front": "armor",
+            "frontAcc": "#a3141e",
+            "pants": "#5a606a",
+            "shoes": "#3a3e46",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons"
+            ]
+          }
+        },
+        "voices": {
+          "bumble": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-16Hz",
+            "rate": "-14%"
+          },
+          "granny_pell": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "gorm": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-4%"
+          },
+          "tobia": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": -5,
+            "pitch": -6
+          },
+          "mum": {
+            "name": "en-US-EmmaMultilingualNeural"
+          }
+        },
+        "music": "calm",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part two",
+            "PART 2"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "In this town, on the coldest night of the year, the stone knight in the square wakes up and goes looking for someone.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Nobody knows who. He just walks, very slowly, and asks every door the same question.",
+            "mood": "wonder"
+          },
+          {
+            "text": "He is also the clumsiest statue in the realm. Last year he stepped on the bakery. The year before, he hugged the clock tower, and it rang for a week.",
+            "mood": "playful"
+          },
+          {
+            "text": "So on the coldest night, the Town gets ready. Gorm the blacksmith forges iron doors. Tobia the baker leaves bread on every step, in case the knight is hungry.",
+            "mood": "light"
+          },
+          {
+            "text": "Nobody should walk all night hungry.",
+            "mood": "light",
+            "speaker": "tobia"
+          },
+          {
+            "text": "And me? I've never seen him. Mum locks me in every year.",
+            "mood": "playful"
+          },
+          {
+            "text": "Bed. Now. And don't look out the window.",
+            "mood": "playful",
+            "speaker": "mum"
+          },
+          {
+            "text": "Goodnight, Mum.",
+            "mood": "playful",
+            "speaker": "me",
+            "emotion": "deadpan"
+          },
+          {
+            "text": "So obviously, I looked out the window.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "The strangest thing wasn't the knight. It was Granny Pell. The tiny lady who always wins every prize in town. She shut her curtains at sunset, and she never does that.",
+            "mood": "hush"
+          },
+          {
+            "text": "At midnight the ground shook. The plinth in the square was empty.",
+            "mood": "trouble"
+          },
+          {
+            "text": "It was the coldest night of the year, and still not one flake of snow.",
+            "mood": "night"
+          },
+          {
+            "text": "Boom. Boom. A stone knight three times taller than Gorm walked down our street, knocking the chimneys off like hats.",
+            "mood": "chaos"
+          },
+          {
+            "text": "I climbed out, just to see better. That was the plan. Then he stopped. Right in front of me.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "Little one. Where is she?",
+            "mood": "hush",
+            "speaker": "bumble",
+            "emotion": "sad"
+          },
+          {
+            "text": "Want part two? Comment part two!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "opener": "rooftops"
+          },
+          "sky": "dusk",
+          "id": "s01"
+        },
+        {
+          "at": "the stone knight in the square",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "up",
+            "height": "low",
+            "on": "prop:st"
+          },
+          "sky": "dusk",
+          "props": [
+            {
+              "id": "st",
+              "kind": "statue",
+              "who": "knight",
+              "big": true,
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "id": "s02"
+        },
+        {
+          "at": "goes looking for someone",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sad",
+              "do": "idle",
+              "look": "away",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "move": "pull"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "mist",
+              "on": "bumble",
+              "color": "#c8d8ff"
+            }
+          ],
+          "id": "s03"
+        },
+        {
+          "at": "Nobody knows who",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "left",
+              "face": "worried",
+              "do": "shrug",
+              "look": "right"
+            },
+            {
+              "who": "folk5",
+              "at": "right",
+              "face": "worried",
+              "do": "shrug",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "id": "s04"
+        },
+        {
+          "at": "He just walks very slowly",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "left",
+              "face": "sad",
+              "do": "idle",
+              "to": "center",
+              "move": "walk",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "move": "follow",
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s05"
+        },
+        {
+          "at": "asks every door",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": [
+                2,
+                -2
+              ],
+              "face": "sad",
+              "do": "talk",
+              "look": "left",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s06"
+        },
+        {
+          "at": "the same question",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "folk2",
+              "at": "door",
+              "face": "scared",
+              "do": "scared",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s07"
+        },
+        {
+          "at": "the clumsiest statue in the realm",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s08"
+        },
+        {
+          "at": "Last year he stepped on the bakery",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": [
+                0,
+                2
+              ],
+              "face": "gasp",
+              "do": "shock",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "sky": "night",
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "puff",
+              "at": "stepped",
+              "on": "bumble",
+              "part": "feet"
+            },
+            {
+              "type": "shake",
+              "at": "stepped",
+              "amount": 0.6
+            }
+          ],
+          "id": "s09"
+        },
+        {
+          "at": "he hugged the clock tower",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": [
+                0,
+                2
+              ],
+              "face": "love",
+              "do": "hug",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "move": "up"
+          },
+          "sky": "night",
+          "look": "flashback",
+          "clock": [
+            12,
+            0
+          ],
+          "id": "s10"
+        },
+        {
+          "at": "it rang for a week",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "folk3",
+              "at": "center",
+              "face": "sleepy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "day",
+          "look": "flashback",
+          "fx": [
+            {
+              "type": "notes",
+              "at": "rang",
+              "on": "folk3",
+              "part": "above"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "rang",
+              "s": "bell"
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "the Town gets ready",
+          "place": "street",
+          "cast": [
+            {
+              "who": "folk1",
+              "at": "left",
+              "face": "determined",
+              "do": "carry"
+            },
+            {
+              "who": "folk6",
+              "at": "right",
+              "face": "worried",
+              "do": "carry"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "props": [
+            {
+              "kind": "crate",
+              "hold": "folk1"
+            },
+            {
+              "kind": "crate",
+              "hold": "folk6"
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "Gorm the blacksmith forges iron doors",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "proud",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "dusk",
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "forges",
+              "on": "gorm",
+              "part": "hand",
+              "color": "#ff9a3a"
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "Tobia the baker",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "smile",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "dusk",
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "tobia"
+            }
+          ],
+          "id": "s14"
+        },
+        {
+          "at": "leaves bread on every step",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "props": [
+            {
+              "kind": "loaf",
+              "at": [
+                -2,
+                1
+              ]
+            },
+            {
+              "kind": "loaf",
+              "at": [
+                2,
+                1
+              ]
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "in case the knight is hungry",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "happy",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -25
+          },
+          "sky": "dusk",
+          "props": [
+            {
+              "kind": "loaf",
+              "at": [
+                0.8,
+                1.6
+              ]
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "Nobody should walk all night",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "smile",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 15,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "id": "s17"
+        },
+        {
+          "at": "And me",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 0
+          },
+          "sky": "roomNight",
+          "id": "s18"
+        },
+        {
+          "at": "I've never seen him",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "id": "s19"
+        },
+        {
+          "at": "Mum locks me in",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "left",
+              "face": "determined",
+              "do": "point",
+              "look": "right"
+            },
+            {
+              "who": "me",
+              "at": "right",
+              "face": "sheepish",
+              "do": "idle",
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "id": "s20"
+        },
+        {
+          "at": "Bed Now",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "center",
+              "face": "angry",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "id": "s21"
+        },
+        {
+          "at": "don't look out the window",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "center",
+              "face": "determined",
+              "do": "point"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -25
+          },
+          "sky": "roomNight",
+          "id": "s22"
+        },
+        {
+          "at": "Goodnight Mum",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "bed",
+              "face": "smug",
+              "do": "sleep"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -15,
+            "height": "high"
+          },
+          "sky": "roomNight",
+          "id": "s23"
+        },
+        {
+          "at": "So obviously",
+          "place": "bedroom",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "sneak",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25,
+            "back": true
+          },
+          "sky": "roomNight",
+          "id": "s24"
+        },
+        {
+          "at": "I looked out the window",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": 15,
+            "move": "push",
+            "height": "high"
+          },
+          "sky": "night",
+          "id": "s25"
+        },
+        {
+          "at": "The strangest thing",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "look"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "id": "s26"
+        },
+        {
+          "at": "It was Granny Pell",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "sad",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "whoosh": true,
+          "id": "s27"
+        },
+        {
+          "at": "always wins every prize in town",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "smug",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "day",
+          "look": "flashback",
+          "props": [
+            {
+              "kind": "trophy",
+              "hold": "granny_pell"
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "She shut her curtains",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "door",
+              "face": "sad",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "dusk",
+          "id": "s29"
+        },
+        {
+          "at": "at sunset",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -25,
+            "move": "push"
+          },
+          "sky": "dusk",
+          "id": "s30"
+        },
+        {
+          "at": "she never does that",
+          "place": "neighbor",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "move": "pull",
+            "lens": "tele"
+          },
+          "sky": "night",
+          "id": "s31"
+        },
+        {
+          "at": "At midnight the ground shook",
+          "place": "plazaEast",
+          "cast": [
+            {
+              "who": "folk4",
+              "at": "center",
+              "face": "scared",
+              "do": "scared"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "clock": [
+            12,
+            0
+          ],
+          "fx": [
+            {
+              "type": "shake",
+              "at": "shook",
+              "amount": 0.8
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "The plinth in the square was empty",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "move": "push",
+            "on": "prop:pl"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "pl",
+              "kind": "sign",
+              "at": [
+                0,
+                0
+              ],
+              "text": [
+                "SIR BUMBLE",
+                "THE CLUMSY"
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "mist",
+              "on": [
+                0,
+                0,
+                0
+              ],
+              "color": "#c8d8ff"
+            }
+          ],
+          "id": "s33"
+        },
+        {
+          "at": "the coldest night of the year",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "up"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "coldest",
+              "on": "me",
+              "part": "face",
+              "color": "#bfe8ff",
+              "until": "snow"
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "Boom",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sad",
+              "do": "idle",
+              "to": "front",
+              "move": "walk",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 0,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "shake",
+              "at": "Boom",
+              "amount": 0.7
+            }
+          ],
+          "sfx": [
+            {
+              "at": "Boom",
+              "s": "hit"
+            }
+          ],
+          "id": "s35"
+        },
+        {
+          "at": "three times taller than Gorm",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sheepish",
+              "do": "idle",
+              "to": "front",
+              "move": "walk",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25,
+            "move": "up",
+            "height": "low",
+            "lens": "wide"
+          },
+          "sky": "night",
+          "id": "s36"
+        },
+        {
+          "at": "walked down our street",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sad",
+              "do": "idle",
+              "to": "front",
+              "move": "walk",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -25,
+            "move": "follow",
+            "height": "high"
+          },
+          "sky": "night",
+          "id": "s37"
+        },
+        {
+          "at": "knocking the chimneys off",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "move": "shake"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "chimneys",
+              "on": "bumble",
+              "part": "head"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "chimneys",
+              "s": "crunch"
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "like hats",
+          "place": "street",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "id": "s39"
+        },
+        {
+          "at": "I climbed out",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "door",
+              "face": "grin",
+              "do": "sneak",
+              "to": "center",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "id": "s40"
+        },
+        {
+          "at": "That was the plan",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20
+          },
+          "sky": "night",
+          "id": "s41"
+        },
+        {
+          "at": "Then he stopped",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                0,
+                3
+              ],
+              "face": "scared",
+              "do": "idle",
+              "look": "bumble"
+            },
+            {
+              "who": "bumble",
+              "at": [
+                0,
+                -2.5
+              ],
+              "face": "sad",
+              "do": "idle",
+              "look": "me",
+              "s": 2.0
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "move": "up",
+            "height": "low",
+            "lens": "wide"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "shake",
+              "at": "stopped",
+              "amount": 0.5
+            }
+          ],
+          "id": "s42"
+        },
+        {
+          "at": "Right in front of me",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "id": "s43"
+        },
+        {
+          "at": "Little one",
+          "place": "home",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sad",
+              "do": "talk",
+              "look": "cam",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s44"
+        },
+        {
+          "at": "Where is she",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                0,
+                3
+              ],
+              "face": "gasp",
+              "do": "idle",
+              "look": "bumble"
+            },
+            {
+              "who": "bumble",
+              "at": [
+                0,
+                -2.5
+              ],
+              "face": "sad",
+              "do": "talk",
+              "look": "me",
+              "s": 2.0
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s45"
+        },
+        {
+          "at": "Want part two",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s46"
+        },
+        {
+          "at": "Comment part two",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 2",
+              "sub": "WHERE IS SHE?"
+            }
+          ],
+          "id": "s47"
+        }
       ]
-     },
-     "tobia": {
-      "build": "round",
-      "shirt": "#f0ead8",
-      "front": "buttons",
-      "frontAcc": "#c9a227",
-      "pants": "#6b4a2b",
-      "shoes": "#3a2614",
-      "skin": "#e0a878",
-      "hair": "short",
-      "hairColor": "#6b4a2b",
-      "hat": "chef",
-      "hatColor": "#ffffff",
-      "extras": [
-       "sash"
+    },
+    {
+      "part": 2,
+      "parts": 3,
+      "story": {
+        "title": "In this town, the stone knight wakes up on the coldest night",
+        "rule": "In this town, on the coldest night of the year, the stone knight in the square wakes up and goes looking for someone.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "bumble": {
+            "build": "tall",
+            "shirt": "#8f8f8f",
+            "front": "armor",
+            "frontAcc": "#6f6f6f",
+            "sleeves": "#8f8f8f",
+            "pants": "#7a7a7a",
+            "shoes": "#5f5f5f",
+            "gloves": "#8a8a8a",
+            "skin": "#a7a7a7",
+            "hair": "short",
+            "hairColor": "#7a7a7a",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#7f7f7f",
+            "faceStyle": {
+              "mustache": "#8a8a8a",
+              "brow": "#6a6a6a"
+            }
+          },
+          "granny_pell": {
+            "build": "small",
+            "shirt": "#8a5a9a",
+            "front": "buttons",
+            "frontAcc": "#f2e2c2",
+            "pants": "#5a3a6a",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e8e8e8",
+            "extras": [
+              "sash"
+            ],
+            "faceStyle": {
+              "glasses": "#6a4a2a",
+              "blush": 1
+            }
+          },
+          "gorm": {
+            "build": "round",
+            "shirt": "#5a4a40",
+            "front": "buttons",
+            "frontAcc": "#2a1a10",
+            "pants": "#3a2a20",
+            "shoes": "#1a1010",
+            "skin": "#c68642",
+            "hair": "short",
+            "hairColor": "#1a1010",
+            "extras": [
+              "goggles"
+            ]
+          },
+          "tobia": {
+            "build": "round",
+            "shirt": "#f0ead8",
+            "front": "buttons",
+            "frontAcc": "#c9a227",
+            "pants": "#6b4a2b",
+            "shoes": "#3a2614",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#6b4a2b",
+            "hat": "chef",
+            "hatColor": "#ffffff",
+            "extras": [
+              "sash"
+            ]
+          },
+          "mum": {
+            "build": "adult",
+            "shirt": "#4a7ab0",
+            "front": "dress",
+            "frontAcc": "#ffffff",
+            "pants": "#2a4a70",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#5a3a1a",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "guard": {
+            "build": "adult",
+            "shirt": "#8a929e",
+            "front": "armor",
+            "frontAcc": "#a3141e",
+            "pants": "#5a606a",
+            "shoes": "#3a3e46",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons"
+            ]
+          }
+        },
+        "voices": {
+          "bumble": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-16Hz",
+            "rate": "-14%"
+          },
+          "granny_pell": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "gorm": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-4%"
+          },
+          "tobia": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": -5,
+            "pitch": -6
+          },
+          "mum": {
+            "name": "en-US-EmmaMultilingualNeural"
+          }
+        },
+        "music": "calm",
+        "tail": 1.2,
+        "captionMerge": [
+          [
+            "part three",
+            "PART 3"
+          ]
+        ],
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, the stone knight woke up on the coldest night, stopped in front of me, and asked: where is she?",
+            "mood": "flashback"
+          },
+          {
+            "text": "Who? Where is who?",
+            "mood": "trouble",
+            "speaker": "me",
+            "emotion": "scared"
+          },
+          {
+            "text": "He didn't answer. He just sighed, and the sigh blew a hat off. I don't wear a hat. It was Gorm's.",
+            "mood": "playful"
+          },
+          {
+            "text": "Gorm came running with the biggest sword he ever forged.",
+            "mood": "trouble"
+          },
+          {
+            "text": "Step away from the boy, rock.",
+            "mood": "trouble",
+            "speaker": "gorm",
+            "emotion": "angry"
+          },
+          {
+            "text": "Gorm swung. The knight didn't even notice. The sword bounced, and Gorm flew into the flour sacks.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Tobia tried bread. The knight held the loaf very gently, looked at it for a long time, and gave it back.",
+            "mood": "light"
+          },
+          {
+            "text": "He's not hungry. He's sad.",
+            "mood": "light",
+            "speaker": "tobia",
+            "emotion": "sad"
+          },
+          {
+            "text": "The guards made a wall of shields. The knight tripped over it, said sorry, and knocked off four more chimneys.",
+            "mood": "chaos"
+          },
+          {
+            "text": "Then I looked at his empty plinth. Through my glasses, there were letters on it that weren't carved. They were glowing.",
+            "mood": "wonder"
+          },
+          {
+            "text": "He only sleeps again when she laughs at him.",
+            "mood": "wonder"
+          },
+          {
+            "text": "And under it, carved in the stone, a name I knew. Sir Bumble. The tallest, clumsiest knight the Town ever had.",
+            "mood": "wonder"
+          },
+          {
+            "text": "Granny Pell's husband.",
+            "mood": "hush"
+          },
+          {
+            "text": "No way.",
+            "mood": "hush",
+            "speaker": "me",
+            "emotion": "surprised"
+          },
+          {
+            "text": "I turned around. The knight was already walking. Down the street, past the bakery, to the only door in town with the curtains shut.",
+            "mood": "trouble"
+          },
+          {
+            "text": "He knocked. Very softly, for a statue. A tiny voice answered from inside.",
+            "mood": "hush"
+          },
+          {
+            "text": "Go away.",
+            "mood": "hush",
+            "speaker": "granny_pell",
+            "emotion": "sad"
+          },
+          {
+            "text": "Want part three? Comment part three!",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously in this town",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "on": "prop:pl"
+          },
+          "sky": "night",
+          "look": "flashback",
+          "props": [
+            {
+              "id": "pl",
+              "kind": "sign",
+              "at": [
+                0,
+                0
+              ],
+              "text": [
+                "SIR BUMBLE",
+                "THE CLUMSY"
+              ]
+            }
+          ],
+          "id": "s01"
+        },
+        {
+          "at": "woke up on the coldest night",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sad",
+              "do": "idle",
+              "to": "front",
+              "move": "walk",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "move": "follow"
+          },
+          "sky": "night",
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "stopped in front of me",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": [
+                0,
+                3
+              ],
+              "face": "scared",
+              "do": "idle",
+              "look": "bumble"
+            },
+            {
+              "who": "bumble",
+              "at": [
+                0,
+                -2.5
+              ],
+              "face": "sad",
+              "do": "idle",
+              "look": "me",
+              "s": 2.0
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "height": "low"
+          },
+          "sky": "night",
+          "look": "flashback",
+          "id": "s03"
+        },
+        {
+          "at": "where is she",
+          "place": "home",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sad",
+              "do": "talk",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "look": "flashback",
+          "id": "s04"
+        },
+        {
+          "at": "Where is who",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "scared",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s05"
+        },
+        {
+          "at": "He didn't answer",
+          "place": "home",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sad",
+              "do": "idle",
+              "look": "away",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s06"
+        },
+        {
+          "at": "He just sighed",
+          "place": "home",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sad",
+              "do": "idle",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sighed",
+              "on": "bumble",
+              "part": "face"
+            }
+          ],
+          "id": "s07"
+        },
+        {
+          "at": "the sigh blew a hat off",
+          "place": "street",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "drop",
+              "at": "hat",
+              "on": "gorm",
+              "item": "hat"
+            },
+            {
+              "type": "puff",
+              "at": "sigh",
+              "on": "gorm",
+              "part": "head"
+            }
+          ],
+          "id": "s08"
+        },
+        {
+          "at": "I don't wear a hat",
+          "place": "home",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "meh",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -25
+          },
+          "sky": "night",
+          "id": "s09"
+        },
+        {
+          "at": "It was Gorm's",
+          "place": "street",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "angry",
+              "do": "angry"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s10"
+        },
+        {
+          "at": "Gorm came running",
+          "place": "street",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "left",
+              "face": "angry",
+              "do": "idle",
+              "to": "right",
+              "move": "run"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "follow"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "greatsword",
+              "hold": "gorm"
+            }
+          ],
+          "fx": [
+            {
+              "type": "speed",
+              "at": "running",
+              "on": "gorm"
+            }
+          ],
+          "id": "s11"
+        },
+        {
+          "at": "Step away from the boy",
+          "place": "street",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "shout",
+              "do": "fist"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "greatsword",
+              "hold": "gorm"
+            }
+          ],
+          "id": "s12"
+        },
+        {
+          "at": "Gorm swung",
+          "place": "street",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "farLeft",
+              "face": "shout",
+              "do": "idle",
+              "look": "bumble"
+            },
+            {
+              "who": "bumble",
+              "at": "farRight",
+              "face": "sad",
+              "do": "idle",
+              "look": "gorm",
+              "s": 2.0
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 0
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "greatsword",
+              "hold": "gorm"
+            }
+          ],
+          "fx": [
+            {
+              "type": "blade",
+              "at": "swung",
+              "on": "gorm",
+              "to": "bumble",
+              "style": "steel"
+            }
+          ],
+          "id": "s13"
+        },
+        {
+          "at": "didn't even notice",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "meh",
+              "do": "idle",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s14"
+        },
+        {
+          "at": "The sword bounced",
+          "place": "street",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -25
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "greatsword",
+              "hold": "gorm"
+            }
+          ],
+          "fx": [
+            {
+              "type": "sparkle",
+              "at": "bounced",
+              "on": "gorm",
+              "part": "hand",
+              "color": "#ffffff"
+            }
+          ],
+          "id": "s15"
+        },
+        {
+          "at": "Gorm flew into the flour sacks",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "gorm",
+              "at": [
+                1.5,
+                2
+              ],
+              "face": "scared",
+              "do": "knockback"
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "height": "high"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "puff",
+              "at": "sacks",
+              "on": "gorm",
+              "color": "#ffffff",
+              "size": 2
+            }
+          ],
+          "id": "s16"
+        },
+        {
+          "at": "Tobia tried bread",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "smile",
+              "do": "present"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "tobia"
+            }
+          ],
+          "id": "s17"
+        },
+        {
+          "at": "held the loaf very gently",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": [
+                0,
+                -2
+              ],
+              "face": "sad",
+              "do": "hold",
+              "s": 2.0
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "bumble"
+            }
+          ],
+          "id": "s18"
+        },
+        {
+          "at": "looked at it for a long time",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sad",
+              "do": "hold",
+              "s": 2.0
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "bumble"
+            }
+          ],
+          "id": "s19"
+        },
+        {
+          "at": "and gave it back",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "sad",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "loaf",
+              "hold": "tobia"
+            }
+          ],
+          "id": "s20"
+        },
+        {
+          "at": "He's not hungry",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "center",
+              "face": "sad",
+              "do": "talk"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s21"
+        },
+        {
+          "at": "He's sad",
+          "place": "bakery",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sad",
+              "do": "idle",
+              "s": 2.0,
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 25,
+            "move": "pull",
+            "lens": "tele"
+          },
+          "sky": "night",
+          "id": "s22"
+        },
+        {
+          "at": "The guards made a wall",
+          "place": "street",
+          "cast": [
+            {
+              "who": "guard",
+              "at": "center",
+              "face": "determined",
+              "do": "hold"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "kind": "shield",
+              "hold": "guard",
+              "hand": "L",
+              "style": "tower"
+            }
+          ],
+          "crowd": {
+            "n": 4,
+            "where": "sides",
+            "face": "determined",
+            "do": "fist"
+          },
+          "id": "s23"
+        },
+        {
+          "at": "The knight tripped over it",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "gasp",
+              "do": "fall",
+              "s": 2.0
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "shake",
+              "at": "tripped",
+              "amount": 0.8
+            }
+          ],
+          "id": "s24"
+        },
+        {
+          "at": "said sorry",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sheepish",
+              "do": "bow",
+              "s": 2.0
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15,
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s25"
+        },
+        {
+          "at": "four more chimneys",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -15,
+            "move": "shake"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "chimneys",
+              "on": [
+                0,
+                6,
+                -6
+              ]
+            }
+          ],
+          "sfx": [
+            {
+              "at": "chimneys",
+              "s": "crunch"
+            }
+          ],
+          "id": "s26"
+        },
+        {
+          "at": "his empty plinth",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "look",
+              "look": "prop:pl"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "pl",
+              "kind": "sign",
+              "at": [
+                0,
+                -1
+              ],
+              "text": [
+                "SIR BUMBLE",
+                "THE CLUMSY"
+              ]
+            }
+          ],
+          "id": "s27"
+        },
+        {
+          "at": "Through my glasses",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "glasses",
+              "on": "me",
+              "part": "face",
+              "color": "#ffd23f",
+              "until": "glowing"
+            }
+          ],
+          "id": "s28"
+        },
+        {
+          "at": "weren't carved",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "idle",
+              "look": "prop:pl"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "pl",
+              "kind": "sign",
+              "at": [
+                0,
+                -1
+              ],
+              "text": [
+                "SIR BUMBLE",
+                "THE CLUMSY"
+              ]
+            }
+          ],
+          "id": "s29"
+        },
+        {
+          "at": "They were glowing",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": 10,
+            "move": "push",
+            "on": "prop:pl"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "pl",
+              "kind": "sign",
+              "at": [
+                0,
+                0
+              ],
+              "text": [
+                "SIR BUMBLE",
+                "THE CLUMSY"
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "twinkle",
+              "at": "glowing",
+              "on": "prop:pl",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "He only sleeps again",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "readrule",
+              "at": "sleeps",
+              "on": "me",
+              "text": "HE SLEEPS WHEN SHE LAUGHS AT HIM"
+            }
+          ],
+          "id": "s31"
+        },
+        {
+          "at": "carved in the stone",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "point",
+              "look": "prop:pl"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "pl",
+              "kind": "sign",
+              "at": [
+                0,
+                -1
+              ],
+              "text": [
+                "SIR BUMBLE",
+                "THE CLUMSY"
+              ]
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "a name I knew",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "think"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s33"
+        },
+        {
+          "at": "Sir Bumble",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "insert",
+            "angle": -10,
+            "move": "push",
+            "on": "prop:pl"
+          },
+          "sky": "night",
+          "props": [
+            {
+              "id": "pl",
+              "kind": "sign",
+              "at": [
+                0,
+                0
+              ],
+              "text": [
+                "SIR BUMBLE",
+                "THE CLUMSY"
+              ]
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "The tallest clumsiest knight",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "happy",
+              "do": "cheer",
+              "s": 2.0
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "day",
+          "look": "flashback",
+          "id": "s35"
+        },
+        {
+          "at": "Granny Pell's husband",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "left",
+              "face": "laugh",
+              "do": "laugh",
+              "look": "right"
+            },
+            {
+              "who": "bumble",
+              "at": "right",
+              "face": "love",
+              "do": "idle",
+              "s": 1.6,
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "day",
+          "look": "flashback",
+          "id": "s36"
+        },
+        {
+          "at": "No way",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "night",
+          "id": "s37"
+        },
+        {
+          "at": "I turned around",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25,
+            "back": true
+          },
+          "sky": "night",
+          "id": "s38"
+        },
+        {
+          "at": "already walking",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sad",
+              "do": "idle",
+              "to": "back",
+              "move": "walk",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20,
+            "move": "follow"
+          },
+          "sky": "night",
+          "id": "s39"
+        },
+        {
+          "at": "past the bakery",
+          "place": "plazaWest",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": [
+                -3,
+                -2
+              ],
+              "face": "sad",
+              "do": "idle",
+              "to": [
+                3,
+                -2
+              ],
+              "move": "walk",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 15
+          },
+          "sky": "night",
+          "id": "s40"
+        },
+        {
+          "at": "the only door in town",
+          "place": "neighbor",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s41"
+        },
+        {
+          "at": "the curtains shut",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": [
+                2.5,
+                -3
+              ],
+              "face": "sad",
+              "do": "idle",
+              "look": "left",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s42"
+        },
+        {
+          "at": "He knocked",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": [
+                2.5,
+                -3
+              ],
+              "face": "sad",
+              "do": "talk",
+              "look": "left",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night",
+          "sfx": [
+            {
+              "at": "knocked",
+              "s": "knock"
+            }
+          ],
+          "id": "s43"
+        },
+        {
+          "at": "A tiny voice answered",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s44"
+        },
+        {
+          "at": "Go away",
+          "place": "neighbor",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 0,
+            "move": "push",
+            "lens": "tele"
+          },
+          "sky": "night",
+          "id": "s45"
+        },
+        {
+          "at": "Want part three",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s46"
+        },
+        {
+          "at": "Comment part three",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "night",
+          "hud": [
+            {
+              "type": "end",
+              "title": "PART 3",
+              "sub": "SIR BUMBLE"
+            }
+          ],
+          "id": "s47"
+        }
       ]
-     },
-     "mum": {
-      "build": "adult",
-      "shirt": "#4a7ab0",
-      "front": "dress",
-      "frontAcc": "#ffffff",
-      "pants": "#2a4a70",
-      "shoes": "#3a2a1a",
-      "skin": "#f1c27d",
-      "hair": "long",
-      "hairColor": "#5a3a1a",
-      "faceStyle": {
-       "blush": 1
-      }
-     },
-     "guard": {
-      "build": "adult",
-      "shirt": "#8a929e",
-      "front": "armor",
-      "frontAcc": "#a3141e",
-      "pants": "#5a606a",
-      "shoes": "#3a3e46",
-      "skin": "#e0a878",
-      "hat": "knight",
-      "hatColor": "#a9b1bd",
-      "extras": [
-       "pauldrons"
+    },
+    {
+      "part": 3,
+      "parts": 3,
+      "story": {
+        "title": "In this town, the stone knight wakes up on the coldest night",
+        "rule": "In this town, on the coldest night of the year, the stone knight in the square wakes up and goes looking for someone.",
+        "era": "medieval",
+        "cast": {
+          "me": {
+            "build": "kid",
+            "shirt": "#f77f00",
+            "front": "hoodie",
+            "frontAcc": "#ffffff",
+            "pants": "#343a40",
+            "shoes": "#ffffff",
+            "skin": "#f1c27d",
+            "hair": "messy",
+            "hairColor": "#3b2414",
+            "faceStyle": {
+              "glasses": "#111111",
+              "freckles": 1
+            }
+          },
+          "bumble": {
+            "build": "tall",
+            "shirt": "#8f8f8f",
+            "front": "armor",
+            "frontAcc": "#6f6f6f",
+            "sleeves": "#8f8f8f",
+            "pants": "#7a7a7a",
+            "shoes": "#5f5f5f",
+            "gloves": "#8a8a8a",
+            "skin": "#a7a7a7",
+            "hair": "short",
+            "hairColor": "#7a7a7a",
+            "extras": [
+              "pauldrons",
+              "cape"
+            ],
+            "capeColor": "#7f7f7f",
+            "faceStyle": {
+              "mustache": "#8a8a8a",
+              "brow": "#6a6a6a"
+            }
+          },
+          "granny_pell": {
+            "build": "small",
+            "shirt": "#8a5a9a",
+            "front": "buttons",
+            "frontAcc": "#f2e2c2",
+            "pants": "#5a3a6a",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "bun",
+            "hairColor": "#e8e8e8",
+            "extras": [
+              "sash"
+            ],
+            "faceStyle": {
+              "glasses": "#6a4a2a",
+              "blush": 1
+            }
+          },
+          "gorm": {
+            "build": "round",
+            "shirt": "#5a4a40",
+            "front": "buttons",
+            "frontAcc": "#2a1a10",
+            "pants": "#3a2a20",
+            "shoes": "#1a1010",
+            "skin": "#c68642",
+            "hair": "short",
+            "hairColor": "#1a1010",
+            "extras": [
+              "goggles"
+            ]
+          },
+          "tobia": {
+            "build": "round",
+            "shirt": "#f0ead8",
+            "front": "buttons",
+            "frontAcc": "#c9a227",
+            "pants": "#6b4a2b",
+            "shoes": "#3a2614",
+            "skin": "#e0a878",
+            "hair": "short",
+            "hairColor": "#6b4a2b",
+            "hat": "chef",
+            "hatColor": "#ffffff",
+            "extras": [
+              "sash"
+            ]
+          },
+          "mum": {
+            "build": "adult",
+            "shirt": "#4a7ab0",
+            "front": "dress",
+            "frontAcc": "#ffffff",
+            "pants": "#2a4a70",
+            "shoes": "#3a2a1a",
+            "skin": "#f1c27d",
+            "hair": "long",
+            "hairColor": "#5a3a1a",
+            "faceStyle": {
+              "blush": 1
+            }
+          },
+          "guard": {
+            "build": "adult",
+            "shirt": "#8a929e",
+            "front": "armor",
+            "frontAcc": "#a3141e",
+            "pants": "#5a606a",
+            "shoes": "#3a3e46",
+            "skin": "#e0a878",
+            "hat": "knight",
+            "hatColor": "#a9b1bd",
+            "extras": [
+              "pauldrons"
+            ]
+          }
+        },
+        "voices": {
+          "bumble": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "pitch": "-16Hz",
+            "rate": "-14%"
+          },
+          "granny_pell": {
+            "name": "en-US-AvaMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-8%"
+          },
+          "gorm": {
+            "name": "en-AU-WilliamMultilingualNeural",
+            "pitch": "-8Hz",
+            "rate": "-4%"
+          },
+          "tobia": {
+            "name": "en-US-AndrewMultilingualNeural",
+            "rate": -5,
+            "pitch": -6
+          },
+          "mum": {
+            "name": "en-US-EmmaMultilingualNeural"
+          }
+        },
+        "music": "calm",
+        "tail": 1.2,
+        "captionMerge": [],
+        "paragraphs": [
+          {
+            "text": "Previously, in this town, the stone knight Sir Bumble knocked on Granny Pell's door, and she told him to go away.",
+            "mood": "flashback"
+          },
+          {
+            "text": "The knight sat down in the street and waited. The whole Town came out to watch. Nobody knew what to do.",
+            "mood": "hush"
+          },
+          {
+            "text": "So I went to the back window. Granny Pell was sitting in the dark, knitting very fast.",
+            "mood": "sneaky"
+          },
+          {
+            "text": "Granny Pell. He's looking for you.",
+            "mood": "hush",
+            "speaker": "me",
+            "emotion": "nervous"
+          },
+          {
+            "text": "I know. Every year. I never open.",
+            "mood": "hush",
+            "speaker": "granny_pell",
+            "emotion": "sad"
+          },
+          {
+            "text": "Why not?",
+            "mood": "hush",
+            "speaker": "me"
+          },
+          {
+            "text": "Because every time he finds me, he has to say goodbye again.",
+            "mood": "love",
+            "speaker": "granny_pell",
+            "emotion": "sad"
+          },
+          {
+            "text": "Then she looked at my glasses for a long time.",
+            "mood": "wonder"
+          },
+          {
+            "text": "You read his plinth, didn't you?",
+            "mood": "wonder",
+            "speaker": "granny_pell"
+          },
+          {
+            "text": "Only one other person ever had, she said. A girl with round glasses, just like mine. My grandmother.",
+            "mood": "wonder"
+          },
+          {
+            "text": "She put down her knitting, fixed her bun, and opened the door.",
+            "mood": "love"
+          },
+          {
+            "text": "The knight stood up so fast he hit the lamp post. Then he knelt in front of her. Then he fell over.",
+            "mood": "playful"
+          },
+          {
+            "text": "And Granny Pell laughed. Her famous snort. The loudest laugh in the Town.",
+            "mood": "love"
+          },
+          {
+            "text": "There it is.",
+            "mood": "love",
+            "speaker": "bumble",
+            "emotion": "happy"
+          },
+          {
+            "text": "He smiled. Stone by stone, he walked back to the square, knocked off one last chimney, and fell asleep on his plinth.",
+            "mood": "love"
+          },
+          {
+            "text": "But not the way he was before. Now he's kneeling, and his hand is out, as if someone is holding it.",
+            "mood": "love"
+          },
+          {
+            "text": "Every morning, someone does. A tiny lady with a bun.",
+            "mood": "love"
+          },
+          {
+            "text": "Follow for more towns. And if a statue asks for you, laugh.",
+            "mood": "ending"
+          }
+        ]
+      },
+      "shots": [
+        {
+          "at": "Previously in this town",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": [
+                2.5,
+                -3
+              ],
+              "face": "sad",
+              "do": "talk",
+              "look": "left",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night",
+          "look": "flashback",
+          "id": "s01"
+        },
+        {
+          "at": "knocked on Granny Pell's door",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "night",
+          "look": "flashback",
+          "id": "s02"
+        },
+        {
+          "at": "she told him to go away",
+          "place": "neighbor",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "night",
+          "look": "flashback",
+          "id": "s03"
+        },
+        {
+          "at": "The knight sat down",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sad",
+              "do": "sit",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "move": "pull"
+          },
+          "sky": "night",
+          "id": "s04"
+        },
+        {
+          "at": "and waited",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sad",
+              "do": "sit",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s05"
+        },
+        {
+          "at": "The whole Town came out",
+          "place": "street",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "left",
+              "face": "sad",
+              "do": "idle"
+            },
+            {
+              "who": "gorm",
+              "at": "right",
+              "face": "worried",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20
+          },
+          "sky": "night",
+          "crowd": {
+            "n": 7,
+            "where": "behind",
+            "face": "worried",
+            "do": "idle"
+          },
+          "id": "s06"
+        },
+        {
+          "at": "Nobody knew what to do",
+          "place": "street",
+          "cast": [
+            {
+              "who": "mum",
+              "at": "center",
+              "face": "worried",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20
+          },
+          "sky": "night",
+          "id": "s07"
+        },
+        {
+          "at": "So I went to the back window",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "sneak",
+              "to": "right",
+              "move": "sneak"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -25
+          },
+          "sky": "night",
+          "id": "s08"
+        },
+        {
+          "at": "Granny Pell was sitting in the dark",
+          "place": "living",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "sofa",
+              "face": "sad",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "roomNight",
+          "id": "s09"
+        },
+        {
+          "at": "knitting very fast",
+          "place": "living",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "sofa",
+              "face": "determined",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "speed",
+              "at": "fast",
+              "on": "granny_pell"
+            }
+          ],
+          "id": "s10"
+        },
+        {
+          "at": "He's looking for you",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "talk",
+              "look": "right"
+            },
+            {
+              "who": "granny_pell",
+              "at": "sofa",
+              "face": "sad",
+              "do": "sit",
+              "look": "me"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "id": "s11"
+        },
+        {
+          "at": "I know Every year",
+          "place": "living",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "sofa",
+              "face": "sad",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -15,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "id": "s12"
+        },
+        {
+          "at": "I never open",
+          "place": "living",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "sofa",
+              "face": "sad",
+              "do": "sit",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25
+          },
+          "sky": "roomNight",
+          "id": "s13"
+        },
+        {
+          "at": "Why not",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sad",
+              "do": "shrug"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20
+          },
+          "sky": "roomNight",
+          "id": "s14"
+        },
+        {
+          "at": "Because every time he finds me",
+          "place": "living",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "sofa",
+              "face": "cry",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "id": "s15"
+        },
+        {
+          "at": "say goodbye again",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "left",
+              "face": "cry",
+              "do": "waveL",
+              "look": "right"
+            },
+            {
+              "who": "bumble",
+              "at": "right",
+              "face": "sad",
+              "do": "wave",
+              "s": 1.6,
+              "look": "left"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 15
+          },
+          "sky": "dawn",
+          "look": "flashback",
+          "id": "s16"
+        },
+        {
+          "at": "she looked at my glasses",
+          "place": "living",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "sofa",
+              "face": "wow",
+              "do": "sit",
+              "look": "me"
+            },
+            {
+              "who": "me",
+              "at": "left",
+              "face": "worried",
+              "do": "idle",
+              "look": "granny_pell"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 25
+          },
+          "sky": "roomNight",
+          "id": "s17"
+        },
+        {
+          "at": "for a long time",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "sheepish",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -10,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "long",
+              "on": "me",
+              "part": "face",
+              "color": "#ffd23f"
+            }
+          ],
+          "id": "s18"
+        },
+        {
+          "at": "You read his plinth",
+          "place": "living",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "sofa",
+              "face": "smile",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "id": "s19"
+        },
+        {
+          "at": "Only one other person",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "laugh",
+              "do": "point",
+              "look": "right"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "day",
+          "look": "flashback",
+          "props": [
+            {
+              "id": "pl",
+              "kind": "sign",
+              "at": [
+                2.5,
+                -1
+              ],
+              "text": [
+                "SIR BUMBLE",
+                "THE CLUMSY"
+              ]
+            }
+          ],
+          "id": "s20"
+        },
+        {
+          "at": "A girl with round glasses",
+          "place": "living",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "sofa",
+              "face": "smile",
+              "do": "sit"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 15
+          },
+          "sky": "roomNight",
+          "id": "s21"
+        },
+        {
+          "at": "My grandmother",
+          "place": "living",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "wow",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push",
+            "speed": 1.6
+          },
+          "sky": "roomNight",
+          "whoosh": true,
+          "id": "s22"
+        },
+        {
+          "at": "She put down her knitting",
+          "place": "living",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "determined",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "roomNight",
+          "id": "s23"
+        },
+        {
+          "at": "fixed her bun",
+          "place": "living",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "proud",
+              "do": "hips"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "roomNight",
+          "id": "s24"
+        },
+        {
+          "at": "opened the door",
+          "place": "neighbor",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "door",
+              "face": "determined",
+              "do": "idle",
+              "to": "center",
+              "move": "walk"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "id": "s25"
+        },
+        {
+          "at": "The knight stood up so fast",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "gasp",
+              "do": "shock",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "sky": "night",
+          "id": "s26"
+        },
+        {
+          "at": "he hit the lamp post",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sheepish",
+              "do": "shrug",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "shake",
+              "at": "lamp",
+              "amount": 0.6
+            }
+          ],
+          "sfx": [
+            {
+              "at": "lamp",
+              "s": "clink"
+            }
+          ],
+          "id": "s27"
+        },
+        {
+          "at": "Then he knelt in front of her",
+          "place": "street",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "left",
+              "face": "sad",
+              "do": "idle",
+              "look": "bumble"
+            },
+            {
+              "who": "bumble",
+              "at": "right",
+              "face": "love",
+              "do": "bow",
+              "look": "granny_pell",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20,
+            "height": "low"
+          },
+          "sky": "night",
+          "id": "s28"
+        },
+        {
+          "at": "in front of her",
+          "place": "street",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "sad",
+              "do": "idle",
+              "look": "away"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s29"
+        },
+        {
+          "at": "Then he fell over",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "sheepish",
+              "do": "fall",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -15
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "shake",
+              "at": "fell",
+              "amount": 0.8
+            }
+          ],
+          "id": "s30"
+        },
+        {
+          "at": "And Granny Pell laughed",
+          "place": "street",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "laugh",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "night",
+          "id": "s31"
+        },
+        {
+          "at": "Her famous snort",
+          "place": "street",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "laugh",
+              "do": "laugh"
+            }
+          ],
+          "cam": {
+            "size": "xclose",
+            "angle": -15,
+            "move": "push",
+            "speed": 1.4
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "shock",
+              "at": "snort",
+              "on": "granny_pell"
+            }
+          ],
+          "sfx": [
+            {
+              "at": "snort",
+              "s": "honk"
+            }
+          ],
+          "id": "s32"
+        },
+        {
+          "at": "The loudest laugh in the Town",
+          "place": "street",
+          "cast": [
+            {
+              "who": "tobia",
+              "at": "left",
+              "face": "laugh",
+              "do": "laugh"
+            },
+            {
+              "who": "gorm",
+              "at": "right",
+              "face": "laugh",
+              "do": "clap"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": 20
+          },
+          "sky": "night",
+          "crowd": {
+            "n": 6,
+            "where": "behind",
+            "face": "laugh",
+            "do": "laugh"
+          },
+          "id": "s33"
+        },
+        {
+          "at": "There it is",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "happy",
+              "do": "idle",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "glow",
+              "at": "There",
+              "on": "bumble",
+              "part": "face",
+              "color": "#fff2c8"
+            }
+          ],
+          "id": "s34"
+        },
+        {
+          "at": "Stone by stone",
+          "place": "street",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "happy",
+              "do": "idle",
+              "to": "back",
+              "move": "walk",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": 20,
+            "move": "follow"
+          },
+          "sky": "night",
+          "id": "s35"
+        },
+        {
+          "at": "walked back to the square",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": [
+                0,
+                3
+              ],
+              "face": "happy",
+              "do": "idle",
+              "to": [
+                0,
+                -1
+              ],
+              "move": "walk",
+              "s": 2.2
+            }
+          ],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "sky": "dawn",
+          "id": "s36"
+        },
+        {
+          "at": "one last chimney",
+          "place": "street",
+          "cast": [],
+          "cam": {
+            "size": "wide",
+            "angle": -20
+          },
+          "sky": "night",
+          "fx": [
+            {
+              "type": "smoke",
+              "at": "chimney",
+              "on": [
+                0,
+                6,
+                -6
+              ]
+            }
+          ],
+          "sfx": [
+            {
+              "at": "chimney",
+              "s": "crunch"
+            }
+          ],
+          "id": "s37"
+        },
+        {
+          "at": "fell asleep on his plinth",
+          "place": "plaza",
+          "cast": [],
+          "cam": {
+            "size": "full",
+            "angle": 15,
+            "move": "up",
+            "height": "low",
+            "on": "prop:st"
+          },
+          "sky": "dawn",
+          "props": [
+            {
+              "id": "st",
+              "kind": "statue",
+              "who": "knight",
+              "big": true,
+              "at": [
+                0,
+                0
+              ]
+            }
+          ],
+          "fx": [
+            {
+              "type": "zzz",
+              "at": "asleep",
+              "on": "prop:st"
+            }
+          ],
+          "id": "s38"
+        },
+        {
+          "at": "But not the way he was before",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "happy",
+              "do": "bow",
+              "s": 1.8
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -20,
+            "height": "low"
+          },
+          "sky": "dawn",
+          "id": "s39"
+        },
+        {
+          "at": "Now he's kneeling",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "happy",
+              "do": "bow",
+              "s": 1.8
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push",
+            "height": "low"
+          },
+          "sky": "dawn",
+          "id": "s40"
+        },
+        {
+          "at": "his hand is out",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "bumble",
+              "at": "center",
+              "face": "happy",
+              "do": "present",
+              "s": 1.8
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "dawn",
+          "id": "s41"
+        },
+        {
+          "at": "as if someone is holding it",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smile",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": -20,
+            "move": "push"
+          },
+          "sky": "dawn",
+          "id": "s42"
+        },
+        {
+          "at": "Every morning someone does",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "left",
+              "face": "smile",
+              "do": "present",
+              "look": "bumble"
+            },
+            {
+              "who": "bumble",
+              "at": "right",
+              "face": "happy",
+              "do": "present",
+              "s": 1.8,
+              "look": "granny_pell"
+            }
+          ],
+          "cam": {
+            "size": "full",
+            "angle": -15
+          },
+          "sky": "morning",
+          "id": "s43"
+        },
+        {
+          "at": "A tiny lady with a bun",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "granny_pell",
+              "at": "center",
+              "face": "love",
+              "do": "idle"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 20,
+            "move": "push"
+          },
+          "sky": "morning",
+          "fx": [
+            {
+              "type": "hearts",
+              "at": "lady",
+              "on": "granny_pell"
+            }
+          ],
+          "id": "s44"
+        },
+        {
+          "at": "Follow for more towns",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "grin",
+              "do": "point",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "close",
+            "angle": 0,
+            "move": "push"
+          },
+          "sky": "morning",
+          "id": "s45"
+        },
+        {
+          "at": "if a statue asks for you",
+          "place": "plaza",
+          "cast": [
+            {
+              "who": "me",
+              "at": "center",
+              "face": "smug",
+              "do": "wave",
+              "look": "cam"
+            }
+          ],
+          "cam": {
+            "size": "medium",
+            "angle": -20
+          },
+          "sky": "morning",
+          "id": "s46"
+        }
       ]
-     }
-    },
-    "voices": {
-     "bumble": {
-      "name": "en-US-AndrewMultilingualNeural",
-      "pitch": "-16Hz",
-      "rate": "-14%"
-     },
-     "granny_pell": {
-      "name": "en-US-AvaMultilingualNeural",
-      "pitch": "-8Hz",
-      "rate": "-8%"
-     },
-     "gorm": {
-      "name": "en-AU-WilliamMultilingualNeural",
-      "pitch": "-8Hz",
-      "rate": "-4%"
-     },
-     "tobia": {
-      "name": "en-US-AndrewMultilingualNeural",
-      "rate": -5,
-      "pitch": -6
-     },
-     "mum": {
-      "name": "en-US-EmmaMultilingualNeural"
-     }
-    },
-    "music": "calm",
-    "tail": 1.2,
-    "captionMerge": [
-     [
-      "part two",
-      "PART 2"
-     ]
-    ],
-    "paragraphs": [
-     {
-      "text": "In this town, on the coldest night of the year, the stone knight in the square wakes up and goes looking for someone.",
-      "mood": "wonder"
-     },
-     {
-      "text": "Nobody knows who. He just walks, very slowly, and asks every door the same question.",
-      "mood": "wonder"
-     },
-     {
-      "text": "He is also the clumsiest statue in the realm. Last year he stepped on the bakery. The year before, he hugged the clock tower, and it rang for a week.",
-      "mood": "playful"
-     },
-     {
-      "text": "So on the coldest night, the Town gets ready. Gorm the blacksmith forges iron doors. Tobia the baker leaves bread on every step, in case the knight is hungry.",
-      "mood": "light"
-     },
-     {
-      "text": "Nobody should walk all night hungry.",
-      "mood": "light",
-      "speaker": "tobia"
-     },
-     {
-      "text": "And me? I've never seen him. Mum locks me in every year.",
-      "mood": "playful"
-     },
-     {
-      "text": "Bed. Now. And don't look out the window.",
-      "mood": "playful",
-      "speaker": "mum"
-     },
-     {
-      "text": "Goodnight, Mum.",
-      "mood": "playful",
-      "speaker": "me",
-      "emotion": "deadpan"
-     },
-     {
-      "text": "So obviously, I looked out the window.",
-      "mood": "sneaky"
-     },
-     {
-      "text": "The strangest thing wasn't the knight. It was Granny Pell. The tiny lady who always wins every prize in town. She shut her curtains at sunset, and she never does that.",
-      "mood": "hush"
-     },
-     {
-      "text": "At midnight the ground shook. The plinth in the square was empty.",
-      "mood": "trouble"
-     },
-     {
-      "text": "It was the coldest night of the year, and still not one flake of snow.",
-      "mood": "night"
-     },
-     {
-      "text": "Boom. Boom. A stone knight three times taller than Gorm walked down our street, knocking the chimneys off like hats.",
-      "mood": "chaos"
-     },
-     {
-      "text": "I climbed out, just to see better. That was the plan. Then he stopped. Right in front of me.",
-      "mood": "sneaky"
-     },
-     {
-      "text": "Little one. Where is she?",
-      "mood": "hush",
-      "speaker": "bumble",
-      "emotion": "sad"
-     },
-     {
-      "text": "Want part two? Comment part two!",
-      "mood": "ending"
-     }
-    ]
-   },
-   "shots": [
-    {
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "wow",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "opener": "rooftops"
-     },
-     "sky": "dusk",
-     "id": "s01"
-    },
-    {
-     "at": "the stone knight in the square",
-     "place": "plaza",
-     "cast": [],
-     "cam": {
-      "size": "full",
-      "angle": 20,
-      "move": "up",
-      "height": "low",
-      "on": "prop:st"
-     },
-     "sky": "dusk",
-     "props": [
-      {
-       "id": "st",
-       "kind": "statue",
-       "who": "knight",
-       "big": true,
-       "at": [
-        0,
-        0
-       ]
-      }
-     ],
-     "id": "s02"
-    },
-    {
-     "at": "goes looking for someone",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sad",
-       "do": "idle",
-       "look": "away",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -20,
-      "move": "pull"
-     },
-     "sky": "night",
-     "fx": [
-      {
-       "type": "mist",
-       "on": "bumble",
-       "color": "#c8d8ff"
-      }
-     ],
-     "id": "s03"
-    },
-    {
-     "at": "Nobody knows who",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "folk2",
-       "at": "left",
-       "face": "worried",
-       "do": "shrug",
-       "look": "right"
-      },
-      {
-       "who": "folk5",
-       "at": "right",
-       "face": "worried",
-       "do": "shrug",
-       "look": "left"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     },
-     "sky": "dusk",
-     "id": "s04"
-    },
-    {
-     "at": "He just walks very slowly",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "left",
-       "face": "sad",
-       "do": "idle",
-       "to": "center",
-       "move": "walk",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": 15,
-      "move": "follow",
-      "height": "low"
-     },
-     "sky": "night",
-     "id": "s05"
-    },
-    {
-     "at": "asks every door",
-     "place": "neighbor",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": [
-        2,
-        -2
-       ],
-       "face": "sad",
-       "do": "talk",
-       "look": "left",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20,
-      "move": "push"
-     },
-     "sky": "night",
-     "id": "s06"
-    },
-    {
-     "at": "the same question",
-     "place": "neighbor",
-     "cast": [
-      {
-       "who": "folk2",
-       "at": "door",
-       "face": "scared",
-       "do": "scared",
-       "look": "right"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 25,
-      "move": "push"
-     },
-     "sky": "night",
-     "id": "s07"
-    },
-    {
-     "at": "the clumsiest statue in the realm",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sheepish",
-       "do": "shrug",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20,
-      "height": "low"
-     },
-     "sky": "night",
-     "id": "s08"
-    },
-    {
-     "at": "Last year he stepped on the bakery",
-     "place": "plazaWest",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": [
-        0,
-        2
-       ],
-       "face": "gasp",
-       "do": "shock",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -15
-     },
-     "sky": "night",
-     "look": "flashback",
-     "fx": [
-      {
-       "type": "puff",
-       "at": "stepped",
-       "on": "bumble",
-       "part": "feet"
-      },
-      {
-       "type": "shake",
-       "at": "stepped",
-       "amount": 0.6
-      }
-     ],
-     "id": "s09"
-    },
-    {
-     "at": "he hugged the clock tower",
-     "place": "plazaEast",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": [
-        0,
-        2
-       ],
-       "face": "love",
-       "do": "hug",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": 20,
-      "move": "up"
-     },
-     "sky": "night",
-     "look": "flashback",
-     "clock": [
-      12,
-      0
-     ],
-     "id": "s10"
-    },
-    {
-     "at": "it rang for a week",
-     "place": "plazaEast",
-     "cast": [
-      {
-       "who": "folk3",
-       "at": "center",
-       "face": "sleepy",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push"
-     },
-     "sky": "day",
-     "look": "flashback",
-     "fx": [
-      {
-       "type": "notes",
-       "at": "rang",
-       "on": "folk3",
-       "part": "above"
-      }
-     ],
-     "sfx": [
-      {
-       "at": "rang",
-       "s": "bell"
-      }
-     ],
-     "id": "s11"
-    },
-    {
-     "at": "the Town gets ready",
-     "place": "street",
-     "cast": [
-      {
-       "who": "folk1",
-       "at": "left",
-       "face": "determined",
-       "do": "carry"
-      },
-      {
-       "who": "folk6",
-       "at": "right",
-       "face": "worried",
-       "do": "carry"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": 20
-     },
-     "sky": "dusk",
-     "props": [
-      {
-       "kind": "crate",
-       "hold": "folk1"
-      },
-      {
-       "kind": "crate",
-       "hold": "folk6"
-      }
-     ],
-     "id": "s12"
-    },
-    {
-     "at": "Gorm the blacksmith forges iron doors",
-     "place": "neighbor",
-     "cast": [
-      {
-       "who": "gorm",
-       "at": "center",
-       "face": "proud",
-       "do": "fist"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20,
-      "height": "low"
-     },
-     "sky": "dusk",
-     "fx": [
-      {
-       "type": "sparkle",
-       "at": "forges",
-       "on": "gorm",
-       "part": "hand",
-       "color": "#ff9a3a"
-      }
-     ],
-     "id": "s13"
-    },
-    {
-     "at": "Tobia the baker",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "tobia",
-       "at": "center",
-       "face": "smile",
-       "do": "present"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     },
-     "sky": "dusk",
-     "props": [
-      {
-       "kind": "loaf",
-       "hold": "tobia"
-      }
-     ],
-     "id": "s14"
-    },
-    {
-     "at": "leaves bread on every step",
-     "place": "street",
-     "cast": [],
-     "cam": {
-      "size": "full",
-      "angle": -15,
-      "move": "push"
-     },
-     "sky": "dusk",
-     "props": [
-      {
-       "kind": "loaf",
-       "at": [
-        -2,
-        1
-       ]
-      },
-      {
-       "kind": "loaf",
-       "at": [
-        2,
-        1
-       ]
-      }
-     ],
-     "id": "s15"
-    },
-    {
-     "at": "in case the knight is hungry",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "tobia",
-       "at": "center",
-       "face": "happy",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -25
-     },
-     "sky": "dusk",
-     "props": [
-      {
-       "kind": "loaf",
-       "at": [
-        0.8,
-        1.6
-       ]
-      }
-     ],
-     "id": "s16"
-    },
-    {
-     "at": "Nobody should walk all night",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "tobia",
-       "at": "center",
-       "face": "smile",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 15,
-      "move": "push"
-     },
-     "sky": "dusk",
-     "id": "s17"
-    },
-    {
-     "at": "And me",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "meh",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 0
-     },
-     "sky": "roomNight",
-     "id": "s18"
-    },
-    {
-     "at": "I've never seen him",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "sad",
-       "do": "sit"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push"
-     },
-     "sky": "roomNight",
-     "id": "s19"
-    },
-    {
-     "at": "Mum locks me in",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "mum",
-       "at": "left",
-       "face": "determined",
-       "do": "point",
-       "look": "right"
-      },
-      {
-       "who": "me",
-       "at": "right",
-       "face": "sheepish",
-       "do": "idle",
-       "look": "left"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20
-     },
-     "sky": "roomNight",
-     "id": "s20"
-    },
-    {
-     "at": "Bed Now",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "mum",
-       "at": "center",
-       "face": "angry",
-       "do": "point"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push"
-     },
-     "sky": "roomNight",
-     "id": "s21"
-    },
-    {
-     "at": "don't look out the window",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "mum",
-       "at": "center",
-       "face": "determined",
-       "do": "point"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -25
-     },
-     "sky": "roomNight",
-     "id": "s22"
-    },
-    {
-     "at": "Goodnight Mum",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "me",
-       "at": "bed",
-       "face": "smug",
-       "do": "sleep"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -15,
-      "height": "high"
-     },
-     "sky": "roomNight",
-     "id": "s23"
-    },
-    {
-     "at": "So obviously",
-     "place": "bedroom",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "grin",
-       "do": "sneak",
-       "look": "away"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 25,
-      "back": true
-     },
-     "sky": "roomNight",
-     "id": "s24"
-    },
-    {
-     "at": "I looked out the window",
-     "place": "street",
-     "cast": [],
-     "cam": {
-      "size": "wide",
-      "angle": 15,
-      "move": "push",
-      "height": "high"
-     },
-     "sky": "night",
-     "id": "s25"
-    },
-    {
-     "at": "The strangest thing",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "worried",
-       "do": "look"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push"
-     },
-     "sky": "dusk",
-     "id": "s26"
-    },
-    {
-     "at": "It was Granny Pell",
-     "place": "neighbor",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "center",
-       "face": "sad",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20,
-      "move": "push"
-     },
-     "sky": "dusk",
-     "whoosh": true,
-     "id": "s27"
-    },
-    {
-     "at": "always wins every prize in town",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "center",
-       "face": "smug",
-       "do": "present"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     },
-     "sky": "day",
-     "look": "flashback",
-     "props": [
-      {
-       "kind": "trophy",
-       "hold": "granny_pell"
-      }
-     ],
-     "id": "s28"
-    },
-    {
-     "at": "She shut her curtains",
-     "place": "neighbor",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "door",
-       "face": "sad",
-       "do": "idle",
-       "look": "away"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     },
-     "sky": "dusk",
-     "id": "s29"
-    },
-    {
-     "at": "at sunset",
-     "place": "neighbor",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "worried",
-       "do": "think"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -25,
-      "move": "push"
-     },
-     "sky": "dusk",
-     "id": "s30"
-    },
-    {
-     "at": "she never does that",
-     "place": "neighbor",
-     "cast": [],
-     "cam": {
-      "size": "full",
-      "angle": -15,
-      "move": "pull",
-      "lens": "tele"
-     },
-     "sky": "night",
-     "id": "s31"
-    },
-    {
-     "at": "At midnight the ground shook",
-     "place": "plazaEast",
-     "cast": [
-      {
-       "who": "folk4",
-       "at": "center",
-       "face": "scared",
-       "do": "scared"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     },
-     "sky": "night",
-     "clock": [
-      12,
-      0
-     ],
-     "fx": [
-      {
-       "type": "shake",
-       "at": "shook",
-       "amount": 0.8
-      }
-     ],
-     "id": "s32"
-    },
-    {
-     "at": "The plinth in the square was empty",
-     "place": "plaza",
-     "cast": [],
-     "cam": {
-      "size": "full",
-      "angle": -20,
-      "move": "push",
-      "on": "prop:pl"
-     },
-     "sky": "night",
-     "props": [
-      {
-       "id": "pl",
-       "kind": "sign",
-       "at": [
-        0,
-        0
-       ],
-       "text": [
-        "SIR BUMBLE",
-        "THE CLUMSY"
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "mist",
-       "on": [
-        0,
-        0,
-        0
-       ],
-       "color": "#c8d8ff"
-      }
-     ],
-     "id": "s33"
-    },
-    {
-     "at": "the coldest night of the year",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "worried",
-       "do": "idle",
-       "look": "away"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "up"
-     },
-     "sky": "night",
-     "fx": [
-      {
-       "type": "glow",
-       "at": "coldest",
-       "on": "me",
-       "part": "face",
-       "color": "#bfe8ff",
-       "until": "snow"
-      }
-     ],
-     "id": "s34"
-    },
-    {
-     "at": "Boom",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sad",
-       "do": "idle",
-       "to": "front",
-       "move": "walk",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": 0,
-      "move": "push",
-      "height": "low"
-     },
-     "sky": "night",
-     "fx": [
-      {
-       "type": "shake",
-       "at": "Boom",
-       "amount": 0.7
-      }
-     ],
-     "sfx": [
-      {
-       "at": "Boom",
-       "s": "hit"
-      }
-     ],
-     "id": "s35"
-    },
-    {
-     "at": "three times taller than Gorm",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sheepish",
-       "do": "idle",
-       "to": "front",
-       "move": "walk",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 25,
-      "move": "up",
-      "height": "low",
-      "lens": "wide"
-     },
-     "sky": "night",
-     "id": "s36"
-    },
-    {
-     "at": "walked down our street",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sad",
-       "do": "idle",
-       "to": "front",
-       "move": "walk",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -25,
-      "move": "follow",
-      "height": "high"
-     },
-     "sky": "night",
-     "id": "s37"
-    },
-    {
-     "at": "knocking the chimneys off",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "gasp",
-       "do": "shock",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -20,
-      "move": "shake"
-     },
-     "sky": "night",
-     "fx": [
-      {
-       "type": "smoke",
-       "at": "chimneys",
-       "on": "bumble",
-       "part": "head"
-      }
-     ],
-     "sfx": [
-      {
-       "at": "chimneys",
-       "s": "crunch"
-      }
-     ],
-     "id": "s38"
-    },
-    {
-     "at": "like hats",
-     "place": "street",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push",
-      "speed": 1.6
-     },
-     "sky": "night",
-     "id": "s39"
-    },
-    {
-     "at": "I climbed out",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "at": "door",
-       "face": "grin",
-       "do": "sneak",
-       "to": "center",
-       "move": "sneak"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     },
-     "sky": "night",
-     "id": "s40"
-    },
-    {
-     "at": "That was the plan",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "smug",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20
-     },
-     "sky": "night",
-     "id": "s41"
-    },
-    {
-     "at": "Then he stopped",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "at": [
-        0,
-        3
-       ],
-       "face": "scared",
-       "do": "idle",
-       "look": "bumble"
-      },
-      {
-       "who": "bumble",
-       "at": [
-        0,
-        -2.5
-       ],
-       "face": "sad",
-       "do": "idle",
-       "look": "me",
-       "s": 2.0
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 0,
-      "move": "up",
-      "height": "low",
-      "lens": "wide"
-     },
-     "sky": "night",
-     "fx": [
-      {
-       "type": "shake",
-       "at": "stopped",
-       "amount": 0.5
-      }
-     ],
-     "id": "s42"
-    },
-    {
-     "at": "Right in front of me",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "scared",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push",
-      "speed": 1.6
-     },
-     "sky": "night",
-     "id": "s43"
-    },
-    {
-     "at": "Little one",
-     "place": "home",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sad",
-       "do": "talk",
-       "look": "cam",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15,
-      "move": "push",
-      "height": "low"
-     },
-     "sky": "night",
-     "id": "s44"
-    },
-    {
-     "at": "Where is she",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "at": [
-        0,
-        3
-       ],
-       "face": "gasp",
-       "do": "idle",
-       "look": "bumble"
-      },
-      {
-       "who": "bumble",
-       "at": [
-        0,
-        -2.5
-       ],
-       "face": "sad",
-       "do": "talk",
-       "look": "me",
-       "s": 2.0
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20,
-      "height": "low"
-     },
-     "sky": "night",
-     "id": "s45"
-    },
-    {
-     "at": "Want part two",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "grin",
-       "do": "point",
-       "look": "cam"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push"
-     },
-     "sky": "night",
-     "id": "s46"
-    },
-    {
-     "at": "Comment part two",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "grin",
-       "do": "point",
-       "look": "cam"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     },
-     "sky": "night",
-     "hud": [
-      {
-       "type": "end",
-       "title": "PART 2",
-       "sub": "WHERE IS SHE?"
-      }
-     ],
-     "id": "s47"
     }
-   ]
-  },
-  {
-   "part": 2,
-   "parts": 3,
-   "story": {
-    "title": "In this town, the stone knight wakes up on the coldest night",
-    "rule": "In this town, on the coldest night of the year, the stone knight in the square wakes up and goes looking for someone.",
-    "era": "medieval",
-    "cast": {
-     "me": {
-      "build": "kid",
-      "shirt": "#f77f00",
-      "front": "hoodie",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#ffffff",
-      "skin": "#f1c27d",
-      "hair": "messy",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "glasses": "#111111",
-       "freckles": 1
-      }
-     },
-     "bumble": {
-      "build": "tall",
-      "shirt": "#8f8f8f",
-      "front": "armor",
-      "frontAcc": "#6f6f6f",
-      "sleeves": "#8f8f8f",
-      "pants": "#7a7a7a",
-      "shoes": "#5f5f5f",
-      "gloves": "#8a8a8a",
-      "skin": "#a7a7a7",
-      "hair": "short",
-      "hairColor": "#7a7a7a",
-      "extras": [
-       "pauldrons",
-       "cape"
-      ],
-      "capeColor": "#7f7f7f",
-      "faceStyle": {
-       "mustache": "#8a8a8a",
-       "brow": "#6a6a6a"
-      }
-     },
-     "granny_pell": {
-      "build": "small",
-      "shirt": "#8a5a9a",
-      "front": "buttons",
-      "frontAcc": "#f2e2c2",
-      "pants": "#5a3a6a",
-      "shoes": "#3a2a1a",
-      "skin": "#f1c27d",
-      "hair": "bun",
-      "hairColor": "#e8e8e8",
-      "extras": [
-       "sash"
-      ],
-      "faceStyle": {
-       "glasses": "#6a4a2a",
-       "blush": 1
-      }
-     },
-     "gorm": {
-      "build": "round",
-      "shirt": "#5a4a40",
-      "front": "buttons",
-      "frontAcc": "#2a1a10",
-      "pants": "#3a2a20",
-      "shoes": "#1a1010",
-      "skin": "#c68642",
-      "hair": "short",
-      "hairColor": "#1a1010",
-      "extras": [
-       "goggles"
-      ]
-     },
-     "tobia": {
-      "build": "round",
-      "shirt": "#f0ead8",
-      "front": "buttons",
-      "frontAcc": "#c9a227",
-      "pants": "#6b4a2b",
-      "shoes": "#3a2614",
-      "skin": "#e0a878",
-      "hair": "short",
-      "hairColor": "#6b4a2b",
-      "hat": "chef",
-      "hatColor": "#ffffff",
-      "extras": [
-       "sash"
-      ]
-     },
-     "mum": {
-      "build": "adult",
-      "shirt": "#4a7ab0",
-      "front": "dress",
-      "frontAcc": "#ffffff",
-      "pants": "#2a4a70",
-      "shoes": "#3a2a1a",
-      "skin": "#f1c27d",
-      "hair": "long",
-      "hairColor": "#5a3a1a",
-      "faceStyle": {
-       "blush": 1
-      }
-     },
-     "guard": {
-      "build": "adult",
-      "shirt": "#8a929e",
-      "front": "armor",
-      "frontAcc": "#a3141e",
-      "pants": "#5a606a",
-      "shoes": "#3a3e46",
-      "skin": "#e0a878",
-      "hat": "knight",
-      "hatColor": "#a9b1bd",
-      "extras": [
-       "pauldrons"
-      ]
-     }
-    },
-    "voices": {
-     "bumble": {
-      "name": "en-US-AndrewMultilingualNeural",
-      "pitch": "-16Hz",
-      "rate": "-14%"
-     },
-     "granny_pell": {
-      "name": "en-US-AvaMultilingualNeural",
-      "pitch": "-8Hz",
-      "rate": "-8%"
-     },
-     "gorm": {
-      "name": "en-AU-WilliamMultilingualNeural",
-      "pitch": "-8Hz",
-      "rate": "-4%"
-     },
-     "tobia": {
-      "name": "en-US-AndrewMultilingualNeural",
-      "rate": -5,
-      "pitch": -6
-     },
-     "mum": {
-      "name": "en-US-EmmaMultilingualNeural"
-     }
-    },
-    "music": "calm",
-    "tail": 1.2,
-    "captionMerge": [
-     [
-      "part three",
-      "PART 3"
-     ]
-    ],
-    "paragraphs": [
-     {
-      "text": "Previously, in this town, the stone knight woke up on the coldest night, stopped in front of me, and asked: where is she?",
-      "mood": "flashback"
-     },
-     {
-      "text": "Who? Where is who?",
-      "mood": "trouble",
-      "speaker": "me",
-      "emotion": "scared"
-     },
-     {
-      "text": "He didn't answer. He just sighed, and the sigh blew a hat off. I don't wear a hat. It was Gorm's.",
-      "mood": "playful"
-     },
-     {
-      "text": "Gorm came running with the biggest sword he ever forged.",
-      "mood": "trouble"
-     },
-     {
-      "text": "Step away from the boy, rock.",
-      "mood": "trouble",
-      "speaker": "gorm",
-      "emotion": "angry"
-     },
-     {
-      "text": "Gorm swung. The knight didn't even notice. The sword bounced, and Gorm flew into the flour sacks.",
-      "mood": "chaos"
-     },
-     {
-      "text": "Tobia tried bread. The knight held the loaf very gently, looked at it for a long time, and gave it back.",
-      "mood": "light"
-     },
-     {
-      "text": "He's not hungry. He's sad.",
-      "mood": "light",
-      "speaker": "tobia",
-      "emotion": "sad"
-     },
-     {
-      "text": "The guards made a wall of shields. The knight tripped over it, said sorry, and knocked off four more chimneys.",
-      "mood": "chaos"
-     },
-     {
-      "text": "Then I looked at his empty plinth. Through my glasses, there were letters on it that weren't carved. They were glowing.",
-      "mood": "wonder"
-     },
-     {
-      "text": "He only sleeps again when she laughs at him.",
-      "mood": "wonder"
-     },
-     {
-      "text": "And under it, carved in the stone, a name I knew. Sir Bumble. The tallest, clumsiest knight the Town ever had.",
-      "mood": "wonder"
-     },
-     {
-      "text": "Granny Pell's husband.",
-      "mood": "hush"
-     },
-     {
-      "text": "No way.",
-      "mood": "hush",
-      "speaker": "me",
-      "emotion": "surprised"
-     },
-     {
-      "text": "I turned around. The knight was already walking. Down the street, past the bakery, to the only door in town with the curtains shut.",
-      "mood": "trouble"
-     },
-     {
-      "text": "He knocked. Very softly, for a statue. A tiny voice answered from inside.",
-      "mood": "hush"
-     },
-     {
-      "text": "Go away.",
-      "mood": "hush",
-      "speaker": "granny_pell",
-      "emotion": "sad"
-     },
-     {
-      "text": "Want part three? Comment part three!",
-      "mood": "ending"
-     }
-    ]
-   },
-   "shots": [
-    {
-     "at": "Previously in this town",
-     "place": "plaza",
-     "cast": [],
-     "cam": {
-      "size": "full",
-      "angle": 20,
-      "on": "prop:pl"
-     },
-     "sky": "night",
-     "look": "flashback",
-     "props": [
-      {
-       "id": "pl",
-       "kind": "sign",
-       "at": [
-        0,
-        0
-       ],
-       "text": [
-        "SIR BUMBLE",
-        "THE CLUMSY"
-       ]
-      }
-     ],
-     "id": "s01"
-    },
-    {
-     "at": "woke up on the coldest night",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sad",
-       "do": "idle",
-       "to": "front",
-       "move": "walk",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -20,
-      "move": "follow"
-     },
-     "sky": "night",
-     "look": "flashback",
-     "id": "s02"
-    },
-    {
-     "at": "stopped in front of me",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "at": [
-        0,
-        3
-       ],
-       "face": "scared",
-       "do": "idle",
-       "look": "bumble"
-      },
-      {
-       "who": "bumble",
-       "at": [
-        0,
-        -2.5
-       ],
-       "face": "sad",
-       "do": "idle",
-       "look": "me",
-       "s": 2.0
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 0,
-      "height": "low"
-     },
-     "sky": "night",
-     "look": "flashback",
-     "id": "s03"
-    },
-    {
-     "at": "where is she",
-     "place": "home",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sad",
-       "do": "talk",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push",
-      "height": "low"
-     },
-     "sky": "night",
-     "look": "flashback",
-     "id": "s04"
-    },
-    {
-     "at": "Where is who",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "scared",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push"
-     },
-     "sky": "night",
-     "id": "s05"
-    },
-    {
-     "at": "He didn't answer",
-     "place": "home",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sad",
-       "do": "idle",
-       "look": "away",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20,
-      "height": "low"
-     },
-     "sky": "night",
-     "id": "s06"
-    },
-    {
-     "at": "He just sighed",
-     "place": "home",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sad",
-       "do": "idle",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push",
-      "height": "low"
-     },
-     "sky": "night",
-     "fx": [
-      {
-       "type": "puff",
-       "at": "sighed",
-       "on": "bumble",
-       "part": "face"
-      }
-     ],
-     "id": "s07"
-    },
-    {
-     "at": "the sigh blew a hat off",
-     "place": "street",
-     "cast": [
-      {
-       "who": "gorm",
-       "at": "center",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     },
-     "sky": "night",
-     "fx": [
-      {
-       "type": "drop",
-       "at": "hat",
-       "on": "gorm",
-       "item": "hat"
-      },
-      {
-       "type": "puff",
-       "at": "sigh",
-       "on": "gorm",
-       "part": "head"
-      }
-     ],
-     "id": "s08"
-    },
-    {
-     "at": "I don't wear a hat",
-     "place": "home",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "meh",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -25
-     },
-     "sky": "night",
-     "id": "s09"
-    },
-    {
-     "at": "It was Gorm's",
-     "place": "street",
-     "cast": [
-      {
-       "who": "gorm",
-       "at": "center",
-       "face": "angry",
-       "do": "angry"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15,
-      "move": "push"
-     },
-     "sky": "night",
-     "id": "s10"
-    },
-    {
-     "at": "Gorm came running",
-     "place": "street",
-     "cast": [
-      {
-       "who": "gorm",
-       "at": "left",
-       "face": "angry",
-       "do": "idle",
-       "to": "right",
-       "move": "run"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20,
-      "move": "follow"
-     },
-     "sky": "night",
-     "props": [
-      {
-       "kind": "greatsword",
-       "hold": "gorm"
-      }
-     ],
-     "fx": [
-      {
-       "type": "speed",
-       "at": "running",
-       "on": "gorm"
-      }
-     ],
-     "id": "s11"
-    },
-    {
-     "at": "Step away from the boy",
-     "place": "street",
-     "cast": [
-      {
-       "who": "gorm",
-       "at": "center",
-       "face": "shout",
-       "do": "fist"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push",
-      "height": "low"
-     },
-     "sky": "night",
-     "props": [
-      {
-       "kind": "greatsword",
-       "hold": "gorm"
-      }
-     ],
-     "id": "s12"
-    },
-    {
-     "at": "Gorm swung",
-     "place": "street",
-     "cast": [
-      {
-       "who": "gorm",
-       "at": "farLeft",
-       "face": "shout",
-       "do": "idle",
-       "look": "bumble"
-      },
-      {
-       "who": "bumble",
-       "at": "farRight",
-       "face": "sad",
-       "do": "idle",
-       "look": "gorm",
-       "s": 2.0
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 0
-     },
-     "sky": "night",
-     "props": [
-      {
-       "kind": "greatsword",
-       "hold": "gorm"
-      }
-     ],
-     "fx": [
-      {
-       "type": "blade",
-       "at": "swung",
-       "on": "gorm",
-       "to": "bumble",
-       "style": "steel"
-      }
-     ],
-     "id": "s13"
-    },
-    {
-     "at": "didn't even notice",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "meh",
-       "do": "idle",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push",
-      "height": "low"
-     },
-     "sky": "night",
-     "id": "s14"
-    },
-    {
-     "at": "The sword bounced",
-     "place": "street",
-     "cast": [
-      {
-       "who": "gorm",
-       "at": "center",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -25
-     },
-     "sky": "night",
-     "props": [
-      {
-       "kind": "greatsword",
-       "hold": "gorm"
-      }
-     ],
-     "fx": [
-      {
-       "type": "sparkle",
-       "at": "bounced",
-       "on": "gorm",
-       "part": "hand",
-       "color": "#ffffff"
-      }
-     ],
-     "id": "s15"
-    },
-    {
-     "at": "Gorm flew into the flour sacks",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "gorm",
-       "at": [
-        1.5,
-        2
-       ],
-       "face": "scared",
-       "do": "knockback"
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -15,
-      "height": "high"
-     },
-     "sky": "night",
-     "fx": [
-      {
-       "type": "puff",
-       "at": "sacks",
-       "on": "gorm",
-       "color": "#ffffff",
-       "size": 2
-      }
-     ],
-     "id": "s16"
-    },
-    {
-     "at": "Tobia tried bread",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "tobia",
-       "at": "center",
-       "face": "smile",
-       "do": "present"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     },
-     "sky": "night",
-     "props": [
-      {
-       "kind": "loaf",
-       "hold": "tobia"
-      }
-     ],
-     "id": "s17"
-    },
-    {
-     "at": "held the loaf very gently",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": [
-        0,
-        -2
-       ],
-       "face": "sad",
-       "do": "hold",
-       "s": 2.0
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20,
-      "height": "low"
-     },
-     "sky": "night",
-     "props": [
-      {
-       "kind": "loaf",
-       "hold": "bumble"
-      }
-     ],
-     "id": "s18"
-    },
-    {
-     "at": "looked at it for a long time",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sad",
-       "do": "hold",
-       "s": 2.0
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push",
-      "height": "low"
-     },
-     "sky": "night",
-     "props": [
-      {
-       "kind": "loaf",
-       "hold": "bumble"
-      }
-     ],
-     "id": "s19"
-    },
-    {
-     "at": "and gave it back",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "tobia",
-       "at": "center",
-       "face": "sad",
-       "do": "hold"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20
-     },
-     "sky": "night",
-     "props": [
-      {
-       "kind": "loaf",
-       "hold": "tobia"
-      }
-     ],
-     "id": "s20"
-    },
-    {
-     "at": "He's not hungry",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "tobia",
-       "at": "center",
-       "face": "sad",
-       "do": "talk"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push"
-     },
-     "sky": "night",
-     "id": "s21"
-    },
-    {
-     "at": "He's sad",
-     "place": "bakery",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sad",
-       "do": "idle",
-       "s": 2.0,
-       "look": "away"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 25,
-      "move": "pull",
-      "lens": "tele"
-     },
-     "sky": "night",
-     "id": "s22"
-    },
-    {
-     "at": "The guards made a wall",
-     "place": "street",
-     "cast": [
-      {
-       "who": "guard",
-       "at": "center",
-       "face": "determined",
-       "do": "hold"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     },
-     "sky": "night",
-     "props": [
-      {
-       "kind": "shield",
-       "hold": "guard",
-       "hand": "L",
-       "style": "tower"
-      }
-     ],
-     "crowd": {
-      "n": 4,
-      "where": "sides",
-      "face": "determined",
-      "do": "fist"
-     },
-     "id": "s23"
-    },
-    {
-     "at": "The knight tripped over it",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "gasp",
-       "do": "fall",
-       "s": 2.0
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -20
-     },
-     "sky": "night",
-     "fx": [
-      {
-       "type": "shake",
-       "at": "tripped",
-       "amount": 0.8
-      }
-     ],
-     "id": "s24"
-    },
-    {
-     "at": "said sorry",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sheepish",
-       "do": "bow",
-       "s": 2.0
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15,
-      "height": "low"
-     },
-     "sky": "night",
-     "id": "s25"
-    },
-    {
-     "at": "four more chimneys",
-     "place": "street",
-     "cast": [],
-     "cam": {
-      "size": "wide",
-      "angle": -15,
-      "move": "shake"
-     },
-     "sky": "night",
-     "fx": [
-      {
-       "type": "smoke",
-       "at": "chimneys",
-       "on": [
-        0,
-        6,
-        -6
-       ]
-      }
-     ],
-     "sfx": [
-      {
-       "at": "chimneys",
-       "s": "crunch"
-      }
-     ],
-     "id": "s26"
-    },
-    {
-     "at": "his empty plinth",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "worried",
-       "do": "look",
-       "look": "prop:pl"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     },
-     "sky": "night",
-     "props": [
-      {
-       "id": "pl",
-       "kind": "sign",
-       "at": [
-        0,
-        -1
-       ],
-       "text": [
-        "SIR BUMBLE",
-        "THE CLUMSY"
-       ]
-      }
-     ],
-     "id": "s27"
-    },
-    {
-     "at": "Through my glasses",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "wow",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "angle": -15,
-      "move": "push"
-     },
-     "sky": "night",
-     "fx": [
-      {
-       "type": "glow",
-       "at": "glasses",
-       "on": "me",
-       "part": "face",
-       "color": "#ffd23f",
-       "until": "glowing"
-      }
-     ],
-     "id": "s28"
-    },
-    {
-     "at": "weren't carved",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "gasp",
-       "do": "idle",
-       "look": "prop:pl"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 25
-     },
-     "sky": "night",
-     "props": [
-      {
-       "id": "pl",
-       "kind": "sign",
-       "at": [
-        0,
-        -1
-       ],
-       "text": [
-        "SIR BUMBLE",
-        "THE CLUMSY"
-       ]
-      }
-     ],
-     "id": "s29"
-    },
-    {
-     "at": "They were glowing",
-     "place": "plaza",
-     "cast": [],
-     "cam": {
-      "size": "insert",
-      "angle": 10,
-      "move": "push",
-      "on": "prop:pl"
-     },
-     "sky": "night",
-     "props": [
-      {
-       "id": "pl",
-       "kind": "sign",
-       "at": [
-        0,
-        0
-       ],
-       "text": [
-        "SIR BUMBLE",
-        "THE CLUMSY"
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "twinkle",
-       "at": "glowing",
-       "on": "prop:pl",
-       "color": "#ffd23f"
-      }
-     ],
-     "id": "s30"
-    },
-    {
-     "at": "He only sleeps again",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "wow",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push"
-     },
-     "sky": "night",
-     "fx": [
-      {
-       "type": "readrule",
-       "at": "sleeps",
-       "on": "me",
-       "text": "HE SLEEPS WHEN SHE LAUGHS AT HIM"
-      }
-     ],
-     "id": "s31"
-    },
-    {
-     "at": "carved in the stone",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "worried",
-       "do": "point",
-       "look": "prop:pl"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     },
-     "sky": "night",
-     "props": [
-      {
-       "id": "pl",
-       "kind": "sign",
-       "at": [
-        0,
-        -1
-       ],
-       "text": [
-        "SIR BUMBLE",
-        "THE CLUMSY"
-       ]
-      }
-     ],
-     "id": "s32"
-    },
-    {
-     "at": "a name I knew",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "worried",
-       "do": "think"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push"
-     },
-     "sky": "night",
-     "id": "s33"
-    },
-    {
-     "at": "Sir Bumble",
-     "place": "plaza",
-     "cast": [],
-     "cam": {
-      "size": "insert",
-      "angle": -10,
-      "move": "push",
-      "on": "prop:pl"
-     },
-     "sky": "night",
-     "props": [
-      {
-       "id": "pl",
-       "kind": "sign",
-       "at": [
-        0,
-        0
-       ],
-       "text": [
-        "SIR BUMBLE",
-        "THE CLUMSY"
-       ]
-      }
-     ],
-     "id": "s34"
-    },
-    {
-     "at": "The tallest clumsiest knight",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "happy",
-       "do": "cheer",
-       "s": 2.0
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     },
-     "sky": "day",
-     "look": "flashback",
-     "id": "s35"
-    },
-    {
-     "at": "Granny Pell's husband",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "left",
-       "face": "laugh",
-       "do": "laugh",
-       "look": "right"
-      },
-      {
-       "who": "bumble",
-       "at": "right",
-       "face": "love",
-       "do": "idle",
-       "s": 1.6,
-       "look": "left"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20
-     },
-     "sky": "day",
-     "look": "flashback",
-     "id": "s36"
-    },
-    {
-     "at": "No way",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "gasp",
-       "do": "shock"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 0,
-      "move": "push",
-      "speed": 1.6
-     },
-     "sky": "night",
-     "id": "s37"
-    },
-    {
-     "at": "I turned around",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "worried",
-       "do": "idle",
-       "look": "away"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 25,
-      "back": true
-     },
-     "sky": "night",
-     "id": "s38"
-    },
-    {
-     "at": "already walking",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sad",
-       "do": "idle",
-       "to": "back",
-       "move": "walk",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -20,
-      "move": "follow"
-     },
-     "sky": "night",
-     "id": "s39"
-    },
-    {
-     "at": "past the bakery",
-     "place": "plazaWest",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": [
-        -3,
-        -2
-       ],
-       "face": "sad",
-       "do": "idle",
-       "to": [
-        3,
-        -2
-       ],
-       "move": "walk",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": 15
-     },
-     "sky": "night",
-     "id": "s40"
-    },
-    {
-     "at": "the only door in town",
-     "place": "neighbor",
-     "cast": [],
-     "cam": {
-      "size": "full",
-      "angle": 20,
-      "move": "push"
-     },
-     "sky": "night",
-     "id": "s41"
-    },
-    {
-     "at": "the curtains shut",
-     "place": "neighbor",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": [
-        2.5,
-        -3
-       ],
-       "face": "sad",
-       "do": "idle",
-       "look": "left",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15,
-      "move": "push"
-     },
-     "sky": "night",
-     "id": "s42"
-    },
-    {
-     "at": "He knocked",
-     "place": "neighbor",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": [
-        2.5,
-        -3
-       ],
-       "face": "sad",
-       "do": "talk",
-       "look": "left",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20,
-      "height": "low"
-     },
-     "sky": "night",
-     "sfx": [
-      {
-       "at": "knocked",
-       "s": "knock"
-      }
-     ],
-     "id": "s43"
-    },
-    {
-     "at": "A tiny voice answered",
-     "place": "neighbor",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "worried",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push"
-     },
-     "sky": "night",
-     "id": "s44"
-    },
-    {
-     "at": "Go away",
-     "place": "neighbor",
-     "cast": [],
-     "cam": {
-      "size": "full",
-      "angle": 0,
-      "move": "push",
-      "lens": "tele"
-     },
-     "sky": "night",
-     "id": "s45"
-    },
-    {
-     "at": "Want part three",
-     "place": "neighbor",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "grin",
-       "do": "point",
-       "look": "cam"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push"
-     },
-     "sky": "night",
-     "id": "s46"
-    },
-    {
-     "at": "Comment part three",
-     "place": "neighbor",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "grin",
-       "do": "point",
-       "look": "cam"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     },
-     "sky": "night",
-     "hud": [
-      {
-       "type": "end",
-       "title": "PART 3",
-       "sub": "SIR BUMBLE"
-      }
-     ],
-     "id": "s47"
-    }
-   ]
-  },
-  {
-   "part": 3,
-   "parts": 3,
-   "story": {
-    "title": "In this town, the stone knight wakes up on the coldest night",
-    "rule": "In this town, on the coldest night of the year, the stone knight in the square wakes up and goes looking for someone.",
-    "era": "medieval",
-    "cast": {
-     "me": {
-      "build": "kid",
-      "shirt": "#f77f00",
-      "front": "hoodie",
-      "frontAcc": "#ffffff",
-      "pants": "#343a40",
-      "shoes": "#ffffff",
-      "skin": "#f1c27d",
-      "hair": "messy",
-      "hairColor": "#3b2414",
-      "faceStyle": {
-       "glasses": "#111111",
-       "freckles": 1
-      }
-     },
-     "bumble": {
-      "build": "tall",
-      "shirt": "#8f8f8f",
-      "front": "armor",
-      "frontAcc": "#6f6f6f",
-      "sleeves": "#8f8f8f",
-      "pants": "#7a7a7a",
-      "shoes": "#5f5f5f",
-      "gloves": "#8a8a8a",
-      "skin": "#a7a7a7",
-      "hair": "short",
-      "hairColor": "#7a7a7a",
-      "extras": [
-       "pauldrons",
-       "cape"
-      ],
-      "capeColor": "#7f7f7f",
-      "faceStyle": {
-       "mustache": "#8a8a8a",
-       "brow": "#6a6a6a"
-      }
-     },
-     "granny_pell": {
-      "build": "small",
-      "shirt": "#8a5a9a",
-      "front": "buttons",
-      "frontAcc": "#f2e2c2",
-      "pants": "#5a3a6a",
-      "shoes": "#3a2a1a",
-      "skin": "#f1c27d",
-      "hair": "bun",
-      "hairColor": "#e8e8e8",
-      "extras": [
-       "sash"
-      ],
-      "faceStyle": {
-       "glasses": "#6a4a2a",
-       "blush": 1
-      }
-     },
-     "gorm": {
-      "build": "round",
-      "shirt": "#5a4a40",
-      "front": "buttons",
-      "frontAcc": "#2a1a10",
-      "pants": "#3a2a20",
-      "shoes": "#1a1010",
-      "skin": "#c68642",
-      "hair": "short",
-      "hairColor": "#1a1010",
-      "extras": [
-       "goggles"
-      ]
-     },
-     "tobia": {
-      "build": "round",
-      "shirt": "#f0ead8",
-      "front": "buttons",
-      "frontAcc": "#c9a227",
-      "pants": "#6b4a2b",
-      "shoes": "#3a2614",
-      "skin": "#e0a878",
-      "hair": "short",
-      "hairColor": "#6b4a2b",
-      "hat": "chef",
-      "hatColor": "#ffffff",
-      "extras": [
-       "sash"
-      ]
-     },
-     "mum": {
-      "build": "adult",
-      "shirt": "#4a7ab0",
-      "front": "dress",
-      "frontAcc": "#ffffff",
-      "pants": "#2a4a70",
-      "shoes": "#3a2a1a",
-      "skin": "#f1c27d",
-      "hair": "long",
-      "hairColor": "#5a3a1a",
-      "faceStyle": {
-       "blush": 1
-      }
-     },
-     "guard": {
-      "build": "adult",
-      "shirt": "#8a929e",
-      "front": "armor",
-      "frontAcc": "#a3141e",
-      "pants": "#5a606a",
-      "shoes": "#3a3e46",
-      "skin": "#e0a878",
-      "hat": "knight",
-      "hatColor": "#a9b1bd",
-      "extras": [
-       "pauldrons"
-      ]
-     }
-    },
-    "voices": {
-     "bumble": {
-      "name": "en-US-AndrewMultilingualNeural",
-      "pitch": "-16Hz",
-      "rate": "-14%"
-     },
-     "granny_pell": {
-      "name": "en-US-AvaMultilingualNeural",
-      "pitch": "-8Hz",
-      "rate": "-8%"
-     },
-     "gorm": {
-      "name": "en-AU-WilliamMultilingualNeural",
-      "pitch": "-8Hz",
-      "rate": "-4%"
-     },
-     "tobia": {
-      "name": "en-US-AndrewMultilingualNeural",
-      "rate": -5,
-      "pitch": -6
-     },
-     "mum": {
-      "name": "en-US-EmmaMultilingualNeural"
-     }
-    },
-    "music": "calm",
-    "tail": 1.2,
-    "captionMerge": [],
-    "paragraphs": [
-     {
-      "text": "Previously, in this town, the stone knight Sir Bumble knocked on Granny Pell's door, and she told him to go away.",
-      "mood": "flashback"
-     },
-     {
-      "text": "The knight sat down in the street and waited. The whole Town came out to watch. Nobody knew what to do.",
-      "mood": "hush"
-     },
-     {
-      "text": "So I went to the back window. Granny Pell was sitting in the dark, knitting very fast.",
-      "mood": "sneaky"
-     },
-     {
-      "text": "Granny Pell. He's looking for you.",
-      "mood": "hush",
-      "speaker": "me",
-      "emotion": "nervous"
-     },
-     {
-      "text": "I know. Every year. I never open.",
-      "mood": "hush",
-      "speaker": "granny_pell",
-      "emotion": "sad"
-     },
-     {
-      "text": "Why not?",
-      "mood": "hush",
-      "speaker": "me"
-     },
-     {
-      "text": "Because every time he finds me, he has to say goodbye again.",
-      "mood": "love",
-      "speaker": "granny_pell",
-      "emotion": "sad"
-     },
-     {
-      "text": "Then she looked at my glasses for a long time.",
-      "mood": "wonder"
-     },
-     {
-      "text": "You read his plinth, didn't you?",
-      "mood": "wonder",
-      "speaker": "granny_pell"
-     },
-     {
-      "text": "Only one other person ever had, she said. A girl with round glasses, just like mine. My grandmother.",
-      "mood": "wonder"
-     },
-     {
-      "text": "She put down her knitting, fixed her bun, and opened the door.",
-      "mood": "love"
-     },
-     {
-      "text": "The knight stood up so fast he hit the lamp post. Then he knelt in front of her. Then he fell over.",
-      "mood": "playful"
-     },
-     {
-      "text": "And Granny Pell laughed. Her famous snort. The loudest laugh in the Town.",
-      "mood": "love"
-     },
-     {
-      "text": "There it is.",
-      "mood": "love",
-      "speaker": "bumble",
-      "emotion": "happy"
-     },
-     {
-      "text": "He smiled. Stone by stone, he walked back to the square, knocked off one last chimney, and fell asleep on his plinth.",
-      "mood": "love"
-     },
-     {
-      "text": "But not the way he was before. Now he's kneeling, and his hand is out, as if someone is holding it.",
-      "mood": "love"
-     },
-     {
-      "text": "Every morning, someone does. A tiny lady with a bun.",
-      "mood": "love"
-     },
-     {
-      "text": "Follow for more towns. And if a statue asks for you, laugh.",
-      "mood": "ending"
-     }
-    ]
-   },
-   "shots": [
-    {
-     "at": "Previously in this town",
-     "place": "neighbor",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": [
-        2.5,
-        -3
-       ],
-       "face": "sad",
-       "do": "talk",
-       "look": "left",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20,
-      "height": "low"
-     },
-     "sky": "night",
-     "look": "flashback",
-     "id": "s01"
-    },
-    {
-     "at": "knocked on Granny Pell's door",
-     "place": "neighbor",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "worried",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push"
-     },
-     "sky": "night",
-     "look": "flashback",
-     "id": "s02"
-    },
-    {
-     "at": "she told him to go away",
-     "place": "neighbor",
-     "cast": [],
-     "cam": {
-      "size": "full",
-      "angle": -15,
-      "move": "push"
-     },
-     "sky": "night",
-     "look": "flashback",
-     "id": "s03"
-    },
-    {
-     "at": "The knight sat down",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sad",
-       "do": "sit",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": 20,
-      "move": "pull"
-     },
-     "sky": "night",
-     "id": "s04"
-    },
-    {
-     "at": "and waited",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sad",
-       "do": "sit",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push",
-      "height": "low"
-     },
-     "sky": "night",
-     "id": "s05"
-    },
-    {
-     "at": "The whole Town came out",
-     "place": "street",
-     "cast": [
-      {
-       "who": "tobia",
-       "at": "left",
-       "face": "sad",
-       "do": "idle"
-      },
-      {
-       "who": "gorm",
-       "at": "right",
-       "face": "worried",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20
-     },
-     "sky": "night",
-     "crowd": {
-      "n": 7,
-      "where": "behind",
-      "face": "worried",
-      "do": "idle"
-     },
-     "id": "s06"
-    },
-    {
-     "at": "Nobody knew what to do",
-     "place": "street",
-     "cast": [
-      {
-       "who": "mum",
-       "at": "center",
-       "face": "worried",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20
-     },
-     "sky": "night",
-     "id": "s07"
-    },
-    {
-     "at": "So I went to the back window",
-     "place": "neighbor",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "worried",
-       "do": "sneak",
-       "to": "right",
-       "move": "sneak"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -25
-     },
-     "sky": "night",
-     "id": "s08"
-    },
-    {
-     "at": "Granny Pell was sitting in the dark",
-     "place": "living",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "sofa",
-       "face": "sad",
-       "do": "sit"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     },
-     "sky": "roomNight",
-     "id": "s09"
-    },
-    {
-     "at": "knitting very fast",
-     "place": "living",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "sofa",
-       "face": "determined",
-       "do": "sit"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push"
-     },
-     "sky": "roomNight",
-     "fx": [
-      {
-       "type": "speed",
-       "at": "fast",
-       "on": "granny_pell"
-      }
-     ],
-     "id": "s10"
-    },
-    {
-     "at": "He's looking for you",
-     "place": "living",
-     "cast": [
-      {
-       "who": "me",
-       "at": "left",
-       "face": "worried",
-       "do": "talk",
-       "look": "right"
-      },
-      {
-       "who": "granny_pell",
-       "at": "sofa",
-       "face": "sad",
-       "do": "sit",
-       "look": "me"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     },
-     "sky": "roomNight",
-     "id": "s11"
-    },
-    {
-     "at": "I know Every year",
-     "place": "living",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "sofa",
-       "face": "sad",
-       "do": "sit"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -15,
-      "move": "push"
-     },
-     "sky": "roomNight",
-     "id": "s12"
-    },
-    {
-     "at": "I never open",
-     "place": "living",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "sofa",
-       "face": "sad",
-       "do": "sit",
-       "look": "away"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 25
-     },
-     "sky": "roomNight",
-     "id": "s13"
-    },
-    {
-     "at": "Why not",
-     "place": "living",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "sad",
-       "do": "shrug"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20
-     },
-     "sky": "roomNight",
-     "id": "s14"
-    },
-    {
-     "at": "Because every time he finds me",
-     "place": "living",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "sofa",
-       "face": "cry",
-       "do": "sit"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push"
-     },
-     "sky": "roomNight",
-     "id": "s15"
-    },
-    {
-     "at": "say goodbye again",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "left",
-       "face": "cry",
-       "do": "waveL",
-       "look": "right"
-      },
-      {
-       "who": "bumble",
-       "at": "right",
-       "face": "sad",
-       "do": "wave",
-       "s": 1.6,
-       "look": "left"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 15
-     },
-     "sky": "dawn",
-     "look": "flashback",
-     "id": "s16"
-    },
-    {
-     "at": "she looked at my glasses",
-     "place": "living",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "sofa",
-       "face": "wow",
-       "do": "sit",
-       "look": "me"
-      },
-      {
-       "who": "me",
-       "at": "left",
-       "face": "worried",
-       "do": "idle",
-       "look": "granny_pell"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 25
-     },
-     "sky": "roomNight",
-     "id": "s17"
-    },
-    {
-     "at": "for a long time",
-     "place": "living",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "sheepish",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "angle": -10,
-      "move": "push"
-     },
-     "sky": "roomNight",
-     "fx": [
-      {
-       "type": "glow",
-       "at": "long",
-       "on": "me",
-       "part": "face",
-       "color": "#ffd23f"
-      }
-     ],
-     "id": "s18"
-    },
-    {
-     "at": "You read his plinth",
-     "place": "living",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "sofa",
-       "face": "smile",
-       "do": "sit"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push"
-     },
-     "sky": "roomNight",
-     "id": "s19"
-    },
-    {
-     "at": "Only one other person",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "center",
-       "face": "laugh",
-       "do": "point",
-       "look": "right"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     },
-     "sky": "day",
-     "look": "flashback",
-     "props": [
-      {
-       "id": "pl",
-       "kind": "sign",
-       "at": [
-        2.5,
-        -1
-       ],
-       "text": [
-        "SIR BUMBLE",
-        "THE CLUMSY"
-       ]
-      }
-     ],
-     "id": "s20"
-    },
-    {
-     "at": "A girl with round glasses",
-     "place": "living",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "sofa",
-       "face": "smile",
-       "do": "sit"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 15
-     },
-     "sky": "roomNight",
-     "id": "s21"
-    },
-    {
-     "at": "My grandmother",
-     "place": "living",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "wow",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 0,
-      "move": "push",
-      "speed": 1.6
-     },
-     "sky": "roomNight",
-     "whoosh": true,
-     "id": "s22"
-    },
-    {
-     "at": "She put down her knitting",
-     "place": "living",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "center",
-       "face": "determined",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     },
-     "sky": "roomNight",
-     "id": "s23"
-    },
-    {
-     "at": "fixed her bun",
-     "place": "living",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "center",
-       "face": "proud",
-       "do": "hips"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push"
-     },
-     "sky": "roomNight",
-     "id": "s24"
-    },
-    {
-     "at": "opened the door",
-     "place": "neighbor",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "door",
-       "face": "determined",
-       "do": "idle",
-       "to": "center",
-       "move": "walk"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     },
-     "sky": "night",
-     "id": "s25"
-    },
-    {
-     "at": "The knight stood up so fast",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "gasp",
-       "do": "shock",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -20
-     },
-     "sky": "night",
-     "id": "s26"
-    },
-    {
-     "at": "he hit the lamp post",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sheepish",
-       "do": "shrug",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20,
-      "height": "low"
-     },
-     "sky": "night",
-     "fx": [
-      {
-       "type": "shake",
-       "at": "lamp",
-       "amount": 0.6
-      }
-     ],
-     "sfx": [
-      {
-       "at": "lamp",
-       "s": "clink"
-      }
-     ],
-     "id": "s27"
-    },
-    {
-     "at": "Then he knelt in front of her",
-     "place": "street",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "left",
-       "face": "sad",
-       "do": "idle",
-       "look": "bumble"
-      },
-      {
-       "who": "bumble",
-       "at": "right",
-       "face": "love",
-       "do": "bow",
-       "look": "granny_pell",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20,
-      "height": "low"
-     },
-     "sky": "night",
-     "id": "s28"
-    },
-    {
-     "at": "in front of her",
-     "place": "street",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "center",
-       "face": "sad",
-       "do": "idle",
-       "look": "away"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push"
-     },
-     "sky": "night",
-     "id": "s29"
-    },
-    {
-     "at": "Then he fell over",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "sheepish",
-       "do": "fall",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -15
-     },
-     "sky": "night",
-     "fx": [
-      {
-       "type": "shake",
-       "at": "fell",
-       "amount": 0.8
-      }
-     ],
-     "id": "s30"
-    },
-    {
-     "at": "And Granny Pell laughed",
-     "place": "street",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "center",
-       "face": "laugh",
-       "do": "laugh"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push"
-     },
-     "sky": "night",
-     "id": "s31"
-    },
-    {
-     "at": "Her famous snort",
-     "place": "street",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "center",
-       "face": "laugh",
-       "do": "laugh"
-      }
-     ],
-     "cam": {
-      "size": "xclose",
-      "angle": -15,
-      "move": "push",
-      "speed": 1.4
-     },
-     "sky": "night",
-     "fx": [
-      {
-       "type": "shock",
-       "at": "snort",
-       "on": "granny_pell"
-      }
-     ],
-     "sfx": [
-      {
-       "at": "snort",
-       "s": "honk"
-      }
-     ],
-     "id": "s32"
-    },
-    {
-     "at": "The loudest laugh in the Town",
-     "place": "street",
-     "cast": [
-      {
-       "who": "tobia",
-       "at": "left",
-       "face": "laugh",
-       "do": "laugh"
-      },
-      {
-       "who": "gorm",
-       "at": "right",
-       "face": "laugh",
-       "do": "clap"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": 20
-     },
-     "sky": "night",
-     "crowd": {
-      "n": 6,
-      "where": "behind",
-      "face": "laugh",
-      "do": "laugh"
-     },
-     "id": "s33"
-    },
-    {
-     "at": "There it is",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "happy",
-       "do": "idle",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push",
-      "height": "low"
-     },
-     "sky": "night",
-     "fx": [
-      {
-       "type": "glow",
-       "at": "There",
-       "on": "bumble",
-       "part": "face",
-       "color": "#fff2c8"
-      }
-     ],
-     "id": "s34"
-    },
-    {
-     "at": "Stone by stone",
-     "place": "street",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "happy",
-       "do": "idle",
-       "to": "back",
-       "move": "walk",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": 20,
-      "move": "follow"
-     },
-     "sky": "night",
-     "id": "s35"
-    },
-    {
-     "at": "walked back to the square",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": [
-        0,
-        3
-       ],
-       "face": "happy",
-       "do": "idle",
-       "to": [
-        0,
-        -1
-       ],
-       "move": "walk",
-       "s": 2.2
-      }
-     ],
-     "cam": {
-      "size": "wide",
-      "angle": -20
-     },
-     "sky": "dawn",
-     "id": "s36"
-    },
-    {
-     "at": "one last chimney",
-     "place": "street",
-     "cast": [],
-     "cam": {
-      "size": "wide",
-      "angle": -20
-     },
-     "sky": "night",
-     "fx": [
-      {
-       "type": "smoke",
-       "at": "chimney",
-       "on": [
-        0,
-        6,
-        -6
-       ]
-      }
-     ],
-     "sfx": [
-      {
-       "at": "chimney",
-       "s": "crunch"
-      }
-     ],
-     "id": "s37"
-    },
-    {
-     "at": "fell asleep on his plinth",
-     "place": "plaza",
-     "cast": [],
-     "cam": {
-      "size": "full",
-      "angle": 15,
-      "move": "up",
-      "height": "low",
-      "on": "prop:st"
-     },
-     "sky": "dawn",
-     "props": [
-      {
-       "id": "st",
-       "kind": "statue",
-       "who": "knight",
-       "big": true,
-       "at": [
-        0,
-        0
-       ]
-      }
-     ],
-     "fx": [
-      {
-       "type": "zzz",
-       "at": "asleep",
-       "on": "prop:st"
-      }
-     ],
-     "id": "s38"
-    },
-    {
-     "at": "But not the way he was before",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "happy",
-       "do": "bow",
-       "s": 1.8
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -20,
-      "height": "low"
-     },
-     "sky": "dawn",
-     "id": "s39"
-    },
-    {
-     "at": "Now he's kneeling",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "happy",
-       "do": "bow",
-       "s": 1.8
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push",
-      "height": "low"
-     },
-     "sky": "dawn",
-     "id": "s40"
-    },
-    {
-     "at": "his hand is out",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "bumble",
-       "at": "center",
-       "face": "happy",
-       "do": "present",
-       "s": 1.8
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": 20,
-      "move": "push"
-     },
-     "sky": "dawn",
-     "id": "s41"
-    },
-    {
-     "at": "as if someone is holding it",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "smile",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": -20,
-      "move": "push"
-     },
-     "sky": "dawn",
-     "id": "s42"
-    },
-    {
-     "at": "Every morning someone does",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "left",
-       "face": "smile",
-       "do": "present",
-       "look": "bumble"
-      },
-      {
-       "who": "bumble",
-       "at": "right",
-       "face": "happy",
-       "do": "present",
-       "s": 1.8,
-       "look": "granny_pell"
-      }
-     ],
-     "cam": {
-      "size": "full",
-      "angle": -15
-     },
-     "sky": "morning",
-     "id": "s43"
-    },
-    {
-     "at": "A tiny lady with a bun",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "granny_pell",
-       "at": "center",
-       "face": "love",
-       "do": "idle"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 20,
-      "move": "push"
-     },
-     "sky": "morning",
-     "fx": [
-      {
-       "type": "hearts",
-       "at": "lady",
-       "on": "granny_pell"
-      }
-     ],
-     "id": "s44"
-    },
-    {
-     "at": "Follow for more towns",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "grin",
-       "do": "point",
-       "look": "cam"
-      }
-     ],
-     "cam": {
-      "size": "close",
-      "angle": 0,
-      "move": "push"
-     },
-     "sky": "morning",
-     "id": "s45"
-    },
-    {
-     "at": "if a statue asks for you",
-     "place": "plaza",
-     "cast": [
-      {
-       "who": "me",
-       "at": "center",
-       "face": "smug",
-       "do": "wave",
-       "look": "cam"
-      }
-     ],
-     "cam": {
-      "size": "medium",
-      "angle": -20
-     },
-     "sky": "morning",
-     "id": "s46"
-    }
-   ]
-  }
- ]
+  ]
 }
