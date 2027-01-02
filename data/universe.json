@@ -719,6 +719,39 @@
    ],
    "element": "swamp",
    "magic_color": "#7bd84a"
+  },
+  "bumble": {
+   "name": "Sir Bumble, the stone knight",
+   "class": "Knight (statue)",
+   "rank": "-",
+   "who": "The statue in the Town square: Granny Pell's late husband, the tallest and clumsiest knight the Town ever had. On the coldest night he wakes and asks every door \"Where is she?\", knocking off chimneys; he sleeps again when she laughs. Now kneels on his plinth with his hand out (cast spec, s 1.8-2.2).",
+   "spec": {
+    "build": "tall",
+    "shirt": "#8f8f8f",
+    "front": "armor",
+    "frontAcc": "#6f6f6f",
+    "sleeves": "#8f8f8f",
+    "pants": "#7a7a7a",
+    "shoes": "#5f5f5f",
+    "gloves": "#8a8a8a",
+    "skin": "#a7a7a7",
+    "hair": "short",
+    "hairColor": "#7a7a7a",
+    "extras": [
+     "pauldrons",
+     "cape"
+    ],
+    "capeColor": "#7f7f7f",
+    "faceStyle": {
+     "mustache": "#8a8a8a",
+     "brow": "#6a6a6a"
+    }
+   },
+   "voice": {
+    "name": "en-US-AndrewMultilingualNeural",
+    "pitch": "-16Hz",
+    "rate": "-14%"
+   }
   }
  },
  "log": [
@@ -951,13 +984,38 @@
    "story": "S0069",
    "who": "mira",
    "note": "tried to stop Hoodie challenging Val, then whispered the idea of a losing contest; threw the green spark in round three and named Hoodie winner by losing"
+  },
+  {
+   "story": "S0070",
+   "who": "granny_pell",
+   "note": "hides every coldest night because the stone knight Sir Bumble (her late husband) has to say goodbye again; opened the door, laughed her snort at him and he went back to sleep kneeling with his hand out; she holds it every morning; said only Nonna ever read his plinth before Hoodie"
+  },
+  {
+   "story": "S0070",
+   "who": "gorm",
+   "note": "forged iron doors for the coldest night; hit the stone knight with his biggest sword, it bounced and he flew into the flour sacks"
+  },
+  {
+   "story": "S0070",
+   "who": "tobia",
+   "note": "leaves bread on every step on the coldest night; the knight gave the loaf back: \"He's not hungry. He's sad.\""
+  },
+  {
+   "story": "S0070",
+   "who": "mum",
+   "note": "locks Hoodie in on the coldest night (\"don't look out the window\"); he did"
+  },
+  {
+   "story": "S0070",
+   "who": "bumble",
+   "note": "introduced: the stone knight of the square (Sir Bumble, Granny Pell's husband) walks every coldest night asking doors \"Where is she?\"; sleeps again when she laughs; now kneels on his plinth with his hand out"
   }
  ],
  "saga": {
   "title": "The Rules of Everything",
   "book": 1,
   "book_name": "The Invitation",
-  "episodes_in_book": 23,
+  "episodes_in_book": 24,
   "last_milestone": null,
   "shown": [
    {
@@ -1024,6 +1082,11 @@
     "story": "S0067",
     "thread": "Ember the dragon",
     "detail": "Mother Murk says the purple egg hatches on the first snow; the egg will not burn in her fire, and after that night it has a first tiny crack with something purple blinking inside."
+   },
+   {
+    "story": "S0070",
+    "thread": "Nonna",
+    "detail": "Through his glasses Hoodie reads the glowing rule on Sir Bumble's plinth (HE SLEEPS WHEN SHE LAUGHS AT HIM); Granny Pell says only one other person could ever read it: a girl with round glasses just like his, his grandmother. Nonna only mentioned."
    }
   ],
   "open_threads": [
@@ -1043,7 +1106,9 @@
    "Hoodie opens his door on full moons and gets honey bread from the Beast",
    "the egg hatches on the first snow (Murk) and has a first crack",
    "the half-read rule of the Mirewood: EVERY SPELL THAT HITS GLASS... (the end hidden by the crack)",
-   "Murk is a toad, for now"
+   "Murk is a toad, for now",
+   "Granny Pell: only Nonna ever read Sir Bumble's plinth before Hoodie",
+   "no snow yet, even on the coldest night"
   ],
   "note": "Read writer/saga.md. After each story append to 'shown' {story, thread, detail}; set last_milestone when one is reached; move book when its last milestone is done."
  },
